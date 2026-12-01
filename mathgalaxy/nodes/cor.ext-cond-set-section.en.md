@@ -11,5 +11,5 @@ names: `Ext Section Formula` (short) · `Section Formula for Ext` (full)
 Chinese only — see the Chinese page `nodes/cor.ext-cond-set-section.md` and `proofs/`.
 
 
-Cite: `cor.ext-cond-set-section` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.ext-cond-set-section` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

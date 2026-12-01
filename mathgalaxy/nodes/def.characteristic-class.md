@@ -19,4 +19,4 @@ refs: Tu, Differential Geometry, GTM 275, Ch. 5 §23；Milnor–Stasheff, Charac
 
 > 说明见 `notes/def.characteristic-class.md`
 
-引用：`def.characteristic-class`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.characteristic-class`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

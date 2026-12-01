@@ -11,4 +11,4 @@ layer 12 · 定义 · 整除与同余 · 数论
 ## 它能推出什么 / 谁在用它
 - 被 [`prop.p-adic-nonarch`](../nodes/prop.p-adic-nonarch.md) p 进绝对值为非 Archimedes 绝对值 用
 
-引用：`def.nonarch-absolute-value`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.nonarch-absolute-value`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

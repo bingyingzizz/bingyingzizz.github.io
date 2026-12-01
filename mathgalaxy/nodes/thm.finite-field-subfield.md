@@ -8,7 +8,7 @@ layer 19 · 定理 · Galois 理论 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - ⇒ [`thm.finite-field-galois`](../nodes/thm.finite-field-galois.md) 有限域扩张的 Galois 群
 
-引用：`thm.finite-field-subfield`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.finite-field-subfield`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [nodes/thm.finite-field-subfield.2.md](./thm.finite-field-subfield.2.md)

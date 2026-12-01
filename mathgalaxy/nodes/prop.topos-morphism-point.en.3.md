@@ -9,5 +9,5 @@ $x^{-1}$ is left adjoint to $x_{*}$; a computation of the adjunction formula $\o
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.topos-morphism-point` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.topos-morphism-point` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

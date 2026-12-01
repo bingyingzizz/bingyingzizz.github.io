@@ -1,6 +1,6 @@
 # 正切、余切、正割、余割　`def.tan-cot-sec`
 $\tan,\ \cot,\ \sec,\ \csc$ —— 都是 $\sin,\cos$ 的商与倒数
-layer 25 · 定义 · 实数的运算与不等式 · 数学分析
+layer 27 · 定义 · 实数的运算与不等式 · 数学分析
 [在星图里打开](../#n=def.tan-cot-sec)　·　[节点索引](../index.md)
 
 在 $\sin,\cos$ 已经定义的区间上，令
@@ -17,4 +17,4 @@ refs: Rudin, Principles of Mathematical Analysis, Ch. 8；Apostol, Calculus, Ch.
 
 > 说明见 `notes/def.tan-cot-sec.md`
 
-引用：`def.tan-cot-sec`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.tan-cot-sec`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

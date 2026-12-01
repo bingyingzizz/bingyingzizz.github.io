@@ -4,11 +4,11 @@ English entry · root `../`
 
 > English: **name only** · auto-derived from the source data; the Chinese page is authoritative.
 
-layer 25 · theorem · cluster Sequences of Functions, Power Series and Elementary Functions (`analysis.uniform`) · Mathematical Analysis
+layer 27 · theorem · cluster Sequences of Functions, Power Series and Elementary Functions (`analysis.uniform`) · Mathematical Analysis
 
 ## Statement and proof
 Chinese only — see the Chinese page `nodes/thm.euler-formula.md` and `proofs/`.
 
 
-Cite: `thm.euler-formula` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.euler-formula` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -12,5 +12,5 @@ Let $p$ be prime and $m,n\ge1$. A unital field embedding $\mathbb F_{p^m}\hookri
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.finite-field-subfield` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.finite-field-subfield` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

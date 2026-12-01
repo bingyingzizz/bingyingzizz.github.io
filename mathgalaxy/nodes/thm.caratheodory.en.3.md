@@ -8,5 +8,5 @@ English entry · root `../`
 Wikipedia: https://en.wikipedia.org/wiki/Carath%C3%A9odory%27s_extension_theorem
 
 
-Cite: `thm.caratheodory` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.caratheodory` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

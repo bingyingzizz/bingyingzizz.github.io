@@ -12,8 +12,8 @@
 
 - **44 / 46** `def.group` 群 · layer 9 · 代数结构
 - **42 / 47** `def.category-of-abelian-groups` 阿贝尔群范畴 · layer 11 · 范畴与图
+- **40 / 40** `def.complex` 复数 ℂ · layer 21 · 数系的构造
 - **39 / 47** `def.category-of-sets` 集合范畴 · layer 10 · 范畴与图
-- **35 / 35** `def.complex` 复数 ℂ · layer 21 · 数系的构造
 - **34 / 43** `def.sheaf` 层 · layer 17 · 层与拓扑
 - **32 / 35** `def.ring` 环 · layer 10 · 代数结构
 - **32 / 34** `def.measure` 测度 · layer 17 · 测度的构造
@@ -23,15 +23,15 @@
 - **31 / 39** `def.compact` 紧 · layer 18 · 拓扑空间的基本语汇
 - **31 / 31** `def.topology` 拓扑空间与开集 · layer 4 · 拓扑空间的基本语汇
 - **31 / 31** `def.category` 范畴 · layer 9 · 范畴与图
+- **31 / 31** `def.real` 实数系 ℝ · layer 15 · 数系的构造
 - **29 / 40** `def.condensed-set` 凝聚态集 · layer 20 · 凝聚态集
 - **29 / 39** `def.topos` 拓扑斯 · layer 19 · 拓扑斯
 - **29 / 34** `def.chaus` 紧 Hausdorff 空间范畴 · layer 19 · 紧 Hausdorff 空间
 - **28 / 33** `def.hausdorff` Hausdorff 空间 · layer 5 · 分离公理
 - **26 / 32** `def.banach-space` Banach 空间 · layer 24 · 多元微分
 - **26 / 29** `def.metric-space` 距离空间 · layer 16 · 度量空间
-- **26 / 27** `def.functor` 函子 · layer 10 · 函子与自然变换
 
-（共 1159 个节点有非零计数；这里列前 20 条。）
+（共 1166 个节点有非零计数；这里列前 20 条。）
 
 ## 综合结论榜
 
@@ -40,31 +40,31 @@
 - **21 / 26** `prop.algebra-categories-limits` 代数范畴里的极限与余极限 · layer 16 · 范畴里的代数结构
 - **17 / 23** `prop.algebra-categories-colimits` 代数范畴的余极限 · layer 18 · 范畴里的代数结构
 - **11 / 11** `prop.forgetful-preserves-limits` 代数遗忘函子保极限 · layer 16 · 范畴里的代数结构
+- **11 / 4** `thm.series-square-and-product-equiconvergence` 平方项级数与无穷乘积同敛散 · layer 29 · 数项级数的敛散性
 - **10 / 10** `prop.free-objects-examples` 自由对象的例子 · layer 16 · 范畴里的代数结构
 - **9 / 9** `def.abelian-category` 阿贝尔范畴 · layer 19 · 加法与阿贝尔范畴
 - **9 / 7** `thm.riesz-markov` Riesz–Markov 表示 · layer 21 · 测度的构造
 - **9 / 7** `thm.radical-solvable` 根式可解 与 伽罗瓦群可解 · layer 23 · Galois 理论
 - **9 / 7** `prop.eulerchar-genus` Euler 示性数与亏格 · layer 31 · 曲面的地形
 - **9 / 5** `thm.rational-canonical-form` 有理标准形 · layer 21 · 特征值与 Jordan 型
+- **9 / 5** `thm.absolute-implies-convergent` 绝对收敛 ⟹ 收敛 · layer 25 · 数项级数的敛散性
 - **9 / 4** `prop.condab-section` 截面函子保极限余极限 · layer 23 · 凝聚态阿贝尔群
 - **8 / 7** `def.smooth-manifold` 光滑流形 · layer 17 · 内蕴几何
 - **8 / 5** `thm.simple-algebraic-degree` 单生成代数扩张的次数公式 · layer 17 · Galois 理论
+- **8 / 5** `thm.series-product` Cauchy 乘积 · layer 26 · 数项级数的敛散性
 - **8 / 5** `thm.de-rham` de Rham 定理 · layer 36 · 微分形式、积分与 de Rham
 - **8 / 5** `thm.theorema-egregium` 绝妙定理 · layer 37 · 内蕴几何
 - **8 / 4** `thm.finite-field-galois` 有限域扩张的 Galois 群 · layer 20 · Galois 理论
 - **8 / 4** `thm.condab-ab` 凝聚态阿贝尔群满足 AB6 与 AB4* · layer 24 · 凝聚态阿贝尔群
 - **8 / 3** `thm.finite-field-existence` 有限域的存在与唯一性 · layer 18 · Galois 理论
-- **8 / 3** `lem.ext-stonean-section` Stonean 上 Ext 的截面公式 · layer 25 · 导出 Hom 的具体计算
-- **8 / 2** `thm.prime-number-theorem` 素数定理 · layer 36 · 数论函数与素数分布
-- **7 / 8** `thm.bundle-classification` 丛的分类 · layer 36 · 丛的示性类
 
-（共 1790 个节点有非零计数；这里列前 20 条。）
+（共 1796 个节点有非零计数；这里列前 20 条。）
 
 ## 跨领域连接榜
 
 下游节点横跨的星团最多 —— 位置枢纽，但**不**代表该先学。
 
-- **17 团 / 35 节点** `def.complex` 复数 ℂ · layer 21 · 数系的构造
+- **17 团 / 40 节点** `def.complex` 复数 ℂ · layer 21 · 数系的构造
 - **16 团 / 31 节点** `def.compact` 紧 · layer 18 · 拓扑空间的基本语汇
 - **16 团 / 24 节点** `def.function` 映射 · layer 7 · 关系与函数
 - **15 团 / 44 节点** `def.group` 群 · layer 9 · 代数结构
@@ -75,7 +75,7 @@
 - **14 团 / 31 节点** `def.topology` 拓扑空间与开集 · layer 4 · 拓扑空间的基本语汇
 - **14 团 / 25 节点** `def.fibered-product` 纤维积 / 纤维余积 · layer 14 · 图与极限
 - **14 团 / 24 节点** `def.projective-object` 投射 / 内射对象 · layer 16 · 紧 Hausdorff 空间
-- **13 团 / 19 节点** `def.real` 实数系 ℝ · layer 15 · 数系的构造
+- **13 团 / 31 节点** `def.real` 实数系 ℝ · layer 15 · 数系的构造
 - **12 团 / 31 节点** `def.limit` 极限 · layer 13 · 图与极限
 - **12 团 / 21 节点** `def.subset` 子集 · layer 1 · 集合的构造
 - **12 团 / 20 节点** `def.linear-map` 线性映射 · layer 14 · 线性映射与秩
@@ -85,5 +85,5 @@
 - **10 团 / 39 节点** `def.category-of-sets` 集合范畴 · layer 10 · 范畴与图
 - **10 团 / 31 节点** `def.category` 范畴 · layer 9 · 范畴与图
 
-（共 1159 个节点有非零计数；这里列前 20 条。）
+（共 1166 个节点有非零计数；这里列前 20 条。）
 

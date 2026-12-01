@@ -21,4 +21,4 @@ refs: Lang, Algebra, Ch. II；Atiyah–Macdonald, Introduction to Commutative Al
 
 > 说明见 `notes/def.field-of-fractions.md`
 
-引用：`def.field-of-fractions`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.field-of-fractions`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

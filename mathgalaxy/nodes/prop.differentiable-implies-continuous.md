@@ -7,6 +7,7 @@ layer 23 · 命题 · 微分中值定理与 Taylor · 数学分析
 
 ## 它能推出什么 / 谁在用它
 - ⇒ [`thm.derivative-rules`](../nodes/thm.derivative-rules.md) 求导法则
+- ⇒ [`thm.product-log`](../nodes/thm.product-log.md) 正项无穷乘积的对数判据
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [nodes/prop.differentiable-implies-continuous.2.md](./prop.differentiable-implies-continuous.2.md)
@@ -15,4 +16,4 @@ refs: Rudin, Principles of Mathematical Analysis, Ch. 5
 
 > 说明见 `notes/prop.differentiable-implies-continuous.md`
 
-引用：`prop.differentiable-implies-continuous`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.differentiable-implies-continuous`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

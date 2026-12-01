@@ -12,5 +12,5 @@ For every prime $p$ and integer $n\ge1$, there exists, uniquely up to isomorphis
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.finite-field-existence` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.finite-field-existence` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

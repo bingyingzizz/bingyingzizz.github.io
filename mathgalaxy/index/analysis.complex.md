@@ -12,9 +12,9 @@
 - prop.stereographic-circle　球极投影保圆且共形　layer 23
 - prop.extended-plane-compact　扩充复平面是紧的　layer 23
 - def.complex-partial　复偏导数　layer 24
-- def.isolated-singularity　孤立奇点及其分类　layer 24
 - def.branch　多值函数与分支　layer 24
 - def.complex-elementary　复数初等函数　layer 24
 - prop.winding-integral　绕数的积分表示　layer 24
+- ex.contour-1-over-z　∮dz/z　layer 24
 
 > 续见 `index/analysis.complex.2.md`

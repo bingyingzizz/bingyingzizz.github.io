@@ -10,5 +10,5 @@ layer 32 · theorem · cluster Surfaces: connected sum and genus (`topology.surf
 Chinese only — see the Chinese page `nodes/thm.riemann-hurwitz.md` and `proofs/`.
 
 
-Cite: `thm.riemann-hurwitz` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.riemann-hurwitz` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

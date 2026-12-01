@@ -10,5 +10,5 @@ The ($\Longleftarrow$) direction is immediate because a pointwise injective fami
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `lem.presheaf-mono-pointwise` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.presheaf-mono-pointwise` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

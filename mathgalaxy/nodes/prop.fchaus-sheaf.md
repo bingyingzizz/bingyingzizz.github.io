@@ -18,4 +18,4 @@ refs: Le Stum, Exercise 4.2
 ## 说明
 ⭐ **用处**：这一条把「$\mathrm{Cond}$ 里的层」换成了一句纯代数的话 ——「保有限积的函子」。于是验一条性质是不是层，只要验它是否保有限积。
 
-引用：`prop.fchaus-sheaf`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.fchaus-sheaf`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

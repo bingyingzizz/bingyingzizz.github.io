@@ -11,4 +11,4 @@ layer 14 · 定义 · Galois 理论 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - 被 [`cor.compositum-degree`](../nodes/cor.compositum-degree.md) 有限复合域的次数上界 用
 
-引用：`def.compositum`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.compositum`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

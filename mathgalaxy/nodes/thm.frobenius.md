@@ -14,4 +14,4 @@ refs: Tu, An Introduction to Manifolds (2nd ed., GTM 334), 「Frobenius Theorem�
 
 > 说明见 `notes/thm.frobenius.md`
 
-引用：`thm.frobenius`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.frobenius`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

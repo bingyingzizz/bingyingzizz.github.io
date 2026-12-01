@@ -23,4 +23,4 @@ refs: Munkres, Topology；Engelking, General Topology, Ch. 1 §1.6
 
 > 说明见 `notes/def.filter.md`
 
-引用：`def.filter`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.filter`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -10,5 +10,5 @@ layer 39 · definition · cluster Manifolds and Vector Bundles (`diffgeom.manifo
 Chinese only — see the Chinese page `nodes/def.euler-class.md` and `proofs/`.
 
 
-Cite: `def.euler-class` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.euler-class` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

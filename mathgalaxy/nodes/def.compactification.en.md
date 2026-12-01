@@ -10,5 +10,5 @@ layer 19 · definition · cluster Convergence and Compactness (`topology.converg
 Chinese only — see the Chinese page `nodes/def.compactification.md` and `proofs/`.
 
 
-Cite: `def.compactification` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.compactification` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

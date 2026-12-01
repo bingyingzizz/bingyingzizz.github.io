@@ -10,5 +10,5 @@ layer 29 · definition · cluster Multilinear Algebra and Tensors (`algebra.mult
 Chinese only — see the Chinese page `nodes/def.inertia-index.md` and `proofs/`.
 
 
-Cite: `def.inertia-index` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.inertia-index` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

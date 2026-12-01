@@ -10,5 +10,5 @@ layer 16 · definition · cluster Manifolds and Vector Bundles (`diffgeom.manifo
 Chinese only — see the Chinese page `nodes/def.topological-manifold.md` and `proofs/`.
 
 
-Cite: `def.topological-manifold` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.topological-manifold` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

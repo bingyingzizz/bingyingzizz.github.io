@@ -12,5 +12,5 @@ If a condensed set $X$ is quasi-separated, then its underlying space $X(\bullet)
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `lem.qseparated-underlying-weak-hausdorff` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.qseparated-underlying-weak-hausdorff` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

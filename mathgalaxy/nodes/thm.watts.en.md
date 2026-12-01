@@ -10,5 +10,5 @@ layer 22 · theorem · cluster Flat Modules (`hom.flat`) · Homological Algebra
 Chinese only — see the Chinese page `nodes/thm.watts.md` and `proofs/`.
 
 
-Cite: `thm.watts` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.watts` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -10,5 +10,5 @@ Proof sketch (see the arrow on the right): first turn $\Phi$ into a complex meas
 Wikipedia: https://en.wikipedia.org/wiki/Riesz_representation_theorem
 
 
-Cite: `thm.riesz-representation-lp` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.riesz-representation-lp` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

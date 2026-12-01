@@ -9,4 +9,4 @@ layer 16 · 推论 · Galois 理论 · 抽象代数
 - [`thm.multiple-root-gcd`](../nodes/thm.multiple-root-gcd.md) 重根的最大公因式判据：不可约多项式的重根判据　[proofs/imp.mg4h1-irreducible-inseparable.md](../proofs/imp.mg4h1-irreducible-inseparable.md)
 - [`def.polynomial-ring`](../nodes/def.polynomial-ring.md) 多项式环：用到了定义 多项式环　[proofs/dep.mg4h1-6f1401613de178e65465.md](../proofs/dep.mg4h1-6f1401613de178e65465.md)
 
-引用：`cor.irreducible-inseparable`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`cor.irreducible-inseparable`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

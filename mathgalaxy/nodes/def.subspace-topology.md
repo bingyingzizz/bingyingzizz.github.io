@@ -21,4 +21,4 @@ refs: Engelking, General Topology, Ch. 2 §2.1；Munkres, Topology
 
 > 说明见 `notes/def.subspace-topology.md`
 
-引用：`def.subspace-topology`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.subspace-topology`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

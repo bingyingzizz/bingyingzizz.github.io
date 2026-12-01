@@ -19,4 +19,4 @@ refs: Le Stum, Theorem 7.2.6；Le Stum, Proposition 7.1.21
 
 > 说明见 `notes/thm.k-plus-injectives.md`
 
-引用：`thm.k-plus-injectives`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.k-plus-injectives`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

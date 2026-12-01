@@ -22,4 +22,4 @@ refs: Engelking, General Topology, Ch. 4 §4.3；Munkres, Topology, §43
 
 > 说明见 `notes/def.totally-bounded.md`
 
-引用：`def.totally-bounded`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.totally-bounded`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

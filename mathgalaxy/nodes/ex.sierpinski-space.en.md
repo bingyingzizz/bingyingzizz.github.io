@@ -10,5 +10,5 @@ layer 6 · example · cluster Topological Spaces and Basic Constructions (`topol
 Chinese only — see the Chinese page `nodes/ex.sierpinski-space.md` and `proofs/`.
 
 
-Cite: `ex.sierpinski-space` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `ex.sierpinski-space` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

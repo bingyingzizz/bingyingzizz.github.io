@@ -17,4 +17,4 @@ refs: Le Stum, An introduction to condensed mathematics, §3.1.4（Exercise 3.7,
 
 > 说明见 `notes/thm.density.md`
 
-引用：`thm.density`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.density`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

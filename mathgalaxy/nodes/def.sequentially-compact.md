@@ -21,4 +21,4 @@ refs: Engelking, General Topology, Ch. 3 §3.10；Munkres, Topology, §28
 
 > 说明见 `notes/def.sequentially-compact.md`
 
-引用：`def.sequentially-compact`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.sequentially-compact`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

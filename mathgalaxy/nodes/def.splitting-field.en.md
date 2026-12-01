@@ -10,5 +10,5 @@ layer 14 · definition · cluster Galois Theory (`algebra.galois`) · Abstract A
 Chinese only — see the Chinese page `nodes/def.splitting-field.md` and `proofs/`.
 
 
-Cite: `def.splitting-field` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.splitting-field` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

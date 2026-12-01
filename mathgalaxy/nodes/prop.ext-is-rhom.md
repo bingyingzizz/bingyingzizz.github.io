@@ -16,4 +16,4 @@ refs: Le Stum, Proposition 7.2.10
 ## 说明
 ⭐ **读法**：$\operatorname{Ext}$ 有两种算法 —— 导出范畴里的 Hom，和用内射消解算的 $R^{n}\operatorname{Hom}$；这条说它们给出同一个东西，所以实践中挑好算的那个。
 
-引用：`prop.ext-is-rhom`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.ext-is-rhom`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

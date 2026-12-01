@@ -9,5 +9,5 @@ Proof: $1 - E_{p}(z) = (1-z)\left[1 - e^{z + \cdots + z^{p}/p}\right]$, and the 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.elementary-factor` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.elementary-factor` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

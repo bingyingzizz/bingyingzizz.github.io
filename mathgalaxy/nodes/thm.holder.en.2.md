@@ -18,5 +18,5 @@ When $p = 1$ the conjugate exponent is $q = \infty$, and then $\|fg\|_1 \le \|f\
 Wikipedia: https://en.wikipedia.org/wiki/H%C3%B6lder%27s_inequality
 
 
-Cite: `thm.holder` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.holder` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

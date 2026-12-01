@@ -12,6 +12,6 @@ layer 14 · 定义 · Galois 理论 · 抽象代数
 - 被 [`cor.algebraic-elements-closed`](../nodes/cor.algebraic-elements-closed.md) 代数元对四则运算封闭 用
 - 被 [`thm.finite-extension-characterization`](../nodes/thm.finite-extension-characterization.md) 有限扩张的刻画 用
 
-引用：`def.generated-field`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.generated-field`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有出边，续页见 [nodes/def.generated-field.2.md](./def.generated-field.2.md)

@@ -10,5 +10,5 @@ layer 37 · definition · cluster Characteristic Classes (`diffgeom.characterist
 Chinese only — see the Chinese page `nodes/def.chern-class.md` and `proofs/`.
 
 
-Cite: `def.chern-class` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.chern-class` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

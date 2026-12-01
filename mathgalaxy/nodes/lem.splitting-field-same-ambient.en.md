@@ -12,5 +12,5 @@ Let $K/F$ be a field extension and $f\in F[X]$ nonconstant. If the intermediate 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `lem.splitting-field-same-ambient` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.splitting-field-same-ambient` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

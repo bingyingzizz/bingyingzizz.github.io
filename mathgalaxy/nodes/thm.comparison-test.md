@@ -1,6 +1,6 @@
 # 比较判别法　`thm.comparison-test`
 定理：比较判别法
-layer 21 · 定理 · 数项级数的敛散性 · 数学分析
+layer 23 · 定理 · 数项级数的敛散性 · 数学分析
 [在星图里打开](../#n=thm.comparison-test)　·　[节点索引](../index.md)
 
 设 $0 \le a_n \le b_n$ 对充分大的 $n$ 成立。则
@@ -11,8 +11,7 @@ layer 21 · 定理 · 数项级数的敛散性 · 数学分析
 **极限形式**：若 $a_n, b_n > 0$ 且 $\dfrac{a_n}{b_n} \to L$，则 $L \in (0, +\infty)$ 时两者**同敛散**；$L = 0$ 时由 $\sum b_n$ 收敛推出 $\sum a_n$ 收敛。
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`thm.kummer`](../nodes/thm.kummer.md) Kummer 判别法
-- ⇒ [`thm.root-test`](../nodes/thm.root-test.md) 根值判别法
+- ⇒ [`thm.absolute-convergence-positive-negative-parts`](../nodes/thm.absolute-convergence-positive-negative-parts.md) 绝对收敛的正负部刻画
 
 - …另有出边，续页见 [nodes/thm.comparison-test.3.md](./thm.comparison-test.3.md)
 
@@ -23,4 +22,4 @@ refs: Rudin, Principles of Mathematical Analysis, Ch. 3
 
 > 说明见 `notes/thm.comparison-test.md`
 
-引用：`thm.comparison-test`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.comparison-test`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

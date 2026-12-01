@@ -9,5 +9,5 @@ The next two propositions prove that it is an **isometric isomorphism** (when $1
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.duality-map` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.duality-map` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

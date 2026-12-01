@@ -12,4 +12,4 @@ $$\check{C}^{n}(\mathfrak{X}, M) \;=\; \prod_{i_{0}, \ldots, i_{n}} M\bigl(X_{i_
 
 refs: Le Stum, An introduction to condensed mathematics, Exercise 7.40
 
-引用：`prop.cech-cochain-formula`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.cech-cochain-formula`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

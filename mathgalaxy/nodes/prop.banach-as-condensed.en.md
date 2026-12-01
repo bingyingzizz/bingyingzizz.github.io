@@ -10,5 +10,5 @@ layer 26 · proposition · cluster Condensed Abelian Groups (`cond.ab`) · Conde
 Chinese only — see the Chinese page `nodes/prop.banach-as-condensed.md` and `proofs/`.
 
 
-Cite: `prop.banach-as-condensed` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.banach-as-condensed` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

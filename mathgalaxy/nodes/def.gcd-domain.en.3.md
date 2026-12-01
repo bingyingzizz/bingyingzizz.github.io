@@ -7,5 +7,5 @@ $\gcd$ may fail to exist — this is exactly why "uniqueness of factorization in
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.gcd-domain` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.gcd-domain` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

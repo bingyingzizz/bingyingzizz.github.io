@@ -10,5 +10,5 @@ layer 34 · theorem · cluster Arithmetic Functions and Distribution of Primes (
 Chinese only — see the Chinese page `nodes/thm.euler-product.md` and `proofs/`.
 
 
-Cite: `thm.euler-product` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.euler-product` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -15,7 +15,7 @@
 - Euler 判别法（`thm.euler-criterion` L13）⇸ Euler 类（`def.euler-class` L39）
 - Pontryagin 对偶（`def.pontryagin-dual` L21）⇸ Pontryagin 类（`def.pontryagin-class` L38）
 - 阿贝尔求和（分部求和）（`lem.abel-summation` L25）⇸ 阿贝尔群（`def.abelian-group` L10）
-- Euler 公式（`thm.euler-formula` L25）⇸ Euler 类（`def.euler-class` L39）
+- Euler 公式（`thm.euler-formula` L27）⇸ Euler 类（`def.euler-class` L39）
 - 阿贝尔范畴（`def.abelian-category` L19）⇸ 阿贝尔群（`def.abelian-group` L10）
 - Euler 示性数（`thm.euler-characteristic` L30）⇸ Euler 类（`def.euler-class` L39）
 - 阿贝尔层（`def.abelian-sheaf` L18）⇸ 阿贝尔群（`def.abelian-group` L10）

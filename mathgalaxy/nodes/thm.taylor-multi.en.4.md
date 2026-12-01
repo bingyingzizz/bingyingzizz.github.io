@@ -7,5 +7,5 @@ To get uniformity in all $h$, one must induct on $k$ and write the remainder as 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.taylor-multi` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.taylor-multi` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

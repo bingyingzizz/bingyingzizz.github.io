@@ -10,6 +10,6 @@ layer 15 · 定理 · 群作用与置换 · 抽象代数
 - [`def.orbit`](../nodes/def.orbit.md) 轨道：用到了定义 轨道　[proofs/dep.mg4h1-90c9f79a5fd223f00163.md](../proofs/dep.mg4h1-90c9f79a5fd223f00163.md)
 - [`def.stabilizer`](../nodes/def.stabilizer.md) 稳定子：用到了定义 稳定子　[proofs/dep.mg4h1-e8c9cf76f73b93836f51.md](../proofs/dep.mg4h1-e8c9cf76f73b93836f51.md)
 
-引用：`thm.burnside`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.burnside`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有入边，续页见 [nodes/thm.burnside.2.md](./thm.burnside.2.md)

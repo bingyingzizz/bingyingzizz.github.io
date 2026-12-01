@@ -10,5 +10,5 @@ layer 18 · lemma · cluster The Fundamental Group (`topology.fg`) · Topology
 Chinese only — see the Chinese page `nodes/lem.free-proper-quotient-manifold.md` and `proofs/`.
 
 
-Cite: `lem.free-proper-quotient-manifold` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.free-proper-quotient-manifold` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -12,5 +12,5 @@ Let $K_1,K_2$ be intermediate fields of a field extension $K/F$. The compositum 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.compositum` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.compositum` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

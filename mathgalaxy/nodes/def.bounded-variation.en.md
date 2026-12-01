@@ -10,5 +10,5 @@ layer 23 · definition · cluster Bounded Variation and Absolute Continuity (`an
 Chinese only — see the Chinese page `nodes/def.bounded-variation.md` and `proofs/`.
 
 
-Cite: `def.bounded-variation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.bounded-variation` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

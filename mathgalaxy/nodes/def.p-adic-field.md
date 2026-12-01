@@ -14,6 +14,6 @@ layer 19 · 定义 · 整除与同余 · 数论
 ## 它能推出什么 / 谁在用它
 - 被 [`def.p-adic-integers`](../nodes/def.p-adic-integers.md) p 进整数环 用
 
-引用：`def.p-adic-field`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.p-adic-field`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有出边，续页见 [nodes/def.p-adic-field.3.md](./def.p-adic-field.3.md)

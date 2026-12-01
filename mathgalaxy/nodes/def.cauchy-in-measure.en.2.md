@@ -10,5 +10,5 @@ This is one virtue of the “in measure” topology: it is **complete**. By cont
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.cauchy-in-measure` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.cauchy-in-measure` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -10,5 +10,5 @@ So the usual procedure is first to **complete** the Borel measure (see the next 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.null-set` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.null-set` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

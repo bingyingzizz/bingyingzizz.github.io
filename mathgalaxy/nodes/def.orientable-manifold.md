@@ -21,4 +21,4 @@ refs: Tu, An Introduction to Manifolds, 2nd ed., Ch. 6 §21
 
 > 说明见 `notes/def.orientable-manifold.md`
 
-引用：`def.orientable-manifold`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.orientable-manifold`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

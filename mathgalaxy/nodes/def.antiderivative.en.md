@@ -10,5 +10,5 @@ layer 23 · definition · cluster The Riemann Integral (`analysis.riemann`) · M
 Chinese only — see the Chinese page `nodes/def.antiderivative.md` and `proofs/`.
 
 
-Cite: `def.antiderivative` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.antiderivative` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

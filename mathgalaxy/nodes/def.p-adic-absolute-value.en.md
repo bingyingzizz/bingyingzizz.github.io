@@ -12,5 +12,5 @@ Fix a prime $p$. For $x\in\mathbb Q$, define $|0|_p=0$ and, when $x\ne0$, define
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.p-adic-absolute-value` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.p-adic-absolute-value` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -10,7 +10,7 @@ layer 17 · 定理 · Galois 理论 · 抽象代数
 - ⇒ [`cor.algebraic-elements-closed`](../nodes/cor.algebraic-elements-closed.md) 代数元对四则运算封闭
 - ⇒ [`thm.finite-extension-characterization`](../nodes/thm.finite-extension-characterization.md) 有限扩张的刻画
 
-引用：`thm.simple-algebraic-degree`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.simple-algebraic-degree`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有出边，续页见 [nodes/thm.simple-algebraic-degree.4.md](./thm.simple-algebraic-degree.4.md)
 

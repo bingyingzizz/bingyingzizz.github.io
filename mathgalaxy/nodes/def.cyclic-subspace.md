@@ -19,4 +19,4 @@ refs: Hoffman–Kunze, Linear Algebra, Ch. 7；Dummit–Foote, Abstract Algebra,
 
 > 说明见 `notes/def.cyclic-subspace.md`
 
-引用：`def.cyclic-subspace`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.cyclic-subspace`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

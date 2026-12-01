@@ -19,4 +19,4 @@ refs: Conway, A Course in Functional Analysis · Hilbert 空间与正交基；Ru
 
 > 说明见 `notes/def.unitary-operator.md`
 
-引用：`def.unitary-operator`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.unitary-operator`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

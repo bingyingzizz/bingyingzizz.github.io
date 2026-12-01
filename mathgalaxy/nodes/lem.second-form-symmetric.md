@@ -18,4 +18,4 @@ refs: 陈省身（S. S. Chern）, Curves and Surfaces in Euclidean Space, 「Sur
 
 > 说明见 `notes/lem.second-form-symmetric.md`
 
-引用：`lem.second-form-symmetric`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.second-form-symmetric`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -10,5 +10,5 @@ layer 24 · example · cluster Foundations of Complex Analysis (`analysis.comple
 Chinese only — see the Chinese page `nodes/ex.contour-1-over-z.md` and `proofs/`.
 
 
-Cite: `ex.contour-1-over-z` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `ex.contour-1-over-z` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

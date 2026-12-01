@@ -10,5 +10,5 @@ layer 12 · definition · cluster Adjunctions and Reflections (`cat.adjoint`) ·
 Chinese only — see the Chinese page `nodes/def.reflective-subcategory.md` and `proofs/`.
 
 
-Cite: `def.reflective-subcategory` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.reflective-subcategory` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

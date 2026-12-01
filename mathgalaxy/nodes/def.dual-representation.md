@@ -21,4 +21,4 @@ refs: Serre, Linear Representations of Finite Groups (GTM 42), Part I
 在基下，$\rho^*(g)$ 的矩阵是 $\rho(g)$ 的逆转置。
 有限维时双对偶与 $V$ 自然同构。
 
-引用：`def.dual-representation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.dual-representation`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

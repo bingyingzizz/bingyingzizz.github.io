@@ -10,5 +10,5 @@ layer 21 · definition · cluster The Fundamental Group (`topology.fg`) · Topol
 Chinese only — see the Chinese page `nodes/def.simply-connected.md` and `proofs/`.
 
 
-Cite: `def.simply-connected` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.simply-connected` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

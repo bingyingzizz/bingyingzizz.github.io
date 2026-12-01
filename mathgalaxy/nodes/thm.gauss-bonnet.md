@@ -22,4 +22,4 @@ refs: Tu, Differential Geometry, GTM 275, Ch. 3 §17；do Carmo, Differential Ge
 
 > 说明见 `notes/thm.gauss-bonnet.md`
 
-引用：`thm.gauss-bonnet`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.gauss-bonnet`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

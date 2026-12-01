@@ -22,4 +22,4 @@ refs: Conway, A Course in Functional Analysis · Hilbert 空间与正交基
 
 ⚠ 空集的凸包是空集；不要把「凸集」默认成非空。
 
-引用：`def.convex-hull`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.convex-hull`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

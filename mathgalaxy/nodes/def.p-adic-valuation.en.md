@@ -12,5 +12,5 @@ Fix a prime $p$. Define $v_p(0)=+\infty$; for a nonzero rational number $x=p^m a
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.p-adic-valuation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.p-adic-valuation` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

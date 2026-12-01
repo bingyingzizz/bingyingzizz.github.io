@@ -10,5 +10,5 @@ layer 22 · proposition · cluster Measurable Functions and Convergence (`analys
 Chinese only — see the Chinese page `nodes/prop.measurable-product-and-realimag.md` and `proofs/`.
 
 
-Cite: `prop.measurable-product-and-realimag` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.measurable-product-and-realimag` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

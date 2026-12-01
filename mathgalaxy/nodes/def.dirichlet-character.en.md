@@ -10,5 +10,5 @@ layer 34 · definition · cluster Arithmetic Functions and Distribution of Prime
 Chinese only — see the Chinese page `nodes/def.dirichlet-character.md` and `proofs/`.
 
 
-Cite: `def.dirichlet-character` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.dirichlet-character` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

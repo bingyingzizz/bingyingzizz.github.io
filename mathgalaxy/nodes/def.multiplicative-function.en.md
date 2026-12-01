@@ -10,5 +10,5 @@ layer 22 · definition · cluster Arithmetic Functions and Distribution of Prime
 Chinese only — see the Chinese page `nodes/def.multiplicative-function.md` and `proofs/`.
 
 
-Cite: `def.multiplicative-function` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.multiplicative-function` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

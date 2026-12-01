@@ -15,4 +15,4 @@ refs: Folland, Real Analysis, §2.1
 
 > 说明见 `notes/def.lebesgue-measurable.md`
 
-引用：`def.lebesgue-measurable`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.lebesgue-measurable`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

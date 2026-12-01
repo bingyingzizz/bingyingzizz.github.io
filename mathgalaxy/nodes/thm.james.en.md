@@ -10,5 +10,5 @@ layer 27 · theorem · cluster Normed Spaces and Bounded Operators (`fa.norm`) �
 Chinese only — see the Chinese page `nodes/thm.james.md` and `proofs/`.
 
 
-Cite: `thm.james` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.james` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

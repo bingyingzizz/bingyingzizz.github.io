@@ -10,5 +10,5 @@ layer 26 · proposition · cluster L^p Spaces (`analysis.lp`) · Functions of a 
 Chinese only — see the Chinese page `nodes/prop.ell-p-inclusion.md` and `proofs/`.
 
 
-Cite: `prop.ell-p-inclusion` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.ell-p-inclusion` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -8,7 +8,7 @@ layer 16 · 定理 · Galois 理论 · 抽象代数
 ## 为什么成立（入边，证明在 proofs/）
 - [`def.characteristic`](../nodes/def.characteristic.md) 域的特征 + [`thm.dimension`](../nodes/thm.dimension.md) 维数良定义 + [`def.vs`](../nodes/def.vs.md) 线性无关与基：有限域的元素个数　[proofs/imp.mg4h1-finite-field-cardinality.md](../proofs/imp.mg4h1-finite-field-cardinality.md)
 
-引用：`thm.finite-field-cardinality`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.finite-field-cardinality`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有入边，续页见 [nodes/thm.finite-field-cardinality.2.md](./thm.finite-field-cardinality.2.md)
 

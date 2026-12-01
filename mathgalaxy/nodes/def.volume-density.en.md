@@ -10,5 +10,5 @@ layer 31 · definition · cluster Differential Forms, Integration and de Rham Co
 Chinese only — see the Chinese page `nodes/def.volume-density.md` and `proofs/`.
 
 
-Cite: `def.volume-density` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.volume-density` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

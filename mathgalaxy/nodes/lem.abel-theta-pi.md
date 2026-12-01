@@ -16,4 +16,4 @@ refs: Apostol, Introduction to Analytic Number Theory, Ch. 4
 ## 说明
 由 Stieltjes 分部求和（取 $f=\log t$ 与 $f=1/\log t$）得到（Stieltjes 分部求和）。
 
-引用：`lem.abel-theta-pi`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.abel-theta-pi`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

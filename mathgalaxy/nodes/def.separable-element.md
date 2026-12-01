@@ -9,7 +9,7 @@ layer 15 · 定义 · Galois 理论 · 抽象代数
 - [`def.algebraic-element`](../nodes/def.algebraic-element.md) 代数元与极小多项式：用到了定义 代数元与极小多项式　[proofs/dep.mg4h1-365d76e3bc39021c3169.md](../proofs/dep.mg4h1-365d76e3bc39021c3169.md)
 - [`def.splitting-field`](../nodes/def.splitting-field.md) 分裂域：用到了定义 分裂域　[proofs/dep.mg4h1-d255ccb20c0188b6d400.md](../proofs/dep.mg4h1-d255ccb20c0188b6d400.md)
 
-引用：`def.separable-element`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.separable-element`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [nodes/def.separable-element.2.md](./def.separable-element.2.md)

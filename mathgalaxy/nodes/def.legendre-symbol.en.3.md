@@ -7,5 +7,5 @@ So $\left(\frac{\cdot}{p}\right) : \mathbb{F}_{p}^{\times} \to \{\pm 1\}$ is a g
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.legendre-symbol` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.legendre-symbol` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

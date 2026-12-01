@@ -10,5 +10,5 @@ layer 26 · corollary · cluster Integration (`analysis.integral`) · Functions 
 Chinese only — see the Chinese page `nodes/cor.mct-ae.md` and `proofs/`.
 
 
-Cite: `cor.mct-ae` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.mct-ae` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

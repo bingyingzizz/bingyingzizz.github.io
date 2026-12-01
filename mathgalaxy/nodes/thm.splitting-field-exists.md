@@ -17,4 +17,4 @@ refs: Lang, Algebra, Ch. V §2；Hungerford, Algebra, Ch. V §3
 ## 说明
 次数界来自归纳构造：每添加一个根，次数乘以当前不可约因子的次数，最多 $n$ 步；这也是构造性证明给出的上界。
 
-引用：`thm.splitting-field-exists`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.splitting-field-exists`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

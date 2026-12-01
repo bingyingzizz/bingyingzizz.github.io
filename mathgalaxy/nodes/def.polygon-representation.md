@@ -14,4 +14,4 @@ refs: Munkres, Topology (2nd ed.), Ch. 12 · classification of surfaces；Hatche
 
 > 说明见 `notes/def.polygon-representation.md`
 
-引用：`def.polygon-representation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.polygon-representation`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

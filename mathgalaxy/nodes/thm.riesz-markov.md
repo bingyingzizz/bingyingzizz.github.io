@@ -17,4 +17,4 @@ refs: Rudin, Real and Complex Analysis (3rd ed.), Ch. 2 · Riesz Representation 
 
 > 说明见 `notes/thm.riesz-markov.md`
 
-引用：`thm.riesz-markov`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.riesz-markov`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

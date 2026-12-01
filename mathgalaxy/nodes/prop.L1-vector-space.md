@@ -18,4 +18,4 @@ refs: Folland, Real Analysis, Prop. 2.21
 
 > 说明见 `notes/prop.L1-vector-space.md`
 
-引用：`prop.L1-vector-space`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.L1-vector-space`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

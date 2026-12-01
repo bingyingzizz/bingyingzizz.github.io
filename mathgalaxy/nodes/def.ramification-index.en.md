@@ -10,5 +10,5 @@ layer 27 · definition · cluster Surfaces: connected sum and genus (`topology.s
 Chinese only — see the Chinese page `nodes/def.ramification-index.md` and `proofs/`.
 
 
-Cite: `def.ramification-index` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.ramification-index` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

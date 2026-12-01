@@ -7,5 +7,5 @@ The key step in proving that a Euclidean domain $\implies$ PID: take a nonzero i
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.euclidean-domain` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.euclidean-domain` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

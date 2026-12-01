@@ -10,5 +10,5 @@ layer 11 · example · cluster Algebraic Structures (`algebra.structures`) · Ab
 Chinese only — see the Chinese page `nodes/ex.trivial-group.md` and `proofs/`.
 
 
-Cite: `ex.trivial-group` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `ex.trivial-group` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

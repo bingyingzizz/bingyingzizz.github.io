@@ -10,5 +10,5 @@ layer 22 · definition · cluster Solid Abelian Groups (`cond.solid`) · Condens
 Chinese only — see the Chinese page `nodes/def.solid-group.md` and `proofs/`.
 
 
-Cite: `def.solid-group` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.solid-group` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

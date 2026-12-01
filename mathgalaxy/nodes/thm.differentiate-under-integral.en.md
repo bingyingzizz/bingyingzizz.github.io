@@ -10,5 +10,5 @@ layer 28 · theorem · cluster Integration (`analysis.integral`) · Functions of
 Chinese only — see the Chinese page `nodes/thm.differentiate-under-integral.md` and `proofs/`.
 
 
-Cite: `thm.differentiate-under-integral` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.differentiate-under-integral` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

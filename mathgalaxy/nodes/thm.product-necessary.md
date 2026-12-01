@@ -9,6 +9,9 @@ layer 19 · 定理 · 数项级数的敛散性 · 数学分析
 - [`prop.limit-arithmetic`](../nodes/prop.limit-arithmetic.md) 极限的四则运算与保序性：无穷乘积收敛的必要条件　[proofs/imp.mg4h1-product-necessary.md](../proofs/imp.mg4h1-product-necessary.md)
 - [`def.infinite-product`](../nodes/def.infinite-product.md) 无穷乘积的收敛：用到了定义 无穷乘积的收敛　[proofs/dep.mg4h1-655452d985c3829390a4.md](../proofs/dep.mg4h1-655452d985c3829390a4.md)
 
-引用：`thm.product-necessary`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.product-necessary`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有入边，续页见 [nodes/thm.product-necessary.2.md](./thm.product-necessary.2.md)
+
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [nodes/thm.product-necessary.3.md](./thm.product-necessary.3.md)

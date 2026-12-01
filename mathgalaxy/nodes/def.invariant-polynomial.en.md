@@ -10,5 +10,5 @@ layer 15 · definition · cluster Manifolds and Vector Bundles (`diffgeom.manifo
 Chinese only — see the Chinese page `nodes/def.invariant-polynomial.md` and `proofs/`.
 
 
-Cite: `def.invariant-polynomial` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.invariant-polynomial` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

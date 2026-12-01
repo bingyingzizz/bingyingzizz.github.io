@@ -1,6 +1,6 @@
 # L^p 自反　`cor.lp-reflexive`
 推论：$1 < p < \infty$ 时 $L^p \cong (L^p)^{**}$
-layer 31 · 推论 · L^p 空间 · 实变函数+数学分析
+layer 32 · 推论 · L^p 空间 · 实变函数+数学分析
 [在星图里打开](../#n=cor.lp-reflexive)　·　[节点索引](../index.md)
 
 设 $1 < p < \infty$。则
@@ -18,4 +18,4 @@ refs: Folland, Real Analysis, §6.2
 
 > 说明见 `notes/cor.lp-reflexive.md`
 
-引用：`cor.lp-reflexive`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`cor.lp-reflexive`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

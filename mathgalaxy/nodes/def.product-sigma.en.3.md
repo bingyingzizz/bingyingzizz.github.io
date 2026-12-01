@@ -7,5 +7,5 @@ The reason for this definition: the projections $\pi _\alpha$ should be measurab
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.product-sigma` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.product-sigma` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

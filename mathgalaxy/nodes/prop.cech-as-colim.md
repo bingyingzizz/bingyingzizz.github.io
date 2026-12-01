@@ -15,4 +15,4 @@ layer 20 · 命题 · 层上同调 · 同调代数
 
 refs: Le Stum, Exercise 7.46
 
-引用：`prop.cech-as-colim`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.cech-as-colim`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

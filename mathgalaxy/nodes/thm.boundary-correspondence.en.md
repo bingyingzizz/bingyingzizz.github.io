@@ -10,5 +10,5 @@ layer 35 · theorem · cluster Conformal Maps and Normal Families (`analysis.map
 Chinese only — see the Chinese page `nodes/thm.boundary-correspondence.md` and `proofs/`.
 
 
-Cite: `thm.boundary-correspondence` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.boundary-correspondence` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

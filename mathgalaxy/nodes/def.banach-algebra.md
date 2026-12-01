@@ -17,4 +17,4 @@ refs: Rudin, Functional Analysis · 赋范空间与有界算子
 
 > 说明见 `notes/def.banach-algebra.md`
 
-引用：`def.banach-algebra`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.banach-algebra`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

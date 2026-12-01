@@ -8,5 +8,5 @@ This is also true in a general site, but it is more convenient in a topos: copro
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.topos-covering-epi` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.topos-covering-epi` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -14,4 +14,4 @@ refs: Le Stum, An introduction to condensed mathematics, Exercise 2.8
 
 > 说明见 `notes/prop.quotient-of-compact.md`
 
-引用：`prop.quotient-of-compact`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.quotient-of-compact`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

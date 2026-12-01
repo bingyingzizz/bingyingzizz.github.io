@@ -19,4 +19,4 @@ refs: Tu, An Introduction to Manifolds (2nd ed., GTM 334), 「Vector Bundles」�
 
 > 说明见 `notes/def.fiber-bundle.md`
 
-引用：`def.fiber-bundle`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.fiber-bundle`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

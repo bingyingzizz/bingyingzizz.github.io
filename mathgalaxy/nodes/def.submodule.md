@@ -21,4 +21,4 @@ refs: Lang, Algebra, Ch. III；Atiyah–Macdonald, Introduction to Commutative A
 
 > 说明见 `notes/def.submodule.md`
 
-引用：`def.submodule`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.submodule`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

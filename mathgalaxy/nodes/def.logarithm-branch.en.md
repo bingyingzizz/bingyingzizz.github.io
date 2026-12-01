@@ -10,5 +10,5 @@ layer 25 · definition · cluster Foundations of Complex Analysis (`analysis.com
 Chinese only — see the Chinese page `nodes/def.logarithm-branch.md` and `proofs/`.
 
 
-Cite: `def.logarithm-branch` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.logarithm-branch` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

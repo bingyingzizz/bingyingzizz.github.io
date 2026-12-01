@@ -10,5 +10,5 @@ layer 11 · proposition · cluster Product Measures and Fubini (`analysis.produc
 Chinese only — see the Chinese page `nodes/prop.product-sigma-generated.md` and `proofs/`.
 
 
-Cite: `prop.product-sigma-generated` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.product-sigma-generated` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

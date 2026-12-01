@@ -19,4 +19,4 @@ refs: Tu, Differential Geometry；Kobayashi–Nomizu, Foundations of Differentia
 
 > 说明见 `notes/def.associated-bundle.md`
 
-引用：`def.associated-bundle`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.associated-bundle`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

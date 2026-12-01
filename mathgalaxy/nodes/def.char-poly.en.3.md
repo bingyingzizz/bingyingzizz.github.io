@@ -11,5 +11,5 @@ the standard example where they differ is $\begin{pmatrix} 1 & 1 \\ 0 & 1 \end{p
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.char-poly` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.char-poly` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

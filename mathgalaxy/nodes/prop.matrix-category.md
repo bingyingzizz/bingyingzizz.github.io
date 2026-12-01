@@ -16,4 +16,4 @@ refs: Le Stum, An introduction to condensed mathematics, Exercise 1.19
 
 > 说明见 `notes/prop.matrix-category.md`
 
-引用：`prop.matrix-category`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.matrix-category`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

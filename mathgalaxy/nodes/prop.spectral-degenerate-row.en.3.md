@@ -7,5 +7,5 @@ In the filtration on the abutment $H^{q}$, we have $E^{\infty}_{0,q} = \operator
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.spectral-degenerate-row` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.spectral-degenerate-row` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

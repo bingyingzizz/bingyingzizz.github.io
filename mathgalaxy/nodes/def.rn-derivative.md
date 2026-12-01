@@ -1,6 +1,6 @@
 # Radon–Nikodym 导数与 Lebesgue 分解　`def.rn-derivative`
 Radon–Nikodym 导数 $d\nu/d\mu$ 与 Lebesgue 分解
-layer 25 · 定义 · 符号测度与分解 · 实变函数+数学分析
+layer 26 · 定义 · 符号测度与分解 · 实变函数+数学分析
 [在星图里打开](../#n=def.rn-derivative)　·　[节点索引](../index.md)
 
 设 $\nu \ll  \mu$（都是 $\sigma$有限的）。取定理里的 $f$，称
@@ -23,4 +23,4 @@ refs: Folland, Real Analysis, §3.2
 
 > 说明见 `notes/def.rn-derivative.md`
 
-引用：`def.rn-derivative`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.rn-derivative`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -10,5 +10,5 @@ layer 29 · theorem · cluster Hilbert Spaces (`fa.hilbert`) · Functional Analy
 Chinese only — see the Chinese page `nodes/thm.lax-milgram.md` and `proofs/`.
 
 
-Cite: `thm.lax-milgram` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.lax-milgram` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

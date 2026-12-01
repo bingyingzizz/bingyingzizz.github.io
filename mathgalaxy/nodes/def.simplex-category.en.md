@@ -10,5 +10,5 @@ layer 10 · definition · cluster Diagrams and Limits (`cat.limit`) · Category 
 Chinese only — see the Chinese page `nodes/def.simplex-category.md` and `proofs/`.
 
 
-Cite: `def.simplex-category` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.simplex-category` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

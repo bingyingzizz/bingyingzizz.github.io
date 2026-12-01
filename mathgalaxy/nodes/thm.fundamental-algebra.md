@@ -22,4 +22,4 @@ refs: Lang, Algebra, Ch. IV；Rudin, Real and Complex Analysis, Ch. 10；Ahlfors
 
 > 说明见 `notes/thm.fundamental-algebra.md`
 
-引用：`thm.fundamental-algebra`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.fundamental-algebra`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

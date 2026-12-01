@@ -8,5 +8,5 @@ The transpose convention is forced by contravariance: $\theta^*$ is an anti-homo
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.dual-representation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.dual-representation` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

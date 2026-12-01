@@ -14,5 +14,5 @@ This is the most theorem-producing construction in the history of mathematics; C
 Wikipedia: https://en.wikipedia.org/wiki/Cantor%27s_theorem · nLab: https://ncatlab.org/nlab/show/Cantor%27s+theorem
 
 
-Cite: `thm.cantor` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.cantor` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

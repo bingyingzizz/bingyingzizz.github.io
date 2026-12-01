@@ -10,5 +10,5 @@ layer 25 · theorem · cluster Hilbert Spaces (`fa.hilbert`) · Functional Analy
 Chinese only — see the Chinese page `nodes/thm.parallelogram-inner-product.md` and `proofs/`.
 
 
-Cite: `thm.parallelogram-inner-product` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.parallelogram-inner-product` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

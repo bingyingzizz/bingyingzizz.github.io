@@ -11,5 +11,5 @@ names: `Arbitrary product` (short) · `Arbitrary Cartesian Product` (full)
 Chinese only — see the Chinese page `nodes/thm.arbitrary-product.md` and `proofs/`.
 
 
-Cite: `thm.arbitrary-product` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.arbitrary-product` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

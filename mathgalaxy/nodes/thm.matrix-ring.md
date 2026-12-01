@@ -18,4 +18,4 @@ refs: Horn–Johnson, Matrix Analysis, 2nd ed., Ch. 1；Lang, Linear Algebra；H
 
 > 说明见 `notes/thm.matrix-ring.md`
 
-引用：`thm.matrix-ring`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.matrix-ring`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -12,4 +12,4 @@ layer 13 · 定义 · 整环与分解 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - ⇒ [`prop.noetherian-acc`](../nodes/prop.noetherian-acc.md) Noether 环的升链判据
 
-引用：`def.noetherian-ring`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.noetherian-ring`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

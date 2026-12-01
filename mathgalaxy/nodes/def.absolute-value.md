@@ -12,6 +12,6 @@ layer 11 · 定义 · 整除与同余 · 数论
 - 被 [`def.nonarch-absolute-value`](../nodes/def.nonarch-absolute-value.md) 非 Archimedes 绝对值 用
 - 被 [`def.p-adic-absolute-value`](../nodes/def.p-adic-absolute-value.md) p 进绝对值 用
 
-引用：`def.absolute-value`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.absolute-value`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有出边，续页见 [nodes/def.absolute-value.2.md](./def.absolute-value.2.md)

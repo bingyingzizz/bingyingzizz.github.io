@@ -10,5 +10,5 @@ layer 14 · theorem · cluster Integral Domains and Factorisation (`algebra.ring
 Chinese only — see the Chinese page `nodes/thm.crt-rings.md` and `proofs/`.
 
 
-Cite: `thm.crt-rings` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.crt-rings` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

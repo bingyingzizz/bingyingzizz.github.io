@@ -8,6 +8,6 @@ layer 15 · 引理 · Galois 理论 · 抽象代数
 ## 为什么成立（入边，证明在 proofs/）
 - [`def.splitting-field`](../nodes/def.splitting-field.md) 分裂域：共同扩张内分裂域唯一　[proofs/imp.mg4h1-splitting-field-same-ambient.md](../proofs/imp.mg4h1-splitting-field-same-ambient.md)
 
-引用：`lem.splitting-field-same-ambient`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.splitting-field-same-ambient`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有入边，续页见 [nodes/lem.splitting-field-same-ambient.2.md](./lem.splitting-field-same-ambient.2.md)

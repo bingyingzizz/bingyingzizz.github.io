@@ -16,4 +16,4 @@ refs: Lang, Algebra, Ch. V §2；Hungerford, Algebra, Ch. V §3
 ## 说明
 这把「分裂域」从某个具体的域变成同构类；唯一性只到 $F$-同构，不能要求两个域相等。
 
-引用：`thm.splitting-field-unique`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.splitting-field-unique`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

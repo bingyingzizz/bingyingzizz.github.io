@@ -10,5 +10,5 @@ The intersection of any number of subgroups is again a subgroup, but the **union
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.subgroup` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.subgroup` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

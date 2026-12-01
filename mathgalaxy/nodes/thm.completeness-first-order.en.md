@@ -10,5 +10,5 @@ layer 3 · theorem · cluster First-Order Languages and Formulas (`logic.fol`) �
 Chinese only — see the Chinese page `nodes/thm.completeness-first-order.md` and `proofs/`.
 
 
-Cite: `thm.completeness-first-order` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.completeness-first-order` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

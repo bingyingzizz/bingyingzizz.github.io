@@ -1,6 +1,6 @@
 # 伯努利数　`def.bernoulli-number`
 Bernoulli 数：递推与生成函数
-layer 24 · 定义 · 数项级数的敛散性 · 数学分析
+layer 25 · 定义 · 数项级数的敛散性 · 数学分析
 [在星图里打开](../#n=def.bernoulli-number)　·　[节点索引](../index.md)
 
 **Bernoulli 数** $B_n$ 由 $B_0=1$ 与递推
@@ -21,4 +21,4 @@ refs: Aigner–Ziegler, Proofs from THE BOOK；Graham–Knuth–Patashnik, Concr
 
 > 说明见 `notes/def.bernoulli-number.md`
 
-引用：`def.bernoulli-number`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.bernoulli-number`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

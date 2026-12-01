@@ -12,5 +12,5 @@ A commutative unital ring $R$ is Noetherian if and only if every ascending chain
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.noetherian-acc` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.noetherian-acc` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

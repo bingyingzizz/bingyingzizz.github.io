@@ -21,4 +21,4 @@ refs: Lang, Algebra, Ch. I §5；Dummit–Foote, Abstract Algebra, §5.4
 
 > 说明见 `notes/def.commutator-subgroup.md`
 
-引用：`def.commutator-subgroup`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.commutator-subgroup`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

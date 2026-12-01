@@ -9,7 +9,7 @@ layer 13 · 定义 · 整除与同余 · 数论
 - [`def.prime`](../nodes/def.prime.md) 素数：用到了定义 素数　[proofs/dep.mg4h1-e452eb64e3bf01117156.md](../proofs/dep.mg4h1-e452eb64e3bf01117156.md)
 - [`def.rat`](../nodes/def.rat.md) 有理数 ℚ：用到了定义 有理数 ℚ　[proofs/dep.mg4h1-36f889e64b2be849acb1.md](../proofs/dep.mg4h1-36f889e64b2be849acb1.md)
 
-引用：`def.p-adic-valuation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.p-adic-valuation`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [nodes/def.p-adic-valuation.2.md](./def.p-adic-valuation.2.md)

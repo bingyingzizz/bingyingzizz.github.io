@@ -21,4 +21,4 @@ refs: Hoffman–Kunze, Linear Algebra, 「Operators on Inner Product Spaces」·
 
 > 说明见 `notes/def.normal-matrix.md`
 
-引用：`def.normal-matrix`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.normal-matrix`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

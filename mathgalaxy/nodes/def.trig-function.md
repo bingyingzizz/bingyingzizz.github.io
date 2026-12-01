@@ -1,6 +1,6 @@
 # 正弦与余弦　`def.trig-function`
 正弦、余弦（由幂级数定义）
-layer 24 · 定义 · 函数列、幂级数与初等函数 · 数学分析
+layer 26 · 定义 · 函数列、幂级数与初等函数 · 数学分析
 [在星图里打开](../#n=def.trig-function)　·　[节点索引](../index.md)
 
 对 $z \in \mathbb{C}$，定义
@@ -24,4 +24,4 @@ refs: Rudin, Principles of Mathematical Analysis, Ch. 8
 
 > 说明见 `notes/def.trig-function.md`
 
-引用：`def.trig-function`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.trig-function`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

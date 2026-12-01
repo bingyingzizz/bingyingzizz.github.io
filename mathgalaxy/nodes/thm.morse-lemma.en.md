@@ -10,5 +10,5 @@ layer 30 · theorem · cluster Multivariable Differentiation (`analysis.multivar
 Chinese only — see the Chinese page `nodes/thm.morse-lemma.md` and `proofs/`.
 
 
-Cite: `thm.morse-lemma` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.morse-lemma` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

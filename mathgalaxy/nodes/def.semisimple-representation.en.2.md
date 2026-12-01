@@ -8,5 +8,5 @@ The zero representation is semisimple by convention (empty direct sum). In finit
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.semisimple-representation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.semisimple-representation` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

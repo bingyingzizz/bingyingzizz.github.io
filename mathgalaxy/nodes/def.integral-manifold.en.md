@@ -10,5 +10,5 @@ layer 30 · definition · cluster Vector Fields and Lie Structures (`diffgeom.ve
 Chinese only — see the Chinese page `nodes/def.integral-manifold.md` and `proofs/`.
 
 
-Cite: `def.integral-manifold` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.integral-manifold` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

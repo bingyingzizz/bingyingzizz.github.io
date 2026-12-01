@@ -13,6 +13,6 @@ layer 21 · 命题 · 整除与同余 · 数论
 ## 它能推出什么 / 谁在用它
 - ⇒ [`cor.p-adic-fraction-field`](../nodes/cor.p-adic-fraction-field.md) p 进整数环的分式域
 
-引用：`prop.p-adic-integer-ball`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.p-adic-integer-ball`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有出边，续页见 [nodes/prop.p-adic-integer-ball.3.md](./prop.p-adic-integer-ball.3.md)

@@ -9,7 +9,7 @@ layer 15 · 定理 · Galois 理论 · 抽象代数
 - [`thm.division-algorithm`](../nodes/thm.division-algorithm.md) 带余除法：重根的最大公因式判据　[proofs/imp.mg4h1-multiple-root-gcd.md](../proofs/imp.mg4h1-multiple-root-gcd.md)
 - [`def.polynomial-ring`](../nodes/def.polynomial-ring.md) 多项式环：用到了定义 多项式环　[proofs/dep.mg4h1-d462bc4899e79778c5c0.md](../proofs/dep.mg4h1-d462bc4899e79778c5c0.md)
 
-引用：`thm.multiple-root-gcd`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.multiple-root-gcd`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有入边，续页见 [nodes/thm.multiple-root-gcd.2.md](./thm.multiple-root-gcd.2.md)
 

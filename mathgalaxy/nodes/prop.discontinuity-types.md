@@ -12,4 +12,4 @@ refs: Rudin, Principles of Mathematical Analysis, Ch. 4
 
 > 说明见 `notes/prop.discontinuity-types.md`
 
-引用：`prop.discontinuity-types`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.discontinuity-types`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

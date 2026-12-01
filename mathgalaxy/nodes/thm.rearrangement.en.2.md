@@ -3,12 +3,10 @@ English entry · root `../`
 [in graph](../#n=thm.rearrangement)　·　[Chinese page (authoritative)](./thm.rearrangement.md)
 
 ## Notes · **draft**
-⭐ The substance of the theorem is: **an absolutely convergent series is a "commutative sum"** — as with finite sums, the order of addition does not affect the result.
+Every rearrangement eventually includes any fixed finite initial segment of the original series. The absolute tail sum bounds the contribution of the remaining terms.
 
-⭐ Proof idea: first prove it for nonnegative series (the partial sums of the rearrangement and of the original series bound each other), then split into positive and negative parts, or real and imaginary parts.
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
-⚠ For conditionally convergent series the conclusion **fails completely** (see "Riemann's rearrangement theorem").
 
-So "can it be rearranged" is the most intuitive test of absolute convergence.
+Cite: `thm.rearrangement` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
-> continued in nodes/thm.rearrangement.en.3.md

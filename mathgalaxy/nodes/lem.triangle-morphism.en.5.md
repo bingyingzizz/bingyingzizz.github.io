@@ -7,5 +7,5 @@ Item 2 is the five lemma inside the homotopy category: **once the first two step
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `lem.triangle-morphism` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.triangle-morphism` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

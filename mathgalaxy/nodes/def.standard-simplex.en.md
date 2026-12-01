@@ -10,5 +10,5 @@ layer 17 · definition · cluster Homology Groups (`topology.homology`) · Topol
 Chinese only — see the Chinese page `nodes/def.standard-simplex.md` and `proofs/`.
 
 
-Cite: `def.standard-simplex` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.standard-simplex` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

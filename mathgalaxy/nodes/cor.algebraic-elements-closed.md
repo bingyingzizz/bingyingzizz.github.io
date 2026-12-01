@@ -8,7 +8,7 @@ layer 20 · 推论 · Galois 理论 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - ⇒ [`prop.relative-algebraic-closure-field`](../nodes/prop.relative-algebraic-closure-field.md) 相对代数闭包是中间域
 
-引用：`cor.algebraic-elements-closed`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`cor.algebraic-elements-closed`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [nodes/cor.algebraic-elements-closed.2.md](./cor.algebraic-elements-closed.2.md)

@@ -3,10 +3,10 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`def.limsup-liminf`](../nodes/def.limsup-liminf.md) 上极限与下极限 用
-- 被 [`thm.geometric-series`](../nodes/thm.geometric-series.md) 几何级数 用
-- 被 [`def.smooth-manifold`](../nodes/def.smooth-manifold.md) 光滑流形 用
-- 被 [`def.manifold-chart`](../nodes/def.manifold-chart.md) 图卡 用
-- 被 [`def.norm`](../nodes/def.norm.md) 范数 用
-- 被 [`def.topological-manifold`](../nodes/def.topological-manifold.md) 拓扑流形 用
-- 被 [`def.topological-orientability`](../nodes/def.topological-orientability.md) 拓扑可定向性 用
-- 被 [`def.number-function`](../nodes/def.number-function.md) 函数 用
+- 被 [`thm.absolute-implies-convergent`](../nodes/thm.absolute-implies-convergent.md) 绝对收敛 ⟹ 收敛 用
+- 被 [`def.series-positive-negative-part`](../nodes/def.series-positive-negative-part.md) 级数的正部与负部 用
+- 被 [`thm.absolute-convergence-positive-negative-parts`](../nodes/thm.absolute-convergence-positive-negative-parts.md) 绝对收敛的正负部刻画 用
+- 被 [`thm.conditional-convergence-positive-negative-parts-diverge`](../nodes/thm.conditional-convergence-positive-negative-parts-diverge.md) 条件收敛的正负部均发散 用
+- 被 [`thm.series-linearity`](../nodes/thm.series-linearity.md) 收敛级数的线性组合 用
+
+> 续见 [nodes/def.real.6.md](./def.real.6.md)

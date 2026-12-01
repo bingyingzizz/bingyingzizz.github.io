@@ -9,5 +9,5 @@ This result has its own node `thm.theorema-egregium` in `diffgeom.intrinsic` (tw
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.gauss-equation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.gauss-equation` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

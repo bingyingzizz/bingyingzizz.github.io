@@ -9,4 +9,4 @@ layer 13 · 定义 · Galois 理论 · 抽象代数
 - [`def.characteristic`](../nodes/def.characteristic.md) 域的特征：用到了定义 域的特征　[proofs/dep.mg4h1-8745f5d834640bbb1188.md](../proofs/dep.mg4h1-8745f5d834640bbb1188.md)
 - [`def.field`](../nodes/def.field.md) 域：用到了定义 域　[proofs/dep.mg4h1-c493b28ac15ce94218b6.md](../proofs/dep.mg4h1-c493b28ac15ce94218b6.md)
 
-引用：`def.perfect-positive-char`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.perfect-positive-char`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

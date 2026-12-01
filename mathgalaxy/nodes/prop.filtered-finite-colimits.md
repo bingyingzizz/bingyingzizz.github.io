@@ -13,4 +13,4 @@ refs: Le Stum, An introduction to condensed mathematics, §1.3
 ## 说明
 ⚠️ 前提「有限余极限」不能只留「余积」：还要有推出 / 余等化子，上面的两步走才封得住。
 
-引用：`prop.filtered-finite-colimits`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.filtered-finite-colimits`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

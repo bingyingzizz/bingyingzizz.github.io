@@ -17,4 +17,4 @@ refs: Spivak, Calculus on Manifolds, 第 4 章「Integration on Chains」· 链�
 
 > 说明见 `notes/thm.stokes-chain.md`
 
-引用：`thm.stokes-chain`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.stokes-chain`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

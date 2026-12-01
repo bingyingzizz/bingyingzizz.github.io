@@ -9,5 +9,5 @@ commutativity is essential here ($(ab)^{-1} = b^{-1}a^{-1} = a^{-1}b^{-1}$ holds
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.power-rules` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.power-rules` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

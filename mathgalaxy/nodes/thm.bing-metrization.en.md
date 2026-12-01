@@ -10,5 +10,5 @@ layer 19 · theorem · cluster Metrizability (`topology.metrizable`) · Topology
 Chinese only — see the Chinese page `nodes/thm.bing-metrization.md` and `proofs/`.
 
 
-Cite: `thm.bing-metrization` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.bing-metrization` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

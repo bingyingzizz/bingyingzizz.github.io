@@ -11,5 +11,5 @@ Replacing $f(a) = f(b)$ by $f(a) \ne f(b)$ gives the Lagrange mean value theorem
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.rolle` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.rolle` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

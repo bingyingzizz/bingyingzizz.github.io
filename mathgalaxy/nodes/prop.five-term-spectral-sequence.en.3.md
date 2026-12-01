@@ -11,5 +11,5 @@ Assembling $E^{\infty}_{1,0} = \operatorname{Gr}^{1}H^{1}$, $E^{\infty}_{0,1} = 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.five-term-spectral-sequence` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.five-term-spectral-sequence` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -11,5 +11,5 @@ names: `Darboux Sums` (short) · `Upper and Lower Darboux Sums` (full)
 Chinese only — see the Chinese page `nodes/def.darboux-sum.md` and `proofs/`.
 
 
-Cite: `def.darboux-sum` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.darboux-sum` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

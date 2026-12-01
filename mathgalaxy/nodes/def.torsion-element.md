@@ -9,4 +9,4 @@ layer 12 · 定义 · 模的张量积与标量限制 · 同调代数
 - [`def.module`](../nodes/def.module.md) 模：用到了定义 模　[proofs/dep.mg4h1-bb8f5c886dd353723b3b.md](../proofs/dep.mg4h1-bb8f5c886dd353723b3b.md)
 - [`def.int-domain`](../nodes/def.int-domain.md) 整环：用到了定义 整环　[proofs/dep.mg4h1-0fefeedd83717e5ac585.md](../proofs/dep.mg4h1-0fefeedd83717e5ac585.md)
 
-引用：`def.torsion-element`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.torsion-element`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

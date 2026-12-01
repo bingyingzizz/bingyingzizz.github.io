@@ -10,5 +10,5 @@ layer 22 · definition · cluster Topological Spaces and Basic Constructions (`t
 Chinese only — see the Chinese page `nodes/def.jordan-curve.md` and `proofs/`.
 
 
-Cite: `def.jordan-curve` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.jordan-curve` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

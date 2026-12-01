@@ -11,5 +11,5 @@ Examples: $A\text{-}\mathbf{Mod}$, $\mathbf{Ab}$, $K\text{-}\mathbf{Vect}$ are a
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.pre-additive-category` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.pre-additive-category` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

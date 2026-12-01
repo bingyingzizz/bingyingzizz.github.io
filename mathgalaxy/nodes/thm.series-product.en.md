@@ -2,13 +2,15 @@
 English entry · root `../`
 [in graph](../#n=thm.series-product)　·　[Chinese page (authoritative)](./thm.series-product.md)
 
-> English: **name only** · auto-derived from the source data; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 27 · theorem · cluster Convergence Tests for Series (`analysis.series`) · Mathematical Analysis
+layer 26 · theorem · cluster Convergence Tests for Series (`analysis.series`) · Mathematical Analysis
 
-## Statement and proof
-Chinese only — see the Chinese page `nodes/thm.series-product.md` and `proofs/`.
+## Statement · **draft**
+Let $(a_n)_{n\ge0}$ and $(b_n)_{n\ge0}$ both be real sequences or both be complex sequences, and suppose that $\sum a_n$ and $\sum b_n$ are **absolutely convergent**. Set
 
+$$c_n := \sum_{k=0}^{n} a_k b_{n-k}$$
 
-Cite: `thm.series-product` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+as the coefficients of the Cauchy product. Then $\sum c_n$ converges absolutely and
 
+> continued in nodes/thm.series-product.en.2.md

@@ -19,4 +19,4 @@ refs: Folland, Real Analysis, Prop. 6.8
 ## 说明
 📌 这里的「等距」指 Banach 对偶之间的**等距同构**；度量（内积）空间的等距映射是 `def.isometry`（`def.isometry-surface` 是**曲面**的等距，不是这里）。
 
-引用：`prop.duality-isometry`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.duality-isometry`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

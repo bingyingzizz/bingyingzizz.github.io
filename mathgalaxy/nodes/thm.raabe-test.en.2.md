@@ -11,5 +11,5 @@ If $R>1$, then $K_n\ge\delta>0$ and $\sum 1/c_n=\sum 1/n$ diverges, so the serie
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.raabe-test` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.raabe-test` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

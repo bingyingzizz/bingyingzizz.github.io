@@ -20,4 +20,4 @@ refs: Lang, Algebra, Ch. VI §6；Hungerford, Algebra, Ch. V §5；Artin, Galois
 
 > 说明见 `notes/thm.radical-solvable.md`
 
-引用：`thm.radical-solvable`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.radical-solvable`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

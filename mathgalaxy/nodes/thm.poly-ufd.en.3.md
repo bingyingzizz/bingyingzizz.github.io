@@ -11,5 +11,5 @@ This step uses the **Bézout identity** (a product of the Euclidean algorithm), 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.poly-ufd` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.poly-ufd` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

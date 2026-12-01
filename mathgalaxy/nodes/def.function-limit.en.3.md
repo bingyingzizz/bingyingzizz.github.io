@@ -11,5 +11,5 @@ For the same reason, "the limit exists and equals $f(x_0)$" can serve as the def
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.function-limit` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.function-limit` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

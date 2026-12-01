@@ -2,12 +2,13 @@
 English entry · root `../`
 [in graph](../#n=thm.absolute-implies-convergent)　·　[Chinese page (authoritative)](./thm.absolute-implies-convergent.md)
 
-⚠ **The converse fails**: the alternating harmonic series converges but not absolutely.
+## Notes · **draft**
+The real case uses the real triangle inequality and the Cauchy criterion for real series. For a complex series, one can first establish absolute convergence of the real and imaginary components.
 
-⭐ The real use of the theorem is **reduction**: to prove that a general series converges, first prove that $\sum |a_n|$ converges — the latter is a positive-term series, for which far more tools are available.
+The alternating harmonic series converges without converging absolutely.
 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.absolute-implies-convergent` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.absolute-implies-convergent` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -14,4 +14,4 @@ refs: do Carmo, Riemannian Geometry, Ch. 2（极坐标的例子）
 
 > 说明见 `notes/ex.polar-christoffel.md`
 
-引用：`ex.polar-christoffel`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`ex.polar-christoffel`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

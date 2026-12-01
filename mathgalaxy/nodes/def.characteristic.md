@@ -25,4 +25,4 @@ refs: Dummit–Foote, Abstract Algebra；北大《高等代数》· 域的特征
 
 > 说明见 `notes/def.characteristic.md`
 
-引用：`def.characteristic`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.characteristic`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -12,5 +12,5 @@ and $f^{-1}$ is exact and preserves injectives ✓, so it sends injective resolu
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.cohomology-functoriality` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.cohomology-functoriality` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

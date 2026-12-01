@@ -10,5 +10,5 @@ layer 31 · theorem · cluster Characteristic Classes (`diffgeom.characteristic`
 Chinese only — see the Chinese page `nodes/thm.chern-weil.md` and `proofs/`.
 
 
-Cite: `thm.chern-weil` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.chern-weil` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

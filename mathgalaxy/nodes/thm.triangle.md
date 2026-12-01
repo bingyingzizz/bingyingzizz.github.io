@@ -21,8 +21,10 @@ $$\big| |x| - |y| \big| \le |x - y|, \qquad |x_1 + x_2 + \cdots + x_n| \le |x_1|
 ## 它能推出什么 / 谁在用它
 - ⇒ [`def.cauchy-null`](../nodes/def.cauchy-null.md) Cauchy 列与零列
 
+- …另有出边，续页见 [nodes/thm.triangle.3.md](./thm.triangle.3.md)
+
 refs: Rudin, Principles of Mathematical Analysis, Ch. 1
 
 > 说明见 `notes/thm.triangle.md`
 
-引用：`thm.triangle`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.triangle`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

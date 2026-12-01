@@ -17,4 +17,4 @@ refs: Lang, Algebra, Ch. I；Mac Lane, Categories for the Working Mathematician,
 
 > 说明见 `notes/def.monoid.md`
 
-引用：`def.monoid`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.monoid`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

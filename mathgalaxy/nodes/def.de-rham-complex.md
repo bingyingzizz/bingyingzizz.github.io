@@ -21,4 +21,4 @@ refs: Tu, An Introduction to Manifolds, 2nd ed., Ch. 7 §24
 
 > 说明见 `notes/def.de-rham-complex.md`
 
-引用：`def.de-rham-complex`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.de-rham-complex`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

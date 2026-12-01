@@ -10,5 +10,5 @@ layer 32 · theorem · cluster Homology Groups (`topology.homology`) · Topology
 Chinese only — see the Chinese page `nodes/thm.degree-nonextendable.md` and `proofs/`.
 
 
-Cite: `thm.degree-nonextendable` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.degree-nonextendable` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

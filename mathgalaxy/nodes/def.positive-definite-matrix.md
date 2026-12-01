@@ -20,4 +20,4 @@ refs: Horn–Johnson, Matrix Analysis, 2nd ed., Ch. 7；Hoffman–Kunze, Linear 
 
 > 说明见 `notes/def.positive-definite-matrix.md`
 
-引用：`def.positive-definite-matrix`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.positive-definite-matrix`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

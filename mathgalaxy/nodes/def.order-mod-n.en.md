@@ -10,5 +10,5 @@ layer 11 · definition · cluster Quadratic Residues and Primitive Roots (`numbe
 Chinese only — see the Chinese page `nodes/def.order-mod-n.md` and `proofs/`.
 
 
-Cite: `def.order-mod-n` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.order-mod-n` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

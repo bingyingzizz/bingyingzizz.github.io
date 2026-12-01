@@ -7,5 +7,5 @@ The former is exactly "$-\times Y$ preserves colimits in $k\mathbf{Top}$", and i
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `cor.cg-exponential-adjoint` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.cg-exponential-adjoint` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

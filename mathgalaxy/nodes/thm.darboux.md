@@ -16,4 +16,4 @@ refs: Arnold, Mathematical Methods of Classical Mechanics · Darboux 定理；Mc
 
 > 说明见 `notes/thm.darboux.md`
 
-引用：`thm.darboux`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.darboux`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

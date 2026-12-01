@@ -10,5 +10,5 @@ Proof: a Cauchy sequence $\implies$ pointwise Cauchy ($d(f_n(x), f_m(x)) \le \De
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.ck-complete` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.ck-complete` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

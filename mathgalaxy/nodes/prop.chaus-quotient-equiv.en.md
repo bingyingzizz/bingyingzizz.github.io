@@ -10,5 +10,5 @@ layer 20 · proposition · cluster Compact Hausdorff Spaces (`topo.chaus`) · To
 Chinese only — see the Chinese page `nodes/prop.chaus-quotient-equiv.md` and `proofs/`.
 
 
-Cite: `prop.chaus-quotient-equiv` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.chaus-quotient-equiv` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

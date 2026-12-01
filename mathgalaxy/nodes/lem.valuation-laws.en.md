@@ -12,5 +12,5 @@ For rational numbers $x,y$, we have $v_p(xy)=v_p(x)+v_p(y)$ and $v_p(x+y)\ge\min
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `lem.valuation-laws` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.valuation-laws` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -1,6 +1,6 @@
 # 比值判别法（d'Alembert）　`thm.ratio-test`
 比值判别法：$\lim a_{n+1}/a_n$ 与收敛性
-layer 23 · 定理 · 数项级数的敛散性 · 数学分析
+layer 25 · 定理 · 数项级数的敛散性 · 数学分析
 [在星图里打开](../#n=thm.ratio-test)　·　[节点索引](../index.md)
 
 设 $a_n>0$，$q=\lim_{n\to\infty}\frac{a_{n+1}}{a_n}$（极限可以为 $+\infty$）。则
@@ -17,4 +17,4 @@ refs: Rudin, Principles of Mathematical Analysis, Ch. 3；Knopp, Theory and Appl
 
 > 说明见 `notes/thm.ratio-test.md`
 
-引用：`thm.ratio-test`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.ratio-test`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

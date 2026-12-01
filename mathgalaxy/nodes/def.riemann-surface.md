@@ -21,4 +21,4 @@ refs: Ahlfors, Complex Analysis；Stein–Shakarchi, Complex Analysis, Ch. 3
 
 > 说明见 `notes/def.riemann-surface.md`
 
-引用：`def.riemann-surface`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.riemann-surface`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

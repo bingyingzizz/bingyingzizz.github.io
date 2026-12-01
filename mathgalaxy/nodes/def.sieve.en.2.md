@@ -10,5 +10,5 @@ Intuition: **a family of "allowed maps" above $X$, and anything that can be comp
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.sieve` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.sieve` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -10,5 +10,5 @@ layer 19 · definition · cluster Metric Spaces (`topology.metric`) · Topology
 Chinese only — see the Chinese page `nodes/def.relatively-compact.md` and `proofs/`.
 
 
-Cite: `def.relatively-compact` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.relatively-compact` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

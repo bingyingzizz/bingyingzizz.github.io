@@ -21,4 +21,4 @@ refs: do Carmo, Differential Geometry of Curves and Surfaces · 直纹面；Küh
 
 > 说明见 `notes/def.ruled-surface.md`
 
-引用：`def.ruled-surface`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.ruled-surface`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -22,4 +22,4 @@ refs: Mac Lane, Categories for the Working Mathematician, Ch. IV；Riehl, Catego
 
 > 说明见 `notes/def.forgetful-functor.md`
 
-引用：`def.forgetful-functor`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.forgetful-functor`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

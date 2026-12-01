@@ -12,5 +12,5 @@ The verification is term by term from the universal property of representing obj
 Wikipedia: https://en.wikipedia.org/wiki/Adjoint_functor_theorem · nLab: https://ncatlab.org/nlab/show/adjoint+functor+theorem
 
 
-Cite: `thm.saft` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.saft` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

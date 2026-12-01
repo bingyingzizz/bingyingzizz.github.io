@@ -12,5 +12,5 @@ A finite field extension $K/F$ is normal if and only if $K$ is the splitting fie
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.normal-splitting` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.normal-splitting` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

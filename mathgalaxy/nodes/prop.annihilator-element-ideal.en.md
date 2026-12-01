@@ -12,5 +12,5 @@ Let $R$ be a unital ring, $M$ a left $R$-module, and $m\in M$. Then $\operatorna
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.annihilator-element-ideal` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.annihilator-element-ideal` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

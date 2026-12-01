@@ -8,5 +8,5 @@ Use the logarithm of the Euler product together with $3+4\cos\theta+\cos2\theta=
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.zeta-no-zeros-line1` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.zeta-no-zeros-line1` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

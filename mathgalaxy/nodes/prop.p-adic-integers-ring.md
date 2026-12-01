@@ -9,7 +9,7 @@ $\mathbb Z_p$ 是 $\mathbb Q_p$ 的含幺子环，因而是整环。
 - [`thm.p-adic-completion`](../nodes/thm.p-adic-completion.md) p 进完备化的域结构及绝对值延拓：p 进整数构成子环　[proofs/imp.mg4h1-p-adic-integers-ring.md](../proofs/imp.mg4h1-p-adic-integers-ring.md)
 - [`def.p-adic-integers`](../nodes/def.p-adic-integers.md) p 进整数环：用到了定义 p 进整数环　[proofs/dep.mg4h1-ef30ea2084d6c55a39c0.md](../proofs/dep.mg4h1-ef30ea2084d6c55a39c0.md)
 
-引用：`prop.p-adic-integers-ring`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.p-adic-integers-ring`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有入边，续页见 [nodes/prop.p-adic-integers-ring.2.md](./prop.p-adic-integers-ring.2.md)
 

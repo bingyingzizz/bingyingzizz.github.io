@@ -9,10 +9,10 @@
 - thm.uniform-limit-continuous　一致收敛保连续　layer 19
 - thm.dini　Dini 定理　layer 19
 - thm.uniform-limit-integral　积分与极限交换　layer 21
-- def.power-series　幂级数　layer 22
-- prop.weierstrass-m-test　Weierstrass 判别法　layer 23
-- thm.convergence-radius　收敛半径　layer 23
-- def.exp-function　指数函数　layer 23
-- def.formal-power-series　形式幂级数　layer 23
+- def.power-series　幂级数　layer 23
+- prop.weierstrass-m-test　Weierstrass 判别法　layer 24
+- def.exp-function　指数函数　layer 24
+- def.formal-power-series　形式幂级数　layer 24
+- thm.convergence-radius　收敛半径　layer 25
 
 > 续见 `index/analysis.uniform.2.md`

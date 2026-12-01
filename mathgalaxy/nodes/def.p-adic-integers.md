@@ -10,7 +10,7 @@ layer 20 · 定义 · 整除与同余 · 数论
 - [`def.closed-set`](../nodes/def.closed-set.md) 闭集与闭包：用到了定义 闭集与闭包　[proofs/dep.mg4h1-d3506cb96c8d9643310c.md](../proofs/dep.mg4h1-d3506cb96c8d9643310c.md)
 - [`def.int`](../nodes/def.int.md) 整数 ℤ：用到了定义 整数 ℤ　[proofs/dep.mg4h1-12d832bf68f0935cc93e.md](../proofs/dep.mg4h1-12d832bf68f0935cc93e.md)
 
-引用：`def.p-adic-integers`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.p-adic-integers`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [nodes/def.p-adic-integers.2.md](./def.p-adic-integers.2.md)

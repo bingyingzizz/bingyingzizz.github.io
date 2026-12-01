@@ -19,4 +19,4 @@ refs: Le Stum, Theorem 7.2.8
 
 > 说明见 `notes/thm.derived-long-exact.md`
 
-引用：`thm.derived-long-exact`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.derived-long-exact`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

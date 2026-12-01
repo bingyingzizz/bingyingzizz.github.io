@@ -5,7 +5,7 @@
 
 - def.residue　留数　layer 23
 - lem.jordan　Jordan 引理　layer 23
-- prop.residue-at-pole　极点处的留数公式　layer 25
+- prop.residue-at-pole　极点处的留数公式　layer 26
 - thm.residue　留数定理　layer 28
 - thm.argument-principle　辐角原理　layer 29
 - thm.integral-rational　实轴上有理函数的积分　layer 29

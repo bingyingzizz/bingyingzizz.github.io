@@ -10,8 +10,9 @@ $$f(x) = \sum_{k=0}^{n} \frac{f^{(k)}(x_0)}{k!}\,(x - x_0)^{k} + \frac{f^{(n+1)}
 右边第二项叫 **Lagrange 余项**。
 
 ## 它能推出什么 / 谁在用它
-- ⇒ [`thm.mvt`](../nodes/thm.mvt.md) Lagrange 中值定理
-- ～弱边 [`prop.taylor-peano`](../nodes/prop.taylor-peano.md) Taylor 公式（Peano 余项）
+- ⇒ [`thm.series-square-and-product-equiconvergence`](../nodes/thm.series-square-and-product-equiconvergence.md) 平方项级数与无穷乘积同敛散
+
+- …另有出边，续页见 [nodes/thm.taylor.3.md](./thm.taylor.3.md)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [nodes/thm.taylor.2.md](./thm.taylor.2.md)
@@ -20,4 +21,4 @@ refs: Rudin, Principles of Mathematical Analysis, Ch. 5；Spivak, Calculus, Ch. 
 
 > 说明见 `notes/thm.taylor.md`
 
-引用：`thm.taylor`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.taylor`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

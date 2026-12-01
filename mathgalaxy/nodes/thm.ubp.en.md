@@ -10,5 +10,5 @@ layer 25 · theorem · cluster Baire Category and the Three Big Theorems (`fa.ba
 Chinese only — see the Chinese page `nodes/thm.ubp.md` and `proofs/`.
 
 
-Cite: `thm.ubp` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.ubp` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

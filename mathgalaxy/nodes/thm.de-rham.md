@@ -20,4 +20,4 @@ refs: Tu, An Introduction to Manifolds (2nd ed., GTM 334), 「De Rham Theory」�
 
 > 说明见 `notes/thm.de-rham.md`
 
-引用：`thm.de-rham`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.de-rham`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

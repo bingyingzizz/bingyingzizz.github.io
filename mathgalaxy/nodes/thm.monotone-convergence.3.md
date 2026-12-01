@@ -4,4 +4,6 @@
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.completeness-equivalent`](../nodes/thm.completeness-equivalent.md) 完备性的六条等价
 - ⇒ [`thm.monotone-inverse`](../nodes/thm.monotone-inverse.md) 反函数连续
+- ⇒ [`thm.conditional-convergence-positive-negative-parts-diverge`](../nodes/thm.conditional-convergence-positive-negative-parts-diverge.md) 条件收敛的正负部均发散
 - ⇒ [`thm.comparison-test`](../nodes/thm.comparison-test.md) 比较判别法
+- ⇒ [`thm.series-product`](../nodes/thm.series-product.md) Cauchy 乘积

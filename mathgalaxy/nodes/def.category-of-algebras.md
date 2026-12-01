@@ -19,4 +19,4 @@ refs: Lang, Algebra, Ch. II；Mac Lane, Categories for the Working Mathematician
 
 > 说明见 `notes/def.category-of-algebras.md`
 
-引用：`def.category-of-algebras`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.category-of-algebras`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

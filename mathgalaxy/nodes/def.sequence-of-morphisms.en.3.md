@@ -9,5 +9,5 @@ Finite sequences (only finitely many nonzero terms) and one-sided sequences (giv
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.sequence-of-morphisms` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.sequence-of-morphisms` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -21,4 +21,4 @@ refs: Horn–Johnson, Matrix Analysis, Ch. 7；Roman, Advanced Linear Algebra, C
 
 > 说明见 `notes/thm.svd.md`
 
-引用：`thm.svd`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.svd`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -10,5 +10,5 @@ layer 38 · proposition · cluster Manifolds and Vector Bundles (`diffgeom.manif
 Chinese only — see the Chinese page `nodes/prop.orientable-iff-w1.md` and `proofs/`.
 
 
-Cite: `prop.orientable-iff-w1` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.orientable-iff-w1` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

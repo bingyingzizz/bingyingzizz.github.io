@@ -9,5 +9,5 @@ In particular, the unique functor $I \to \mathbf{1}$ to the terminal category in
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.commutative-diagram` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.commutative-diagram` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

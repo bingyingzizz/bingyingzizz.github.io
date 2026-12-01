@@ -10,5 +10,5 @@ layer 13 · proposition · cluster Arithmetic and Inequalities on the Reals (`an
 Chinese only — see the Chinese page `nodes/prop.abs-properties.md` and `proofs/`.
 
 
-Cite: `prop.abs-properties` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.abs-properties` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

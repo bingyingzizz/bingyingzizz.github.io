@@ -28,4 +28,4 @@ refs: Tu, An Introduction to Manifolds, 2nd ed., Ch. 4 §16
 
 > 说明见 `notes/def.lie-algebra.md`
 
-引用：`def.lie-algebra`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.lie-algebra`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -15,4 +15,4 @@ refs: Serre, Linear Representations of Finite Groups (GTM 42), Part I；Fulton�
 
 > 说明见 `notes/thm.character-orthogonality.md`
 
-引用：`thm.character-orthogonality`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.character-orthogonality`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

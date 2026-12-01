@@ -1,6 +1,18 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- Carathéodory 定理 | Carathéodory 扩张 | 卡拉泰奥多里扩张 | 卡拉泰奥多里定理 | 卡拉泰奥多里 → thm.caratheodory
+
+- F 给出的预测度 → prop.ls-premeasure
+
+- 几乎处处 | a.e. | almost everywhere | a.e. 收敛 → def.ae
+
+- 预测度还原 → prop.caratheodory-extension
+
+- 扩张唯一性 → thm.caratheodory-uniqueness
+
+- 分布函数与测度 → thm.ls-exists
+
 - 可测函数 | measurable function | 可测 → def.measurable-function
 
 - 可测的判定 → prop.measurable-criterion
@@ -16,17 +28,5 @@
 - 连续可测 | 连续推出可测 → cor.continuous-measurable
 
 - 可测函数封闭 | 可测的封闭性 → prop.measurable-closure
-
-- 依测度 Cauchy | 依测度基本列 → def.cauchy-in-measure
-
-- 完备与可测 → prop.complete-measurable
-
-- 完备化可改零集 → prop.completion-measurable-function
-
-- 依测度收敛 | 依测度 Cauchy 收敛 → thm.cauchy-in-measure
-
-- 收敛方式 | 五种收敛 | modes of convergence | 几乎处处收敛 → def.convergence-modes
-
-- 反例 | 收敛的反例 | 标准反例 → prop.convergence-counterexamples
 
 > 续见 alias/aka/analysis.6.md

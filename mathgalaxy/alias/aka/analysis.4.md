@@ -1,6 +1,20 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- Borel | Borel 集 | Borel σ代数 | 博雷尔 | 博雷尔集 | 博雷尔 σ-代数 | 博雷尔代数 → def.borel
+
+- 基本类 | fundamental class → def.fundamental-class
+
+- 集合族的性质 → prop.set-class-properties
+
+- 测度 | measure | 可数可加 | μ(A) | 测度 μ → def.measure
+
+- 外测度 | outer measure → def.outer-measure
+
+- 预测度 | premeasure → def.premeasure
+
+- 有限可加 | finitely additive → def.finitely-additive
+
 - σ-有限 | sigma-finite | 有限测度 | 半有限 | 测度空间 → def.measure-space
 
 - 测度的性质 | 测度基本性质 → prop.measure-basic
@@ -16,17 +30,5 @@
 - 半有限部分 → def.semifinite-part
 
 - 由预测度诱导外测度 → prop.outer-measure-induced
-
-- Carathéodory 定理 | Carathéodory 扩张 | 卡拉泰奥多里扩张 | 卡拉泰奥多里定理 | 卡拉泰奥多里 → thm.caratheodory
-
-- F 给出的预测度 → prop.ls-premeasure
-
-- 几乎处处 | a.e. | almost everywhere | a.e. 收敛 → def.ae
-
-- 预测度还原 → prop.caratheodory-extension
-
-- 扩张唯一性 → thm.caratheodory-uniqueness
-
-- 分布函数与测度 → thm.ls-exists
 
 > 续见 alias/aka/analysis.5.md

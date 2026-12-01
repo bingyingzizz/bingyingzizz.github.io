@@ -19,4 +19,4 @@ refs: do Carmo, Differential Geometry of Curves and Surfaces · 可展曲面；�
 
 > 说明见 `notes/def.developable-surface.md`
 
-引用：`def.developable-surface`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.developable-surface`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

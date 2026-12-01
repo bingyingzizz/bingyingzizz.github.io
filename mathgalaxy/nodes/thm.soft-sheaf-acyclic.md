@@ -14,4 +14,4 @@ refs: Godement, Topologie algébrique et théorie des faisceaux, Ch. II · faisc
 
 > 说明见 `notes/thm.soft-sheaf-acyclic.md`
 
-引用：`thm.soft-sheaf-acyclic`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.soft-sheaf-acyclic`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

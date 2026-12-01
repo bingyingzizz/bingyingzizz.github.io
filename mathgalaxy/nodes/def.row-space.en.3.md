@@ -12,5 +12,5 @@ The row space and the solution space of the homogeneous system are orthogonal: $
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.row-space` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.row-space` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

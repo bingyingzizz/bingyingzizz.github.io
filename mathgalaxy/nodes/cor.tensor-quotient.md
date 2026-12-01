@@ -9,6 +9,6 @@ layer 18 · 推论 · 模的张量积与标量限制 · 同调代数
 - [`def.tensor-module`](../nodes/def.tensor-module.md) 张量积：商环与模的张量积　[proofs/imp.mg4h1-tensor-quotient.md](../proofs/imp.mg4h1-tensor-quotient.md)
 - [`def.quotient-module`](../nodes/def.quotient-module.md) 商模：用到了定义 商模　[proofs/dep.mg4h1-625330024f8434414932.md](../proofs/dep.mg4h1-625330024f8434414932.md)
 
-引用：`cor.tensor-quotient`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`cor.tensor-quotient`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 - …另有入边，续页见 [nodes/cor.tensor-quotient.2.md](./cor.tensor-quotient.2.md)

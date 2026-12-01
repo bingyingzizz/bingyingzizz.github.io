@@ -13,4 +13,4 @@ refs: Le Stum, An introduction to condensed mathematics, §3.3
 ## 说明
 这条在一般景里也对，但在拓扑斯里更顺手：拓扑斯的余积是「好」的（不交、万有），所以「覆盖」这个词在这里完全可以用余积与满射这两个纯范畴概念替换掉，一点几何残余都不剩。
 
-引用：`prop.topos-covering-epi`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.topos-covering-epi`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

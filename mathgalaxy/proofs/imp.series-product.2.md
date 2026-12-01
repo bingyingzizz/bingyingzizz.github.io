@@ -1,11 +1,14 @@
-# 重排不变 + 二重和 $\implies$ Cauchy 乘积公式
+# 有限三角部分和与尾项估计推出 Cauchy 乘积公式
 `imp.series-product` · 推出 · strong 边 · 根 `../`
 
-`def.absolute-convergence` 绝对收敛 + `thm.rearrangement` 重排不变性 → `thm.series-product` Cauchy 乘积
+`thm.absolute-implies-convergent` 绝对收敛 ⟹ 收敛 + `prop.limit-arithmetic` 极限的四则运算与保序性 + `thm.monotone-convergence` 单调有界定理 + `prop.complex-triangle` 模长的三角不等式 → `thm.series-product` Cauchy 乘积
 
-1. **对角线与方形的关系**：$A_N B_N = \sum_{m, n \le N} a_m b_n$ 是二重和的一个「方形」部分和。
-2. **绝对收敛性**：$\sum_{m, n} |a_m b_n| = \bigl( \sum_m |a_m| \bigr)\bigl( \sum_n |b_n| \bigr) < \infty$（二重非负和按任一方式展布都相等），故二重绝对收敛，任一重排都不改变和，且和 $= AB$。
-3. **按对角线重排**：把 $\sum_{m, n} a_m b_n$ 按 $m + n$ 分组，第 $n$ 组之和正是 $c_n = \sum_{k \le n} a_k b_{n-k}$。由第 2 步的重排不变性，$\sum c_n = AB$。
-4. **$\sum c_n$ 绝对收敛**：同理对 $\sum_{m,n} |a_m b_n|$ 按对角线分组，得 $\sum |c_n| \le \sum_{m,n}|a_m b_n| < \infty$。
+令 $T_N=\sum_{k=0}^N c_k=\sum_{m+n\le N}a_mb_n$，这里 $m,n\ge0$，等式只重组有限项。取 $M=\lfloor N/2\rfloor$。方形 $0\le m,n\le M$ 包含于三角形 $m+n\le N$，其和为 $A_MB_M$。差集中每项满足 $m>M$ 或 $n>M$，故由有限三角不等式、模的乘法性与有限和分配律，
+
+$$|T_N-A_MB_M|\le V\sum_{m>M}|a_m|+U\sum_{n>M}|b_n|\longrightarrow0.$$
+
+因为 $A_MB_M\to AB$，所以 $T_N\to AB$。另有
+
+$$\sum_{k=0}^N|c_k|\le \sum_{m+n\le N}|a_m b_n|\le \left(\sum_{m=0}^N|a_m|\right)\left(\sum_{n=0}^N|b_n|\right)\le UV.$$
 
 > 续见 proofs/imp.series-product.3.md

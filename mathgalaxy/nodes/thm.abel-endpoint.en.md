@@ -10,5 +10,5 @@ layer 26 · theorem · cluster Sequences of Functions, Power Series and Elementa
 Chinese only — see the Chinese page `nodes/thm.abel-endpoint.md` and `proofs/`.
 
 
-Cite: `thm.abel-endpoint` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.abel-endpoint` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

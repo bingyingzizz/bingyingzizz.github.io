@@ -10,5 +10,5 @@ layer 13 · theorem · cluster Divisibility and Congruences (`number.basic`) · 
 Chinese only — see the Chinese page `nodes/thm.fermat-little.md` and `proofs/`.
 
 
-Cite: `thm.fermat-little` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.fermat-little` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

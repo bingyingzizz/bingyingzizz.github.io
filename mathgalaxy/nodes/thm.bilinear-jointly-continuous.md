@@ -14,4 +14,4 @@ refs: 泛函分析讲义（用户手写笔记，2026-11-09）；Rudin, Functiona
 
 > 说明见 `notes/thm.bilinear-jointly-continuous.md`
 
-引用：`thm.bilinear-jointly-continuous`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.bilinear-jointly-continuous`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

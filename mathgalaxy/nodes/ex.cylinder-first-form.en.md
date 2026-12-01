@@ -10,5 +10,5 @@ layer 36 · example · cluster Theory of Surfaces (`diffgeom.surface`) · Differ
 Chinese only — see the Chinese page `nodes/ex.cylinder-first-form.md` and `proofs/`.
 
 
-Cite: `ex.cylinder-first-form` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `ex.cylinder-first-form` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

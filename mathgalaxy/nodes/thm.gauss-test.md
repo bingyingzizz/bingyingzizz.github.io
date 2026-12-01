@@ -1,6 +1,6 @@
 # 高斯判别法（Gauss）　`thm.gauss-test`
 Gauss 判别法：比值展开到 $1/n$ 项
-layer 24 · 定理 · 数项级数的敛散性 · 数学分析
+layer 26 · 定理 · 数项级数的敛散性 · 数学分析
 [在星图里打开](../#n=thm.gauss-test)　·　[节点索引](../index.md)
 
 设 $a_n>0$，且存在 $\mu\in\mathbb{R}$ 与 $\delta>0$，使
@@ -14,4 +14,4 @@ refs: Knopp, Theory and Application of Infinite Series；Bromwich, An Introducti
 
 > 说明见 `notes/thm.gauss-test.md`
 
-引用：`thm.gauss-test`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.gauss-test`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

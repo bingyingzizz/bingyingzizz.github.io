@@ -8,5 +8,5 @@ Kernels and cokernels exist, so exactness can be defined. Preabelianness does no
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.pre-abelian-category` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.pre-abelian-category` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -12,4 +12,4 @@ layer 17 · 定义 · 模的张量积与标量限制 · 同调代数
 ## 它能推出什么 / 谁在用它
 - 被 [`def.semisimple-module`](../nodes/def.semisimple-module.md) 半单模 用
 
-引用：`def.simple-module`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.simple-module`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

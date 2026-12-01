@@ -12,5 +12,5 @@ Compare with the Riemann integral: there "exchanging integral and limit" needs a
 Wikipedia: https://en.wikipedia.org/wiki/Monotone_convergence_theorem
 
 
-Cite: `thm.mct` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.mct` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

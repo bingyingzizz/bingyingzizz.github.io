@@ -1,6 +1,20 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- 正切 | 余切 | 正割 | 余割 | tan | cot | sec | csc → def.tan-cot-sec
+
+- 圆的同调 | 圆的 H1 → ex.h1-circle
+
+- Banach 空间是凝聚态阿贝尔群 | 巴拿赫空间 → prop.banach-as-condensed
+
+- Riesz-Markov 表示定理 | Riesz–Markov 表示 | 里斯-马尔可夫表示定理 | 里斯-马尔可夫 → thm.riesz-markov
+
+- 黎曼 zeta 函数 | zeta 函数 | ζ 函数 → def.riemann-zeta
+
+- Euler 乘积 | 欧拉乘积 → thm.euler-product
+
+- 反三角函数 | 反正弦 | 反余弦 | 反正切 | arcsin | arccos | arctan → def.inverse-trig
+
 - Radon 测度 | 拉东测度 → def.radon-measure
 
 - 集合上的积分 → def.integral-over-set
@@ -12,19 +26,5 @@
 - Dini 导数 | 导数 | 四个 Dini 导数 → def.dini-derivative
 
 - 弱拓扑 | σ(E,E*) 拓扑 → def.weak-topology
-
-- 弱*拓扑 | 弱星拓扑 | σ(E*,E) 拓扑 | 逐点收敛拓扑 → def.weak-star-topology
-
-- 素端 | Carathéodory 紧化 → def.prime-end
-
-- ζ 亚纯延拓 | zeta meromorphic continuation → prop.zeta-continuation
-
-- ζ 在 Re s=1 无零点 | zeta no zeros on Re 1 → thm.zeta-no-zeros-line1
-
-- Stolz-Cesaro theorem | Stolz–Cesàro | 施托尔茨-切萨罗定理 | Stolz 定理 → thm.stolz-cesaro
-
-- Cesàro mean | Cesaro summation | 切萨罗平均 | Cesàro 求和 → thm.cesaro-mean-limit
-
-- d'Alembert ratio test | 比值判别法 | 达朗贝尔判别法 → thm.ratio-test
 
 > 续见 alias/aka/analysis.21.md

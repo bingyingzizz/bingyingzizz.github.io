@@ -12,5 +12,5 @@ Let the field $F$ have prime characteristic $p>0$. If the Frobenius homomorphism
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.perfect-positive-char` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.perfect-positive-char` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

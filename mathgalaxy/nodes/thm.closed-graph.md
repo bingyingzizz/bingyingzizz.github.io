@@ -20,4 +20,4 @@ refs: Rudin, Functional Analysis, 2.15
 
 > 说明见 `notes/thm.closed-graph.md`
 
-引用：`thm.closed-graph`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.closed-graph`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

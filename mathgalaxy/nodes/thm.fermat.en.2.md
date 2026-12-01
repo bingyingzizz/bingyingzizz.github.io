@@ -11,5 +11,5 @@ Points with $f' = 0$ are called **stationary points**; they must be checked alon
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.fermat` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.fermat` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

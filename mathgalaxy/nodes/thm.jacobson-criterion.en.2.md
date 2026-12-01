@@ -8,5 +8,5 @@ The proof is on the edge `imp.jacobson`: first $J(A)$ annihilates every irreduci
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.jacobson-criterion` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.jacobson-criterion` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

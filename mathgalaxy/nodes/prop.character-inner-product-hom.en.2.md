@@ -10,5 +10,5 @@ Applying the fixed-space dimension lemma to $W$ gives $\dim W^G=\langle\chi_W,\m
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.character-inner-product-hom` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.character-inner-product-hom` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -15,4 +15,4 @@ refs: Le Stum, An introduction to condensed mathematics, §5.1–5.2
 ## 说明
 对偶地（把上面每个箭头反向、余积换积、满态射换单态射）：内射对象的积仍内射。
 
-引用：`prop.projective-coproduct`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.projective-coproduct`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

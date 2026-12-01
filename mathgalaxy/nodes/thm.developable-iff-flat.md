@@ -14,4 +14,4 @@ refs: do Carmo, Differential Geometry of Curves and Surfaces · 可展曲面；�
 
 > 说明见 `notes/thm.developable-iff-flat.md`
 
-引用：`thm.developable-iff-flat`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.developable-iff-flat`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

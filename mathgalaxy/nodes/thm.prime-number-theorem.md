@@ -17,4 +17,4 @@ refs: Newman, Simple analytic proof of the prime number theorem, Amer. Math. Mon
 
 > 说明见 `notes/thm.prime-number-theorem.md`
 
-引用：`thm.prime-number-theorem`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.prime-number-theorem`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

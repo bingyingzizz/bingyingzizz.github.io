@@ -10,5 +10,5 @@ layer 23 · proposition · cluster Mean Value Theorems and Taylor (`analysis.mvt
 Chinese only — see the Chinese page `nodes/prop.differentiable-implies-continuous.md` and `proofs/`.
 
 
-Cite: `prop.differentiable-implies-continuous` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.differentiable-implies-continuous` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

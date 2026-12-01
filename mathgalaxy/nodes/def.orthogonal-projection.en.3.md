@@ -9,5 +9,5 @@ The difference between the two is whether the "shortest distance" is attained.
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.orthogonal-projection` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.orthogonal-projection` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

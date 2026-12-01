@@ -17,4 +17,4 @@ refs: Lang, Algebra, Ch. I；Weibel, An Introduction to Homological Algebra, Ch.
 
 > 说明见 `notes/def.abelian-group.md`
 
-引用：`def.abelian-group`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.abelian-group`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

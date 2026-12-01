@@ -15,4 +15,4 @@ refs: 华罗庚《数论导引》第四章
 ## 说明
 **三条法则的分工**：前两条由定义展开（乘性），第三条（互反律）要 $\gcd(m,n)=1$，由 Legendre 互反律逐素因子相乘并合并指数得到。完整证明见边 `imp.jacobi-laws-proof`。
 
-引用：`thm.jacobi-laws`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.jacobi-laws`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

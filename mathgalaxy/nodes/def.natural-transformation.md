@@ -23,4 +23,4 @@ refs: Le Stum, An introduction to condensed mathematics, §1.2
 
 > 说明见 `notes/def.natural-transformation.md`
 
-引用：`def.natural-transformation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.natural-transformation`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

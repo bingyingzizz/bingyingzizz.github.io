@@ -22,4 +22,4 @@ refs: Weibel, An Introduction to Homological Algebra, Ch. 1 §1.4；Le Stum, An 
 
 > 说明见 `notes/def.homotopy-category.md`
 
-引用：`def.homotopy-category`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.homotopy-category`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

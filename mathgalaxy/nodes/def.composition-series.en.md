@@ -10,5 +10,5 @@ layer 12 · definition · cluster Composition Series and Solvable Groups (`algeb
 Chinese only — see the Chinese page `nodes/def.composition-series.md` and `proofs/`.
 
 
-Cite: `def.composition-series` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.composition-series` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

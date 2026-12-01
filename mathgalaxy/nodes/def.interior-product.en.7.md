@@ -9,5 +9,5 @@ The proof of Cartan's formula compares exactly this type.
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.interior-product` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.interior-product` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

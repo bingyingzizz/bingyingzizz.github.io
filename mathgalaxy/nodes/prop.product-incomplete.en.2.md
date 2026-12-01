@@ -10,5 +10,5 @@ This is why one needs a separate "$F$–$T$" for the complete case: in practice 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.product-incomplete` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.product-incomplete` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

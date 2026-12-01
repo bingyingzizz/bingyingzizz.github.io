@@ -10,5 +10,5 @@ layer 30 · theorem · cluster Harmonic Functions (`analysis.harmonic`) · Compl
 Chinese only — see the Chinese page `nodes/thm.harmonic-maximum.md` and `proofs/`.
 
 
-Cite: `thm.harmonic-maximum` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.harmonic-maximum` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

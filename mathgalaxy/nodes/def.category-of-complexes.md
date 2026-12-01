@@ -19,4 +19,4 @@ refs: Le Stum, An introduction to condensed mathematics, §7.1, Exercise 7.1
 
 > 说明见 `notes/def.category-of-complexes.md`
 
-引用：`def.category-of-complexes`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.category-of-complexes`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

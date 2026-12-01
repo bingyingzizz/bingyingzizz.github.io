@@ -10,5 +10,5 @@ layer 28 · example · cluster Manifolds and Vector Bundles (`diffgeom.manifold`
 Chinese only — see the Chinese page `nodes/ex.s1-tangent-bundle.md` and `proofs/`.
 
 
-Cite: `ex.s1-tangent-bundle` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `ex.s1-tangent-bundle` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

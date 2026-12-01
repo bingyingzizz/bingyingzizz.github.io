@@ -12,4 +12,4 @@ layer 12 · 引理 · 群作用与置换 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - ⇒ [`lem.field-hom-injective`](../nodes/lem.field-hom-injective.md) 保单位域同态为单射
 
-引用：`lem.group-hom-injective`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.group-hom-injective`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

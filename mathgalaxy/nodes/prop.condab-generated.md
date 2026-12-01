@@ -13,4 +13,4 @@ refs: Le Stum, Proposition 6.1.7
 ## 说明
 ⭐ **这条是「在 $\mathrm{CondAb}$ 里能做导出代数」的另一半依据**（另一半是「有足够多内射」，由它是 Grothendieck 范畴给出）：有足够多**投射**对象意味着**左**导出函子也能直接算。
 
-引用：`prop.condab-generated`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.condab-generated`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

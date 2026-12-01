@@ -10,5 +10,5 @@ A Grothendieck category satisfies AB5 and has a generator, hence is complete. Co
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.ab-axioms` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.ab-axioms` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

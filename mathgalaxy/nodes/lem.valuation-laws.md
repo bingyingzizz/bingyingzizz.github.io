@@ -9,7 +9,7 @@ layer 15 · 引理 · 整除与同余 · 数论
 - [`thm.fundamental-arithmetic`](../nodes/thm.fundamental-arithmetic.md) 算术基本定理：p 进赋值的基本性质　[proofs/imp.mg4h1-valuation-laws.md](../proofs/imp.mg4h1-valuation-laws.md)
 - [`def.p-adic-valuation`](../nodes/def.p-adic-valuation.md) 有理数上的 p 进赋值：用到了定义 有理数上的 p 进赋值　[proofs/dep.mg4h1-58f20401ff8114f86a2c.md](../proofs/dep.mg4h1-58f20401ff8114f86a2c.md)
 
-引用：`lem.valuation-laws`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.valuation-laws`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 ## 它能推出什么 / 谁在用它
 - …另有出边，续页见 [nodes/lem.valuation-laws.2.md](./lem.valuation-laws.2.md)

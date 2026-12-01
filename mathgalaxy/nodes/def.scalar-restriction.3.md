@@ -2,4 +2,6 @@
 [在星图里打开](../#n=def.scalar-restriction)　·　第 1 页 [nodes/def.scalar-restriction.md](./def.scalar-restriction.md)　·　上一页 [nodes/def.scalar-restriction.2.md](./def.scalar-restriction.2.md)
 
 ## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.ring-hom`](../nodes/def.ring-hom.md) 环同态：用到了定义 环同态　[proofs/dep.5f3-ring-hom-scalar-restriction.md](../proofs/dep.5f3-ring-hom-scalar-restriction.md)
+- [`def.ring`](../nodes/def.ring.md) 环：用到了定义 环　[proofs/def-link.scalarres-ring.md](../proofs/def-link.scalarres-ring.md)
 - [`def.linear-map`](../nodes/def.linear-map.md) 线性映射：用到了定义 线性映射　[proofs/dep.gap-scalar-restriction-linear-map.md](../proofs/dep.gap-scalar-restriction-linear-map.md)

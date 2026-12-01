@@ -20,4 +20,4 @@ refs: Tu, Differential Geometry, GTM 275, Ch. 1 §5；do Carmo, Differential Geo
 
 > 说明见 `notes/def.second-fundamental-form.md`
 
-引用：`def.second-fundamental-form`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.second-fundamental-form`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

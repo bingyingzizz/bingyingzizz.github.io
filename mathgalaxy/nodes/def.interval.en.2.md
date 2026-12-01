@@ -12,5 +12,5 @@ Why half-open rather than open intervals: lengths of disjoint unions are easy to
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.interval` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.interval` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

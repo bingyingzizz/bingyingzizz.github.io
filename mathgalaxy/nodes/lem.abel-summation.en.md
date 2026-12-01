@@ -10,5 +10,5 @@ layer 25 · lemma · cluster Convergence Tests for Series (`analysis.series`) ·
 Chinese only — see the Chinese page `nodes/lem.abel-summation.md` and `proofs/`.
 
 
-Cite: `lem.abel-summation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.abel-summation` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

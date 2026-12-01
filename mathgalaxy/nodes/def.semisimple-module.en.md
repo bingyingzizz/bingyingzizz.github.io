@@ -12,5 +12,5 @@ Let $R$ be a unital ring and $M$ a unital left $R$-module. If $M$ is the sum of 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.semisimple-module` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.semisimple-module` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

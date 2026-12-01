@@ -14,4 +14,4 @@ refs: Hoffman–Kunze, Linear Algebra, 「Bilinear Forms」· Sylvester 惯性�
 
 > 说明见 `notes/thm.sylvester-law-inertia.md`
 
-引用：`thm.sylvester-law-inertia`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.sylvester-law-inertia`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

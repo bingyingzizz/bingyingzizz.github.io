@@ -20,4 +20,4 @@ refs: Lang, Algebra, Ch. V §2；Hungerford, Algebra, Ch. V §3
 
 > 说明见 `notes/def.splitting-field.md`
 
-引用：`def.splitting-field`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.splitting-field`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -19,4 +19,4 @@ refs: Rudin, Functional Analysis, Thm 3.2 · Hahn–Banach；Brezis, Functional 
 
 > 说明见 `notes/thm.hahn-banach.md`
 
-引用：`thm.hahn-banach`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.hahn-banach`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

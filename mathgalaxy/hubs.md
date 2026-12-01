@@ -9,7 +9,7 @@
 ## 基础工具榜
 - **44 / 46** `def.group` 群 · 代数结构
 - **42 / 47** `def.category-of-abelian-groups` 阿贝尔群范畴 · 范畴与图
-- **39 / 47** `def.category-of-sets` 集合范畴 · 范畴与图
+- **40 / 40** `def.complex` 复数 ℂ · 数系的构造
 - 全部：`hubs/base.md`
 
 ## 综合结论榜
@@ -19,6 +19,6 @@
 - 全部：`hubs/big.md`
 
 ## 跨领域连接榜
-- **17 团 / 35 节点** `def.complex` 复数 ℂ · 数系的构造
+- **17 团 / 40 节点** `def.complex` 复数 ℂ · 数系的构造
 - 全部：`hubs/cross.md`
 

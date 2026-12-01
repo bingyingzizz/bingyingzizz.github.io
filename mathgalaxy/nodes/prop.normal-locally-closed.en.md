@@ -10,5 +10,5 @@ layer 7 · proposition · cluster Separation Axioms (`topology.separation`) · T
 Chinese only — see the Chinese page `nodes/prop.normal-locally-closed.md` and `proofs/`.
 
 
-Cite: `prop.normal-locally-closed` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.normal-locally-closed` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

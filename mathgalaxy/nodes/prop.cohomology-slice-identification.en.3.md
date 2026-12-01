@@ -7,5 +7,5 @@ Then use "$j_{X}^{-1}$ has an exact left adjoint, hence preserves injectives" �
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.cohomology-slice-identification` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.cohomology-slice-identification` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

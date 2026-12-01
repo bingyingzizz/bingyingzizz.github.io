@@ -1,9 +1,8 @@
 # 条件收敛 $\implies$ 重排可以任意指定和
 `imp.riemann-rearrangement` · 推出 · strong 边 · 根 `../`
 
-`def.conditional-convergence` 条件收敛 → `thm.riemann-rearrangement` Riemann 重排定理
+`thm.conditional-convergence-positive-negative-parts-diverge` 条件收敛的正负部均发散 + `thm.series-term-zero` 级数收敛的必要条件 → `thm.riemann-rearrangement` Riemann 重排定理
 
-⚠️ 原文只说「越界那一步的幅度不超过跨过前与 $s$ 的距离」——那只是**一步**的估计；要得到的是「之后**每一步**都在 $s$ 的 $\varepsilon$-邻域里」，靠的是「位移 $< \varepsilon$」加上「不断来回跨」。
-4. 若想收敛到 $+\infty$：第 $k$ 轮先把正项加到部分和 $> k$，再取**一项**负项；如此反复（仍按「最早未用项」取，故仍是重排）。每轮只加一个负项、其余都是抬高，故部分和 $\to +\infty$。
+**无扩展实极限。** 第 $k$ 轮取正项使和严格大于 $k$，再取负项使和严格小于 $-k$。两段有限且各至少取一项（初始和为零），插零规则不变，因此仍是双射。正负停点分别趋于 $+\infty$ 和 $-\infty$，故部分和不存在扩展实极限。∎
 
-> 续见 proofs/imp.riemann-rearrangement.5.md
+> 两个符号池提供越界所需的项，通项趋零控制有限目标的误差。

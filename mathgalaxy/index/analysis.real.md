@@ -7,7 +7,6 @@
 - def.interval　区间　layer 16
 - def.sequence-limit　数列极限　layer 16
 - def.limsup-liminf　上极限与下极限　layer 16
-- def.series　级数收敛　layer 17
 - def.real-metric-space　实数的度量　layer 17
 - thm.stolz-cesaro　Stolz–Cesàro 定理　layer 17
 - thm.cesaro-mean-limit　Cesàro 平均收敛　layer 17
@@ -17,5 +16,6 @@
 - def.continuous　连续（ε-δ 判据）　layer 18
 - def.function-limit-onesided　单侧极限　layer 18
 - thm.squeeze　夹逼定理　layer 18
+- prop.limit-arithmetic　极限的四则运算与保序性　layer 18
 
 > 续见 `index/analysis.real.2.md`

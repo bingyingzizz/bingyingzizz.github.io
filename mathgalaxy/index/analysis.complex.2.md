@@ -1,9 +1,9 @@
 # 复变函数基础 / Foundations of Complex Analysis（analysis.complex）· 节点清单（第 2/2 页）
 根 `../`　·　第 1 页 `index/analysis.complex.md`
 
-- ex.contour-1-over-z　∮dz/z　layer 24
 - prop.complex-partial-rules　复偏导数的运算法则　layer 25
 - thm.cauchy-riemann　Cauchy–Riemann 方程　layer 25
+- def.isolated-singularity　孤立奇点及其分类　layer 25
 - def.logarithm-branch　对数与幂的分支　layer 25
 - def.riemann-surface　Riemann 曲面　layer 25
 - prop.exp-local-inverse　指数函数的局部逆　layer 25

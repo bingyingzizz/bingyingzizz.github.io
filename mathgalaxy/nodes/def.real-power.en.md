@@ -10,5 +10,5 @@ layer 21 · definition · cluster Arithmetic and Inequalities on the Reals (`ana
 Chinese only — see the Chinese page `nodes/def.real-power.md` and `proofs/`.
 
 
-Cite: `def.real-power` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.real-power` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

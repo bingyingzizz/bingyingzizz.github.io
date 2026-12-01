@@ -10,5 +10,5 @@ layer 27 · proposition · cluster L^p Spaces (`analysis.lp`) · Functions of a 
 Chinese only — see the Chinese page `nodes/prop.lp-inclusion-finite.md` and `proofs/`.
 
 
-Cite: `prop.lp-inclusion-finite` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.lp-inclusion-finite` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

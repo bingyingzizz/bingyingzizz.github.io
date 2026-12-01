@@ -17,4 +17,4 @@ refs: Hoffman–Kunze, Linear Algebra, Ch. 7（The Rational and Jordan Forms）�
 
 > 说明见 `notes/thm.rational-canonical-form.md`
 
-引用：`thm.rational-canonical-form`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.rational-canonical-form`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

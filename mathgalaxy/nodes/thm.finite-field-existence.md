@@ -8,7 +8,7 @@ layer 18 · 定理 · Galois 理论 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - ⇒ [`thm.finite-field-subfield`](../nodes/thm.finite-field-subfield.md) 有限域的子域判据
 
-引用：`thm.finite-field-existence`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.finite-field-existence`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [nodes/thm.finite-field-existence.2.md](./thm.finite-field-existence.2.md)

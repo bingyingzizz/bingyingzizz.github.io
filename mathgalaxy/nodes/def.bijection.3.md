@@ -6,3 +6,5 @@
 - 被 [`thm.schroder-bernstein`](../nodes/thm.schroder-bernstein.md) Schröder–Bernstein 定理 用
 - ⇒ [`thm.schroder-bernstein`](../nodes/thm.schroder-bernstein.md) Schröder–Bernstein 定理
 - 被 [`def.homeomorphism`](../nodes/def.homeomorphism.md) 同胚 用
+- 被 [`thm.rearrangement`](../nodes/thm.rearrangement.md) 重排不变性 用
+- 被 [`thm.riemann-rearrangement`](../nodes/thm.riemann-rearrangement.md) Riemann 重排定理 用

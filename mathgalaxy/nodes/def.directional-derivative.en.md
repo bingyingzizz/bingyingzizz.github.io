@@ -10,5 +10,5 @@ layer 24 · definition · cluster Multivariable Differentiation (`analysis.multi
 Chinese only — see the Chinese page `nodes/def.directional-derivative.md` and `proofs/`.
 
 
-Cite: `def.directional-derivative` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.directional-derivative` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

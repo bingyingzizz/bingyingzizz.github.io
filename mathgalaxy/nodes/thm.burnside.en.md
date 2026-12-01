@@ -12,5 +12,5 @@ Let a finite group $G$ act on a finite set $X$. Then $|X/G|=\frac1{|G|}\sum_{g\i
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.burnside` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.burnside` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -15,4 +15,4 @@ refs: Le Stum, An introduction to condensed mathematics, §7.3
 ## 说明
 ⭐ 一句话：**不交并这一侧是积**。离散空间上的零调（$H^{n}(\coprod_{e} *, M) = \prod_{e} H^{n}(*, M) = 0$）就是它的直接推论。
 
-引用：`prop.cohomology-of-coproduct`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.cohomology-of-coproduct`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

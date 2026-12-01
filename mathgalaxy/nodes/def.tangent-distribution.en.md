@@ -10,5 +10,5 @@ layer 29 · definition · cluster Vector Fields and Lie Structures (`diffgeom.ve
 Chinese only — see the Chinese page `nodes/def.tangent-distribution.md` and `proofs/`.
 
 
-Cite: `def.tangent-distribution` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.tangent-distribution` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -16,4 +16,4 @@ refs: Rotman, An Introduction to Homological Algebra (2nd ed.), Ext 与 Tor 的�
 
 > 说明见 `notes/prop.tor-symmetry.md`
 
-引用：`prop.tor-symmetry`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.tor-symmetry`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

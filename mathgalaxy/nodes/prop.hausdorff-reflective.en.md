@@ -10,5 +10,5 @@ layer 13 · proposition · cluster Separation Axioms (`topology.separation`) · 
 Chinese only — see the Chinese page `nodes/prop.hausdorff-reflective.md` and `proofs/`.
 
 
-Cite: `prop.hausdorff-reflective` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.hausdorff-reflective` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

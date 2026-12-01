@@ -16,4 +16,4 @@ refs: Apostol, Introduction to Analytic Number Theory, Ch. 4
 ## 说明
 只用到 $\theta(y)\le y\log y$ 与 $k\le\log_{2}x$（尾部 $O(\sqrt{x}\log x)$ 估计）。
 
-引用：`lem.psi-theta-asymptotic`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.psi-theta-asymptotic`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

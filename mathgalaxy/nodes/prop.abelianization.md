@@ -17,4 +17,4 @@ refs: Le Stum, Exercise 1.9
 ## 说明
 ⭐ 这正是「交换化是左伴随」的含义：它是「把非交换性清零」的**最经济**的函子 —— 任何到阿贝尔群的映射都只能看到 $G^{\mathrm{ab}}$。
 
-引用：`prop.abelianization`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.abelianization`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

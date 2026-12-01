@@ -7,5 +7,5 @@ Take cohomology of these complexes and use exactness of evaluation. Neither flat
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `lem.ext-stonean-section` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.ext-stonean-section` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

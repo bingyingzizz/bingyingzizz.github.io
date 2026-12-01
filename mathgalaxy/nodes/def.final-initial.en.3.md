@@ -7,5 +7,5 @@ At the other end: $\mathbb{Z}$ is the initial object of the category of rings �
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.final-initial` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.final-initial` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

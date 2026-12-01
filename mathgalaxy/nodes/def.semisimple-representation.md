@@ -21,4 +21,4 @@ refs: Serre, Linear Representations of Finite Groups (GTM 42), Part I
 等价刻画（不可约之和、子表示有补）另立定理。
 Maschke 定理说明当 $\operatorname{char}F\nmid |G|$ 时 $F[G]$ 半单。
 
-引用：`def.semisimple-representation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.semisimple-representation`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

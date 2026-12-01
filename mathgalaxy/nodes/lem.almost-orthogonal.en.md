@@ -10,5 +10,5 @@ layer 24 · lemma · cluster Normed Spaces and Bounded Operators (`fa.norm`) · 
 Chinese only — see the Chinese page `nodes/lem.almost-orthogonal.md` and `proofs/`.
 
 
-Cite: `lem.almost-orthogonal` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.almost-orthogonal` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

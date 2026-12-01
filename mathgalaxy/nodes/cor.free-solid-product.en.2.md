@@ -12,5 +12,5 @@ In particular, the compact projective objects of solid theory are not finitely g
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `cor.free-solid-product` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.free-solid-product` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

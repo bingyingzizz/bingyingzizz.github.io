@@ -10,5 +10,5 @@ Dually: $F$ is right exact $\iff$ $F$ is additive and sends right exact sequence
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.left-exact-criterion` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.left-exact-criterion` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

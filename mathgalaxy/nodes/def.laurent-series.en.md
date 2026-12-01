@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 23 · definition · cluster Cauchy Theory (`analysis.cauchy`) · Complex Analysis
+layer 24 · definition · cluster Cauchy Theory (`analysis.cauchy`) · Complex Analysis
 
 ## Statement · **draft**
 **In plain words**: relax a power series into a series “on both sides” — the negative powers describe the blow-up of the function near the centre, the positive powers describe its behaviour far away.

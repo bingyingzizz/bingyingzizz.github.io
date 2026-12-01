@@ -4,12 +4,12 @@ English entry · root `../`
 
 > English: **name only** · auto-derived from the source data; the Chinese page is authoritative.
 
-layer 24 · definition · cluster Foundations of Complex Analysis (`analysis.complex`) · Complex Analysis
+layer 25 · definition · cluster Foundations of Complex Analysis (`analysis.complex`) · Complex Analysis
 names: `Isolated Singularity` (short) · `Isolated Singularity and Its Types` (full)
 
 ## Statement and proof
 Chinese only — see the Chinese page `nodes/def.isolated-singularity.md` and `proofs/`.
 
 
-Cite: `def.isolated-singularity` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.isolated-singularity` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -12,5 +12,5 @@ Let $K_1,K_2$ be finite intermediate extensions in a common extension $K/F$. The
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `cor.compositum-degree` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.compositum-degree` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

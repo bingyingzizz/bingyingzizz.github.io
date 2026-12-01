@@ -2,9 +2,12 @@
 [在星图里打开](../#n=def.absolute-convergence)　·　第 1 页 [nodes/def.absolute-convergence.md](./def.absolute-convergence.md)　·　上一页 [nodes/def.absolute-convergence.2.md](./def.absolute-convergence.2.md)
 
 ## 它能推出什么 / 谁在用它（续）
+- 被 [`thm.absolute-convergence-positive-negative-parts`](../nodes/thm.absolute-convergence-positive-negative-parts.md) 绝对收敛的正负部刻画 用
+- 被 [`thm.rearrangement`](../nodes/thm.rearrangement.md) 重排不变性 用
+- 被 [`thm.series-product`](../nodes/thm.series-product.md) Cauchy 乘积 用
+- 被 [`def.conditional-convergence`](../nodes/def.conditional-convergence.md) 条件收敛 用
 - ⇒ [`thm.rearrangement`](../nodes/thm.rearrangement.md) 重排不变性
-- ⇒ [`thm.series-product`](../nodes/thm.series-product.md) Cauchy 乘积
 - 被 [`prop.weierstrass-m-test`](../nodes/prop.weierstrass-m-test.md) Weierstrass 判别法 用
 - 被 [`def.signed-measure`](../nodes/def.signed-measure.md) 符号测度 用
-- 被 [`def.riemann-zeta`](../nodes/def.riemann-zeta.md) 黎曼 ζ 函数 用
-- ⇒ [`thm.euler-product`](../nodes/thm.euler-product.md) Euler 乘积
+
+> 续见 [nodes/def.absolute-convergence.4.md](./def.absolute-convergence.4.md)

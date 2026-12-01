@@ -15,4 +15,4 @@ refs: Le Stum, An introduction to condensed mathematics, §1.5
 ## 说明
 **前提不能省。** 一般反射子范畴不对极限封闭；余极限总可以过反射 $F$，极限则要 $\mathcal{C}'$ 在 $\mathcal{C}$ 中封闭（等价地 $F$ 左正合）。
 
-引用：`prop.reflective-limits`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.reflective-limits`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

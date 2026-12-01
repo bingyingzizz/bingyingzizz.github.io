@@ -23,4 +23,4 @@ refs: Tu, An Introduction to Manifolds (2nd ed., GTM 334), 「The Tangent Space�
 
 > 说明见 `notes/def.differential-map.md`
 
-引用：`def.differential-map`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.differential-map`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

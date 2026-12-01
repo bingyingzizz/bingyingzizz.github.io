@@ -14,4 +14,4 @@ refs: Hatcher, Algebraic Topology, Ch. 1 §1.1 · simply connected spaces；Munk
 
 > 说明见 `notes/prop.simply-connected-basepoint.md`
 
-引用：`prop.simply-connected-basepoint`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.simply-connected-basepoint`（内容 v0.9.5）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

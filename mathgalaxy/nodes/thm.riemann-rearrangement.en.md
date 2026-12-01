@@ -2,13 +2,13 @@
 English entry · root `../`
 [in graph](../#n=thm.riemann-rearrangement)　·　[Chinese page (authoritative)](./thm.riemann-rearrangement.md)
 
-> English: **name only** · auto-derived from the source data; the Chinese page is authoritative.
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 24 · theorem · cluster Convergence Tests for Series (`analysis.series`) · Mathematical Analysis
+layer 26 · theorem · cluster Convergence Tests for Series (`analysis.series`) · Mathematical Analysis
 
-## Statement and proof
-Chinese only — see the Chinese page `nodes/thm.riemann-rearrangement.md` and `proofs/`.
+## Statement · **draft**
+Let the real series $\sum a_n$ be **conditionally convergent** (convergent but not absolutely convergent). For every $s\in\overline{\mathbb{R}}$ (a real number or $\pm\infty$), there exists a bijection $\sigma:\mathbb{N}\to\mathbb{N}$ such that
 
+$$\sum_{n=1}^{\infty} a_{\sigma(n)}=s$$
 
-Cite: `thm.riemann-rearrangement` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/thm.riemann-rearrangement.en.2.md

@@ -10,5 +10,5 @@ layer 26 · theorem · cluster Multilinear Algebra and Tensors (`algebra.multili
 Chinese only — see the Chinese page `nodes/thm.symplectic-normal-form.md` and `proofs/`.
 
 
-Cite: `thm.symplectic-normal-form` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.symplectic-normal-form` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

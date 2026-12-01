@@ -8,5 +8,5 @@ English entry · root `../`
 Wikipedia: https://en.wikipedia.org/wiki/Measure_(mathematics)
 
 
-Cite: `def.measure` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.measure` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

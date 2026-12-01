@@ -12,5 +12,5 @@ Let $K/F$ be a field extension and $\alpha\in K$ algebraic over $F$. If its mini
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.separable-element` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.separable-element` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

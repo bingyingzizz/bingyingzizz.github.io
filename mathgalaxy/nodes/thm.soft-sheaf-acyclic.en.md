@@ -10,5 +10,5 @@ layer 23 · theorem · cluster Sheaf Cohomology (`hom.sheafcoh`) · Homological 
 Chinese only — see the Chinese page `nodes/thm.soft-sheaf-acyclic.md` and `proofs/`.
 
 
-Cite: `thm.soft-sheaf-acyclic` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.soft-sheaf-acyclic` (content v0.9.5) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
