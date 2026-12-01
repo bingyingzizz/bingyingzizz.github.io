@@ -3,3 +3,5 @@
 
 ## 为什么成立（入边，证明在 proofs/）（续）
 - [`def.maximal-ideal`](../nodes/def.maximal-ideal.md) 极大理想：用到了定义 极大理想　[proofs/dep.prop-maximal.md](../proofs/dep.prop-maximal.md)
+
+> 续见 [nodes/prop.prime-ideal.4.md](./prop.prime-ideal.4.md)

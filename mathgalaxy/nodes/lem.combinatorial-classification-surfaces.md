@@ -17,4 +17,4 @@ refs: Munkres, Topology (2nd ed.), Prentice Hall 2000, Ch. 12；Massey, A Basic 
 
 > 说明见 `notes/lem.combinatorial-classification-surfaces.md`
 
-引用：`lem.combinatorial-classification-surfaces`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.combinatorial-classification-surfaces`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

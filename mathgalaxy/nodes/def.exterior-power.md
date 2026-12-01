@@ -23,4 +23,4 @@ refs: Lang, Algebra, Ch. XIX；Roman, Advanced Linear Algebra, Ch. 14
 
 > 说明见 `notes/def.exterior-power.md`
 
-引用：`def.exterior-power`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.exterior-power`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -1,6 +1,8 @@
 # Stonean 给出有限表现投射对象　`lem.stonean-projective`　·　说明
 根 `../`
 
-要证的等价形式是：函子 $M \mapsto \operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}\cdot F, M) \cong \Gamma(F, M)$ 保满态射与滤过余极限。
+自由凝聚态阿贝尔群的泛性质与 Yoneda 引理给出自然同构
 
-前半由「自由紧 Hausdorff 空间在 $\mathrm{Cond}$ 里投射」给出，后半由截面函子的构造给出 —— 而截面函子实际上**保所有余极限**。
+$$\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}\cdot F,M)\cong M(F).$$
+
+在 Stonean 测试景上，截面函子正合且保所有小余极限（见 `prop.condab-section` 的逐点构造）。因此上述普通 Hom 保满态射，给出投射性；它保滤过余极限，给出有限表现性。两者是不同判据，这里都来自评价函子的性质，不以自由阿贝尔对象已经投射作为前提。

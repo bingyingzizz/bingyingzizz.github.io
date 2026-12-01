@@ -8,5 +8,5 @@ The proof is on the edge `imp.krull-schmidt`: existence is by induction on dimen
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.krull-schmidt` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.krull-schmidt` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -19,4 +19,4 @@ refs: Weibel, An Introduction to Homological Algebra, Ch. 4 · flat dimension；
 
 > 说明见 `notes/def.flat-dimension.md`
 
-引用：`def.flat-dimension`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.flat-dimension`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

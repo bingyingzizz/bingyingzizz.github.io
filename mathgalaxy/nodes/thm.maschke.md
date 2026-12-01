@@ -17,4 +17,4 @@ refs: Serre, Linear Representations of Finite Groups (GTM 42), Part I；Fulton�
 
 > 说明见 `notes/thm.maschke.md`
 
-引用：`thm.maschke`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.maschke`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

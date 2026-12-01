@@ -25,4 +25,4 @@ refs: Horn–Johnson, Matrix Analysis, 2nd ed., Ch. 1；Hoffman–Kunze, Linear 
 
 > 说明见 `notes/def.char-poly.md`
 
-引用：`def.char-poly`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.char-poly`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

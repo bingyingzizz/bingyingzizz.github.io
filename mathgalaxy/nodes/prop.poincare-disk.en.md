@@ -10,5 +10,5 @@ layer 35 · proposition · cluster Conformal Maps and Normal Families (`analysis
 Chinese only — see the Chinese page `nodes/prop.poincare-disk.md` and `proofs/`.
 
 
-Cite: `prop.poincare-disk` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.poincare-disk` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -10,5 +10,5 @@ layer 16 · definition · cluster Multilinear Algebra and Tensors (`algebra.mult
 Chinese only — see the Chinese page `nodes/def.symplectic-form.md` and `proofs/`.
 
 
-Cite: `def.symplectic-form` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.symplectic-form` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

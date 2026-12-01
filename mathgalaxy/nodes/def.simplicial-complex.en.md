@@ -10,5 +10,5 @@ layer 18 · definition · cluster Homology Groups (`topology.homology`) · Topol
 Chinese only — see the Chinese page `nodes/def.simplicial-complex.md` and `proofs/`.
 
 
-Cite: `def.simplicial-complex` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.simplicial-complex` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

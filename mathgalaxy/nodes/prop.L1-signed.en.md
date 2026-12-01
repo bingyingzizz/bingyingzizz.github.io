@@ -10,5 +10,5 @@ layer 30 · proposition · cluster Differentiation Theorems (`analysis.different
 Chinese only — see the Chinese page `nodes/prop.L1-signed.md` and `proofs/`.
 
 
-Cite: `prop.L1-signed` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.L1-signed` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

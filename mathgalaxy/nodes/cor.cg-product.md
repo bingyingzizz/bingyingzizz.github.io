@@ -15,4 +15,4 @@ refs: Le Stum, An introduction to condensed mathematics, §2.3
 ## 说明
 ⚠️ **$Y$ 局部紧不能省**：一般拓扑空间之间的积**不保**商映射，而「$-\times Y$ 保余极限」正是这一条目的等价说法。
 
-引用：`cor.cg-product`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`cor.cg-product`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

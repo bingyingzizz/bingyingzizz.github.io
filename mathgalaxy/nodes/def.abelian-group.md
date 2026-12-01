@@ -11,8 +11,10 @@ layer 10 · 定义 · 代数结构 · 抽象代数
 ## 它能推出什么 / 谁在用它
 - 被 [`def.module-category`](../nodes/def.module-category.md) 模范畴 用
 
+- …另有出边，续页见 [nodes/def.abelian-group.2.md](./def.abelian-group.2.md)
+
 refs: Lang, Algebra, Ch. I；Weibel, An Introduction to Homological Algebra, Ch. 1
 
 > 说明见 `notes/def.abelian-group.md`
 
-引用：`def.abelian-group`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.abelian-group`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

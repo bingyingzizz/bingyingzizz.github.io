@@ -18,4 +18,4 @@ refs: Rudin, Functional Analysis, Ch. 2（Baire 纲与三大定理）
 ## 说明
 **这是 Baire 纲定理的「开集版」**：闭覆盖中那些有内部的成员，其内部之并稠密。完整证明（在非空开集上用 Baire 性）见边 `imp.countable-closed-cover-proof`。
 
-引用：`lem.countable-closed-cover`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.countable-closed-cover`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

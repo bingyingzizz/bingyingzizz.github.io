@@ -1,6 +1,6 @@
 # 数学星图 · 缺口清单（提到了，但没节点 / 没边）
 
-规模：1736 节点 / 4184 连线。本文件由 `tools/build.mjs` 生成，**警告级**，不是硬门。
+规模：1796 节点 / 4346 连线。本文件由 `tools/build.mjs` 生成，**警告级**，不是硬门。
 
 怎么读：
 - **第一节**：`src/data/gaps.js` 里的候选词，正文提到了 N 次，却没有任何节点的名字/别名对得上 ⇒ 这是个洞。
@@ -59,17 +59,22 @@
 ### Hodge 理论　出现 1 次
 `thm.divergence-theorem`
 
-## 二、陈述用到更深的定义却没有边（19 处）
+## 二、陈述用到更深的定义却没有边（25 处）
 
 - `ex.projective-plane`（射影平面 RP² · L20）用到 `def.nonorientable-genus`（不可定向亏格 · L37）　落差 17
+- `def.relative-algebraic-closure`（相对代数闭包 · L15）用到 `def.algebraic-closure`（代数闭包 · L23）　落差 8
 - `def.symplectic-basis`（辛基 · L19）用到 `def.orthonormal-set`（正交基 · L24）　落差 5
 - `def.category-of-topological-spaces`（拓扑空间范畴 · L10）用到 `def.subspace`（子空间 · L14）　落差 4
 - `def.companion-matrix`（友矩阵 · L15）用到 `def.minimal-poly`（极小多项式 · L19）　落差 4
+- `def.separable-element`（可分代数元 · L15）用到 `def.minimal-poly`（极小多项式 · L19）　落差 4
+- `def.annihilator-element`（模元素的零化子 · L12）用到 `def.annihilator`（零化子 · L16）　落差 4
 - `def.companion-matrix`（友矩阵 · L15）用到 `def.char-poly`（特征多项式 · L18）　落差 3
 - `prop.matrix-category`（矩阵范畴 · L13）用到 `def.category-of-vector-spaces`（向量空间范畴 · L15）　落差 2
 - `thm.solvable-quotients`（可解性对子群与商群封闭 · L14）用到 `def.normal-extension`（正规扩张 · L16）　落差 2
 - `thm.riesz-markov`（Riesz–Markov 表示 · L21）用到 `def.signed-measure`（符号测度 · L23）　落差 2
 - `def.algebra-over-ring`（环上的代数 · L12）用到 `def.linear-map`（线性映射 · L14）　落差 2
+- `thm.simple-algebraic-degree`（单生成代数扩张的次数公式 · L17）用到 `def.minimal-poly`（极小多项式 · L19）　落差 2
+- `prop.relative-algebraic-closure-field`（相对代数闭包是中间域 · L21）用到 `def.algebraic-closure`（代数闭包 · L23）　落差 2
 - `def.category-of-groups`（群范畴 · L10）用到 `def.forgetful-functor`（遗忘函子 · L11）　落差 1
 - `def.weak-star-topology`（弱*拓扑 · L24）用到 `def.weak-topology`（弱拓扑 · L25）　落差 1
 - `def.real-metric-space`（实数的度量 · L17）用到 `def.canonical-topology`（标准拓扑 · L17）
@@ -78,6 +83,7 @@
 - `def.category-of-vector-spaces`（向量空间范畴 · L15）用到 `def.quotient-vs`（商空间 · L15）
 - `def.ring`（环 · L10）用到 `def.abelian-group`（阿贝尔群 · L10）
 - `def.cech-complex`（Čech 复形 · L18）用到 `def.bicomplex`（双复形 · L18）
+- `prop.ab-axioms-examples`（AB 公理的例子表 · L21）用到 `def.pontryagin-dual`（Pontryagin 对偶 · L21）
 - `def.divisible-group`（可除群 · L10）用到 `def.abelian-group`（阿贝尔群 · L10）
 - `def.complex-partial`（复偏导数 · L24）用到 `def.directional-derivative`（方向导数 · L24）
 

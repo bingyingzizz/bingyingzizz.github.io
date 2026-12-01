@@ -7,7 +7,7 @@
 每榜前 3 条；完整清单在 `hubs/<榜>.md`（各 20 条）。
 
 ## 基础工具榜
-- **43 / 45** `def.group` 群 · 代数结构
+- **44 / 46** `def.group` 群 · 代数结构
 - **42 / 47** `def.category-of-abelian-groups` 阿贝尔群范畴 · 范畴与图
 - **39 / 47** `def.category-of-sets` 集合范畴 · 范畴与图
 - 全部：`hubs/base.md`

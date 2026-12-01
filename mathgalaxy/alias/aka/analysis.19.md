@@ -1,6 +1,24 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- 莫尔斯引理 → thm.morse-lemma
+
+- 萨德定理 → thm.sard
+
+- 黎曼和 → def.riemann-sum
+
+- 达布判据 → thm.darboux-criterion
+
+- 牛顿–莱布尼茨公式 | 牛顿莱布尼茨公式 → thm.ftc-riemann-part2
+
+- 黎曼可积 → prop.riemann-implies-lebesgue
+
+- 微分 | 可微 → def.total-differential
+
+- 梯度 | ∇ | grad → def.gradient
+
+- 原函数 | 不定积分 | primitive → def.antiderivative
+
 - 正切 | 余切 | 正割 | 余割 | tan | cot | sec | csc → def.tan-cot-sec
 
 - 圆的同调 | 圆的 H1 → ex.h1-circle
@@ -14,17 +32,5 @@
 - Euler 乘积 | 欧拉乘积 → thm.euler-product
 
 - 反三角函数 | 反正弦 | 反余弦 | 反正切 | arcsin | arccos | arctan → def.inverse-trig
-
-- Radon 测度 | 拉东测度 → def.radon-measure
-
-- 集合上的积分 → def.integral-over-set
-
-- 度量连续 | 度量空间之间的连续 | ε-δ 连续 → def.metric-continuity
-
-- 实数度量空间 | R 的度量 | 实数直线 → def.real-metric-space
-
-- Dini 导数 | 导数 | 四个 Dini 导数 → def.dini-derivative
-
-- 弱拓扑 | σ(E,E*) 拓扑 → def.weak-topology
 
 > 续见 alias/aka/analysis.20.md

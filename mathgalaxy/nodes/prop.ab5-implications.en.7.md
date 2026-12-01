@@ -11,5 +11,5 @@ second half — "AB6 and AB4* fail in general" has counterexamples on a general 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.ab5-implications` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.ab5-implications` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

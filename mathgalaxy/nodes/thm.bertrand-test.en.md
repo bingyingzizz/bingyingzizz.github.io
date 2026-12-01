@@ -10,5 +10,5 @@ layer 25 · theorem · cluster Convergence Tests for Series (`analysis.series`) 
 Chinese only — see the Chinese page `nodes/thm.bertrand-test.md` and `proofs/`.
 
 
-Cite: `thm.bertrand-test` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.bertrand-test` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

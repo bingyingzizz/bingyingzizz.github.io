@@ -6,9 +6,8 @@ $$\operatorname{Bil}_{\mathbb{Z}}(M \times N,\ P) \;\cong\; \operatorname{Hom}_{
 
 bilinear maps on the left correspond one-to-one to group homomorphisms on the right.
 
-## Notes · **stale**
-**Proof.** First build the tensor product on free modules: take $\mathbb{Z}\cdot(M \times N)$ (the free abelian group) and quotient by the "bilinear relations"
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
-$$(m + m', n) \sim (m, n) + (m', n), \quad (m, n + n') \sim (m, n) + (m, n'), \quad (am, n) \sim a(m,n) \sim (m, an) ✓$$
 
-> continued in nodes/prop.module-tensor-universal.en.3.md
+Cite: `prop.module-tensor-universal` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

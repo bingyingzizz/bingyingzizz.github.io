@@ -10,5 +10,5 @@ English entry · root `../`
 Wikipedia: https://en.wikipedia.org/wiki/Fubini%27s_theorem · Mathlib: https://leanprover-community.github.io/mathlib4_docs/Mathlib/MeasureTheory/Integral/Prod.html
 
 
-Cite: `thm.fubini-tonelli` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.fubini-tonelli` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

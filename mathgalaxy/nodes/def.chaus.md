@@ -18,4 +18,4 @@ refs: Le Stum, An introduction to condensed mathematics, §2.1–2.2
 
 > 说明见 `notes/def.chaus.md`
 
-引用：`def.chaus`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.chaus`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -10,5 +10,5 @@ layer 8 · definition · cluster Order Structures (`order.structure`) · Order T
 Chinese only — see the Chinese page `nodes/def.bound.md` and `proofs/`.
 
 
-Cite: `def.bound` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.bound` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

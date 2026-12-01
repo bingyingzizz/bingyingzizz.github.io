@@ -14,4 +14,4 @@ refs: 泛函分析讲义（用户手写笔记，2026-11-09）；Rudin, Functiona
 
 > 说明见 `notes/thm.complemented-subspace-criterion.md`
 
-引用：`thm.complemented-subspace-criterion`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.complemented-subspace-criterion`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

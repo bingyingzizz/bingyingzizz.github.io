@@ -9,5 +9,5 @@ the sign being determined by "how many were replaced" (that is, the parity of $\
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `lem.gauss-qr` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.gauss-qr` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

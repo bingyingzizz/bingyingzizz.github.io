@@ -15,4 +15,4 @@ refs: Drozd–Kirichenko, Finite Dimensional Algebras
 
 > 说明见 `notes/lem.iso-factorization.md`
 
-引用：`lem.iso-factorization`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.iso-factorization`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

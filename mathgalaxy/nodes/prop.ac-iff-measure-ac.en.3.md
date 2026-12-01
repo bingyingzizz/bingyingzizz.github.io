@@ -15,5 +15,5 @@ Since $\varepsilon$ is arbitrary, $\mu_F(E) = 0$.
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.ac-iff-measure-ac` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.ac-iff-measure-ac` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

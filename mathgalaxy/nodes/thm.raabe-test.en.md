@@ -13,7 +13,7 @@ Let $a_n>0$ and $R=\lim_{n\to\infty} n\Bigl(\frac{a_n}{a_{n+1}}-1\Bigr)$. Then
 3. if $R=1$, the test is inconclusive.
 
 ## Notes · **draft**
-**Relation to Kummer's test**: take $c_n=n$ in Kummer's test; then
+**Relation to Kummer's test**: take $c_n=n$ in Kummer's test. Then
 
 $$K_n=c_n\frac{a_n}{a_{n+1}}-c_{n+1}=n\frac{a_n}{a_{n+1}}-(n+1)=n\Bigl(\frac{a_n}{a_{n+1}}-1\Bigr)-1\to R-1 .$$
 

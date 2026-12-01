@@ -2,11 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.lc-ab-preabelian)　·　[Chinese page (authoritative)](./prop.lc-ab-preabelian.md)
 
-## Notes · **stale**
-⭐ This shows that the category of topological abelian groups **lacks the structure needed** for homological algebra. This motivates passing to condensed abelian groups, which form a Grothendieck category with the requisite structure.
+The identity on the underlying group $\mathbb{R}^{\mathrm{disc}} \to \mathbb{R}$ is a continuous bijection, hence both monic and epic, but not an isomorphism of topological groups. Its cokernel is zero, so the kernel of its cokernel is the identity on $\mathbb{R}$. The original morphism is not that kernel up to an isomorphism over the target. In particular, it is not strict.
 
-**Why having kernels and cokernels is insufficient.** In an abelian category, every monomorphism is the kernel of some morphism. Equivalently, it is isomorphic to the kernel of its cokernel, or **strict**.
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
-$\mathbb{R}^{\mathrm{disc}} \to \mathbb{R}$ is a monomorphism (it is isomorphic to its image), but its cokernel is $0$. The entire image is quotiented out in the cokernel.
 
-> continued in nodes/prop.lc-ab-preabelian.en.4.md
+Cite: `prop.lc-ab-preabelian` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

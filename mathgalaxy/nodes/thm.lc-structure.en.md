@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.lc-structure)　·　[Chinese page (authoritative)](./thm.lc-structure.md)
 
-> English: **stale** · stale fields: notes (the Chinese wording changed since this translation); the Chinese page is authoritative.
-> fields: statement draft · notes stale · name derived
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
 layer 20 · theorem · cluster Topological Abelian Groups (`cond.topo`) · Condensed Mathematics / Topology
 
@@ -13,5 +12,7 @@ Let $M$ be a **locally compact Hausdorff abelian group**. Then $M$ contains an *
 $$V \oplus K,$$
 
 where $V$ is a **finite-dimensional real vector space** (viewed as an additive group) and $K$ is a **compact Hausdorff abelian group**.
+
+Equivalently, there is an exact sequence
 
 > continued in nodes/thm.lc-structure.en.2.md

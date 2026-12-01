@@ -1,34 +1,42 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 矩阵范数 → def.matrix-norm
+- 向量空间的张量积 → def.tensor-product-vs
 
-- 最小二乘 → thm.least-squares
+- 外幂 → def.exterior-power
 
-- 伪逆 → def.pseudoinverse
+- 对称代数 → def.symmetric-algebra
 
-- 域扩张 | 扩域 | 次数 | K over F → def.field-extension
+- 置换群与对称群 → def.permutation-group
 
-- 代数元 | 超越元 | 极小多项式 → def.algebraic-element
+- 符号与交错群 → def.alternating-group
 
-- 代数扩张 | 超越扩张 → def.algebraic-extension
+- 循环群 → def.cyclic-group
 
-- 分裂域 | 分解域 → def.splitting-field
+- 单群 → def.simple-group
 
-- 同构延拓 | 域同构延拓 | isomorphism extension → lem.isomorphism-extension
+- 合成列 → def.composition-series
 
-- 分裂域存在 | 分裂域的存在性 | splitting field exists → thm.splitting-field-exists
+- 可解群 → def.solvable-group
 
-- 分裂域唯一 | 分裂域的唯一性 | splitting field unique → thm.splitting-field-unique
+- 整环（另一种叫法） | 无零因子环 → def.int-domain
 
-- 正规扩张 | 正规扩域 → def.normal-extension
+- 不可约元 | 素元 | 相伴元 → def.irreducible-element
 
-- 可分扩张 | 不可分扩张 → def.separable-extension
+- 最大公因子整环 | 最大公因子的整环 → def.gcd-domain
 
-- 伽罗瓦群 | Galois 群 | F-自同构 → def.galois-group
+- Bézout 整环 | 裴蜀整环 | 贝祖整环 | 贝祖域 → def.bezout-domain
 
-- 伽罗瓦扩张 | Galois 扩张 → def.galois-extension
+- 欧几里得整环 | 欧氏整环 → def.euclidean-domain
 
-- 伽罗瓦基本定理 | 伽罗瓦对应 | 基本定理（Galois） → thm.galois-correspondence
+- 主理想整环 | PID → def.pid
+
+- 唯一分解整环 | UFD → def.ufd
+
+- 互素理想 | 互极大理想 → def.comaximal
+
+- 中国剩余定理（环论） | 互素理想分解 → thm.crt-rings
+
+- 埃塔勒层 | 平展层 → def.etale-sheaf
 
 > 续见 alias/aka/algebra.12.md

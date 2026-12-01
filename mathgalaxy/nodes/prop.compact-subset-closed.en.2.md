@@ -2,6 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.compact-subset-closed)　·　[Chinese page (authoritative)](./prop.compact-subset-closed.md)
 
-Putting this together with “$X$ is complete” prepares the **subset** characterisation of compactness below: that result uses “$A$ compact $\implies A$ closed” and “$A$ closed $X$ complete $\implies A$ complete”.
+This observation, together with completeness of $X$, prepares the next compactness criterion for subsets: it uses both compactness implying closedness and a closed subset of a complete metric space being complete.
 
-> continued in nodes/prop.compact-subset-closed.en.3.md
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
+
+
+Cite: `prop.compact-subset-closed` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

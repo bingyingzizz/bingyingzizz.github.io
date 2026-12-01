@@ -10,5 +10,5 @@ layer 30 · theorem · cluster Mean Value Theorems and Taylor (`analysis.mvt`) �
 Chinese only — see the Chinese page `nodes/thm.elementary-derivatives.md` and `proofs/`.
 
 
-Cite: `thm.elementary-derivatives` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.elementary-derivatives` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -10,5 +10,5 @@ layer 28 · proposition · cluster Mean Value Theorems and Taylor (`analysis.mvt
 Chinese only — see the Chinese page `nodes/prop.derivative-monotone.md` and `proofs/`.
 
 
-Cite: `prop.derivative-monotone` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.derivative-monotone` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

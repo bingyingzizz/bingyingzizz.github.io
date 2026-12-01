@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`def.quotient-representation`](../nodes/def.quotient-representation.md) 商表示 用
+- 被 [`cor.tensor-quotient`](../nodes/cor.tensor-quotient.md) 商环与模的张量积 用

@@ -10,5 +10,5 @@ layer 39 · definition · cluster Theory of Surfaces (`diffgeom.surface`) · Dif
 Chinese only — see the Chinese page `nodes/def.mean-curvature.md` and `proofs/`.
 
 
-Cite: `def.mean-curvature` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.mean-curvature` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

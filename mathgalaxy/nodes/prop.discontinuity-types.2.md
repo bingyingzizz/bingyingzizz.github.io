@@ -1,10 +1,7 @@
 # 间断点分类　`prop.discontinuity-types`　·　续页（第 2 页）
 [在星图里打开](../#n=prop.discontinuity-types)　·　第 1 页 [nodes/prop.discontinuity-types.md](./prop.discontinuity-types.md)
 
-## 陈述（续）
-- **可去间断**：两个单侧极限相等（记公共值 $L$）。此时把 $f(x_0)$ 改定义为 $L$ 就连续了；
-- **跳跃间断**：两个单侧极限不相等，差 $f(x_0^{+}) - f(x_0^{-})$ 叫**跳跃**。
-
-**第二类**：至少有一个单侧极限不存在，或为 $\pm\infty$。
-
-> 续见 [nodes/prop.discontinuity-types.3.md](./prop.discontinuity-types.3.md)
+## 为什么成立（入边，证明在 proofs/）（续）
+- [`def.limit-point`](../nodes/def.limit-point.md) 聚点 + [`def.continuous`](../nodes/def.continuous.md) 连续（ε-δ 判据） + [`def.interior`](../nodes/def.interior.md) 内部：imp.discontinuity-types　[proofs/imp.discontinuity-types.md](../proofs/imp.discontinuity-types.md)
+- [`def.continuous`](../nodes/def.continuous.md) 连续（ε-δ 判据）：用到了定义 连续（ε-δ 判据）　[proofs/dep.continuous-discontinuity.md](../proofs/dep.continuous-discontinuity.md)
+- [`def.function-limit-onesided`](../nodes/def.function-limit-onesided.md) 单侧极限：用到了定义 单侧极限　[proofs/dep.gap-discontinuity-types-function-limit-onesided.md](../proofs/dep.gap-discontinuity-types-function-limit-onesided.md)

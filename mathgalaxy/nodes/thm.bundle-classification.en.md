@@ -10,5 +10,5 @@ layer 36 · theorem · cluster Characteristic Classes (`diffgeom.characteristic`
 Chinese only — see the Chinese page `nodes/thm.bundle-classification.md` and `proofs/`.
 
 
-Cite: `thm.bundle-classification` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.bundle-classification` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

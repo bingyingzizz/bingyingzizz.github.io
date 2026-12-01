@@ -10,5 +10,5 @@ layer 28 · theorem · cluster Product Measures and Fubini (`analysis.product`) 
 Chinese only — see the Chinese page `nodes/thm.fubini-complete.md` and `proofs/`.
 
 
-Cite: `thm.fubini-complete` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.fubini-complete` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

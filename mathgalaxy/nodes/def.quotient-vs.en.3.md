@@ -13,5 +13,5 @@ On the group side the counterpart is "normal subgroup"; here every subspace is a
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.quotient-vs` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.quotient-vs` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

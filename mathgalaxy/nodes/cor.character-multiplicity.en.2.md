@@ -9,5 +9,5 @@ Taking the inner product with $\chi_{V_i}$ and using orthogonality $\langle\chi_
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `cor.character-multiplicity` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.character-multiplicity` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

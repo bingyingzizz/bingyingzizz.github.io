@@ -25,4 +25,4 @@ refs: Hoffman–Kunze, Linear Algebra, Ch. 8；Roman, Advanced Linear Algebra, C
 
 > 说明见 `notes/def.inner-product.md`
 
-引用：`def.inner-product`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.inner-product`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

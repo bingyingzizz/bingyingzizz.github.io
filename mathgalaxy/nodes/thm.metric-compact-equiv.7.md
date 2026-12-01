@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`cor.heine-borel`](../nodes/cor.heine-borel.md) 有界闭 ⟺ 紧（ℝⁿ）
+- ⇒ [`thm.p-adic-compact`](../nodes/thm.p-adic-compact.md) p 进整数环紧致

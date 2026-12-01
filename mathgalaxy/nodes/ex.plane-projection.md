@@ -19,4 +19,4 @@ refs: Strang, Linear Algebra and Its Applications, §4.2
 
 > 说明见 `notes/ex.plane-projection.md`
 
-引用：`ex.plane-projection`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`ex.plane-projection`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

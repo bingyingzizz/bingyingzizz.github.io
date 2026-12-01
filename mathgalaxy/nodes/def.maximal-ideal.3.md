@@ -5,3 +5,4 @@
 - 被 [`prop.prime-ideal`](../nodes/prop.prime-ideal.md) 素理想与极大理想 用
 - ⇒ [`def.prime-ideal`](../nodes/def.prime-ideal.md) 素理想
 - 被 [`def.irreducible-poly`](../nodes/def.irreducible-poly.md) 不可约多项式 用
+- 被 [`prop.pid-prime-maximal`](../nodes/prop.pid-prime-maximal.md) PID 的非零素理想是极大理想 用

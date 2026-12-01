@@ -16,4 +16,4 @@ refs: Le Stum, An introduction to condensed mathematics, §3.1–3.2
 ## 说明
 这两条在 $\mathbf{Set}$ 里也对，但在层范畴里**不是自动的**，要证。它们恰好就是**预拓扑斯（pretopos）**公理的内容 —— 所以这个位置正是从「层」走向「拓扑斯」的接口。
 
-引用：`prop.sheaf-mono-epi-iso`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.sheaf-mono-epi-iso`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

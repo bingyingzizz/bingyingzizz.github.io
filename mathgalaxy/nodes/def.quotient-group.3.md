@@ -9,3 +9,4 @@
 - 被 [`thm.first-iso`](../nodes/thm.first-iso.md) 第一同构定理（Noether） 用
 - 被 [`def.ideal`](../nodes/def.ideal.md) 理想 用
 - 被 [`prop.abelianization`](../nodes/prop.abelianization.md) 交换化 用
+- 被 [`thm.second-group-iso`](../nodes/thm.second-group-iso.md) 群的第二同构定理 用

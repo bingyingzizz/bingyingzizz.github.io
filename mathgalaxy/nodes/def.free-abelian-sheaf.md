@@ -24,4 +24,4 @@ refs: Le Stum, An introduction to condensed mathematics, Exercise 5.18, Exercise
 
 > 说明见 `notes/def.free-abelian-sheaf.md`
 
-引用：`def.free-abelian-sheaf`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.free-abelian-sheaf`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

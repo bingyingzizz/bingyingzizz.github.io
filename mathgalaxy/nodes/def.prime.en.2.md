@@ -9,5 +9,5 @@ $1$ is not prime: otherwise unique factorization would fail ($6 = 2\cdot 3 = 1\c
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.prime` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.prime` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -17,4 +17,4 @@ refs: Folland, Real Analysis, Prop. 6.4
 ## 说明
 ⭐ 这条说的是：**中间的 $L^q$ 可以被两端的 $L^p$ 与 $L^r$ 分担** —— 「大的部分」交给小的指数管，「小的部分」交给大的指数管。
 
-引用：`prop.lq-in-lp-plus-lr`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.lq-in-lp-plus-lr`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

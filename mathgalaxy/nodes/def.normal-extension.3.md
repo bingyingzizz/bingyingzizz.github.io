@@ -3,3 +3,5 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`def.galois-extension`](../nodes/def.galois-extension.md) 伽罗瓦扩张 用
+- ⇒ [`thm.normal-splitting`](../nodes/thm.normal-splitting.md) 有限正规扩张的分裂域刻画
+- 被 [`cor.normal-upstairs`](../nodes/cor.normal-upstairs.md) 正规扩张扩大基域仍正规 用

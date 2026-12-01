@@ -19,4 +19,4 @@ refs: Lang, Algebra, Ch. III；Atiyah–Macdonald, Introduction to Commutative A
 
 > 说明见 `notes/def.module-hom.md`
 
-引用：`def.module-hom`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.module-hom`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

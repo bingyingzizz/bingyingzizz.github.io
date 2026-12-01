@@ -10,5 +10,5 @@ Hence the inner product is $\delta_{12}$.
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.character-orthogonality` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.character-orthogonality` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

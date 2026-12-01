@@ -4,10 +4,10 @@
 中心天体 def.condensed-abelian-group　·　8 个节点　·　根 `../`
 
 - def.condensed-abelian-group　凝聚态阿贝尔群　layer 21
-- prop.condab-section　截面函子保极限余极限　layer 21
-- thm.condab-ab　凝聚态阿贝尔群满足 AB6 与 AB4*　layer 22
-- lem.stonean-projective　Stonean 给出有限表现投射对象　layer 22
 - prop.condab-generated　CondAb 由有限表现投射对象生成　layer 22
 - prop.discrete-functor-coproduct　离散函子保直和　layer 22
 - prop.cond-quotient-topological　商群在凝聚态意义下一致　layer 22
+- prop.condab-section　截面函子保极限余极限　layer 23
+- thm.condab-ab　凝聚态阿贝尔群满足 AB6 与 AB4*　layer 24
+- lem.stonean-projective　Stonean 给出有限表现投射对象　layer 24
 - prop.banach-as-condensed　Banach 空间都是凝聚态阿贝尔群　layer 26

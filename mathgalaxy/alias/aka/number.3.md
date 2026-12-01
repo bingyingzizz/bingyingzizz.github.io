@@ -1,34 +1,34 @@
 # 别名 → 节点 · 数论
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../number.md`
 
-- 阶整除 φ(n) | 阶整除群阶 → thm.order-divides-phi
+- 除数公式 | 因数和公式 → thm.divisor-formula
 
-- 原根 | 本原根 → def.primitive-root
+- 莫比乌斯和恒等式 | μ 的和 → thm.mu-sum
 
-- 模素数原根存在 | 单位群循环 → thm.primitive-root-exists
+- 莫比乌斯反演公式 → thm.mobius-inversion
 
-- 离散对数 | 指标 → def.discrete-log
+- 素数计数函数 | 切比雪夫函数 | Чебышёв 函数 → def.prime-counting
 
-- profinite 整数 | Z hat | ℤ̂ → def.profinite-integers
+- 切比雪夫估计 | π(x) 的初等界 → thm.chebyshev-estimate
 
-- 黎曼 zeta 函数 | zeta 函数 | ζ 函数 → def.riemann-zeta
+- 伯特兰假设 | 伯特兰公设 → thm.bertrand
 
-- Euler 乘积 | 欧拉乘积 → thm.euler-product
+- 素数分布定理 | PNT → thm.prime-number-theorem
 
-- 狄利克雷特征标 → def.dirichlet-character
+- 莫比乌斯函数 | μ 函数 → def.mobius-function
 
-- Newman 解析定理 → lem.newman-tauberian
+- 二次剩余 | 二次非剩余 → def.quadratic-residue
 
-- ψ–θ 关系 | Chebyshev psi theta | psi theta sum → lem.psi-theta-sum
+- 勒让德符号 | 二次特征 → def.legendre-symbol
 
-- ψ 与 θ 差 o(x) | psi minus theta | psi theta difference → lem.psi-theta-asymptotic
+- 欧拉判别法 | Euler 判别条件 → thm.euler-criterion
 
-- θ 与 π 的 Abel 变换 | Abel transform theta pi → lem.abel-theta-pi
+- 高斯引理（二次剩余） | Gauss 引理（二次剩余） → lem.gauss-qr
 
-- θ 与 π 渐近等价 | theta pi equivalence → lem.theta-pi-equivalence
+- 二次互反律 | 互反定律 → thm.quadratic-reciprocity
 
-- ζ 亚纯延拓 | zeta meromorphic continuation → prop.zeta-continuation
+- 雅可比符号 | Jacobi 记号 → def.jacobi-symbol
 
-- ζ 在 Re s=1 无零点 | zeta no zeros on Re 1 → thm.zeta-no-zeros-line1
+- Jacobi 符号的计算法则 | 雅可比符号 | 雅可比符号计算法则 → thm.jacobi-laws
 
-见 `../../alias.md`。
+> 续见 alias/aka/number.4.md

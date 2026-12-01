@@ -8,5 +8,5 @@ The dimension of the regular representation is $|G|$. For the character formula:
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `ex.regular-representation` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `ex.regular-representation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

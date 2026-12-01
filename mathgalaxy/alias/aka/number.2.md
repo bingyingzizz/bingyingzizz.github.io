@@ -1,34 +1,40 @@
 # 别名 → 节点 · 数论
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../number.md`
 
-- 莫比乌斯和恒等式 | μ 的和 → thm.mu-sum
+- The p-adic integers form a subring → prop.p-adic-integers-ring
 
-- 莫比乌斯反演公式 → thm.mobius-inversion
+- a|b | 整除关系 → def.divides
 
-- 素数计数函数 | 切比雪夫函数 | Чебышёв 函数 → def.prime-counting
+- 带余除法（整数） | 余数定理 → thm.int-division
 
-- 切比雪夫估计 | π(x) 的初等界 → thm.chebyshev-estimate
+- 欧几里得算法 | 辗转相除法 → thm.euclid-algorithm
 
-- 伯特兰假设 | 伯特兰公设 → thm.bertrand
+- gcd | 最大公约数 → def.gcd
 
-- 素数分布定理 | PNT → thm.prime-number-theorem
+- 裴蜀等式 | Bézout 等式 | 贝祖等式 | 贝祖 → thm.bezout
 
-- 莫比乌斯函数 | μ 函数 → def.mobius-function
+- 质数 | 素元素 → def.prime
 
-- 二次剩余 | 二次非剩余 → def.quadratic-residue
+- 素数无穷 | 素数无限多 → thm.euclid-infinite-primes
 
-- 勒让德符号 | 二次特征 → def.legendre-symbol
+- 唯一分解定理 | 质因数分解 → thm.fundamental-arithmetic
 
-- 欧拉判别法 | Euler 判别条件 → thm.euler-criterion
+- 同余关系 | 模 n 同余 → def.congruence
 
-- 高斯引理（二次剩余） | Gauss 引理（二次剩余） → lem.gauss-qr
+- 整数模 n | Z/nZ | 剩余类 → def.zmodn
 
-- 二次互反律 | 互反定律 → thm.quadratic-reciprocity
+- 孙子定理 | CRT → thm.crt
 
-- 雅可比符号 | Jacobi 记号 → def.jacobi-symbol
+- 欧拉函数 | phi 函数 → def.euler-phi
 
-- Jacobi 符号的计算法则 | 雅可比符号 | 雅可比符号计算法则 → thm.jacobi-laws
+- 欧拉定理（同余） | Euler 同余定理 → thm.euler-theorem
 
-- 模 n 的阶 | 元素的阶 → def.order-mod-n
+- 费马小定理 → thm.fermat-little
+
+- 威尔逊定理 → cor.wilson
+
+- 积性 | 乘性函数 → def.multiplicative-function
+
+- 除数函数 | 因子个数函数 | 因数和函数 → def.divisor-function
 
 > 续见 alias/aka/number.3.md

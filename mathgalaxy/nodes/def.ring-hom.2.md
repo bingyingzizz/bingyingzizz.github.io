@@ -10,3 +10,5 @@
 - ⇒ [`prop.ring-tensor-coproduct`](../nodes/prop.ring-tensor-coproduct.md) 交换环的纤维余积是张量积
 - 被 [`def.category-of-rings`](../nodes/def.category-of-rings.md) 环范畴 用
 - 被 [`def.category-of-algebras`](../nodes/def.category-of-algebras.md) R-代数范畴 用
+- ⇒ [`prop.prime-preimage`](../nodes/prop.prime-preimage.md) 素理想的逆像
+- 被 [`lem.field-hom-injective`](../nodes/lem.field-hom-injective.md) 保单位域同态为单射 用

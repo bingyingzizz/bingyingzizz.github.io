@@ -8,5 +8,5 @@ This connects two ways of describing representability. A universal element descr
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.represented-criterion` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.represented-criterion` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

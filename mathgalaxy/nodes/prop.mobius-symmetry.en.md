@@ -10,5 +10,5 @@ layer 28 · proposition · cluster Conformal Maps and Normal Families (`analysis
 Chinese only — see the Chinese page `nodes/prop.mobius-symmetry.md` and `proofs/`.
 
 
-Cite: `prop.mobius-symmetry` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.mobius-symmetry` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

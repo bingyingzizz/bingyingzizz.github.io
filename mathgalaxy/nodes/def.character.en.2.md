@@ -8,5 +8,5 @@ The trace is basis-independent, so $\chi_\theta$ is well defined. Characters are
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.character` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.character` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

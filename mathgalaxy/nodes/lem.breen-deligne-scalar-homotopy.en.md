@@ -10,5 +10,5 @@ layer 23 · lemma · cluster Breen-Deligne Spectral Sequences (`cond.ss`) · Con
 Chinese only — see the Chinese page `nodes/lem.breen-deligne-scalar-homotopy.md` and `proofs/`.
 
 
-Cite: `lem.breen-deligne-scalar-homotopy` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.breen-deligne-scalar-homotopy` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

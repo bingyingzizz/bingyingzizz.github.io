@@ -2,11 +2,7 @@
 English entry · root `../`
 [in graph](../#n=lem.k-bounded-completion)　·　[Chinese page (authoritative)](./lem.k-bounded-completion.md)
 
-Then $M^{\bullet}$ is boundedly exact at $M^{n}$ with bound $K$ $\iff$ $\widehat{M}^{\bullet}$ is boundedly exact at $\widehat{M}^{n}$ with bound $K$.
-
-## Notes · **stale**
-**Purpose**: This reduces the general seminormed case **to the Banach case**. Proving subsequent theorems for Banach groups therefore suffices for the general case.
-
-**Why it holds**.
+## Notes · **draft**
+Bounded differentials send zero-seminorm subgroups to zero-seminorm subgroups, so one first takes Hausdorff quotients without changing either side of the inequality. The resulting groups embed isometrically and densely into their completions; the bounded extensions of the differentials are unique, and density preserves the complex identities. See the proof edge for estimates in both directions. The result concerns $K$-bounded exactness, not preservation or reflection of ordinary exactness under completion.
 
 > continued in nodes/lem.k-bounded-completion.en.3.md

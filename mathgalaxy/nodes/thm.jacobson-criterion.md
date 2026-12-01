@@ -16,4 +16,4 @@ refs: Lang, Algebra (GTM 211)
 ## 说明
 证明见边 `imp.jacobson`：先证 $J(A)$ 零化每个不可约模；再证它是双边理想；最后由「极大左理想的有限交」证明 $J(A)=0$ 与正则模半单等价。
 
-引用：`thm.jacobson-criterion`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.jacobson-criterion`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

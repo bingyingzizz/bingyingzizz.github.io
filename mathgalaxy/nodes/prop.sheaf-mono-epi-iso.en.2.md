@@ -8,5 +8,5 @@ These two also hold in $\mathbf{Set}$, but in a category of sheaves they are **n
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.sheaf-mono-epi-iso` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.sheaf-mono-epi-iso` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

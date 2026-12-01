@@ -1,6 +1,22 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- 可积 | L1 | L¹ | integrable | Lebesgue 可积 | 勒贝格可积 → def.integrable
+
+- Fatou 推论 | 法图推论 → cor.fatou
+
+- L1 是向量空间 → prop.L1-vector-space
+
+- 积分绝对值不等式 → prop.integral-abs-ineq
+
+- 支撑 σ-有限 → prop.L1-support-sigma-finite
+
+- 两个函数积分处处相同 → prop.integrals-equal-iff
+
+- 控制收敛 | DCT | dominated convergence | Lebesgue 控制收敛定理 | 积分与极限交换 | 控制函数 | 控制函数可积 → thm.dct
+
+- L1 逐项积分 | L1 的级数积分 → thm.termwise-L1
+
 - L1 逼近 | L1 里的逼近 → thm.approximation-L1
 
 - 积分号下求导 | 交换极限与积分 | differentiation under the integral sign | 积分和极限换顺序 → thm.differentiate-under-integral
@@ -12,19 +28,5 @@
 - 积 σ代数的生成基 → prop.product-sigma-base
 
 - 可数积的生成 → prop.product-sigma-generated
-
-- 截口可测 | sections of measurable sets and functions → prop.section-measurable
-
-- 可数积的 Borel 代数 → cor.borel-product
-
-- 乘积测度 | product measure → def.product-measure
-
-- 乘积测度由截口给出 → thm.product-measure-sections
-
-- 乘积测度不完备 → prop.product-incomplete
-
-- Fubini | Tonelli | 富比尼 | 富比尼定理 | 交换积分次序 | 重积分换序 | 托内利 | 托内利定理 | 富比尼-托内利定理 → thm.fubini-tonelli
-
-- 完备情形的 Fubini → thm.fubini-complete
 
 > 续见 alias/aka/analysis.8.md

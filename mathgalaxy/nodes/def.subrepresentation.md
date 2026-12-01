@@ -21,4 +21,4 @@ refs: Serre, Linear Representations of Finite Groups (GTM 42), Part I
 对群表示，子表示恰是 $G$-不变子空间。
 商表示另立节点。
 
-引用：`def.subrepresentation`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.subrepresentation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

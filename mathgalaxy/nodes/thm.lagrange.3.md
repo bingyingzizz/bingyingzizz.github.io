@@ -7,3 +7,6 @@
 - ⇒ [`thm.order-divides-phi`](../nodes/thm.order-divides-phi.md) 阶整除 Euler 函数
 - ⇒ [`thm.galois-correspondence`](../nodes/thm.galois-correspondence.md) 伽罗瓦基本定理
 - ⇒ [`thm.galois-correspondence`](../nodes/thm.galois-correspondence.md) 伽罗瓦基本定理
+- ⇒ [`cor.finite-field-separable`](../nodes/cor.finite-field-separable.md) 有限域扩张可分
+- ⇒ [`thm.finite-field-subfield`](../nodes/thm.finite-field-subfield.md) 有限域的子域判据
+- ⇒ [`thm.finite-field-existence`](../nodes/thm.finite-field-existence.md) 有限域的存在与唯一性

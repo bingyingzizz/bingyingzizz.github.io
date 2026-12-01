@@ -19,4 +19,4 @@ refs: Serre, Linear Representations of Finite Groups (GTM 42), Part I
 由 prop.character-operations (1)，$\chi_V=\sum_j n_j\chi_{V_j}$。
 与 $\chi_{V_i}$ 作内积，并用正交性 $\langle\chi_{V_j},\chi_{V_i}\rangle=\delta_{ji}$，得 $\langle\chi_V,\chi_{V_i}\rangle=n_i$。
 
-引用：`cor.character-multiplicity`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`cor.character-multiplicity`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

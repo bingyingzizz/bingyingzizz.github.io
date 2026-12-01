@@ -10,5 +10,5 @@ layer 12 · corollary · cluster Divisibility and Congruences (`number.basic`) �
 Chinese only — see the Chinese page `nodes/cor.wilson.md` and `proofs/`.
 
 
-Cite: `cor.wilson` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.wilson` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

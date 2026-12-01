@@ -11,5 +11,5 @@ This is a branched covering of degree $2$ with branch points $0$ and $\infty$ (a
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.branched-cover` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.branched-cover` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

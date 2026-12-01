@@ -10,5 +10,5 @@ layer 15 · proposition · cluster Stone and Stonean Spaces (`topo.stone`) · To
 Chinese only — see the Chinese page `nodes/prop.totally-disconnected-subspace.md` and `proofs/`.
 
 
-Cite: `prop.totally-disconnected-subspace` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.totally-disconnected-subspace` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

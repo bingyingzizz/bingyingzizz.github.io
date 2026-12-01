@@ -10,5 +10,5 @@ layer 21 · proposition · cluster The Fundamental Group (`topology.fg`) · Topo
 Chinese only — see the Chinese page `nodes/prop.pi1-group.md` and `proofs/`.
 
 
-Cite: `prop.pi1-group` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.pi1-group` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

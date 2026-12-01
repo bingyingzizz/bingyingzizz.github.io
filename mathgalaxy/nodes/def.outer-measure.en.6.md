@@ -2,6 +2,11 @@
 English entry · root `../`
 [in graph](../#n=def.outer-measure)　·　[Chinese page (authoritative)](./def.outer-measure.md)
 
-s an **inequality**: an outer measure is **not** additive (additivity on disjoint unions is what makes it a measure, and that is an extra conclusion on Carathéodory-measurable sets).
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
-> continued in nodes/def.outer-measure.en.7.md
+## Elsewhere
+Wikipedia: https://en.wikipedia.org/wiki/Outer_measure · nLab: https://ncatlab.org/nlab/show/outer+measure
+
+
+Cite: `def.outer-measure` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

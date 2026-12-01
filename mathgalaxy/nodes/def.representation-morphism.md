@@ -19,4 +19,4 @@ intertwiner 的核与像都是子表示。
 $\operatorname{End}_A(V)=\operatorname{Hom}_A(V,V)$ 是 $F$-代数；Schur 引理将对不可约 $V$ 描述它。
 对 $A=F[G]$，intertwiner 恰是 $G$-等变映射。
 
-引用：`def.representation-morphism`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.representation-morphism`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

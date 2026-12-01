@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.nth-root`](../nodes/thm.nth-root.md) n 次方根
+- ⇒ [`thm.finite-field-existence`](../nodes/thm.finite-field-existence.md) 有限域的存在与唯一性

@@ -17,4 +17,4 @@ refs: Rudin, Functional Analysis, Ch. 3 · weak topology；Brezis, Functional An
 
 > 说明见 `notes/def.weak-topology.md`
 
-引用：`def.weak-topology`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.weak-topology`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

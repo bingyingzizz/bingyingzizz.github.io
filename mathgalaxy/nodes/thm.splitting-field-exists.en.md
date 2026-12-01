@@ -11,5 +11,5 @@ names: `splitting field exists` (short) · `splitting field existence` (full)
 Chinese only — see the Chinese page `nodes/thm.splitting-field-exists.md` and `proofs/`.
 
 
-Cite: `thm.splitting-field-exists` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.splitting-field-exists` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -11,3 +11,5 @@
 - 被 [`thm.real-ordered-field`](../nodes/thm.real-ordered-field.md) ℝ 是完备有序域 用
 - ～弱边 [`def.null-set`](../nodes/def.null-set.md) 零集与完备
 - 被 [`def.banach-ab-group`](../nodes/def.banach-ab-group.md) Banach 阿贝尔群 用
+
+> 续见 [nodes/def.complete.5.md](./def.complete.5.md)

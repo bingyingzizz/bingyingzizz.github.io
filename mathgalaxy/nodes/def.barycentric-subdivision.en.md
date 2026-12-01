@@ -10,5 +10,5 @@ layer 19 · definition · cluster Homology Groups (`topology.homology`) · Topol
 Chinese only — see the Chinese page `nodes/def.barycentric-subdivision.md` and `proofs/`.
 
 
-Cite: `def.barycentric-subdivision` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.barycentric-subdivision` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

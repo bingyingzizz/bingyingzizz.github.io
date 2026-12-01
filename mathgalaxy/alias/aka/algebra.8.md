@@ -1,44 +1,46 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 二次型 → def.quadratic-form
+- 行列式的乘性 → thm.det-multiplicative
 
-- 双线性型 → def.bilinear-form
+- K[x] 是唯一分解整环 → thm.poly-ufd
 
-- 向量空间的张量积 → def.tensor-product-vs
+- 张量 ⊣ 内 Hom → prop.tensor-hom-adjunction
 
-- 外幂 → def.exterior-power
+- 类方程 → thm.class-equation
 
-- 对称代数 → def.symmetric-algebra
+- 维数良定义 → thm.dimension
 
-- 置换群与对称群 → def.permutation-group
+- 行秩 = 列秩 → thm.rank-row-col
 
-- 符号与交错群 → def.alternating-group
+- 极小多项式 → def.minimal-poly
 
-- 循环群 → def.cyclic-group
+- 行列式 = 最高外幂上的作用 → thm.det-as-exterior
 
-- 单群 → def.simple-group
+- 可解性对子群与商群封闭 → thm.solvable-quotients
 
-- 合成列 → def.composition-series
+- 对称群的可解性 → prop.sn-solvable
 
-- 可解群 → def.solvable-group
+- Steinitz 交换引理 | 施泰尼茨交换引理 | 施泰尼茨 → thm.steinitz
 
-- 整环（另一种叫法） | 无零因子环 → def.int-domain
+- M_n(K) 是环 → thm.matrix-ring
 
-- 不可约元 | 素元 | 相伴元 → def.irreducible-element
+- 基变换与相似 → thm.change-of-basis
 
-- 最大公因子整环 | 最大公因子的整环 → def.gcd-domain
+- 多重线性型 → def.multilinear-form
 
-- Bézout 整环 | 裴蜀整环 | 贝祖整环 | 贝祖域 → def.bezout-domain
+- 诱导范数与距离 → def.induced-norm
 
-- 欧几里得整环 | 欧氏整环 → def.euclidean-domain
+- 群作用 → def.group-action
 
-- 主理想整环 | PID → def.pid
+- Cayley 定理 | 凯莱定理 | 凯莱 → thm.cayley
 
-- 唯一分解整环 | UFD → def.ufd
+- 序与四则运算 → prop.order-rules
 
-- 互素理想 | 互极大理想 → def.comaximal
+- 子空间判据 → prop.subspace-criterion
 
-- 中国剩余定理（环论） | 互素理想分解 → thm.crt-rings
+- 迹 | tr | Tr A → def.trace
+
+- 正交投影 → def.orthogonal-projection
 
 > 续见 alias/aka/algebra.9.md

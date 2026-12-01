@@ -20,4 +20,4 @@ refs: Tu, Differential Geometry, GTM 275, Ch. 2 §11；陈省身（S. S. Chern�
 
 > 说明见 `notes/thm.structure-equations.md`
 
-引用：`thm.structure-equations`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.structure-equations`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

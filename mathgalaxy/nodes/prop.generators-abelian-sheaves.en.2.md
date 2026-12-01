@@ -10,5 +10,5 @@ That $S$ generates $\mathcal{T}$ shows the latter is sufficient, so the former i
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.generators-abelian-sheaves` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.generators-abelian-sheaves` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

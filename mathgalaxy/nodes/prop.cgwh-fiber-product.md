@@ -13,4 +13,4 @@ refs: Le Stum, An introduction to condensed mathematics, §2.3
 ## 说明
 ⭐ **这条就是「$\mathrm{CGWH}$ 里紧块相交还是紧块」的全部内容** —— 后面「弱 Hausdorff $\implies$ 拟分离」「$\mathrm{CGWH}$ 对有限积封闭」都得靠它。
 
-引用：`prop.cgwh-fiber-product`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.cgwh-fiber-product`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

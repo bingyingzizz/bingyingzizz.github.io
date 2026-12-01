@@ -15,4 +15,4 @@ refs: Lang, Algebra, Ch. I §12 · free groups；Dummit and Foote, Abstract Alge
 
 > 说明见 `notes/def.free-group.md`
 
-引用：`def.free-group`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.free-group`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

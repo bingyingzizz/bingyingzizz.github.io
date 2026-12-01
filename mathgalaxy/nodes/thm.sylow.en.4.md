@@ -9,5 +9,5 @@ Thus $P_3 \trianglelefteq G$ and $P_5 \trianglelefteq G$, with $P_3 \cap P_5 = \
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.sylow` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.sylow` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

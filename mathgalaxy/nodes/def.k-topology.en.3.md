@@ -7,5 +7,5 @@ In general the identity map from $kX$ to $X$, namely $kX \to X$, is continuous (
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.k-topology` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.k-topology` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

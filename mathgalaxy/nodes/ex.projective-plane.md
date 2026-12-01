@@ -21,4 +21,4 @@ refs: Munkres, Topology, Ch. 12；Hatcher, Algebraic Topology, Ch. 2.2
 
 > 说明见 `notes/ex.projective-plane.md`
 
-引用：`ex.projective-plane`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`ex.projective-plane`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

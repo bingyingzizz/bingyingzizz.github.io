@@ -11,5 +11,5 @@ Mixing rows and columns gives equivalence transformations ($A \mapsto PAQ$), whi
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.elementary-matrix` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.elementary-matrix` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

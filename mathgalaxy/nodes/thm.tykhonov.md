@@ -18,4 +18,4 @@ refs: Engelking, General Topology, Ch. 3 §3.2；Munkres, Topology, §37；Le St
 
 > 说明见 `notes/thm.tykhonov.md`
 
-引用：`thm.tykhonov`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.tykhonov`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

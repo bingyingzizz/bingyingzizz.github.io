@@ -10,5 +10,5 @@ layer 22 · definition · cluster Galois Theory (`algebra.galois`) · Abstract A
 Chinese only — see the Chinese page `nodes/def.roots-of-unity.md` and `proofs/`.
 
 
-Cite: `def.roots-of-unity` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.roots-of-unity` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

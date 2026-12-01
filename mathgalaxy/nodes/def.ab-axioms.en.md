@@ -8,6 +8,6 @@ layer 20 · definition · cluster Additive and Abelian Categories (`hom.ab`) · 
 names: `AB Axioms` (short) · `Grothendieck's AB Axioms` (full)
 
 ## Statement · **draft**
-The **exactness levels** of a category $\mathcal{C}$ (Grothendieck's AB axioms) strengthen one another as follows:
+Use the numbering adopted in this library: AB1 means preabelian, AB2 abelian; AB3 means AB2 with all small colimits; AB4 means AB3 with exact small coproducts; AB5 means AB4 with exact filtered colimits. Starred axioms are the corresponding duals.
 
 > continued in nodes/def.ab-axioms.en.2.md

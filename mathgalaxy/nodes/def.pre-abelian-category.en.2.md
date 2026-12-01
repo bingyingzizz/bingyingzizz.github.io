@@ -3,8 +3,10 @@ English entry · root `../`
 [in graph](../#n=def.pre-abelian-category)　·　[Chinese page (authoritative)](./def.pre-abelian-category.md)
 
 ## Notes · **draft**
-Once kernels and cokernels exist one can speak of "exact sequences"; but pre-abelian does **not** guarantee that "coimage $\to$ image" is an isomorphism — this is exactly the dividing line between pre-abelian and abelian.
+Kernels and cokernels exist, so exactness can be defined. Preabelianness does not guarantee that the canonical comparison $\operatorname{coim} f\to\operatorname{im} f$ is invertible; this is the distinction from an abelian category. Hausdorff topological abelian groups have kernels and cokernels (quotient by the closure of the image for the latter), but the identity from the discrete real group to the usual real group is monic and epic without being an isomorphism.
 
-Examples: $\mathbf{PreAb}$ (the category of pre-abelian groups), the category of filtered vector spaces are pre-abelian but not abelian.
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
-> continued in nodes/def.pre-abelian-category.en.3.md
+
+Cite: `def.pre-abelian-category` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

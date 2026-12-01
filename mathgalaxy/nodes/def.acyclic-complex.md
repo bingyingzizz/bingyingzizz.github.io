@@ -20,4 +20,4 @@ refs: Weibel, An Introduction to Homological Algebra；Le Stum, An introduction 
 
 > 说明见 `notes/def.acyclic-complex.md`
 
-引用：`def.acyclic-complex`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.acyclic-complex`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

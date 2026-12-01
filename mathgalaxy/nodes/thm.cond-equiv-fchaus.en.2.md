@@ -3,10 +3,6 @@ English entry · root `../`
 [in graph](../#n=thm.cond-equiv-fchaus)　·　[Chinese page (authoritative)](./thm.cond-equiv-fchaus.md)
 
 ## Notes · **draft**
-Two directions: a sheaf on $\mathbf{CHaus}$ restricts to a sheaf on $\mathbf{FCHaus}$ (there are fewer coverings, so the sheaf condition is only easier to satisfy); conversely, for a sheaf on $\mathbf{FCHaus}$, say $X$, taking the filtered colimit along "the map from free objects to $S$" extends it back to $\mathbf{CHaus}$, and the result is exactly the glued value.
+Restriction is an equivalence by the comparison lemma for a dense full subsite: the free compact Hausdorff objects form a full subcategory, every compact Hausdorff object has a surjective cover by a free object, and the subsite has the induced topology. Extension at $S$ uses a limit of compatible sections, not a filtered colimit. Concretely choose free surjections $P\to S$ and $Q\to P\times_S P$; the extended value is the equalizer of $X(P)\rightrightarrows X(Q)$ induced by the two projections.
 
-> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
-
-
-Cite: `thm.cond-equiv-fchaus` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
-
+> continued in nodes/thm.cond-equiv-fchaus.en.3.md

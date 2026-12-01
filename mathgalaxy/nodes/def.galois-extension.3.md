@@ -4,3 +4,6 @@
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.galois-correspondence`](../nodes/thm.galois-correspondence.md) 伽罗瓦基本定理
 - ⇒ [`thm.radical-solvable`](../nodes/thm.radical-solvable.md) 根式可解 与 伽罗瓦群可解
+- 被 [`def.cyclic-extension`](../nodes/def.cyclic-extension.md) 循环扩张 用
+- 被 [`def.abelian-extension`](../nodes/def.abelian-extension.md) Abel 扩张 用
+- 被 [`thm.finite-field-galois`](../nodes/thm.finite-field-galois.md) 有限域扩张的 Galois 群 用

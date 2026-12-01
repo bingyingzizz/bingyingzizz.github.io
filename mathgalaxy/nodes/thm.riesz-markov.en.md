@@ -10,5 +10,5 @@ layer 21 · theorem · cluster Constructing Measures (`analysis.measure`) · Fun
 Chinese only — see the Chinese page `nodes/thm.riesz-markov.md` and `proofs/`.
 
 
-Cite: `thm.riesz-markov` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.riesz-markov` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

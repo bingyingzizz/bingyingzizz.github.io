@@ -18,4 +18,4 @@ refs: Lang, Algebra, Ch. XIX
 
 > 说明见 `notes/def.symmetric-algebra.md`
 
-引用：`def.symmetric-algebra`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.symmetric-algebra`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

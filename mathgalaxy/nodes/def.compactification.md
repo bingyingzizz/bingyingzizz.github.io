@@ -23,4 +23,4 @@ refs: Engelking, General Topology, Ch. 3 §3.5；Munkres, Topology
 
 > 说明见 `notes/def.compactification.md`
 
-引用：`def.compactification`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.compactification`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

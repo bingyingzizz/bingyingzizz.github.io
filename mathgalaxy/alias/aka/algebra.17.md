@@ -1,26 +1,28 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 特征标的运算 | 特征标公式 | 直和与张量的特征标 → prop.character-operations
+- 不可约表示 | 单表示 | simple representation → def.irreducible-representation
 
-- 对称平方表示 | 对称幂表示 | Sym² 表示 → def.symmetric-power-representation
+- 商表示 | quotient module → def.quotient-representation
 
-- 外平方表示 | 外幂表示 | Alt² 表示 | 反对称平方 → def.exterior-power-representation
+- 表示的直和 | 直和表示 | 分块对角表示 → def.direct-sum-representation
 
-- 正则表示 | 左正则表示 | regular module → ex.regular-representation
+- 张量积表示 | 张量表示 → def.tensor-representation
 
-- p-群 | p 群 | p-group | p-subgroup | p-子群 → def.p-group
+- 对偶表示 | 反变对偶 | contragredient representation → def.dual-representation
 
-- 换位子群 | 导群 | derived subgroup | commutator group → def.commutator-subgroup
+- 不可分解表示 | indecomposable module → def.indecomposable-representation
 
-- 轨道 | group orbit | orbit of a group action → def.orbit
+- 半单表示 | 完全可约表示 | completely reducible → def.semisimple-representation
 
-- 稳定子 | 迷向子群 | isotropy subgroup | stabilizer subgroup → def.stabilizer
+- 代数的特征标 | 表示的特征标 | 迹特征标 → def.character
 
-- 中心化子 | centralizer subgroup | centralizer of a set → def.centralizer
+- 群特征标 | 特征标 | group character → def.group-character
 
-- 正规化子 | normalizer subgroup | normalizer of a subgroup → def.normalizer
+- 类函数 | 共轭类函数 | central function → def.class-function
 
-- Sylow 子群 | Sylow p-子群 | Sylow p-subgroup → def.sylow-subgroup
+- 表示的零化子 | 零化子理想 | 忠实表示的零化子 → def.representation-annihilator
+
+- Jacobson 根 | 雅各布森根 | Rad(A) → def.jacobson-radical
 
 > 续见 alias/aka/algebra.18.md

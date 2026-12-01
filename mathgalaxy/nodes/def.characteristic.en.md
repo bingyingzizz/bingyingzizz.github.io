@@ -10,5 +10,5 @@ layer 12 · definition · cluster Algebraic Structures (`algebra.structures`) ·
 Chinese only — see the Chinese page `nodes/def.characteristic.md` and `proofs/`.
 
 
-Cite: `def.characteristic` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.characteristic` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

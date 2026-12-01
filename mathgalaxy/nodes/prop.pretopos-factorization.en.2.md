@@ -8,5 +8,5 @@ These three are obvious in $\mathbf{Set}$, but in a general category they must b
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.pretopos-factorization` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.pretopos-factorization` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

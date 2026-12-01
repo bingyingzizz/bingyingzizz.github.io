@@ -21,4 +21,4 @@ refs: Munkres, Topology；Engelking, General Topology, Ch. 3 §3.3
 
 > 说明见 `notes/def.locally-compact-space.md`
 
-引用：`def.locally-compact-space`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.locally-compact-space`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

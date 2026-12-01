@@ -14,4 +14,4 @@ refs: do Carmo, Differential Geometry of Curves and Surfaces, 第 3 章「Gauss 
 
 > 说明见 `notes/thm.euler-formula-surface.md`
 
-引用：`thm.euler-formula-surface`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.euler-formula-surface`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -5,3 +5,4 @@
 - ⇒ [`thm.integral-test`](../nodes/thm.integral-test.md) 积分判别法
 - ⇒ [`thm.cauchy-condensation`](../nodes/thm.cauchy-condensation.md) Cauchy 凝聚判别法
 - ⇒ [`prop.weierstrass-m-test`](../nodes/prop.weierstrass-m-test.md) Weierstrass 判别法
+- ⇒ [`thm.positive-product`](../nodes/thm.positive-product.md) 非负增量无穷乘积判据

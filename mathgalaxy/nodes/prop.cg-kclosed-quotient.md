@@ -13,4 +13,4 @@ refs: Le Stum, An introduction to condensed mathematics, §2.3
 ## 说明
 ⭐ **读法**：这条把「商空间弱 Hausdorff」这个**拓扑**条件翻译成了「等价关系是 $k$-闭的」这个**关于 $X\times X$ 的子集**条件 —— 后者可以逐块验证。
 
-引用：`prop.cg-kclosed-quotient`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.cg-kclosed-quotient`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

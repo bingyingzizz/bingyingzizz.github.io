@@ -10,5 +10,5 @@ layer 25 · definition · cluster Adic Spaces (`analytic.adic`) · Analytic Spac
 Chinese only — see the Chinese page `nodes/def.discrete-adic-space.md` and `proofs/`.
 
 
-Cite: `def.discrete-adic-space` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.discrete-adic-space` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

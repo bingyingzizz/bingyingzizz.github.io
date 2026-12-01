@@ -10,5 +10,5 @@ layer 36 · theorem · cluster Differential Forms, Integration and de Rham Cohom
 Chinese only — see the Chinese page `nodes/thm.divergence-theorem.md` and `proofs/`.
 
 
-Cite: `thm.divergence-theorem` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.divergence-theorem` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

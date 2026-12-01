@@ -2,11 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.algebra-categories-limits)　·　[Chinese page (authoritative)](./prop.algebra-categories-limits.md)
 
-## Notes · **stale**
-**Proof.** These forgetful functors **preserve limits** ✓, so a limit is the limit of underlying sets equipped with the structure given pointwise by the universal property ✓; for coproducts one first glues generators freely and then quotients by the relations ✓. ∎
+## Notes · **draft**
+See `imp.algebra-categories-limits` for the proof. Algebraic limits use coordinatewise operations and equational axioms; topological limits use the initial topology for the projections. This concerns small limits, not a common pointwise construction of free objects or colimits. See `prop.algebra-categories-colimits` for colimits.
 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.algebra-categories-limits` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.algebra-categories-limits` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

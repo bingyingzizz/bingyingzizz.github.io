@@ -10,5 +10,5 @@ layer 17 · proposition · cluster Algebraic Structures in a Category (`cat.alge
 Chinese only — see the Chinese page `nodes/prop.functor-preserves-monoid-objects.md` and `proofs/`.
 
 
-Cite: `prop.functor-preserves-monoid-objects` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.functor-preserves-monoid-objects` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

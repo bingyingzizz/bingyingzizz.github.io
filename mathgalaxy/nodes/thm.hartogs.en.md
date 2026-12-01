@@ -10,5 +10,5 @@ layer 10 · theorem · cluster Cardinals and Equinumerosity (`set.cardinal`) · 
 Chinese only — see the Chinese page `nodes/thm.hartogs.md` and `proofs/`.
 
 
-Cite: `thm.hartogs` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.hartogs` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

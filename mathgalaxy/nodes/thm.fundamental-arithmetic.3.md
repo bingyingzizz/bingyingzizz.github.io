@@ -7,3 +7,4 @@
 - ～弱边 [`def.multiplicative-function`](../nodes/def.multiplicative-function.md) 积性函数
 - ⇒ [`def.multiplicative-function`](../nodes/def.multiplicative-function.md) 积性函数
 - ⇒ [`thm.divisor-formula`](../nodes/thm.divisor-formula.md) τ 与 σ 的乘积公式
+- ⇒ [`lem.valuation-laws`](../nodes/lem.valuation-laws.md) p 进赋值的基本性质

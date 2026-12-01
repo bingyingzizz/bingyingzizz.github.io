@@ -9,5 +9,5 @@ $\emptyset \in \mathcal{P}(X)$ and $X \in \mathcal{P}(X)$ for every $X$ — a po
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.power-set` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.power-set` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

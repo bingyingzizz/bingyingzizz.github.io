@@ -11,5 +11,5 @@ This is a different question from “not decomposable into pure tensors”.
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.tensor-product-vs` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.tensor-product-vs` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

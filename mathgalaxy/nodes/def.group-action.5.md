@@ -7,3 +7,4 @@
 - 被 [`def.category-of-g-sets`](../nodes/def.category-of-g-sets.md) G-集范畴 用
 - 被 [`prop.algebra-categories-limits`](../nodes/prop.algebra-categories-limits.md) 代数范畴里的极限与余极限 用
 - ⇒ [`prop.algebra-categories-limits`](../nodes/prop.algebra-categories-limits.md) 代数范畴里的极限与余极限
+- 被 [`thm.burnside`](../nodes/thm.burnside.md) Burnside 计数引理 用

@@ -13,4 +13,4 @@ refs: Le Stum, An introduction to condensed mathematics, §1.4.2
 ## 说明
 ⚠️ 只保「积」不够：还要保核（等化子），否则上面第二条会断。
 
-引用：`prop.preserves-products-kernels`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.preserves-products-kernels`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

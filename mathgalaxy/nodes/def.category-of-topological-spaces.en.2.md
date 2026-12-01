@@ -2,11 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.category-of-topological-spaces)　·　[Chinese page (authoritative)](./def.category-of-topological-spaces.md)
 
-Products are products with the product topology, coproducts are disjoint unions, equalizers carry the subspace topology, and coequalizers carry the quotient topology.
-
-## Notes · **stale**
-**Complete and cocomplete**: the constructions above give small limits and small colimits term by term.
-
-**The forgetful functor** $\mathbf{Top}\to\mathbf{Set}$ preserves all limits and colimits, but it is faithful and not full: not every function is continuous.
+## Statement · **draft**
+**The category of topological spaces** $\mathbf{Top}$: objects are topological spaces, morphisms are continuous maps, composition is composition of maps, and identities are identity maps.
+Products carry the product topology, the terminal object is a one-point space, equalizers carry the subspace topology, and pullbacks are fiber products. Coproducts carry the disjoint union topology (the initial object is empty), coequalizers carry the quotient topology, and pushouts are formed by gluing.
 
 > continued in nodes/def.category-of-topological-spaces.en.3.md

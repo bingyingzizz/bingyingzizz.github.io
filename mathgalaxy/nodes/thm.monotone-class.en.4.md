@@ -2,7 +2,7 @@
 English entry · root `../`
 [in graph](../#n=thm.monotone-class)　·　[Chinese page (authoritative)](./thm.monotone-class.md)
 
-## Statement · **stale**
+## Statement · **draft**
 Let $\mathcal{E} \subseteq \mathcal{P}(X)$ with $\mathcal{E} \ne \emptyset$. Then
 
 $$\mathcal{M}(\mathcal{E}) = \mathfrak{m}(\mathcal{E}) \iff \forall A \in \mathcal{E} : A^c \in \mathfrak{m}(\mathcal{E})\ \wedge\ \forall A, B \in \mathcal{E} : A \cup B \in \mathfrak{m}(\mathcal{E})$$

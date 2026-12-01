@@ -10,5 +10,5 @@ layer 26 · example · cluster Signed Measures and Decompositions (`analysis.sig
 Chinese only — see the Chinese page `nodes/ex.density-abs-continuous.md` and `proofs/`.
 
 
-Cite: `ex.density-abs-continuous` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `ex.density-abs-continuous` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

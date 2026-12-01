@@ -16,4 +16,4 @@ refs: Horn–Johnson, Matrix Analysis；Ben-Israel–Greville, Generalized Inver
 
 > 说明见 `notes/def.pseudoinverse.md`
 
-引用：`def.pseudoinverse`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.pseudoinverse`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

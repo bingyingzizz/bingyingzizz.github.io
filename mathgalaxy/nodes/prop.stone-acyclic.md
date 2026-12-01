@@ -13,4 +13,4 @@ refs: Le Stum, Exercise 7.50
 ## 说明
 ⭐ **这就是凝聚态数学里 Stonean 空间好用的根源**：层上同调在它们上面**自动退化**，$\Gamma(S, -)$ 直接就是正合函子，于是「取截面」不用付出任何导出代价。
 
-引用：`prop.stone-acyclic`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.stone-acyclic`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

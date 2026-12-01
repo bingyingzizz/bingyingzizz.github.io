@@ -11,7 +11,7 @@
 - **9 / 7** `thm.radical-solvable` 根式可解 与 伽罗瓦群可解 · layer 23 · Galois 理论
 - **9 / 7** `prop.eulerchar-genus` Euler 示性数与亏格 · layer 31 · 曲面的地形
 - **9 / 5** `thm.rational-canonical-form` 有理标准形 · layer 21 · 特征值与 Jordan 型
+- **9 / 4** `prop.condab-section` 截面函子保极限余极限 · layer 23 · 凝聚态阿贝尔群
 - **8 / 7** `def.smooth-manifold` 光滑流形 · layer 17 · 内蕴几何
-- **8 / 5** `thm.de-rham` de Rham 定理 · layer 36 · 微分形式、积分与 de Rham
 
 > 续见 hubs/big.2.md

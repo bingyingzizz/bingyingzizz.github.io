@@ -18,4 +18,4 @@ refs: Munkres, Elements of Algebraic Topology, §2.1 · Mayer–Vietoris sequenc
 
 > 说明见 `notes/thm.mv-homology.md`
 
-引用：`thm.mv-homology`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.mv-homology`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

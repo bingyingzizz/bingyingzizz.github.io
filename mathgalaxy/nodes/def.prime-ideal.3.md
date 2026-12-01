@@ -3,3 +3,5 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`prop.prime-ideal`](../nodes/prop.prime-ideal.md) 素理想与极大理想 用
+- ⇒ [`prop.prime-preimage`](../nodes/prop.prime-preimage.md) 素理想的逆像
+- ⇒ [`prop.pid-prime-maximal`](../nodes/prop.pid-prime-maximal.md) PID 的非零素理想是极大理想

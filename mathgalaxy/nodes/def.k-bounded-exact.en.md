@@ -7,8 +7,10 @@ English entry · root `../`
 layer 18 · definition · cluster Condensed Derived Functors (`cond.cohomology`) · Condensed Mathematics / Homological Algebra
 
 ## Statement · **draft**
-Let $M^{\bullet}$ be a complex of **seminormed abelian groups**, and let $K \in \mathbb{R}$. The complex $M^{\bullet}$ is **boundedly exact at $M^{n}$ with bound $K$** if
+Let $M^{\bullet}$ be a complex of seminormed abelian groups with bounded group homomorphisms $d^n:M^n\to M^{n-1}$ as differentials, and let $K\ge0$. It is boundedly exact at $M^n$ with bound $K$ if
 
-$$\forall s \in M^{n},\ \forall \varepsilon > 0,\ \exists s' \in M^{n+1} :\quad \|s - d^{n+1}s'\| \le K\,\|d^{n}s\| + \varepsilon.$$
+$$\forall s\in M^n,\ \forall\varepsilon>0,\ \exists s'\in M^{n+1}:\quad\|s-d^{n+1}s'\|\le K\|d^ns\|+\varepsilon.$$
+
+If this holds at every term it is called $K$-bounded acyclic.
 
 > continued in nodes/def.k-bounded-exact.en.2.md

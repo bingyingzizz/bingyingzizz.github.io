@@ -10,5 +10,5 @@ layer 19 · proposition · cluster Integration (`analysis.integral`) · Function
 Chinese only — see the Chinese page `nodes/prop.finite-integral-consequences.md` and `proofs/`.
 
 
-Cite: `prop.finite-integral-consequences` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.finite-integral-consequences` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

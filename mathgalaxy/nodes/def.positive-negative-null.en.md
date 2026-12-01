@@ -10,5 +10,5 @@ layer 24 · definition · cluster Signed Measures and Decompositions (`analysis.
 Chinese only — see the Chinese page `nodes/def.positive-negative-null.md` and `proofs/`.
 
 
-Cite: `def.positive-negative-null` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.positive-negative-null` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

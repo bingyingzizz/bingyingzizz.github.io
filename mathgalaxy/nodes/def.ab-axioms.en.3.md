@@ -2,10 +2,13 @@
 English entry · root `../`
 [in graph](../#n=def.ab-axioms)　·　[Chinese page (authoritative)](./def.ab-axioms.md)
 
-⭐ **There are also implications between these axioms** (see "the relation of AB5 to AB3*/AB4*"): a Grothendieck category automatically satisfies AB3*; AB5 and AB5* are mutually exclusive (apart from the zero category they cannot both hold);
+## Notes · **draft**
+AB6 does not say that a single filtered colimit commutes with arbitrary products. The filtered indices may be chosen separately in each coordinate. Restricting them to a common diagonal index generally fails for infinite products, even in $\mathbf{Ab}$. See the proof and counterexample in `prop.ab6`.
 
-on a topos $\mathbf{Ab}(\mathcal{T})$ stops at AB5 + AB3*, while $\mathrm{CondAb}$ reaches AB6 + AB4*.
+A Grothendieck category satisfies AB5 and has a generator, hence is complete. Condensed abelian groups on a fixed small site additionally satisfy AB6 and AB4*.
 
-⭐ **Which categories sit at which level** is a separate matter, see "the table of examples for the AB axioms" — that table ranges over $\mathbf{Ab}$, $\mathbf{AbTop}$, $\mathbf{AbCHaus}$, presheaf categories, abelian groups on a topos, and $\mathrm{CondAb}$.
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
-> continued in nodes/def.ab-axioms.en.4.md
+
+Cite: `def.ab-axioms` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

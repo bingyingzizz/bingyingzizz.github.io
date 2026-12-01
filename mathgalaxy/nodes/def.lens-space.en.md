@@ -10,5 +10,5 @@ layer 22 · definition · cluster The Fundamental Group (`topology.fg`) · Topol
 Chinese only — see the Chinese page `nodes/def.lens-space.md` and `proofs/`.
 
 
-Cite: `def.lens-space` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.lens-space` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

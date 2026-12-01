@@ -10,5 +10,5 @@ layer 38 · definition · cluster Manifolds and Vector Bundles (`diffgeom.manifo
 Chinese only — see the Chinese page `nodes/def.pontryagin-class.md` and `proofs/`.
 
 
-Cite: `def.pontryagin-class` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.pontryagin-class` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

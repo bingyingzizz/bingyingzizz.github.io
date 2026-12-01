@@ -9,5 +9,5 @@ The full proof is on the edge (first build coordinates for $r$ that turn the fir
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `cor.rank-theorem` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.rank-theorem` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

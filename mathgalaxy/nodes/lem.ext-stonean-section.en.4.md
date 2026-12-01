@@ -2,12 +2,10 @@
 English entry · root `../`
 [in graph](../#n=lem.ext-stonean-section)　·　[Chinese page (authoritative)](./lem.ext-stonean-section.md)
 
-⚠️ The key hypothesis is **Stonean** (extremally disconnected), not merely compact Hausdorff — extremal disconnectedness is exactly the source of projectivity of $\mathbb{Z}[S]$.
+Take cohomology of these complexes and use exactness of evaluation. Neither flatness of $M$ nor preservation of injectives by internal Hom is required.
 
-⭐ This is the **connecting port** for the spectral sequence below: the Breen–Deligne decomposition expands Ext into free objects, and the Ext of each term is brought back from a sheaf computation to an ordinary one by this lemma.
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
-**Proof.** $S$ Stonean $\implies$ $\mathbb{Z}[S]$ is **projective**, hence $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}[S], -)$ is **exact**.
 
-For the natural isomorphism
+Cite: `lem.ext-stonean-section` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
-> continued in nodes/lem.ext-stonean-section.en.5.md

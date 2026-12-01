@@ -14,4 +14,4 @@ refs: Conway, A Course in Functional Analysis
 
 > 说明见 `notes/thm.convex-star-shaped-every-point.md`
 
-引用：`thm.convex-star-shaped-every-point`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.convex-star-shaped-every-point`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

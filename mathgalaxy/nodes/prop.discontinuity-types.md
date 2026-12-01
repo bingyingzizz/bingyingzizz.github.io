@@ -3,17 +3,13 @@
 layer 19 · 命题 · 连续与紧性 · 数学分析
 [在星图里打开](../#n=prop.discontinuity-types)　·　[节点索引](../index.md)
 
-设 $f$ 在 $x_0$ 的去心邻域上有定义，但在 $x_0$ 处**不连续**。称 $x_0$ 是 $f$ 的**间断点**，并按两个单侧极限是否存在分成两类：
-
-**第一类**：$\lim_{x \to x_0^{-}} f(x)$ 与 $\lim_{x \to x_0^{+}} f(x)$ 都存在（有限）。其中
-> 陈述续见 [nodes/prop.discontinuity-types.2.md](./prop.discontinuity-types.2.md)
-
+设 $f$ 是在 $x_0$ 的某个开邻域上有定义的实值函数，且在 $x_0$ 处不连续。若左右极限都存在且有限，则为第一类间断：两极限相等为可去间断，不相等为跳跃间断。若至少一个单侧极限不存在或为无穷，则为第二类间断。
 
 ## 为什么成立（入边，证明在 proofs/）
-- …另有入边，续页见 [nodes/prop.discontinuity-types.3.md](./prop.discontinuity-types.3.md)
+- …另有入边，续页见 [nodes/prop.discontinuity-types.2.md](./prop.discontinuity-types.2.md)
 
 refs: Rudin, Principles of Mathematical Analysis, Ch. 4
 
 > 说明见 `notes/prop.discontinuity-types.md`
 
-引用：`prop.discontinuity-types`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.discontinuity-types`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

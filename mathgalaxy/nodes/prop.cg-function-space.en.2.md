@@ -8,5 +8,5 @@ Three key steps: ① $X$ compactly generated lets "equality of functions" be tes
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.cg-function-space` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.cg-function-space` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

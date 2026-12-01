@@ -10,5 +10,5 @@ layer 35 · theorem · cluster Theory of Surfaces (`diffgeom.surface`) · Differ
 Chinese only — see the Chinese page `nodes/thm.meusnier.md` and `proofs/`.
 
 
-Cite: `thm.meusnier` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.meusnier` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

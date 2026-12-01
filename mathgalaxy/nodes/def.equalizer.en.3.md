@@ -7,5 +7,5 @@ In $\mathbf{Ab}$, $\ker(f,g) = \ker(f - g)$ — the equaliser of two maps degene
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.equalizer` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.equalizer` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

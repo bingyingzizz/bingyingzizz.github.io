@@ -10,5 +10,5 @@ layer 30 · example · cluster Homology Groups (`topology.homology`) · Topology
 Chinese only — see the Chinese page `nodes/ex.h1-circle.md` and `proofs/`.
 
 
-Cite: `ex.h1-circle` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `ex.h1-circle` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

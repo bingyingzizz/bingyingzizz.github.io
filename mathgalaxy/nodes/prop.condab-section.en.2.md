@@ -2,9 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.condab-section)　·　[Chinese page (authoritative)](./prop.condab-section.md)
 
-## Notes · **stale**
-The reason is that sections of a sheaf at $F$ are computed pointwise, and in $\mathbf{Ab}$ finite products agree with finite coproducts and filtered colimits are exact.
-
-This is **how properties of $\mathrm{CondAb}$ are reduced pointwise to properties of $\mathbf{Ab}$**. The result on the AB axioms below uses this reduction.
+## Notes · **draft**
+With a fixed small site (or a fixed cardinal version of condensed mathematics), condensed abelian groups on the Stonean test site are contravariant abelian-group-valued functors sending finite disjoint unions to finite products. Covering families give surjections from finite disjoint unions, and surjections onto Stonean objects split; the remaining sheaf condition is the finite-disjoint-union condition. The comparison theorem identifies this site with the original one.
 
 > continued in nodes/prop.condab-section.en.3.md

@@ -10,5 +10,5 @@ layer 13 · definition · cluster Group Actions and Permutations (`algebra.group
 Chinese only — see the Chinese page `nodes/def.permutation-group.md` and `proofs/`.
 
 
-Cite: `def.permutation-group` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.permutation-group` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

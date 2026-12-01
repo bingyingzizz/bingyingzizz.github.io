@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ～弱边 [`def.bezout-domain`](../nodes/def.bezout-domain.md) Bézout 整环
+- ⇒ [`prop.p-adic-integer-ball`](../nodes/prop.p-adic-integer-ball.md) p 进整数的单位闭球刻画

@@ -9,5 +9,5 @@ $\mathbb{Z}[x]$ has no Bézout identity ($\gcd(2, x) = 1$, yet $2u + xv = 1$ has
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.bezout` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.bezout` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

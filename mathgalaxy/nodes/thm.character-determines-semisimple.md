@@ -12,4 +12,4 @@ refs: Isaacs, Character Theory of Finite Groups；Serre, Linear Representations 
 
 > 说明见 `notes/thm.character-determines-semisimple.md`
 
-引用：`thm.character-determines-semisimple`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.character-determines-semisimple`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

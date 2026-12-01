@@ -14,8 +14,11 @@ $\frac{a}{s} + \frac{b}{t} := \frac{a t + b s}{s t}, \qquad \frac{a}{s} \cdot \f
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [nodes/def.field-of-fractions.3.md](./def.field-of-fractions.3.md)
 
+## 它能推出什么 / 谁在用它
+- …另有出边，续页见 [nodes/def.field-of-fractions.4.md](./def.field-of-fractions.4.md)
+
 refs: Lang, Algebra, Ch. II；Atiyah–Macdonald, Introduction to Commutative Algebra, Ch. 1
 
 > 说明见 `notes/def.field-of-fractions.md`
 
-引用：`def.field-of-fractions`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.field-of-fractions`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

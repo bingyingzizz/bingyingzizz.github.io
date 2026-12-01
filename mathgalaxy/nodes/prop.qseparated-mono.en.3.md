@@ -11,5 +11,5 @@ Take $f, g \in X(S)$ mapping to the same continuous map: both come from $i$, say
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.qseparated-mono` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.qseparated-mono` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

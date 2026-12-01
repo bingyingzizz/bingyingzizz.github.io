@@ -8,5 +8,5 @@ In $\mathbf{Set}$ **every surjection is regular**: take $W = X \times_{Y} X$ wit
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.regular-epi` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.regular-epi` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

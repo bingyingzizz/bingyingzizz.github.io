@@ -15,4 +15,4 @@ refs: Curtis–Reiner, Representation Theory of Finite Groups and Associative Al
 
 > 说明见 `notes/prop.partition-of-unity.md`
 
-引用：`prop.partition-of-unity`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.partition-of-unity`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

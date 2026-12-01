@@ -13,5 +13,5 @@ If $F_{1} \dashv G$ and $F_{2} \dashv G$, then $F_{1} \cong F_{2}$ (dually: the 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.left-adjoint-unique` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.left-adjoint-unique` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

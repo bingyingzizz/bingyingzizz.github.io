@@ -14,4 +14,4 @@ refs: Rotman, An Introduction to Homological Algebra (2nd ed.), 关于消解（r
 
 > 说明见 `notes/lem.horseshoe.md`
 
-引用：`lem.horseshoe`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.horseshoe`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

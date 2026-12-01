@@ -10,5 +10,5 @@ layer 30 · definition · cluster Vector Fields and Lie Structures (`diffgeom.ve
 Chinese only — see the Chinese page `nodes/def.lie-derivative.md` and `proofs/`.
 
 
-Cite: `def.lie-derivative` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.lie-derivative` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

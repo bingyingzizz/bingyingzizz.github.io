@@ -1,6 +1,22 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- Bolzano–Weierstrass 定理 | 波尔查诺–魏尔斯特拉斯定理 | 博尔扎诺-魏尔斯特拉斯定理 | 博尔扎诺 → thm.bolzano-weierstrass
+
+- Rolle 中值定理 | 罗尔中值定理 | 罗尔 → thm.rolle
+
+- Cauchy 收敛准则 | 柯西收敛准则 → thm.cauchy-criterion
+
+- 比较判别法 → thm.comparison-test
+
+- 幂级数的逐项运算 → thm.power-series-analytic
+
+- 初等函数的导数 → thm.elementary-derivatives
+
+- L'Hôpital 法则 → thm.lhopital
+
+- Taylor 公式 | 泰勒 | 泰勒公式 → thm.taylor
+
 - 导数与极限交换 → thm.uniform-limit-derivative
 
 - Taylor 公式（Peano 余项） | 皮亚诺余项 → prop.taylor-peano
@@ -16,23 +32,5 @@
 - 级数的 Cauchy 准则 → thm.cauchy-criterion-series
 
 - 重排不变性 → thm.rearrangement
-
-- 极限的四则运算与保序性 → prop.limit-arithmetic
-
-- 介值定理 → thm.ivt
-
-- Abel–Dirichlet 判别法 | 阿贝尔-狄利克雷判别法 → thm.abel-dirichlet-series
-
-- 绝对收敛 ⟹ 收敛 → thm.absolute-implies-convergent
-
-- Cauchy 乘积 | 柯西乘积 → thm.series-product
-
-- ℝ 是完备度量空间 → thm.real-complete-metric
-
-- 紧集上连续 ⟹ 有界 → prop.continuous-bounded-on-compact
-
-- Abel 第二定理 | 阿贝尔第二定理 → thm.abel-endpoint
-
-- 求导法则 → thm.derivative-rules
 
 > 续见 alias/aka/analysis.15.md

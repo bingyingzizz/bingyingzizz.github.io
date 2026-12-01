@@ -1,46 +1,26 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 线性方程组的解结构 → thm.linear-system-solutions
+- 理想 | ideal | 商环 | quotient ring | 主理想 → def.ideal
 
-- 行列式的乘性 → thm.det-multiplicative
+- 模 | module | 模同态 | A-Mod → def.module
 
-- K[x] 是唯一分解整环 → thm.poly-ufd
+- 幺半群对象 | monoid object | Mon(C) | 笛卡尔范畴 | cartesian category | Definition 1.4.10 | Def 1.4.10 | Exercise 1.51 → def.monoid-object
 
-- 张量 ⊣ 内 Hom → prop.tensor-hom-adjunction
+- 群对象 | group object | 阿贝尔群对象 | abelian group object | Gr(C) | Ab(C) | Exercise 1.51 → def.group-object
 
-- 类方程 → thm.class-equation
+- Ab(Top) | Ab(Set) | 拓扑阿贝尔群怎么来的 | 群对象的例子 → ex.ab-of-categories
 
-- 维数良定义 → thm.dimension
+- 环的局部化 | W^{-1}R | 乘性子集 | 分式环 | localization of a ring → prop.ring-localization
 
-- 行秩 = 列秩 → thm.rank-row-col
+- 布尔环 | Boolean ring | 幂等环 → def.boolean-ring
 
-- 极小多项式 → def.minimal-poly
+- Stone 表示定理 | 布尔环与 Stone 空间 | Stone representation | Exercise 2.22 | 布尔环与斯通空间 | 斯通表示定理 → thm.boolean-stone
 
-- 行列式 = 最高外幂上的作用 → thm.det-as-exterior
+- Exercise 1.21 → prop.module-tensor-universal
 
-- 可解性对子群与商群封闭 → thm.solvable-quotients
+- Exercise 1.10 | Z-模 → prop.zmod-is-ab
 
-- 对称群的可解性 → prop.sn-solvable
-
-- Steinitz 交换引理 | 施泰尼茨交换引理 | 施泰尼茨 → thm.steinitz
-
-- M_n(K) 是环 → thm.matrix-ring
-
-- 基变换与相似 → thm.change-of-basis
-
-- 多重线性型 → def.multilinear-form
-
-- 诱导范数与距离 → def.induced-norm
-
-- 群作用 → def.group-action
-
-- Cayley 定理 | 凯莱定理 | 凯莱 → thm.cayley
-
-- 序与四则运算 → prop.order-rules
-
-- 子空间判据 → prop.subspace-criterion
-
-- 迹 | tr | Tr A → def.trace
+- 代数基本定理 → thm.fundamental-algebra
 
 > 续见 alias/aka/algebra.6.md

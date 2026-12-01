@@ -5,3 +5,4 @@
 - ⇒ [`thm.crt-rings`](../nodes/thm.crt-rings.md) 中国剩余定理（环论形式）
 - ⇒ [`thm.crt-rings`](../nodes/thm.crt-rings.md) 中国剩余定理（环论形式）
 - ～弱边 [`thm.first-iso-vs`](../nodes/thm.first-iso-vs.md) 第一同构定理（向量空间版）
+- ⇒ [`thm.second-group-iso`](../nodes/thm.second-group-iso.md) 群的第二同构定理

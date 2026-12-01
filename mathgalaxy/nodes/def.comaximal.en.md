@@ -10,5 +10,5 @@ layer 13 · definition · cluster Integral Domains and Factorisation (`algebra.r
 Chinese only — see the Chinese page `nodes/def.comaximal.md` and `proofs/`.
 
 
-Cite: `def.comaximal` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.comaximal` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

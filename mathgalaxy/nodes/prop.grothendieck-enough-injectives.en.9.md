@@ -12,5 +12,5 @@ Repeating the process with $M\hookrightarrow I$ gives an injective resolution.
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.grothendieck-enough-injectives` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.grothendieck-enough-injectives` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

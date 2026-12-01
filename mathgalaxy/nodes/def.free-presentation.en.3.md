@@ -9,5 +9,5 @@ In $\mathbf{CHaus}$ coequalizers exist, hence $\operatorname{coker}(R \rightrigh
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.free-presentation` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.free-presentation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

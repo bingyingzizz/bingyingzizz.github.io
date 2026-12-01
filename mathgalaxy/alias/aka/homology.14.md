@@ -1,6 +1,18 @@
 # 别名 → 节点 · 同调代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../homology.md`
 
+- 非局部紧的 RHom | R^I 的 RHom | Exercise 8.19 → ex.nonlc-rhom
+
+- 正合列 | exact sequence | 短正合列 | Definition 5.2.3 → def.exact-sequence
+
+- 足够多内射 | enough injectives | Proposition 5.2.8 → prop.grothendieck-enough-injectives
+
+- AB5 与 AB3* | AB 公理关系 | Proposition 5.2.7 → prop.ab5-implications
+
+- AB 公理例子 | 哪些范畴满足 AB → prop.ab-axioms-examples
+
+- 单纯方法算上同调 | 超覆盖 | hypercover | Godement → method.simplicial-cohomology
+
 - Cartan-Eilenberg | Cartan–Eilenberg 分解 | Lemma 7.2.19 | 卡当-艾伦伯格分解 → lem.cartan-eilenberg
 
 - Definition 7.1.20 | Def 7.1.20 → def.resolution
@@ -10,23 +22,5 @@
 - Lemma 7.3.2 → lem.covering-free-acyclic
 
 - Corollary 7.3.8 | Cor 7.3.8 | 切赫谱序列 → cor.cech-cohomology-spectral
-
-- Exercise 5.18 | Exercise 5.24 → def.free-abelian-sheaf
-
-- Exercise 5.9 → prop.image-kernel-cokernel
-
-- Exercise 5.10 → prop.exact-at-points
-
-- Exercise 5.12 → prop.subcat-additive
-
-- Exercise 5.13 | Exercise 3.40 → prop.generator-coproduct-epi
-
-- Exercise 5.15 → thm.abelian-sheaf-equiv
-
-- Exercise 5.19 → prop.presheaf-free-projective
-
-- Exercise 5.20 → prop.generators-abelian-sheaves
-
-- Exercise 5.29 → prop.free-sheaf-tensor
 
 > 续见 alias/aka/homology.15.md

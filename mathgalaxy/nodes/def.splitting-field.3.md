@@ -7,3 +7,8 @@
 - ⇒ [`thm.splitting-field-exists`](../nodes/thm.splitting-field-exists.md) 分裂域存在
 - ⇒ [`thm.splitting-field-unique`](../nodes/thm.splitting-field-unique.md) 分裂域唯一
 - 被 [`def.galois-group`](../nodes/def.galois-group.md) 伽罗瓦群 用
+- ⇒ [`lem.splitting-field-same-ambient`](../nodes/lem.splitting-field-same-ambient.md) 共同扩张内分裂域唯一
+- 被 [`def.separable-element`](../nodes/def.separable-element.md) 可分代数元 用
+- 被 [`cor.normal-upstairs`](../nodes/cor.normal-upstairs.md) 正规扩张扩大基域仍正规 用
+
+> 续见 [nodes/def.splitting-field.4.md](./def.splitting-field.4.md)

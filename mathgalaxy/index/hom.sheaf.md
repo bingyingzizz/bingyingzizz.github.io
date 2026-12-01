@@ -11,9 +11,9 @@
 - prop.presheaf-free-projective　自由的预层是投射的　layer 21
 - thm.topos-abelian-grothendieck　拓扑斯上的阿贝尔群是 Grothendieck 范畴　layer 22
 - def.tensor-abelian-sheaf　阿贝尔层的张量积　layer 22
-- thm.abelian-sheaf-equiv　阿贝尔层即拓扑斯里的阿贝尔群　layer 22
 - def.flat-abelian-sheaf　平坦阿贝尔层　layer 23
 - prop.tensor-rhom-natural-map　张量与导出 Hom 的配对　layer 23
 - prop.free-sheaf-tensor　自由对象的张量积　layer 23
+- thm.abelian-sheaf-equiv　阿贝尔层即拓扑斯里的阿贝尔群　layer 24
 
 > 续见 `index/hom.sheaf.2.md`

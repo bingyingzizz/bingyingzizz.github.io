@@ -25,4 +25,4 @@ refs: Lang, Algebra, Ch. VI §3；Stewart, Galois Theory, Ch. 13
 
 > 说明见 `notes/def.roots-of-unity.md`
 
-引用：`def.roots-of-unity`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.roots-of-unity`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

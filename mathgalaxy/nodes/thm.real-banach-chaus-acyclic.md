@@ -15,4 +15,4 @@ refs: Le Stum, Theorem 8.2.8
 ## 说明
 ⭐ **这是 §8.2 的主定理**，也是整章的枢纽：它把「零调」从 Stone 空间推到了一般紧 Hausdorff 空间，代价是系数必须落在实 Banach 空间里。
 
-引用：`thm.real-banach-chaus-acyclic`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.real-banach-chaus-acyclic`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

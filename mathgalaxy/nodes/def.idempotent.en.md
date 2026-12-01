@@ -10,5 +10,5 @@ layer 27 · definition · cluster Linear Maps and Rank (`algebra.linmap`) · Abs
 Chinese only — see the Chinese page `nodes/def.idempotent.md` and `proofs/`.
 
 
-Cite: `def.idempotent` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.idempotent` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

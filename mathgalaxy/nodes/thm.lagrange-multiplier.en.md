@@ -10,5 +10,5 @@ layer 32 · theorem · cluster Multivariable Differentiation (`analysis.multivar
 Chinese only — see the Chinese page `nodes/thm.lagrange-multiplier.md` and `proofs/`.
 
 
-Cite: `thm.lagrange-multiplier` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.lagrange-multiplier` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -21,4 +21,4 @@ refs: Folland, Real Analysis, §3.2
 
 > 说明见 `notes/def.mutually-singular.md`
 
-引用：`def.mutually-singular`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.mutually-singular`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

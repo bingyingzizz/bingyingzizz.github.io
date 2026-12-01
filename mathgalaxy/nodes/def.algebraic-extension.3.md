@@ -3,3 +3,5 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`def.separable-extension`](../nodes/def.separable-extension.md) 可分扩张 用
+- 被 [`thm.finite-extension-characterization`](../nodes/thm.finite-extension-characterization.md) 有限扩张的刻画 用
+- 被 [`prop.algebraic-transitivity`](../nodes/prop.algebraic-transitivity.md) 代数扩张的传递性 用

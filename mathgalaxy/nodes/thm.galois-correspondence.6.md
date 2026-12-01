@@ -4,3 +4,4 @@
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.radical-solvable`](../nodes/thm.radical-solvable.md) 根式可解 与 伽罗瓦群可解
 - ⇒ [`thm.radical-solvable`](../nodes/thm.radical-solvable.md) 根式可解 与 伽罗瓦群可解
+- ⇒ [`thm.finite-field-galois`](../nodes/thm.finite-field-galois.md) 有限域扩张的 Galois 群

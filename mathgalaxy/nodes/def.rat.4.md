@@ -5,3 +5,4 @@
 - 被 [`def.cauchy-null`](../nodes/def.cauchy-null.md) Cauchy 列与零列 用
 - 被 [`lem.archimedean`](../nodes/lem.archimedean.md) Archimedes 性质 用
 - ⇒ [`thm.rat-ordered-field`](../nodes/thm.rat-ordered-field.md) ℚ 是有序域
+- 被 [`def.p-adic-valuation`](../nodes/def.p-adic-valuation.md) 有理数上的 p 进赋值 用

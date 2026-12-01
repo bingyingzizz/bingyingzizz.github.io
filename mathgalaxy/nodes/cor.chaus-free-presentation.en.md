@@ -10,5 +10,5 @@ layer 22 · corollary · cluster Compact Hausdorff Spaces (`topo.chaus`) · Topo
 Chinese only — see the Chinese page `nodes/cor.chaus-free-presentation.md` and `proofs/`.
 
 
-Cite: `cor.chaus-free-presentation` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.chaus-free-presentation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

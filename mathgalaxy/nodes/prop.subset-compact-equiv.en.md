@@ -2,8 +2,7 @@
 English entry · root `../`
 [in graph](../#n=prop.subset-compact-equiv)　·　[Chinese page (authoritative)](./prop.subset-compact-equiv.md)
 
-> English: **stale** · stale fields: notes (the Chinese wording changed since this translation); the Chinese page is authoritative.
-> fields: statement draft · notes stale · name derived
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
 layer 19 · proposition · cluster Metric Spaces (`topology.metric`) · Topology
 

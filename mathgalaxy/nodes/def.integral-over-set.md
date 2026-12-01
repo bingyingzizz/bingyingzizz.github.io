@@ -17,4 +17,4 @@ refs: Folland, Real Analysis, §2.3
 ## 说明
 ⚠ $E$ 必须可测，否则指示函数 $\mathbf{1}_E$ 不可测。⭐ 这个记号与「$f$ 乘以指示函数再积分」完全同义；先有非负/复值积分，再限制到可测集。
 
-引用：`def.integral-over-set`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.integral-over-set`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

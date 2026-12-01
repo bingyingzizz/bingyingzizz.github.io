@@ -9,3 +9,5 @@
 - 被 [`def.dirichlet-character`](../nodes/def.dirichlet-character.md) 狄利克雷特征标 用
 - ⇒ [`thm.first-iso`](../nodes/thm.first-iso.md) 第一同构定理（Noether）
 - 被 [`thm.first-iso`](../nodes/thm.first-iso.md) 第一同构定理（Noether） 用
+- ⇒ [`lem.group-hom-injective`](../nodes/lem.group-hom-injective.md) 群同态的单射判据
+- 被 [`lem.field-hom-injective`](../nodes/lem.field-hom-injective.md) 保单位域同态为单射 用

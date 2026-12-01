@@ -9,5 +9,5 @@ That is, "whether $f$ can contain only $z$ and no $\bar z$" becomes something ve
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.complex-partial` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.complex-partial` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

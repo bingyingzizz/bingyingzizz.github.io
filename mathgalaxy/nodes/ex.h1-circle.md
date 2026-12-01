@@ -18,4 +18,4 @@ refs: Hatcher, Algebraic Topology, §2.1；Munkres, Topology, Ch. 12
 
 > 说明见 `notes/ex.h1-circle.md`
 
-引用：`ex.h1-circle`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`ex.h1-circle`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

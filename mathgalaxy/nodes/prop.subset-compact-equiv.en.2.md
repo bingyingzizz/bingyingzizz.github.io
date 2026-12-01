@@ -2,12 +2,11 @@
 English entry · root `../`
 [in graph](../#n=prop.subset-compact-equiv)　·　[Chinese page (authoritative)](./prop.subset-compact-equiv.md)
 
-## Notes · **stale**
-⚠ **The hypothesis that $X$ is complete cannot be dropped.** The reason is the middle step: $A$ is complete as a subspace $\iff A$ closed in $X$ — this step uses completeness of $X$. Without it, $A$ closed and $A$ totally bounded does not imply $A$ compact.
+## Notes · **draft**
+Completeness of $X$ is essential. In a complete metric space, $A$ is complete in the subspace metric if and only if it is closed in $X$. Without completeness of $X$, closedness and total boundedness of $A$ need not imply compactness.
 
-This is also a generalization of **Heine–Borel**: $\mathbb{R}^{n}$ is complete, and in $\mathbb{R}^{n}$, $A$ bounded $\iff A$ totally bounded, so "bounded closed sets are compact" is exactly the special case.
+This generalizes Heine–Borel: $\mathbb{R}^{n}$ is complete, and boundedness is equivalent to total boundedness there, so closed and bounded subsets are compact.
 
-**Proof.**
-- **$\implies$**: $A$ compact $\implies$ $A$ closed in $X$ (the previous item).
+The completeness assumption is used in the implication from closedness of $A$ to completeness of $A$.
 
 > continued in nodes/prop.subset-compact-equiv.en.3.md

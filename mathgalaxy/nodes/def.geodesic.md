@@ -17,4 +17,4 @@ refs: Tu, Differential Geometry, GTM 275, Ch. 3 §14；do Carmo, Differential Ge
 
 > 说明见 `notes/def.geodesic.md`
 
-引用：`def.geodesic`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.geodesic`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

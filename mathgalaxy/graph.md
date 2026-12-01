@@ -1,7 +1,7 @@
 # 数学星图 · 全量导出
 
-> 由 `tools/build.mjs` 自动生成于 2026-11-25T07:55:29.855Z
-> 15 星系 / 106 星团 / 1736 节点 / 4184 连线（强边 4089，弱边 95；其中**不分层**的「推论」100 条（layer:false））
+> 由 `tools/build.mjs` 自动生成于 2026-12-01T03:06:55.314Z
+> 15 星系 / 106 星团 / 1796 节点 / 4346 连线（强边 4251，弱边 95；其中**不分层**的「推论」100 条（layer:false））
 
 > ⛔ **这是全量 bulk 导出（约 4.4 MB），不要单次抓取** —— 抓取工具单次通常只返回
 > 约 1000 词元（中文约 3 KB；各工具上限不同，这里说的是常见量级），你会只看到开头一小段，
@@ -10,7 +10,7 @@
 > 这份文件只在「一次性下载 / 离线打包 / 本地处理」时才用。
 
 许可：内容 **CC BY 4.0**（署名即可，可转载 / 镜像 / 商用）、代码 MIT。
-引用请写明节点 id 与内容版本，例如 `thm.cantor`（内容 v0.9.3）。
+引用请写明节点 id 与内容版本，例如 `thm.cantor`（内容 v0.9.4）。
 条款与引用格式见 `LICENSE.txt`，CC BY 4.0 法律文本见 `LICENSE-CC-BY-4.0.txt`。
 
 两个检索模式（见文末「强弱边」）：
@@ -302,7 +302,7 @@ $$\forall A \exists P \forall x [ x \in P \leftrightarrow  x \subseteq A ]$$
 
 $$\exists I [ \emptyset \in I \wedge  \forall x ( x \in I \to x \cup \{ x \} \in I ) ]$$
 
-$\emptyset \in I$ 这一项**不能省**：$I = \omega \setminus \{0\}$ 非空、对后继封闭（$x \ne 0 \implies S(x) \ne 0$），却不含 $\emptyset$ —— 「非空 + 对后继封闭」推不出 $\emptyset \in I$。（$\emptyset$ 是原始对象，见「空集」。）
+$\emptyset \in I$ 这一项**不能省**：$I = \omega \setminus \{0\}$ 非空、对后继封闭（$x \ne 0 \implies S(x) \ne 0$），却不含 $\emptyset$ —— 「非空 + 对后继封闭」推不出 $\emptyset \in I$。这个例子在已知 $\omega$ 存在的背景下说明两个条件有区别，不是公理独立性的证明。
 这条公理宣告了无穷集合的存在，是从中构造自然数集 $\omega$ 的唯一来源。
 
 没有它，$V_\omega$ 就是一个模型，所有集合都有限，算术只能在有界范围内进行。
@@ -9324,6 +9324,21 @@ $n_5 \mid 3$ 且 $n_5 \equiv 1 \pmod 5$ $\implies$ $n_5 = 1$。
 
 参考：Lang, Algebra, Ch. I §6；Dummit–Foote, Abstract Algebra, §4.5
 
+#### Burnside 计数引理　`thm.burnside`
+*定理*　Burnside 计数引理
+
+设有限群 $G$ 作用于有限集合 $X$，则 $|X/G|=\frac1{|G|}\sum_{g\in G}|\{x\in X:gx=x\}|$。
+
+#### 群同态的单射判据　`lem.group-hom-injective`
+*引理*　群同态的单射判据
+
+设 $\varphi:G\to H$ 为群同态，则 $\varphi$ 单射当且仅当 $\ker\varphi=\{e_G\}$。
+
+#### 群的第二同构定理　`thm.second-group-iso`
+*定理*　群的第二同构定理
+
+设 $A\le G$，$B\triangleleft G$。则 $AB\le G$，$B\triangleleft AB$，$A\cap B\triangleleft A$，且 $AB/B\cong A/(A\cap B)$。
+
 ### 星团：合成列与可解群
 > 造出「把群拆成不可再分的零件」这套语言：单群 → 合成列 → **Jordan–Hölder**（合成因子与重数唯一）→ 可解群（阿贝尔商链 / 导出列终止）→ 可解性对子群、商群与正规扩张的封闭性 → **$S_n$ 可解 $\iff n \le 4$**。最后一个命题是 Abel–Ruffini 的群论一半：分界线落在 $A_4$ 与 $A_5$ 之间。
 
@@ -10065,13 +10080,9 @@ $$\deg(fg) = \deg f + \deg g \qquad (f, g \ne 0)$$
 
 由此 $K[x]$ 是**整环**（无零因子）：$fg = 0 \implies f = 0$ 或 $g = 0$。
 
-⭐ $K[x]$ 是「$K$ 上的一元多项式函子」的取值：$K \mapsto K[x]$ 与「把 $K$ 送入 $K$-代数」之间是伴随的（自由 $K$-代数）。
+对域 $K$，$K[x]$ 是一个生成元上的自由交换含幺 $K$-代数：到任意交换含幺 $K$-代数的同态与 $x$ 的像一一对应。在结合含幺 $K$-代数范畴中，向量空间上的自由代数是其张量代数。
 
-（$k$-代数范畴里的自由对象是张量代数。）
-
-⭐ $\deg(fg) = \deg f + \deg g$ 是整环性的全部来源：系数域的整性把次数加成，于是没有零因子。
-
-⚠ 常数多项式（$\deg = 0$）与零多项式要分开处理，所有关于次数的等式都要加「$f, g \ne 0$」的前提。
+非零多项式满足 $\deg(fg) = \deg f + \deg g$，这是系数域无零因子的结果，并推出多项式环是整环。非零常数的次数为零；零多项式需要单独处理。
 
 参考：Lang, Algebra, Ch. IV
 
@@ -11417,14 +11428,14 @@ $$F[x]/(m_{\alpha}) \;\cong\; F(\alpha), \qquad [F(\alpha):F] = \deg m_{\alpha}.
 
 ⭐ **与「正规子群」无关**：这里 normal 是「正规扩张」，群论那个 normal 是「正规子群」。两者在伽罗瓦对应里确实会碰上（中间域正规 $\iff$ 对应子群正规），但**定义完全不同**，别把中文词混起来读。
 
-⚠ 正规性是**对基域说的**：$K/F$ 正规不蕴含 $K/E$ 对中间域 $E$ 正规（要伽罗瓦才两端都好）。
+⚠ 若代数扩张 $K/F$ 正规，则对任意中间域 $F\subseteq E\subseteq K$，$K/E$ 仍正规（无需可分性）：$K$ 作为 $F$ 上某一族多项式的分裂域，也是同一族多项式在 $E$ 上的分裂域。但 $E/F$ 不一定正规，例如 $K$ 为 $X^3-2$ 在 $\mathbb Q$ 上的分裂域，$E=\mathbb Q(\sqrt[3]{2})$。
 
 参考：Lang, Algebra, Ch. VI §1；Hungerford, Algebra, Ch. V §3
 
 #### 可分扩张　`def.separable-extension`
 *定义*　可分扩张：极小多项式没有重根
 
-代数扩张 $K/F$ 叫**可分**（separable），如果每个 $\alpha \in K$ 的极小多项式 $m_{\alpha}$ 在 $K$ 上**没有重根**（等价地：$m_{\alpha}$ 与它的形式导数 $m_{\alpha}'$ 互素）。
+代数扩张 $K/F$ 叫**可分**（separable），如果每个 $\alpha \in K$ 的极小多项式 $m_{\alpha}$ 在其分裂域中**没有重根**（等价地：$m_{\alpha}$ 与它的形式导数 $m_{\alpha}'$ 互素）。
 
 **特征 0 的域上，一切代数扩张都自动可分。**
 
@@ -11539,9 +11550,9 @@ $$\operatorname{Gal}(E/F) \;\cong\; G \big/ \operatorname{Gal}(K/E).$$
 
 $f$ 的根可以用**根式**（四则运算与开 $n$ 次方）从 $F$ 的元素表示出来 $\iff$ $\operatorname{Gal}(K/F)$ 是**可解群**。
 
-⭐ **为什么必须 char 0**：两个方向都用了「$x^{m}-1$ 无重根」（从而 $\sigma$ 可对角化）与可分性。char $p$ 时纯开方扩张要换成 Artin–Schreier 扩张 $x^{p}-x-a$，结论要改写。
+特征零保证可分性，并保证 $x^{m}-1$ 无重根。正特征时，不可分性及特征整除指数的情形需要单独处理，Artin–Schreier 扩张与后一类问题有关。
 
-📌 **这条定理是「五次方程」那条线的唯一入口**：它把「有没有根式公式」这个分析/代数混着的问题，换成一个纯群论问题（$S_{n}$ 可解 $\iff n\le4$，见「对称群的可解性」）。注意反过来用时要说清：$\operatorname{Gal}(f)$ 不可解 $\implies$ 无根式解；而不是「方程无解」。
+这条定理把根式可解与 Galois 群可解联系起来。由于 $n\ge5$ 时 $S_n$ 不可解，特征零域上 Galois 群为该群的多项式不能用根式求解。这既不表示方程没有根，也不表示所有次数至少为五的多项式都不能用根式求解。
 
 参考：Lang, Algebra, Ch. VI §6；Hungerford, Algebra, Ch. V §5；Artin, Galois Theory
 
@@ -11599,6 +11610,136 @@ $\Phi_{n}(x) := \prod_{\zeta \text{ 本原}} (x - \zeta)$
 ⚠ **本图没有「分圆域 $\mathbb{Q}(\zeta_{n})$」节点**：那是这条线的下一步（它的伽罗瓦群与分圆多项式一起构成一个完整例子），留作后续。
 
 参考：Lang, Algebra, Ch. VI §3；Stewart, Galois Theory, Ch. 13
+
+#### 有限域扩张的 Galois 群　`thm.finite-field-galois`
+*定理*　有限域扩张的 Galois 群
+
+设 $q$ 为素数幂，$n\ge1$，将 $\mathbb F_q$ 视为 $\mathbb F_{q^n}$ 中唯一的 $q$ 元子域。则 $\operatorname{Gal}(\mathbb F_{q^n}/\mathbb F_q)$ 是由 $x\mapsto x^q$ 生成的 $n$ 阶循环群。
+
+#### 保单位域同态为单射　`lem.field-hom-injective`
+*引理*　保单位域同态为单射
+
+任意保单位域同态 $\varphi:F\to K$ 均为单射。
+
+#### 循环扩张　`def.cyclic-extension`
+*定义*　循环扩张
+
+有限 Galois 扩张 $K/F$ 称为循环扩张，若 $\operatorname{Gal}(K/F)$ 为循环群。
+
+#### Abel 扩张　`def.abelian-extension`
+*定义*　Abel 扩张
+
+有限 Galois 扩张 $K/F$ 称为 Abel 扩张，若其 Galois 群为 Abel 群。
+
+#### 生成的中间域　`def.generated-field`
+*定义*　生成的中间域
+
+设 $K/F$ 为域扩张，$\alpha_1,\ldots,\alpha_n\in K$。$F(\alpha_1,\ldots,\alpha_n)$ 表示 $K$ 中包含 $F$ 与这些元素的最小子域。
+
+#### 有限扩张的刻画　`thm.finite-extension-characterization`
+*定理*　有限扩张的刻画
+
+域扩张 $K/F$ 有限当且仅当其为有限生成的代数扩张。
+
+#### 扩大基域后的极小多项式　`lem.minimal-polynomial-base-change`
+*引理*　扩大基域后的极小多项式
+
+设 $F\subseteq E\subseteq K$ 为域，$\alpha\in K$ 在 $F$ 上代数，则 $\alpha$ 在 $E$ 上代数，且 $m_{\alpha,E}\mid m_{\alpha,F}$ 于 $E[X]$，特别地 $[E(\alpha):E]\le[F(\alpha):F]$。
+
+#### 复合域　`def.compositum`
+*定义*　复合域
+
+设 $K_1,K_2$ 是域扩张 $K/F$ 的中间域。复合域 $K_1K_2$ 是 $K$ 中包含 $K_1,K_2$ 的最小子域。
+
+#### 有限复合域的次数上界　`cor.compositum-degree`
+*推论*　有限复合域的次数上界
+
+设 $K_1,K_2$ 为共同扩张 $K/F$ 的有限中间扩张，则 $[K_1K_2:F]\le[K_1:F][K_2:F]$。
+
+#### 代数元对四则运算封闭　`cor.algebraic-elements-closed`
+*推论*　代数元对四则运算封闭
+
+设 $K/F$ 为域扩张，$\alpha,\beta\in K$ 在 $F$ 上代数。则 $\alpha\pm\beta,\alpha\beta$ 在 $F$ 上代数；若 $\beta\ne0$，则 $\alpha/\beta$ 亦在 $F$ 上代数。
+
+#### 相对代数闭包　`def.relative-algebraic-closure`
+*定义*　相对代数闭包
+
+设 $K/F$ 为域扩张。$K$ 中在 $F$ 上代数的元素组成的集合称为 $F$ 在 $K$ 中的相对代数闭包。
+
+#### 代数扩张的传递性　`prop.algebraic-transitivity`
+*命题*　代数扩张的传递性
+
+设 $F\subseteq E\subseteq K$ 为域，若 $K/E$ 与 $E/F$ 都是代数扩张，则 $K/F$ 是代数扩张。
+
+#### 正规扩张扩大基域仍正规　`cor.normal-upstairs`
+*推论*　正规扩张扩大基域仍正规
+
+设 $K/F$ 为有限正规扩张，$E$ 为中间域，则 $K/E$ 正规。
+
+#### 共同扩张内分裂域唯一　`lem.splitting-field-same-ambient`
+*引理*　共同扩张内分裂域唯一
+
+设 $K/F$ 为域扩张，$f\in F[X]$ 非常数。若中间域 $E,E^{\prime}$ 都是 $f$ 在 $F$ 上的分裂域，则 $E=E^{\prime}$。
+
+#### 有限正规扩张的分裂域刻画　`thm.normal-splitting`
+*定理*　有限正规扩张的分裂域刻画
+
+有限域扩张 $K/F$ 正规当且仅当 $K$ 是某个非零多项式 $f\in F[X]$ 在 $F$ 上的分裂域。
+
+#### 正特征完全域　`def.perfect-positive-char`
+*定义*　正特征完全域
+
+设域 $F$ 的特征为素数 $p>0$。若 Frobenius 同态 $x\mapsto x^p$ 满射，则称 $F$ 为完全域。
+
+#### 重根的最大公因式判据　`thm.multiple-root-gcd`
+*定理*　重根的最大公因式判据
+
+设 $F$ 为域且 $0\ne f\in F[X]$。则 $f$ 在分裂域中有重根当且仅当 $\gcd(f,f^{\prime})\ne1$，其中最大公因式取首一形式。
+
+#### 不可约多项式的重根判据　`cor.irreducible-inseparable`
+*推论*　不可约多项式的重根判据
+
+设 $F$ 为域，$f\in F[X]$ 为非常数不可约多项式。则 $f$ 有重根当且仅当其形式导数 $f^{\prime}=0$。
+
+#### 可分代数元　`def.separable-element`
+*定义*　可分代数元
+
+设 $K/F$ 为域扩张，$\alpha\in K$ 在 $F$ 上代数。若其在 $F$ 上的极小多项式在分裂域中无重根，则称 $\alpha$ 在 $F$ 上可分。
+
+#### 有限域的存在与唯一性　`thm.finite-field-existence`
+*定理*　有限域的存在与唯一性
+
+对每个素数 $p$ 与整数 $n\ge1$，存在唯一到同构的 $p^n$ 元域 $\mathbb F_{p^n}$；它是 $X^{p^n}-X$ 在 $\mathbb F_p$ 上的分裂域。
+
+#### 有限域的元素个数　`thm.finite-field-cardinality`
+*定理*　有限域的元素个数
+
+若 $F$ 为有限域，则 $\operatorname{char}F=p$ 为素数，且 $|F|=p^{[F:\mathbb F_p]}$。 更一般地，若 $E/F$ 为有限域扩张（$F,E$ 均为有限域），则 $|E|=|F|^{[E:F]}$。
+
+#### 有限域扩张可分　`cor.finite-field-separable`
+*推论*　有限域扩张可分
+
+有限域之间的有限扩张都是可分扩张。
+
+#### 有限域的子域判据　`thm.finite-field-subfield`
+*定理*　有限域的子域判据
+
+设 $p$ 为素数，$m,n\ge1$。存在保单位域嵌入 $\mathbb F_{p^m}\hookrightarrow\mathbb F_{p^n}$ 当且仅当 $m\mid n$；此时像为唯一的 $p^m$ 元子域。
+
+#### 单生成代数扩张的次数公式　`thm.simple-algebraic-degree`
+*定理*　单生成代数扩张的次数公式
+
+若 $\alpha$ 在 $F$ 上代数，$m=m_{\alpha,F}$ 为首一极小多项式，则 $[F(\alpha):F]=\deg m$。
+
+#### 有限扩张的塔式次数公式　`thm.tower-degree`
+*定理*　有限扩张的塔式次数公式
+
+若 $F\subseteq E\subseteq K$ 且 $E/F,K/E$ 有限，则 $[K:F]=[K:E][E:F]$。
+
+#### 相对代数闭包是中间域　`prop.relative-algebraic-closure-field`
+*命题*　相对代数闭包是中间域
+
+设 $K/F$ 为域扩张。$F$ 在 $K$ 中的相对代数闭包是 $K/F$ 的中间域。
 
 ### 星团：整环与分解
 > 把「唯一分解」这件事本身做成环类：**整环**（无零因子）→ gcd 整环 / Bézout 整环 / Euclid 整环 → **PID** → **UFD**，五个类之间的蕴含都是真蕴含（反例各给一个），外加中国剩余定理的环论形式（互素理想 ⇒ 直积分解）。
@@ -11793,6 +11934,31 @@ $$A\Big/\bigcap_{i} I_{i} \;\cong\; \prod_{i=1}^{k} A/I_{i} .$$
 这条环论形式才是它的「正确形状」—— 数论版只是 $A = \mathbb{Z}$ 的特例。
 
 参考：Atiyah–Macdonald, Ch. 1；Borevich–Shafarevich, Number Theory, Ch. 2
+
+#### 有限整环是域　`lem.finite-domain-field`
+*引理*　有限整环是域
+
+任意有限整环均为域。
+
+#### Noether 环　`def.noetherian-ring`
+*定义*　Noether 环
+
+含单位交换环 $R$ 称为 Noether 环，若其每个理想均有限生成。
+
+#### Noether 环的升链判据　`prop.noetherian-acc`
+*命题*　Noether 环的升链判据
+
+含单位交换环 $R$ 为 Noether 环当且仅当每个理想升链 $I_1\subseteq I_2\subseteq\cdots$ 最终稳定。
+
+#### 素理想的逆像　`prop.prime-preimage`
+*命题*　素理想的逆像
+
+设 $\varphi:R\to S$ 为含单位交换环之间的保单位同态。若 $\mathfrak q\subset S$ 为素理想，则 $\varphi^{-1}(\mathfrak q)$ 为 $R$ 的素理想。
+
+#### PID 的非零素理想是极大理想　`prop.pid-prime-maximal`
+*命题*　PID 的非零素理想是极大理想
+
+设 $R$ 为主理想整环。则 $R$ 的任意非零素理想都是极大理想。
 
 ## 星系：数学分析（Mathematical Analysis）
 > 从实数出发的初等分析：极限与完备性、连续与紧性、中值定理与 Taylor、多元微分与逆映射定理、级数、一致收敛，顶点是 Riemann 积分与 Newton–Leibniz 公式。
@@ -12899,22 +13065,11 @@ $\sin$ 不单调，只能先限制到一个单调区间再取反函数。
 #### 间断点分类　`prop.discontinuity-types`
 *命题*　命题：间断点的两类分法
 
-设 $f$ 在 $x_0$ 的去心邻域上有定义，但在 $x_0$ 处**不连续**。称 $x_0$ 是 $f$ 的**间断点**，并按两个单侧极限是否存在分成两类：
+设 $f$ 是在 $x_0$ 的某个开邻域上有定义的实值函数，且在 $x_0$ 处不连续。若左右极限都存在且有限，则为第一类间断：两极限相等为可去间断，不相等为跳跃间断。若至少一个单侧极限不存在或为无穷，则为第二类间断。
 
-**第一类**：$\lim_{x \to x_0^{-}} f(x)$ 与 $\lim_{x \to x_0^{+}} f(x)$ 都存在（有限）。其中
+可去间断的例子：$f(x)=\sin x/x$（$x\ne0$），$f(0)=0$；改成 $f(0)=1$ 即连续。第二类例子：$f(x)=\sin(1/x)$（$x\ne0$），$f(0)=0$。本节点只讨论定义域内部的间断点；未定义点的连续延拓是另一问题。
 
-- **可去间断**：两个单侧极限相等（记公共值 $L$）。此时把 $f(x_0)$ 改定义为 $L$ 就连续了；
-- **跳跃间断**：两个单侧极限不相等，差 $f(x_0^{+}) - f(x_0^{-})$ 叫**跳跃**。
-
-**第二类**：至少有一个单侧极限不存在，或为 $\pm\infty$。
-
-⭐ 这一分类在图上不只是名词：**单调函数的间断点全是跳跃间断，而且这样的点至多可数** —— 那是 BV 与测度论那一团（$\mu_F$ 的原子、$F' = 0$ a.e.）的起点。
-
-⚠ 「可去」的关键是 $f$ 在 $x_0$ 处**有定义但不等于极限**：例如 $f(x) = \sin x / x$ 补上 $f(0) = 1$ 就连续。
-
-$x_0$ 根本不在定义域里时（如 $1/x$ 在 $0$）不算以 $0$ 为定义域上的间断点。
-
-⭐ 第二类的典型：$\sin(1/x)$ 在 $0$ 处（振荡，极限不存在）。
+区间上的实值单调函数在每个内点有有限的左右极限，函数值夹在二者之间，所以内点间断必为跳跃。不同跳跃对应的开区间互不相交，各取一个有理数，故至多可数。单调性不推出导数几乎处处为零。
 
 参考：Rudin, Principles of Mathematical Analysis, Ch. 4
 
@@ -13878,11 +14033,11 @@ $$\sum_{n=1}^{\infty} |a_n|$$
 
 ⭐ 绝对收敛是这一包的分水岭：**绝对收敛的级数可以被当作有限和来对待** —— 可以任意换序（重排不变）、可以逐项相乘（Cauchy 乘积）、可以任意加括号。
 
-条件收敛的级数这些性质**全部失效**。
+条件收敛级数一般不能任意重排，Cauchy 乘积也不保证收敛。但任何收敛级数按原顺序分成非空有限连续块后仍收敛到原和，因为分组部分和是原部分和的子列。
 
 ⭐ 它把一般项级数的问题**归约成正项级数**：一旦验证了 $\sum |a_n|$ 收敛，就可以动用比较、Kummer、根值、积分、凝聚这一整族判据。
 
-⚠ 反过来的蕴含不成立（见「条件收敛」），而且「绝对收敛」这个名字容易误导：它不是「更强的收敛」，而是「加上符号无关性之后的收敛」。
+⚠ 绝对收敛蕴含收敛，所以它是比普通收敛更强的条件；反过来不成立（见「条件收敛」）。它额外保证的是与符号、求和顺序无关的稳定性。
 
 参考：Rudin, Principles of Mathematical Analysis, Ch. 3
 
@@ -14011,7 +14166,7 @@ $$K_n=c_n\frac{a_n}{a_{n+1}}-c_{n+1}=n\frac{a_n}{a_{n+1}}-(n+1)=n\Bigl(\frac{a_n
 
 $R>1$ 时 $K_n\ge\delta>0$，且 $\sum 1/c_n=\sum 1/n$ 发散，故收敛；$R<1$ 时 $K_n\le-\delta$，故发散（见 `thm.kummer`）。
 
-**$R=1$ 的两个例子**：$\sum 1/n$ 有 $R=1$ 且发散；$\sum 1/n^2$ 有 $n\bigl(((n+1)/n)^2-1\bigr)=2+1/n\to2$，即 $R=2$，收敛。
+**$R=1$ 的两个例子**：$\sum 1/n$ 有 $R=1$ 且发散；$\sum_{n\ge2}1/(n(\log n)^2)$ 由积分判别收敛，且 $n(a_n/a_{n+1}-1)\to1$（因为 $\log(n+1)/\log n=1+O(1/(n\log n))$）。
 
 📌 比值判别法失效（$q=1$）时可用 Raabe；Raabe 仍失效时用 Bertrand 或 Gauss（`thm.bertrand-test`、`thm.gauss-test`）。
 
@@ -14150,6 +14305,36 @@ $$\sum_{n=1}^{\infty} \frac{1}{n^{p}}$$
 ⭐ 证明是 `thm.cauchy-condensation`（Cauchy 凝聚判别法）最漂亮的应用：$a_n = n^{-p}$ 单调递减时，原级数收敛 $\iff$ $\sum 2^{k} a_{2^{k}} = \sum (2^{1-p})^{k}$ 收敛，而后者是公比 $2^{1-p}$ 的几何级数，收敛 $\iff$ $2^{1-p} < 1 \iff p > 1$。
 
 参考：Rudin, Principles of Mathematical Analysis, Ch. 3
+
+#### 无穷乘积的收敛　`def.infinite-product`
+*定义*　无穷乘积的收敛
+
+对实数列 $(u_n)_{n\ge1}$，令 $P_n=\prod_{k=1}^n u_k$。若 $P_n$ 收敛到非零实数，则称无穷乘积 $\prod_{n\ge1}u_n$ 收敛。
+
+#### 无穷乘积收敛的必要条件　`thm.product-necessary`
+*定理*　无穷乘积收敛的必要条件
+
+若实无穷乘积 $\prod_{n\ge1}u_n$ 收敛，则所有 $u_n\ne0$，$u_n\to1$，且 $\lim_{k\to\infty}\prod_{n=k}^\infty u_n=1$。
+
+#### 正项无穷乘积的对数判据　`thm.product-log`
+*定理*　正项无穷乘积的对数判据
+
+设 $u_n>0$。无穷乘积 $\prod_{n\ge1}u_n$ 收敛当且仅当实级数 $\sum_{n\ge1}\log u_n$ 收敛。
+
+#### 非负增量无穷乘积判据　`thm.positive-product`
+*定理*　非负增量无穷乘积判据
+
+设 $\alpha_n\ge0$。则 $\prod_{n\ge1}(1+\alpha_n)$ 收敛当且仅当 $\sum_{n\ge1}\alpha_n$ 收敛。
+
+#### 级数收敛的必要条件　`thm.series-term-zero`
+*定理*　级数收敛的必要条件
+
+若实级数 $\sum_{n\ge1}u_n$ 收敛，则 $u_n\to0$。
+
+#### 收敛级数的加括号定理　`thm.series-grouping`
+*定理*　收敛级数的加括号定理
+
+若实级数 $\sum_{j\ge1}u_j$ 收敛，取整数 $0=n_0<n_1<\cdots$，令 $U_k=\sum_{j=n_k+1}^{n_{k+1}}u_j$，则 $\sum_{k\ge0}U_k$ 收敛且与原级数同和。
 
 ### 星团：函数列、幂级数与初等函数
 > 造出「取极限与积分 / 求导能不能交换」的判据：逐点收敛 → **一致收敛**（三种交换定理）→ Weierstrass 判别法 → Dini 定理。**幂级数**是一致收敛的旗舰应用 —— 而 $\exp$、$\log$、$\sin$、$\cos$、$\pi$ 全都由幂级数定义，初等函数在这里第一次有了合法出身。
@@ -17480,26 +17665,15 @@ $$\mu_0(E) := \sup \{ \mu(F) : F \subseteq E, F \in \mathcal{M}, \mu(F) < \infty
 - **单调**：$A \subseteq B \implies \mu^*(A) \le \mu^*(B)$
 - **可数次可加**：$\mu^*( \bigcup_{j=1}^{\infty} A_j ) \le \sum_{j=1}^{\infty} \mu^*(A_j)$
 
-外测度定义在**全体**子集上（$\mathcal{P}(X)$，不是某个 $\sigma$代数），代价是它只有**次**可加性。
+外测度定义在全体子集（$\mathcal{P}(X)$）上，而非仅在某个 $\sigma$ 代数上。外测度不一定可加，但也可能本身就是测度，例如计数测度。Carathéodory 可测性挑出一个 $\sigma$ 代数，使外测度的限制成为测度。
 
-所以外测度**不一定是**测度 —— 一般不能保证可加性（原因也不是「它太大」：$X = \{x\}$ 上的计数测度既满足外测度公理、又是真测度）。Carathéodory 的想法是在其中挑出一批「表现良好」的集合（下一条定义），外测度在它们上面才变成真正的测度。
+实直线上的 Lebesgue 外测度为
 
-Lebesgue 最初构造的就是外测度：$\mu^{*}(A) = \inf\{ \sum (b_{n} - a_{n}) : A \subseteq \bigcup (a_{n}, b_{n}) \}$。
+$$\mu^{*}(A) = \inf\{ \sum (b_{n} - a_{n}) : A \subseteq \bigcup (a_{n}, b_{n}) \}.$$
 
+三条公理相互独立：常数函数 1 单调且可数次可加，但空集取值不为零。在 $X = \{a,b\}$ 上，令空集与全集取值为 0、单点集取值为 1，得到可数次可加但不单调的函数；令空集与单点集取值为 0、全集取值为 1，得到单调但不次可加的函数。
 
-
-**三条里哪条是“硬”的**（外测度的三条不对称 —— 一条是规范化，一条是免费的，一条是真条件）：
-
-- $\mu^{*}(\emptyset) = 0$：**规范化**，只为让后面的 $0 \le \mu^{*}$ 有意义（否则常数 $+\infty$ 也满足后两条）。
-- **单调**：**独立于**可数次可加 —— 后者 + 规范化**推不出**它（$X = {a,b}$、$\mu^{*}(\emptyset) = \mu^{*}(X) = 0$、$\mu^{*}(\{a\}) = \mu^{*}(\{b\}) = 1$ 满足次可加却不单调）；在 Carathéodory 外测度的具体构造里它是直接验证的。
-- **可数次可加**：**这才是真条件**，也是唯一有内容的 —— 它把「单点测度」与「可数运算」绑在一起。⚠️ 注意它是**不等式**：外测度**不**可加（对不交并可加才是测度，那是 Carathéodory 可测集上的额外结论）。
-
-**两个必须分清的点**：
-
-- **外测度定义在 $\mathcal{P}(X)$ 上**（所有子集），而测度（`def.measure`）只定义在 $\sigma$-代数上 —— 这是外测度作为「构造工具」的全部意义：先在全部子集上给一个粗略的「大小」，再挑出那些「可加」的子集作为可测集。
-- **单调 + 可数次可加 不蕴含「对可数并取值等于极限」**：单调性给的是 $\lim_n \mu^{*}(A_{n}) \le \mu^{*}(\bigcup_n A_n)$（$\le$ 的另一边是次可加性，对一般的递增并不成立），等式要靠下连续性，而那需要可测性 —— 这正是 Carathéodory 条件要补的东西。
-
-⚠️ 记号：$\mu^{*}$ 上的星号表示「在 $\mathcal{P}(X)$ 上」，不是「关于某个东西的对偶」。有些书用 $m^{*}$、$\nu^{*}$。
+对于递增集合列，单调性给出 $\lim_n \mu^{*}(A_n) \le \mu^{*}(\bigcup_n A_n)$。一般外测度不保证等号；若这些集合 Carathéodory 可测，则由测度的下连续性得到等号。星号是外测度的记号，不表示对偶。
 
 参考：Halmos, Measure Theory, §11；Folland, Real Analysis, §1.4
 
@@ -19431,13 +19605,13 @@ $\mathbb{R}^n$ 的一族 Borel 子集 $\{E_r\}_{r > 0}$ 叫**可缩地趋于 $x$
 $\cdot$ $E_r \subseteq B(x, r)$ 对每个 $r$ 成立；
 $\cdot$ 存在 $\alpha > 0$，使 $m(E_r) > \alpha\cdot m(B(x, r))$ 对一切 $r$ 成立。
 
-两个条件的含义：**装得进去**（$E_r$ 在球里）、**不能太瘪**（体积至少是球的 $\alpha$ 倍）。
+两个条件的含义：$E_r$ 在球里，且体积与球体积之比有一致的正下界。
 
-典型例子：取 $E_r = B(x, r)$ 本身（$\alpha = 1$）；或取 $E_r$ 为球内某个固定形状（如立方体）按比例缩放。
+典型例子：取 $E_r = B(x, r)$ 本身（任取 $0 < \alpha < 1$）；或取球内固定的正体积形状（如立方体）按比例缩放。
 
-反例：$E_r$ 取成球内一条细长的薄片 —— 体积比可以趋于 0，这样的族就不是「可缩地」趋于 $x$。
+反例：取球内相对体积趋于零的薄片。
 
-⭐ 引入这个概念是为了让微分定理**不依赖球的形状**：只要不瘪，结论照旧。
+引入这个概念是为了让微分定理不依赖球的具体形状，只要相对体积不退化。
 
 参考：Folland, Real Analysis, §3.4
 
@@ -20481,13 +20655,13 @@ $\mathbf{Set}$ 中积是笛卡尔积 $X\times Y$（投影为坐标映射），�
 **拓扑空间范畴** $\mathbf{Top}$：对象是拓扑空间，态射是连续映射，复合是映射复合，单位是恒等映射。
 积取积拓扑，终对象是单点空间；等化子取子空间拓扑，拉回取纤维积。余积取不交并拓扑（始对象是空空间），余等化子取商拓扑，推出取粘合。
 
-**完备且余完备**：上述构造逐项给出小极限与小余极限。
+**完备且余完备**：上述构造给出所有小极限与小余极限。
 
-**遗忘函子** $\mathbf{Top}\to\mathbf{Set}$ 保所有极限与余极限，但它忠实而不满：不是每个函数都连续。
+遗忘函子 $\mathbf{Top}\to\mathbf{Set}$ 保所有极限与余极限，且忠实而不满。
 
-**不是加性范畴**：$\hom(X,Y)$ 一般没有群结构；开映射也不是态射（态射只要求连续）。
+**不是加性范畴**：$\hom(X,Y)$ 一般没有自然的阿贝尔群结构。态射是连续映射，不要求是开映射。
 
-**不是笛卡尔闭**：指数拓扑使求值连续的条件太强；紧生成弱 Hausdorff 空间（CGWH）才是笛卡尔闭的，见 `prop.cg-cartesian-closed`。
+**不是笛卡尔闭**：$\mathbf{Top}$ 中指数对象并非总存在。紧生成弱 Hausdorff 空间范畴（CGWH）是笛卡尔闭的，见 `prop.cg-cartesian-closed`。
 
 参考：Mac Lane, Categories for the Working Mathematician, Ch. I, II
 
@@ -20850,22 +21024,20 @@ $$\operatorname{Hom}_K(V,-):\mathbf{Vect}_K\to\mathbf{Vect}_K$$
 #### 遗忘函子　`def.forgetful-functor`
 *定义*　遗忘函子
 
-**遗忘函子**是把结构「忘掉」一部分、只保留底层数据的函子：对象上 $(X,\text{structure})\mapsto X$，态射上保持同一个底层映射。
+**遗忘函子**通常指忘掉对象的部分结构、保留相应底层数据的函子。下列例子在态射上保留底层映射：
 
-典型例子：
-
-- $\mathbf{Top}\to\mathbf{Set}$：忘掉开集，只留底层集合与函数；
+- $\mathbf{Top}\to\mathbf{Set}$：忘掉拓扑；
 - $\mathbf{Grp}\to\mathbf{Set}$：忘掉群运算与单位元；
 - $\mathbf{Vect}_K\to\mathbf{Set}$：忘掉加法与数乘；
-- $\mathbf{Vect}_K\to\mathbf{Ab}$：忘掉 $K$-数乘，只留加法群。
+- $\mathbf{Vect}_K\to\mathbf{Ab}$：忘掉数乘，保留加法群。
 
-严格说，遗忘函子不是单一函子，而是一类**具体范畴**（带忠实函子到 $\mathbf{Set}$ 的范畴）到 $\mathbf{Set}$ 的标准函子。
+遗忘函子不是一个统一规定的单一函子。特别地，$\mathbf{Set}$ 上的具体范畴带有一个到 $\mathbf{Set}$ 的忠实函子。
 
-**忠实但通常不满**：底层映射相同不保证保持结构；$\mathbf{Top}\to\mathbf{Set}$、$\mathbf{Ab}\to\mathbf{Set}$ 都忠实而不满。
+**忠实但通常不满**：底层映射未必保持结构。$\mathbf{Top}\to\mathbf{Set}$、$\mathbf{Ab}\to\mathbf{Set}$ 都忠实而不满。
 
-**左伴随是自由构造**：自由群、自由向量空间分别是相应遗忘函子的左伴随；$\mathbf{Top}\to\mathbf{Set}$ 的左伴随是**密着拓扑**（indiscrete，只含 $\emptyset$ 与全集），右伴随才是**离散拓扑** —— 两侧方向不能对调。
+自由群、自由向量空间分别给出相应遗忘函子的左伴随。对于 $U:\mathbf{Top}\to\mathbf{Set}$，令 $D$ 赋予离散拓扑，$I$ 赋予密着拓扑，则 $D\dashv U\dashv I$：从离散空间出发的映射与到密着空间的映射总是连续的。
 
-**极限与余极限**：代数类遗忘函子（$\mathbf{Mon}$、$\mathbf{Gr}$、$\mathbf{Ab}$、$A\text{-}\mathbf{Mod}$ 等）保所有极限（逐点构造），但一般不保余极限；拓扑类行为不同 —— $\mathbf{Top}\to\mathbf{Set}$ 反而保所有余极限（商拓扑逐点拼出）。所以「保不保」要按具体范畴看，不能一概而论。
+上述代数类遗忘函子到集合保极限，但一般不保余极限。$U$ 同时是右伴随与左伴随，因此既保极限又保余极限。
 
 参考：Mac Lane, Categories for the Working Mathematician, Ch. IV；Riehl, Category Theory in Context, Section 1.2
 
@@ -22042,9 +22214,9 @@ $k$ 交换时 $\operatorname{Op}(k\text{-}\mathbf{Mod}) \simeq k[T]\text{-}\math
 #### 代数范畴里的极限与余极限　`prop.algebra-categories-limits`
 *命题*　命题：极限逐点算，余极限由自由构造加商给出
 
-设 $\mathcal C$ 为 $\mathbf{Mon}$、$\mathbf{Grp}$、$\mathbf{Rng}$、$G\text{-}\mathbf{Set}$、$R\text{-}\mathbf{Mod}$、$R\text{-}\mathbf{Alg}$、$\mathbf{Vect}_K$、$\mathbf{Set}$、$\mathbf{Top}$、$\mathbf{Ab}$ 之一。则 $\mathcal C$ 完备：终对象、积、等化子与拉回都按底层集合逐项构造；遗忘函子 $U:\mathcal C\to\mathbf{Set}$ 保极限。余极限见 `prop.algebra-categories-colimits`。
+设 $\mathcal C$ 为 $\mathbf{Mon}$、$\mathbf{Grp}$、$\mathbf{Rng}$、$G\text{-}\mathbf{Set}$、$R\text{-}\mathbf{Mod}$、$R\text{-}\mathbf{Alg}$、$\mathbf{Vect}_K$、$\mathbf{Set}$、$\mathbf{Top}$、$\mathbf{Ab}$ 之一（环不要求含幺；含幺结合代数允许零代数）。则 $\mathcal C$ 有所有小极限，遗忘函子 $U:\mathcal C\to\mathbf{Set}$ 创建极限（在集合极限上赋予唯一使其成为极限的相容结构）。
 
-**证明见边** `imp.algebra-categories-limits`：逐项构造并验证泛性质；遗忘函子保极限。**余极限**另见 `prop.algebra-categories-colimits`。**注意**：$\mathbf{Top}$ 的极限取子空间/积拓扑，但 $\mathbf{Top}$ 不是笛卡尔闭；$R\text{-}\mathbf{Mod}$ 的 AB 公理见 `def.ab-axioms`。这些范畴的共同点是「集合 + 运算 + 公理」，所以极限与自由对象的构造逐字通用。
+证明见 `imp.algebra-categories-limits`。代数情形的极限由逐坐标运算及等式公理给出；拓扑空间情形则取使各投影连续的初始拓扑。这里讨论小极限，不声称自由对象或余极限有统一的逐点构造。余极限见 `prop.algebra-categories-colimits`。
 
 参考：Le Stum, An introduction to condensed mathematics, Exercise 1.28
 
@@ -24175,24 +24347,17 @@ $x^{-1}$ 是 $x_{*}$ 的左伴随，由伴随公式 $\operatorname{Hom}(x^{-1}\m
 #### Grothendieck 的 AB 公理　`def.ab-axioms`
 *定义*　Grothendieck 的 AB 公理（AB1–AB6）
 
-范畴 $\mathcal{C}$ 的**正合性等级**（Grothendieck 的 AB 公理）逐条加强如下：
+采用本库的 AB 公理编号：AB1 为预阿贝尔，AB2 为阿贝尔；AB3 为 AB2 且有所有小余极限；AB4 为 AB3 且任意小余积正合；AB5 为 AB4 且滤过余极限正合。带星号者取相应对偶。
 
-1. **AB1**：预阿贝尔范畴；
-2. **AB2**：阿贝尔范畴；
-3. **AB3**：AB2 且有所有余极限（**AB3\*** 是对偶）；
-4. **AB4**：AB3 且**余积正合**（**AB4\*** 是对偶）；
-5. **AB5**：AB4 且**滤过余极限正合**（**AB5\*** 是对偶）；
-6. **AB6**：AB5 且**滤过余极限与积交换**（**AB5\*** 是对偶）。
+AB6 为 AB5 且有小积，并要求：对每个小指标集 $J$、各自的小滤过范畴 $I_j$ 及函子 $M_j:I_j\to\mathcal C$，自然映射
 
-一个字读法：**头两条补的是「态射有没有核与余核、单满正不正则」；后面几条一路在补「越来越多的余极限操作是正合的、并且和别的操作交换」。**
+$$\varinjlim_{(i_j)_j\in\prod_j I_j}\prod_{j\in J}M_j(i_j)\longrightarrow\prod_{j\in J}\varinjlim_{i_j\in I_j}M_j(i_j)$$
 
-⭐ **这些公理之间还有蕴含关系**（见「AB5 与 AB3*/AB4* 的关系」）：Grothendieck 范畴自动满足 AB3\*；AB5 与 AB5\* 互斥（除零范畴外不能同时成立）；
+是同构。
 
-拓扑斯上的 $\mathbf{Ab}(\mathcal{T})$ 停在 AB5 + AB3\*，而 $\mathrm{CondAb}$ 能上到 AB6 + AB4\*。
+AB6 不是说单个滤过余极限与任意积交换。各坐标可分别选择滤过指标；若把所有坐标限制到同一个指标的对角，则无限积的交换式一般失败，即使在 $\mathbf{Ab}$ 中也是如此。见 `prop.ab6` 的证明和反例。
 
-⭐ **哪些范畴落在哪一级**是另一条独立的事，见「AB 公理的例子表」—— 那张表把 $\mathbf{Ab}$、$\mathbf{AbTop}$、$\mathbf{AbCHaus}$、预层范畴、拓扑斯上的阿贝尔群、$\mathrm{CondAb}$ 全部排了一遍。
-
-⚠️ 这条只给**定义与名字**：AB 公理是一把尺子，用来量「一个范畴能做多少同调代数」。真正有用的是把它用在具体范畴上得到的结论（即上面两条）。
+Grothendieck 范畴满足 AB5 且有生成元，因而完备。凝聚态阿贝尔群在固定小景的意义下还满足 AB6 与 AB4*。
 
 参考：Le Stum, Definition 5.2.5
 
@@ -24255,46 +24420,26 @@ $$\operatorname{Hom}(M, N) \times \operatorname{Hom}(N, P) \longrightarrow \oper
 
 等价地：预阿贝尔范畴是「所有有限极限与所有有限余极限都存在」的加法范畴。
 
-核与余核都存在，就可以谈「正合列」；但预阿贝尔**不**保证「余像 $\to$ 像」是同构 —— 这正是预阿贝尔与阿贝尔的分界。
-
-例：$\mathbf{PreAb}$（预阿贝尔群范畴）、带滤过的向量空间范畴是预阿贝尔但非阿贝尔。
-
-加上四条等价条件中的任意一条（每个单态射正则、像分解唯一、$\ker(\operatorname{coker} f) \cong \operatorname{coker}(\ker f)$ 等）就得到阿贝尔范畴，见 `def.abelian-category`。
+核与余核都存在，故可以定义正合性。预阿贝尔性不保证典范比较态射 $\operatorname{coim} f\to\operatorname{im} f$ 是同构；这正是与阿贝尔范畴的分界。例：Hausdorff 拓扑阿贝尔群范畴有核与余核（余核取闭包后的商），但离散实数群到通常实数群的恒等映射是单满而非同构。
 
 参考：Le Stum, An introduction to condensed mathematics, §5.2
 
 #### 阿贝尔范畴　`def.abelian-category`
 *定义*　阿贝尔范畴
 
-**阿贝尔范畴**是满足下列**等价**条件之一的**预阿贝尔范畴**（预加法、加法、预阿贝尔的定义见 `def.pre-additive-category`、`def.additive-category`、`def.pre-abelian-category`）：
+**阿贝尔范畴**是满足下列等价条件之一的预阿贝尔范畴：
 
-1. 每个单态射都是正则的（对偶地每个满态射都是正则的）；
-2. 若 $i : N \rightarrowtail M$ 是单态射，则 $N \cong \ker\bigl(M \twoheadrightarrow \operatorname{coker}(i)\bigr)$（对偶同理）；
-3. 每个态射都能（在相差一个同构的意义下**唯一**地）分解成满态射接单态射；
-4. 对每个 $f : M \to N$ 有 $\ker\bigl(N \to \operatorname{coker} f\bigr) \cong \operatorname{coker}\bigl(\ker f \to M\bigr)$。
+1. 每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。
+2. 对每个单态射 $i$，它是自身余核的核；对每个满态射 $e$，它是自身核的余核。
+3. 对每个态射 $f$，典范比较态射 $\operatorname{coim} f\to\operatorname{im} f$ 是同构，其中 $\operatorname{coim} f=\operatorname{coker}(\ker f)$，$\operatorname{im} f=\ker(\operatorname{coker} f)$。
 
-在阿贝尔范畴里，人们习惯说**单射 / 满射**而不说单态射 / 满态射 —— 因为第 1 条保证了「正则的」与「可消的」是一回事。
+核必为自身余核的核（由核和余核的泛性质），余核的对偶结论亦然，故 (1) 与 (2) 等价。若 (3) 成立，对单态射有零核，故余像就是定义域，比较同构使该单态射成为自身余核的核；对满态射对偶地成立。
 
-例：$A\text{-}\mathbf{Mod}$ 是阿贝尔范畴；拓扑斯上的 $\mathbf{Ab}(\mathcal{T})$ 也是；$\mathbf{AbCHaus}$ 也是。
+反之，设 (1) 成立。将 $f:A\to B$ 写为 $f=ig$，其中 $i:I\to B$ 是余核的核。令 $h:H\to I$ 是 $g$ 的余核的核，则 $g$ 经 $h$ 分解，复合 $ih$ 是单态射，因 (1) 是某个态射 $r$ 的核。由 $rf=0$，$r$ 经 $\operatorname{coker} f$ 分解，故 $ri=0$。于是 $i$ 经 $ih$ 分解，由 $i$ 单性知 $h$ 是同构。因此 $\operatorname{coker}g=0$，$g$ 是满态射。按 (1)，$g$ 是自身核的余核，而 $\ker g=\ker f$，故 $\operatorname{coim} f\to I$ 是同构。这就是 (3)。
 
-而 $\mathbf{AbTop}$ **不是**（$\mathbb{Z}^{\mathrm{disc}} \to \mathbb{Z}^{\mathrm{coarse}}$ 这个恒等映射不严格），$\mathbf{AbHaus}$ 也不是。
+由此得到满态射接单态射的分解，在唯一的相容同构意义下唯一：若 $f=me$ 且 $e$ 满、$m$ 单，则 $e$ 是 $\ker f$ 的余核，故中间对象由余核的泛性质唯一确定。
 
-阿贝尔范畴是整套同调代数的**工作环境**：有核有余核，「正合列」才说得出口；而加法范畴只提供零对象与直和这两样加法结构，还不足以谈「像」。
-
-**四条里哪条是“真公理”、哪条是它的推论**（阿贝尔范畴的这组等价常被并列，其实第 4 条最弱也最像“公理”，前三条各有代价）：
-
-- (1) $\implies$ (2)：**一次取核 + 余核的图追踪**。$i : N \rightarrowtail M$ 把 $N$ 等同到 $\ker(M \to \operatorname{coker} i)$；这一步用「单态射 = 自身的核」这一条预阿贝尔性质，**不用加法结构之外的额外假设**。
-- (2) $\implies$ (1)：**反向几乎免费**（$N$ 同构于余核的核 就是说 $i$ 是某个态的核，即正则）。
-- (1) $\iff$ (3)：**这一步要「有核有余核」**（即预阿贝尔）。$f = M \to N$ 分解成 $M \twoheadrightarrow \operatorname{im} f \rightarrowtail N$；「满射段正则」正是 (1)。⚠️ 唯一性在**只差一个同构**的意义下成立 —— 「唯一」这个词在这里是本质的：分解不是严格的，因为同一个像可以有不同的代表。
-- (1) $\iff$ (4)：**这是最“代数”的一条**（Abel 的原始形式）：$\ker(N \to \operatorname{coker} f) \cong \operatorname{coker}(\ker f \to M)$。它等价于「第一同构定理在范畴里成立」，需要**核与余核都存在**且**单/满态射的正则性**。
-
-⚠️ **预阿贝尔 $\ne$ 阿贝尔的关键**：预阿贝尔只要求核与余核存在；(1)–(4) 里任何一条都可以**失败**。最标准的反例是 $\mathbf{PreAb}$（预阿贝尔群范畴）或「带滤过的向量空间」范畴 —— 里面有满态射不是余核、单态射不是核的情形。所以**阿贝尔 = 预阿贝尔 + （任一上述等价条件）**，这个“加一条”不能省。
-
-⚠️ **另两处易错**：
-- 「加法范畴」的定义里「所有直和」与「所有有限积」等价，但**要预加法**为前提（一般范畴里有限积与有限余积不必重合）。
-- 「有所有有限极限与余极限」是 (2) 那一行的说法，它**不**蕴含阿贝尔性（例如 $\mathbf{Set}$ 有有限极限与余积，却远非阿贝尔）—— 差别正在「不交、万有、有效」这些附加条件。
-
-📌 **实践里怎么用**：最常验证的是 (3)。一旦每个映射都有「满射接单射」的像分解，就可以定义正合列、作蛇引理、取导出函子 —— 同调代数整套机器从这里开动。
+例：$A\text{-}\mathbf{Mod}$、Grothendieck 拓扑斯上的阿贝尔群、紧 Hausdorff 阿贝尔群范畴（由 Pontryagin 对偶反等价于 $\mathbf{Ab}$）。反例：Hausdorff 拓扑阿贝尔群范畴中，同一群 $\mathbb{R}$ 从离散拓扑到通常拓扑的恒等映射：它连续、双射，却非同构。预阿贝尔范畴已经可以定义正合性；阿贝尔性保证典范余像与像一致。
 
 参考：Le Stum, An introduction to condensed mathematics, §5.1–5.2
 
@@ -24578,20 +24723,14 @@ SAFT 于是给出所有极限存在 ✓。
 #### AB 公理的例子表　`prop.ab-axioms-examples`
 *例*　哪些范畴满足哪些 AB 公理
 
-- $\mathbf{Ab}$：**AB6** 与 **AB4\***；
-- $\mathbf{AbTop}$（拓扑阿贝尔群）：只满足 **AB1**；
-- $\mathbf{AbCHaus}$（紧 Hausdorff 阿贝尔群）：只满足 **AB1**（更精确地 $\mathbf{AbCHaus} \simeq \mathbf{Ab}^{\mathrm{op}}$，故满足 AB4 与 AB6\*）；
-- $\mathbf{Ab}^{\mathcal{C}}$（任意范畴 $\mathcal{C}$ 上的阿贝尔群预层）：**AB6** 与 **AB4\***；
-- $\mathbf{Ab}(\mathcal{T})$（拓扑斯 $\mathcal{T}$ 上的阿贝尔群）：**AB5** 与 **AB3\***；
-- $\mathrm{CondAb}$：**AB6** 与 **AB4\***。
+- $\mathbf{Ab}$：AB6 与 AB4*。
+- $\mathbf{AbTop}$：预阿贝尔但非阿贝尔。
+- $\mathbf{AbCHaus}$：由 Pontryagin 对偶反等价于 $\mathbf{Ab}$，所以是阿贝尔范畴，满足 AB6* 与 AB4。
+- 小范畴 $\mathcal C$ 上的阿贝尔群预层：AB6 与 AB4*。
+- Grothendieck 拓扑斯 $\mathcal T$ 上的阿贝尔群：至少 AB5 与 AB3*。
+- 固定小景上的 $\mathrm{CondAb}$：AB6 与 AB4*。
 
-**怎么读这张表**：从下往上，公理越往上越强（AB1 < AB2 < AB3 < AB4 < AB5 < AB6）。表里最有意思的两个对照：
-
-
-
-- $\mathbf{AbTop}$ 只到 AB1 —— 连 AB2 都不满足。理由是「态射不必严格」（存在单态射不是核的情形），所以它连阿贝尔范畴都不是，做不了同调代数。这正是要把拓扑群搬进凝聚态那侧的理由。- $\mathbf{Ab}(\mathcal{T})$ 停在 AB5，而 $\mathrm{CondAb}$ 能上到 AB6 —— 多出来的正是「滤过余极限与积交换」与「积正合」。凝聚态数学在一般拓扑斯之上额外拿到的，就是这两条。
-
-⭐ 表里 $\mathbf{AbCHaus} \simeq \mathbf{Ab}^{\mathrm{op}}$ 那一行是把 Pontryagin 对偶提升成范畴等价的结果：紧 Hausdorff 阿贝尔群的范畴**反等价于**离散阿贝尔群的范畴，于是它的公理等级就是 $\mathbf{Ab}$ 的**对偶**版本。
+紧 Hausdorff 阿贝尔群的范畴是阿贝尔范畴，因为阿贝尔性在对偶和范畴等价下保持。AB 公理也按对偶转移。一般拓扑阿贝尔群范畴不具有此性质。对凝聚态阿贝尔群，AB6 指独立滤过指标的积公式，不是共用一个滤过指标与任意积交换。
 
 参考：Le Stum, §5.2
 
@@ -27384,6 +27523,36 @@ $$(s \otimes t) \cdot (m \otimes n) := s m \otimes t n .$$
 
 参考：Rotman, An Introduction to Homological Algebra (2nd ed.), Chapter 2, tensor product of algebras；Atiyah–Macdonald, Introduction to Commutative Algebra, Chapter 2, tensor product of algebras and base change
 
+#### 单模　`def.simple-module`
+*定义*　单模
+
+设 $R$ 为含幺环，$M$ 为含幺左 $R$-模。若 $M\ne0$ 且其仅有子模 $0$ 与 $M$，则称 $M$ 为单模。
+
+#### 半单模　`def.semisimple-module`
+*定义*　半单模
+
+设 $R$ 为含幺环，$M$ 为含幺左 $R$-模。若 $M$ 是其所有单子模之和，则称 $M$ 为半单模（允许零模）。
+
+#### 商环与模的张量积　`cor.tensor-quotient`
+*推论*　商环与模的张量积
+
+设 $R$ 为含幺交换环，$I$ 为理想，$M$ 为 $R$-模。记 $IM$ 为所有有限和 $\sum_j i_jm_j$ 构成的子模。存在关于 $M$ 自然的 $R$-模同构 $(R/I)\otimes_R M\cong M/IM$。
+
+#### 模元素的零化子　`def.annihilator-element`
+*定义*　模元素的零化子
+
+设 $R$ 为含幺环，$M$ 为左 $R$-模，$m\in M$。定义 $\operatorname{Ann}_R(m)=\{r\in R:rm=0\}$，称为 $m$ 的零化子。
+
+#### 挠元　`def.torsion-element`
+*定义*　挠元
+
+设 $R$ 为交换整环，$M$ 为 $R$-模。若存在非零 $r\in R$ 使 $rm=0$，则称 $m\in M$ 为挠元。
+
+#### 元素的零化子是左理想　`prop.annihilator-element-ideal`
+*命题*　元素的零化子是左理想
+
+设 $R$ 为含幺环，$M$ 为左 $R$-模，$m\in M$。则 $\operatorname{Ann}_R(m)$ 是 $R$ 的左理想。
+
 ### 星团：平坦模
 > 「张量不伤正合」的模：定义与一族等价判据 → 自由模平坦、直和项平坦、整环上平坦即无挠 → Lambek 判据（只需对有限生成理想检验）→ Lazard 定理（平坦 = 有限生成自由模的滤过余极限）→ Watts 定理（保直和的正合函子都是张量）。
 
@@ -29142,7 +29311,7 @@ $\mathbf{CHaus}$ 上的层与 $\mathbf{FCHaus}$ 上的层是**同一个范畴**�
 
 $$\mathrm{Cond} \;\simeq\; \widehat{\mathbf{FCHaus}}$$
 
-两个方向：$\mathbf{CHaus}$ 上的层限制到 $\mathbf{FCHaus}$ 上仍是层（覆盖变少了，层的条件只会更容易满足）；反过来，$\mathbf{FCHaus}$ 上的层 $X$ 沿「自由对象到 $S$ 的映射」取滤过余极限延拓回 $\mathbf{CHaus}$，得到的就是粘合出来的那个值。
+限制函子是等价，由稠密子景的比较引理得到：自由紧 Hausdorff 对象构成满子范畴，每个紧 Hausdorff 对象都有自由对象的满射覆盖，且子景带诱导拓扑。延拓在 $S$ 处是相容截面族的极限，而非滤过余极限。具体地，取自由满射 $P\to S$，再取自由满射 $Q\to P\times_S P$；延拓值由两条投影诱导的 $X(P)\rightrightarrows X(Q)$ 的等化子给出。
 
 参考：Le Stum, An introduction to condensed mathematics, §4
 
@@ -29571,41 +29740,31 @@ $$\mathrm{Ab}(\mathrm{Cond}) \;\simeq\; \mathrm{Cond}(\mathrm{Ab}) \;\simeq\; \w
 
 记作 $\mathrm{CondAb}$。
 
-一般定义见「阿贝尔层」—— 凝聚态阿贝尔群就是 $\mathcal{T} = \mathrm{Cond}$ 的那个特例。
-
-在紧 Hausdorff 这个场地里层条件可以化简：**$M$ 是凝聚态阿贝尔群 $\iff$ 它保有限积**（一般拓扑斯上没有这么干净的判据）。
-
-记号：$\operatorname{Hom}_{\mathbb{Z}}(M, N) := \operatorname{Hom}_{\mathrm{CondAb}}(M, N)$。
+凝聚态阿贝尔群是凝聚态景上的阿贝尔群值层。限制到 Stonean 测试景后，层条件等价于将有限不交并送到有限积；在整个紧 Hausdorff 景上还须满足满射的下降条件。采用固定小景或固定基数版本。普通 Hom 记作 $\operatorname{Hom}_{\mathbb{Z}}(M,N):=\operatorname{Hom}_{\mathrm{CondAb}}(M,N)$，内 Hom 则用下划线区分。
 
 参考：Le Stum, An introduction to condensed mathematics, §6.1
 
 #### 截面函子保极限余极限　`prop.condab-section`
 *命题*　截面函子 $\Gamma(F, -)$
 
-设 $F \in \mathbf{FCHaus}$。则**截面函子**
+在固定小凝聚态景中，设 $F$ 为 Stonean 测试对象（特别地，自由紧 Hausdorff 测试对象）。则截面函子
 
-$$\Gamma(F, -) : \mathrm{CondAb} \longrightarrow \mathbf{Ab}, \qquad M \mapsto \Gamma(F, M) := M(F)$$
+$$\Gamma(F,-):\mathrm{CondAb}\to\mathbf{Ab},\qquad M\mapsto M(F)$$
 
-保**所有极限与所有余极限**。
+保所有小极限与余极限。
 
-理由：层在 $F$ 处的截面是「逐点」算出来的，而 $\mathbf{Ab}$ 里有限积与有限余积一致、滤过余极限正合。
+按固定小景（或固定基数的凝聚态范畴）的约定，在 Stonean 测试景上，凝聚态阿贝尔群可表示为将有限不交并送到有限积的反变阿贝尔群值函子。理由是覆盖可由有限不交并的满射给出，Stonean 目标上的满射分裂；余下的层条件即有限不交并条件。比较定理给出与原景的等价。
 
-这条是**把 $\mathrm{CondAb}$ 的性质逐点归到 $\mathbf{Ab}$** 的通道 —— 下面的 AB 公理那一条就是靠它推出来的。
-
-⭐ 推论：$\Gamma(F,-)$ 还是**正合**的（既保核又保余核）—— 这正是「自由紧 Hausdorff 空间给投射对象」的根源。
+在该函子范畴中逐点极限保有限积条件；逐点任意小余极限也保该条件，因为在 $\mathbf{Ab}$ 中有限积就是有限余积，而余极限与余极限交换。因此截面保所有小极限与小余极限，尤其正合。一般紧 Hausdorff 测试对象上的余极限不能这样逐点计算。
 
 参考：Le Stum, Lemma 6.1.3
 
 #### 凝聚态阿贝尔群满足 AB6 与 AB4*　`thm.condab-ab`
 *定理*　凝聚态阿贝尔群的 AB 公理
 
-$\mathrm{CondAb}$ 是**Grothendieck 范畴**，并且满足 **AB6** 与 **AB4\***。
+在固定小凝聚态景（或固定适当基数的版本）下，$\mathrm{CondAb}$ 是 Grothendieck 范畴，满足 AB6 与 AB4*。
 
-推论：$\mathrm{CondAb}$ 是**阿贝尔范畴**，并且（1）有生成元；（2）所有极限与余极限存在；（3）所有积与余积都**正合**；（4）**滤过余极限正合，且与积交换**。
-
-「是 Grothendieck 范畴」那一半其实对**任意**拓扑斯都成立（见「拓扑斯上的阿贝尔群是 Grothendieck 范畴」）；这里真正多出来的是 **AB6 与 AB4\*** —— 一般拓扑斯上的阿贝尔群并不同时具备这两条。
-
-这一整段的好处是：$\mathrm{CondAb}$ 上能照搬 $\mathbf{Ab}$ 上那一套同调代数 —— 求导函子、长正合列、导出范畴，一样都不缺。
+在固定小的 Stonean 测试景（或固定基数版本）下，逐点截面函子联合保守，且保所有小极限与余极限。故核、余核、比较态射以及积、余积和滤过余极限的正合性都可逐点检验。AB6 也逐点归约到 $\mathbf{Ab}$，使用每个坐标独立的滤过指标，见 `prop.ab6`。自由凝聚态阿贝尔群对测试对象给出的代表函子构成一小族生成元，其余积为生成元。这里不把任意拓扑斯或跨宇宙的大范畴的生成元问题视为自动成立。
 
 参考：Le Stum, Theorem 6.1.4；Le Stum, Corollary 6.1.5
 
@@ -29614,9 +29773,11 @@ $\mathrm{CondAb}$ 是**Grothendieck 范畴**，并且满足 **AB6** 与 **AB4\**
 
 设 $F$ 是**自由紧 Hausdorff 空间**（更一般地，**Stonean 空间**）。则自由凝聚态阿贝尔群 $\mathbb{Z}\cdot F$ 是**有限表现**的**投射**凝聚态阿贝尔群。
 
-要证的等价形式是：函子 $M \mapsto \operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}\cdot F, M) \cong \Gamma(F, M)$ 保满态射与滤过余极限。
+自由凝聚态阿贝尔群的泛性质与 Yoneda 引理给出自然同构
 
-前半由「自由紧 Hausdorff 空间在 $\mathrm{Cond}$ 里投射」给出，后半由截面函子的构造给出 —— 而截面函子实际上**保所有余极限**。
+$$\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}\cdot F,M)\cong M(F).$$
+
+在 Stonean 测试景上，截面函子正合且保所有小余极限（见 `prop.condab-section` 的逐点构造）。因此上述普通 Hom 保满态射，给出投射性；它保滤过余极限，给出有限表现性。两者是不同判据，这里都来自评价函子的性质，不以自由阿贝尔对象已经投射作为前提。
 
 参考：Le Stum, Lemma 6.1.6
 
@@ -29806,15 +29967,9 @@ $$\mathrm{id} : \mathbb{R}^{\mathrm{disc}} \longrightarrow \mathbb{R}$$
 
 （同一个群，一个取离散拓扑、一个取通常拓扑）就不是严格的。
 
-⭐ 这条说明「拓扑阿贝尔群」这个范畴**不够好**：没法在里面做同调代数。这正是要把它搬进凝聚态那侧的理由 —— 那边是 Grothendieck 范畴，要什么有什么。
+局部紧 Hausdorff 阿贝尔群范畴是预阿贝尔而非阿贝尔，因此不能不加条件地照搬阿贝尔范畴的同调代数。
 
-**为什么核余核都造得出还是不行。** 阿贝尔范畴要求「每个单态射都是某个态射的核」（等价地：单态射与其余核的核同构，即**严格**）。
-
-$\mathbb{R}^{\mathrm{disc}} \to \mathbb{R}$ 是单态射（它同构于自己的像），但它的余核是 $0$ —— 像在余核里被整个商掉了。
-
-于是「余核的核」不是原来的对象，严格性破掉。
-
-（等价的说法：$\mathrm{id}$ 同构于它的像，但不是「余核的核」，于是单满分解不是严格的。）
+底层群的恒等映射 $\mathbb{R}^{\mathrm{disc}} \to \mathbb{R}$ 是连续双射，因而既单又满，但不是拓扑群同构。其余核为零，故余核的核是 $\mathbb{R}$ 上的恒等映射；原态射不与该核在目标对象上同构。因此它不是严格态射。
 
 参考：Le Stum, Exercise 6.4
 
@@ -29905,15 +30060,11 @@ $$0 \longrightarrow V \oplus K \longrightarrow M \longrightarrow D \longrightarr
 
 其中 $D$ 是**离散**阿贝尔群。
 
-**怎么读这条。** 局部紧 Hausdorff 阿贝尔群看着种类繁多，其实只有三种「基本块」：**离散群**、**有限维实向量空间**、**紧 Hausdorff 群**。这条定理说：任意一个这样的群，都是「$V \oplus K$」被一个离散群扩张出来的。
+每个局部紧 Hausdorff 阿贝尔群都有一个同构于 $V \oplus K$ 的开子群，其中 $V$ 是有限维实向量空间，$K$ 是紧 Hausdorff 阿贝尔群。由于子群开，商群 $D = M/(V\oplus K)$ 带商拓扑为离散群。
 
-**为什么 $V$ 必须有限维**：实向量空间的加法群局部紧 $\iff$ 有限维。无限维的实 Banach 空间（如 $\ell^{2}$）**不局部紧**，所以不在结构定理的覆盖范围内。
+这为利用扩张将问题规约至离散群、有限维实向量群及紧阿贝尔群提供基础。若要进一步规约至紧连通群，以及在扩张下传递消失结论，还需要额外论证。
 
-**「开子群」是什么意思**：$V \oplus K \subseteq M$ 是一个开子群，于是余核 $D = M/(V\oplus K)$ 带商拓扑 —— 由于 $V \oplus K$ 开，商是**离散**的。开性正是让商离散的原因。
-
-⭐ **它是第 8 章的引擎**。「局部紧阿贝尔群之间的高次 Ext 消失」那一步，用的就是这条定理：既然每个对象都是「离散 / 有限维实 Banach / 紧连通」三类扩张出来的，那么只要对这三类交叉验证 Ext 的消失就够了 —— 也就是把无穷多种群的情形归约成 $3 \times 3$ 种。
-
-**标准出处**：Morris（同上）。
+无限维实 Banach 空间（例如 $\ell^{2}$）不局部紧。
 
 参考：Le Stum, Theorem 6.2.5；Morris, Pontryagin Duality and the Structure of Locally Compact Abelian Groups
 
@@ -30095,34 +30246,22 @@ $$M \longmapsto \widehat{M/M_{0}},\qquad M_{0} = \{\, s : \|s\| = 0 \,\}.$$
 #### K-有界正合　`def.k-bounded-exact`
 *定义*　$K$-有界正合与 $K$-有界零调
 
-设 $M^{\bullet}$ 是**半范数阿贝尔群**的复形，$K \in \mathbb{R}$。称 $M^{\bullet}$ 在 $M^{n}$ 处 **$K$-有界正合**，如果
+设 $M^{\bullet}$ 是半范数阿贝尔群的复形，微分 $d^n:M^n\to M^{n-1}$ 为有界群同态，$K\ge0$。称复形在 $M^n$ 处 $K$-有界正合，若
 
-$$\forall s \in M^{n},\ \forall \varepsilon > 0,\ \exists s' \in M^{n+1} :\quad \|s - d^{n+1}s'\| \le K\,\|d^{n}s\| + \varepsilon.$$
+$$\forall s\in M^n,\ \forall\varepsilon>0,\ \exists s'\in M^{n+1}:\quad\|s-d^{n+1}s'\|\le K\|d^ns\|+\varepsilon.$$
 
-若 $M^{\bullet}$ 在每个 $M^{n}$ 处都 $K$-有界正合，则称它 **$K$-有界零调**。
+若每处均成立，则称其 $K$-有界零调。
 
-**和普通正合差在哪。** 普通正合只说「每个闭链都是上一边的边界」（存在性）。$K$-有界正合不但要求存在原像 $s'$，还要求这个原像**可以被控制住**：误差不超过 $K\|ds\|$，再多给一个任意的 $\varepsilon$。
-
-**为什么非要这么强。** 在 Banach / 半范数语境里，「闭链是不是边界」这种纯存在性问题**不够用** —— 因为取极限的时候，误差会累积。$K$-有界正合给出的是**可数控制**，让后续构造（几何级数式的 Cauchy 列）能收敛。
-
-**$\varepsilon$ 项是干嘛的**：所有范数比较都会留一点余量，好让「$\le$」在取极限后仍然成立。实践上 $\varepsilon$ 可以随便小。
-
-⭐ 这条是本节所有定理的**公共语言**：把「正合」这个定性条件换成带常数 $K$ 的定量条件，再证明「定量 $\implies$ 定性」。
+条件等价于 $\operatorname{dist}(s,\operatorname{im}d^{n+1})\le K\|d^ns\|$。它控制的是到边界子群的距离，不是原像的范数。对闭链只能推出它属于边界的闭包；若值域闭且空间 Hausdorff，才直接推出通常正合性。
 
 参考：Le Stum, Definition 8.2.1
 
 #### K-有界正合在完备化下不变　`lem.k-bounded-completion`
 *引理*　$K$-有界正合 $\iff$ 完备化后 $K$-有界正合
 
-设 $M^{\bullet}$ 是半范数阿贝尔群复形，$\widehat{M}^{\bullet}$ 是它的 Banach 化（Hausdorff 化后再完备化）。
+设 $M^{\bullet}$ 是有界微分的半范数阿贝尔群复形，$K\ge0$，$\widehat M^{\bullet}$ 是逐项 Hausdorff 化再完备化、微分连续延拓所得的复形。则在 $M^n$ 处 $K$-有界正合，当且仅当在 $\widehat M^n$ 处 $K$-有界正合。
 
-则 $M^{\bullet}$ 在 $M^{n}$ 处 $K$-有界正合 $\iff$ $\widehat{M}^{\bullet}$ 在 $\widehat{M}^{n}$ 处 $K$-有界正合。
-
-**作用**：这条把「半范数」的一般情形**归结为 Banach 情形**。于是后面只要在 Banach 层面上证定理，一般情形自动跟着走。
-
-**为什么成立**。
-
-完备化把 $M^{n}$ 嵌成一个**稠密**子空间，而 $K$-有界正合只用到范数不等式与「任取 $\varepsilon > 0$」—— 这类条件在取稠密子空间时**两边都保持**：稠密性保证能在 $M^{n}$ 里找到足够好的逼近，而完备空间的极限点又能落回 $\widehat{M}^{\bullet}$。
+有界微分将零半范数子群映入零半范数子群，故可先取 Hausdorff 商，且不等式的两边均不变。之后原群保范稠密嵌入完备化；微分有唯一的有界延拓，复形恒等式由稠密性保留。两方向的误差估计见证明边。结论只涉及 $K$-有界正合，不声称普通正合性在完备化下保持或反映。
 
 参考：Le Stum, Lemma 8.2.2
 
@@ -30440,25 +30579,15 @@ $$H^{n}_{\mathrm{cond}}(S, M) = \check{H}^{n}(S_{\bullet}, M).$$
 #### Stonean 上 Ext 的截面公式　`lem.ext-stonean-section`
 *引理*　$\operatorname{Ext}^{n}(M, N)(S) \cong \operatorname{Ext}^{n}(M \cdot S,\ N)$
 
-设 $M, N$ 是凝聚态阿贝尔群，$S$ 是 **Stonean 空间**。记 $M \cdot S := M \otimes_{\mathbb{Z}} \mathbb{Z}[S]$。则对一切 $n \ge 0$
+设 $M,N$ 是凝聚态阿贝尔群，$S$ 是 Stonean 空间，$M\cdot S:=M\otimes_{\mathbb{Z}}\mathbb{Z}[S]$，其中 $\mathbb{Z}[S]$ 是自由凝聚态阿贝尔群。记 $\underline{\operatorname{Ext}}^n$ 为内 Hom 关于第二变量的右导出函子，$\operatorname{Ext}^n$ 为普通 Hom 的右导出函子。则对 $n\ge0$ 有自然同构
 
-$$\operatorname{Ext}^{n}_{\mathbb{Z}}(M, N)(S) \cong \operatorname{Ext}^{n}_{\mathbb{Z}}(M \cdot S,\ N).$$
+$$\underline{\operatorname{Ext}}^n_{\mathbb{Z}}(M,N)(S)\cong\operatorname{Ext}^n_{\mathbb{Z}}(M\cdot S,N).$$
 
-**在做什么。** 左边是「Ext 层在 $S$ 上的截面」，右边是「把一个普通 Ext 算出来」。这条把**层的** Ext 换成了**单次**的 Ext —— 于是「算 Ext 层」这件事变成「算一个具体的导出 Hom」。
+在本节，带参数 $S$ 的 Ext 截面指内 Ext 的截面，普通 Ext 则是阿贝尔群。设 $N\to I^\bullet$ 为内射消解。Stonean 截面函子正合；自由对象的泛性质与闭张量结构给出逐项自然同构
 
-**为什么 Stonean 可以。** Stonean 空间 $S$ 上，$\mathbb{Z}[S]$ 是**投射**的，于是 $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}[S], -)$ 正合。把这个正合函子搬到自然同构
+$$\underline{\operatorname{Hom}}_{\mathbb{Z}}(M,I^q)(S)\cong\operatorname{Hom}_{\mathbb{Z}}(M\otimes_{\mathbb{Z}}\mathbb{Z}[S],I^q).$$
 
-
-
-$$\operatorname{Hom}_{\mathbb{Z}}(M \cdot S,\ N) \cong \operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}[S],\ \operatorname{Hom}_{\mathbb{Z}}(M, N)\bigr)$$
-
-
-
-两边，就得到了结论：右边是「内 Hom 的截面」，左边是「先张量再 Hom」。
-
-⚠️ 关键前提是 **Stonean**（极不连通），不是一般的紧 Hausdorff —— 极不连通性正是 $\mathbb{Z}[S]$ 投射的来源。
-
-⭐ 这条是下面谱序列的**接线口**：Breen–Deligne 分解把 Ext 展开成若干「自由对象」，而每一项的 Ext 恰好可以用这条把层的计算搬回普通计算。
+取复形上同调并用截面的正合性，即得结论。不需要假设 $M$ 平坦，也不需要内 Hom 将内射对象送到内射对象。
 
 参考：Le Stum, Lemma 8.3.1
 
@@ -40364,6 +40493,76 @@ $$a^{p-1} \equiv 1 \pmod p ,$$
 
 参考：华罗庚《数论导引》§2
 
+#### 域上的绝对值　`def.absolute-value`
+*定义*　域上的绝对值
+
+设 $F$ 为域。函数 $|\cdot|:F\to\mathbb R_{\ge0}$ 称为绝对值，若 $|x|=0\iff x=0$，$|xy|=|x||y|$，且 $|x+y|\le |x|+|y|$。
+
+#### 非 Archimedes 绝对值　`def.nonarch-absolute-value`
+*定义*　非 Archimedes 绝对值
+
+若域上的绝对值满足 $|x+y|\le\max\{|x|,|y|\}$，则称其为非 Archimedes 绝对值。
+
+#### 有理数上的 p 进赋值　`def.p-adic-valuation`
+*定义*　有理数上的 p 进赋值
+
+固定素数 $p$。定义 $v_p(0)=+\infty$；对于非零有理数 $x=p^m a/b$，其中 $m\in\mathbb Z$，$a,b\in\mathbb Z$ 且 $p\nmid ab$，令 $v_p(x)=m$。
+
+#### p 进赋值的基本性质　`lem.valuation-laws`
+*引理*　p 进赋值的基本性质
+
+对有理数 $x,y$，$v_p(xy)=v_p(x)+v_p(y)$ 且 $v_p(x+y)\ge\min\{v_p(x),v_p(y)\}$，采用 $+\infty$ 的通常约定。
+
+#### p 进绝对值　`def.p-adic-absolute-value`
+*定义*　p 进绝对值
+
+固定素数 $p$。对 $x\in\mathbb Q$ 定义 $|0|_p=0$，且 $x\ne0$ 时 $|x|_p=p^{-v_p(x)}$。
+
+#### p 进绝对值为非 Archimedes 绝对值　`prop.p-adic-nonarch`
+*命题*　p 进绝对值为非 Archimedes 绝对值
+
+有理数域上的 $p$ 进绝对值 $|\cdot|_p$ 是非 Archimedes 绝对值。
+
+#### p 进数域　`def.p-adic-field`
+*定义*　p 进数域
+
+固定素数 $p$。$\mathbb Q_p$ 是 $\mathbb Q$ 关于距离 $d_p(x,y)=|x-y|_p$ 的完备化。
+
+#### p 进整数环　`def.p-adic-integers`
+*定义*　p 进整数环
+
+定义 $\mathbb Z_p$ 为 $\mathbb Z$ 在 $\mathbb Q_p$ 中的闭包。
+
+#### p 进整数的单位闭球刻画　`prop.p-adic-integer-ball`
+*命题*　p 进整数的单位闭球刻画
+
+对于延拓到 $\mathbb Q_p$ 的 $p$ 进绝对值，有 $\mathbb Z_p=\{x\in\mathbb Q_p:|x|_p\le1\}$。
+
+#### p 进整数环的分式域　`cor.p-adic-fraction-field`
+*推论*　p 进整数环的分式域
+
+自然嵌入 $\mathbb Z_p\subseteq\mathbb Q_p$ 诱导 $\operatorname{Frac}(\mathbb Z_p)\cong\mathbb Q_p$。
+
+#### p 进整数的单位　`cor.p-adic-units`
+*推论*　p 进整数的单位
+
+$\mathbb Z_p^\times=\{x\in\mathbb Q_p:|x|_p=1\}$。
+
+#### p 进整数环紧致　`thm.p-adic-compact`
+*定理*　p 进整数环紧致
+
+对于 $p$ 进拓扑，$\mathbb Z_p$ 是紧致空间。
+
+#### p 进完备化的域结构及绝对值延拓　`thm.p-adic-completion`
+*定理*　p 进完备化的域结构及绝对值延拓
+
+$\mathbb Q$ 关于 $d_p(x,y)=|x-y|_p$ 的度量完备化具有唯一延拓有理数域运算的拓扑域结构，$p$ 进绝对值延拓为乘法非 Archimedes 绝对值。
+
+#### p 进整数构成子环　`prop.p-adic-integers-ring`
+*命题*　p 进整数构成子环
+
+$\mathbb Z_p$ 是 $\mathbb Q_p$ 的含幺子环，因而是整环。
+
 ---
 
 ## 全部连线（含推导过程）
@@ -44685,31 +44884,7 @@ $$F(X) \;\cong\; \varprojlim_{X' \to X \in R} F(X')$$
 #### 有限紧 Hausdorff 空间上层的判据 + 有限紧 Hausdorff 空间上的预拓扑 + 自由表示 ⟹ 凝聚态集就是有限紧 Hausdorff 空间上的层　`imp.cond-fchaus`
 *$\mathrm{Cond} \simeq \widehat{\mathbf{FCHaus}}$*
 
-**（限制）** 设 $X$ 是 $\mathbf{CHaus}$ 上的层，把它限制到 $\mathbf{FCHaus}$ 上。$\mathbf{FCHaus}$ 上的覆盖更少（只有有限不交并），层的条件只会更容易满足，所以限制仍是层。∎
-
-**（延拓）** 设 $X$ 是 $\mathbf{FCHaus}$ 上的层。对 $S \in \mathbf{CHaus}$ 定义
-
-$$X(S) := \varinjlim_{F \to S} X(F)$$
-
-指标跑在「自由紧 Hausdorff 空间到 $S$ 的映射」上（按加细取滤过余极限）。
-
-**这就是层的粘合。** 由 $\mathbf{CHaus}$ 里每个对象都有自由表示 $\beta S^{\mathrm{disc}} \twoheadrightarrow S$，取 $R := \beta S^{\mathrm{disc}} \times_{S} \beta S^{\mathrm{disc}}$ 与满射 $\beta R \to R$，则
-
-$$X(S) \;=\; \varprojlim_{F \to S} X(F) \;\cong\; \ker\bigl(X(\beta S^{\mathrm{disc}}) \rightrightarrows X(\beta R)\bigr) \;=\; \{\, x : X(p_{1})(x) = X(p_{2})(x) \,\}$$
-
-正是「相容的一族截面」。
-
-**反过来赋值。** 给定右边的一个 $x$ 与一个映射 $f : F'' \to S$（$F''$ 自由），由自由性 $f$ 可以提升为 $\widetilde{f} : F'' \to F$（$F \twoheadrightarrow S$ 是那个自由表示），定义
-
-$$x_{f} := X(\widetilde{f})(x) \in X(F'')$$
-
-**提升的选取无关紧要。** 若 $\widetilde{f}_{1}, \widetilde{f}_{2}$ 是两个提升，则 $(\widetilde{f}_{1}, \widetilde{f}_{2}) : F'' \to F \times_{S} F$ 分解为 $p \circ f'$（因为 $F' \twoheadrightarrow F \times_{S} F$ 满而 $F''$ 自由），于是
-
-$$X(\widetilde{f}_{1})(x) = X(f')\bigl(X(p_{1})(x)\bigr) = X(f')\bigl(X(p_{2})(x)\bigr) = X(\widetilde{f}_{2})(x)$$
-
-所以 $(x_{f})_{f}$ 良定义，即有一族相容截面，$\varphi(x) \in X(S)$。两个方向互逆，于是 $\mathbf{FCHaus}$ 上的层与 $\mathbf{CHaus}$ 上的层是同一个范畴。∎
-
-又由「$\mathbf{FCHaus}$ 上的层 $\iff$ 保有限积」，$\mathrm{Cond}$ 也可以等价地定义为「$\mathbf{FCHaus}$ 上保有限积的预层」。∎
+使用层的比较引理（稠密满子景版本）。自由紧 Hausdorff 空间的满子范畴带诱导拓扑，每个紧 Hausdorff 空间都有来自自由对象的满射覆盖。覆盖的拉回以及覆盖之间的相容关系都可再由自由对象覆盖，故满子景是稠密的，满足比较引理的假设。限制函子因此给出层范畴等价。具体地，选自由满射 $P\to S$ 与 $Q\to P\times_S P$，延拓值是两条投影诱导的 $X(P)\rightrightarrows X(Q)$ 的等化子；它不是沿自由表示取滤过余极限。对于 Stonean 满子景也应用相同的比较引理。此证明调用一般景比较引理作为标准外部定理。
 
 > 换到 $\mathbf{FCHaus}$ 上的好处是：那里的满射**都有截面**，于是「层」退化成最朴素的一条 —— **保有限积**。这是凝聚态数学里最常用的工作定义。
 
@@ -47661,7 +47836,7 @@ $q=1$：$K_n\to0$，Kummer 两支都不适用（$\sum1/n$ 与 $\sum1/n^2$ 都是
 $$K_n=n\frac{a_n}{a_{n+1}}-(n+1)=n\Bigl(\frac{a_n}{a_{n+1}}-1\Bigr)-1\to R-1 .$$
 $R>1$：$\liminf K_n=R-1>0$，由收敛支得收敛；且 $\sum1/c_n=\sum1/n$ 发散，符合 Kummer 的假设（收敛支只需要 $c_n>0$，此处仍可用）。
 $R<1$：$K_n\to R-1<0$，最终 $K_n\le0$；$\sum1/n$ 发散，由发散支得发散。
-$R=1$：$\sum1/n$ 与 $\sum1/n^2$ 都给出 $R=1$（前者收敛性相反），故无结论。$\blacksquare$
+$R=1$：调和级数发散；$\sum_{n\ge2}1/(n(\log n)^2)$ 由积分判别收敛，且两者均有 $R=1$。后一例可由 $\log(n+1)/\log n=1+O(1/(n\log n))$ 验证。故无结论。$\blacksquare$
 
 #### 拉阿伯判别法（Raabe） + p-级数 ⟹ 高斯判别法（Gauss）　`imp.kummer-gauss`
 *Gauss 判别法：由 Raabe 处理 $\mu\ne1$，$\mu=1$ 单独比较*
@@ -65580,38 +65755,17 @@ $\mathbf{FCHaus}$ 对有限不交并与纤维积封闭（自由对象的有限�
 
 ∎
 
-#### 凝聚态集 + 阿贝尔范畴 + Grothendieck 拓扑 + 层 ⟹ 截面函子保极限余极限　`imp.condab-section`
+#### 凝聚态集 + 阿贝尔范畴 + Grothendieck 拓扑 + 层 + 凝聚态阿贝尔群 + 凝聚态集就是有限紧 Hausdorff 空间上的层 ⟹ 截面函子保极限余极限　`imp.condab-section`
 
-**证明。** 把 $\mathrm{CondAb}$ 等同于 $\mathbf{FCHaus}$ 上的阿贝尔层范畴（这是「$\mathrm{Cond} \simeq \widehat{\mathbf{FCHaus}}$」的加法版本）。
-- **保余极限**：只需证预层意义的余极限**自动是层**。$F$ 自由时，$\mathbf{FCHaus}$ 上的覆盖就是有限不交并，于是对 $\coprod_{j=1}^{r} F_{j}$：
-$$\Bigl(\varinjlim_{i} M_{i}\Bigr)\Bigl(\coprod_{j} F_{j}\Bigr) = \varinjlim_{i} M_{i}\Bigl(\coprod_{j} F_{j}\Bigr) = \varinjlim_{i} \bigoplus_{j} M_{i}(F_{j}) = \bigoplus_{j} \varinjlim_{i} M_{i}(F_{j}),$$
-中间一步用「$\mathbf{FCHaus}$ 上的层保有限积」（即 $M(\coprod F_{j}) = \bigoplus M(F_{j})$），最后一步用 $\mathbf{Ab}$ 里有限积与有限余积一致、且滤过余极限正合。既然余极限仍满足层条件，它就是层内的余极限，且 $\Gamma(F, -)$ 与它交换 ✓。
-- **保极限**：层范畴里的极限**逐项**计算（预层极限自动是层），故 $\Gamma(F, \varprojlim M_{i}) = \varprojlim \Gamma(F, M_{i})$ ✓。
+在固定小的 Stonean 测试景上，利用覆盖分裂和比较定理，凝聚态阿贝尔群等价于将有限不交并送到有限积的反变阿贝尔群值函子范畴。对任何小图逐点取极限，有限积条件由极限与极限交换保留。逐点取余极限时，有限积条件也保留，因为 $\mathbf{Ab}$ 中有限积就是有限余积，而任意小余极限与有限余积交换（不要求指标滤过）。空不交并对应零群，亦被保留。故两种逐点构造都仍在该满子范畴中，泛性质从函子范畴继承，评价于任意 Stonean 测试对象遂保所有小极限与余极限。
 
-∎
+#### 凝聚态集 + 阿贝尔范畴 + Grothendieck 拓扑 + 截面函子保极限余极限 + AB6：滤过余极限与积交换 + 凝聚态阿贝尔群 ⟹ 凝聚态阿贝尔群满足 AB6 与 AB4*　`imp.condab-ab`
 
-#### 凝聚态集 + 阿贝尔范畴 + Grothendieck 拓扑 + 截面函子保极限余极限 ⟹ 凝聚态阿贝尔群满足 AB6 与 AB4*　`imp.condab-ab`
+固定小的 Stonean 测试景。由 `prop.condab-section` 的函子范畴描述，各截面函子联合反映同构，且逐点核、余核仍属该范畴。$\mathbf{Ab}$ 中典范余像到像的比较为同构，故该加法范畴为阿贝尔范畴。所有小极限与余极限存在；积、余积、滤过余极限的正合性逐点继承自 $\mathbf{Ab}$。AB6 的独立滤过指标积公式同样逐点由 `prop.ab6` 得出。对每个测试对象 $S$，自由凝聚态阿贝尔群 $\mathbb{Z}[S]$ 表示截面函子；若两个态射不同，则在某个测试对象上的值不同，故这小族对象联合检测态射。其余积是生成元。因此满足 Grothendieck 条件以及 AB6、AB4*。
 
-**证明（逐条归约到 $\mathbf{Ab}$）。** 关键工具就是上一条：**每个 $\Gamma(F,-)$（$F$ 自由）都保所有极限与余极限**，所以任何「用有限极限 + 余极限写出来的性质」都可以逐项检验，而逐项之后就是 $\mathbf{Ab}$ 里的熟事实。
-- **有余极限 / 有极限**：逐项取余极限得到的预层仍是层（上一条）$\implies$ 存在 ✓；
-- **滤过余极限正合（AB5）**：逐项算，$\mathbf{Ab}$ 里滤过余极限正合 ✓；
-- **有生成元**：$\mathrm{Cond}$ 由 $\{h_{F}\}$（$F$ 自由紧 Hausdorff）生成 $\implies$ $\mathrm{CondAb}$ 由 $\{\mathbb{Z}\cdot F\}$ 生成 ✓；
-- **AB4\*（积正合）**：积逐项算，$\mathbf{Ab}$ 里积正合 ✓；
-- **AB6（滤过余极限与积交换）**：逐项化归到 $\mathbf{Ab}$ 的 AB6 ✓；
-- **阿贝尔**：核、余核逐项算都是 $\mathbf{Ab}$ 里的核余核，单满分解、$\operatorname{im}\cong\operatorname{coim}$ 都逐项成立 ✓。
+#### 投射 / 内射对象 + 凝聚态集 + 阿贝尔范畴 + 张量积（向量空间） + 截面函子保极限余极限 ⟹ Stonean 给出有限表现投射对象　`imp.stonean-projective`
 
-∎
-
-#### 投射 / 内射对象 + 凝聚态集 + 阿贝尔范畴 + 张量积（向量空间） ⟹ Stonean 给出有限表现投射对象　`imp.stonean-projective`
-
-**证明。** 由张量—Hom 伴随，$\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}\cdot F, M) \cong M(F) = \Gamma(F, M)$ ✓，所以只需看 $\Gamma(F,-)$。
-- **保满态射**：上一条说 $\Gamma(F,-)$ 保**所有**余极限，特别地保余核；$v$ 满 $\iff$ $\operatorname{coker} v = 0$ $\implies$ $\operatorname{coker}\Gamma(v) = 0$ $\implies$ $\Gamma(v)$ 满 ✓；
-
-
-- **保滤过余极限**：同样由「保所有余极限」✓。
-而标准判据是：$P$ **投射** $\iff$ $\operatorname{Hom}(P,-)$ 保满态射；$P$ **有限表现** $\iff$ $\operatorname{Hom}(P,-)$ 保滤过余极限。两条合起来，$\mathbb{Z}\cdot F$ 就是有限表现的投射对象。
-
-∎
+由自由凝聚态阿贝尔群的泛性质及 Yoneda 引理，$\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}\cdot F,M)\cong M(F)$。按 `prop.condab-section` 的 Stonean 测试景逐点构造，评价保余核，因而保满态射；也保滤过余极限。前者正是投射对象的 Hom 判据，后者正是有限表现对象的 Hom 判据。
 
 #### 上链复形 + 同调 + 像 / 余像 ⟹ 同调的短正合列　`imp.cohomology-exact-sequence`
 
@@ -65800,24 +65954,11 @@ $$\check{C}^{\bullet}\bigl((S_{0}\to S)^{+},\ M\bigr) = \varinjlim_{k} \check{C}
 
 #### 半范数阿贝尔群 + 完备 + K-有界正合 ⟹ K-有界正合在完备化下不变　`imp.k-bounded-completion`
 
-**证明（两个方向各算一次 $\varepsilon/2$）。** 先商掉 $M_{0}$（$K$-有界正合在商掉范数为零的元素下不变），于是可设 $M^{\bullet} \subseteq \widehat{M}^{\bullet}$ 是稠密保范嵌入。
-- **$\implies$**：给 $s \in \widehat{M}^{n}$ 与 $\varepsilon>0$。
+先取零半范数子群之商；有界微分下降，商范数等于原半范数，且商映射满，故定义中的量词与不等式等价。此后视原群为稠密保范子群，延拓微分仍记 $d$。正向：给 $s\in\widehat M^n$ 与 $\varepsilon>0$，取 $t\in M^n$ 使 $\|s-t\|\le\varepsilon/(2(1+K\|d^n\|))$，再取 $s'\in M^{n+1}$ 使 $\|t-d^{n+1}s'\|\le K\|d^nt\|+\varepsilon/2$。三角不等式给出
 
-由稠密性取 $t \in M^{n}$ 使 $\|s - t\| \le \frac{\varepsilon}{2(1+K\|d^{n}\|)}$；
+$$\|s-d^{n+1}s'\|\le K\|d^ns\|+(1+K\|d^n\|)\|s-t\|+\varepsilon/2\le K\|d^ns\|+\varepsilon.$$
 
-由 $M^{\bullet}$ 的 $K$-有界性取 $s' \in M^{n+1}$ 使 $\|t - ds'\| \le K\|dt\| + \frac{\varepsilon}{2}$。
-
-于是
-$$\|s - ds'\| \le \|s-t\| + K\|dt\| + \frac{\varepsilon}{2} = K\|ds\| + \Bigl(\|s-t\| + K\|ds - dt\| + \frac{\varepsilon}{2}\Bigr) \le K\|ds\| + \varepsilon .$$
-- **$\Longleftarrow$**：给 $s \in M^{n} \subseteq \widehat{M}^{n}$。
-
-由 $\widehat{M}^{\bullet}$ 的 $K$-有界性取 $t' \in \widehat{M}^{n+1}$ 使 $\|s - dt'\| \le K\|ds\| + \frac{\varepsilon}{2}$；
-
-再由稠密性取 $s' \in M^{n+1}$ 使 $\|s' - t'\| \le \frac{\varepsilon}{2(1+\|d^{n+1}\|)}$。
-
-于是 $\|s - ds'\| \le K\|ds\| + \varepsilon$。
-
-∎
+反向：给 $s\in M^n$，在完备化中取 $t'\in\widehat M^{n+1}$ 使 $\|s-d^{n+1}t'\|\le K\|d^ns\|+\varepsilon/2$，再取 $s'\in M^{n+1}$ 使 $\|s'-t'\|\le\varepsilon/(2(1+\|d^{n+1}\|))$。由三角不等式及有界性得所需不等式。
 
 #### Čech 复形 + 凝聚态集 + 紧 Hausdorff 空间范畴 ⟹ Stone 满射的 Čech 复形 1-有界零调　`imp.stone-cech-1-bounded`
 
@@ -65894,18 +66035,13 @@ $$\|f - dg\| = \Bigl\|\sum_{i} (\varphi_{i}\circ\pi_{n})\,(f - dG_{i})\Bigr\| \l
 
 ∎
 
-#### 投射 / 内射对象 + 扩展群 Ext + 层上同调 + 导出范畴 ⟹ Stonean 上 Ext 的截面公式　`imp.ext-stonean-section`
+#### 投射 / 内射对象 + 扩展群 Ext + 层上同调 + 导出范畴 + Stonean 给出有限表现投射对象 + 内 Hom + 凝聚态阿贝尔群满足 AB6 与 AB4* ⟹ Stonean 上 Ext 的截面公式　`imp.ext-stonean-section`
 
-**证明。** $S$ Stonean $\implies$ $\mathbb{Z}[S]$ 是**投射**对象，于是 $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}[S], -)$ **正合**。
-对自然同构
-$$\operatorname{Hom}_{\mathbb{Z}}(M \cdot S,\ N) \cong \operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}[S],\ \operatorname{Hom}_{\mathbb{Z}}(M, N)\bigr)$$
-（这是 $M \cdot S = M \otimes_{\mathbb{Z}} \mathbb{Z}[S]$ 的伴随形式）两边取右导出：左端给出 $\operatorname{Ext}^{n}_{\mathbb{Z}}(M\cdot S, N)$；
+取凝聚态阿贝尔群中的内射消解 $N\to I^\bullet$。由 `lem.stonean-projective`，$\mathbb{Z}[S]$ 投射，故普通 Hom 函子 $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}[S],-)$ 正合，并由自由对象的泛性质等于在 $S$ 处取截面。由张量与内 Hom 的伴随，对每个 $q$ 有
 
-右端因为 $\operatorname{Hom}(\mathbb{Z}[S],-)$ 正合，可以直接穿过导出函子，得 $\operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}[S], \operatorname{Ext}^{n}_{\mathbb{Z}}(M,N)\bigr)$，而后者按定义就是 $\operatorname{Ext}^{n}_{\mathbb{Z}}(M,N)(S)$。
+$$\underline{\operatorname{Hom}}_{\mathbb{Z}}(M,I^q)(S)\cong\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}[S],\underline{\operatorname{Hom}}_{\mathbb{Z}}(M,I^q))\cong\operatorname{Hom}_{\mathbb{Z}}(M\cdot S,I^q).$$
 
-两边一比即得。
-
-∎
+这些同构与微分相容。正合截面函子与上同调交换，左端的第 $n$ 次上同调为 $\underline{\operatorname{Ext}}^n_{\mathbb{Z}}(M,N)(S)$，右端为 $\operatorname{Ext}^n_{\mathbb{Z}}(M\cdot S,N)$。
 
 #### 谱序列 + 紧 Hausdorff 空间范畴 + Banach 空间 + 导出范畴 ⟹ 紧 Haus 到实 Banach 全零　`imp.rhom-chaus-banach-zero`
 
@@ -66529,14 +66665,7 @@ $\mathbf{Top}$ 的余极限取商拓扑/不交并。
 
 #### 极限 + 积 / 余积 + 等化子 / 余等化子 + 终对象 / 始对象 + 纤维积 / 纤维余积 + 幺半群 + 群 + 环 + 集合范畴 + 群作用 + 模 + 环上的代数 ⟹ 代数范畴里的极限与余极限　`imp.algebra-categories-limits`
 
-**构造。** 设 $F:J\to\mathcal C$ 是小图。把每个 $F(j)$ 忘成底层集合，在 $\mathbf{Set}$ 中取极限 $L=\varprojlim F$，即 $L=\{(x_j)\in\prod_j F(j): F(u)(x_j)=x_k\ \text{对每条 }u:j\to k\}$。逐项验证：
-
-- **终对象**：单点集带唯一结构（平凡群/零环/零模/单点空间），从任何对象有唯一态射。
-- **积**：$\prod_i A_i$ 按逐点运算/逐点拓扑，投影为态射，满足泛性质。
-- **等化子**：$\{a\in A: f(a)=g(a)\}$ 带上子结构，包含映射等化 $f,g$。
-- **拉回**：$\{(a,b)\in A\times B: f(a)=g(b)\}$，两条投影与交换方块给出泛性质。
-
-**遗忘函子保极限**：上述构造的底层集合恰是 $\mathbf{Set}$ 中的极限，故 $U$ 把 $\mathcal C$ 的极限送到 $\mathbf{Set}$ 的极限；$\mathbf{Top}$ 的情形把拓扑取为子空间/积拓扑即可。**完备性**：小积 + 等化子生成所有小极限（标准极限定理）。∎
+设 $D:J\to\mathcal C$ 是小图。令 $L=\{(x_j)\in\prod_j U D(j):UD(u)(x_j)=x_k\quad (u:j\to k)\}$，为集合极限。代数情形按坐标定义运算；各箭头保运算，故相容族对所有运算封闭，等式公理逐坐标成立（空积取单点结构，零代数获准）。任一相容锥的唯一集合映射到 $L$ 保运算，因为每个坐标都保运算。唯一性也由各投影联合单性给出。对 $\mathbf{Top}$，在 $L$ 上取积的子空间拓扑，亦即投影的初始拓扑；映射到 $L$ 连续当且仅当各坐标连续。故集合极限提升为范畴极限。若另一相容结构也给出极限，唯一的相容同构在集合层面是恒等映射，故结构相同。
 
 > 逐项构造 + 遗忘函子保极限；证明中对每个具体范畴只需核对结构在极限上封闭。
 
@@ -69761,6 +69890,453 @@ T3½ 空间的定义以拓扑空间为底，再要求分离性与函数分离。
 
 矩阵环定理把环结构赋予矩阵集；矩阵集本身不是环定义的一部分。
 
+#### 正项无穷乘积的对数判据 + 级数收敛的必要条件 + 比较判别法 + 指数函数 + 对数函数与 e ⟹ 非负增量无穷乘积判据　`imp.mg4h1-positive-product`
+*非负增量无穷乘积判据*
+
+由正项乘积对数判据，比较 $\sum\log(1+\alpha_n)$ 与 $\sum\alpha_n$。若后者收敛则 $\alpha_n\to0$；若前者收敛则 $\log(1+\alpha_n)\to0$，由指数函数连续性亦得 $\alpha_n\to0$。因 $\lim_{t\to0}\log(1+t)/t=1$，对最终的非负 $\alpha_n$ 有 $\alpha_n/2\le\log(1+\alpha_n)\le2\alpha_n$（零项也成立）。比较判别法给出同敛散。
+
+#### 整环 + 域 ⟹ 有限整环是域　`imp.mg4h1-finite-domain-field`
+*有限整环是域*
+
+取 $a\ne0$。乘法映射 $R\to R,\ x\mapsto ax$ 因无零因子而单射。有限集合上的单射为满射，故存在 $b\in R$ 使 $ab=1$。所以每个非零元素可逆。
+
+#### 群同态的单射判据 ⟹ 保单位域同态为单射　`imp.mg4h1-field-hom-injective`
+*保单位域同态为单射*
+
+若 $a\ne0$，则 $\varphi(a)\varphi(a^{-1})=\varphi(1)=1$，从而 $\varphi(a)\ne0$。因此核为零，由加法群同态的单射判据可知 $\varphi$ 单射。
+
+#### 单生成代数扩张的次数公式 + 代数元与极小多项式 ⟹ 扩大基域后的极小多项式　`imp.mg4h1-minimal-polynomial-base-change`
+*扩大基域后的极小多项式*
+
+因 $m_{\alpha,F}\in F[X]\subseteq E[X]$ 且在 $\alpha$ 处取零，$\alpha$ 在 $E$ 上代数。由极小多项式整除所有消去多项式，$m_{\alpha,E}\mid m_{\alpha,F}$。再用单生成代数扩张的次数等于极小多项式次数，得到所述不等式。
+
+#### 秩-零化度定理 + 线性无关与基 ⟹ 有限复合域的次数上界　`imp.mg4h1-compositum-degree`
+*有限复合域的次数上界*
+
+取 $K_1/F,K_2/F$ 的基 $(a_i),(b_j)$。在共同扩张内，所有 $a_i b_j$ 的 $F$-线性张成空间 $V$ 包含 $K_1,K_2$，且对乘法封闭，因为两个基各自的乘积仍可在各自基中展开。$V$ 是有限维含单位整环；对 $0\ne v\in V$，乘以 $v$ 的线性映射单射，故满射，因而 $v^{-1}\in V$。所以 $V=K_1K_2$，其维数不超过基元素乘积的个数。
+
+#### 单生成代数扩张的次数公式 + 有限复合域的次数上界 + 有限扩张的刻画 ⟹ 代数元对四则运算封闭　`imp.mg4h1-algebraic-elements-closed`
+*代数元对四则运算封闭*
+
+由 $\alpha,\beta$ 代数，$F(\alpha),F(\beta)$ 均为有限扩张。复合域次数上界给出 $[F(\alpha,\beta):F]<\infty$。有限扩张为代数扩张，而所列四则运算结果均属于该域（除法需 $\beta\ne0$）。
+
+#### 单生成代数扩张的次数公式 + 有限复合域的次数上界 + 维数良定义 ⟹ 有限扩张的刻画　`imp.mg4h1-finite-extension-characterization`
+*有限扩张的刻画*
+
+若 $[K:F]=d<\infty$，任取 $\alpha\in K$，$1,\alpha,\ldots,\alpha^d$ 线性相关，故 $\alpha$ 代数；任取一组 $F$-基即为有限域生成集。反之若 $K=F(\alpha_1,\ldots,\alpha_n)$ 且各 $\alpha_i$ 在 $F$ 上代数，则它们生成的单扩张有限，反复应用复合域次数上界即知 $K/F$ 有限。
+
+#### 有限扩张的刻画 + 单生成代数扩张的次数公式 + 有限扩张的塔式次数公式 ⟹ 代数扩张的传递性　`imp.mg4h1-algebraic-transitivity`
+*代数扩张的传递性*
+
+取 $\alpha\in K$，其在 $E$ 上的某个首一消去多项式的系数为 $a_0,\ldots,a_{n-1}\in E$。令 $L=F(a_0,\ldots,a_{n-1})$。各系数在 $F$ 上代数，故 $L/F$ 有限。$\alpha$ 在 $L$ 上代数，故 $L(\alpha)/L$ 有限。塔式次数公式得 $L(\alpha)/F$ 有限，故 $\alpha$ 在 $F$ 上代数。
+
+#### 有限正规扩张的分裂域刻画 ⟹ 正规扩张扩大基域仍正规　`imp.mg4h1-normal-upstairs`
+*正规扩张扩大基域仍正规*
+
+由正规扩张的分裂域刻画，$K$ 为某个 $f\in F[X]$ 的分裂域。设其在 $K$ 中的根集为 $A$，则 $K=F(A)=E(A)$，所以 $K$ 亦为 $f$ 在 $E$ 上的分裂域，故 $K/E$ 正规。
+
+#### 极限的四则运算与保序性 ⟹ 级数收敛的必要条件　`imp.mg4h1-series-term-zero`
+*级数收敛的必要条件*
+
+记 $S_n=\sum_{k=1}^n u_k$。若 $S_n\to S$，则 $u_n=S_n-S_{n-1}\to S-S=0$。
+
+#### 数列极限 ⟹ 收敛级数的加括号定理　`imp.mg4h1-series-grouping`
+*收敛级数的加括号定理*
+
+分组后的第 $m$ 个部分和为 $\sum_{k=0}^{m-1}U_k=S_{n_m}$。它是原部分和序列的子列，故收敛到同一个极限。
+
+#### 重根的最大公因式判据 ⟹ 不可约多项式的重根判据　`imp.mg4h1-irreducible-inseparable`
+*不可约多项式的重根判据*
+
+由重根判据，$f$ 有重根当且仅当 $\gcd(f,f^{\prime})\ne1$。因 $f$ 不可约，这等价于 $f\mid f^{\prime}$。而非零形式导数的次数严格低于 $\deg f$，故等价于 $f^{\prime}=0$。
+
+#### 重根的最大公因式判据 + 有限域的元素个数 + Lagrange 定理 + 代数元与极小多项式 ⟹ 有限域扩张可分　`imp.mg4h1-finite-field-separable`
+*有限域扩张可分*
+
+设 $E/F$ 为有限域扩张，$|E|=p^n$ 且 $\operatorname{char}E=p$。由 Lagrange 定理，$a^{p^n}=a$ 对每个 $a\in E$ 成立。$X^{p^n}-X\in F[X]$ 的导数为 $-1$，故在分裂域中无重根。每个 $a$ 在 $F$ 上的极小多项式整除该多项式，故无重根。于是 $E/F$ 可分。
+
+#### 有限域的存在与唯一性 + 有限域的元素个数 + 重根的最大公因式判据 + Lagrange 定理 ⟹ 有限域的子域判据　`imp.mg4h1-finite-field-subfield`
+*有限域的子域判据*
+
+若存在嵌入，$\mathbb F_{p^n}$ 作为像域上的有限维向量空间给出 $p^n=(p^m)^d$，故 $m\mid n$。反之若 $m\mid n$，则 $p^m-1\mid p^n-1$，由 $T^a-1\mid T^b-1$（$a\mid b$）得 $X^{p^m}-X\mid X^{p^n}-X$。前者在 $\mathbb F_{p^n}$ 中分裂且导数为 $-1$，故有恰 $p^m$ 个互异根。根集是 $x\mapsto x^{p^m}$ 的固定点，包含0、1并对四则封闭（除数非零），因而为子域。有限域唯一性给它与 $\mathbb F_{p^m}$ 的同构，从而给出嵌入。任何 $p^m$ 元子域的元素由 Lagrange 定理都属于该根集，故像唯一。
+
+#### p 进整数的单位闭球刻画 + p 进完备化的域结构及绝对值延拓 + p 进整数构成子环 + 分式域 ⟹ p 进整数环的分式域　`imp.mg4h1-p-adic-fraction-field`
+*p 进整数环的分式域*
+
+对任意 $x\in\mathbb Q_p^\times$，若 $|x|_p\le1$，则 $x\in\mathbb Z_p$；否则 $|x^{-1}|_p<1$，于是 $x^{-1}\in\mathbb Z_p\setminus\{0\}$，且 $x=1/x^{-1}$。零也在分式域中，故结论成立。
+
+#### 轨道–稳定子定理 ⟹ Burnside 计数引理　`imp.mg4h1-burnside`
+*Burnside 计数引理*
+
+计数集合 $A=\{(g,x)\in G\times X:gx=x\}$。按 $g$ 求和得 $|A|=\sum_g|X^g|$；按 $x$ 求和得 $|A|=\sum_x|G_x|$。轨道稳定子定理给出每一轨道 $O$ 上 $\sum_{x\in O}|G_x|=|O|\cdot |G|/|O|=|G|$，故 $|A|=|X/G|\,|G|$。
+
+#### 群同态、核与像 ⟹ 群同态的单射判据　`imp.mg4h1-group-hom-injective`
+*群同态的单射判据*
+
+若 $\varphi$ 单射，则 $\varphi(g)=e_H=\varphi(e_G)$ 蕴含 $g=e_G$。反之若核平凡且 $\varphi(g)=\varphi(h)$，则 $\varphi(h^{-1}g)=e_H$，故 $h^{-1}g=e_G$，从而 $g=h$。
+
+#### p 进赋值的基本性质 ⟹ p 进绝对值为非 Archimedes 绝对值　`imp.mg4h1-p-adic-nonarch`
+*p 进绝对值为非 Archimedes 绝对值*
+
+非零有理数的赋值为有限整数，故 $|x|_p>0$；且 $|0|_p=0$。若 $xy\ne0$，赋值加法律给 $|xy|_p=|x|_p|y|_p$，有零因子时同样成立。由 $v_p(x+y)\ge\min(v_p(x),v_p(y))$（规定 $p^{-\infty}=0$）得 $|x+y|_p\le\max(|x|_p,|y|_p)\le|x|_p+|y|_p$。因此为非 Archimedes 绝对值。
+
+#### 极限的四则运算与保序性 ⟹ 无穷乘积收敛的必要条件　`imp.mg4h1-product-necessary`
+*无穷乘积收敛的必要条件*
+
+记 $P_n=\prod_{j=1}^n u_j$，$P_0=1$，且 $P_n\to L\ne0$。若某因子为零，则其后的部分积恒为零，矛盾。因此 $u_n=P_n/P_{n-1}\to1$。固定 $k$，尾乘积的部分积为 $P_m/P_{k-1}$，故尾乘积存在且等于 $L/P_{k-1}$；当 $k\to\infty$ 时趋于1。
+
+#### 对数函数与 e + 指数函数 ⟹ 正项无穷乘积的对数判据　`imp.mg4h1-product-log`
+*正项无穷乘积的对数判据*
+
+因 $u_n>0$，$P_n>0$ 且 $\log P_n=\sum_{j=1}^n\log u_j$。若 $P_n\to L\ne0$，则 $L>0$，连续性给出 $\log P_n\to\log L$。反之若对数部分和趋于 $s\in\mathbb R$，则 $P_n=\exp(\log P_n)\to e^s>0$。
+
+#### 有限域的子域判据 + 有限域的元素个数 + 有限域扩张可分 + 有限正规扩张的分裂域刻画 + 伽罗瓦基本定理 ⟹ 有限域扩张的 Galois 群　`imp.mg4h1-finite-field-galois`
+*有限域扩张的 Galois 群*
+
+写 $q=p^r$。由有限域子域判据，$F=\mathbb F_q\subseteq E=\mathbb F_{q^n}$，基计数得 $[E:F]=n$。$E$ 是 $X^{q^n}-X$ 在 $F$ 上的分裂域，导数为 $-1$，故有限 Galois。$\sigma(x)=x^q$ 是固定 $F$ 的域自同构，且 $\sigma^n=1$。若 $1\le d<n$ 且 $\sigma^d=1$，则 $q^n$ 个元素均为次数 $q^d$ 的非零多项式 $X^{q^d}-X$ 的根，矛盾。因此 $\sigma$ 阶为 $n$；由有限 Galois 群阶等于扩张次数，$\langle\sigma\rangle=\operatorname{Gal}(E/F)$。
+
+#### Noether 环 ⟹ Noether 环的升链判据　`imp.mg4h1-noetherian-acc`
+*Noether 环的升链判据*
+
+若所有理想有限生成，对升链 $I_1\subseteq I_2\subseteq\cdots$，并集 $I$ 是理想。其有限生成元都位于某个共同的 $I_N$ 中，故 $I=I_N$，以后稳定。反之若有非有限生成理想 $I$，从 $I_0=(0)$ 开始递归取 $x_n\in I\setminus I_{n-1}$ 并令 $I_n=I_{n-1}+(x_n)$。每个 $I_n$ 有限生成而不等于 $I$，得到严格升链，矛盾。
+
+#### 素理想 + 环同态 ⟹ 素理想的逆像　`imp.mg4h1-prime-preimage`
+*素理想的逆像*
+
+令 $P=\varphi^{-1}(\mathfrak q)$。它是理想，且 $\varphi(1)=1\notin\mathfrak q$ 故为真理想。若 $ab\in P$，则 $\varphi(a)\varphi(b)\in\mathfrak q$，由素性得 $\varphi(a)\in\mathfrak q$ 或 $\varphi(b)\in\mathfrak q$，即 $a\in P$ 或 $b\in P$。
+
+#### 主理想整环 + 素理想 + 整环 ⟹ PID 的非零素理想是极大理想　`imp.mg4h1-pid-prime-maximal`
+*PID 的非零素理想是极大理想*
+
+设 $P=(p)$ 为非零素理想，故 $p\ne0$ 且非单位。若 $P\subseteq I=(a)$，则 $p=ab$。由素性，$a\in(p)$ 或 $b\in(p)$。前者给出 $I=P$；后者写 $b=pc$，由 $p=apc$ 消去非零 $p$ 得 $ac=1$，从而 $I=R$。故 $P$ 极大。
+
+#### 张量积 ⟹ 商环与模的张量积　`imp.mg4h1-tensor-quotient`
+*商环与模的张量积*
+
+映射 $(r+I,m)\mapsto rm+IM$ 良定、双线性且 $R$-平衡，诱导 $f:(R/I)\otimes_R M\to M/IM$。反向映射 $g(m+IM)=(1+I)\otimes m$ 良定，因为对 $i\in I$，$(1+I)\otimes im=(i+I)\otimes m=0$。两复合在生成元 $m+IM$ 与纯张量 $(r+I)\otimes m$ 上恒等，故互逆。若 $h:M\to N$ 为模同态，$h(IM)\subseteq IN$，由上述公式知同构与 $h$ 诱导的两侧映射交换。 由 $f((sr+I)\otimes m)=s(rm+IM)$ 及 $g(sm+IM)=(1+I)\otimes sm=s((1+I)\otimes m)$，两映射均为 $R$-线性。
+
+#### 分裂域 ⟹ 共同扩张内分裂域唯一　`imp.mg4h1-splitting-field-same-ambient`
+*共同扩张内分裂域唯一*
+
+令 $S$ 为 $f$ 在 $K$ 中的全部根。因 $f$ 在 $E$ 中分裂，它在 $K$ 中的每个根都属于 $E$；同理都属于 $E^{\prime}$。分裂域的最小性给 $E=F(S)=E^{\prime}$。
+
+#### 正规扩张 + 线性无关与基 ⟹ 有限正规扩张的分裂域刻画　`imp.mg4h1-normal-splitting`
+*有限正规扩张的分裂域刻画*
+
+使用现有正规扩张的多项式族分裂域刻画。若 $K/F$ 有限，取有限 $F$-基 $a_1,\ldots,a_d$。每个 $a_i$ 都属于有限多个该族多项式根所生成的子域；合并这些有限子族，取其中多项式的乘积 $f$。其在 $K$ 中分裂，且全部根生成的子域包含所有 $a_i$，故为 $K$。若 $K=F$ 可取 $f=X$。反向由已有多项式族刻画（单元素族）立即得到。
+
+#### 带余除法 ⟹ 重根的最大公因式判据　`imp.mg4h1-multiple-root-gcd`
+*重根的最大公因式判据*
+
+在分裂域 $L$ 中，写 $f=(X-a)^m g$ 且 $g(a)\ne0$。若 $m\ge2$ 则 $f^{\prime}(a)=0$；若 $m=1$ 则 $f^{\prime}(a)=g(a)\ne0$。故重根等价于 $f,f^{\prime}$ 在 $L$ 中有共同根。若 $F[X]$ 中 gcd 为1，则 Bézout 恒等式在 $L$ 中仍成立，不能有共同根。反之 gcd 非常数且整除 $f$，故在 $L$ 中有根，且也是 $f^{\prime}$ 的根。非零常数的 gcd 为1。 所用 Bézout 恒等式可直接由带余除法得到：理想 $(f,f^{\prime})$ 非零，取其中次数最小的非零首一多项式 $d$，任一理想元素除以 $d$ 的余式仍在理想中，只能为零，故该理想为 $(d)$。于是 $d$ 是首一 gcd，且 $d=uf+vf^{\prime}$。
+
+#### 分裂域存在 + 分裂域唯一 + 重根的最大公因式判据 + 有限域的元素个数 + Lagrange 定理 + 二项式定理 ⟹ 有限域的存在与唯一性　`imp.mg4h1-finite-field-existence`
+*有限域的存在与唯一性*
+
+令 $q=p^n$，取 $X^q-X$ 在 $\mathbb F_p$ 上的分裂域 $L$。形式导数为 $-1$，故有恰好 $q$ 个互异根。根集 $S=\{a:a^q=a\}$ 包含0、1，由二项式定理，特征 $p$ 时 $(a+b)^p=a^p+b^p$，且 $(ab)^p=a^pb^p$；迭代 $n$ 次得到 $q$ 次幂映射的加法与乘法性质，故对加减乘封闭，非零根之逆仍为根，故 $S$ 是域。它包含素域且 $L$ 由根生成，故 $S=L$。任意 $q$ 元域的特征为 $p$（由有限域特征与基计数），每个非零元由 Lagrange 定理满足 $a^{q-1}=1$，于是该域也是 $X^q-X$ 的分裂域。分裂域唯一性给所述同构。
+
+#### 域的特征 + 维数良定义 + 线性无关与基 ⟹ 有限域的元素个数　`imp.mg4h1-finite-field-cardinality`
+*有限域的元素个数*
+
+有限域的特征不可能为0，否则包含无限素域 $\mathbb Q$。域无零因子保证正特征是素数 $p$，素域为 $\mathbb F_p$。有限集合 $F$ 作为 $\mathbb F_p$-向量空间必有限维，取基 $e_1,\ldots,e_d$，每个元素有唯一的 $d$ 元坐标，故 $|F|=p^d$。同理任意有限扩张 $E/F$ 有 $|E|=|F|^{[E:F]}$。
+
+#### 算术基本定理 ⟹ p 进赋值的基本性质　`imp.mg4h1-valuation-laws`
+*p 进赋值的基本性质*
+
+非零 $x,y$ 写成 $p^m a/b,p^n c/d$，其中 $a,b,c,d$ 均与 $p$ 互素。乘积的指数为 $m+n$。不妨 $m\le n$，则 $x+y=p^m(ad+p^{n-m}bc)/(bd)$，分母不被 $p$ 整除，分子若非零其 $p$ 指数非负，故 $v_p(x+y)\ge m$。和为零或有零加数、零因子时由 $v_p(0)=+\infty$ 得到。
+
+#### p 进完备化的域结构及绝对值延拓 + Bézout 恒等式 ⟹ p 进整数的单位闭球刻画　`imp.mg4h1-p-adic-integer-ball`
+*p 进整数的单位闭球刻画*
+
+设已构造 $\mathbb Q_p$ 的延拓绝对值。因每个整数的 $p$ 进绝对值至多1且绝对值连续，闭包 $\mathbb Z_p$ 包含于闭单位球。反之取 $|x|_p\le1$，任意 $k\ge1$ 由 $\mathbb Q$ 稠密取 $r\in\mathbb Q$ 使 $|x-r|_p<p^{-k}$。强三角给 $|r|_p\le1$，故 $r=a/b$ 可取 $p\nmid b$。由 Bézout，存在整数 $c$ 使 $bc\equiv a\pmod{p^k}$，从而 $|r-c|_p\le p^{-k}$。强三角得 $|x-c|_p\le p^{-k}$。令 $k\to\infty$ 即 $x\in\overline{\mathbb Z}$。
+
+#### p 进整数的单位闭球刻画 + p 进完备化的域结构及绝对值延拓 + p 进整数构成子环 ⟹ p 进整数的单位　`imp.mg4h1-p-adic-units`
+*p 进整数的单位*
+
+由闭单位球判据，若 $x$ 为 $\mathbb Z_p$ 单位，则 $|x|_p,|x^{-1}|_p\le1$，且两者乘积为1，故 $|x|_p=1$。若 $|x|_p=1$，则 $x\ne0$，且 $|x^{-1}|_p=1$，所以两者均在 $\mathbb Z_p$ 中，$x$ 为单位。
+
+#### p 进完备化的域结构及绝对值延拓 + 紧的三个等价刻画 + p 进赋值的基本性质 ⟹ p 进整数环紧致　`imp.mg4h1-p-adic-compact`
+*p 进整数环紧致*
+
+由定义 $\mathbb Z_p$ 为完备度量空间 $\mathbb Q_p$ 的闭子集，故完备。给定 $\varepsilon>0$，取 $k$ 使 $p^{-k}<\varepsilon$。整数稠密性给每个 $x\in\mathbb Z_p$ 一个整数 $a$ 使 $|x-a|_p\le p^{-k}$；令 $b\in\{0,\ldots,p^k-1\}$ 为 $a$ 模 $p^k$ 的代表，则 $|a-b|_p\le p^{-k}$。强三角得 $|x-b|_p<\varepsilon$。有限个 $\varepsilon$ 球覆盖，故全有界。完备且全有界的度量空间紧致。
+
+#### 第一同构定理（Noether） ⟹ 群的第二同构定理　`imp.mg4h1-second-group-iso`
+*群的第二同构定理*
+
+由 $B\triangleleft G$，商映射 $\pi:G\to G/B$ 存在。$AB=\pi^{-1}(\pi(A))$ 是子群，且 $B\triangleleft AB$。限制 $\pi|_A$ 的核为 $A\cap B$，故其正规于 $A$；像为 $\pi(A)=\pi(AB)\cong AB/B$，由第一群同构定理得到 $A/(A\cap B)\cong AB/B$。
+
+#### 代数元与极小多项式 + 不可约多项式 + 带余除法 + 素理想与极大理想 ⟹ 单生成代数扩张的次数公式　`imp.mg4h1-simple-algebraic-degree-support`
+*单生成代数扩张的次数公式*
+
+求值同态 $F[X]\to F[\alpha]$ 的核为 $(m)$。由极小性 $m$ 不可约，故 $F[X]/(m)$ 是域，因而像 $F[\alpha]$ 已为域，等于 $F(\alpha)$。Euclid 除法给每个商类唯一的次数小于 $d=\deg m$ 的代表，所以 $1,\bar X,\ldots,\bar X^{d-1}$ 构成基。 此处极小多项式不可约是因为若 $m=gh$ 且两因子次数均小于 $\deg m$，则 $0=g(\alpha)h(\alpha)$ 迫使其中一项为零，违背极小性。现证 $(m)$ 极大。若理想 $J$ 严格包含 $(m)$，取 $J$ 中非零最低次数多项式 $g$。带余除法说明 $J=(g)$，故 $g$ 整除 $m$；因 $m$ 不可约且 $J$ 严格包含 $(m)$，$g$ 必为非零常数，于是 $J=F[X]$。由极大理想的商域判据，商确为域。
+
+#### 线性无关与基 + 维数良定义 ⟹ 有限扩张的塔式次数公式　`imp.mg4h1-tower-degree-support`
+*有限扩张的塔式次数公式*
+
+取 $E/F$ 的基 $(a_i)$ 与 $K/E$ 的基 $(b_j)$。逐层展开表明 $a_ib_j$ 张成 $K$；若 $\sum_{ij}c_{ij}a_ib_j=0$，$c_{ij}\in F$，先用 $b_j$ 在 $E$ 上的线性无关性，再用 $a_i$ 在 $F$ 上的线性无关性得全部系数为零。故乘积族为基。
+
+#### p 进绝对值为非 Archimedes 绝对值 ⟹ p 进完备化的域结构及绝对值延拓　`imp.mg4h1-p-adic-completion-support`
+*p 进完备化的域结构及绝对值延拓*
+
+用有理数 Cauchy 序列模差趋零构造完备化。Cauchy 序列有界，故逐项加、乘产生 Cauchy 序列且与代表无关：例如 $|a_nb_n-a_mb_m|_p\le\max(|a_n|_p|b_n-b_m|_p,|b_m|_p|a_n-a_m|_p)$，同样估计比较不同代表。因 $\big||a|_p-|b|_p\big|\le|a-b|_p$，定义 $|[a_n]|_p=\lim_n|a_n|_p$ 良定，且为零当且仅当该类为零。逐项取极限给乘法性及强三角不等式。若类非零，延拓绝对值为 $L>0$，故最终 $|a_n|_p\ge L/2$ 且 $a_n\ne0$。于是 $|a_n^{-1}-a_m^{-1}|_p=|a_n-a_m|_p/(|a_n|_p|a_m|_p)\to0$，逐项逆元的尾序列给逆元（有限前缀任意填补）。域恒等式逐项继承；有界性估计与逆元公式亦给运算连续性。嵌入有理数为常值序列，稠密性使任何连续延拓唯一；完备性由度量完备化构造给出。 对完备性的细节：对两个 Cauchy 列定义 $d([a_n],[b_n])=\lim_n|a_n-b_n|_p$，极限存在且与代表无关，由三角不等式验证距离公理。对任一 Cauchy 列 $(a_n)$，常值类 $a_N$ 与 $[a_n]$ 的距离随 $N\to\infty$ 趋于零，故常值类稠密。若 $(x_j)$ 是商空间中的 Cauchy 列，取有理数 $q_j$ 使 $d(x_j,q_j)<1/j$。由三角不等式 $(q_j)$ 是有理数 Cauchy 列，令 $x=[q_j]$，则 $q_j\to x$，从而 $x_j\to x$。此即完备性。
+
+#### 代数元对四则运算封闭 ⟹ 相对代数闭包是中间域　`imp.mg4h1-relative-algebraic-closure-field`
+*相对代数闭包是中间域*
+
+每个 $a\in F$ 都被 $X-a$ 消去，因此相对代数闭包包含 $F$。由代数元的四则运算封闭性，它对加、减、乘和非零元的取逆封闭，故是中间域。
+
+#### p 进完备化的域结构及绝对值延拓 ⟹ p 进整数构成子环　`imp.mg4h1-p-adic-integers-ring`
+*p 进整数构成子环*
+
+由完备化上的域运算连续性，若 $x,y\in\mathbb Z_p$，可取整数序列 $a_n\to x,b_n\to y$。于是 $a_n-b_n\to x-y$，$a_nb_n\to xy$；左边都是整数，故极限仍在闭包。$0,1$ 属于闭包；子环继承域的无零因子性质。
+
+#### 模 + 理想 ⟹ 元素的零化子是左理想　`imp.mg4h1-annihilator-element-ideal`
+*元素的零化子是左理想*
+
+$0m=0$。若 $r,s\in\operatorname{Ann}_R(m)$，则 $(r-s)m=rm-sm=0$；若 $t\in R$，则 $(tr)m=t(rm)=0$。因此零化子是加法子群且对左乘封闭。
+
+#### 定义引用：「数列极限」→ 无穷乘积的收敛　`dep.mg4h1-83d8f8afd42702b463b0`
+
+#### 定义引用：「模」→ 单模　`dep.mg4h1-d54237657d4ffc28d493`
+
+#### 定义引用：「子模」→ 单模　`dep.mg4h1-198c2a97f5900b1022bf`
+
+#### 定义引用：「单模」→ 半单模　`dep.mg4h1-f562bfeca6c1c40ea79f`
+
+#### 定义引用：「子模」→ 半单模　`dep.mg4h1-9be6199e5ecea5e4a9e9`
+
+#### 定义引用：「模」→ 半单模　`dep.mg4h1-4c7c160a09daad9dfdfd`
+
+#### 定义引用：「环」→ Noether 环　`dep.mg4h1-45c04b19b79d88e3b9d3`
+
+#### 定义引用：「理想」→ Noether 环　`dep.mg4h1-3eb7b13c0cb5a649c98d`
+
+#### 定义引用：「伽罗瓦扩张」→ 循环扩张　`dep.mg4h1-18ca06b5a2aadf790f67`
+
+#### 定义引用：「伽罗瓦群」→ 循环扩张　`dep.mg4h1-4c5005d23acdfb71185a`
+
+#### 定义引用：「循环群」→ 循环扩张　`dep.mg4h1-fc63973df8a164526ae3`
+
+#### 定义引用：「伽罗瓦扩张」→ Abel 扩张　`dep.mg4h1-dd3f479144e608c6f3dd`
+
+#### 定义引用：「伽罗瓦群」→ Abel 扩张　`dep.mg4h1-1bb62d1fedd0398805c3`
+
+#### 定义引用：「阿贝尔群」→ Abel 扩张　`dep.mg4h1-08583a4c838a3eb2bcba`
+
+#### 定义引用：「域扩张」→ 生成的中间域　`dep.mg4h1-9c4c5463b4cdc6f10ea2`
+
+#### 定义引用：「域扩张」→ 复合域　`dep.mg4h1-d05a2f42b642347dfa54`
+
+#### 定义引用：「代数元与极小多项式」→ 相对代数闭包　`dep.mg4h1-8442ab97a426ac949663`
+
+#### 定义引用：「域扩张」→ 相对代数闭包　`dep.mg4h1-8d79a7b0dee1db1e73b3`
+
+#### 定义引用：「域的特征」→ 正特征完全域　`dep.mg4h1-8745f5d834640bbb1188`
+
+#### 定义引用：「域」→ 正特征完全域　`dep.mg4h1-c493b28ac15ce94218b6`
+
+#### 定义引用：「代数元与极小多项式」→ 可分代数元　`dep.mg4h1-365d76e3bc39021c3169`
+
+#### 定义引用：「分裂域」→ 可分代数元　`dep.mg4h1-d255ccb20c0188b6d400`
+
+#### 定义引用：「域」→ 域上的绝对值　`dep.mg4h1-6e320730124b9ecad519`
+
+#### 定义引用：「域上的绝对值」→ 非 Archimedes 绝对值　`dep.mg4h1-1207f052c23972c01bf2`
+
+#### 定义引用：「素数」→ 有理数上的 p 进赋值　`dep.mg4h1-e452eb64e3bf01117156`
+
+#### 定义引用：「有理数 ℚ」→ 有理数上的 p 进赋值　`dep.mg4h1-36f889e64b2be849acb1`
+
+#### 定义引用：「有理数上的 p 进赋值」→ p 进绝对值　`dep.mg4h1-c8d98628fe9c69af31c2`
+
+#### 定义引用：「域上的绝对值」→ p 进绝对值　`dep.mg4h1-64507e60bd76bb5d9259`
+
+#### 定义引用：「p 进绝对值为非 Archimedes 绝对值」→ p 进数域　`dep.mg4h1-5cb609db528d7938bef8`
+
+#### 定义引用：「完备」→ p 进数域　`dep.mg4h1-b2c29002a515f7908f8d`
+
+#### 定义引用：「距离空间」→ p 进数域　`dep.mg4h1-ec8af20e7231dcd90ba6`
+
+#### 定义引用：「p 进数域」→ p 进整数环　`dep.mg4h1-f11710f08e23fa7ed873`
+
+#### 定义引用：「闭集与闭包」→ p 进整数环　`dep.mg4h1-d3506cb96c8d9643310c`
+
+#### 定义引用：「整数 ℤ」→ p 进整数环　`dep.mg4h1-12d832bf68f0935cc93e`
+
+#### 定义引用：「模」→ 模元素的零化子　`dep.mg4h1-174a52e747cf5a035b99`
+
+#### 定义引用：「模」→ 挠元　`dep.mg4h1-bb8f5c886dd353723b3b`
+
+#### 定义引用：「整环」→ 挠元　`dep.mg4h1-0fefeedd83717e5ac585`
+
+#### 定义引用：「无穷乘积的收敛」→ 非负增量无穷乘积判据　`dep.mg4h1-df88774c6dd9326581d9`
+
+#### 定义引用：「级数收敛」→ 非负增量无穷乘积判据　`dep.mg4h1-1c6ddba46cae35957dc6`
+
+#### 定义引用：「环」→ 有限整环是域　`dep.mg4h1-38cdfd25129d40b92764`
+
+#### 定义引用：「环同态」→ 保单位域同态为单射　`dep.mg4h1-97f7583d6ce24d560904`
+
+#### 定义引用：「域」→ 保单位域同态为单射　`dep.mg4h1-e000f0f068696ff811c8`
+
+#### 定义引用：「群同态、核与像」→ 保单位域同态为单射　`dep.mg4h1-fdead9b782ed16d7fe5e`
+
+#### 定义引用：「域扩张」→ 扩大基域后的极小多项式　`dep.mg4h1-1d194955f34c1b7373d2`
+
+#### 定义引用：「复合域」→ 有限复合域的次数上界　`dep.mg4h1-77c896c4be4cf517f80d`
+
+#### 定义引用：「域扩张」→ 有限复合域的次数上界　`dep.mg4h1-7837754cc689e0cc45b3`
+
+#### 定义引用：「生成的中间域」→ 代数元对四则运算封闭　`dep.mg4h1-fcb85ef3f90bf321ae7c`
+
+#### 定义引用：「代数元与极小多项式」→ 代数元对四则运算封闭　`dep.mg4h1-0b3acd90dbdbc8e88f12`
+
+#### 定义引用：「代数扩张」→ 有限扩张的刻画　`dep.mg4h1-92df02f7b4a5e4b1d589`
+
+#### 定义引用：「生成的中间域」→ 有限扩张的刻画　`dep.mg4h1-a369c267e09c0837790e`
+
+#### 定义引用：「域扩张」→ 有限扩张的刻画　`dep.mg4h1-6f625ce84d80a88cffe8`
+
+#### 定义引用：「线性无关与基」→ 有限扩张的刻画　`dep.mg4h1-886743c23717bf5285e0`
+
+#### 定义引用：「代数扩张」→ 代数扩张的传递性　`dep.mg4h1-f656433bd3ba0efdb185`
+
+#### 定义引用：「生成的中间域」→ 代数扩张的传递性　`dep.mg4h1-1fd22e58d636b8cd73d3`
+
+#### 定义引用：「正规扩张」→ 正规扩张扩大基域仍正规　`dep.mg4h1-5b5bdad032336aa0242e`
+
+#### 定义引用：「域扩张」→ 正规扩张扩大基域仍正规　`dep.mg4h1-5e9d1d7d2feaa16146ad`
+
+#### 定义引用：「分裂域」→ 正规扩张扩大基域仍正规　`dep.mg4h1-d78af59f7d465f631813`
+
+#### 定义引用：「级数收敛」→ 级数收敛的必要条件　`dep.mg4h1-717d6e7ba2e89e6be8cc`
+
+#### 定义引用：「级数收敛」→ 收敛级数的加括号定理　`dep.mg4h1-d750a84adfcb0f9e3b63`
+
+#### 定义引用：「多项式环」→ 不可约多项式的重根判据　`dep.mg4h1-6f1401613de178e65465`
+
+#### 定义引用：「可分扩张」→ 有限域扩张可分　`dep.mg4h1-4524126ff1d77ef8254e`
+
+#### 定义引用：「可分代数元」→ 有限域扩张可分　`dep.mg4h1-8af8772b43667ec4979e`
+
+#### 定义引用：「域扩张」→ 有限域的子域判据　`dep.mg4h1-3bf2d04930ebedd9c531`
+
+#### 定义引用：「域的特征」→ 有限域的子域判据　`dep.mg4h1-93ae1aaf0bdd19237d2e`
+
+#### 定义引用：「p 进数域」→ p 进整数环的分式域　`dep.mg4h1-b23c25df9bd173d62604`
+
+#### 定义引用：「p 进整数环」→ p 进整数环的分式域　`dep.mg4h1-f97980f81b01d61d4b4e`
+
+#### 定义引用：「轨道」→ Burnside 计数引理　`dep.mg4h1-90c9f79a5fd223f00163`
+
+#### 定义引用：「稳定子」→ Burnside 计数引理　`dep.mg4h1-e8c9cf76f73b93836f51`
+
+#### 定义引用：「群作用」→ Burnside 计数引理　`dep.mg4h1-c5f7b699f7a9977cdaf1`
+
+#### 定义引用：「群」→ 群同态的单射判据　`dep.mg4h1-78f71dc0782d4413decc`
+
+#### 定义引用：「p 进绝对值」→ p 进绝对值为非 Archimedes 绝对值　`dep.mg4h1-b1749bb7d82f2aaa0291`
+
+#### 定义引用：「非 Archimedes 绝对值」→ p 进绝对值为非 Archimedes 绝对值　`dep.mg4h1-71a025d1d3147f68addb`
+
+#### 定义引用：「域上的绝对值」→ p 进绝对值为非 Archimedes 绝对值　`dep.mg4h1-19c258f5fc04e9d0b829`
+
+#### 定义引用：「无穷乘积的收敛」→ 无穷乘积收敛的必要条件　`dep.mg4h1-655452d985c3829390a4`
+
+#### 定义引用：「数列极限」→ 无穷乘积收敛的必要条件　`dep.mg4h1-3fb939f7814d92428c53`
+
+#### 定义引用：「无穷乘积的收敛」→ 正项无穷乘积的对数判据　`dep.mg4h1-c6587d2f59f84467ede1`
+
+#### 定义引用：「级数收敛」→ 正项无穷乘积的对数判据　`dep.mg4h1-ccb5ac0a2600899c7f55`
+
+#### 定义引用：「伽罗瓦扩张」→ 有限域扩张的 Galois 群　`dep.mg4h1-d40d0993c268b8064fcb`
+
+#### 定义引用：「伽罗瓦群」→ 有限域扩张的 Galois 群　`dep.mg4h1-462fbc448a52a343bbc0`
+
+#### 定义引用：「循环群」→ 有限域扩张的 Galois 群　`dep.mg4h1-385402b08cac418f89d7`
+
+#### 定义引用：「理想」→ Noether 环的升链判据　`dep.mg4h1-bf3978551d692efb2218`
+
+#### 定义引用：「环」→ Noether 环的升链判据　`dep.mg4h1-75b48f71c5c1209d28e1`
+
+#### 定义引用：「理想」→ 素理想的逆像　`dep.mg4h1-77fd6f4af6083bc11dcc`
+
+#### 定义引用：「极大理想」→ PID 的非零素理想是极大理想　`dep.mg4h1-143987cf25fdc1507d9c`
+
+#### 定义引用：「商模」→ 商环与模的张量积　`dep.mg4h1-625330024f8434414932`
+
+#### 定义引用：「理想」→ 商环与模的张量积　`dep.mg4h1-9967e4fb92301f58af73`
+
+#### 定义引用：「模」→ 商环与模的张量积　`dep.mg4h1-b0f465dbcc57e84d988d`
+
+#### 定义引用：「生成的中间域」→ 共同扩张内分裂域唯一　`dep.mg4h1-cb88ec1a2e8caef7885a`
+
+#### 定义引用：「域扩张」→ 共同扩张内分裂域唯一　`dep.mg4h1-93978a51295e30006221`
+
+#### 定义引用：「域扩张」→ 有限正规扩张的分裂域刻画　`dep.mg4h1-75f4a64431659556ce3a`
+
+#### 定义引用：「分裂域」→ 有限正规扩张的分裂域刻画　`dep.mg4h1-ae1f244b5096e5d263cb`
+
+#### 定义引用：「生成的中间域」→ 有限正规扩张的分裂域刻画　`dep.mg4h1-a266b3ff9af3a59764f6`
+
+#### 定义引用：「多项式环」→ 重根的最大公因式判据　`dep.mg4h1-d462bc4899e79778c5c0`
+
+#### 定义引用：「分裂域」→ 重根的最大公因式判据　`dep.mg4h1-2d82cb8f2b93c3f04f73`
+
+#### 定义引用：「域的特征」→ 有限域的存在与唯一性　`dep.mg4h1-4c78f803aed1fd4a3938`
+
+#### 定义引用：「域」→ 有限域的存在与唯一性　`dep.mg4h1-b7fa70cb399bb69953db`
+
+#### 定义引用：「域扩张」→ 有限域的元素个数　`dep.mg4h1-2bd00348f326e69f55cf`
+
+#### 定义引用：「域」→ 有限域的元素个数　`dep.mg4h1-85de9f51d75bb49f981f`
+
+#### 定义引用：「有理数上的 p 进赋值」→ p 进赋值的基本性质　`dep.mg4h1-58f20401ff8114f86a2c`
+
+#### 定义引用：「p 进整数环」→ p 进整数的单位闭球刻画　`dep.mg4h1-25afc8aec20d5d130364`
+
+#### 定义引用：「p 进数域」→ p 进整数的单位闭球刻画　`dep.mg4h1-01eca979056a09f0a891`
+
+#### 定义引用：「p 进整数环」→ p 进整数的单位　`dep.mg4h1-d61b7b543b507d67c3ed`
+
+#### 定义引用：「p 进整数环」→ p 进整数环紧致　`dep.mg4h1-e77b2c9aa03bab9abddd`
+
+#### 定义引用：「p 进数域」→ p 进整数环紧致　`dep.mg4h1-b3a74a139d711302b19a`
+
+#### 定义引用：「正规子群」→ 群的第二同构定理　`dep.mg4h1-b6851c90f4c2bfde2e21`
+
+#### 定义引用：「商群」→ 群的第二同构定理　`dep.mg4h1-89f3fa832b42bf6b0264`
+
+#### 定义引用：「子群」→ 群的第二同构定理　`dep.mg4h1-afa2bed4a851289f2e95`
+
+#### 定义引用：「域扩张」→ 单生成代数扩张的次数公式　`dep.mg4h1-e51dffcbd5c46a006115`
+
+#### 定义引用：「生成的中间域」→ 单生成代数扩张的次数公式　`dep.mg4h1-de1b220f40c84f4ac7ba`
+
+#### 定义引用：「线性无关与基」→ 单生成代数扩张的次数公式　`dep.mg4h1-9d7f8fc64729a3006a1d`
+
+#### 定义引用：「多项式环」→ 单生成代数扩张的次数公式　`dep.mg4h1-4202b592963c8f88d7aa`
+
+#### 定义引用：「域扩张」→ 有限扩张的塔式次数公式　`dep.mg4h1-c428b23304f94fa5b845`
+
+#### 定义引用：「完备」→ p 进完备化的域结构及绝对值延拓　`dep.mg4h1-af358992667ac21dad38`
+
+#### 定义引用：「距离空间」→ p 进完备化的域结构及绝对值延拓　`dep.mg4h1-5462de94659f34c9ba3f`
+
+#### 定义引用：「p 进数域」→ p 进完备化的域结构及绝对值延拓　`dep.mg4h1-f846f12520c6cc169d01`
+
+#### 定义引用：「相对代数闭包」→ 相对代数闭包是中间域　`dep.mg4h1-667eafeca14f7c0d2a02`
+
+#### 定义引用：「代数元与极小多项式」→ 相对代数闭包是中间域　`dep.mg4h1-bc8bef88bee05705f8a9`
+
+#### 定义引用：「域扩张」→ 相对代数闭包是中间域　`dep.mg4h1-97d950345ae606e6da37`
+
+#### 定义引用：「p 进整数环」→ p 进整数构成子环　`dep.mg4h1-ef30ea2084d6c55a39c0`
+
+#### 定义引用：「整环」→ p 进整数构成子环　`dep.mg4h1-754b036688f43967bc34`
+
+#### 定义引用：「模元素的零化子」→ 元素的零化子是左理想　`dep.mg4h1-a3e7478c469e297bfbba`
+
 ### 弱边（类比 / 思想相通）
 
 > ⚠️ 这些**不是**逻辑蕴含，只在「卡住了、想找远房关系」时用。
@@ -70520,7 +71096,7 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **实数完备性的等价刻画 ↔ 数系的构造**　2 条节点级连线
 - **实数完备性的等价刻画 ↔ 实数的运算与不等式**　4 条节点级连线
 - **代数结构 ↔ 关系与函数**　4 条节点级连线
-- **代数结构 ↔ 向量空间与基**　5 条节点级连线
+- **代数结构 ↔ 向量空间与基**　6 条节点级连线
 - **序结构 ↔ 序数与超限**　3 条节点级连线
 - **基数与等势 ↔ 序数与超限**　3 条节点级连线
 - **序结构 ↔ ZFC 公理系统**　2 条节点级连线
@@ -70569,9 +71145,9 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **范畴与图 ↔ 紧生成空间与弱 Hausdorff**　7 条节点级连线
 - **代数结构 ↔ 伴随与反射**　2 条节点级连线
 - **代数结构 ↔ 群上同调**　6 条节点级连线
-- **群作用与置换 ↔ 代数结构**　19 条节点级连线
+- **群作用与置换 ↔ 代数结构**　25 条节点级连线
 - **合成列与可解群 ↔ 代数结构**　10 条节点级连线
-- **多项式与因式分解 ↔ 代数结构**　8 条节点级连线
+- **多项式与因式分解 ↔ 代数结构**　9 条节点级连线
 - **代数结构 ↔ 内射模与可除群**　7 条节点级连线
 - **线性映射与秩 ↔ 代数结构**　3 条节点级连线
 - **范畴里的代数结构 ↔ 范畴与图**　45 条节点级连线
@@ -70582,13 +71158,13 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **伴随与反射 ↔ 加法与阿贝尔范畴**　5 条节点级连线
 - **拓扑阿贝尔群 ↔ 加法与阿贝尔范畴**　6 条节点级连线
 - **层与拓扑 ↔ 层上同调**　18 条节点级连线
-- **阿贝尔层 ↔ 层上同调**　8 条节点级连线
+- **阿贝尔层 ↔ 层上同调**　9 条节点级连线
 - **导出 Hom 的具体计算 ↔ 层上同调**　6 条节点级连线
-- **凝聚态阿贝尔群 ↔ 导出 Hom 的具体计算**　12 条节点级连线
+- **凝聚态阿贝尔群 ↔ 导出 Hom 的具体计算**　13 条节点级连线
 - **导出 Hom 的具体计算 ↔ 凝聚态集**　3 条节点级连线
 - **导出 Hom 的具体计算 ↔ 拓扑阿贝尔群**　3 条节点级连线
 - **导出 Hom 的具体计算 ↔ 紧 Hausdorff 空间**　8 条节点级连线
-- **导出 Hom 的具体计算 ↔ 阿贝尔层**　3 条节点级连线
+- **导出 Hom 的具体计算 ↔ 阿贝尔层**　4 条节点级连线
 - **同调与正合列 ↔ 紧 Hausdorff 空间**　5 条节点级连线
 - **复形与导出三角 ↔ 紧 Hausdorff 空间**　6 条节点级连线
 - **仿紧与单位分解 ↔ 分离公理**　6 条节点级连线
@@ -70602,7 +71178,8 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **伴随与反射 ↔ 阿贝尔层**　3 条节点级连线
 - **单满、子对象与像 ↔ 加法与阿贝尔范畴**　9 条节点级连线
 - **拓扑斯 ↔ 加法与阿贝尔范畴**　4 条节点级连线
-- **凝聚态阿贝尔群 ↔ 阿贝尔层**　5 条节点级连线
+- **凝聚态阿贝尔群 ↔ 阿贝尔层**　6 条节点级连线
+- **阿贝尔层 ↔ 紧 Hausdorff 空间**　2 条节点级连线
 - **拓扑斯 ↔ 阿贝尔层**　12 条节点级连线
 - **复形与导出三角 ↔ 过滤与谱序列**　7 条节点级连线
 - **层上同调 ↔ 过滤与谱序列**　7 条节点级连线
@@ -70612,7 +71189,7 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **图与极限 ↔ 预层与米田**　9 条节点级连线
 - **图与极限 ↔ 紧 Hausdorff 空间**　5 条节点级连线
 - **图与极限 ↔ 集合的构造**　4 条节点级连线
-- **代数结构 ↔ 模的张量积与标量限制**　6 条节点级连线
+- **代数结构 ↔ 模的张量积与标量限制**　16 条节点级连线
 - **范畴里的代数结构 ↔ 图与极限**　14 条节点级连线
 - **实数完备性的等价刻画 ↔ 实数与极限**　6 条节点级连线
 - **实数完备性的等价刻画 ↔ 度量空间**　3 条节点级连线
@@ -70623,15 +71200,15 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **微分中值定理与 Taylor ↔ 实数与极限**　6 条节点级连线
 - **实数与极限 ↔ Riemann 积分**　4 条节点级连线
 - **连续与紧性 ↔ Riemann 积分**　2 条节点级连线
-- **实数与极限 ↔ 数项级数的敛散性**　7 条节点级连线
+- **实数与极限 ↔ 数项级数的敛散性**　16 条节点级连线
 - **实数完备性的等价刻画 ↔ 数项级数的敛散性**　2 条节点级连线
 - **Riemann 积分 ↔ 数项级数的敛散性**　2 条节点级连线
-- **数项级数的敛散性 ↔ 函数列、幂级数与初等函数**　7 条节点级连线
+- **数项级数的敛散性 ↔ 函数列、幂级数与初等函数**　9 条节点级连线
 - **数项级数的敛散性 ↔ 数系的构造**　2 条节点级连线
 - **实数与极限 ↔ 函数列、幂级数与初等函数**　4 条节点级连线
 - **微分中值定理与 Taylor ↔ 函数列、幂级数与初等函数**　2 条节点级连线
 - **函数列、幂级数与初等函数 ↔ 数系的构造**　2 条节点级连线
-- **线性映射与秩 ↔ 向量空间与基**　9 条节点级连线
+- **线性映射与秩 ↔ 向量空间与基**　10 条节点级连线
 - **内积空间与正交性 ↔ 线性映射与秩**　4 条节点级连线
 - **矩阵与行列式 ↔ 向量空间与基**　3 条节点级连线
 - **线性映射与秩 ↔ 矩阵与行列式**　10 条节点级连线
@@ -70644,7 +71221,7 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **Galois 理论 ↔ 特征值与 Jordan 型**　3 条节点级连线
 - **特征值与 Jordan 型 ↔ 代数结构**　2 条节点级连线
 - **整环与分解 ↔ 特征值与 Jordan 型**　2 条节点级连线
-- **整环与分解 ↔ 代数结构**　10 条节点级连线
+- **整环与分解 ↔ 代数结构**　20 条节点级连线
 - **矩阵与行列式 ↔ 代数结构**　2 条节点级连线
 - **内积空间与正交性 ↔ 特征值与 Jordan 型**　6 条节点级连线
 - **内积空间与正交性 ↔ 多重线性与张量**　18 条节点级连线
@@ -70754,11 +71331,11 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **内蕴几何 ↔ 基本群**　3 条节点级连线
 - **基本群 ↔ 度量空间**　3 条节点级连线
 - **共形映射与正规族 ↔ 基本群**　2 条节点级连线
-- **整除与同余 ↔ 数系的构造**　2 条节点级连线
-- **代数结构 ↔ 整除与同余**　3 条节点级连线
+- **整除与同余 ↔ 数系的构造**　4 条节点级连线
+- **代数结构 ↔ 整除与同余**　5 条节点级连线
 - **多项式与因式分解 ↔ 整除与同余**　2 条节点级连线
 - **实数的运算与不等式 ↔ 整除与同余**　2 条节点级连线
-- **整环与分解 ↔ 整除与同余**　3 条节点级连线
+- **整环与分解 ↔ 整除与同余**　4 条节点级连线
 - **多项式与因式分解 ↔ 整环与分解**　2 条节点级连线
 - **复变函数基础 ↔ 数论函数与素数分布**　4 条节点级连线
 - **解析延拓与整函数 ↔ 数论函数与素数分布**　3 条节点级连线
@@ -70811,10 +71388,10 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **内蕴几何 ↔ 曲面的地形**　5 条节点级连线
 - **流形与向量丛 ↔ 曲面的地形**　4 条节点级连线
 - **曲面论 ↔ 曲面的地形**　3 条节点级连线
-- **Galois 理论 ↔ 代数结构**　10 条节点级连线
-- **Galois 理论 ↔ 向量空间与基**　2 条节点级连线
-- **Galois 理论 ↔ 多项式与因式分解**　6 条节点级连线
-- **Galois 理论 ↔ 群作用与置换**　3 条节点级连线
+- **Galois 理论 ↔ 代数结构**　22 条节点级连线
+- **Galois 理论 ↔ 向量空间与基**　9 条节点级连线
+- **Galois 理论 ↔ 多项式与因式分解**　11 条节点级连线
+- **Galois 理论 ↔ 群作用与置换**　9 条节点级连线
 - **Galois 理论 ↔ 合成列与可解群**　7 条节点级连线
 - **Galois 理论 ↔ 数系的构造**　2 条节点级连线
 - **复变函数基础 ↔ 曲面的地形**　5 条节点级连线
@@ -70847,10 +71424,10 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **紧 Hausdorff 空间 ↔ 分离公理**　4 条节点级连线
 - **图与极限 ↔ 凝聚态集**　9 条节点级连线
 - **拓扑斯 ↔ 凝聚态阿贝尔群**　2 条节点级连线
-- **凝聚态阿贝尔群 ↔ 紧 Hausdorff 空间**　6 条节点级连线
+- **凝聚态阿贝尔群 ↔ 紧 Hausdorff 空间**　7 条节点级连线
 - **拓扑阿贝尔群 ↔ 阿贝尔层**　2 条节点级连线
 - **L^p 空间 ↔ 可测函数与收敛**　5 条节点级连线
-- **复形与导出三角 ↔ 阿贝尔层**　2 条节点级连线
+- **复形与导出三角 ↔ 阿贝尔层**　3 条节点级连线
 - **加法与阿贝尔范畴 ↔ 紧 Hausdorff 空间**　5 条节点级连线
 - **单满、子对象与像 ↔ 紧 Hausdorff 空间**　2 条节点级连线
 - **伴随与反射 ↔ 紧 Hausdorff 空间**　2 条节点级连线
@@ -70914,3 +71491,4 @@ $\ell^{2}(I)$ 同时是 Banach 空间的实例。
 - **Breen–Deligne 谱序列 ↔ 过滤与谱序列**　2 条节点级连线
 - **凝聚态导出函子 ↔ 导出 Hom 的具体计算**　4 条节点级连线
 - **拓扑阿贝尔群 ↔ 紧 Hausdorff 空间**　2 条节点级连线
+- **整除与同余 ↔ 度量空间**　5 条节点级连线

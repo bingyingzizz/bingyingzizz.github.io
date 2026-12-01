@@ -17,5 +17,5 @@ When convergence holds a.e., $\liminf f_n = f$, and Fatou's lemma applies direct
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `cor.fatou` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `cor.fatou` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

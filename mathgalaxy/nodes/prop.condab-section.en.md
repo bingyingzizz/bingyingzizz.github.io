@@ -2,16 +2,15 @@
 English entry · root `../`
 [in graph](../#n=prop.condab-section)　·　[Chinese page (authoritative)](./prop.condab-section.md)
 
-> English: **stale** · stale fields: notes (the Chinese wording changed since this translation); the Chinese page is authoritative.
-> fields: statement draft · notes stale · name derived
+> English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 21 · proposition · cluster Condensed Abelian Groups (`cond.ab`) · Condensed Mathematics
+layer 23 · proposition · cluster Condensed Abelian Groups (`cond.ab`) · Condensed Mathematics
 
 ## Statement · **draft**
-Let $F \in \mathbf{FCHaus}$. Then the **section functor**
+On a fixed small condensed site let $F$ be a Stonean test object (in particular a free compact Hausdorff test object). Then the evaluation functor
 
-$$\Gamma(F, -) : \mathrm{CondAb} \longrightarrow \mathbf{Ab}, \qquad M \mapsto \Gamma(F, M) := M(F)$$
+$$\Gamma(F,-):\mathrm{CondAb}\to\mathbf{Ab},\qquad M\mapsto M(F)$$
 
-preserves **all limits and all colimits**.
+preserves all small limits and colimits.
 
 > continued in nodes/prop.condab-section.en.2.md

@@ -7,5 +7,5 @@ It turns "solving an equation" into "computing one modular power" — the standa
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.euler-criterion` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.euler-criterion` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -15,4 +15,4 @@ refs: Folland, Real Analysis, Prop. 2.22
 ## 说明
 复情形：取 $\alpha = e^{-i\theta}$ 使 $\alpha\int f$ 是实数且等于 $|\int f|$，则 $|\int f| = \int \alpha f = \int \operatorname{Re}(\alpha f) \le \int|\alpha f| = \int|f|$。
 
-引用：`prop.integral-abs-ineq`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.integral-abs-ineq`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

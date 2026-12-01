@@ -11,3 +11,6 @@
 - ⇒ [`thm.geometric-series`](../nodes/thm.geometric-series.md) 几何级数
 - 被 [`def.riemann-zeta`](../nodes/def.riemann-zeta.md) 黎曼 ζ 函数 用
 - ～弱边 [`thm.mct`](../nodes/thm.mct.md) 单调收敛定理
+- 被 [`thm.positive-product`](../nodes/thm.positive-product.md) 非负增量无穷乘积判据 用
+
+> 续见 [nodes/def.series.5.md](./def.series.5.md)

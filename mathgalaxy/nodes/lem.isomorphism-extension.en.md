@@ -10,5 +10,5 @@ layer 16 · lemma · cluster Galois Theory (`algebra.galois`) · Abstract Algebr
 Chinese only — see the Chinese page `nodes/lem.isomorphism-extension.md` and `proofs/`.
 
 
-Cite: `lem.isomorphism-extension` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.isomorphism-extension` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

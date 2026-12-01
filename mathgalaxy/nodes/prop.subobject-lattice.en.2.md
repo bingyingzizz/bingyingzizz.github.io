@@ -10,5 +10,5 @@ and **pullback is a homomorphism of lattices** (preserving meets, joins and the 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.subobject-lattice` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.subobject-lattice` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

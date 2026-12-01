@@ -17,4 +17,4 @@ refs: Munkres, Topology (2nd ed.), Ch. 12 · crosscap；Hatcher, Algebraic Topol
 
 > 说明见 `notes/def.crosscap.md`
 
-引用：`def.crosscap`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.crosscap`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

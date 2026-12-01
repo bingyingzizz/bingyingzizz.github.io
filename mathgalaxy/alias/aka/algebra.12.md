@@ -1,38 +1,36 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 根式可解 | 根式解 | 可解性判据 → thm.radical-solvable
+- 埃塔勒层的例子 → prop.etale-sheaf-examples
 
-- 五次方程没有根式解 | Abel-Ruffini | 五次方程 → thm.quintic-unsolvable
+- 埃尔米特矩阵 | 厄米矩阵 → def.hermitian-matrix
 
-- 代数闭 | 代数闭包 | algebraically closed → def.algebraically-closed
+- 舒尔三角化 → thm.schur-triangularization
 
-- 单位根 | 分圆多项式 | n 次单位根 | roots of unity → def.roots-of-unity
+- 瑞利商 → def.rayleigh-quotient
 
-- 同构 | 可逆态射 | 同构映射 | isomorphic → def.isomorphism
+- 库朗–费舍尔极小极大原理 → thm.courant-fischer
 
-- 二元运算 | 二元算子 | 封闭运算 → def.binary-operation
+- 格拉姆矩阵 → def.gram-matrix
 
-- 群的阶 | 元素的阶 | 阶（群论） → def.group-order
+- 维特消去定理 → thm.witt-cancellation
 
-- sl2 的交换子 → ex-sl2-commutator
+- 拉格朗日子空间 → def.lagrangian-subspace
 
-- 到坐标平面的投影 → ex.plane-projection
+- 拉格朗日恒等式 → thm.lagrange-identity
 
-- 有限域 | F_p | 素域 → ex.finite-field
+- 三角分解 → thm.lu-decomposition
 
-- 平凡群 → ex.trivial-group
+- 极分解 | 矩阵极分解 | UP 分解 → thm.polar-decomposition
 
-- 狄利克雷特征标 → def.dirichlet-character
+- 正交三角分解 → thm.qr-decomposition
 
-- 群范畴 | Grp → def.category-of-groups
+- 有理标准形 → thm.rational-canonical-form
 
-- 阿贝尔群范畴 | Ab → def.category-of-abelian-groups
+- 不变因子 | invariant factor | 行列式因子 → def.invariant-factor
 
-- 幺半群 | monoid → def.monoid
+- 循环子空间 | 循环向量 | cyclic vector | K[T]v | cyclic submodule → def.cyclic-subspace
 
-- 阿贝尔群 | 交换群 → def.abelian-group
-
-- 幺半群范畴 | Mon → def.category-of-monoids
+- 友矩阵 | 伴侣矩阵 | companion form | Frobenius companion matrix → def.companion-matrix
 
 > 续见 alias/aka/algebra.13.md

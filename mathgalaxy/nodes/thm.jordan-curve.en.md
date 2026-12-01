@@ -10,5 +10,5 @@ layer 23 · theorem · cluster Topological Spaces and Basic Constructions (`topo
 Chinese only — see the Chinese page `nodes/thm.jordan-curve.md` and `proofs/`.
 
 
-Cite: `thm.jordan-curve` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.jordan-curve` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

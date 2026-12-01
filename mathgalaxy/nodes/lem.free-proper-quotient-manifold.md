@@ -15,4 +15,4 @@ layer 18 · 引理 · 基本群 · 拓扑学
 
 refs: Lee, Introduction to Smooth Manifolds (2nd ed.), Ch. 21 · quotient manifolds；Hatcher, Algebraic Topology, Ch. 1 §1.3 · covering space actions
 
-引用：`lem.free-proper-quotient-manifold`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.free-proper-quotient-manifold`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

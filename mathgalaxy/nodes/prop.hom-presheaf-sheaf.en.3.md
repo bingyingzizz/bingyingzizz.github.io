@@ -9,5 +9,5 @@ Applying this to the cover above: $Y(U) \to \prod_i Y(U_{i}) \rightrightarrows \
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.hom-presheaf-sheaf` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.hom-presheaf-sheaf` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -18,4 +18,4 @@ refs: Munkres, Elements of Algebraic Topology, Ch. 1 §13 · Simplicial Approxim
 
 > 说明见 `notes/thm.simplicial-approximation.md`
 
-引用：`thm.simplicial-approximation`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.simplicial-approximation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -1,24 +1,34 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- Jacobson 根判定半单 | Jacobson 判据 | 半单当且仅当根为零 → thm.jacobson-criterion
+- 环范畴 | Rng → def.category-of-rings
 
-- 不可约表示的单位分解 | 正交幂等元分解 | 单位分解 → prop.partition-of-unity
+- G-集范畴 | G-Set → def.category-of-g-sets
 
-- 特征标决定半单表示 | 特征标完全决定表示 | 特征标分离半单表示 → thm.character-determines-semisimple
+- R-代数范畴 | R-Alg → def.category-of-algebras
 
-- Fitting 分解 | 菲廷分解 | Fitting lemma → prop.fitting-decomposition
+- 域范畴 | Field → def.category-of-fields
 
-- 不可分解表示的自同态 | 全有或全无性质 | Fitting 引理推论 → cor.indecomposable-endomorphism
+- 代数范畴里的余极限 → prop.algebra-categories-colimits
 
-- 幂零自同态之和 | 幂零和引理 → lem.nilpotent-sum
+- 模范畴 | A-Mod → def.module-category
 
-- 同构因子引理 | 消去引理 | Krull–Schmidt 消去步 → lem.iso-factorization
+- 自由群 | 自由群 F(S) → def.free-group
 
-- Krull–Schmidt 定理 | 克鲁尔-施密特定理 | Krull-Schmidt → thm.krull-schmidt
+- 自由群的泛性质 | 自由群泛性质 → def.free-group-universal
 
-- Maschke 定理 | 马施克定理 | 完全可约定理 → thm.maschke
+- 二面体群 | 正多边形对称群 → def.dihedral-group
 
-- 群代数的 Wedderburn 分解 | 群代数分解 | F[G] 的矩阵代数分解 → cor.group-algebra-wedderburn
+- 平坦维数 → def.flat-dimension
+
+- 环上的代数 | 结合代数 | 含幺代数 | R-algebra → def.algebra-over-ring
+
+- 代数的线性表示 | 代数表示 | A-模表示 → def.algebra-representation
+
+- 表示同态 | intertwiner | 缠结算子 | A-线性映射 → def.representation-morphism
+
+- 有限群表示 | 群表示 | group representation → def.group-representation
+
+- 子表示 | 不变子空间 | G-不变子空间 → def.subrepresentation
 
 > 续见 alias/aka/algebra.17.md

@@ -3,3 +3,5 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.elementary-derivatives`](../nodes/thm.elementary-derivatives.md) 初等函数的导数
+- ⇒ [`thm.positive-product`](../nodes/thm.positive-product.md) 非负增量无穷乘积判据
+- ⇒ [`thm.product-log`](../nodes/thm.product-log.md) 正项无穷乘积的对数判据

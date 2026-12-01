@@ -11,5 +11,5 @@ So $H^{1}(\mathbb{R}^{2}\setminus\{0\}) \ne 0$ — one hole destroys the lemma.
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `lem.poincare-lemma` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.poincare-lemma` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -18,4 +18,4 @@ refs: Folland, Real Analysis, §6.2
 
 > 说明见 `notes/cor.lp-reflexive.md`
 
-引用：`cor.lp-reflexive`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`cor.lp-reflexive`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

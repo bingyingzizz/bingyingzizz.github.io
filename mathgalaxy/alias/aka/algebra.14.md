@@ -1,28 +1,34 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 不可约表示 | 单表示 | simple representation → def.irreducible-representation
+- 矩阵范数 → def.matrix-norm
 
-- 商表示 | quotient module → def.quotient-representation
+- 最小二乘 → thm.least-squares
 
-- 表示的直和 | 直和表示 | 分块对角表示 → def.direct-sum-representation
+- 伪逆 → def.pseudoinverse
 
-- 张量积表示 | 张量表示 → def.tensor-representation
+- 域扩张 | 扩域 | 次数 | K over F → def.field-extension
 
-- 对偶表示 | 反变对偶 | contragredient representation → def.dual-representation
+- 代数元 | 超越元 | 极小多项式 → def.algebraic-element
 
-- 不可分解表示 | indecomposable module → def.indecomposable-representation
+- 代数扩张 | 超越扩张 → def.algebraic-extension
 
-- 半单表示 | 完全可约表示 | completely reducible → def.semisimple-representation
+- 分裂域 | 分解域 → def.splitting-field
 
-- 代数的特征标 | 表示的特征标 | 迹特征标 → def.character
+- 同构延拓 | 域同构延拓 | isomorphism extension → lem.isomorphism-extension
 
-- 群特征标 | 特征标 | group character → def.group-character
+- 分裂域存在 | 分裂域的存在性 | splitting field exists → thm.splitting-field-exists
 
-- 类函数 | 共轭类函数 | central function → def.class-function
+- 分裂域唯一 | 分裂域的唯一性 | splitting field unique → thm.splitting-field-unique
 
-- 表示的零化子 | 零化子理想 | 忠实表示的零化子 → def.representation-annihilator
+- 正规扩张 | 正规扩域 → def.normal-extension
 
-- Jacobson 根 | 雅各布森根 | Rad(A) → def.jacobson-radical
+- 可分扩张 | 不可分扩张 → def.separable-extension
+
+- 伽罗瓦群 | Galois 群 | F-自同构 → def.galois-group
+
+- 伽罗瓦扩张 | Galois 扩张 → def.galois-extension
+
+- 伽罗瓦基本定理 | 伽罗瓦对应 | 基本定理（Galois） → thm.galois-correspondence
 
 > 续见 alias/aka/algebra.15.md

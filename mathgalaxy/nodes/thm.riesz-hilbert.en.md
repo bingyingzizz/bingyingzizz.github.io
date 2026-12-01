@@ -10,5 +10,5 @@ layer 28 · theorem · cluster Hilbert Spaces (`fa.hilbert`) · Functional Analy
 Chinese only — see the Chinese page `nodes/thm.riesz-hilbert.md` and `proofs/`.
 
 
-Cite: `thm.riesz-hilbert` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.riesz-hilbert` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

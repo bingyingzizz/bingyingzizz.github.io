@@ -15,4 +15,4 @@ refs: Mac Lane, Categories for the Working Mathematician, Ch. I, III
 
 > 说明见 `notes/prop.cartesian-product-is-set-product.md`
 
-引用：`prop.cartesian-product-is-set-product`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.cartesian-product-is-set-product`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

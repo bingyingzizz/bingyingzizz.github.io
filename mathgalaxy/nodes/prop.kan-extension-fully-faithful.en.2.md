@@ -12,5 +12,5 @@ Take $X' = p(X_{0})$: the comma category $p \downarrow p(X_{0})$ has $1_{p(X_{0}
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.kan-extension-fully-faithful` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.kan-extension-fully-faithful` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

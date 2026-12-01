@@ -12,5 +12,5 @@ A counterexample in the other direction: $f_n = \chi_{[n, n+1]}$ (on $\mathbb{R}
 Wikipedia: https://en.wikipedia.org/wiki/Fatou%27s_lemma
 
 
-Cite: `lem.fatou` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.fatou` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

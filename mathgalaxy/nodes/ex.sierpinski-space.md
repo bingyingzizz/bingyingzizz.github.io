@@ -14,4 +14,4 @@ refs: Steen–Seebach, Counterexamples in Topology（Sierpiński space）
 
 > 说明见 `notes/ex.sierpinski-space.md`
 
-引用：`ex.sierpinski-space`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`ex.sierpinski-space`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

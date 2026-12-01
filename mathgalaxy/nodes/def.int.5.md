@@ -6,3 +6,4 @@
 - ⇒ [`thm.int-ring`](../nodes/thm.int-ring.md) ℤ 是交换整环
 - 被 [`def.divides`](../nodes/def.divides.md) 整除 用
 - 被 [`thm.int-division`](../nodes/thm.int-division.md) 整数的带余除法 用
+- 被 [`def.p-adic-integers`](../nodes/def.p-adic-integers.md) p 进整数环 用

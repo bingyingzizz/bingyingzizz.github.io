@@ -10,3 +10,4 @@
 - 被 [`def.normalizer`](../nodes/def.normalizer.md) 正规化子 用
 - 被 [`ex.trivial-group`](../nodes/ex.trivial-group.md) 平凡群 用
 - 被 [`def.group-hom`](../nodes/def.group-hom.md) 群同态、核与像 用
+- 被 [`thm.second-group-iso`](../nodes/thm.second-group-iso.md) 群的第二同构定理 用

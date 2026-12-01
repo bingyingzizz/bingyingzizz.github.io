@@ -17,4 +17,4 @@ refs: Fulton–Harris, Representation Theory: A First Course (GTM 129)
 
 > 说明见 `notes/def.tensor-representation.md`
 
-引用：`def.tensor-representation`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.tensor-representation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

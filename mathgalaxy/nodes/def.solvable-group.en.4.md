@@ -11,5 +11,5 @@ all $p$-groups are solvable (induct on the class equation; a non-trivial centre 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.solvable-group` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.solvable-group` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

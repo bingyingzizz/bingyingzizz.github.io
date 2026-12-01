@@ -7,5 +7,5 @@ Why this matters: when we discuss sheaves later, sheafification is built out of 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.filtered-exact` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.filtered-exact` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

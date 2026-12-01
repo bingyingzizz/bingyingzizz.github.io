@@ -12,5 +12,5 @@ Examples: $\mathbb{R}^{n}$, $\mathbb{C}^{n}$, and every Banach space are complet
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.complete` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.complete` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

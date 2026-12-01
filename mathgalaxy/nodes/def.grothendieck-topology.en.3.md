@@ -12,5 +12,5 @@ A pretopology generates a topology: replace each covering family by the sieve it
 Wikipedia: https://en.wikipedia.org/wiki/Grothendieck_topology · nLab: https://ncatlab.org/nlab/show/Grothendieck+topology
 
 
-Cite: `def.grothendieck-topology` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.grothendieck-topology` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

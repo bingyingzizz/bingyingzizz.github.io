@@ -9,6 +9,9 @@ $$\varinjlim_{(i_{j})_{j} \in \prod_{j} I_{j}} \ \prod_{j \in J} M_{j}(i_{j}) \l
 
 是同构。
 
+## 它能推出什么 / 谁在用它
+- ⇒ [`thm.condab-ab`](../nodes/thm.condab-ab.md) 凝聚态阿贝尔群满足 AB6 与 AB4*
+
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [nodes/prop.ab6.2.md](./prop.ab6.2.md)
 
@@ -16,4 +19,4 @@ refs: Le Stum, Definition 5.2.5
 
 > 说明见 `notes/prop.ab6.md`
 
-引用：`prop.ab6`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.ab6`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

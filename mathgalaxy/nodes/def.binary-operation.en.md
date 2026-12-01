@@ -10,5 +10,5 @@ layer 8 · definition · cluster Algebraic Structures (`algebra.structures`) · 
 Chinese only — see the Chinese page `nodes/def.binary-operation.md` and `proofs/`.
 
 
-Cite: `def.binary-operation` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.binary-operation` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

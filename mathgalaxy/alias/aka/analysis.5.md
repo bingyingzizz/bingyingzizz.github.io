@@ -1,6 +1,22 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- 可测函数 | measurable function | 可测 → def.measurable-function
+
+- 可测的判定 → prop.measurable-criterion
+
+- Lebesgue 可测 | 勒贝格可测 → def.lebesgue-measurable
+
+- 实虚部可测 | 积空间可测 → prop.measurable-product-and-realimag
+
+- 简单函数 | simple function | 示性函数 | 特征函数 → def.simple-function
+
+- 简单函数逼近 | approximation by simple functions → thm.simple-approximation
+
+- 连续可测 | 连续推出可测 → cor.continuous-measurable
+
+- 可测函数封闭 | 可测的封闭性 → prop.measurable-closure
+
 - 依测度 Cauchy | 依测度基本列 → def.cauchy-in-measure
 
 - 完备与可测 → prop.complete-measurable
@@ -12,21 +28,5 @@
 - 收敛方式 | 五种收敛 | modes of convergence | 几乎处处收敛 → def.convergence-modes
 
 - 反例 | 收敛的反例 | 标准反例 → prop.convergence-counterexamples
-
-- L1 收敛推出依测度 → prop.L1-implies-measure
-
-- Egorov | 叶果洛夫 | 叶戈罗夫 | Егоров → thm.egorov
-
-- Lusin | Lusin 定理 | 卢津 | 卢津定理 → cor.lusin
-
-- L+ | L⁺ | 非负可测函数 | 非负函数空间 → def.lplus
-
-- 简单函数的积分 | 简单积分 → def.integral-simple
-
-- 积分有限的后果 → prop.finite-integral-consequences
-
-- 简单积分性质 → prop.simple-integral-props
-
-- 非负函数的积分 | 非负积分 → def.integral-nonneg
 
 > 续见 alias/aka/analysis.6.md

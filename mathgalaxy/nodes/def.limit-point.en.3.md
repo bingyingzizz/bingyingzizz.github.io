@@ -9,5 +9,5 @@ $\sup\{1, 1/2, 1/3, \ldots\} = 1$ is also the unique limit point of that set, wh
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.limit-point` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.limit-point` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

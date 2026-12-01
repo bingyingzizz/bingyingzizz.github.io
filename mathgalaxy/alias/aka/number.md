@@ -1,40 +1,30 @@
 # 别名 → 节点 · 数论
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../number.md`
 
-- a|b | 整除关系 → def.divides
+- Absolute value on a field → def.absolute-value
 
-- 带余除法（整数） | 余数定理 → thm.int-division
+- Non-Archimedean absolute value → def.nonarch-absolute-value
 
-- 欧几里得算法 | 辗转相除法 → thm.euclid-algorithm
+- p-adic valuation on the rationals → def.p-adic-valuation
 
-- gcd | 最大公约数 → def.gcd
+- Laws of the p-adic valuation → lem.valuation-laws
 
-- 裴蜀等式 | Bézout 等式 | 贝祖等式 | 贝祖 → thm.bezout
+- p-adic absolute value → def.p-adic-absolute-value
 
-- 质数 | 素元素 → def.prime
+- The p-adic absolute value is non-Archimedean → prop.p-adic-nonarch
 
-- 素数无穷 | 素数无限多 → thm.euclid-infinite-primes
+- Field of p-adic numbers → def.p-adic-field
 
-- 唯一分解定理 | 质因数分解 → thm.fundamental-arithmetic
+- p-adic integers → def.p-adic-integers
 
-- 同余关系 | 模 n 同余 → def.congruence
+- p-adic integers as the closed unit ball → prop.p-adic-integer-ball
 
-- 整数模 n | Z/nZ | 剩余类 → def.zmodn
+- Fraction field of the p-adic integers → cor.p-adic-fraction-field
 
-- 孙子定理 | CRT → thm.crt
+- Units of the p-adic integers → cor.p-adic-units
 
-- 欧拉函数 | phi 函数 → def.euler-phi
+- Compactness of the p-adic integers → thm.p-adic-compact
 
-- 欧拉定理（同余） | Euler 同余定理 → thm.euler-theorem
-
-- 费马小定理 → thm.fermat-little
-
-- 威尔逊定理 → cor.wilson
-
-- 积性 | 乘性函数 → def.multiplicative-function
-
-- 除数函数 | 因子个数函数 | 因数和函数 → def.divisor-function
-
-- 除数公式 | 因数和公式 → thm.divisor-formula
+- Field structure and absolute value on the p-adic completion → thm.p-adic-completion
 
 > 续见 alias/aka/number.2.md

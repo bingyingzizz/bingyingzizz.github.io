@@ -10,5 +10,5 @@ layer 13 · theorem · cluster Constructing the Number Systems (`set.numbers`) �
 Chinese only — see the Chinese page `nodes/thm.rat-ordered-field.md` and `proofs/`.
 
 
-Cite: `thm.rat-ordered-field` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.rat-ordered-field` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

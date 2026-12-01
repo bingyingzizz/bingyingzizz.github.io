@@ -10,5 +10,5 @@ layer 33 · proposition · cluster Lie Groups (`diffgeom.lieg`) · Differential 
 Chinese only — see the Chinese page `nodes/prop.lie-group-orientable.md` and `proofs/`.
 
 
-Cite: `prop.lie-group-orientable` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.lie-group-orientable` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

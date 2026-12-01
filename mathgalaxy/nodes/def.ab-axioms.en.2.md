@@ -2,14 +2,10 @@
 English entry · root `../`
 [in graph](../#n=def.ab-axioms)　·　[Chinese page (authoritative)](./def.ab-axioms.md)
 
-1. **AB1**: pre-abelian category;
-2. **AB2**: abelian category;
-3. **AB3**: AB2 and all colimits exist (**AB3\*** is the dual);
-4. **AB4**: AB3 and **coproducts are exact** (**AB4\*** is the dual);
-5. **AB5**: AB4 and **filtered colimits are exact** (**AB5\*** is the dual);
-6. **AB6**: AB5 and **filtered colimits commute with products** (**AB5\*** is the dual).
+AB6 means AB5 with small products and the following property: for every small index set $J$, separate small filtered categories $I_j$ and functors $M_j:I_j\to\mathcal C$, the natural map
 
-## Notes · **draft**
-Reading in one word: **the first two supply "do morphisms have kernels and cokernels, are mono and epi regular"; the rest keep adding "more and more colimit operations are exact, and commute with other operations".**
+$$\varinjlim_{(i_j)_j\in\prod_j I_j}\prod_{j\in J}M_j(i_j)\longrightarrow\prod_{j\in J}\varinjlim_{i_j\in I_j}M_j(i_j)$$
+
+is an isomorphism.
 
 > continued in nodes/def.ab-axioms.en.3.md

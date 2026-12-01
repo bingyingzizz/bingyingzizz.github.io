@@ -9,5 +9,5 @@ The preimage of a rational open set under $\psi$ is exactly $D(f)$, so $\mathcal
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.adic-structure-sheaf` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.adic-structure-sheaf` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

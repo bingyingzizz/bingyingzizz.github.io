@@ -10,5 +10,5 @@ layer 16 · definition · cluster Real Numbers and Limits (`analysis.real`) · M
 Chinese only — see the Chinese page `nodes/def.extended-real.md` and `proofs/`.
 
 
-Cite: `def.extended-real` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.extended-real` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -2,10 +2,9 @@
 English entry · root `../`
 [in graph](../#n=lem.ext-stonean-section)　·　[Chinese page (authoritative)](./lem.ext-stonean-section.md)
 
-**Why Stonean is enough.** Over a Stonean space $S$, the group $\mathbb{Z}[S]$ is **projective**, hence $\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}[S], -)$ is exact. Apply this exact functor to both sides of the natural isomorphism
+## Notes · **draft**
+In this section Ext evaluated at $S$ means sections of internal Ext, whereas ordinary Ext is an abelian group. Let $N\to I^\bullet$ be an injective resolution. Evaluation at a Stonean space is exact; the free-object universal property and closed tensor structure give termwise natural isomorphisms
 
-$$\operatorname{Hom}_{\mathbb{Z}}(M \cdot S,\ N) \cong \operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}[S],\ \operatorname{Hom}_{\mathbb{Z}}(M, N)\bigr)$$
-
-and the conclusion follows: the right side is "sections of an internal Hom", the left side is "tensor first, then Hom".
+$$\underline{\operatorname{Hom}}_{\mathbb{Z}}(M,I^q)(S)\cong\operatorname{Hom}_{\mathbb{Z}}(M\otimes_{\mathbb{Z}}\mathbb{Z}[S],I^q).$$
 
 > continued in nodes/lem.ext-stonean-section.en.4.md

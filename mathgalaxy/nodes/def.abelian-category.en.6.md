@@ -2,9 +2,8 @@
 English entry · root `../`
 [in graph](../#n=def.abelian-category)　·　[Chinese page (authoritative)](./def.abelian-category.md)
 
-## Notes · **stale**
-In an abelian category one says **injective / surjective** rather than monomorphism / epimorphism — because condition 1 guarantees that "regular" and "cancellable" are the same thing.
+Examples: $A\text{-}\mathbf{Mod}$, abelian groups in a Grothendieck topos, and compact Hausdorff abelian groups (anti-equivalent to $\mathbf{Ab}$ by Pontryagin duality). In Hausdorff topological abelian groups the identity on the same group $\mathbb{R}$ from the discrete topology to the usual topology is continuous and bijective but not an isomorphism. Exactness can already be defined in a preabelian category; abelianness makes the canonical coimage–image comparison invertible.
 
-Examples: $A\text{-}\mathbf{Mod}$ is abelian; so is $\mathbf{Ab}(\mathcal{T})$ for a topos; so is $\mathbf{AbCHaus}$. But $\mathbf{AbTop}$ is **not** (the identity map $\mathbb{Z}^{\mathrm{disc}} \to \mathbb{Z}^{\mathrm{coarse}}$ is not strict), and neither is $\mathbf{AbHaus}$.
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 > continued in nodes/def.abelian-category.en.7.md

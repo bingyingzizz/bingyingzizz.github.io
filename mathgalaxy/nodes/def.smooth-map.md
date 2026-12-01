@@ -19,4 +19,4 @@ refs: Tu, An Introduction to Manifolds, 2nd ed., Ch. 2 §6；Tu, An Introduction
 
 > 说明见 `notes/def.smooth-map.md`
 
-引用：`def.smooth-map`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.smooth-map`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

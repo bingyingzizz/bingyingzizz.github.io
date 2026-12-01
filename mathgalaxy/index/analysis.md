@@ -9,6 +9,6 @@
 - analysis.continuity　连续与紧性 / Continuity and Compactness　中心天体 thm.ivt　9 点
 - analysis.mvt　微分中值定理与 Taylor / Mean Value Theorems and Taylor　中心天体 thm.taylor　16 点
 - analysis.riemann　Riemann 积分 / The Riemann Integral　中心天体 thm.ftc-riemann-part2　20 点
-- analysis.series　数项级数的敛散性 / Convergence Tests for Series　中心天体 def.absolute-convergence　22 点
+- analysis.series　数项级数的敛散性 / Convergence Tests for Series　中心天体 def.absolute-convergence　28 点
 
 > 续见 `index/analysis.2.md`

@@ -12,5 +12,5 @@ So a "map" between topoi is defined on this pattern: not a functor, but a pair o
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.topos-morphism` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.topos-morphism` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

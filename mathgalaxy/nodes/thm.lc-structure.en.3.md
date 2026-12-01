@@ -2,8 +2,12 @@
 English entry · root `../`
 [in graph](../#n=thm.lc-structure)　·　[Chinese page (authoritative)](./thm.lc-structure.md)
 
-**Why $V$ must be finite-dimensional**: The additive group of a real vector space is locally compact $\iff$ it is finite-dimensional. Infinite-dimensional real Banach spaces (such as $\ell^{2}$) **fail to be locally compact** and fall outside the scope of the structure theorem.
+This gives a reduction to discrete groups, finite-dimensional real vector groups, and compact abelian groups in extension arguments. Additional arguments are needed to reduce the compact case to connected compact groups, and to pass vanishing results through extensions.
 
-**What an open subgroup means**: $V \oplus K \subseteq M$ is an open subgroup, so the cokernel $D = M/(V\oplus K)$ carries the quotient topology. Because $V \oplus K$ is open, the quotient is **discrete**. Openness is what makes the quotient discrete.
+An infinite-dimensional real Banach space, for example $\ell^{2}$, is not locally compact.
 
-> continued in nodes/thm.lc-structure.en.4.md
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
+
+
+Cite: `thm.lc-structure` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

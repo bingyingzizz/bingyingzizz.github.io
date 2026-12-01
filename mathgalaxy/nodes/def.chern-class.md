@@ -23,4 +23,4 @@ refs: Tu, Differential Geometry, GTM 275, Ch. 5 §25；Milnor–Stasheff, Charac
 
 > 说明见 `notes/def.chern-class.md`
 
-引用：`def.chern-class`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.chern-class`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

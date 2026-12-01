@@ -3,10 +3,6 @@
 
 `prop.fchaus-sheaf` 有限紧 Hausdorff 空间上层的判据 + `prop.fchaus-pretopology` 有限紧 Hausdorff 空间上的预拓扑 + `def.free-presentation` 自由表示 → `thm.cond-equiv-fchaus` 凝聚态集就是有限紧 Hausdorff 空间上的层
 
-**这就是层的粘合。** 由 $\mathbf{CHaus}$ 里每个对象都有自由表示 $\beta S^{\mathrm{disc}} \twoheadrightarrow S$，取 $R := \beta S^{\mathrm{disc}} \times_{S} \beta S^{\mathrm{disc}}$ 与满射 $\beta R \to R$，则
+限。对于 Stonean 满子景也应用相同的比较引理。此证明调用一般景比较引理作为标准外部定理。
 
-$$X(S) \;=\; \varprojlim_{F \to S} X(F) \;\cong\; \ker\bigl(X(\beta S^{\mathrm{disc}}) \rightrightarrows X(\beta R)\bigr) \;=\; \{\, x : X(p_{1})(x) = X(p_{2})(x) \,\}$$
-
-正是「相容的一族截面」。
-
-> 续见 proofs/imp.cond-fchaus.3.md
+> 换到 $\mathbf{FCHaus}$ 上的好处是：那里的满射**都有截面**，于是「层」退化成最朴素的一条 —— **保有限积**。这是凝聚态数学里最常用的工作定义。

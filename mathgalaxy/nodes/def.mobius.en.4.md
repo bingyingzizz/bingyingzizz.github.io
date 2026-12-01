@@ -11,5 +11,5 @@ Only on the sphere is the statement "$f$ is a bijection" clean — on $\mathbb{C
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.mobius` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.mobius` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

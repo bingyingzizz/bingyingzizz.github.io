@@ -15,5 +15,5 @@ This jump is exactly the dividing line for solvability of $S_n$ (`prop.sn-solvab
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.alternating-group` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.alternating-group` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

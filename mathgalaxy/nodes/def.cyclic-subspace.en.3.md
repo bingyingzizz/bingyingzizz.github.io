@@ -9,5 +9,5 @@ Example: for the companion matrix $C_d$, the vector $e_1$ is cyclic (see @@def.c
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.cyclic-subspace` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.cyclic-subspace` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

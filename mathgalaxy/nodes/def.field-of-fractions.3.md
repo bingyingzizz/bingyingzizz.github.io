@@ -5,3 +5,5 @@
 - [`def.ring`](../nodes/def.ring.md) 环：用到了定义 环　[proofs/dep.fractions-ring.md](../proofs/dep.fractions-ring.md)
 - [`def.field`](../nodes/def.field.md) 域：用到了定义 域　[proofs/dep.fractions-field.md](../proofs/dep.fractions-field.md)
 - [`def.ring-hom`](../nodes/def.ring-hom.md) 环同态：用到了定义 环同态　[proofs/dep.fractions-ringhom.md](../proofs/dep.fractions-ringhom.md)
+
+> 续见 [nodes/def.field-of-fractions.4.md](./def.field-of-fractions.4.md)

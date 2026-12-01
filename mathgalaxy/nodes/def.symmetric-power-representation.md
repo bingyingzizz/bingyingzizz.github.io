@@ -17,4 +17,4 @@ refs: Fulton–Harris, Representation Theory: A First Course (GTM 129)；Weyl, T
 
 > 说明见 `notes/def.symmetric-power-representation.md`
 
-引用：`def.symmetric-power-representation`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.symmetric-power-representation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

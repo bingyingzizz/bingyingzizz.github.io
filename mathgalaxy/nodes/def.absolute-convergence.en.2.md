@@ -3,10 +3,8 @@ English entry · root `../`
 [in graph](../#n=def.absolute-convergence)　·　[Chinese page (authoritative)](./def.absolute-convergence.md)
 
 ## Notes · **draft**
-⭐ Absolute convergence is the watershed of this pack: **an absolutely convergent series can be treated as a finite sum** — it may be reordered arbitrarily (rearrangement-invariant), multiplied term by term (Cauchy product), and grouped arbitrarily.
+⭐ Absolute convergence is the watershed of this pack: **an absolutely convergent series can be treated as a finite sum** — it can be reordered arbitrarily (rearrangement invariance), multiplied using the Cauchy product, and grouped arbitrarily.
 
-A conditionally convergent series has **none** of these properties.
-
-⭐ It **reduces** the problem of a general series to one of positive terms: once $\sum |a_n|$ is known to converge, the whole family of tests (comparison, Kummer, root, integral, condensation) becomes available.
+A conditionally convergent series generally cannot be rearranged arbitrarily, and its Cauchy product is not guaranteed to converge. However, grouping any convergent series into nonempty finite consecutive blocks in the original order preserves its convergence and sum, since the grouped partial sums form a subsequence of the original partial sums.
 
 > continued in nodes/def.absolute-convergence.en.3.md

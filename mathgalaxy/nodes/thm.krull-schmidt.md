@@ -12,4 +12,4 @@ refs: Drozd–Kirichenko, Finite Dimensional Algebras；Curtis–Reiner, Represe
 
 > 说明见 `notes/thm.krull-schmidt.md`
 
-引用：`thm.krull-schmidt`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.krull-schmidt`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

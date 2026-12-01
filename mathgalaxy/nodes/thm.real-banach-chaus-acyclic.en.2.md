@@ -2,14 +2,11 @@
 English entry · root `../`
 [in graph](../#n=thm.real-banach-chaus-acyclic)　·　[Chinese page (authoritative)](./thm.real-banach-chaus-acyclic.md)
 
-## Statement · **draft**
-Let $V$ be a **real Banach space** and let $S$ be a **compact Hausdorff** space. Then for every $n > 0$
+## Notes · **draft**
+This is the main theorem of §8.2 and a central result of the chapter: it extends the acyclicity result from Stone spaces to general compact Hausdorff spaces with coefficients in real Banach spaces.
 
-$$H^{n}_{\mathrm{cond}}(S,\ V) = 0.$$
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
-## Notes · **stale**
-⭐ **This is the main theorem of §8.2** and the central result of the chapter. It extends acyclicity from Stone spaces to general compact Hausdorff spaces, with coefficients in a real Banach space.
 
-**Proof strategy**.
+Cite: `thm.real-banach-chaus-acyclic` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
-> continued in nodes/thm.real-banach-chaus-acyclic.en.3.md

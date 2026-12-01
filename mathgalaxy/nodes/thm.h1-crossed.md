@@ -23,4 +23,4 @@ refs: Weibel, An Introduction to Homological Algebra, Section 6.4（Crossed Homo
 
 > 说明见 `notes/thm.h1-crossed.md`
 
-引用：`thm.h1-crossed`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.h1-crossed`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -16,4 +16,4 @@ refs: Serre, Linear Representations of Finite Groups (GTM 42), Part I
 ## 说明
 证明见边 `imp.ss-tfae`：三条等价用「取极大直和项」与「极大真子表示取补」两个有限维论证；(3) 推出 (2) 时先用 (3) 把极大真子表示的商补成子表示。
 
-引用：`thm.semisimple-characterizations`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.semisimple-characterizations`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -9,5 +9,5 @@ For $p = 2$ one has $q = 2$: **$L^2$ is self-conjugate** — this is the startin
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.conjugate-exponents` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.conjugate-exponents` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

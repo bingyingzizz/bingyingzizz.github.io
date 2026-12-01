@@ -16,6 +16,8 @@ $$\varphi : \mathbb{Z} \to K, \qquad \varphi(n) = \underbrace{1 + 1 + \cdots + 1
 ## 它能推出什么 / 谁在用它
 - 被 [`def.separable-extension`](../nodes/def.separable-extension.md) 可分扩张 用
 
+- …另有出边，续页见 [nodes/def.characteristic.4.md](./def.characteristic.4.md)
+
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [nodes/def.characteristic.3.md](./def.characteristic.3.md)
 
@@ -23,4 +25,4 @@ refs: Dummit–Foote, Abstract Algebra；北大《高等代数》· 域的特征
 
 > 说明见 `notes/def.characteristic.md`
 
-引用：`def.characteristic`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.characteristic`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

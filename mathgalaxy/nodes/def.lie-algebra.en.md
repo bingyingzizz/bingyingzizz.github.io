@@ -10,5 +10,5 @@ layer 30 · definition · cluster Vector Fields and Lie Structures (`diffgeom.ve
 Chinese only — see the Chinese page `nodes/def.lie-algebra.md` and `proofs/`.
 
 
-Cite: `def.lie-algebra` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.lie-algebra` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

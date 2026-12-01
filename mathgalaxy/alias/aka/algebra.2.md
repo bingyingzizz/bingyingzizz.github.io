@@ -1,24 +1,26 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- Noether 第一同构定理 | 第一同构定理 | 同构定理 | first isomorphism theorem → thm.first-iso
+- Compositum of fields → def.compositum
 
-- 环 | ring | 交换环 | 含幺环 → def.ring
+- Degree bound for composita → cor.compositum-degree
 
-- 理想 | ideal | 商环 | quotient ring | 主理想 → def.ideal
+- Algebraic elements are closed under field operations → cor.algebraic-elements-closed
 
-- 模 | module | 模同态 | A-Mod → def.module
+- Relative algebraic closure → def.relative-algebraic-closure
 
-- 幺半群对象 | monoid object | Mon(C) | 笛卡尔范畴 | cartesian category | Definition 1.4.10 | Def 1.4.10 | Exercise 1.51 → def.monoid-object
+- Transitivity of algebraic extensions → prop.algebraic-transitivity
 
-- 群对象 | group object | 阿贝尔群对象 | abelian group object | Gr(C) | Ab(C) | Exercise 1.51 → def.group-object
+- Normality over an intermediate field → cor.normal-upstairs
 
-- Ab(Top) | Ab(Set) | 拓扑阿贝尔群怎么来的 | 群对象的例子 → ex.ab-of-categories
+- Uniqueness of splitting fields in a common extension → lem.splitting-field-same-ambient
 
-- 环的局部化 | W^{-1}R | 乘性子集 | 分式环 | localization of a ring → prop.ring-localization
+- Finite normal extensions as splitting fields → thm.normal-splitting
 
-- 布尔环 | Boolean ring | 幂等环 → def.boolean-ring
+- Perfect fields in positive characteristic → def.perfect-positive-char
 
-- Stone 表示定理 | 布尔环与 Stone 空间 | Stone representation | Exercise 2.22 | 布尔环与斯通空间 | 斯通表示定理 → thm.boolean-stone
+- Repeated-root criterion via the greatest common divisor → thm.multiple-root-gcd
+
+- Inseparability criterion for irreducible polynomials → cor.irreducible-inseparable
 
 > 续见 alias/aka/algebra.3.md

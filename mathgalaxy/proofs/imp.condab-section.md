@@ -1,11 +1,6 @@
 # imp.condab-section
 `imp.condab-section` · 推出 · strong 边 · 根 `../`
 
-`def.condensed-set` 凝聚态集 + `def.abelian-category` 阿贝尔范畴 + `def.grothendieck-topology` Grothendieck 拓扑 + `def.sheaf` 层 → `prop.condab-section` 截面函子保极限余极限
+`def.condensed-set` 凝聚态集 + `def.abelian-category` 阿贝尔范畴 + `def.grothendieck-topology` Grothendieck 拓扑 + `def.sheaf` 层 + `def.condensed-abelian-group` 凝聚态阿贝尔群 + `thm.cond-equiv-fchaus` 凝聚态集就是有限紧 Hausdorff 空间上的层 → `prop.condab-section` 截面函子保极限余极限
 
-**证明。** 把 $\mathrm{CondAb}$ 等同于 $\mathbf{FCHaus}$ 上的阿贝尔层范畴（这是「$\mathrm{Cond} \simeq \widehat{\mathbf{FCHaus}}$」的加法版本）。
-- **保余极限**：只需证预层意义的余极限**自动是层**。$F$ 自由时，$\mathbf{FCHaus}$ 上的覆盖就是有限不交并，于是对 $\coprod_{j=1}^{r} F_{j}$：
-$$\Bigl(\varinjlim_{i} M_{i}\Bigr)\Bigl(\coprod_{j} F_{j}\Bigr) = \varinjlim_{i} M_{i}\Bigl(\coprod_{j} F_{j}\Bigr) = \varinjlim_{i} \bigoplus_{j} M_{i}(F_{j}) = \bigoplus_{j} \varinjlim_{i} M_{i}(F_{j}),$$
-中间一步用「$\mathbf{FCHaus}$ 上的层保有限积」（即 $M(\coprod F_{j}) = \bigoplus M(F_{j})$），最后一步用 $\mathbf{Ab}$ 里有限积与有限余积一致、且滤过余极限正合。既然余极限仍满足层条件
-
-> 续见 proofs/imp.condab-section.2.md
+在固定小的 Stonean 测试景上，利用覆盖分裂和比较定理，凝聚态阿贝尔群等价于将有限不交并送到有限积的反变阿贝尔群值函子范畴。对任何小图逐点取极限，有限积条件由极限与极限交换保留。逐点取余极限时，有限积条件也保留，因为 $\mathbf{Ab}$ 中有限积就是有限余积，而任意小余极限与有限余积交换（不要求指标滤过）。空不交并对应零群，亦被保留。故两种逐点构造都仍在该满子范畴中，泛性质从函子范畴继承，评价于任意 Stonean 测试对象遂保所有小极限与余极限。

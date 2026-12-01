@@ -17,4 +17,4 @@ refs: Hatcher, Algebraic Topology, Ch. 1 §1.3 · lens spaces；Munkres, Topolog
 
 > 说明见 `notes/def.lens-space.md`
 
-引用：`def.lens-space`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.lens-space`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

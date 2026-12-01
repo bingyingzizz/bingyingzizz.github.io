@@ -9,5 +9,5 @@ The last one is the most dangerous: when $\lim f'/g'$ does not exist, the right 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.lhopital` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.lhopital` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

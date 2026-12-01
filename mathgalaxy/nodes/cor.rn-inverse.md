@@ -15,4 +15,4 @@ refs: Folland, Real Analysis, Theorem 3.9
 ## 说明
 两条链式法则一拼：$d\mu / d\mu = \frac{d\mu}{d\lambda}\cdot\frac{d\lambda}{d\mu}$，而 $d\mu / d\mu \equiv  1$。
 
-引用：`cor.rn-inverse`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`cor.rn-inverse`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

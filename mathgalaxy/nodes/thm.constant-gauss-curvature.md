@@ -17,4 +17,4 @@ refs: 黎俊彬《微分几何》· 常 Gauss 曲率曲面；do Carmo, Different
 
 > 说明见 `notes/thm.constant-gauss-curvature.md`
 
-引用：`thm.constant-gauss-curvature`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.constant-gauss-curvature`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

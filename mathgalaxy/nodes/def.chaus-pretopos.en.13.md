@@ -7,5 +7,5 @@ Items 2 and 3 can also be inherited from $\mathbf{Set}$: disjointness, universal
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.chaus-pretopos` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.chaus-pretopos` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -10,5 +10,5 @@ layer 15 · definition · cluster Tensor Products and Scalar Restriction (`hom.m
 Chinese only — see the Chinese page `nodes/def.scalar-restriction.md` and `proofs/`.
 
 
-Cite: `def.scalar-restriction` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.scalar-restriction` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -19,4 +19,4 @@ refs: Lang, Algebra, Ch. VI §1；Hungerford, Algebra, Ch. V §3
 
 > 说明见 `notes/def.normal-extension.md`
 
-引用：`def.normal-extension`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.normal-extension`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -23,4 +23,4 @@ refs: Lang, Algebra, Ch. VI；Rudin, Principles of Mathematical Analysis, Ch. 1
 
 > 说明见 `notes/def.ordered-field.md`
 
-引用：`def.ordered-field`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.ordered-field`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

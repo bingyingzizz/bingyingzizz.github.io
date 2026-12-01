@@ -7,5 +7,5 @@ the construction of $\mathbb{Z}$ (`def.int`) exists precisely to supply that inv
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.nat-arith-laws` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.nat-arith-laws` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

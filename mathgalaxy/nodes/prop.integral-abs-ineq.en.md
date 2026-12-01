@@ -10,5 +10,5 @@ layer 27 · proposition · cluster Integration (`analysis.integral`) · Function
 Chinese only — see the Chinese page `nodes/prop.integral-abs-ineq.md` and `proofs/`.
 
 
-Cite: `prop.integral-abs-ineq` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.integral-abs-ineq` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

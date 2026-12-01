@@ -16,4 +16,4 @@ refs: Munkres, Topology, §28；Rudin, Principles of Mathematical Analysis, Ch. 
 
 > 说明见 `notes/prop.subset-compact-equiv.md`
 
-引用：`prop.subset-compact-equiv`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.subset-compact-equiv`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -1,38 +1,34 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 相抵矩阵 | 等价矩阵 | 相抵 | 矩阵相抵 | equivalence of matrices → def.equivalent-matrices
+- Cayley–Hamilton 定理 | 凯莱-哈密顿定理 | 哈密顿-凯莱定理 → thm.cayley-hamilton
 
-- 行空间 | 行秩 | row rank → def.row-space
+- Cauchy–Schwarz 不等式 | 柯西-施瓦茨不等式 | 柯西-施瓦兹不等式 | 柯西-施瓦茨 → thm.cauchy-schwarz
 
-- 列空间 | 列秩 | column rank | 像空间 → def.column-space
+- 张量积的万有性质 → thm.tensor-universal-property
 
-- 行阶梯形 | 行简化阶梯形 | RREF | reduced row echelon form | 主元 → def.row-echelon-form
+- Lagrange 定理 | 拉格朗日定理 | 拉格朗日 → thm.lagrange
 
-- Smith 标准形 | smith标准形 | Smith normal form | 不变因子标准形 → thm.smith-normal-form
+- 特征多项式 | 代数重数 → def.char-poly
 
-- 可逆矩阵 → def.invertible-matrix
+- Gram–Schmidt 正交化 | 格拉姆-施密特正交化 | 格拉姆-施密特 → thm.gram-schmidt
 
-- 交错型 → def.alternating-form
+- 秩-零化度定理 → thm.rank-nullity
 
-- 一元多项式 → def.polynomial
+- Cramer 法则 | 克莱姆法则 | 克莱姆 → thm.cramer
 
-- 多项式环 | k[x] | K[X] | R[x] → def.polynomial-ring
+- 带余除法 → thm.division-algorithm
 
-- 不可约多项式 → def.irreducible-poly
+- 根的个数不超过次数 → prop.root-bound
 
-- 不变子空间 → def.invariant-subspace
+- 最佳逼近与投影公式 → thm.projection-formula
 
-- 特征值与特征向量 | 几何重数 | 特征值 → def.eigenvalue
+- 轨道–稳定子定理 → thm.orbit-stabilizer
 
-- 内积 | ⟨u,v⟩ | 内积 ⟨,⟩ → def.inner-product
+- Sylow 定理 | 西罗定理 | 西罗 → thm.sylow
 
-- 正交 → def.orthogonality
+- 第一同构定理（向量空间版） → thm.first-iso-vs
 
-- 正交补 → def.orthogonal-complement
-
-- 伴随算子 → def.operator-adjoint
-
-- 等距与正交变换 → def.isometry
+- 线性方程组的解结构 → thm.linear-system-solutions
 
 > 续见 alias/aka/algebra.8.md

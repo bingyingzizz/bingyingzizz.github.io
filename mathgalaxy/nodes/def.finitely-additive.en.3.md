@@ -7,5 +7,5 @@ Historically (the Banach–Tarski era) "measures" using only finite additivity w
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.finitely-additive` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.finitely-additive` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

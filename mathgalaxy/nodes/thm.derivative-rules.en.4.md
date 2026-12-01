@@ -7,5 +7,5 @@ the latter divides $\dfrac{1}{g(x)} - \dfrac{1}{g(x_0)} = -\dfrac{g(x) - g(x_0)}
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.derivative-rules` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.derivative-rules` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

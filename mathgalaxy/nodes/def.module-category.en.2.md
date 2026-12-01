@@ -2,11 +2,6 @@
 English entry · root `../`
 [in graph](../#n=def.module-category)　·　[Chinese page (authoritative)](./def.module-category.md)
 
-Right $A$-modules form $\mathbf{Mod}\text{-}A$; when $A$ is commutative the two categories are equivalent.
-
-## Notes · **draft**
-**The model room of homological algebra**: $A\text{-}\mathbf{Mod}$ is abelian, with kernels, cokernels, and strict monomorphisms and epimorphisms; free modules give enough projectives, Baer's criterion gives enough injectives, and it is even a Grothendieck category.
-
-**Special cases**: $\mathbb Z\text{-}\mathbf{Mod}\simeq\mathbf{Ab}$; when $k$ is a field, $k\text{-}\mathbf{Mod}$ is just $\mathbf{Vect}_k$.
+Right $A$-modules form $\mathbf{Mod}\text{-}A$; when $A$ is commutative the two categories are equivalent. Limits are direct products, the zero module, kernels (equalizers of differences), and fiber products; colimits are direct sums, the zero module, quotient modules, and pushouts. The category satisfies AB3, AB4, AB4* and AB5; AB6 and AB3* are not listed here.
 
 > continued in nodes/def.module-category.en.3.md

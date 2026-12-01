@@ -20,4 +20,4 @@ refs: Apostol, Introduction to Analytic Number Theory, Ch. 11
 
 > 说明见 `notes/thm.euler-product.md`
 
-引用：`thm.euler-product`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.euler-product`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

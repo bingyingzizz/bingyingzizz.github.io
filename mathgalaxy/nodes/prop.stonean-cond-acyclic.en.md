@@ -4,7 +4,7 @@ English entry · root `../`
 
 > English: **draft** · machine-drafted, pending author review; the Chinese page is authoritative.
 
-layer 26 · proposition · cluster Computing Derived Hom (`cond.compute`) · Condensed Mathematics / Homological Algebra
+layer 27 · proposition · cluster Computing Derived Hom (`cond.compute`) · Condensed Mathematics / Homological Algebra
 
 ## Statement · **draft**
 Let $S$ be a **Stonean space** (an extremally disconnected compact Hausdorff space) and $M$ a condensed abelian group. Then for all $n > 0$,

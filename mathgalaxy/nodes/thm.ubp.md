@@ -21,4 +21,4 @@ refs: Rudin, Functional Analysis, Ch. 2（Baire 纲与三大定理）；Banach�
 
 > 说明见 `notes/thm.ubp.md`
 
-引用：`thm.ubp`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.ubp`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

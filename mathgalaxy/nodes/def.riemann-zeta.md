@@ -21,4 +21,4 @@ refs: Titchmarsh, The Theory of the Riemann Zeta-Function, Ch. 1–2
 
 > 说明见 `notes/def.riemann-zeta.md`
 
-引用：`def.riemann-zeta`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.riemann-zeta`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

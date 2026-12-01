@@ -1,6 +1,18 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- 有界泛函给出 Lq → prop.bounded-functional-gives-lq
+
+- Banach | 巴拿赫空间 | Lp 完备 → thm.lp-banach
+
+- Riesz 表示 | dual space | (Lp)* = Lq | 里斯表示定理 → thm.riesz-representation-lp
+
+- 半范数阿贝尔群 | semi-normed abelian group | 半范数 → def.semi-normed-ab-group
+
+- Banach 阿贝尔群 | Banach abelian group | Banach 化 | 巴拿赫阿贝尔群 → def.banach-ab-group
+
+- Riemann 积分 | 定积分 | Riemann 积分定义 | Riemann 积分的定义 | 黎曼积分 | 积分 | ∫ | ∫_a^b → def.riemann-integrable
+
 - Riemann-Lebesgue 引理 | Riemann–Lebesgue | Riemann-Lebesgue | 傅里叶系数趋于零 | 黎曼-勒贝格引理 → thm.riemann-lebesgue
 
 - Lagrange 中值定理 | 拉格朗日中值定理 → thm.mvt
@@ -12,21 +24,5 @@
 - Hadamard 分解定理 | 阿达马分解定理 | 阿达马 → thm.hadamard-factorization
 
 - Cauchy 中值定理 | 柯西中值定理 → thm.cauchy-mvt
-
-- Bolzano–Weierstrass 定理 | 波尔查诺–魏尔斯特拉斯定理 | 博尔扎诺-魏尔斯特拉斯定理 | 博尔扎诺 → thm.bolzano-weierstrass
-
-- Rolle 中值定理 | 罗尔中值定理 | 罗尔 → thm.rolle
-
-- Cauchy 收敛准则 | 柯西收敛准则 → thm.cauchy-criterion
-
-- 比较判别法 → thm.comparison-test
-
-- 幂级数的逐项运算 → thm.power-series-analytic
-
-- 初等函数的导数 → thm.elementary-derivatives
-
-- L'Hôpital 法则 → thm.lhopital
-
-- Taylor 公式 | 泰勒 | 泰勒公式 → thm.taylor
 
 > 续见 alias/aka/analysis.14.md

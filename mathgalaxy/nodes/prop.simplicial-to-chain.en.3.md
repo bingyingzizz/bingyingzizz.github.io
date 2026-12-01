@@ -9,5 +9,5 @@ For a topological space $X$, its singular simplicial set $S_{\bullet}(X) = h_{X}
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.simplicial-to-chain` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.simplicial-to-chain` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

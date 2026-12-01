@@ -21,4 +21,4 @@ refs: Le Stum, An introduction to condensed mathematics, §8.3
 
 > 说明见 `notes/prop.rhom-ze-powers.md`
 
-引用：`prop.rhom-ze-powers`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.rhom-ze-powers`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

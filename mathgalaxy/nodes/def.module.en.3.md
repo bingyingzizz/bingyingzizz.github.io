@@ -15,5 +15,5 @@ So "what can be done in $A\text{-}\mathbf{Mod}$" is exactly what homological alg
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.module` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.module` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

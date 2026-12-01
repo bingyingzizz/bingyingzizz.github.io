@@ -1,6 +1,20 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- 阿基米德 | Archimedean | 阿基米德性质 → lem.archimedean
+
+- 实数不可数 | ℝ 不可数 | uncountability of the reals → thm.real-uncountable
+
+- 完备有序域唯一 | 实数唯一 → thm.real-unique
+
+- 连续映射 | continuous map | 连续性 → def.continuous-map
+
+- 扩充实数 | extended real | 广义实数 → def.extended-real
+
+- 区间 | interval → def.interval
+
+- 数列极限 | 极限 | limit | 收敛 | convergence | lim_{n→∞} | lim a_n → def.sequence-limit
+
 - 确界原理 | 实数完备 | 完备性 | least upper bound property | completeness of R | 实数的运算律 | ℝ 上的运算律 | 实数加法交换律 | 实数的加法交换律 | 实数的乘法交换律 → thm.real-ordered-field
 
 - 级数 | series | 级数收敛 → def.series
@@ -8,19 +22,5 @@
 - 连续 | continuous | 连续函数 | 连续 ε-δ | ε-δ → def.continuous
 
 - 导数 | derivative | 可导 | 微分 | 求导 | d/dx | f' | df/dx → def.derivative
-
-- 环 | 代数 | ring of sets | algebra of sets | 集合环 → def.set-ring
-
-- 单调类 | monotone class → def.monotone-class
-
-- σ-环 | sigma-ring → def.sigma-ring
-
-- σ-代数 | sigma-algebra | sigma-field | σ域 | 可测空间 → def.sigma-algebra
-
-- 环到σ环 | 从环到σ代数 | when a ring is a sigma-ring → thm.ring-monotone-sigma
-
-- 生成 | 生成的σ代数 | generated sigma-algebra → def.generated-sigma
-
-- 单调类定理 | monotone class theorem → thm.monotone-class
 
 > 续见 alias/aka/analysis.3.md

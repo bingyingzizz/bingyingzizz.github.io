@@ -2,11 +2,10 @@
 English entry · root `../`
 [in graph](../#n=prop.discontinuity-types)　·　[Chinese page (authoritative)](./prop.discontinuity-types.md)
 
-## Notes · **stale**
-⭐ This classification is not just terminology in the graph: **the discontinuities of a monotone function are all jumps, and there are at most countably many of them** — that is the starting point of the BV and measure-theory cluster (the atoms of $\mu_F$, $F' = 0$ a.e.).
+A real-valued monotone function on an interval has finite one-sided limits at each interior point, with its value between them, so every interior discontinuity is a jump. The open intervals between the jump limits are disjoint; choosing a rational number in each proves countability. Monotonicity does not imply a derivative equal to zero almost everywhere.
 
-⚠ The point of “removable” is that $f$ is **defined at $x_0$ but does not equal the limit**: for example $f(x) = \sin x / x$ becomes continuous after filling in $f(0) = 1$.
+> Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
-When $x_0$ is not in the domain at all (e.g. $1/x$ at $0$), it does not count as a discontinuity with domain $0$.
 
-> continued in nodes/prop.discontinuity-types.en.4.md
+Cite: `prop.discontinuity-types` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+

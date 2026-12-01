@@ -1,42 +1,40 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 主理想整环上有限生成模结构定理 | PID 结构定理 | invariant factor decomposition | 不变因子分解 → thm.pid-fg-module-structure
+- 行空间 | 行秩 | row rank → def.row-space
 
-- 初等因子 | 矩阵初等因子 | elementary divisor → def.elementary-divisor
+- 列空间 | 列秩 | column rank | 像空间 → def.column-space
 
-- 域的特征 → def.characteristic
+- 行阶梯形 | 行简化阶梯形 | RREF | reduced row echelon form | 主元 → def.row-echelon-form
 
-- 辛形式 → def.symplectic-form
+- Smith 标准形 | smith标准形 | Smith normal form | 不变因子标准形 → thm.smith-normal-form
 
-- 辛基 → def.symplectic-basis
+- 可逆矩阵 → def.invertible-matrix
 
-- 辛标准形定理 → thm.symplectic-normal-form
+- 交错型 → def.alternating-form
 
-- 辛矩阵与辛群 → def.symplectic-matrix
+- 一元多项式 → def.polynomial
 
-- 双线性型的矩阵 → def.matrix-of-bilinear-form
+- 多项式环 | k[x] | K[X] | R[x] → def.polynomial-ring
 
-- 合同矩阵 → def.congruent-matrices
+- 不可约多项式 → def.irreducible-poly
 
-- 迷向向量 → def.isotropic-vector
+- 不变子空间 → def.invariant-subspace
 
-- 迷向子空间 → def.isotropic-subspace
+- 特征值与特征向量 | 几何重数 | 特征值 → def.eigenvalue
 
-- 双曲平面 → def.hyperbolic-plane
+- 内积 | ⟨u,v⟩ | 内积 ⟨,⟩ → def.inner-product
 
-- 惯性指数 → def.inertia-index
+- 正交 → def.orthogonality
 
-- 惯性定理 | 西尔维斯特惯性律 | 惯性律 → thm.sylvester-law-inertia
+- 正交补 → def.orthogonal-complement
 
-- 特征子空间 → def.eigenspace
+- 伴随算子 → def.operator-adjoint
 
-- 广义特征向量 → def.generalized-eigenvector
+- 等距与正交变换 → def.isometry
 
-- 幂零 → def.nilpotent
+- 二次型 → def.quadratic-form
 
-- 幂等 → def.idempotent
-
-- 正交相似 → def.orthogonally-similar
+- 双线性型 → def.bilinear-form
 
 > 续见 alias/aka/algebra.11.md

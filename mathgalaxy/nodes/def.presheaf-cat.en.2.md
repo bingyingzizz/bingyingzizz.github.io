@@ -9,5 +9,5 @@ when $G$ is a monoid, $\widehat{G} \simeq G\text{-}\mathbf{Set}$ (sets with a $G
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.presheaf-cat` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.presheaf-cat` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

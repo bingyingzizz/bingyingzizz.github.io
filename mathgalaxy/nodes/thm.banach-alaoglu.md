@@ -16,4 +16,4 @@ refs: Rudin, Functional Analysis, Thm 3.15 · Banach–Alaoglu；Brezis, Functio
 
 > 说明见 `notes/thm.banach-alaoglu.md`
 
-引用：`thm.banach-alaoglu`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.banach-alaoglu`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

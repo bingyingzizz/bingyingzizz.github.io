@@ -17,4 +17,4 @@ refs: O'Rourke, Computational Geometry in C, §1.3（对角线引理；该节的
 
 > 说明见 `notes/lem.polygon-diagonal.md`
 
-引用：`lem.polygon-diagonal`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.polygon-diagonal`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

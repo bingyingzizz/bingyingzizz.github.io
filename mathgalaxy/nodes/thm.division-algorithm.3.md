@@ -3,3 +3,5 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ～弱边 [`thm.int-division`](../nodes/thm.int-division.md) 整数的带余除法
+- ⇒ [`thm.multiple-root-gcd`](../nodes/thm.multiple-root-gcd.md) 重根的最大公因式判据
+- ⇒ [`thm.simple-algebraic-degree`](../nodes/thm.simple-algebraic-degree.md) 单生成代数扩张的次数公式

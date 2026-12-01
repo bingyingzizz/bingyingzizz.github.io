@@ -19,4 +19,4 @@ refs: Enderton, A Mathematical Introduction to Logic, Ch. 2.5；Kunen, Set Theor
 
 > 说明见 `notes/thm.completeness-first-order.md`
 
-引用：`thm.completeness-first-order`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.completeness-first-order`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

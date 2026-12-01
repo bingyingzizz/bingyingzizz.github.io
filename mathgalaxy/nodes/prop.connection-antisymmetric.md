@@ -17,4 +17,4 @@ refs: Tu, Differential Geometry, GTM 275, Ch. 2 §11；陈省身（S. S. Chern�
 
 > 说明见 `notes/prop.connection-antisymmetric.md`
 
-引用：`prop.connection-antisymmetric`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.connection-antisymmetric`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

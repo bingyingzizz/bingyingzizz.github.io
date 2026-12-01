@@ -11,5 +11,5 @@ perform the same construction for $B$, then shrink both families of open sets by
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `prop.compact-basic-operations` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `prop.compact-basic-operations` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

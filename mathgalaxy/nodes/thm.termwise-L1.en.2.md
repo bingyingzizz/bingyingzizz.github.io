@@ -10,5 +10,5 @@ This is the key tool in the proof of the Fubini–Tonelli theorem.
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.termwise-L1` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.termwise-L1` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

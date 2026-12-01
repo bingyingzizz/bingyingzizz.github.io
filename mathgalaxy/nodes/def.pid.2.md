@@ -9,3 +9,4 @@
 - ⇒ [`def.ufd`](../nodes/def.ufd.md) 唯一分解整环
 - ⇒ [`thm.universal-coefficients`](../nodes/thm.universal-coefficients.md) 万有系数定理
 - ⇒ [`prop.ext-abelian-groups`](../nodes/prop.ext-abelian-groups.md) 阿贝尔群的 Ext
+- ⇒ [`prop.pid-prime-maximal`](../nodes/prop.pid-prime-maximal.md) PID 的非零素理想是极大理想

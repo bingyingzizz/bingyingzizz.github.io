@@ -10,5 +10,5 @@ layer 25 · definition · cluster Sequences of Functions, Power Series and Eleme
 Chinese only — see the Chinese page `nodes/def.pi.md` and `proofs/`.
 
 
-Cite: `def.pi` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.pi` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

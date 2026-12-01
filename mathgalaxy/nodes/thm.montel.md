@@ -17,4 +17,4 @@ refs: 王晓光《复变函数》· 正规族与 Montel 定理（Riemann 映射�
 
 > 说明见 `notes/thm.montel.md`
 
-引用：`thm.montel`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.montel`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

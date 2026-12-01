@@ -15,4 +15,4 @@ refs: Le Stum, An introduction to condensed mathematics, §2.3
 ## 说明
 三步关键：① $X$ 紧生成让「函数相等」可以沿紧块检验；② $Y$ 弱 Hausdorff 让 $\Delta_{Y}$ 是 $k$-闭的；③ 紧因子的投影是**闭映射**。
 
-引用：`prop.cg-function-space`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.cg-function-space`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

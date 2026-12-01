@@ -19,4 +19,4 @@ refs: Le Stum, An introduction to condensed mathematics, §7.1.4（Definition 7.
 
 > 说明见 `notes/def.cohomology-class.md`
 
-引用：`def.cohomology-class`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.cohomology-class`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

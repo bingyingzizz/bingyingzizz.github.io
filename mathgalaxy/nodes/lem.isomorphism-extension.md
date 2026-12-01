@@ -18,4 +18,4 @@ refs: Lang, Algebra, Ch. V §3；Hungerford, Algebra, Ch. V §2
 ## 说明
 这是把基域上的同构搬到单代数扩张上的最小引理：$p$ 与 $p^{\sigma}$ 不可约且次数相同，于是两个单扩张作为「模掉同一个不可约多项式」的商域同构。
 
-引用：`lem.isomorphism-extension`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.isomorphism-extension`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

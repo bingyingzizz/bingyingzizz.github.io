@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - ⇒ [`thm.euler-product`](../nodes/thm.euler-product.md) Euler 乘积
+- 被 [`def.p-adic-valuation`](../nodes/def.p-adic-valuation.md) 有理数上的 p 进赋值 用

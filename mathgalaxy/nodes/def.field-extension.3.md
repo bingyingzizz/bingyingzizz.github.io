@@ -9,3 +9,6 @@
 - ⇒ [`thm.splitting-field-exists`](../nodes/thm.splitting-field-exists.md) 分裂域存在
 - ⇒ [`thm.splitting-field-unique`](../nodes/thm.splitting-field-unique.md) 分裂域唯一
 - 被 [`def.algebraically-closed`](../nodes/def.algebraically-closed.md) 代数闭域 用
+- 被 [`def.generated-field`](../nodes/def.generated-field.md) 生成的中间域 用
+
+> 续见 [nodes/def.field-extension.4.md](./def.field-extension.4.md)

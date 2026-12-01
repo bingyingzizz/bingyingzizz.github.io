@@ -1,48 +1,34 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 正交投影 → def.orthogonal-projection
+- 谱定理（实对称） → thm.spectral-theorem
 
-- Jordan–Hölder 定理 | 若尔当-赫尔德定理 | 若尔当-赫尔德 → thm.jordan-holder
+- 谱定理（矩阵版） | 正规矩阵酉对角化 | 酉可对角化 → thm.spectral-matrix
 
-- 秩 → def.rank
+- Sylvester 判据 | 西尔维斯特判据 | 西尔维斯特 → thm.sylvester-criterion
 
-- 正规算子 → def.normal-operator
+- 谱定理（复正规） → cor.spectral-normal
 
-- 核与像 → def.kernel-image-vs
+- 奇异值分解 → thm.svd
 
-- 相似 → def.similarity
+- 行列式 | det | det A → def.determinant
 
-- 外代数 → def.exterior-algebra
+- 可对角化判据 → thm.diagonalizable
 
-- 环与域的基本等式 → prop.field-rules
+- Jordan 标准形 | 若尔当标准形 | 约当标准形 → thm.jordan-canonical-form
 
-- 子空间 → def.subspace
+- 行列式的存在唯一性 → thm.det-exists-unique
 
-- 坐标 → def.coordinate
+- Laplace 展开 | 拉普拉斯展开 → prop.det-laplace
 
-- 线性映射 | 恒等映射 | 恒等线性映射 → def.linear-map
+- 因式定理与根 → thm.factor-theorem
 
-- 线性同构 → def.linear-isomorphism
+- 极小多项式整除特征多项式 → thm.minimal-poly-divisor
 
-- 商空间 → def.quotient-vs
+- 根子空间分解 → thm.primary-decomposition
 
-- 商空间的万有性质 → thm.quotient-universal-vs
+- Jordan 型的唯一性 | 若尔当型唯一性 → cor.jordan-uniqueness
 
-- 零化度 → def.nullity
-
-- 对偶空间 → def.dual-space
-
-- 对偶基 → def.dual-basis
-
-- 零化子 → def.annihilator
-
-- 直和与补空间 | ⊕ | 直和 ⊕ → def.direct-sum
-
-- 矩阵 → def.matrix
-
-- 矩阵的加法与乘法 → def.matrix-operations
-
-- 初等变换与初等矩阵 → def.elementary-matrix
+- 线性映射 ⟷ 矩阵 → thm.matrix-linear-map
 
 > 续见 alias/aka/algebra.7.md

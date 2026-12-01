@@ -21,4 +21,4 @@ refs: Stanley, Enumerative Combinatorics, Vol. 1；Wilf, generatingfunctionology
 
 > 说明见 `notes/def.formal-power-series.md`
 
-引用：`def.formal-power-series`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.formal-power-series`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

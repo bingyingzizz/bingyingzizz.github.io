@@ -3,3 +3,4 @@
 
 ## 它能推出什么 / 谁在用它（续）
 - 被 [`thm.orbit-stabilizer`](../nodes/thm.orbit-stabilizer.md) 轨道–稳定子定理 用
+- 被 [`thm.burnside`](../nodes/thm.burnside.md) Burnside 计数引理 用

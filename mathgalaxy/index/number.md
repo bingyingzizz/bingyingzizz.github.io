@@ -5,4 +5,4 @@
 
 - number.functions　数论函数与素数分布 / Arithmetic Functions and Distribution of Primes　中心天体 thm.mobius-inversion　20 点
 - number.quadratic　二次剩余与原根 / Quadratic Residues and Primitive Roots　中心天体 thm.quadratic-reciprocity　12 点
-- number.basic　整除与同余 / Divisibility and Congruences　中心天体 def.congruence　15 点
+- number.basic　整除与同余 / Divisibility and Congruences　中心天体 def.congruence　29 点

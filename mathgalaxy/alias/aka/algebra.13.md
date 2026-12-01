@@ -1,34 +1,42 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 环范畴 | Rng → def.category-of-rings
+- 主理想整环上有限生成模结构定理 | PID 结构定理 | invariant factor decomposition | 不变因子分解 → thm.pid-fg-module-structure
 
-- G-集范畴 | G-Set → def.category-of-g-sets
+- 初等因子 | 矩阵初等因子 | elementary divisor → def.elementary-divisor
 
-- R-代数范畴 | R-Alg → def.category-of-algebras
+- 域的特征 → def.characteristic
 
-- 域范畴 | Field → def.category-of-fields
+- 辛形式 → def.symplectic-form
 
-- 代数范畴里的余极限 → prop.algebra-categories-colimits
+- 辛基 → def.symplectic-basis
 
-- 模范畴 | A-Mod → def.module-category
+- 辛标准形定理 → thm.symplectic-normal-form
 
-- 自由群 | 自由群 F(S) → def.free-group
+- 辛矩阵与辛群 → def.symplectic-matrix
 
-- 自由群的泛性质 | 自由群泛性质 → def.free-group-universal
+- 双线性型的矩阵 → def.matrix-of-bilinear-form
 
-- 二面体群 | 正多边形对称群 → def.dihedral-group
+- 合同矩阵 → def.congruent-matrices
 
-- 平坦维数 → def.flat-dimension
+- 迷向向量 → def.isotropic-vector
 
-- 环上的代数 | 结合代数 | 含幺代数 | R-algebra → def.algebra-over-ring
+- 迷向子空间 → def.isotropic-subspace
 
-- 代数的线性表示 | 代数表示 | A-模表示 → def.algebra-representation
+- 双曲平面 → def.hyperbolic-plane
 
-- 表示同态 | intertwiner | 缠结算子 | A-线性映射 → def.representation-morphism
+- 惯性指数 → def.inertia-index
 
-- 有限群表示 | 群表示 | group representation → def.group-representation
+- 惯性定理 | 西尔维斯特惯性律 | 惯性律 → thm.sylvester-law-inertia
 
-- 子表示 | 不变子空间 | G-不变子空间 → def.subrepresentation
+- 特征子空间 → def.eigenspace
+
+- 广义特征向量 → def.generalized-eigenvector
+
+- 幂零 → def.nilpotent
+
+- 幂等 → def.idempotent
+
+- 正交相似 → def.orthogonally-similar
 
 > 续见 alias/aka/algebra.14.md

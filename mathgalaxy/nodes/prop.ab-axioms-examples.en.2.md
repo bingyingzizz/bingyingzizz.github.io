@@ -3,11 +3,11 @@ English entry · root `../`
 [in graph](../#n=prop.ab-axioms-examples)　·　[Chinese page (authoritative)](./prop.ab-axioms-examples.md)
 
 ## Statement · **draft**
-- $\mathbf{Ab}$: **AB6** and **AB4\***;
-- $\mathbf{AbTop}$ (topological abelian groups): satisfies only **AB1**;
-- $\mathbf{AbCHaus}$ (compact Hausdorff abelian groups): satisfies only **AB1** (more precisely $\mathbf{AbCHaus} \simeq \mathbf{Ab}^{\mathrm{op}}$, hence satisfies AB4 and AB6*);
-- $\mathbf{Ab}^{\mathcal{C}}$ (presheaves of abelian groups on an arbitrary category $\mathcal{C}$): **AB6** and **AB4\***;
-- $\mathbf{Ab}(\mathcal{T})$ (abelian groups on a topos $\mathcal{T}$): **AB5** and **AB3\***;
-- $\mathrm{CondAb}$: **AB6** and **AB
+- $\mathbf{Ab}$: AB6 and AB4*.
+- $\mathbf{AbTop}$: preabelian but not abelian.
+- $\mathbf{AbCHaus}$: anti-equivalent to $\mathbf{Ab}$ by Pontryagin duality, hence abelian, with AB6* and AB4.
+- Abelian presheaves on a small category $\mathcal C$: AB6 and AB4*.
+- Abelian groups in a Grothendieck topos $\mathcal T$: at least AB5 and AB3*.
+- $\mathrm{CondAb}$ on a fixed small site: AB6 and AB4*.
 
 > continued in nodes/prop.ab-axioms-examples.en.3.md

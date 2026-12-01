@@ -2,9 +2,9 @@
 English entry · root `../`
 [in graph](../#n=lem.ext-stonean-section)　·　[Chinese page (authoritative)](./lem.ext-stonean-section.md)
 
-$$\operatorname{Ext}^{n}_{\mathbb{Z}}(M, N)(S) \cong \operatorname{Ext}^{n}_{\mathbb{Z}}(M \cdot S,\ N).$$
+## Statement · **draft**
+Let $M,N$ be condensed abelian groups, $S$ a Stonean space, and $M\cdot S:=M\otimes_{\mathbb{Z}}\mathbb{Z}[S]$, where $\mathbb{Z}[S]$ is the free condensed abelian group. Write $\underline{\operatorname{Ext}}^n$ for the right derived functor of internal Hom in its second variable, and $\operatorname{Ext}^n$ for that of ordinary Hom. For $n\ge0$ there is a natural isomorphism
 
-## Notes · **stale**
-**What it does.** The left side is "the sections of the Ext sheaf over $S$", the right side is "an ordinary Ext computed out". It trades the **sheaf** Ext for a **single** Ext — so "computing an Ext sheaf" becomes "computing one concrete derived Hom".
+$$\underline{\operatorname{Ext}}^n_{\mathbb{Z}}(M,N)(S)\cong\operatorname{Ext}^n_{\mathbb{Z}}(M\cdot S,N).$$
 
 > continued in nodes/lem.ext-stonean-section.en.3.md

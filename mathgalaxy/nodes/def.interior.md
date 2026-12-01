@@ -27,4 +27,4 @@ refs: Munkres, Topology；Engelking, General Topology, Ch. 1 §1.3
 
 > 说明见 `notes/def.interior.md`
 
-引用：`def.interior`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.interior`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

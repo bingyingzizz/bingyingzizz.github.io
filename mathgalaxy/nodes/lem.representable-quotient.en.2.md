@@ -10,5 +10,5 @@ This is the hardest step in Giraud's theorem $(1) \implies (2)$.
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `lem.representable-quotient` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.representable-quotient` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

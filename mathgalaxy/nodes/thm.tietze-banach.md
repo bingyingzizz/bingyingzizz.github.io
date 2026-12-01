@@ -14,4 +14,4 @@ $$C(X,\ V) \twoheadrightarrow C(K,\ V)$$
 
 refs: Le Stum, Theorem 8.2.7；Dugundji, An extension of Tietze's theorem (1951)
 
-引用：`thm.tietze-banach`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.tietze-banach`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

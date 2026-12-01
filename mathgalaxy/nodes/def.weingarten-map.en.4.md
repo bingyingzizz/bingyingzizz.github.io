@@ -11,5 +11,5 @@ The characteristic equation $W^{2}-2HW+K\,\mathrm{id} = 0$ of $W$ translates, as
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.weingarten-map` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.weingarten-map` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

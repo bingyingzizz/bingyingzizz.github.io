@@ -13,4 +13,4 @@ refs: Le Stum, Exercise 1.36
 ## 说明
 ⚠️ **交换性是必需的**：非交换环上，$B\otimes_{A}C$ 一般不是环（乘法在张量积上不下降）—— 那时纤维余积要用自由积 / 余等化子另造。
 
-引用：`prop.ring-tensor-coproduct`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.ring-tensor-coproduct`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

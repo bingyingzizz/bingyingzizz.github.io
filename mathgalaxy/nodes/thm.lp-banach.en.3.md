@@ -11,5 +11,5 @@ $$\left\| F - \sum_{k \le n} f_k \right\|_p^p = \int \left| F - \sum_{k \le n} f
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.lp-banach` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.lp-banach` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

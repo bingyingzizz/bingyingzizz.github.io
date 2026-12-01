@@ -21,4 +21,4 @@ refs: Engelking, General Topology, Ch. 1 §1.1；Munkres, Topology, Ch. 2
 
 > 说明见 `notes/def.topology.md`
 
-引用：`def.topology`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.topology`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

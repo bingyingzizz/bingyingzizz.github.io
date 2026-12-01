@@ -7,5 +7,5 @@ In use this is **unconditional interchange of $\int$ and $\sum$**, with no domin
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.termwise-integration` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.termwise-integration` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

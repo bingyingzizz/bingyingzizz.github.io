@@ -10,5 +10,5 @@ layer 15 · definition · cluster Diagrams and Limits (`cat.limit`) · Category 
 Chinese only — see the Chinese page `nodes/def.pro-object.md` and `proofs/`.
 
 
-Cite: `def.pro-object` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.pro-object` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

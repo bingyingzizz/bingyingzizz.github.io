@@ -10,5 +10,5 @@ layer 11 · definition · cluster Group Cohomology (`hom.group`) · Homological 
 Chinese only — see the Chinese page `nodes/def.group-extension.md` and `proofs/`.
 
 
-Cite: `def.group-extension` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.group-extension` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

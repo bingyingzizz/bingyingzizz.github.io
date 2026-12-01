@@ -10,5 +10,5 @@ layer 24 · definition · cluster Foundations of Complex Analysis (`analysis.com
 Chinese only — see the Chinese page `nodes/def.branch.md` and `proofs/`.
 
 
-Cite: `def.branch` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.branch` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

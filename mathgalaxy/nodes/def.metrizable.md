@@ -21,4 +21,4 @@ refs: Engelking, General Topology, Ch. 4 §4.1；Munkres, Topology (2nd ed.), Se
 
 > 说明见 `notes/def.metrizable.md`
 
-引用：`def.metrizable`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.metrizable`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

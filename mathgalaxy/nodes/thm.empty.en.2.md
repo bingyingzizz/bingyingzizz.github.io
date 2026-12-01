@@ -7,5 +7,5 @@ The point of this theorem is that **$\emptyset$ need not be taken as a primitive
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `thm.empty` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.empty` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

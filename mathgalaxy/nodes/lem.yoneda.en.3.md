@@ -10,5 +10,5 @@ The two formulas differ only by replacing $\mathcal{C}$ with $\mathcal{C}^{\math
 Wikipedia: https://en.wikipedia.org/wiki/Yoneda_lemma · nLab: https://ncatlab.org/nlab/show/Yoneda+lemma
 
 
-Cite: `lem.yoneda` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.yoneda` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

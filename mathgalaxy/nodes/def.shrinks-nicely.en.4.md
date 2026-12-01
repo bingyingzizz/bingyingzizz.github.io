@@ -2,12 +2,12 @@
 English entry · root `../`
 [in graph](../#n=def.shrinks-nicely)　·　[Chinese page (authoritative)](./def.shrinks-nicely.md)
 
-Counterexample: let $E_r$ be a long thin sliver inside the ball — the volume ratio can tend to 0, and such a family does not shrink nicely to $x$.
+A counterexample is a family of thin slabs inside the balls whose relative volumes tend to zero.
 
-⭐ The notion was introduced so that differentiation theorems **do not depend on the shape of the ball**: as long as it is not flat, the conclusion stands.
+The point of the definition is that the differentiation theorem need not rely on the precise shape of the balls, provided the relative volume does not degenerate.
 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.shrinks-nicely` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.shrinks-nicely` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

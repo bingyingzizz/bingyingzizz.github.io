@@ -1,6 +1,20 @@
 # 别名 → 节点 · 数学分析
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../analysis.md`
 
+- 环 | 代数 | ring of sets | algebra of sets | 集合环 → def.set-ring
+
+- 单调类 | monotone class → def.monotone-class
+
+- σ-环 | sigma-ring → def.sigma-ring
+
+- σ-代数 | sigma-algebra | sigma-field | σ域 | 可测空间 → def.sigma-algebra
+
+- 环到σ环 | 从环到σ代数 | when a ring is a sigma-ring → thm.ring-monotone-sigma
+
+- 生成 | 生成的σ代数 | generated sigma-algebra → def.generated-sigma
+
+- 单调类定理 | monotone class theorem → thm.monotone-class
+
 - Borel | Borel 集 | Borel σ代数 | 博雷尔 | 博雷尔集 | 博雷尔 σ-代数 | 博雷尔代数 → def.borel
 
 - 基本类 | fundamental class → def.fundamental-class
@@ -14,21 +28,5 @@
 - 预测度 | premeasure → def.premeasure
 
 - 有限可加 | finitely additive → def.finitely-additive
-
-- σ-有限 | sigma-finite | 有限测度 | 半有限 | 测度空间 → def.measure-space
-
-- 测度的性质 | 测度基本性质 → prop.measure-basic
-
-- 零集 | null set | 零测集 → def.null-set
-
-- Carathéodory 可测 | 卡拉泰奥多里可测 → def.caratheodory-measurable
-
-- Lebesgue–Stieltjes | L-S 测度 | 勒贝格-斯蒂尔杰斯 → def.lebesgue-stieltjes
-
-- 完备化 | completion | 测度完备化 → thm.completion
-
-- 半有限部分 → def.semifinite-part
-
-- 由预测度诱导外测度 → prop.outer-measure-induced
 
 > 续见 alias/aka/analysis.4.md

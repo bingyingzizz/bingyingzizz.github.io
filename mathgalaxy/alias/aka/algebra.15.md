@@ -1,24 +1,38 @@
 # 别名 → 节点 · 抽象代数
 根 `../../`　·　索引 `../../alias.md`　·　问法在 `../algebra.md`
 
-- 单代数 | 单结合代数 → def.simple-algebra
+- 根式可解 | 根式解 | 可解性判据 → thm.radical-solvable
 
-- 除法代数 | 可除代数 | 除代数 → def.division-algebra
+- 五次方程没有根式解 | Abel-Ruffini | 五次方程 → thm.quintic-unsolvable
 
-- 代数闭域上的 Schur 推论 | 纯量自同态 | endomorphisms are scalars → cor.schur-scalar
+- 代数闭 | 代数闭包 | algebraically closed → def.algebraically-closed
 
-- Schur 引理 | 舒尔引理 | Schur’s lemma → thm.schur-lemma
+- 单位根 | 分圆多项式 | n 次单位根 | roots of unity → def.roots-of-unity
 
-- 自同态环是局部环 | 不可分解表示的自同态环 | local endomorphism ring → lem.endomorphism-local
+- 同构 | 可逆态射 | 同构映射 | isomorphic → def.isomorphism
 
-- 半单表示的等价刻画 | 半单判据 | 完全可约判据 → thm.semisimple-characterizations
+- 二元运算 | 二元算子 | 封闭运算 → def.binary-operation
 
-- 半单表示的子与商 | 半单子商 | 子商半单 → prop.semisimple-subquotient
+- 群的阶 | 元素的阶 | 阶（群论） → def.group-order
 
-- Burnside 满射性定理 | 双中心化子定理 | Burnside 定理 → thm.burnside-surjectivity
+- sl2 的交换子 → ex-sl2-commutator
 
-- 单代数的 Wedderburn 结构定理 | Wedderburn 定理 | 单代数结构定理 → thm.wedderburn-simple
+- 到坐标平面的投影 → ex.plane-projection
 
-- Wedderburn–Artin 定理 | 半单代数结构定理 | Wedderburn-Artin → thm.wedderburn-artin
+- 有限域 | F_p | 素域 → ex.finite-field
+
+- 平凡群 → ex.trivial-group
+
+- 狄利克雷特征标 → def.dirichlet-character
+
+- 群范畴 | Grp → def.category-of-groups
+
+- 阿贝尔群范畴 | Ab → def.category-of-abelian-groups
+
+- 幺半群 | monoid → def.monoid
+
+- 阿贝尔群 | 交换群 → def.abelian-group
+
+- 幺半群范畴 | Mon → def.category-of-monoids
 
 > 续见 alias/aka/algebra.16.md

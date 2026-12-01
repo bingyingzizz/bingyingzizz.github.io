@@ -10,5 +10,5 @@ layer 23 · lemma · cluster Topological Spaces and Basic Constructions (`topolo
 Chinese only — see the Chinese page `nodes/lem.polygon-diagonal.md` and `proofs/`.
 
 
-Cite: `lem.polygon-diagonal` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `lem.polygon-diagonal` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

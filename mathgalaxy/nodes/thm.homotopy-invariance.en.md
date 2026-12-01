@@ -10,5 +10,5 @@ layer 28 · theorem · cluster Homology Groups (`topology.homology`) · Topology
 Chinese only — see the Chinese page `nodes/thm.homotopy-invariance.md` and `proofs/`.
 
 
-Cite: `thm.homotopy-invariance` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.homotopy-invariance` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -15,5 +15,5 @@ $$\operatorname{Hom}(F'F(X), Y) \cong \operatorname{Hom}(F(X), G'(Y)) \cong \ope
 Wikipedia: https://en.wikipedia.org/wiki/Adjoint_functors · nLab: https://ncatlab.org/nlab/show/adjoint+functor
 
 
-Cite: `def.adjoint` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.adjoint` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

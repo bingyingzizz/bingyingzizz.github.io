@@ -17,4 +17,4 @@ refs: Spivak, Calculus on Manifolds, 第 4 章「Integration on Chains」· 方�
 
 > 说明见 `notes/lem.single-cube-stokes.md`
 
-引用：`lem.single-cube-stokes`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.single-cube-stokes`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

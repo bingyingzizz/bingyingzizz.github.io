@@ -1,6 +1,6 @@
 # 紧空间对实 Banach 空间的导出 Hom　`ex.chaus-banach-rhom`
 $\operatorname{RHom}_{\mathbb{Z}}(\mathbb{Z} \cdot S,\ N) \cong C(S, N)$
-layer 26 · 例 · 导出 Hom 的具体计算 · 凝聚态数学+同调代数
+layer 27 · 例 · 导出 Hom 的具体计算 · 凝聚态数学+同调代数
 [在星图里打开](../#n=ex.chaus-banach-rhom)　·　[节点索引](../index.md)
 
 设 $S$ 是紧 Hausdorff 空间、$N$ 是实 Banach 空间。则 $\operatorname{RHom}_{\mathbb{Z}}(\mathbb{Z} \cdot S,\ N) \cong C(S, N)$，集中在 **0 次**。
@@ -14,4 +14,4 @@ refs: Le Stum, Exercise 8.12
 
 > 说明见 `notes/ex.chaus-banach-rhom.md`
 
-引用：`ex.chaus-banach-rhom`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`ex.chaus-banach-rhom`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

@@ -16,4 +16,4 @@ refs: Weibel, An Introduction to Homological Algebra, Section 6.4（分裂扩张
 
 > 说明见 `notes/thm.h1-semidirect.md`
 
-引用：`thm.h1-semidirect`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.h1-semidirect`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

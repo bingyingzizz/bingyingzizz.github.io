@@ -17,4 +17,4 @@ refs: Le Stum, An introduction to condensed mathematics, §5.2
 ## 说明
 ⭐ 这条把「左正合」拆成两件**逐项可查**的事：**加法**（看双积）与**保左正合列**（看具体的列）。实际验证函子左正合时用的就是这两把尺子。
 
-引用：`prop.left-exact-criterion`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`prop.left-exact-criterion`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

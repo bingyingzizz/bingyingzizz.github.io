@@ -8,5 +8,5 @@ The two equations point in opposite directions: a section is "first $g$, then $f
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.section-retraction` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.section-retraction` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

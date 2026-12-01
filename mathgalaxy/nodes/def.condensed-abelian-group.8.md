@@ -1,0 +1,5 @@
+# 凝聚态阿贝尔群　`def.condensed-abelian-group`　·　续页（第 8 页）
+[在星图里打开](../#n=def.condensed-abelian-group)　·　第 1 页 [nodes/def.condensed-abelian-group.md](./def.condensed-abelian-group.md)　·　上一页 [nodes/def.condensed-abelian-group.7.md](./def.condensed-abelian-group.7.md)
+
+## 它能推出什么 / 谁在用它（续）
+- 被 [`thm.breen-deligne`](../nodes/thm.breen-deligne.md) Breen–Deligne 分解 用

@@ -24,4 +24,4 @@ refs: Le Stum, An introduction to condensed mathematics, §7.1–7.3
 
 > 说明见 `notes/thm.long-exact.md`
 
-引用：`thm.long-exact`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`thm.long-exact`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

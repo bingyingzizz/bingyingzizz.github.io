@@ -16,4 +16,4 @@ refs: Rotman, An Introduction to Homological Algebra (2nd ed.), Chapter 2, restr
 
 > 说明见 `notes/def.scalar-restriction.md`
 
-引用：`def.scalar-restriction`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.scalar-restriction`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

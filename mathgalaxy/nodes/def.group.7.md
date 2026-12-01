@@ -9,3 +9,4 @@
 - 被 [`def.group-object`](../nodes/def.group-object.md) 群对象与阿贝尔群对象 用
 - 被 [`def.additive-functor`](../nodes/def.additive-functor.md) 加法函子 用
 - 被 [`def.semi-normed-ab-group`](../nodes/def.semi-normed-ab-group.md) 半范数阿贝尔群 用
+- 被 [`lem.group-hom-injective`](../nodes/lem.group-hom-injective.md) 群同态的单射判据 用

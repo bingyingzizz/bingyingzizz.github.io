@@ -10,5 +10,5 @@ layer 12 · definition · cluster Quadratic Residues and Primitive Roots (`numbe
 Chinese only — see the Chinese page `nodes/def.primitive-root.md` and `proofs/`.
 
 
-Cite: `def.primitive-root` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.primitive-root` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

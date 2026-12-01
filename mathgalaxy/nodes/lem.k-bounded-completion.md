@@ -3,9 +3,7 @@ $K$-有界正合 $\iff$ 完备化后 $K$-有界正合
 layer 20 · 引理 · 凝聚态导出函子 · 凝聚态数学+同调代数
 [在星图里打开](../#n=lem.k-bounded-completion)　·　[节点索引](../index.md)
 
-设 $M^{\bullet}$ 是半范数阿贝尔群复形，$\widehat{M}^{\bullet}$ 是它的 Banach 化（Hausdorff 化后再完备化）。
-
-则 $M^{\bullet}$ 在 $M^{n}$ 处 $K$-有界正合 $\iff$ $\widehat{M}^{\bullet}$ 在 $\widehat{M}^{n}$ 处 $K$-有界正合。
+设 $M^{\bullet}$ 是有界微分的半范数阿贝尔群复形，$K\ge0$，$\widehat M^{\bullet}$ 是逐项 Hausdorff 化再完备化、微分连续延拓所得的复形。则在 $M^n$ 处 $K$-有界正合，当且仅当在 $\widehat M^n$ 处 $K$-有界正合。
 
 ## 为什么成立（入边，证明在 proofs/）
 - …另有入边，续页见 [nodes/lem.k-bounded-completion.2.md](./lem.k-bounded-completion.2.md)
@@ -14,4 +12,4 @@ refs: Le Stum, Lemma 8.2.2
 
 > 说明见 `notes/lem.k-bounded-completion.md`
 
-引用：`lem.k-bounded-completion`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.k-bounded-completion`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

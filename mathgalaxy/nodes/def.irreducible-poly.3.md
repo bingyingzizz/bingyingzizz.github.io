@@ -5,3 +5,4 @@
 - ⇒ [`lem.isomorphism-extension`](../nodes/lem.isomorphism-extension.md) 同构延拓
 - ⇒ [`thm.splitting-field-exists`](../nodes/thm.splitting-field-exists.md) 分裂域存在
 - ⇒ [`thm.quintic-unsolvable`](../nodes/thm.quintic-unsolvable.md) 五次方程没有根式解
+- ⇒ [`thm.simple-algebraic-degree`](../nodes/thm.simple-algebraic-degree.md) 单生成代数扩张的次数公式

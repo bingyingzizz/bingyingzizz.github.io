@@ -21,4 +21,4 @@ refs: Lang, Algebra, Ch. VI §1
 
 > 说明见 `notes/def.galois-group.md`
 
-引用：`def.galois-group`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.galois-group`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

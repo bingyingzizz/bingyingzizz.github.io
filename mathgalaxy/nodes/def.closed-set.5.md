@@ -6,3 +6,4 @@
 - ⇒ [`prop.compact-subset-closed`](../nodes/prop.compact-subset-closed.md) 紧子集是闭的
 - ⇒ [`thm.projection-convex`](../nodes/thm.projection-convex.md) 凸闭集的最近点
 - 被 [`def.normal-space`](../nodes/def.normal-space.md) 正规空间 用
+- 被 [`def.p-adic-integers`](../nodes/def.p-adic-integers.md) p 进整数环 用

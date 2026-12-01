@@ -12,5 +12,5 @@ The three steps of the proof (expanded in the next arrow): $I. \nu$, with $\mu$ 
 Wikipedia: https://en.wikipedia.org/wiki/Radon%E2%80%93Nikodym_theorem
 
 
-Cite: `thm.lebesgue-radon-nikodym` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.lebesgue-radon-nikodym` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

@@ -10,5 +10,5 @@ layer 22 · definition · cluster Inner Product Spaces and Orthogonality (`algeb
 Chinese only — see the Chinese page `nodes/def.spectral-radius.md` and `proofs/`.
 
 
-Cite: `def.spectral-radius` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.spectral-radius` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

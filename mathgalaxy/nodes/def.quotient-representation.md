@@ -21,4 +21,4 @@ refs: Serre, Linear Representations of Finite Groups (GTM 42), Part I
 对群表示作用为 $\rho(g)(v+W)=\rho(g)v+W$。
 半单表示的商仍半单，见后续命题。
 
-引用：`def.quotient-representation`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`def.quotient-representation`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

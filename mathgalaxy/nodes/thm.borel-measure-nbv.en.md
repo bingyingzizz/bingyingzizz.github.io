@@ -10,5 +10,5 @@ layer 26 · theorem · cluster Bounded Variation and Absolute Continuity (`analy
 Chinese only — see the Chinese page `nodes/thm.borel-measure-nbv.md` and `proofs/`.
 
 
-Cite: `thm.borel-measure-nbv` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.borel-measure-nbv` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

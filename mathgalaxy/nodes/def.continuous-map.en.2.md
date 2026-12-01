@@ -14,5 +14,5 @@ This is the same pattern as the definition of a measurable function ($f^{-1}(E) 
 > Proofs of the edges are still Chinese only: `proofs/`; the Chinese page remains authoritative.
 
 
-Cite: `def.continuous-map` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.continuous-map` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

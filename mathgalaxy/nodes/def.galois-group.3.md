@@ -10,3 +10,6 @@
 - ⇒ [`thm.galois-correspondence`](../nodes/thm.galois-correspondence.md) 伽罗瓦基本定理
 - ⇒ [`thm.quintic-unsolvable`](../nodes/thm.quintic-unsolvable.md) 五次方程没有根式解
 - ～弱边 [`def.fundamental-group`](../nodes/def.fundamental-group.md) 基本群
+- 被 [`def.cyclic-extension`](../nodes/def.cyclic-extension.md) 循环扩张 用
+
+> 续见 [nodes/def.galois-group.4.md](./def.galois-group.4.md)

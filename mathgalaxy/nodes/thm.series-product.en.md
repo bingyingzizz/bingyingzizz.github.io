@@ -10,5 +10,5 @@ layer 27 · theorem · cluster Convergence Tests for Series (`analysis.series`) 
 Chinese only — see the Chinese page `nodes/thm.series-product.md` and `proofs/`.
 
 
-Cite: `thm.series-product` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `thm.series-product` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 

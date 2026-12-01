@@ -17,4 +17,4 @@ refs: Newman, A simple analytic proof of the prime number theorem, Amer. Math. M
 
 > 说明见 `notes/lem.newman-tauberian.md`
 
-引用：`lem.newman-tauberian`（内容 v0.9.3）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)
+引用：`lem.newman-tauberian`（内容 v0.9.4）· CC BY 4.0 [LICENSE.txt](../LICENSE.txt)

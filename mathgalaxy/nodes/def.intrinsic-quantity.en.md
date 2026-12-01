@@ -10,5 +10,5 @@ layer 35 · definition · cluster Intrinsic Geometry (`diffgeom.intrinsic`) · D
 Chinese only — see the Chinese page `nodes/def.intrinsic-quantity.md` and `proofs/`.
 
 
-Cite: `def.intrinsic-quantity` (content v0.9.3) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
+Cite: `def.intrinsic-quantity` (content v0.9.4) · CC BY 4.0: [LICENSE.txt](../LICENSE.txt)
 
