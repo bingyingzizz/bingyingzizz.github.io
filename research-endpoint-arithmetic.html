@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-site="bingyingzizz" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-title-en="Exact endpoint representations and quantitative rigidity for the real five-term equation · bingyingzizz">实五项方程的精确端点表示与定量刚性 · bingyingzizz</title>
+<meta name="description" content="证明无条件的有限端点表示和次幂观测界，排除端点处任意正幂衰减的非零解。" data-desc-en="Obtains unconditional finite endpoint representations and subpower observation bounds for solutions of the real five-term equation.">
+<link rel="canonical" href="https://bingyingzizz.github.io/research-endpoint-arithmetic.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="实五项方程的精确端点表示与定量刚性 · bingyingzizz">
+<meta property="og:description" content="证明无条件的有限端点表示和次幂观测界，排除端点处任意正幂衰减的非零解。">
+<meta property="og:url" content="https://bingyingzizz.github.io/research-endpoint-arithmetic.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"实五项方程的精确端点表示与定量刚性","url":"https://bingyingzizz.github.io/research-endpoint-arithmetic.html","inLanguage":"zh-CN","description":"证明无条件的有限端点表示和次幂观测界，排除端点处任意正幂衰减的非零解。","isPartOf":{"@type":"WebSite","name":"bingyingzizz.github.io","url":"https://bingyingzizz.github.io/"}}</script>
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+:root{--ink:#181b20;--dim:#555f6c;--line:#dfe4ea;--accent:#842626}
+body{color:var(--ink);background:#fff}
+.wrap{max-width:47rem}
+main h1{margin:0 0 .5rem;line-height:1.25}
+.lede,.byline,.paper-meta,.credits{color:var(--dim)}
+.lede{margin:0 0 1.5rem}
+.plist{margin:0;padding:0;list-style:none}
+.plist li{border-top:1px solid var(--line);padding:1.12rem 0}
+.plist li:last-child{border-bottom:1px solid var(--line)}
+.paper-meta{font-size:.85rem;margin:0 0 .26rem}
+.plist h2{margin:0;font-size:1.08rem;line-height:1.45}
+.plist p{margin:.35rem 0}
+.plist a,.back,.downloads a{overflow-wrap:anywhere}
+.paper-title{color:var(--ink);text-decoration:none}
+.paper-title:hover,.paper-title:focus-visible{color:var(--accent);text-decoration:underline}
+.downloads a{display:inline-block;padding:.25rem 0;min-height:1.5rem}
+.credits{font-size:.9rem;border-top:1px solid var(--line);margin:1.7rem 0 0;padding-top:1rem}
+.original{line-height:1.7}
+.original math[display="block"]{max-width:100%;overflow-x:auto}
+.original-title{font-size:1rem;margin:.35rem 0 .9rem;color:var(--dim)}
+.page h2{font-size:1.2rem;margin:1.6rem 0 .4rem}
+@media(max-width:40rem){main h1{font-size:1.55rem}.plist h2{font-size:1.05rem}}
+</style>
+<!-- 语言：首屏前定 <html lang data-lang>（规则 = assets/lang.js 的 detect()）。
+     ⛔ GitHub Pages 读不到 IP，这里判的是浏览器语言，不是地理位置。 -->
+<script>
+(function(){try{
+  var q=new URLSearchParams(location.search).get('lang');
+  var s=localStorage.getItem('mathgalaxy.read.lang');
+  var b=String(navigator.language||'').toLowerCase().indexOf('en')===0?'en':'zh';
+  var l=(q==='en'||q==='zh')?q:((s==='en'||s==='zh')?s:b);
+  var r=document.documentElement;
+  r.setAttribute('data-lang',l);
+  r.lang=(l==='en'?'en':'zh-CN');
+}catch(e){document.documentElement.setAttribute('data-lang','zh');}})();
+</script>
+<script src="assets/lang.js" defer></script>
+</head>
+<body class="bi">
+<div class="topbar">
+  <div class="in">
+    <a class="who" href="./">← bingyingzizz</a>
+    <span class="sp"></span>
+    <nav class="lang-switch" aria-label="语言 / Language">
+      <button type="button" class="ls-item" data-lang-set="zh" aria-pressed="true" lang="zh">中文</button>
+      <span class="ls-sep" aria-hidden="true">/</span>
+      <button type="button" class="ls-item" data-lang-set="en" aria-pressed="false" lang="en">EN</button>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap page">
+<p class="back"><a href="research.html">← <span class="zh" lang="zh-CN">星图研究</span><span class="en" lang="en">Research</span></a></p>
+<p class="paper-meta"><span aria-label="Paper">VII</span> · <span class="zh" lang="zh-CN">预印本</span><span class="en" lang="en">Preprint</span> · v0.7 · <time datetime="2026-12-12">2026-12-12</time></p>
+<h1><span class="zh" lang="zh-CN">实五项方程的精确端点表示与定量刚性</span><span class="en" lang="en">Exact endpoint representations and quantitative rigidity for the real five-term equation</span></h1>
+<p class="original-title zh" lang="en">Exact endpoint representations and quantitative rigidity for the real five-term equation</p>
+<p class="byline">bingyingzizz</p>
+<p class="downloads"><a href="papers/ghost-v0.7/paper-VII-endpoint-arithmetic.pdf" type="application/pdf"><span class="zh" lang="zh-CN">下载 PDF</span><span class="en" lang="en">Download PDF</span></a></p>
+<section class="zh" lang="zh-CN"><h2>中文概要</h2><p>证明无条件的有限端点表示和次幂观测界，排除端点处任意正幂衰减的非零解。</p></section>
+<section class="original" lang="en"><h2><span class="zh" lang="zh-CN">英文原摘要</span><span class="en" lang="en">Abstract</span></h2><p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+be the real projective presentation generated by symbols
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><mi>x</mi><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[x]</annotation></semantics></math>
+modulo the projective symmetries and the real five-term relation. We
+prove an unconditional exact finite endpoint representation: for every
+sufficiently small
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>&gt;</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">\varepsilon&gt;0</annotation></semantics></math>,
+each generator admits a representation by symbols
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="true" form="prefix">[</mo><msub><mi>t</mi><mi>i</mi></msub><mo stretchy="true" form="postfix">]</mo></mrow><annotation encoding="application/x-tex">[t_i]</annotation></semantics></math>
+with
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><msub><mi>t</mi><mi>i</mi></msub><mo>&lt;</mo><mi>ε</mi></mrow><annotation encoding="application/x-tex">0&lt;t_i&lt;\varepsilon</annotation></semantics></math>,
+uniformly bounded total absolute coefficient mass, and at most
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>exp</mo><mspace width="-0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>C</mi><msup><mi>L</mi><mrow><mn>3</mn><mi>/</mi><mn>4</mn></mrow></msup><msup><mrow><mo stretchy="true" form="prefix">(</mo><mo>log</mo><mi>L</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mn>1</mn><mi>/</mi><mn>4</mn></mrow></msup><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><mi>L</mi><mo>=</mo><mo>log</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>/</mi><mi>ε</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow><annotation encoding="application/x-tex">
+\exp\!\left(C L^{3/4}(\log L)^{1/4}\right),\qquad L=\log(1/\varepsilon),
+</annotation></semantics></math> terms. Consequently every continuous
+solution of the five-term equation satisfies a subpower endpoint
+observation estimate. In particular, any positive-power decay at the
+endpoint, even along a sparse sequence, forces the solution to vanish.
+We also prove a unit-fraction detection theorem, identify the exact
+weighted rational exterior-square obstruction to nonvanishing, and show
+that a positive-measure set must contain a positive proportion of nearby
+pairs with quantitatively detectable oscillation. Universal vanishing
+remains open: the current estimate excludes every power modulus but does
+not control arbitrary slowly vanishing endpoint weights.</p>
+</section>
+<footer class="credits"><p><span class="zh" lang="zh-CN">这些预印本未经同行评审。研究探索、稿件整理和证明复核使用了 AI 辅助。</span><span class="en" lang="en">These preprints have not been peer reviewed. AI assisted with research exploration, manuscript preparation, and proof checks.</span></p></footer>
+</main>
+</body>
+</html>

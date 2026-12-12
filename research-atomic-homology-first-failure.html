@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-site="bingyingzizz" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-title-en="Atomic homology and the first failure of filling in p-Banach cohomology · bingyingzizz">原子同调与 p-Banach 上同调中填充的首次失效 · bingyingzizz</title>
+<meta name="description" content="给出最小原子填充质量的对偶公式，并用周期映射刻画连续上同调与余边界闭性之间的关系。" data-desc-en="Gives a dual formula for atomic filling mass and relates continuous cohomology, period maps and failures of closed range.">
+<link rel="canonical" href="https://bingyingzizz.github.io/research-atomic-homology-first-failure.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="原子同调与 p-Banach 上同调中填充的首次失效 · bingyingzizz">
+<meta property="og:description" content="给出最小原子填充质量的对偶公式，并用周期映射刻画连续上同调与余边界闭性之间的关系。">
+<meta property="og:url" content="https://bingyingzizz.github.io/research-atomic-homology-first-failure.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"原子同调与 p-Banach 上同调中填充的首次失效","url":"https://bingyingzizz.github.io/research-atomic-homology-first-failure.html","inLanguage":"zh-CN","description":"给出最小原子填充质量的对偶公式，并用周期映射刻画连续上同调与余边界闭性之间的关系。","isPartOf":{"@type":"WebSite","name":"bingyingzizz.github.io","url":"https://bingyingzizz.github.io/"}}</script>
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+:root{--ink:#181b20;--dim:#555f6c;--line:#dfe4ea;--accent:#842626}
+body{color:var(--ink);background:#fff}
+.wrap{max-width:47rem}
+main h1{margin:0 0 .5rem;line-height:1.25}
+.lede,.byline,.paper-meta,.credits{color:var(--dim)}
+.lede{margin:0 0 1.5rem}
+.plist{margin:0;padding:0;list-style:none}
+.plist li{border-top:1px solid var(--line);padding:1.12rem 0}
+.plist li:last-child{border-bottom:1px solid var(--line)}
+.paper-meta{font-size:.85rem;margin:0 0 .26rem}
+.plist h2{margin:0;font-size:1.08rem;line-height:1.45}
+.plist p{margin:.35rem 0}
+.plist a,.back,.downloads a{overflow-wrap:anywhere}
+.paper-title{color:var(--ink);text-decoration:none}
+.paper-title:hover,.paper-title:focus-visible{color:var(--accent);text-decoration:underline}
+.downloads a{display:inline-block;padding:.25rem 0;min-height:1.5rem}
+.credits{font-size:.9rem;border-top:1px solid var(--line);margin:1.7rem 0 0;padding-top:1rem}
+.original{line-height:1.7}
+.original math[display="block"]{max-width:100%;overflow-x:auto}
+.original-title{font-size:1rem;margin:.35rem 0 .9rem;color:var(--dim)}
+.page h2{font-size:1.2rem;margin:1.6rem 0 .4rem}
+@media(max-width:40rem){main h1{font-size:1.55rem}.plist h2{font-size:1.05rem}}
+</style>
+<!-- 语言：首屏前定 <html lang data-lang>（规则 = assets/lang.js 的 detect()）。
+     ⛔ GitHub Pages 读不到 IP，这里判的是浏览器语言，不是地理位置。 -->
+<script>
+(function(){try{
+  var q=new URLSearchParams(location.search).get('lang');
+  var s=localStorage.getItem('mathgalaxy.read.lang');
+  var b=String(navigator.language||'').toLowerCase().indexOf('en')===0?'en':'zh';
+  var l=(q==='en'||q==='zh')?q:((s==='en'||s==='zh')?s:b);
+  var r=document.documentElement;
+  r.setAttribute('data-lang',l);
+  r.lang=(l==='en'?'en':'zh-CN');
+}catch(e){document.documentElement.setAttribute('data-lang','zh');}})();
+</script>
+<script src="assets/lang.js" defer></script>
+</head>
+<body class="bi">
+<div class="topbar">
+  <div class="in">
+    <a class="who" href="./">← bingyingzizz</a>
+    <span class="sp"></span>
+    <nav class="lang-switch" aria-label="语言 / Language">
+      <button type="button" class="ls-item" data-lang-set="zh" aria-pressed="true" lang="zh">中文</button>
+      <span class="ls-sep" aria-hidden="true">/</span>
+      <button type="button" class="ls-item" data-lang-set="en" aria-pressed="false" lang="en">EN</button>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap page">
+<p class="back"><a href="research.html">← <span class="zh" lang="zh-CN">星图研究</span><span class="en" lang="en">Research</span></a></p>
+<p class="paper-meta"><span aria-label="Paper">V</span> · <span class="zh" lang="zh-CN">预印本</span><span class="en" lang="en">Preprint</span> · v0.7 · <time datetime="2026-12-12">2026-12-12</time></p>
+<h1><span class="zh" lang="zh-CN">原子同调与 p-Banach 上同调中填充的首次失效</span><span class="en" lang="en">Atomic homology and the first failure of filling in p-Banach cohomology</span></h1>
+<p class="original-title zh" lang="en">Atomic homology and the first failure of filling in p-Banach cohomology</p>
+<p class="byline">bingyingzizz</p>
+<p class="downloads"><a href="papers/ghost-v0.7/paper-V-atomic-homology-first-failure.pdf" type="application/pdf"><span class="zh" lang="zh-CN">下载 PDF</span><span class="en" lang="en">Download PDF</span></a></p>
+<section class="zh" lang="zh-CN"><h2>中文概要</h2><p>给出最小原子填充质量的对偶公式，并用周期映射刻画连续上同调与余边界闭性之间的关系。</p></section>
+<section class="original" lang="en"><h2><span class="zh" lang="zh-CN">英文原摘要</span><span class="en" lang="en">Abstract</span></h2><p>We study atomic chain complexes associated with compact metrizable
+spaces of finite covering dimension, equipped with an
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mo>ℓ</mo><mi>p</mi></msup><annotation encoding="application/x-tex">\ell^p</annotation></semantics></math>
+mass and the weak topology of signed measures on bounded mass balls, for
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>p</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;p&lt;1</annotation></semantics></math>.
+We prove an exact dual formula identifying the least
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>-mass
+of a filling with the supremum of finite-dimensional continuous tests.
+We then show that ball-continuous linear maps from cycles into a
+coefficient space extend to continuous cochains whenever the lower
+atomic degrees are exactly fillable. This yields a bounded comparison
+between continuous cohomology and ball-continuous period maps on atomic
+cycles. Finally, at the first degree where atomic filling fails, the
+cohomology in that degree is described by these period maps, while one
+degree higher a separable coefficient
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>E</mi><mn>0</mn></msub><mo>=</mo><msub><mrow><mo stretchy="true" form="prefix">(</mo><msub><mo>⨁</mo><mi>j</mi></msub><msub><mi>V</mi><mi>j</mi></msub><mo stretchy="true" form="postfix">)</mo></mrow><msub><mi>c</mi><mn>0</mn></msub></msub></mrow><annotation encoding="application/x-tex">E_0=(\bigoplus_j V_j)_{c_0}</annotation></semantics></math>,
+with finite-dimensional
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>-normed
+blocks, gives an algebraic embedding of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mo>ℓ</mo><mi>∞</mi></msup><mi>/</mi><msub><mi>c</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">\ell^\infty/c_0</annotation></semantics></math>
+into the closure of zero in continuous cohomology. The embedded quotient
+is a subspace of the cohomology group, not of the separable coefficient
+space. The results separate norm-filling obstructions from weakly
+continuous period obstructions and explain a general one-degree shift
+between failure of filling and failure of closed range.</p>
+</section>
+<footer class="credits"><p><span class="zh" lang="zh-CN">这些预印本未经同行评审。研究探索、稿件整理和证明复核使用了 AI 辅助。</span><span class="en" lang="en">These preprints have not been peer reviewed. AI assisted with research exploration, manuscript preparation, and proof checks.</span></p></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-site="bingyingzizz" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-title-en="Measurable-function detection and degree-three vanishing · bingyingzizz">可测函数检测与三次上同调消失 · bingyingzizz</title>
+<meta name="description" content="若系数空间的点能被到 L⁰ 的连续线性映射分离，则 SU(2) 的连续三次上同调消失。" data-desc-en="Proves continuous degree-three vanishing for SU(2) when continuous linear maps into L⁰ separate points of the coefficients.">
+<link rel="canonical" href="https://bingyingzizz.github.io/research-l0-detected-vanishing.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="可测函数检测与三次上同调消失 · bingyingzizz">
+<meta property="og:description" content="若系数空间的点能被到 L⁰ 的连续线性映射分离，则 SU(2) 的连续三次上同调消失。">
+<meta property="og:url" content="https://bingyingzizz.github.io/research-l0-detected-vanishing.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"可测函数检测与三次上同调消失","url":"https://bingyingzizz.github.io/research-l0-detected-vanishing.html","inLanguage":"zh-CN","description":"若系数空间的点能被到 L⁰ 的连续线性映射分离，则 SU(2) 的连续三次上同调消失。","isPartOf":{"@type":"WebSite","name":"bingyingzizz.github.io","url":"https://bingyingzizz.github.io/"}}</script>
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+:root{--ink:#181b20;--dim:#555f6c;--line:#dfe4ea;--accent:#842626}
+body{color:var(--ink);background:#fff}
+.wrap{max-width:47rem}
+main h1{margin:0 0 .5rem;line-height:1.25}
+.lede,.byline,.paper-meta,.credits{color:var(--dim)}
+.lede{margin:0 0 1.5rem}
+.plist{margin:0;padding:0;list-style:none}
+.plist li{border-top:1px solid var(--line);padding:1.12rem 0}
+.plist li:last-child{border-bottom:1px solid var(--line)}
+.paper-meta{font-size:.85rem;margin:0 0 .26rem}
+.plist h2{margin:0;font-size:1.08rem;line-height:1.45}
+.plist p{margin:.35rem 0}
+.plist a,.back,.downloads a{overflow-wrap:anywhere}
+.paper-title{color:var(--ink);text-decoration:none}
+.paper-title:hover,.paper-title:focus-visible{color:var(--accent);text-decoration:underline}
+.downloads a{display:inline-block;padding:.25rem 0;min-height:1.5rem}
+.credits{font-size:.9rem;border-top:1px solid var(--line);margin:1.7rem 0 0;padding-top:1rem}
+.original{line-height:1.7}
+.original math[display="block"]{max-width:100%;overflow-x:auto}
+.original-title{font-size:1rem;margin:.35rem 0 .9rem;color:var(--dim)}
+.page h2{font-size:1.2rem;margin:1.6rem 0 .4rem}
+@media(max-width:40rem){main h1{font-size:1.55rem}.plist h2{font-size:1.05rem}}
+</style>
+<!-- 语言：首屏前定 <html lang data-lang>（规则 = assets/lang.js 的 detect()）。
+     ⛔ GitHub Pages 读不到 IP，这里判的是浏览器语言，不是地理位置。 -->
+<script>
+(function(){try{
+  var q=new URLSearchParams(location.search).get('lang');
+  var s=localStorage.getItem('mathgalaxy.read.lang');
+  var b=String(navigator.language||'').toLowerCase().indexOf('en')===0?'en':'zh';
+  var l=(q==='en'||q==='zh')?q:((s==='en'||s==='zh')?s:b);
+  var r=document.documentElement;
+  r.setAttribute('data-lang',l);
+  r.lang=(l==='en'?'en':'zh-CN');
+}catch(e){document.documentElement.setAttribute('data-lang','zh');}})();
+</script>
+<script src="assets/lang.js" defer></script>
+</head>
+<body class="bi">
+<div class="topbar">
+  <div class="in">
+    <a class="who" href="./">← bingyingzizz</a>
+    <span class="sp"></span>
+    <nav class="lang-switch" aria-label="语言 / Language">
+      <button type="button" class="ls-item" data-lang-set="zh" aria-pressed="true" lang="zh">中文</button>
+      <span class="ls-sep" aria-hidden="true">/</span>
+      <button type="button" class="ls-item" data-lang-set="en" aria-pressed="false" lang="en">EN</button>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap page">
+<p class="back"><a href="research.html">← <span class="zh" lang="zh-CN">星图研究</span><span class="en" lang="en">Research</span></a></p>
+<p class="paper-meta"><span aria-label="Paper">VIII</span> · <span class="zh" lang="zh-CN">预印本</span><span class="en" lang="en">Preprint</span> · v0.7 · <time datetime="2026-12-12">2026-12-12</time></p>
+<h1><span class="zh" lang="zh-CN">可测函数检测与三次上同调消失</span><span class="en" lang="en">Measurable-function detection and degree-three vanishing</span></h1>
+<p class="original-title zh" lang="en">Measurable-function detection and degree-three vanishing</p>
+<p class="byline">bingyingzizz</p>
+<p class="downloads"><a href="papers/ghost-v0.7/paper-VIII-L0-detected-vanishing.pdf" type="application/pdf"><span class="zh" lang="zh-CN">下载 PDF</span><span class="en" lang="en">Download PDF</span></a></p>
+<section class="zh" lang="zh-CN"><h2>中文概要</h2><p>若系数空间的点能被到 L⁰ 的连续线性映射分离，则 SU(2) 的连续三次上同调消失。</p></section>
+<section class="original" lang="en"><h2><span class="zh" lang="zh-CN">英文原摘要</span><span class="en" lang="en">Abstract</span></h2><p>Let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>G</mi><mo>=</mo><mi>S</mi><mi>U</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">G=SU(2)</annotation></semantics></math>,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><mo>&lt;</mo><mi>p</mi><mo>&lt;</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">0&lt;p&lt;1</annotation></semantics></math>,
+and let
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+be a Hausdorff real
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>p</mi><annotation encoding="application/x-tex">p</annotation></semantics></math>-Banach
+space with trivial action. We prove that
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi>H</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">t</mi></mrow><mn>3</mn></msubsup><mrow><mo stretchy="true" form="prefix">(</mo><mi>G</mi><mo>;</mo><mi>E</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mn>0</mn></mrow><annotation encoding="application/x-tex">H^3_{\mathrm{cont}}(G;E)=0</annotation></semantics></math>
+whenever the continuous real-linear maps from
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>E</mi><annotation encoding="application/x-tex">E</annotation></semantics></math>
+into spaces
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>L</mi><mn>0</mn></msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>Ω</mi><mo>,</mo><mi>μ</mi><mo>;</mo><mi>ℝ</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><annotation encoding="application/x-tex">L^0(\Omega,\mu;\mathbb R)</annotation></semantics></math>,
+with convergence-in-probability topology, separate points. This includes
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>L</mi><mi>p</mi></msup><annotation encoding="application/x-tex">L^p</annotation></semantics></math>
+spaces over probability spaces and their closed linear subspaces. The
+proof combines scalar almost-everywhere cohomology, Haar-distributed
+representatives of finite bar cycles, an independent finite-cycle
+detection theorem, and a normalization whose range lies in the closed
+span of the periods of the original cocycle. Consequently any surviving
+class must be supported in a separable coefficient space invisible to
+every continuous linear map into every such
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi>L</mi><mn>0</mn></msup><annotation encoding="application/x-tex">L^0</annotation></semantics></math>
+space. No universal vanishing or continuous counterexample is
+claimed.</p>
+</section>
+<footer class="credits"><p><span class="zh" lang="zh-CN">这些预印本未经同行评审。研究探索、稿件整理和证明复核使用了 AI 辅助。</span><span class="en" lang="en">These preprints have not been peer reviewed. AI assisted with research exploration, manuscript preparation, and proof checks.</span></p></footer>
+</main>
+</body>
+</html>
