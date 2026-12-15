@@ -1,0 +1,39 @@
+{
+  "schema": "mathgalaxy/web-discovery/v1",
+  "apiVersion": "1.0.0",
+  "graphSha256": "0c15a1a8b6c23063bbf79092b60cf04b2dab08129f3ec19cb4df785ad42e3e68",
+  "contentVersion": "v0.9.5",
+  "web": {
+    "transport": "static-read-only",
+    "guide": "index.html",
+    "retrieval": "../llms.txt",
+    "conceptIndex": "../all.html",
+    "aliases": "../alias.md",
+    "node": "../nodes/{nodeId}.md",
+    "nodeHtml": "../nodes/{nodeId}.html",
+    "proof": "../proofs/{edgeId}.md",
+    "edgeAudit": "edges/{edgeId}.json",
+    "graph": "../graph.json"
+  },
+  "local": {
+    "repository": "https://github.com/bingyingzizz/MathGalaxy",
+    "documentation": "https://github.com/bingyingzizz/MathGalaxy/blob/main/tools/ai-api/README.md",
+    "cli": "node tools/ai-api/cli.mjs",
+    "mcp": "node tools/ai-api/mcp.mjs",
+    "http": "node tools/ai-api/http.mjs",
+    "requiresLocalCheckout": true
+  },
+  "audit": {
+    "source": "Task 6 single-reviewer audit, 2026-12-14; not formal certification; public-edge subset",
+    "graphSha256": "7cc48db9b17ebe9675f56005a5c2a6edb58834ca02c6b2101d383005f17c4b7d",
+    "snapshotMatch": false,
+    "coverage": {
+      "pass": 484,
+      "not-proof": 3385,
+      "fail": 515,
+      "stale": 4,
+      "uncertain": 5
+    }
+  },
+  "semantics": "Joint premises are required together; node IDs are not instantiated facts. Historical PASS is not formal certification. Static site has no remote MCP, POST API or automatic proposal writes."
+}

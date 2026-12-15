@@ -1,24 +1,14 @@
-# 数学星图 MathGalaxy
+# MathGalaxy / 数学星图
 
-MathGalaxy: a searchable knowledge graph of mathematics.
-1802 nodes / 4393 edges · 15 galaxies / 106 clusters · content v0.9.5.
-Chinese is the source; 1802 nodes have English pages.
-15 星系 / 106 星团 / 1802 节点 / 4393 连线。数据根 = 本文件所在目录。线上：https://bingyingzizz.github.io/mathgalaxy/
+Mathematical knowledge graph. Chinese is authoritative; English translations may be draft.
+AI guide: ai/index.html; machine manifest: ai/manifest.json.
 
-## 检索协议
+## Retrieval
+- alias.md: names and questions -> IDs; index.md: regions -> clusters -> nodes.
+- nodes/{id}.md: statement and edges; nodes/{id}.en.md: English if present; nodes/{id}.html: full page.
+- notes/{id}.md: notes; proofs/{edgeId}.md: proof; ai/edges/{edgeId}.json: joint premises and audit (logical edges only).
+- Follow .2.md, .3.md and other continuation links. Fetch individual pages; graph.json is a bulk download.
 
-0. `alias.md` 大白话 / 英文名 → 节点 id。
-1. `index.md` 星系 → `index/<星系id>.md` 星团 → `index/<星团id>.md` 节点清单。
-2. `nodes/<节点id>.md` 陈述 + 出入边（每条带证明路径）；
-   说明在 `notes/<节点id>.md`，边的正文在 `proofs/<边id>.md`。
-3. **英文**：有英文名/摘要的节点另有 `nodes/<节点id>.en.md`
-   （英文名 + 摘要；陈述与证明仍以中文页为准）。文档英文版是 `*.en.md`。
-   ⛔ 没有英文版的就按中文页读，别猜。
-顺着 id 继续读就是沿图走。
+Verify all joint premises and instantiate the same object before chaining implications. Definitions and analogies are not inference rules. Historical PASS is not formal verification. No public execution API on this static site; local CLI/MCP/HTTP instructions in AI guide.
 
-⚠ 抓取上限约 1000 词元（还会转义 `# * [ ] \` _ ~`）；放不下的分页成 `<路径>.2.md`，
-首页永远是 `<路径>.md`。`graph.json` / `graph.md` 只下载，别用来检索。
-
-## 其它
-
-`reading.md` 结构 · `policy.md` 准则 · `hubs.md` 枢纽 · `notation.md` 记号表。LaTeX 走 KaTeX；`label` 等字段是纯文本。
+中文：先读 ai/index.html，按 ID 查陈述、证明和审计；核实全部前提再推导。reading.md / policy.md / notation.md / hubs.md。
