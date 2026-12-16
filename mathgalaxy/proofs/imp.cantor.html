@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>幂集 Cantor 定理（对角线法） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：幂集 𝒫(X) ⟹ Cantor 定理。① #A ≤ #P(A) 。 映射 a ↦ {a} 是单射： {a} = {a'} ⟹ a = a' 。 ② 不存在满射 f : A → P(A) 。 反设存在。令 D := { a ∈ A : a ∉ f(a) } 这是 A 的一个子集…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cantor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.cardinal.html#proofs">基数与等势</a><span class="sep">›</span><span aria-current="page">imp.cantor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cantor</code></p>
+  <h1>幂集 <span class="mx">$\implies$</span> Cantor 定理（对角线法）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.power-set.html">幂集 𝒫(X)</a> <span class="op">⟹</span> <a href="../nodes/thm.cantor.html">Cantor 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.power-set.html">幂集 𝒫(X)</a> <span class="an-en" lang="en">Power set</span> <code>def.power-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是集合。<span class="mx">$X$</span> 的<strong>幂集</strong>是「<span class="mx">$X$</span> 的全部子集」装成的集合：</p><div class="mx mx-d">$$\mathcal{P}(X) := \{ A : A \subseteq X \}$$</div><p>于是 <span class="mx">$A \in \mathcal{P}(X) \iff A \subseteq X$</span>，且 <span class="mx">$\mathcal{P}(X)$</span> 自己的元素都是集合。</p><p>由<strong>幂集公理</strong>，<span class="mx">$\mathcal{P}(X)$</span> 确实是集合；由外延公理它唯一。</p><p>有限情形的元素个数：<span class="mx">$\#X = n \implies \#\mathcal{P}(X) = 2^{n}$</span>（每个元素「取或不取」）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cantor.html">Cantor 定理</a> <span class="an-en" lang="en">Diagonal argument</span> <code>thm.cantor</code>
+  <div class="an-stm"><p>对任意集合 <span class="mx">$A$</span>：</p><div class="mx mx-d">$$\#A &lt; \#\mathcal{P}(A)$$</div><p>也就是说：<strong>不存在</strong>从 <span class="mx">$A$</span> 到 <span class="mx">$\mathcal{P}(A)$</span> 的满射（当然也不存在双射），但 <span class="mx">$a \mapsto \{a\}$</span> 是单射。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① <span class="mx">$\#A \le \#\mathcal{P}(A)$</span>。</strong> 映射 <span class="mx">$a \mapsto \{a\}$</span> 是单射：<span class="mx">$\{a\} = \{a'\} \implies a = a'$</span>。</p><p><strong>② 不存在满射 <span class="mx">$f : A \to \mathcal{P}(A)$</span>。</strong> 反设存在。令</p><div class="mx mx-d">$$D := \{ a \in A : a \notin f(a) \}$$</div><p>这是 <span class="mx">$A$</span> 的一个子集，所以 <span class="mx">$D \in \mathcal{P}(A)$</span>。由满射性，存在 <span class="mx">$a_0 \in A$</span> 使 <span class="mx">$f(a_0) = D$</span>。</p><p><strong>③ 矛盾。</strong> 看 <span class="mx">$a_0$</span> 属不属于 <span class="mx">$D$</span>：</p><ul><li>若 <span class="mx">$a_0 \in D$</span>：由 <span class="mx">$D$</span> 的定义 <span class="mx">$a_0 \notin f(a_0) = D$</span>，矛盾；</li><li>若 <span class="mx">$a_0 \notin D = f(a_0)$</span>：那么 <span class="mx">$a_0$</span> 满足「<span class="mx">$a \notin f(a)$</span>」，按定义又该有 <span class="mx">$a_0 \in D$</span>，矛盾。</li></ul><p>两边都不成立，故不存在满射。结合 ① 得 <span class="mx">$\#A &lt; \#\mathcal{P}(A)$</span>。<span class="mx">$\blacksquare$</span></p><blockquote><span class="mx">$D$</span> 之所以叫「对角集」：把 <span class="mx">$A$</span> 排成行、把 <span class="mx">$\mathcal{P}(A)$</span> 排成列，「<span class="mx">$a \in f(a)$</span>」是一张表，<span class="mx">$D$</span> 取的是这张表的<strong>对角线</strong>再逐格取反。</blockquote></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cantor">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.cantor.html#e-imp.cantor">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.cardinal.html#proofs">基数与等势 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cantor.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实数完备性的等价刻画（Equivalent Forms of Completeness of the Reals）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="实数完备性的等价刻画 / Equivalent Forms of Completeness of the Reals：9 个概念。造出「 ℝ 没有洞」的各种说法：确界原理 → 单调有界 → 区间套 → Bolzano–Weierstrass → Cauchy 准则 → 度量完备。它们是同一件事的六副面孔，永远同层…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.completeness.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">实数完备性的等价刻画</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>实数完备性的等价刻画 <span lang="en">Equivalent Forms of Completeness of the Reals</span></h1>
+  <p class="lede">造出「<span class="mx">$\mathbb{R}$</span> 没有洞」的各种说法：确界原理 → 单调有界 → 区间套 → Bolzano–Weierstrass → Cauchy 准则 → 度量完备。它们是同一件事的六副面孔，永远同层 —— 初等分析里一切「存在某个极限」的定理都从这里取发动机。</p>
+  <p class="at-meta"><code>analysis.completeness</code> · 9 个概念 concepts · 8 个证明页 proof pages ·
+    <a href="../#c=analysis.completeness">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.limit-point">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.limit-point.html">聚点</a><span class="an-en" lang="en">Limit point</span><code>def.limit-point</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S \subseteq \mathbb{R}$</span>，<span class="mx">$x \in \mathbb{R}$</span>。称 <span class="mx">$x$</span> 是 <span class="mx">$S$</span> 的<strong>聚点</strong>（也叫极限点），当且仅当 <span class="mx">$x$</span> 的每个去心邻域都与 <span class="mx">$S$</span> 相交：</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists s \in S :\ 0 &lt; |s - x| &lt; \varepsilon$$</div><p>等价的序列说法：存在 <span class="mx">$S \setminus \{x\}$</span> 中的数列 <span class="mx">$s_n \to x$</span>。</p><p>把 <span class="mx">$S$</span> 换成一个数列的项集，就得到「<span class="mx">$x$</span> 是 <span class="mx">$\{x_n\}$</span> 的聚点」=「<span class="mx">$\{x_n\}$</span> 有子列收敛到 <span class="mx">$x$</span>」。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.interval.html">区间</a></p>
+</li>
+<li class="an" id="thm.real-ordered-field">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a><span class="an-en" lang="en">Least upper bound property</span><code>thm.real-ordered-field</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>上面构造出来的 <span class="mx">$(\mathbb{R}, +, \cdot, \le)$</span> 满足三组性质：</p><p><strong>(i) 域公理</strong>：<span class="mx">$(\mathbb{R}, +, \cdot)$</span> 是域 —— 加减乘除（除以非零元）都封闭，且有结合、交换、分配律；</p><p><strong>(ii) 序公理</strong>：<span class="mx">$\le$</span> 是全序，且与运算相容：</p><div class="mx mx-d">$$a \le b \implies a + c \le b + c, \qquad a \le b,\ 0 \le c \implies ac \le bc$$</div><p><strong>(iii) 完备性（确界原理）</strong>：<span class="mx">$\mathbb{R}$</span> 的<strong>每个非空有上界的子集都有上确界</strong>。</p><p>此外 <span class="mx">$\mathbb{Q}$</span> 的嵌入像在 <span class="mx">$\mathbb{R}$</span> 中<strong>稠密</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.real.html">实数系 ℝ</a> <a class="pf" href="../proofs/imp.real-ordered-field.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ordered-field.html">有序域</a> · <a href="../nodes/def.complete.html">完备</a> · <a href="../nodes/def.bound.html">界与确界</a></p>
+</li>
+<li class="an" id="thm.monotone-convergence">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.monotone-convergence.html">单调有界定理</a><span class="an-en" lang="en">Monotone bounded convergence theorem</span><code>thm.monotone-convergence</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span>。</p><ul><li>若 <span class="mx">$x_n$</span> 递增（<span class="mx">$x_1 \le x_2 \le \cdots$</span>）且有上界，则 <span class="mx">$\{x_n\}$</span> 收敛，且</li></ul><div class="mx mx-d">$$\lim_{n \to \infty} x_n = \sup_{n} x_n$$</div><ul><li>若 <span class="mx">$x_n$</span> 递减且有下界，则 <span class="mx">$\{x_n\}$</span> 收敛，且 <span class="mx">$\lim_{n \to \infty} x_n = \inf_{n} x_n$</span>。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <a class="pf" href="../proofs/imp.sup-monotone.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="lem.nested-intervals">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.nested-intervals.html">闭区间套定理</a><span class="an-en" lang="en">Nested interval theorem</span><code>lem.nested-intervals</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$I_n = [a_n, b_n]$</span> 是一列<strong>闭</strong>区间，满足</p><ul><li><span class="mx">$I_1 \supseteq I_2 \supseteq \cdots$</span>（嵌套），</li><li><span class="mx">$b_n - a_n \to 0$</span>（长度趋于零）。</li></ul><p>则 <span class="mx">$\bigcap_{n=1}^{\infty} I_n$</span> 恰含<strong>一个</strong>点。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <a class="pf" href="../proofs/imp.monotone-nested.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.bolzano-weierstrass">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a><span class="an-en" lang="en">Bolzano–Weierstrass theorem</span><code>thm.bolzano-weierstrass</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>每个有界实数列都有收敛子列。等价地：<span class="mx">$\mathbb{R}$</span> 的每个有界无限子集都有聚点。</p><p>在 <span class="mx">$\mathbb{R}^{n}$</span> 里逐坐标使用它，得到：<span class="mx">$\mathbb{R}^{n}$</span> 的有界列必有收敛子列。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.nested-intervals.html">闭区间套定理</a> <a class="pf" href="../proofs/imp.nested-bw.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="cor.heine-borel">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a><span class="an-en" lang="en">Closed and bounded iff compact in Rn</span><code>cor.heine-borel</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K \subseteq \mathbb{R}^{n}$</span>，按 Euclidean 距离看成一个度量空间。则 <span class="mx">$K$</span> 是紧空间，当且仅当 <span class="mx">$K$</span> 有界且闭。</p><p>（「紧」取「每个开覆盖都有有限子覆盖」，或等价的「每个数列都有收敛到 <span class="mx">$K$</span> 内一点的子列」。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> + <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <a class="pf" href="../proofs/imp.bw-heineborel.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="thm.cauchy-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a><span class="an-en" lang="en">Cauchy criterion</span><code>thm.cauchy-criterion</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>实数列 <span class="mx">$\{x_n\}$</span> 收敛（到某个实数），当且仅当它是 Cauchy 列。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <a class="pf" href="../proofs/imp.bw-cauchy.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cauchy-sequence.html">Cauchy 列</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="thm.real-complete-metric">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.real-complete-metric.html">ℝ 是完备度量空间</a><span class="an-en" lang="en">R is a complete metric space</span><code>thm.real-complete-metric</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{R}$</span> 上取距离 <span class="mx">$d(x, y) := |x - y|$</span>。则 <span class="mx">$(\mathbb{R}, d)$</span> 是<strong>完备</strong>度量空间：其中每个 Cauchy 列都收敛。</p><p>这正是 Cauchy 收敛准则用距离空间的语言重写一遍 —— 一句话：<span class="mx">$\mathbb{R}$</span> 是完备的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <a class="pf" href="../proofs/imp.cauchy-complete.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complete.html">完备</a></p>
+</li>
+<li class="an" id="thm.completeness-equivalent">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.completeness-equivalent.html">完备性的六条等价</a><span class="an-en" lang="en">Six equivalent forms of completeness</span><code>thm.completeness-equivalent</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{R}$</span> 上，下列六条<strong>彼此等价</strong>：</p><p><strong>(1) 确界原理</strong>：<span class="mx">$\mathbb{R}$</span> 的每个非空有上界的子集都有上确界。</p><p><strong>(2) 单调有界定理</strong>：递增有上界的数列收敛。</p><p><strong>(3) 闭区间套定理</strong>：嵌套的闭区间若长度趋于零，交集恰含一个点。</p><p><strong>(4) Bolzano–Weierstrass</strong>：每个有界数列都有收敛子列。</p><p><strong>(5) Cauchy 收敛准则</strong>：Cauchy 列收敛。</p><p><strong>(6) 度量完备</strong>：<span class="mx">$(\mathbb{R}, |x - y|)$</span> 是完备度量空间。</p><p>六条构成一个<strong>强连通块</strong>：任取一条都能推出其余五条。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> + <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> + <a href="../nodes/lem.nested-intervals.html">闭区间套定理</a> + <a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> + <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> + <a href="../nodes/thm.real-complete-metric.html">ℝ 是完备度量空间</a> <a class="pf" href="../proofs/imp.completeness-cycle.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">8</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.real-ordered-field.html">imp.real-ordered-field</a> <span class="pf-rel"><a href="../nodes/def.real.html">实数系 ℝ</a> <span class="op">⟹</span> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.sup-monotone.html">imp.sup-monotone</a> <span class="pf-rel"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">⟹</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.monotone-nested.html">imp.monotone-nested</a> <span class="pf-rel"><a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">⟹</span> <a href="../nodes/lem.nested-intervals.html">闭区间套定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nested-bw.html">imp.nested-bw</a> <span class="pf-rel"><a href="../nodes/lem.nested-intervals.html">闭区间套定理</a> <span class="op">⟹</span> <a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bw-cauchy.html">imp.bw-cauchy</a> <span class="pf-rel"><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cauchy-complete.html">imp.cauchy-complete</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="op">⟹</span> <a href="../nodes/thm.real-complete-metric.html">ℝ 是完备度量空间</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.completeness-cycle.html">imp.completeness-cycle</a> <span class="pf-rel"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">+</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">+</span> <a href="../nodes/lem.nested-intervals.html">闭区间套定理</a> <span class="op">+</span> <a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="op">+</span> <a href="../nodes/thm.real-complete-metric.html">ℝ 是完备度量空间</a> <span class="op">⟹</span> <a href="../nodes/thm.completeness-equivalent.html">完备性的六条等价</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bw-heineborel.html">imp.bw-heineborel</a> <span class="pf-rel"><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="op">+</span> <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="op">⟹</span> <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.real-calc.html">← 实数的运算与不等式</a><a href="./">目录 Atlas</a><a href="analysis.continuity.html">连续与紧性 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧区间上一致连续 Bernstein 多项式一致逼近 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧集上连续 ⟹ 一致连续 ⟹ Bernstein 多项式逼近。取 f∈ C[0,1] 、 ε0 。由 thm.uniform-continuity-compact（ [0,1] 紧）， f 一致连续：存在 δ0 使 |x-y|&lt;δ 时 |f(x)-f(y)|&lt;ε 。 固定 x∈[0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.bernstein-approximation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.ck.html#proofs">C(K) 与 Stone–Weierstrass</a><span class="sep">›</span><span aria-current="page">imp.bernstein-approximation</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.bernstein-approximation</code></p>
+  <h1>紧区间上一致连续 <span class="mx">$\implies$</span> Bernstein 多项式一致逼近</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> <span class="op">⟹</span> <a href="../nodes/thm.bernstein-approximation.html">Bernstein 多项式逼近</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> <span class="an-en" lang="en">Continuous on a compact set implies uniformly continuous</span> <code>thm.uniform-continuity-compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧度量空间，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上<strong>一致连续</strong>。</p><p>特别地：闭区间 <span class="mx">$[a, b]$</span> 上的连续函数一致连续。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bernstein-approximation.html">Bernstein 多项式逼近</a> <span class="an-en" lang="en">Bernstein polynomial approximation</span> <code>thm.bernstein-approximation</code>
+  <div class="an-stm"><p>对 <span class="mx">$f \in C[0, 1]$</span>，令</p><div class="mx mx-d">$$B_n f(x) := \sum_{k=0}^{n} \binom{n}{k} f\!\left(\frac{k}{n}\right) x^k (1 - x)^{n-k} .$$</div><p>则 <span class="mx">$\|B_n f - f\|_\infty \to 0$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$f\in C[0,1]$</span>、<span class="mx">$\varepsilon&gt;0$</span>。由 <a class="pn-xlink" data-xlink="thm.uniform-continuity-compact" href="#" title="thm.uniform-continuity-compact">紧集上连续 ⟹ 一致连续</a>（<span class="mx">$[0,1]$</span> 紧），<span class="mx">$f$</span> 一致连续：存在 <span class="mx">$\delta&gt;0$</span> 使 <span class="mx">$|x-y|&lt;\delta$</span> 时 <span class="mx">$|f(x)-f(y)|&lt;\varepsilon$</span>。</p><p>固定 <span class="mx">$x\in[0,1]$</span>，令 <span class="mx">$S_n\sim\mathrm{Bin}(n,x)$</span>，则 <span class="mx">$B_nf(x)=\mathbb E[f(S_n/n)]$</span>。二项矩恒等式（对 <span class="mx">$\sum_k\binom nk x^k(1-x)^{n-k}=1$</span> 求导两次即得）给出</p><div class="mx mx-d">$$\mathbb E\Bigl[\frac{S_n}{n}\Bigr]=x,\qquad \mathbb E\Bigl[\Bigl(\frac{S_n}{n}-x\Bigr)^{2}\Bigr]=\frac{x(1-x)}{n}\le\frac{1}{4n}.$$</div><p>按 <span class="mx">$|S_n/n-x|$</span> 是否小于 <span class="mx">$\delta$</span> 分两段：近处 <span class="mx">$|f(S_n/n)-f(x)|&lt;\varepsilon$</span>；远处 <span class="mx">$\le2\lVert f\rVert_\infty$</span>，而这情形的概率由 Markov 不等式</p><div class="mx mx-d">$$\mathbb P\Bigl(\Bigl|\frac{S_n}{n}-x\Bigr|\ge\delta\Bigr)\le\frac{1}{4n\delta^{2}}.$$</div><p>合并得 <span class="mx">$|B_nf(x)-f(x)|\le\varepsilon+\dfrac{\lVert f\rVert_\infty}{2n\delta^{2}}$</span>，与 <span class="mx">$x$</span> 无关。取 <span class="mx">$n&gt;\dfrac{\lVert f\rVert_\infty}{2\varepsilon\delta^{2}}$</span> 便有 <span class="mx">$\lVert B_nf-f\rVert_\infty\le2\varepsilon$</span>。<span class="mx">$\varepsilon$</span> 任意，故 <span class="mx">$B_nf\rightrightarrows f$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>唯一的外部输入是紧集上连续 <span class="mx">$\implies$</span> 一致连续；二项矩与 Markov 不等式都在边里现算。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bernstein-approximation">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.bernstein-approximation.html#e-imp.bernstein-approximation">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.ck.html#proofs">C(K) 与 Stone–Weierstrass 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bernstein-approximation.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

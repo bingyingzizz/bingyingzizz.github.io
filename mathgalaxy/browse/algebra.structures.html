@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>代数结构（Algebraic Structures）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="代数结构 / Algebraic Structures：45 个概念。造出代数语言本身：群 = 集合 + 运算 + 公理 → 子群 → 正规子群 → 商群 → 第一同构定理；再往上叠域（= 两个阿贝尔群 + 分配律）与有序域。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.structures.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">代数结构</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>代数结构 <span lang="en">Algebraic Structures</span></h1>
+  <p class="lede">造出代数语言本身：**群** = 集合 + 运算 + 公理 → 子群 → 正规子群 → 商群 → 第一同构定理；再往上叠**域**（= 两个阿贝尔群 + 分配律）与**有序域**。</p>
+  <p class="at-meta"><code>algebra.structures</code> · 45 个概念 concepts · 11 个证明页 proof pages ·
+    <a href="../#c=algebra.structures">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.binary-operation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.binary-operation.html">二元运算</a><span class="an-en" lang="en">Binary operation</span><code>def.binary-operation</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>集合 <span class="mx">$S$</span> 上的<strong>（二元）运算</strong>就是一个映射</p><div class="mx mx-d">$$\ast : S \times S \longrightarrow S, \qquad (a, b) \longmapsto a \ast b .$$</div><p>「像落在 <span class="mx">$S$</span> 里」这一条就是常说的<strong>封闭性</strong> —— 它是定义的一部分，不是额外要求。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group.html">群</a><span class="an-en" lang="en">Group</span><code>def.group</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是<strong>集合</strong>，<span class="mx">$\cdot$</span> 是 <span class="mx">$G$</span> 上的<strong>二元运算</strong>（即函数 <span class="mx">$G \times G \to G$</span>，<span class="mx">$(a, b) \mapsto a \cdot b$</span>）。称 <span class="mx">$(G, \cdot)$</span> 是一个<strong>群</strong>，当且仅当：</p><ul><li><strong>结合律</strong>：<span class="mx">$(a b) c = a (b c)$</span> 对一切 <span class="mx">$a, b, c \in G$</span> 成立；</li><li><strong>单位元</strong>：存在 <span class="mx">$e \in G$</span> 使 <span class="mx">$e a = a e = a$</span> 对一切 <span class="mx">$a$</span> 成立；</li><li><strong>逆元</strong>：对每个 <span class="mx">$a \in G$</span> 存在 <span class="mx">$a^{-1} \in G$</span> 使 <span class="mx">$a a^{-1} = a^{-1} a = e$</span>。</li></ul><p>交换群单列为 <a class="pn-xlink" data-xlink="def.abelian-group" href="#" title="def.abelian-group">阿贝尔群</a>；本节点只保留群公理。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.binary-operation.html">二元运算</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.monoid">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.monoid.html">幺半群</a><span class="an-en" lang="en">Monoid</span><code>def.monoid</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是集合，<span class="mx">$\cdot$</span> 是 <span class="mx">$M$</span> 上的二元运算，<span class="mx">$e\in M$</span>。若结合律 <span class="mx">$(ab)c=a(bc)$</span> 与单位元 <span class="mx">$ea=ae=a$</span> 对一切 <span class="mx">$a,b,c$</span> 成立，称 <span class="mx">$(M,\cdot,e)$</span> 为<strong>幺半群</strong>（monoid）；再满足交换律的称为<strong>交换幺半群</strong>。同态是保运算与单位的映射。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.binary-operation.html">二元运算</a></p>
+</li>
+<li class="an" id="def.abelian-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.abelian-group.html">阿贝尔群</a><span class="an-en" lang="en">Abelian group</span><code>def.abelian-group</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(G,\cdot,e,{}^{-1})$</span> 是群。若对一切 <span class="mx">$a,b\in G$</span> 有 <span class="mx">$ab=ba$</span>，称 <span class="mx">$G$</span> 为<strong>阿贝尔群</strong>（Abelian group）或<strong>交换群</strong>。等价地，<span class="mx">$G$</span> 是 <span class="mx">$\mathbb Z$</span>-模（把 <span class="mx">$n$</span> 倍运算视为作用）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.field">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.field.html">域</a><span class="an-en" lang="en">Field</span><code>def.field</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是一个<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$F$</span> 上的两个<strong>二元运算</strong>（即两个函数 <span class="mx">$F \times F \to F$</span>）。称 <span class="mx">$(F, +, \cdot)$</span> 是一个<strong>域</strong>，当且仅当：</p><ul><li><span class="mx">$(F, +)$</span> 是<strong>阿贝尔群</strong>；</li><li><span class="mx">$(F \setminus \{0\}, \cdot)$</span> 是<strong>阿贝尔群</strong>（这里 <span class="mx">$0$</span> 是加法群的单位元）；</li><li><strong>分配律</strong> <span class="mx">$a (b + c) = ab + ac$</span> 对一切 <span class="mx">$a, b, c \in F$</span> 成立。</li></ul><p>一句话：<strong>加减乘除（除以非零元）都封闭，且满足结合、交换、分配律</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.free-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.free-group.html">自由群</a><span class="an-en" lang="en">Free group</span><code>def.free-group</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是集合。<span class="mx">$S$</span> 上的<strong>自由群</strong> <span class="mx">$F(S)$</span> 由所有<strong>约化字</strong> <span class="mx">$s_{1}^{\varepsilon_{1}}\cdots s_{n}^{\varepsilon_{n}}$</span> 组成，其中 <span class="mx">$s_{i}\in S$</span>、<span class="mx">$\varepsilon_{i}=\pm1$</span>，且相邻的 <span class="mx">$s_{i}=s_{i+1}$</span>、<span class="mx">$\varepsilon_{i}=-\varepsilon_{i+1}$</span> 已被相消；空字记 <span class="mx">$1$</span>。乘法为字的拼接后再约化。包含映射 <span class="mx">$\iota:S\to F(S)$</span> 把 <span class="mx">$s$</span> 送到单字母字。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.group-power">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-power.html">群的整数幂</a><span class="an-en" lang="en">Group power</span><code>def.group-power</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群，<span class="mx">$x \in G$</span>，<span class="mx">$e$</span> 是单位元。<strong>整数幂</strong> <span class="mx">$x^{n}$</span>（<span class="mx">$n \in \mathbb{Z}$</span>）由</p><div class="mx mx-d">$$x^{0} := e, \qquad x^{n+1} := x^{n} x \ (n \ge 0), \qquad x^{-n} := (x^{-1})^{n} \ (n \ge 1)$$</div><p>定义；等价地 <span class="mx">$x^{-n} = (x^{n})^{-1}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.binary-operation.html">二元运算</a></p>
+</li>
+<li class="an" id="def.normal-subgroup">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.normal-subgroup.html">正规子群</a><span class="an-en" lang="en">Normal subgroup</span><code>def.normal-subgroup</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$H \le G$</span>，<span class="mx">$g \in G$</span>。<strong>左陪集</strong>与<strong>右陪集</strong>分别是</p><div class="mx mx-d">$$gH := \{\, gh : h \in H \,\}, \qquad Hg := \{\, hg : h \in H \,\}.$$</div><p>称 <span class="mx">$H$</span> 是 <span class="mx">$G$</span> 的<strong>正规子群</strong>（记 <span class="mx">$H \trianglelefteq G$</span>），如果对一切 <span class="mx">$g \in G$</span> 有 <span class="mx">$gH = Hg$</span>，等价地 <span class="mx">$gHg^{-1} = H$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.p-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.p-group.html">p-群</a><span class="an-en" lang="en">P-group</span><code>def.p-group</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是素数，<span class="mx">$G$</span> 是有限群。若 <span class="mx">$|G| = p^{n}$</span>（<span class="mx">$n \ge 0$</span>），称 <span class="mx">$G$</span> 是 <strong><span class="mx">$p$</span>-群</strong>。 等价地，<span class="mx">$G$</span> 的每个元素的阶都是 <span class="mx">$p$</span> 的幂：元素的阶整除 <span class="mx">$|G|$</span>，故只能是 <span class="mx">$p$</span> 的幂；反之若每个元素的阶都是 <span class="mx">$p$</span> 的幂，由 Cauchy 定理 <span class="mx">$|G|$</span> 没有其他素因子，故 <span class="mx">$|G|$</span> 是 <span class="mx">$p$</span> 的幂。</p><p>子群 <span class="mx">$H \le G$</span> 若本身是 <span class="mx">$p$</span>-群，称 <strong><span class="mx">$p$</span>-子群</strong>；<span class="mx">$G$</span> 的极大 <span class="mx">$p$</span>-子群（按包含关系）叫 <strong>Sylow <span class="mx">$p$</span>-子群</strong>，见 <a class="pn-xlink" data-xlink="def.sylow-subgroup" href="#" title="def.sylow-subgroup">Sylow 子群</a>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ring.html">环</a><span class="an-en" lang="en">Ring</span><code>def.ring</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$A$</span> 上的两个<strong>二元运算</strong>。称 <span class="mx">$(A, +, \cdot)$</span> 是一个<strong>环</strong>，当且仅当：</p><ul><li><span class="mx">$(A, +)$</span> 是<strong>阿贝尔群</strong>；</li><li><span class="mx">$(A, \cdot)$</span> 满足<strong>结合律</strong>（不要求单位元，也不要求交换）；</li><li><strong>分配律</strong> <span class="mx">$a(b + c) = ab + ac$</span>、<span class="mx">$(a + b)c = ac + bc$</span> 成立。</li></ul><p>乘法还交换的环叫<strong>交换环</strong>；再要求有乘法单位元 <span class="mx">$1 \ne 0$</span> 的环叫<strong>含幺环</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.subgroup">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.subgroup.html">子群</a><span class="an-en" lang="en">Subgroup</span><code>def.subgroup</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(G, \cdot)$</span> 是群，<span class="mx">$H \subseteq G$</span>。称 <span class="mx">$H$</span> 是 <span class="mx">$G$</span> 的<strong>子群</strong>（记 <span class="mx">$H \le G$</span>），如果 <span class="mx">$H$</span> 在<strong>限制过来的运算</strong>下自己构成一个群 —— 也就是：</p><ul><li><span class="mx">$e \in H$</span>；</li><li><span class="mx">$a, b \in H \implies ab \in H$</span>（对运算封闭）；</li><li><span class="mx">$a \in H \implies a^{-1} \in H$</span>（对逆封闭）。</li></ul><p>（结合律是从 <span class="mx">$G$</span> 里继承的，不必重查。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.commutator-subgroup">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.commutator-subgroup.html">换位子群</a><span class="an-en" lang="en">Commutator subgroup</span><code>def.commutator-subgroup</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群。对 <span class="mx">$x, y \in G$</span>，元素 <span class="mx">$[x, y] := x y x^{-1} y^{-1}$</span> 叫 <span class="mx">$x$</span> 与 <span class="mx">$y$</span> 的<strong>交换子</strong>。由全体交换子生成的子群 <span class="mx">$[G, G] := \langle\, [x, y] : x, y \in G \,\rangle \le G$</span> 叫 <span class="mx">$G$</span> 的<strong>换位子群</strong>（也叫<strong>导群</strong>）。</p><p><strong>[G,G] 正规</strong>，且商 <span class="mx">$G/[G,G]$</span> 阿贝尔。更强地，若 <span class="mx">$N \trianglelefteq G$</span> 使 <span class="mx">$G/N$</span> 阿贝尔，则 <span class="mx">$[G,G] \subseteq N$</span>；所以 <span class="mx">$G/[G,G]$</span> 是 <span class="mx">$G$</span> 的<strong>极大阿贝尔商</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.subgroup.html">子群</a></p>
+</li>
+<li class="an" id="def.group-hom">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-hom.html">群同态、核与像</a><span class="an-en" lang="en">Group homomorphism</span><code>def.group-hom</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(G, \cdot)$</span>、<span class="mx">$(G', \ast)$</span> 是群。映射 <span class="mx">$\varphi : G \to G'$</span> 叫<strong>群同态</strong>，如果</p><div class="mx mx-d">$$\varphi(a b) = \varphi(a) \ast \varphi(b) \qquad (a, b \in G).$$</div><p>它的<strong>核</strong>与<strong>像</strong>分别是</p><div class="mx mx-d">$$\ker\varphi := \{\, g \in G : \varphi(g) = e' \,\} \;\subseteq\; G, \qquad \operatorname{im}\varphi := \varphi(G) \;\subseteq\; G'.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subgroup.html">子群</a> · <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.normal-subgroup.html">正规子群</a></p>
+</li>
+<li class="an" id="def.group-order">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-order.html">群的阶与元素的阶</a><span class="an-en" lang="en">Order of a group</span><code>def.group-order</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群。</p><ul><li><span class="mx">$G$</span> 的<strong>阶</strong>指它的<strong>基数</strong>，记 <span class="mx">$|G|$</span>（<span class="mx">$G$</span> 有限时就是元素个数）；</li><li><span class="mx">$x \in G$</span> 的<strong>阶</strong>指使 <span class="mx">$x^{n} = e$</span> 成立的<strong>最小正整数</strong> <span class="mx">$n$</span>，记 <span class="mx">$\operatorname{ord}(x)$</span>；若不存在这样的 <span class="mx">$n$</span>，说 <span class="mx">$x$</span> 的阶为<strong>无穷</strong>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-power.html">群的整数幂</a> · <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.module">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.module.html">模</a><span class="an-en" lang="en">Module</span><code>def.module</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环、<span class="mx">$M$</span> 是<strong>阿贝尔群</strong>。称 <span class="mx">$M$</span> 是一个 <strong><span class="mx">$A$</span>-模</strong>，如果给定了一个映射</p><div class="mx mx-d">$$A \times M \longrightarrow M, \qquad (a, m) \longmapsto a \cdot m,$$</div><p>满足 <span class="mx">$a(bm) = (ab)m$</span>、<span class="mx">$(a + b)m = am + bm$</span>、<span class="mx">$a(m + n) = am + an$</span>、<span class="mx">$1 \cdot m = m$</span>。</p><p>保持这个作用的加法群同态叫 <strong><span class="mx">$A$</span>-模同态</strong>：<span class="mx">$f(am) = a f(m)$</span>。全体 <span class="mx">$A$</span>-模与模同态构成范畴 <span class="mx">$A\text{-}\mathbf{Mod}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="def.ordered-field">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ordered-field.html">有序域</a><span class="an-en" lang="en">Ordered field</span><code>def.ordered-field</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(F, +, \cdot)$</span> 是<strong>域</strong>，<span class="mx">$\le$</span> 是 <span class="mx">$F$</span> 上的<strong>全序</strong>（偏序，且任意两元可比）。若 <span class="mx">$\le$</span> 与两个运算<strong>相容</strong>：</p><div class="mx mx-d">$$a \le b \implies a + c \le b + c, \qquad a \le b,\ 0 \le c \implies ac \le bc$$</div><p>则称 <span class="mx">$(F, +, \cdot, \le)$</span> 是一个<strong>有序域</strong>。照搬 <span class="mx">$\mathbb{Q}$</span> 上的说法：<span class="mx">$a &gt; 0$</span> 叫<strong>正元</strong>，<span class="mx">$a &lt; 0$</span> 叫<strong>负元</strong>；两者拼起来就是绝对值</p><div class="mx mx-d">$$|a| := \begin{cases} a, &amp; a \ge 0 \\ -a, &amp; a &lt; 0 \end{cases}$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.poset.html">偏序集</a></p>
+</li>
+<li class="an" id="def.quotient-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quotient-group.html">商群</a><span class="an-en" lang="en">Quotient group</span><code>def.quotient-group</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$N \trianglelefteq G$</span>。全体左陪集 <span class="mx">$\{\, gN : g \in G \,\}$</span> 记作 <span class="mx">$G/N$</span>，在上面定义</p><div class="mx mx-d">$$(g N) \cdot (g' N) := (g g') N.$$</div><p>正规性保证这个定义与代表元的选取无关，于是 <span class="mx">$G/N$</span> 成为一个群，叫<strong>商群</strong>。</p><p>自然映射 <span class="mx">$\pi : G \to G/N$</span>，<span class="mx">$g \mapsto gN$</span>，是满同态。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-subgroup.html">正规子群</a> · <a href="../nodes/def.quotient-set.html">商集与等价类</a></p>
+</li>
+<li class="an" id="def.ring-hom">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ring-hom.html">环同态</a><span class="an-en" lang="en">Ring homomorphism</span><code>def.ring-hom</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R, S$</span> 是含幺环。映射 <span class="mx">$f : R \to S$</span> 称为<strong>环同态</strong>，若 <span class="mx">$f(a+b) = f(a)+f(b), \qquad f(ab) = f(a)f(b), \qquad f(1_R) = 1_S$</span> 对一切 <span class="mx">$a, b \in R$</span> 成立。</p><p><strong>核</strong> <span class="mx">$\ker f := \{\, a \in R : f(a) = 0 \,\}$</span> 是 <span class="mx">$R$</span> 的<strong>理想</strong>；<strong>像</strong> <span class="mx">$\operatorname{im} f$</span> 是 <span class="mx">$S$</span> 的子环。<span class="mx">$f$</span> 单当且仅当 <span class="mx">$\ker f = 0$</span>；双射的环同态叫<strong>同构</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="ex.trivial-group">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.trivial-group.html">平凡群</a><span class="an-en" lang="en">Trivial group</span><code>ex.trivial-group</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>集合 <span class="mx">$\{e\}$</span> 配上唯一的运算 <span class="mx">$e \cdot e := e$</span> 是一个<strong>群</strong>，叫<strong>平凡群</strong>，常记 <span class="mx">$1$</span> 或 <span class="mx">$\{e\}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.subgroup.html">子群</a></p>
+</li>
+<li class="an" id="prop.group-basic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.group-basic.html">群的基本性质</a><span class="an-en" lang="en">Basic Properties of Groups</span><code>prop.group-basic</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群，<span class="mx">$a, b, c \in G$</span>。则：</p><p><strong>(i) 消去律</strong>：<span class="mx">$ab = ac \implies b = c$</span>，<span class="mx">$ba = ca \implies b = c$</span>；</p><p><strong>(ii) 逆的公式</strong>：<span class="mx">$(ab)^{-1} = b^{-1}a^{-1}$</span>，<span class="mx">$(a^{-1})^{-1} = a$</span>，<span class="mx">$e^{-1} = e$</span>；</p><p><strong>(iii)</strong> 对 <span class="mx">$m, n \in \mathbb{Z}$</span>：<span class="mx">$a^{m}a^{n} = a^{m+n}$</span>，<span class="mx">$(a^{m})^{n} = a^{mn}$</span>，<span class="mx">$a^{0} = e$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group.html">群</a> + <a href="../nodes/def.group-power.html">群的整数幂</a> <a class="pf" href="../proofs/imp.group-basic.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.automorphism-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.automorphism-group.html">自同构群</a><span class="an-en" lang="en">Automorphism group</span><code>def.automorphism-group</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群。<span class="mx">$G$</span> 到自身的同构 <span class="mx">$\sigma : G \to G$</span> 叫<strong>自同构</strong>；全体自同构在复合下构成群 <span class="mx">$\operatorname{Aut}(G) \le \operatorname{Sym}(G),$</span> 叫 <span class="mx">$G$</span> 的<strong>自同构群</strong>。</p><p>对 <span class="mx">$g \in G$</span>，映射 <span class="mx">$c_g(x) := gxg^{-1}$</span> 是自同构，叫<strong>内自同构</strong>；全体内自同构 <span class="mx">$\operatorname{Inn}(G) := \{\, c_g : g \in G \,\} \trianglelefteq \operatorname{Aut}(G)$</span> 构成正规子群，且 <span class="mx">$\operatorname{Inn}(G) \cong G/Z(G)$</span>。商 <span class="mx">$\operatorname{Out}(G) := \operatorname{Aut}(G)/\operatorname{Inn}(G)$</span> 叫<strong>外自同构群</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.group-hom.html">群同态、核与像</a></p>
+</li>
+<li class="an" id="def.characteristic">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.characteristic.html">域的特征</a><span class="an-en" lang="en">Characteristic of a Field</span><code>def.characteristic</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：给域配一个数，记「<span class="mx">$1$</span> 要加多少次才回到 <span class="mx">$0$</span>」。它决定了域里能不能做除法以外的「模 <span class="mx">$p$</span> 运算」，也决定素域是哪个。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.ring-hom.html">环同态</a></p>
+</li>
+<li class="an" id="def.field-of-fractions">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.field-of-fractions.html">分式域</a><span class="an-en" lang="en">Field of fractions</span><code>def.field-of-fractions</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是整环。在集合 <span class="mx">$A \times (A \setminus \{0\})$</span> 上定义 <span class="mx">$(a, s) \sim (b, t) \iff a t = b s .$</span> 这是等价关系；商集记 <span class="mx">$\operatorname{Frac}(A)$</span>，元素写成 <span class="mx">$\frac{a}{s}$</span>，按 <span class="mx">$\frac{a}{s} + \frac{b}{t} := \frac{a t + b s}{s t}, \qquad \frac{a}{s} \cdot \frac{b}{t} := \frac{a b}{s t}$</span> 构成<strong>域</strong>，叫 <span class="mx">$A$</span> 的<strong>分式域</strong>。映射 <span class="mx">$a \mapsto \frac{a}{1}$</span> 是单环同态。</p><p><strong>泛性质</strong>：若 <span class="mx">$K$</span> 是域且 <span class="mx">$\varphi : A \to K$</span> 是单环同态，则存在唯一域同态 <span class="mx">$\bar\varphi : \operatorname{Frac}(A) \to K$</span> 使 <span class="mx">$\bar\varphi(a/1) = \varphi(a)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.ring-hom.html">环同态</a></p>
+</li>
+<li class="an" id="def.free-group-universal">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.free-group-universal.html">自由群的泛性质</a><span class="an-en" lang="en">Universal property of free groups</span><code>def.free-group-universal</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是集合，<span class="mx">$F(S)$</span> 是自由群，<span class="mx">$\iota:S\to F(S)$</span> 是包含。对任意群 <span class="mx">$G$</span> 与任意映射 <span class="mx">$f:S\to G$</span>，存在唯一的群同态 <span class="mx">$\tilde f:F(S)\to G$</span> 使 <span class="mx">$\tilde f\circ\iota=f$</span>。等价地，<span class="mx">$\operatorname{Hom}_{\mathbf{Grp}}(F(S),G)\cong\operatorname{Hom}_{\mathbf{Set}}(S,U(G))$</span>，其中 <span class="mx">$U$</span> 是遗忘函子。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.free-group.html">自由群</a> · <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="def.ideal">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ideal.html">理想</a><span class="an-en" lang="en">Ideal</span><code>def.ideal</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是环。子集 <span class="mx">$I \subseteq A$</span> 叫<strong>（双边）理想</strong>，如果 <span class="mx">$(I, +)$</span> 是加法子群，并且对一切 <span class="mx">$a \in A$</span>、<span class="mx">$x \in I$</span> 有</p><div class="mx mx-d">$$a x \in I, \qquad x a \in I.$$</div><p>（只要求 <span class="mx">$a x \in I$</span> 的叫<strong>左理想</strong>，只要求 <span class="mx">$x a \in I$</span> 的叫<strong>右理想</strong>；交换环里三者一致。）</p><p>商环的构造（商集、运算良定义与泛性质）单独成节点，见 <a class="pn-xlink" data-xlink="def.quotient-ring" href="#" title="def.quotient-ring">商环</a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ring-hom.html">环同态</a> <a class="pf" href="../proofs/dep.ringhom-ideal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.quotient-group.html">商群</a></p>
+</li>
+<li class="an" id="def.module-hom">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.module-hom.html">模同态</a><span class="an-en" lang="en">Module homomorphism</span><code>def.module-hom</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环，<span class="mx">$M, N$</span> 是 <span class="mx">$A$</span>-模。映射 <span class="mx">$f : M \to N$</span> 称为 <strong><span class="mx">$A$</span>-模同态</strong>，若 <span class="mx">$f(m + m') = f(m) + f(m'), \qquad f(a m) = a f(m)$</span> 对一切 <span class="mx">$m, m' \in M$</span>、<span class="mx">$a \in A$</span> 成立。</p><p>全体 <span class="mx">$A$</span>-模同态记 <span class="mx">$\operatorname{Hom}_A(M, N)$</span>，在逐点加法下是阿贝尔群。核 <span class="mx">$\ker f$</span> 与像 <span class="mx">$\operatorname{im} f$</span> 都是子模；<span class="mx">$f$</span> 是同构 <span class="mx">$\iff$</span> 双射。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a></p>
+</li>
+<li class="an" id="def.nilpotent-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.nilpotent-group.html">幂零群</a><span class="an-en" lang="en">Nilpotent group</span><code>def.nilpotent-group</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群。归纳定义<strong>下中心列</strong> <span class="mx">$\gamma_0 = G, \qquad \gamma_{i+1} = [G, \gamma_i] = \langle\, [g, x] : g \in G,\ x \in \gamma_i \,\rangle .$</span> 若存在 <span class="mx">$c \ge 0$</span> 使 <span class="mx">$\gamma_c = \{e\}$</span>，称 <span class="mx">$G$</span> 是<strong>幂零群</strong>；最小的这样的 <span class="mx">$c$</span> 叫 <span class="mx">$G$</span> 的<strong>幂零类</strong>。</p><p>等价地，<strong>上中心列</strong> <span class="mx">$Z_0 = \{e\}$</span>、<span class="mx">$Z_{i+1}/Z_i := Z(G/Z_i)$</span> 在有限步到达 <span class="mx">$G$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.commutator-subgroup.html">换位子群</a></p>
+</li>
+<li class="an" id="prop.abelianization">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.abelianization.html">交换化</a><span class="an-en" lang="en">Abelianization</span><code>prop.abelianization</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p><strong>交换化</strong>函子</p><div class="mx mx-d">$$(-)^{\mathrm{ab}} : \mathbf{Grp} \longrightarrow \mathbf{Ab}, \qquad G \longmapsto G^{\mathrm{ab}} := G / [G, G]$$</div><p>是含入函子 <span class="mx">$\mathbf{Ab} \hookrightarrow \mathbf{Grp}$</span> 的<strong>左伴随</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.commutator-subgroup.html">换位子群</a> + <a href="../nodes/def.quotient-group.html">商群</a> + <a href="../nodes/def.group-hom.html">群同态、核与像</a> <a class="pf" href="../proofs/imp.abelianization.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.quotient-group.html">商群</a> · <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="prop.zmod-is-ab">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.zmod-is-ab.html">Z-模就是阿贝尔群</a><span class="an-en" lang="en">Z-Modules Are Abelian Groups</span><code>prop.zmod-is-ab</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbb{Z}\text{-}\mathbf{Mod} \cong \mathbf{Ab}$</span>（范畴<strong>同构</strong>）；<span class="mx">$\mathbb{Z}\text{-}\mathbf{Alg} \cong \mathbf{Rng}$</span>；</p><p>更一般地 <span class="mx">$k\text{-}\mathbf{Alg} \simeq k\backslash\mathbf{Rng}$</span> 的全子范畴（要求 <span class="mx">$k$</span> 的像落在中心里）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.subcategory.html">子范畴</a></p>
+</li>
+<li class="an" id="thm.first-iso">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a><span class="an-en" lang="en">First isomorphism theorem</span><code>thm.first-iso</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi : G \to G'$</span> 是<strong>群同态</strong>。则 <span class="mx">$\varphi$</span> 诱导出同构</p><div class="mx mx-d">$$G \big/ \ker\varphi \;\cong\; \operatorname{im}\varphi, \qquad g \ker\varphi \;\longmapsto\; \varphi(g).$$</div><p>特别地：<strong>满同态的像就是商群</strong>（<span class="mx">$\varphi$</span> 满时 <span class="mx">$G/\ker\varphi \cong G'$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.quotient-group.html">商群</a> + <a href="../nodes/def.normal-subgroup.html">正规子群</a> + <a href="../nodes/def.group-hom.html">群同态、核与像</a> <a class="pf" href="../proofs/imp.first-iso.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-group.html">商群</a> · <a href="../nodes/def.normal-subgroup.html">正规子群</a> · <a href="../nodes/def.group-hom.html">群同态、核与像</a></p>
+</li>
+<li class="an" id="def.inner-automorphism">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.inner-automorphism.html">内自同构</a><span class="an-en" lang="en">Inner automorphism</span><code>def.inner-automorphism</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群，<span class="mx">$g \in G$</span>。映射 <span class="mx">$c_g : G \to G, \qquad c_g(x) := g x g^{-1}$</span> 是 <span class="mx">$G$</span> 的自同构，称为由 <span class="mx">$g$</span> 决定的<strong>内自同构</strong>。全体内自同构 <span class="mx">$\operatorname{Inn}(G) := \{\, c_g : g \in G \,\}$</span> 在复合下构成群，且 <span class="mx">$\operatorname{Inn}(G) \cong G/Z(G)$</span>、<span class="mx">$\operatorname{Inn}(G) \trianglelefteq \operatorname{Aut}(G)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.automorphism-group.html">自同构群</a> · <a href="../nodes/def.group-action.html">群作用</a></p>
+</li>
+<li class="an" id="def.principal-ideal">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.principal-ideal.html">主理想</a><span class="an-en" lang="en">Principal ideal</span><code>def.principal-ideal</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺交换环，<span class="mx">$a \in A$</span>。集合 <span class="mx">$(a) := aA := \{\, a x : x \in A \,\}$</span> 是 <span class="mx">$A$</span> 的理想，称为由 <span class="mx">$a$</span> 生成的<strong>主理想</strong>。若理想 <span class="mx">$I$</span> 对某个 <span class="mx">$a$</span> 有 <span class="mx">$I = (a)$</span>，称 <span class="mx">$I$</span> 是<strong>主理想</strong>。</p><p>若环 <span class="mx">$A$</span> 的每个理想都是主理想，称 <span class="mx">$A$</span> 是<strong>主理想整环</strong>（PID，另见 <a class="pn-xlink" data-xlink="def.pid" href="#" title="def.pid">主理想整环</a>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a></p>
+</li>
+<li class="an" id="def.quotient-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quotient-ring.html">商环</a><span class="an-en" lang="en">Quotient ring</span><code>def.quotient-ring</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是环，<span class="mx">$I \subseteq A$</span> 是理想。在加法商群 <span class="mx">$A/I$</span> 上定义 <span class="mx">$(a+I)+(b+I) := (a+b)+I, \qquad (a+I)(b+I) := ab+I .$</span> 这两个运算良定义，使 <span class="mx">$A/I$</span> 成为环，称为<strong>商环</strong>；商映射 <span class="mx">$\pi : A \to A/I$</span>、<span class="mx">$\pi(a) = a+I$</span> 是环同态，且 <span class="mx">$\ker \pi = I$</span>。</p><p><strong>泛性质</strong>：若 <span class="mx">$f : A \to B$</span> 是环同态且 <span class="mx">$f(I) = 0$</span>，则存在唯一环同态 <span class="mx">$\bar f : A/I \to B$</span> 使 <span class="mx">$\bar f \circ \pi = f$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a> · <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.polynomial-ring.html">多项式环</a> · <a href="../nodes/def.ring-hom.html">环同态</a></p>
+</li>
+<li class="an" id="ex.finite-field">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.finite-field.html">有限域 F_p</a><span class="an-en" lang="en">Finite field</span><code>ex.finite-field</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是素数，则 <span class="mx">$\mathbb{F}_{p} := \mathbb{Z}/p\mathbb{Z}$</span> 在模 <span class="mx">$p$</span> 的加法与乘法下是一个<strong>域</strong>，恰有 <span class="mx">$p$</span> 个元素。</p><p>一般地，对素数幂 <span class="mx">$q = p^{n}$</span> 存在（且在同构意义下唯一）含 <span class="mx">$q$</span> 个元素的域 <span class="mx">$\mathbb{F}_{q}$</span>； 例如 <span class="mx">$\mathbb{F}_{4} = \mathbb{F}_{2}[x]/(x^{2} + x + 1)$</span> —— 因为 <span class="mx">$x^{2} + x + 1$</span> 在 <span class="mx">$\mathbb{F}_{2}$</span> 上没有根，所以它不可约，商是域。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.ideal.html">理想</a></p>
+</li>
+<li class="an" id="prop.ring-localization">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/prop.ring-localization.html">环的局部化 W⁻¹R</a><span class="an-en" lang="en">Localization of a ring</span><code>prop.ring-localization</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>交换环</strong>，<span class="mx">$W \subseteq R$</span> 是<strong>乘性子集</strong>（<span class="mx">$1 \in W$</span>，且 <span class="mx">$f, g \in W \implies fg \in W$</span>）。</p><p>把 <span class="mx">$R$</span> 看作<strong>单对象范畴</strong>：唯一对象 <span class="mx">$\ast$</span>，<span class="mx">$\operatorname{Hom}(\ast, \ast) = R$</span>，复合就是乘法。它关于 <span class="mx">$W$</span> 的局部化记作</p><div class="mx mx-d">$$W^{-1}R,$$</div><p>元素写成<strong>分式</strong> <span class="mx">$r/w$</span>（<span class="mx">$r \in R$</span>、<span class="mx">$w \in W$</span>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.localization.html">局部化</a></p>
+</li>
+<li class="an" id="def.maximal-ideal">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.maximal-ideal.html">极大理想</a><span class="an-en" lang="en">Maximal ideal</span><code>def.maximal-ideal</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺交换环，<span class="mx">$M \subset A$</span> 是真理想。称 <span class="mx">$M$</span> 是<strong>极大理想</strong>，若不存在理想 <span class="mx">$J$</span> 使 <span class="mx">$M \subset J \subset A.$</span> 等价地，商环 <span class="mx">$A/M$</span> 是<strong>域</strong>（见 <a class="pn-xlink" data-xlink="def.quotient-ring" href="#" title="def.quotient-ring">商环</a>）。每个真理想都含于某个极大理想（用 Zorn 引理）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a> · <a href="../nodes/def.quotient-ring.html">商环</a></p>
+</li>
+<li class="an" id="prop.ideal-basic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ideal-basic.html">理想的运算与商环泛性质</a><span class="an-en" lang="en">Operations on Ideals and Quotient Rings</span><code>prop.ideal-basic</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是环，<span class="mx">$I, J \subseteq A$</span> 是理想。则：</p><p><strong>(i)</strong> <span class="mx">$I \cap J$</span> 与</p><div class="mx mx-d">$$I + J := \{\, x + y : x \in I,\ y \in J \,\}$$</div><p>都是理想；<span class="mx">$I + J$</span> 是包含 <span class="mx">$I \cup J$</span> 的<strong>最小</strong>理想；</p><p><strong>(ii)</strong> 有限和组成的集合</p><div class="mx mx-d">$$IJ := \left\{ \sum_{k=1}^{n} x_k y_k : x_k \in I,\ y_k \in J,\ n \ge 0 \right\}$$</div><p>是理想，且 <span class="mx">$IJ \subseteq I \cap J$</span>；</p><p><strong>(iii) 商环的泛性质</strong>：若 <span class="mx">$\varphi : A \to B$</span> 是环同态且 <span class="mx">$\varphi(I) = 0$</span>，则存在<strong>唯一</strong>的环同态 <span class="mx">$\bar{\varphi} : A/I \to B$</span> 使 <span class="mx">$\bar{\varphi} \circ \pi = \varphi$</span>，其中 <span class="mx">$\pi : A \to A/I$</span> 是商映射。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ideal.html">理想</a> + <a href="../nodes/def.ring.html">环</a> <a class="pf" href="../proofs/imp.ideal-basic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring-hom.html">环同态</a> · <a href="../nodes/def.quotient-ring.html">商环</a></p>
+</li>
+<li class="an" id="def.module-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.module-category.html">模范畴</a><span class="an-en" lang="en">Category of modules</span><code>def.module-category</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环。<strong>左 <span class="mx">$A$</span>-模范畴</strong> <span class="mx">$A\text{-}\mathbf{Mod}$</span> 的对象是左 <span class="mx">$A$</span>-模，态射是 <span class="mx">$A$</span>-线性映射，复合与单位逐点定义。</p><p>右 <span class="mx">$A$</span>-模构成 <span class="mx">$\mathbf{Mod}\text{-}A$</span>；<span class="mx">$A$</span> 交换时两者等价。极限：积=直积、终对象=零模、等化子=核、拉回=纤维积；余极限：余积=直和、始对象=零模、余等化子=商模、推出=粘合。它满足 AB3/AB4/AB4*/AB5；本图不写 AB6、不写 AB3*。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.linear-map.html">线性映射</a> · <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.abelian-group.html">阿贝尔群</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.module-hom.html">模同态</a></p>
+</li>
+<li class="an" id="def.prime-ideal">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.prime-ideal.html">素理想</a><span class="an-en" lang="en">Prime ideal</span><code>def.prime-ideal</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺交换环，<span class="mx">$P \subset A$</span> 是真理想。称 <span class="mx">$P$</span> 是<strong>素理想</strong>，若 <span class="mx">$a b \in P \implies a \in P \ \text{or}\ b \in P \qquad (a, b \in A).$</span> 等价地，商环 <span class="mx">$A/P$</span> 是<strong>整环</strong>（见 <a class="pn-xlink" data-xlink="def.quotient-ring" href="#" title="def.quotient-ring">商环</a>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.maximal-ideal.html">极大理想</a> <a class="pf" href="../proofs/imp.maximal-prime.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a> · <a href="../nodes/def.quotient-ring.html">商环</a></p>
+</li>
+<li class="an" id="def.dihedral-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dihedral-group.html">二面体群</a><span class="an-en" lang="en">Dihedral group</span><code>def.dihedral-group</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n\ge 3$</span>。<strong>二面体群</strong> <span class="mx">$D_{n}$</span> 是正 <span class="mx">$n$</span> 边形的对称群，阶为 <span class="mx">$2n$</span>，由旋转 <span class="mx">$r$</span>（转角 <span class="mx">$2\pi/n$</span>）与一个反射 <span class="mx">$s$</span> 生成，满足关系 <span class="mx">$r^{n}=1$</span>、<span class="mx">$s^{2}=1$</span>、<span class="mx">$srs=r^{-1}$</span>。等价地，<span class="mx">$D_{n}=\langle r,s\mid r^{n}=s^{2}=1,\ srs=r^{-1}\rangle$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.semidirect-product.html">半直积</a> · <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/thm.class-equation.html">类方程</a></p>
+</li>
+<li class="an" id="def.submodule">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.submodule.html">子模</a><span class="an-en" lang="en">Submodule</span><code>def.submodule</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环，<span class="mx">$M$</span> 是 <span class="mx">$A$</span>-模。加法子群 <span class="mx">$N \subseteq M$</span> 若满足 <span class="mx">$a \cdot n \in N \qquad \text{for all } a \in A,\ n \in N,$</span> 则称 <span class="mx">$N$</span> 是 <span class="mx">$M$</span> 的 <strong><span class="mx">$A$</span>-子模</strong>。等价地，<span class="mx">$N$</span> 在限制作用下本身是 <span class="mx">$A$</span>-模，且包含映射 <span class="mx">$N \hookrightarrow M$</span> 是模同态。</p><p>模同态的核与像都是子模；<span class="mx">$A$</span> 的左理想正是左 <span class="mx">$A$</span>-模 <span class="mx">$A$</span> 的子模。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.module-hom.html">模同态</a> <a class="pf" href="../proofs/dep.modulehom-submodule.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.kernel-image-vs.html">核与像</a></p>
+</li>
+<li class="an" id="prop.prime-ideal">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.prime-ideal.html">素理想与极大理想</a><span class="an-en" lang="en">Prime and Maximal Ideals</span><code>prop.prime-ideal</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺交换环，<span class="mx">$P, M \subset A$</span> 是<strong>真理想</strong>（proper；若允许 <span class="mx">$P = A$</span>，则「<span class="mx">$A/P$</span> 是整环」失效；若允许 <span class="mx">$M = A$</span>，「极大」也失效）。</p><p>素理想与极大理想的定义分别见 <a class="pn-xlink" data-xlink="def.prime-ideal" href="#" title="def.prime-ideal">素理想</a>、<a class="pn-xlink" data-xlink="def.maximal-ideal" href="#" title="def.maximal-ideal">极大理想</a>。</p><p><strong>(i)</strong> <span class="mx">$P$</span> 是素理想 <span class="mx">$\iff$</span> <span class="mx">$A/P$</span> 是<strong>整环</strong>。</p><p><strong>(ii)</strong> <span class="mx">$M$</span> 是极大理想 <span class="mx">$\iff$</span> <span class="mx">$A/M$</span> 是<strong>域</strong>。</p><p><strong>(iii)</strong> 极大 <span class="mx">$\implies$</span> 素（<span class="mx">$A/M$</span> 是域 <span class="mx">$\implies$</span> 是整环）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.ideal-basic.html">理想的运算与商环泛性质</a> + <a href="../nodes/def.ideal.html">理想</a> <a class="pf" href="../proofs/imp.prime-ideal.html" title="证明 · proof">⊢</a> · <a href="../nodes/lem.zorn.html">Zorn 引理</a> <a class="pf" href="../proofs/imp.zorn-maximal-ideal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-ring.html">商环</a> · <a href="../nodes/def.prime-ideal.html">素理想</a> · <a href="../nodes/def.maximal-ideal.html">极大理想</a></p>
+</li>
+<li class="an" id="def.quotient-module">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quotient-module.html">商模</a><span class="an-en" lang="en">Quotient module</span><code>def.quotient-module</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环，<span class="mx">$M$</span> 是 <span class="mx">$A$</span>-模，<span class="mx">$N \subseteq M$</span> 是子模。在加法商群 <span class="mx">$M/N$</span> 上定义 <span class="mx">$(m + N) + (m' + N) := (m + m') + N, \qquad a(m + N) := a m + N .$</span> 这两个运算良定义，使 <span class="mx">$M/N$</span> 成为 <span class="mx">$A$</span>-模，叫<strong>商模</strong>；商映射 <span class="mx">$\pi : M \to M/N$</span> 是模同态，<span class="mx">$\ker \pi = N$</span>。</p><p><strong>泛性质</strong>：若 <span class="mx">$f : M \to L$</span> 是模同态且 <span class="mx">$f(N) = 0$</span>，则存在唯一模同态 <span class="mx">$\bar f : M/N \to L$</span> 使 <span class="mx">$\bar f \circ \pi = f$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.submodule.html">子模</a> · <a href="../nodes/def.module-hom.html">模同态</a></p>
+</li>
+<li class="an" id="prop.module-tensor-universal">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.module-tensor-universal.html">张量积对双线性映射万有</a><span class="an-en" lang="en">Universal Property of the Tensor Product</span><code>prop.module-tensor-universal</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>张量积 <span class="mx">$M \otimes_{\mathbb{Z}} N$</span>（resp. <span class="mx">$M \otimes_{k} N$</span>）对 <span class="mx">$\mathbb{Z}$</span>-双线性（resp. <span class="mx">$k$</span>-双线性）映射<strong>万有</strong>：</p><div class="mx mx-d">$$\operatorname{Bil}_{\mathbb{Z}}(M \times N,\ P) \;\cong\; \operatorname{Hom}_{\mathbb{Z}}\bigl(M \otimes_{\mathbb{Z}} N,\ P\bigr),$$</div><p>左边的双线性映射与右边的群同态一一对应。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.tensor-module.html">张量积</a> + <a href="../nodes/def.module.html">模</a> + <a href="../nodes/def.module-hom.html">模同态</a> <a class="pf" href="../proofs/imp.module-tensor-universal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.tensor-module.html">张量积</a></p>
+</li>
+<li class="an" id="prop.ring-tensor-coproduct">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a><span class="an-en" lang="en">Fiber Coproducts of Commutative Rings Are Tensor Products</span><code>prop.ring-tensor-coproduct</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>在<strong>交换环</strong>范畴里，沿 <span class="mx">$A \to B$</span>、<span class="mx">$A \to C$</span> 的<strong>纤维余积</strong>（推出）是 <span class="mx">$B \otimes_{A} C$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ring.html">环</a> + <a href="../nodes/def.tensor-module.html">张量积</a> + <a href="../nodes/def.ring-hom.html">环同态</a> <a class="pf" href="../proofs/imp.ring-tensor-coproduct.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">11</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.ringhom-ideal.html">dep.ringhom-ideal</a> <span class="pf-rel"><a href="../nodes/def.ring-hom.html">环同态</a> <span class="op">⟹</span> <a href="../nodes/def.ideal.html">理想</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.modulehom-submodule.html">dep.modulehom-submodule</a> <span class="pf-rel"><a href="../nodes/def.module-hom.html">模同态</a> <span class="op">⟹</span> <a href="../nodes/def.submodule.html">子模</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.maximal-prime.html">imp.maximal-prime</a> <span class="pf-rel"><a href="../nodes/def.maximal-ideal.html">极大理想</a> <span class="op">⟹</span> <a href="../nodes/def.prime-ideal.html">素理想</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.abelianization.html">imp.abelianization</a> <span class="pf-rel"><a href="../nodes/def.commutator-subgroup.html">换位子群</a> <span class="op">+</span> <a href="../nodes/def.quotient-group.html">商群</a> <span class="op">+</span> <a href="../nodes/def.group-hom.html">群同态、核与像</a> <span class="op">⟹</span> <a href="../nodes/prop.abelianization.html">交换化</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.module-tensor-universal.html">imp.module-tensor-universal</a> <span class="pf-rel"><a href="../nodes/def.tensor-module.html">张量积</a> <span class="op">+</span> <a href="../nodes/def.module.html">模</a> <span class="op">+</span> <a href="../nodes/def.module-hom.html">模同态</a> <span class="op">⟹</span> <a href="../nodes/prop.module-tensor-universal.html">张量积对双线性映射万有</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.group-basic.html">imp.group-basic</a> <span class="pf-rel"><a href="../nodes/def.group.html">群</a> <span class="op">+</span> <a href="../nodes/def.group-power.html">群的整数幂</a> <span class="op">⟹</span> <a href="../nodes/prop.group-basic.html">群的基本性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ideal-basic.html">imp.ideal-basic</a> <span class="pf-rel"><a href="../nodes/def.ideal.html">理想</a> <span class="op">+</span> <a href="../nodes/def.ring.html">环</a> <span class="op">⟹</span> <a href="../nodes/prop.ideal-basic.html">理想的运算与商环泛性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.prime-ideal.html">imp.prime-ideal</a> <span class="pf-rel"><a href="../nodes/prop.ideal-basic.html">理想的运算与商环泛性质</a> <span class="op">+</span> <a href="../nodes/def.ideal.html">理想</a> <span class="op">⟹</span> <a href="../nodes/prop.prime-ideal.html">素理想与极大理想</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.zorn-maximal-ideal.html">imp.zorn-maximal-ideal</a> <span class="pf-rel"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/prop.prime-ideal.html">素理想与极大理想</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ring-tensor-coproduct.html">imp.ring-tensor-coproduct</a> <span class="pf-rel"><a href="../nodes/def.ring.html">环</a> <span class="op">+</span> <a href="../nodes/def.tensor-module.html">张量积</a> <span class="op">+</span> <a href="../nodes/def.ring-hom.html">环同态</a> <span class="op">⟹</span> <a href="../nodes/prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.first-iso.html">imp.first-iso</a> <span class="pf-rel"><a href="../nodes/def.quotient-group.html">商群</a> <span class="op">+</span> <a href="../nodes/def.normal-subgroup.html">正规子群</a> <span class="op">+</span> <a href="../nodes/def.group-hom.html">群同态、核与像</a> <span class="op">⟹</span> <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="order.choice.html">← 选择原理</a><a href="./">目录 Atlas</a><a href="algebra.vectorspace.html">向量空间与基 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

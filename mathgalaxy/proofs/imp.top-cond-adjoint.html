@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>忠实、限制到 全忠实 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧生成空间 + 凝聚态集 + 紧生成空间是余反射子范畴 ⟹ Top 与 Cond 的伴随。underlineX 是凝聚态集。 对任一点集 S ， underlineX(S) = C(S, X) ； C(-, X) 把 CHaus 里的有限不交并变成有限积、把商变成核（连续映射在无交…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.top-cond-adjoint.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp.top-cond-adjoint</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.top-cond-adjoint</code></p>
+  <h1><span class="mx">$\mathbf{Top} \to \mathrm{Cond}$</span> 忠实、限制到 <span class="mx">$k\mathbf{Top}$</span> 全忠实</h1>
+  <p class="pf-rel big"><a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/prop.cg-coreflective.html">紧生成空间是余反射子范畴</a> <span class="op">⟹</span> <a href="../nodes/thm.top-cond-adjoint.html">Top 与 Cond 的伴随</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="an-en" lang="en">Compactly generated</span> <code>def.compactly-generated</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>紧生成的</strong>（也叫 <strong><span class="mx">$k$</span>-空间</strong>），如果它是紧 Hausdorff 空间的余极限。</p><p>等价地：<span class="mx">$X$</span> 的拓扑由「从紧 Hausdorff 空间进来的连续映射」完全决定 —— <span class="mx">$Y \subseteq X$</span> 是开（闭）集 <span class="mx">$\iff$</span> 对每个紧 Hausdorff 空间 <span class="mx">$S$</span> 与每个连续映射 <span class="mx">$f : S \to X$</span>，<span class="mx">$f^{-1}(Y)$</span> 在 <span class="mx">$S$</span> 中开（闭）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="an-en" lang="en">Condensed set</span> <code>def.condensed-set</code>
+  <div class="an-stm"><p><strong>凝聚态集</strong>是 <span class="mx">$\mathbf{CHaus}$</span> 上的（集合值）<strong>层</strong>。其范畴记</p><div class="mx mx-d">$$\mathrm{Cond} \;:=\; \widehat{\mathbf{CHaus}}$$</div><p>这里 <span class="mx">$\mathbf{CHaus}$</span> 配的是它的<strong>预标准拓扑</strong>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cg-coreflective.html">紧生成空间是余反射子范畴</a> <span class="an-en" lang="en">Compactly generated spaces form a coreflective subcategory</span> <code>prop.cg-coreflective</code>
+  <div class="an-stm"><p>紧生成空间构成的范畴 <span class="mx">$k\mathbf{Top}$</span> 是 <span class="mx">$\mathbf{Top}$</span> 的<strong>余反射子范畴</strong>：含入函子 <span class="mx">$i : k\mathbf{Top} \hookrightarrow \mathbf{Top}$</span> 有<strong>右</strong>伴随</p><div class="mx mx-d">$$k : \mathbf{Top} \longrightarrow k\mathbf{Top}, \qquad X \mapsto kX$$</div><p>即 <span class="mx">$i \dashv k$</span>。<span class="mx">$kX$</span> 与 <span class="mx">$X$</span> 有同一个集合，拓扑换成 <span class="mx">$k$</span>-拓扑。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.top-cond-adjoint.html">Top 与 Cond 的伴随</a> <span class="an-en" lang="en">Adjunction between Topological Spaces and Condensed Sets</span> <code>thm.top-cond-adjoint</code>
+  <div class="an-stm"><p>函子</p><div class="mx mx-d">$$\mathbf{Top} \longrightarrow \mathrm{Cond}, \qquad X \mapsto \underline{X},\quad \underline{X}(S) := C(S, X)$$</div><p>是<strong>忠实</strong>的，并且有右伴随 <span class="mx">$X \mapsto X(\cdot)$</span>。限制到<strong>紧生成空间</strong>的满子范畴上时，它变成<strong>全忠实</strong>的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><span class="mx">$\underline{X}$</span> 是凝聚态集。</strong> 对任一点集 <span class="mx">$S$</span>，<span class="mx">$\underline{X}(S) = C(S, X)$</span>；<span class="mx">$C(-, X)$</span> 把 <span class="mx">$\mathbf{CHaus}$</span> 里的<strong>有限不交并</strong>变成有限积、把<strong>商</strong>变成核（连续映射在无交并上与商上都是逐块决定的）。</p><p>由凝聚态集的两条判据，<span class="mx">$\underline{X}$</span> 是凝聚态集。</p><p>∎</p><p><strong>伴随。</strong> 函子 <span class="mx">$X \mapsto \underline{X}$</span> 与 <span class="mx">$Z \mapsto Z(\cdot)$</span> 之间要给出</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathrm{Cond}}(\underline{X}, Z) \;\cong\; \operatorname{Hom}_{\mathbf{Top}}\bigl(X, Z(\cdot)\bigr)$$</div><p>而 <span class="mx">$\operatorname{Hom}_{\mathrm{Cond}}(\underline{X}, Z) = \operatorname{Nat}(C(-,X), Z)$</span>，按米田式的计算，它正是「在 <span class="mx">$S = \ast$</span> 处的取值」加上自然性 —— 也就是 <span class="mx">$Z(\cdot) = Z(\ast)$</span> 上的一个元素，并且与所有 <span class="mx">$\underline{X}(S) = C(S,X)$</span> 相容。</p><p>这恰恰是「从 <span class="mx">$X$</span> 出发的连续映射」，两边一一对应。</p><p>∎</p><p><strong>忠实。</strong> 由上面的伴随式取 <span class="mx">$Z = \underline{Y}$</span>：</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathrm{Cond}}(\underline{X}, \underline{Y}) \;\cong\; \operatorname{Hom}_{\mathbf{Top}}\bigl(X, \underline{Y}(\cdot)\bigr)$$</div><p>而关键的一步是：<strong><span class="mx">$\underline{Y}(\cdot) \cong kY$</span></strong>（把 <span class="mx">$Y$</span> 换成它的 <span class="mx">$k$</span>-化，拓扑可能变细）。于是</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathrm{Cond}}(\underline{X}, \underline{Y}) \;\cong\; \operatorname{Hom}_{\mathbf{Top}}(X, kY) \;\cong\; \operatorname{Hom}_{k\mathbf{Top}}(kX, kY)$$</div><p>（最后一个同构因为 <span class="mx">$k\mathbf{Top}$</span> 是余反射子范畴，<span class="mx">$k$</span> 是含入的右伴随：<span class="mx">$kX$</span> 处的映射等同于一切从 <span class="mx">$X$</span> 出发射入紧生成空间的映射。）</p><p>当 <span class="mx">$X$</span> 本身紧生成时 <span class="mx">$kX = X$</span>，上式就是 <span class="mx">$\operatorname{Hom}_{\mathrm{Cond}}(\underline{X}, \underline{Y}) \cong \operatorname{Hom}_{k\mathbf{Top}}(X, kY)$</span>，逐对 <span class="mx">$X, Y$</span> 都是双射 —— <strong>限制到 <span class="mx">$k\mathbf{Top}$</span> 上全忠实</strong>。</p><p>对一般 <span class="mx">$X$</span>，<span class="mx">$X \to kX$</span> 是同一集合上的恒等映射，所以函子在态射层仍是单射 —— <strong>在 <span class="mx">$\mathbf{Top}$</span> 上忠实</strong>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>一句话记住：<strong>「拓扑空间 <span class="mx">$\to$</span> 凝聚态集」这件事丢掉的东西，正好就是 <span class="mx">$k$</span>-化丢掉的东西。</strong> 所以在 <span class="mx">$k\mathbf{Top}$</span> 上它不丢信息。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.top-cond-adjoint">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.top-cond-adjoint.html#e-imp.top-cond-adjoint">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.top-cond-adjoint.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

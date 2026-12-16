@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cond-slice-topos-morphism · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：拓扑斯 + 层 + 纤维积 / 纤维余积 + 凝聚态集 ⟹ Cond/X 到开集拓扑斯的态射。构造基础：有了这两个方向， Cond/X 上的上同调才能被 Open(X) 上的层上同调逼近。 证明。 先看两个函子都有定义：逆像把 Y ∈ Cond/X 送到预层 U ↦ Hom/X(u…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cond-slice-topos-morphism.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp.cond-slice-topos-morphism</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cond-slice-topos-morphism</code></p>
+  <h1><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">⟹</span> <a href="../nodes/prop.cond-slice-topos-morphism.html">Cond/X 到开集拓扑斯的态射</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">⟹</span> <a href="../nodes/prop.cond-slice-topos-morphism.html">Cond/X 到开集拓扑斯的态射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.topos.html">拓扑斯</a> <span class="an-en" lang="en">Topos</span> <code>def.topos</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{T}$</span> 叫<strong>拓扑斯</strong>，如果</p><ol><li value="1">存在一个<strong>小</strong>的生成元集；</li><li value="2">有限极限存在；</li><li value="3">余积存在，并且是不交的、万有的（等价地说：所有余极限存在）；</li><li value="4">等价关系是有效的且万有的。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sheaf.html">层</a> <span class="an-en" lang="en">Sheaf</span> <code>def.sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是景，<span class="mx">$F : \mathcal{C}^{\mathrm{op}} \to \mathbf{Set}$</span> 是预层。</p><ul><li><span class="mx">$F$</span> 叫<strong>分离的</strong>，如果对每个 <span class="mx">$X$</span> 与每个 <span class="mx">$R \in J(X)$</span>，限制映射</li></ul><div class="mx mx-d">$$\operatorname{Hom}(h_{X}, F) \longrightarrow \operatorname{Hom}(R, F)$$</div><p>是<strong>单射</strong>；</p><ul><li><span class="mx">$F$</span> 叫<strong>层</strong>，如果这个映射是<strong>双射</strong>。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="an-en" lang="en">Pullback and pushout</span> <code>def.fibered-product</code>
+  <div class="an-stm"><p>形状为 <span class="mx">$X_1 \xrightarrow{f_1} X_0 \xleftarrow{f_2} X_2$</span> 的图的极限叫<strong>纤维积</strong>，记 <span class="mx">$X_1 \times_{X_0} X_2$</span>，也叫 <span class="mx">$f_1$</span> 沿 <span class="mx">$f_2$</span> 的<strong>拉回</strong>。它补成一个交换方块</p><div class="mx mx-d">$$\begin{array}{ccc} X_1 \times_{X_0} X_2 &amp; \longrightarrow &amp; X_2 \\ \downarrow &amp; &amp; \downarrow f_2 \\ X_1 &amp; \xrightarrow{f_1} &amp; X_0 \end{array}$$</div><p>这样的方块叫<strong>笛卡尔的</strong>。对偶地，图的余极限叫<strong>纤维余积</strong>，也叫<strong>推出</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="an-en" lang="en">Condensed set</span> <code>def.condensed-set</code>
+  <div class="an-stm"><p><strong>凝聚态集</strong>是 <span class="mx">$\mathbf{CHaus}$</span> 上的（集合值）<strong>层</strong>。其范畴记</p><div class="mx mx-d">$$\mathrm{Cond} \;:=\; \widehat{\mathbf{CHaus}}$$</div><p>这里 <span class="mx">$\mathbf{CHaus}$</span> 配的是它的<strong>预标准拓扑</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cond-slice-topos-morphism.html">Cond/X 到开集拓扑斯的态射</a> <span class="an-en" lang="en">A Topos Morphism from Cond over X to Sheaves on Opens</span> <code>prop.cond-slice-topos-morphism</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。存在拓扑斯态射</p><div class="mx mx-d">$$c_{X} : \mathrm{Cond}/X \rightleftarrows \mathrm{Open}(X),$$</div><p>其中 <span class="mx">$\mathrm{Open}(X)$</span> 是 <span class="mx">$X$</span> 的开集所成的拓扑空间对应的拓扑斯（开集按含入组成的偏序，配上它的标准拓扑）。</p><p><strong>逆像</strong>把 <span class="mx">$Y \in \mathrm{Cond}/X$</span> 送到 <span class="mx">$U \mapsto \operatorname{Hom}_{/X}(\underline{U}, Y)$</span>； <strong>顺像</strong>把 <span class="mx">$F \in \mathrm{Open}(X)$</span> 送到 <span class="mx">$\varinjlim_{U \subseteq X,\ s \in F(U)} \underline{U}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>构造基础</strong>：有了这两个方向，<span class="mx">$\mathrm{Cond}/X$</span> 上的上同调才能被 <span class="mx">$\mathrm{Open}(X)$</span> 上的层上同调逼近。</p><p><strong>证明。</strong> 先看两个函子都有定义：逆像把 <span class="mx">$Y \in \mathrm{Cond}/X$</span> 送到预层 <span class="mx">$U \mapsto \operatorname{Hom}_{/X}(\underline{U}, Y)$</span>，而 <span class="mx">$\mathrm{Open}(X)$</span> 上的层条件只涉及开集的含入，逐条验即可；</p><p>顺像 <span class="mx">$\varinjlim_{U \subseteq X,\ s \in F(U)} \underline{U}$</span> 取的是<strong>滤过</strong>余极限（开集沿含入滤过），在 <span class="mx">$\mathrm{Cond}$</span> 里存在。 <strong>逆像左正合</strong>：<span class="mx">$\varinjlim$</span> 在 <span class="mx">$\mathrm{Cond}$</span> 里正合（AB5）。 <strong>伴随</strong>：逐项算</p><div class="mx mx-d">$$\operatorname{Hom}_{/X}\Bigl(\varinjlim_{U, s} \underline{U},\ Y\Bigr) = \varinjlim_{U, s} \operatorname{Hom}_{/X}(\underline{U}, Y) = \operatorname{Hom}(F, Y),$$</div><p>第一式是余极限的泛性质，第二式就是把「从 <span class="mx">$F$</span> 到 <span class="mx">$Y$</span> 的映射」按 <span class="mx">$F$</span> 的定义写成相容族 <span class="mx">$\{F(U) \to \operatorname{Hom}_{/X}(\underline{U}, Y)\}$</span> —— 两者是同一件事。</p><p>于是有伴随 <span class="mx">$\varinjlim \underline{U} \dashv \bigl(U \mapsto \operatorname{Hom}_{/X}(\underline{U}, -)\bigr)$</span>，逆像左正合，故 <span class="mx">$c_{X}$</span> 是拓扑斯态射。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cond-slice-topos-morphism">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cond-slice-topos-morphism.html#e-imp.cond-slice-topos-morphism">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cond-slice-topos-morphism.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cohomology-exact-sequence · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：上链复形 + 同调 + 像 / 余像 ⟹ 同调的短正合列。证明。 记 Z^k := ker d^k 、 B^k := im d^k-1 ，于是 H^k = Z^k/B^k 、 coker d^k-1 = K^k/B^k 。要证的四个箭头依次是： Z^k/B^k → K^k/B^k…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cohomology-exact-sequence.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.cohomology.html#proofs">同调与正合列</a><span class="sep">›</span><span aria-current="page">imp.cohomology-exact-sequence</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cohomology-exact-sequence</code></p>
+  <h1><a href="../nodes/def.cochain-complex.html">上链复形</a> <span class="op">+</span> <a href="../nodes/def.cohomology.html">同调</a> <span class="op">+</span> <a href="../nodes/def.image.html">像 / 余像</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-exact-sequence.html">同调的短正合列</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.cochain-complex.html">上链复形</a> <span class="op">+</span> <a href="../nodes/def.cohomology.html">同调</a> <span class="op">+</span> <a href="../nodes/def.image.html">像 / 余像</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-exact-sequence.html">同调的短正合列</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cochain-complex.html">上链复形</a> <span class="an-en" lang="en">Cochain complex</span> <code>def.cochain-complex</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是加法范畴。<strong>（上）链复形</strong>是 <span class="mx">$\mathcal{C}$</span> 中的（长）序列（见 <a class="pn-xlink" data-xlink="def.sequence-of-morphisms" href="#" title="def.sequence-of-morphisms">态射序列</a>）<span class="mx">$K$</span>，且满足 <span class="mx">$d^{n} \circ d^{n-1} = 0$</span> 对每个 <span class="mx">$n$</span> 成立；<span class="mx">$d$</span> 叫<strong>微分</strong>。 把箭头反向（或等价地在 <span class="mx">$\mathcal{C}^{\mathrm{op}}$</span> 里取）得<strong>链复形</strong>，记 <span class="mx">$K_{n} := K^{-n}$</span>、<span class="mx">$d_{n} := d^{-n}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cohomology.html">同调</a> <span class="an-en" lang="en">Cohomology</span> <code>def.cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$K$</span> 是 <span class="mx">$\mathcal{A}$</span> 中的上链复形。<span class="mx">$K$</span> 的<strong>第 <span class="mx">$n$</span> 阶同调</strong>是</p><div class="mx mx-d">$$H^{n}(K) \;:=\; Z^{n}(K) \big/ B^{n}(K) \;=\; \ker d^{n} \big/ \operatorname{im} d^{n-1}$$</div><p>其中 <span class="mx">$Z^{n}(K) := \ker d^{n}$</span> 是<strong>上闭链</strong>群、<span class="mx">$B^{n}(K) := \operatorname{im} d^{n-1}$</span> 是<strong>上边缘</strong>群（见 <a class="pn-xlink" data-xlink="def.cycle" href="#" title="def.cycle">闭链</a>、<a class="pn-xlink" data-xlink="def.boundary" href="#" title="def.boundary">边缘</a>）；由 <span class="mx">$d^{2} = 0$</span> 得 <span class="mx">$B^{n} \subseteq Z^{n}$</span>，商才有意义。</p><p>链复形 <span class="mx">$K_{n}$</span> 的第 <span class="mx">$n$</span> 阶同调取它在 <span class="mx">$\mathcal{A}^{\mathrm{op}}$</span> 中的 <span class="mx">$(1-n)$</span> 阶上同调。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.image.html">像 / 余像</a> <span class="an-en" lang="en">Image and coimage</span> <code>def.image</code>
+  <div class="an-stm"><p>态射 <span class="mx">$f : X \to Y$</span> 的<strong>像</strong> <span class="mx">$\operatorname{im} f$</span> 是 <span class="mx">$Y$</span> 的一个子对象，它在一切分解 <span class="mx">$f : X \to I \rightarrowtail Y$</span> 组成的范畴中是<strong>始对象</strong>（即：任何别的分解都唯一地穿过它）。</p><p>对偶地，<span class="mx">$\operatorname{coim} f$</span> 是分解 <span class="mx">$X \twoheadrightarrow I \to Y$</span> 的余泛对象。</p><p>总有一个态射</p><div class="mx mx-d">$$\operatorname{coim} f \longrightarrow \operatorname{im} f$$</div><p>它是同构时，称 <span class="mx">$f$</span> 是<strong>严格的</strong>（strict）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cohomology-exact-sequence.html">同调的短正合列</a> <span class="an-en" lang="en">Short exact sequence in cohomology</span> <code>prop.cohomology-exact-sequence</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是复形。则对每个 <span class="mx">$k$</span> 有正合列</p><div class="mx mx-d">$$0 \longrightarrow H^{k}(K) \longrightarrow \operatorname{coker} d^{k-1} \longrightarrow \ker d^{k+1} \longrightarrow H^{k+1}(K) \longrightarrow 0$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记 <span class="mx">$Z^{k} := \ker d^{k}$</span>、<span class="mx">$B^{k} := \operatorname{im} d^{k-1}$</span>，于是 <span class="mx">$H^{k} = Z^{k}/B^{k}$</span>、<span class="mx">$\operatorname{coker} d^{k-1} = K^{k}/B^{k}$</span>。要证的四个箭头依次是：</p><ul><li><span class="mx">$Z^{k}/B^{k} \to K^{k}/B^{k}$</span>：由含入 <span class="mx">$Z^{k} \hookrightarrow K^{k}$</span> 诱导，单射（<span class="mx">$Z^{k}$</span> 在 <span class="mx">$K^{k}$</span> 里，商掉同一个 <span class="mx">$B^{k}$</span>）；</li><li><span class="mx">$K^{k}/B^{k} \to Z^{k+1}$</span>：由 <span class="mx">$d^{k}$</span> 诱导（它把 <span class="mx">$B^{k} = \operatorname{im} d^{k-1}$</span> 送到 <span class="mx">$d^{k}d^{k-1} = 0$</span>，故下降得良定义）。核正是「<span class="mx">$d^{k}x = 0$</span> 的那些 <span class="mx">$x + B^{k}$</span>」＝ <span class="mx">$Z^{k}/B^{k}$</span>；</li><li><span class="mx">$Z^{k+1} \to Z^{k+1}/B^{k+1} = H^{k+1}$</span>：取商映射，满，核是 <span class="mx">$B^{k+1} = \operatorname{im} d^{k}$</span> —— 正好是上一个箭头的像。</li></ul><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cohomology-exact-sequence">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cohomology-exact-sequence.html#e-imp.cohomology-exact-sequence">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.cohomology.html#proofs">同调与正合列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cohomology-exact-sequence.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

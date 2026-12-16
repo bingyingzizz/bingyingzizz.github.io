@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>导出列的三条函子性 封闭性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可解群 + 第一同构定理（Noether） ⟹ 可解性对子群与商群封闭。先记两个初等事实：若 φ : G → G' 是满同态，则 φ(G^(k)) = (G')^(k) （换位子被送到换位子，且满射保证反向也成立）。 （a） 设 G 可解， G^(n) = {e} 。因 H ≤ G…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.solvable-quotients.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.solvable.html#proofs">合成列与可解群</a><span class="sep">›</span><span aria-current="page">imp.solvable-quotients</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.solvable-quotients</code></p>
+  <h1>导出列的三条函子性 <span class="mx">$\implies$</span> 封闭性</h1>
+  <p class="pf-rel big"><a href="../nodes/def.solvable-group.html">可解群</a> <span class="op">+</span> <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <span class="op">⟹</span> <a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.solvable-group.html">可解群</a> <span class="an-en" lang="en">Solvable group</span> <code>def.solvable-group</code>
+  <div class="an-stm"><p>群 <span class="mx">$G$</span> 叫<strong>可解</strong>的，当且仅当存在正规链</p><div class="mx mx-d">$$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G
+$$</div><p>使每个商 <span class="mx">$G_i / G_{i-1}$</span> 都是<strong>阿贝尔群</strong>。</p><p><strong>等价刻画</strong>：令 <span class="mx">$G^{(0)} := G$</span>、<span class="mx">$G^{(k+1)} := [G^{(k)}, G^{(k)}]$</span>（换位子子群），得<strong>导出列</strong></p><div class="mx mx-d">$$G = G^{(0)} \trianglerighteq G^{(1)} \trianglerighteq G^{(2)} \trianglerighteq \cdots$$</div><p>则 <span class="mx">$G$</span> 可解 <span class="mx">$\iff$</span> 存在 <span class="mx">$n$</span> 使 <span class="mx">$G^{(n)} = \{e\}$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <span class="an-en" lang="en">First isomorphism theorem</span> <code>thm.first-iso</code>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi : G \to G'$</span> 是<strong>群同态</strong>。则 <span class="mx">$\varphi$</span> 诱导出同构</p><div class="mx mx-d">$$G \big/ \ker\varphi \;\cong\; \operatorname{im}\varphi, \qquad g \ker\varphi \;\longmapsto\; \varphi(g).$$</div><p>特别地：<strong>满同态的像就是商群</strong>（<span class="mx">$\varphi$</span> 满时 <span class="mx">$G/\ker\varphi \cong G'$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> <span class="an-en" lang="en">Solvability passes to subgroups and quotients</span> <code>thm.solvable-quotients</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群。</p><p><strong>（a）子群</strong>：若 <span class="mx">$G$</span> 可解、<span class="mx">$H \le G$</span>，则 <span class="mx">$H$</span> 可解。</p><p><strong>（b）商群</strong>：若 <span class="mx">$G$</span> 可解、<span class="mx">$N \trianglelefteq G$</span>，则 <span class="mx">$G/N$</span> 可解。</p><p><strong>（c）扩张</strong>：若 <span class="mx">$N \trianglelefteq G$</span>，<span class="mx">$N$</span> 可解且 <span class="mx">$G/N$</span> 可解，则 <span class="mx">$G$</span> 可解。</p><p>（(a)(b) 说的是「可解性向下传」，(c) 说的是「可解性沿正规扩张向上传」。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>先记两个初等事实：若 <span class="mx">$\varphi : G \to G'$</span> 是满同态，则 <span class="mx">$\varphi(G^{(k)}) = (G')^{(k)}$</span>（换位子被送到换位子，且满射保证反向也成立）。</p><p><strong>（a）</strong> 设 <span class="mx">$G$</span> 可解，<span class="mx">$G^{(n)} = \{e\}$</span>。因 <span class="mx">$H \le G$</span> 蕴含 <span class="mx">$H^{(k)} \le G^{(k)}$</span>（对 <span class="mx">$k$</span> 归纳：<span class="mx">$[H,H] \le [G,G]$</span>，再逐层），故 <span class="mx">$H^{(n)} \le G^{(n)} = \{e\}$</span>，即 <span class="mx">$H^{(n)} = \{e\}$</span>。</p><p><strong>（b）</strong> 设 <span class="mx">$\pi : G \to G/N$</span> 是自然满同态。由上面的事实</p><div class="mx mx-d">$$(G/N)^{(n)} = \pi(G^{(n)}) = \pi(\{e\}) = \{e\},$$</div><p>故 <span class="mx">$G/N$</span> 可解。</p><p><strong>（c）</strong> 设 <span class="mx">$N$</span> 可解、<span class="mx">$G/N$</span> 可解。取 <span class="mx">$n$</span> 使 <span class="mx">$(G/N)^{(n)} = \{e\}$</span>，即 <span class="mx">$\pi(G^{(n)}) = \{e\}$</span>，也就是 <span class="mx">$G^{(n)} \le N$</span>。再取 <span class="mx">$m$</span> 使 <span class="mx">$N^{(m)} = \{e\}$</span>。于是</p><div class="mx mx-d">$$G^{(n+m)} = \bigl(G^{(n)}\bigr)^{(m)} \le N^{(m)} = \{e\},$$</div><p>（第一步用了同样的事实 <span class="mx">$[H,H]$</span> 的迭代：<span class="mx">$G^{(n+m)} = (G^{(n)})^{(m)}$</span>，因为导出列就是反复取换位子。）故 <span class="mx">$G$</span> 可解。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 三条的证明都只用了「<span class="mx">$H \le G \implies H^{(k)} \le G^{(k)}$</span>」与「满同态把导出列送到导出列」这两句话 —— 导出列是<strong>函子式</strong>的，所以可解性才这么听话。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.solvable-quotients">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.solvable-quotients.html#e-imp.solvable-quotients">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.solvable.html#proofs">合成列与可解群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.solvable-quotients.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐点交错型 拉回保楔积 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：微分形式（欧氏开集） ⟹ 拉回（开集间）。两边都对系数函数线性，故只需对单项式 ω = a dx^I 、 η = b dx^J 验证，并记 F = (F^1,…,F^n) 。 先看 1 -形式： (F^astdx^i)p(v) = dx^i(dFp(v)) = dF^ip(v)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-pullback-wedge.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">imp.tu-pullback-wedge</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-pullback-wedge</code></p>
+  <h1>逐点交错型 <span class="mx">$\implies$</span> 拉回保楔积</h1>
+  <p class="pf-rel big"><a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> <span class="op">⟹</span> <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> <span class="an-en" lang="en">Differential Form: Coordinate Model on Euclidean Open Sets</span> <code>def.differential-form</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「在每点吃进 <span class="mx">$k$</span> 个切向量、吐出一个数，并且对换两个变元要变号」这件事做成光滑对象 —— 微分形式就是流形上那类能被拉回、能被积分的量。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a> <span class="an-en" lang="en">Pullback: Between Open Sets</span> <code>prop.pullback-forms</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把形式沿着光滑映射「搬回去」—— 这是形式特有的能力（向量场只能正着推），也是「<span class="mx">$\mathrm{d}$</span> 与坐标无关」的正式说法。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>两边都对系数函数线性，故只需对单项式 <span class="mx">$\omega = a\,\mathrm{d}x^{I}$</span>、<span class="mx">$\eta = b\,\mathrm{d}x^{J}$</span> 验证，并记 <span class="mx">$F = (F^{1},\ldots,F^{n})$</span>。</p><p>先看 <span class="mx">$1$</span>-形式：<span class="mx">$(F^{\ast}\mathrm{d}x^{i})_{p}(v) = \mathrm{d}x^{i}\bigl(\mathrm{d}F_{p}(v)\bigr) = \mathrm{d}F^{i}_{p}(v)$</span>，即</p><div class="mx mx-d">$$F^{\ast}\mathrm{d}x^{i} = \mathrm{d}F^{i} = \sum_{j}\frac{\partial F^{i}}{\partial x^{j}}\ \mathrm{d}x^{j}.$$</div><p><strong>保楔积。</strong> 每点的 <span class="mx">$\wedge$</span> 就是「张量积再交错化」，而交错化只置换变元、线性映射的拉回 <span class="mx">$L^{\ast}$</span> 逐变元作用，两者交换；于是对线性映射 <span class="mx">$L$</span> 有 <span class="mx">$L^{\ast}(\alpha\wedge\beta) = L^{\ast}\alpha\wedge L^{\ast}\beta$</span>。</p><p>取 <span class="mx">$L = \mathrm{d}F_{p}$</span> 并逐点拼接，再用 <span class="mx">$F^{\ast}a = a\circ F$</span> 得</p><div class="mx mx-d">$$F^{\ast}\bigl(a\,\mathrm{d}x^{I}\wedge b\,\mathrm{d}x^{J}\bigr) = (a\circ F)(b\circ F)\,\mathrm{d}F^{i_{1}}\wedge\cdots\wedge\mathrm{d}F^{j_{k}} = (F^{\ast}\omega)\wedge(F^{\ast}\eta).$$</div><p><strong>线性与复合</strong>是定义的直接读法：<span class="mx">$F^{\ast}$</span> 逐点就是 <span class="mx">$(\mathrm{d}F_{p})^{\ast}$</span>，而 <span class="mx">$\mathrm{d}(G\circ F)_{p} = \mathrm{d}G_{F(p)}\circ\mathrm{d}F_{p}$</span> 给出 <span class="mx">$(G\circ F)^{\ast} = F^{\ast}\circ G^{\ast}$</span>。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-pullback-wedge">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.pullback-forms.html#e-imp.tu-pullback-wedge">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-pullback-wedge.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

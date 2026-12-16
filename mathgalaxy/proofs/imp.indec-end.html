@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.indec-end · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Fitting 分解 + 不可分解表示 ⟹ 不可分解表示的自同态。由 Fitting， V=Im(f^∞)⊕Ker(f^∞) 。两者都是子表示。不可分解性迫使一个为 0 。若 Ker=0 ， f 单，有限维故自同构；若 Im=0 ， f 幂零。 ■">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.indec-end.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.representation.html#proofs">群与代数表示</a><span class="sep">›</span><span aria-current="page">imp.indec-end</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.indec-end</code></p>
+  <h1><a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> <span class="op">+</span> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="op">⟹</span> <a href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a></h1>
+  <p class="pf-rel big"><a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> <span class="op">+</span> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="op">⟹</span> <a href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> <span class="an-en" lang="en">Fitting Decomposition</span> <code>prop.fitting-decomposition</code>
+  <div class="an-stm"><p>设 <span class="mx">$f\in\operatorname{End}_A(V)$</span>，<span class="mx">$\dim V&lt;\infty$</span>。则 <span class="mx">$V=\operatorname{Im}(f^\infty)\oplus\operatorname{Ker}(f^\infty)$</span>，其中 <span class="mx">$\operatorname{Im}(f^\infty)=\bigcap_n\operatorname{Im}(f^n)$</span>，<span class="mx">$\operatorname{Ker}(f^\infty)=\bigcup_n\operatorname{Ker}(f^n)$</span>；<span class="mx">$f$</span> 在 <span class="mx">$\operatorname{Im}(f^\infty)$</span> 上是自同构，在 <span class="mx">$\operatorname{Ker}(f^\infty)$</span> 上幂零。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="an-en" lang="en">Indecomposable Representation</span> <code>def.indecomposable-representation</code>
+  <div class="an-stm"><p>非零表示 <span class="mx">$V$</span> 称为不可分解，若由子表示写成 <span class="mx">$V=W_1\oplus W_2$</span> 时必有 <span class="mx">$W_1=0$</span> 或 <span class="mx">$W_2=0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a> <span class="an-en" lang="en">Endomorphisms of an Indecomposable Representation</span> <code>cor.indecomposable-endomorphism</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维不可分解表示。则每个 <span class="mx">$f\in\operatorname{End}_A(V)$</span> 要么是自同构，要么幂零。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 Fitting，<span class="mx">$V=\operatorname{Im}(f^\infty)\oplus\operatorname{Ker}(f^\infty)$</span>。两者都是子表示。不可分解性迫使一个为 <span class="mx">$0$</span>。若 <span class="mx">$\operatorname{Ker}=0$</span>，<span class="mx">$f$</span> 单，有限维故自同构；若 <span class="mx">$\operatorname{Im}=0$</span>，<span class="mx">$f$</span> 幂零。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.indec-end">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.indecomposable-endomorphism.html#e-imp.indec-end">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.representation.html#proofs">群与代数表示 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.indec-end.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

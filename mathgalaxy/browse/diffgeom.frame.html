@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>活动标架与结构方程（Moving Frames and Structure Equations）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="活动标架与结构方程 / Moving Frames and Structure Equations：14 个概念。把「逐项求导」换成「标架怎么转」：活动标架 ei → 联络形式 omega^i j → 结构方程 mathrmdei = omega^j i ej → 由 mathrmd^2=0 读出曲率形式。曲面的…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/diffgeom.frame.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#diffgeom">微分几何</a><span class="sep">›</span><span aria-current="page">活动标架与结构方程</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C2703F">
+  <p class="eyebrow">微分几何 · Differential Geometry · 星团 cluster</p>
+  <h1>活动标架与结构方程 <span lang="en">Moving Frames and Structure Equations</span></h1>
+  <p class="lede">把「逐项求导」换成「标架怎么转」：活动标架 <span class="mx">${e_i}$</span> → 联络形式 <span class="mx">$omega^i_{ j}$</span> → 结构方程 <span class="mx">$mathrm{d}e_i = omega^j_{ i} e_j$</span> → 由 <span class="mx">$mathrm{d}^2=0$</span> 读出曲率形式。曲面的所有基本形式与曲率都从这里**一次推出**，不再重复坐标展开。</p>
+  <p class="at-meta"><code>diffgeom.frame</code> · 14 个概念 concepts · 9 个证明页 proof pages ·
+    <a href="../#c=diffgeom.frame">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.differential-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a><span class="an-en" lang="en">Differential Form: Coordinate Model on Euclidean Open Sets</span><code>def.differential-form</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「在每点吃进 <span class="mx">$k$</span> 个切向量、吐出一个数，并且对换两个变元要变号」这件事做成光滑对象 —— 微分形式就是流形上那类能被拉回、能被积分的量。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exterior-algebra.html">外代数</a> · <a href="../nodes/def.alternating-form.html">交错型</a></p>
+</li>
+<li class="an" id="def.exterior-derivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a><span class="an-en" lang="en">Exterior Derivative: Coordinate Formula on Euclidean Open Sets</span><code>def.exterior-derivative</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：给形式配一个导数，把 <span class="mx">$k$</span>-形式送到 <span class="mx">$(k+1)$</span>-形式，并满足 <span class="mx">$\mathrm{d}^{2} = 0$</span> —— 这一步把微积分写成不依赖坐标的样子。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a></p>
+</li>
+<li class="an" id="def.regular-curve">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.regular-curve.html">正则曲线</a><span class="an-en" lang="en">Regular Curve</span><code>def.regular-curve</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：先把「一条能走的线」钉死 —— 它要有速度，而且速度处处不为零，这样才有切线、才能量弧长、才能谈弯曲。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.derivative.html">导数</a></p>
+</li>
+<li class="an" id="def.arc-length">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.arc-length.html">弧长</a><span class="an-en" lang="en">Arc Length</span><code>def.arc-length</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：给曲线装一把尺 —— 把速度的模长一路累加得到长度，再用长度当参数，把曲线改写成匀速的。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.regular-curve.html">正则曲线</a> <a class="pf" href="../proofs/imp.tu-arclength.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.inner-product.html">内积</a> · <a href="../nodes/def.regular-curve.html">正则曲线</a></p>
+</li>
+<li class="an" id="prop.pullback-forms">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.pullback-forms.html">拉回（开集间）</a><span class="an-en" lang="en">Pullback: Between Open Sets</span><code>prop.pullback-forms</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把形式沿着光滑映射「搬回去」—— 这是形式特有的能力（向量场只能正着推），也是「<span class="mx">$\mathrm{d}$</span> 与坐标无关」的正式说法。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> <a class="pf" href="../proofs/imp.tu-pullback-wedge.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <a class="pf" href="../proofs/imp.tu-pullback-d.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> · <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> · <a href="../nodes/def.smooth-map.html">光滑映射</a></p>
+</li>
+<li class="an" id="def.moving-frame">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.moving-frame.html">活动标架</a><span class="an-en" lang="en">Moving Frame</span><code>def.moving-frame</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U_{0} \subseteq S$</span> 是曲面上的开集。<strong>活动标架</strong>是三个 <span class="mx">$C^{1}$</span> 向量场 <span class="mx">$e_{1}, e_{2}, e_{3}$</span>，使每点的 <span class="mx">$(e_{1}, e_{2}, e_{3})$</span> 都是 <span class="mx">$\mathbb{R}^{3}$</span> 的标准正交基（随点移动而变，故名「活动」）。<strong>对偶余标架</strong>是</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.regular-surface.html">曲面与参数化</a> <a class="pf" href="../proofs/imp.dg-frame-exists.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.regular-surface.html">曲面与参数化</a></p>
+</li>
+<li class="an" id="def.connection-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.connection-form.html">联络形式</a><span class="an-en" lang="en">Connection Form</span><code>def.connection-form</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>白话：标架<strong>自己也会转</strong> —— 沿某个方向走一小步，<span class="mx">$(e_{1},e_{2},e_{3})$</span> 就微微转动一点。<strong>联络形式</strong>就是把这件「转动」记下来的九个 <span class="mx">$1$</span>-形式：喂给它一个方向，它告诉你标架绕哪个轴、转多快。和 Christoffel 符号是一回事，只是换了正交标架来记。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.moving-frame.html">活动标架</a></p>
+</li>
+<li class="an" id="def.frenet-frame">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.frenet-frame.html">曲率与挠率</a><span class="an-en" lang="en">Frenet Frame, Curvature and Torsion</span><code>def.frenet-frame</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：沿曲线架一副跟着转的正交标架，把「弯」与「扭」各压缩成一个数 —— 这是曲线的活动标架法。</p><p>设 <span class="mx">$\gamma$</span> 是弧长参数化的 <span class="mx">$C^{3}$</span> 正则曲线，<span class="mx">$T := \gamma'$</span>。<strong>曲率</strong>定义为</p><div class="mx mx-d">$$\kappa(s) := \lVert T'(s)\rVert \ge 0 .$$</div><p>在 <span class="mx">$\kappa(s)&gt;0$</span> 处定义<strong>主法向</strong>与<strong>副法向</strong></p><div class="mx mx-d">$$N := \frac{T'}{\kappa},\qquad B := T\times N ,$$</div><p>三者两两正交且都是单位向量，<span class="mx">$(T,N,B)$</span> 叫 <strong>Frenet 标架</strong>（曲线的活动标架）。<strong>挠率</strong>定义为</p><div class="mx mx-d">$$\tau(s) := -\langle B'(s),N(s)\rangle .$$</div><p><span class="mx">$(T,N)$</span> 张成的平面叫<strong>密切平面</strong>（<span class="mx">$B$</span> 是它的法向）：<span class="mx">$\kappa$</span> 量「切线转得多快」，<span class="mx">$\tau$</span> 量「曲线离开密切平面多快」。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.regular-curve.html">正则曲线</a> · <a href="../nodes/def.moving-frame.html">活动标架</a></p>
+</li>
+<li class="an" id="lem.adapted-frame">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.adapted-frame.html">适配标架</a><span class="an-en" lang="en">Adapted Frame</span><code>lem.adapted-frame</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设标架取成适配于曲面的：<span class="mx">$e_{3} = n$</span>（法向）。则沿曲面</p><div class="mx mx-d">$$\omega^{3} = 0,\qquad \omega^{i}_{\ 3} = \sum_{j=1}^{2}c_{ij}\,\omega^{j}\quad (i = 1,2),$$</div><p>即外蕴联络形式全部落在 <span class="mx">$\{\omega^{1}, \omega^{2}\}$</span> 张成的空间里，由三个函数 <span class="mx">$c_{11}, c_{12}, c_{22}$</span> 决定（<span class="mx">$c_{12} = c_{21}$</span> 见 <a class="pn-xlink" data-xlink="lem.second-form-symmetric" href="#" title="lem.second-form-symmetric">第二基本形式对称</a>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.moving-frame.html">活动标架</a> · <a href="../nodes/def.connection-form.html">联络形式</a></p>
+</li>
+<li class="an" id="prop.connection-antisymmetric">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.connection-antisymmetric.html">联络形式反对称</a><span class="an-en" lang="en">Antisymmetry of the Connection Form</span><code>prop.connection-antisymmetric</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(e_{1}, e_{2}, e_{3})$</span> 是活动标架（正交标架），<span class="mx">$\omega^{i}_{\ j}$</span> 是联络形式。则对一切 <span class="mx">$i,j$</span>：</p><div class="mx mx-d">$$\omega^{i}_{\ j}+\omega^{j}_{\ i} = 0 ;$$</div><p>特别地 <span class="mx">$\omega^{i}_{\ i} = 0$</span>。于是九个联络形式只剩三个独立分量 <span class="mx">$\omega^{1}_{\ 2}, \omega^{1}_{\ 3}, \omega^{2}_{\ 3}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.connection-form.html">联络形式</a> <a class="pf" href="../proofs/imp.dg-antisym.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.frenet-serret">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.frenet-serret.html">Frenet–Serret 公式</a><span class="an-en" lang="en">Frenet–Serret Formulas</span><code>thm.frenet-serret</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma$</span> 是弧长参数化的 <span class="mx">$C^{3}$</span> 正则曲线，<span class="mx">$\kappa&gt;0$</span>。则</p><div class="mx mx-d">$$T' = \kappa N,\qquad N' = -\kappa T+\tau B,\qquad B' = -\tau N .$$</div><p>写成矩阵就是</p><div class="mx mx-d">$$\begin{pmatrix} T' \\ N' \\ B' \end{pmatrix} = \begin{pmatrix} 0 &amp; \kappa &amp; 0 \\ -\kappa &amp; 0 &amp; \tau \\ 0 &amp; -\tau &amp; 0 \end{pmatrix}\begin{pmatrix} T \\ N \\ B \end{pmatrix}.$$</div><p>系数矩阵反称 —— 这正是「标架始终是正交标架」的无穷小写法。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.frenet-frame.html">曲率与挠率</a> + <a href="../nodes/def.arc-length.html">弧长</a> <a class="pf" href="../proofs/imp.tu-frenet.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.arc-length.html">弧长</a></p>
+</li>
+<li class="an" id="thm.structure-equations">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.structure-equations.html">结构方程</a><span class="an-en" lang="en">Structure Equations</span><code>thm.structure-equations</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>白话：<strong>这两条方程管着「标架怎么动」</strong>。第一式（挠率为零）说「余标架的变化完全由联络形式决定，没有额外的拧劲」；第二式（<span class="mx">$\mathbb{R}^{3}$</span> 是平的）说「沿两个方向各转一次，结果与先后顺序无关」。合起来就是 <span class="mx">$\mathrm{d}^{2} = 0$</span> 在标架下的样子。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.moving-frame.html">活动标架</a> + <a href="../nodes/def.connection-form.html">联络形式</a> <a class="pf" href="../proofs/imp.dg-struct.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.connection-form.html">联络形式</a></p>
+</li>
+<li class="an" id="lem.second-form-symmetric">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.second-form-symmetric.html">第二基本形式对称</a><span class="an-en" lang="en">Symmetry of the Second Fundamental Form</span><code>lem.second-form-symmetric</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$e_{3} = n$</span> 的标架下记 <span class="mx">$\omega^{i}_{\ 3} = \sum_{j}c_{ij}\omega^{j}$</span>（<span class="mx">$i, j = 1,2$</span>）。则</p><div class="mx mx-d">$$c_{12} = c_{21}.$$</div><p>令 <span class="mx">$h_{ij} := -c_{ij}$</span>，则 <span class="mx">$(h_{ij})$</span> 也对称，于是</p><div class="mx mx-d">$$II = \sum_{i,j=1}^{2}h_{ij}\,\omega^{i}\omega^{j} = h_{11}(\omega^{1})^{2}+2h_{12}\omega^{1}\omega^{2}+h_{22}(\omega^{2})^{2}$$</div><p>是对称双线性形式（<span class="mx">$\omega^{i}\omega^{j}$</span> 指对称积）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.adapted-frame.html">适配标架</a> + <a href="../nodes/thm.structure-equations.html">结构方程</a> <a class="pf" href="../proofs/imp.dg-hsym.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.curve-fundamental-theorem">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.curve-fundamental-theorem.html">曲线基本定理</a><span class="an-en" lang="en">Fundamental Theorem of Curves</span><code>thm.curve-fundamental-theorem</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$I\subseteq\mathbb{R}$</span> 是区间，<span class="mx">$\kappa : I\to(0,\infty)$</span> 与 <span class="mx">$\tau : I\to\mathbb{R}$</span> 连续。</p><p>则存在弧长参数化的 <span class="mx">$C^{2}$</span> 正则曲线 <span class="mx">$\gamma : I\to\mathbb{R}^{3}$</span>，其曲率与挠率恰为 <span class="mx">$\kappa,\tau$</span>；</p><p>并且这样的曲线<strong>唯一到刚体运动</strong>（旋转加平移）为止。</p><p>换句话说：一对函数 <span class="mx">$(\kappa,\tau)$</span> <strong>完全决定</strong>一条空间曲线的形状，再没有别的自由度。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.frenet-serret.html">Frenet–Serret 公式</a> <a class="pf" href="../proofs/imp.tu-curve-fundamental.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">9</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dg-frame-exists.html">imp.dg-frame-exists</a> <span class="pf-rel"><a href="../nodes/def.regular-surface.html">曲面与参数化</a> <span class="op">⟹</span> <a href="../nodes/def.moving-frame.html">活动标架</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dg-antisym.html">imp.dg-antisym</a> <span class="pf-rel"><a href="../nodes/def.connection-form.html">联络形式</a> <span class="op">⟹</span> <a href="../nodes/prop.connection-antisymmetric.html">联络形式反对称</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dg-struct.html">imp.dg-struct</a> <span class="pf-rel"><a href="../nodes/def.moving-frame.html">活动标架</a> <span class="op">+</span> <a href="../nodes/def.connection-form.html">联络形式</a> <span class="op">⟹</span> <a href="../nodes/thm.structure-equations.html">结构方程</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dg-hsym.html">imp.dg-hsym</a> <span class="pf-rel"><a href="../nodes/lem.adapted-frame.html">适配标架</a> <span class="op">+</span> <a href="../nodes/thm.structure-equations.html">结构方程</a> <span class="op">⟹</span> <a href="../nodes/lem.second-form-symmetric.html">第二基本形式对称</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-arclength.html">imp.tu-arclength</a> <span class="pf-rel"><a href="../nodes/def.regular-curve.html">正则曲线</a> <span class="op">⟹</span> <a href="../nodes/def.arc-length.html">弧长</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-frenet.html">imp.tu-frenet</a> <span class="pf-rel"><a href="../nodes/def.frenet-frame.html">曲率与挠率</a> <span class="op">+</span> <a href="../nodes/def.arc-length.html">弧长</a> <span class="op">⟹</span> <a href="../nodes/thm.frenet-serret.html">Frenet–Serret 公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-curve-fundamental.html">imp.tu-curve-fundamental</a> <span class="pf-rel"><a href="../nodes/thm.frenet-serret.html">Frenet–Serret 公式</a> <span class="op">⟹</span> <a href="../nodes/thm.curve-fundamental-theorem.html">曲线基本定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-pullback-wedge.html">imp.tu-pullback-wedge</a> <span class="pf-rel"><a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> <span class="op">⟹</span> <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-pullback-d.html">imp.tu-pullback-d</a> <span class="pf-rel"><a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="op">⟹</span> <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topology.metrizable.html">← 可度量化</a><a href="./">目录 Atlas</a><a href="diffgeom.surface.html">曲面论 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

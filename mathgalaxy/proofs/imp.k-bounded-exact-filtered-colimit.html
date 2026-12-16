@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.k-bounded-exact-filtered-colimit · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：K-有界正合 + 半范数阿贝尔群 ⟹ K-有界正合沿滤过余极限保持。证明。 等距转移映射给出两条关键事实：余极限的半范数就是代表元的半范数（所有代表元范数相同，否则沿等距映射传递会矛盾）✓；微分与转移映射交换，因此 |d s| = |d sk| 对任何代表元 sk ↦ s 成立 ✓…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.k-bounded-exact-filtered-colimit.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.cohomology.html#proofs">凝聚态导出函子</a><span class="sep">›</span><span aria-current="page">imp.k-bounded-exact-filtered-colimit</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.k-bounded-exact-filtered-colimit</code></p>
+  <h1><a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> <span class="op">+</span> <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.k-bounded-exact-filtered-colimit.html">K-有界正合沿滤过余极限保持</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> <span class="op">+</span> <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.k-bounded-exact-filtered-colimit.html">K-有界正合沿滤过余极限保持</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> <span class="an-en" lang="en">K-bounded exact</span> <code>def.k-bounded-exact</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是半范数阿贝尔群的复形，微分 <span class="mx">$d^n:M^n\to M^{n-1}$</span> 为有界群同态，<span class="mx">$K\ge0$</span>。称复形在 <span class="mx">$M^n$</span> 处 <span class="mx">$K$</span>-有界正合，若</p><div class="mx mx-d">$$\forall s\in M^n,\ \forall\varepsilon&gt;0,\ \exists s'\in M^{n+1}:\quad\|s-d^{n+1}s'\|\le K\|d^ns\|+\varepsilon.$$</div><p>若每处均成立，则称其 <span class="mx">$K$</span>-有界零调。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="an-en" lang="en">Semi-normed abelian group</span> <code>def.semi-normed-ab-group</code>
+  <div class="an-stm"><p><strong>半范数阿贝尔群</strong>是一个阿贝尔群 <span class="mx">$M$</span> 配上函数 <span class="mx">$\|\cdot\| : M \to \mathbb{R}_{\ge 0}$</span>，满足</p><ul><li><span class="mx">$\|0\| = 0$</span>；</li><li><span class="mx">$\|s + t\| \le \|s\| + \|t\|$</span>（三角不等式）；</li><li><span class="mx">$\|-s\| = \|s\|$</span>（对称性）。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.k-bounded-exact-filtered-colimit.html">K-有界正合沿滤过余极限保持</a> <span class="an-en" lang="en">K-Bounded Exactness Is Stable under Filtered Colimits</span> <code>prop.k-bounded-exact-filtered-colimit</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet} = \varinjlim_{k} M^{\bullet}_{k}$</span> 是半范数阿贝尔群复形的<strong>滤过余极限</strong>，且转移映射都是<strong>等距</strong>的。</p><p>若每个 <span class="mx">$M^{\bullet}_{k}$</span> 在 <span class="mx">$M^{n}_{k}$</span> 处 <span class="mx">$K$</span>-有界正合，则 <span class="mx">$M^{\bullet}$</span> 在 <span class="mx">$M^{n}$</span> 处 <span class="mx">$K$</span>-有界正合。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 等距转移映射给出两条关键事实：余极限的<strong>半范数就是代表元的半范数</strong>（所有代表元范数相同，否则沿等距映射传递会矛盾）✓；微分与转移映射交换，因此 <span class="mx">$\|d s\| = \|d s_{k}\|$</span> 对任何代表元 <span class="mx">$s_{k} \mapsto s$</span> 成立 ✓。 给定 <span class="mx">$s \in M^{n}$</span> 与 <span class="mx">$\varepsilon &gt; 0$</span>：取代表元 <span class="mx">$s_{k} \in M^{n}_{k}$</span>（余极限的元素都是某个有限阶段的元素）✓；在 <span class="mx">$M^{\bullet}_{k}$</span> 里用 <span class="mx">$K$</span>-有界正合，得到 <span class="mx">$s'_{k} \in M^{n+1}_{k}$</span> 使</p><div class="mx mx-d">$$\|s_{k} - d^{n+1}s'_{k}\| \le K\,\|d^{n}s_{k}\| + \varepsilon.$$</div><p>把 <span class="mx">$s'_{k}$</span> 映进余极限得 <span class="mx">$s' \in M^{n+1}$</span>，再由等距性与微分的交换性，左边与右边逐项搬过去：</p><div class="mx mx-d">$$\|s - d^{n+1}s'\| = \|s_{k} - d^{n+1}s'_{k}\| \le K\,\|d^{n}s_{k}\| + \varepsilon = K\,\|d^{n}s\| + \varepsilon ✓$$</div><p>这正是 <span class="mx">$K$</span>-有界正合在 <span class="mx">$M^{n}$</span> 处的要求 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.k-bounded-exact-filtered-colimit">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.k-bounded-exact-filtered-colimit.html#e-imp.k-bounded-exact-filtered-colimit">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.cohomology.html#proofs">凝聚态导出函子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.k-bounded-exact-filtered-colimit.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

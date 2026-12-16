@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧 Hausdorff 空间（Compact Hausdorff Spaces）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="紧 Hausdorff 空间 / Compact Hausdorff Spaces：11 个概念。造出「紧 Hausdorff 这套范畴」：Stone–Čech 紧化 → 自由对象 → 投射对象 → 自由表示。它是一切「紧块」的来源。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topo.chaus.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">紧 Hausdorff 空间</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>紧 Hausdorff 空间 <span lang="en">Compact Hausdorff Spaces</span></h1>
+  <p class="lede">造出「紧 Hausdorff 这套范畴」：Stone–Čech 紧化 → 自由对象 → 投射对象 → 自由表示。它是一切「紧块」的来源。</p>
+  <p class="at-meta"><code>topo.chaus</code> · 11 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=topo.chaus">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.projective-object">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.projective-object.html">投射 / 内射对象</a><span class="an-en" lang="en">Projective and Injective Objects</span><code>def.projective-object</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 中对象 <span class="mx">$P$</span> 叫<strong>投射的</strong>，如果函子 <span class="mx">$h_{P} = \operatorname{Hom}_{\mathcal{C}}(P, -)$</span> <strong>保持满态射</strong>。对偶地，<span class="mx">$I$</span> 叫<strong>内射的</strong>，如果 <span class="mx">$h^{I}$</span> 把单态射送到满态射。</p><p>展开成提升条件就是：对每个满态射 <span class="mx">$A \twoheadrightarrow B$</span> 与每个 <span class="mx">$P \to B$</span>，都存在提升 <span class="mx">$P \to A$</span> 使三角形交换：</p><div class="mx mx-d">$$\begin{array}{ccc} &amp; P &amp; \\ \swarrow &amp; \downarrow &amp; \searrow \\ A &amp; \twoheadrightarrow &amp; B \end{array}$$</div><p>对偶地，<span class="mx">$I$</span> 内射说的是每个 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$A \to I$</span> 都能延拓成 <span class="mx">$B \to I$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> <a class="pf" href="../proofs/imp.ac-set-projective.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a></p>
+</li>
+<li class="an" id="def.chaus">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a><span class="an-en" lang="en">Compact Hausdorff</span><code>def.chaus</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>紧 Hausdorff 空间</strong>是既紧又 Hausdorff 的拓扑空间。以它们为对象、连续映射为态射，得到范畴 <span class="mx">$\mathbf{CHaus}$</span>。含入函子记 <span class="mx">$\mathbf{CHaus} \hookrightarrow \mathbf{Top}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="lem.minimal-closed-surjection">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.minimal-closed-surjection.html">满射的极小闭子集</a><span class="an-en" lang="en">Minimal closed subset for a surjection</span><code>lem.minimal-closed-surjection</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : S \to T$</span> 是紧 Hausdorff 空间之间的连续满射。则存在<strong>极小</strong>的闭子集 <span class="mx">$S' \subseteq S$</span>，使限制 <span class="mx">$f|_{S'}$</span> 仍然是满射。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.zorn.html">Zorn 引理</a> <a class="pf" href="../proofs/imp.zorn-minimal-closed.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="def.free-compact-hausdorff">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.free-compact-hausdorff.html">自由紧 Hausdorff 空间</a><span class="an-en" lang="en">Free compact Hausdorff</span><code>def.free-compact-hausdorff</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><strong>自由紧 Hausdorff 空间</strong>就是某个离散空间 <span class="mx">$I$</span> 的 Stone–Čech 紧化 <span class="mx">$F \cong \beta I$</span>。称 <span class="mx">$I$</span> 是 <span class="mx">$F$</span> 的一组<strong>基</strong>：此时</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathbf{CHaus}}(F, S) \;\cong\; \operatorname{Hom}_{\mathbf{Top}}(I, S) \;=\; S^{I}$$</div><p>即连续映射 <span class="mx">$F \to S$</span> 与 <span class="mx">$S$</span> 中一族点 <span class="mx">$(t_{i})_{i \in I}$</span> 一一对应。这族点使 <span class="mx">$F \to S$</span> 成为满射时，叫 <span class="mx">$F$</span> 的<strong>生成元</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a></p>
+</li>
+<li class="an" id="prop.chaus-quotient-equiv">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.chaus-quotient-equiv.html">紧 Hausdorff 上商映射的四种说法</a><span class="an-en" lang="en">Four characterisations of quotient maps of compact Hausdorff spaces</span><code>prop.chaus-quotient-equiv</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\pi : S \to T$</span> 是<strong>紧 Hausdorff</strong> 空间之间的连续映射。以下四条等价：</p><ol><li value="1"><span class="mx">$\pi$</span> 是<strong>商映射</strong>；</li><li value="2"><span class="mx">$\pi$</span> 是<strong>正则满态射</strong>；</li><li value="3"><span class="mx">$\pi$</span> 是<strong>满态射</strong>；</li><li value="4"><span class="mx">$\pi$</span> 是<strong>满射</strong>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> + <a href="../nodes/def.quotient-topology.html">商拓扑</a> + <a href="../nodes/def.closed-set.html">闭集与闭包</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <a class="pf" href="../proofs/imp.chaus-quotient-equiv.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> · <a href="../nodes/def.quotient-topology.html">商拓扑</a></p>
+</li>
+<li class="an" id="prop.chaus-reflective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.chaus-reflective.html">紧 Haus 是反射子范畴</a><span class="an-en" lang="en">Stone–Čech compactification</span><code>prop.chaus-reflective</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbf{CHaus}$</span> 是 <span class="mx">$\mathbf{Top}$</span> 的<strong>反射子范畴</strong>，反射叫 <strong>Stone–Čech 紧化</strong>：</p><div class="mx mx-d">$$\beta : \mathbf{Top} \longrightarrow \mathbf{CHaus}, \qquad X \mapsto \beta X$$</div><p>即对每个 <span class="mx">$X \in \mathbf{Top}$</span> 与每个紧 Hausdorff 空间 <span class="mx">$K$</span>，</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathbf{CHaus}}\bigl(\beta X,\ K\bigr) \;\cong\; \operatorname{Hom}_{\mathbf{Top}}\bigl(X,\ K\bigr)$$</div><p>而且含入 <span class="mx">$X \to \beta X$</span> 在 <span class="mx">$X$</span> 本身紧 Hausdorff 时是同构。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> + <a href="../nodes/def.compact.html">紧</a> <a class="pf" href="../proofs/imp.stone-cech.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a></p>
+</li>
+<li class="an" id="def.free-presentation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.free-presentation.html">自由表示</a><span class="an-en" lang="en">Free presentation</span><code>def.free-presentation</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>紧 Hausdorff 空间之间的连续满射 <span class="mx">$F \twoheadrightarrow S$</span> 叫 <span class="mx">$S$</span> 的<strong>自由表示</strong>，如果</p><ol><li value="1"><span class="mx">$F$</span> 是自由紧 Hausdorff 空间；</li><li value="2"><span class="mx">$F \to S$</span> 是满态射；</li><li value="3">令 <span class="mx">$R := F \times_{S} F$</span>，则 <span class="mx">$F \to R$</span> 是满态射。</li></ol><p>此时 <span class="mx">$S \cong \operatorname{coker}(R \rightrightarrows F)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.free-compact-hausdorff.html">自由紧 Hausdorff 空间</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a></p>
+</li>
+<li class="an" id="prop.chaus-quotient-of-free">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.chaus-quotient-of-free.html">紧 Haus 是自由的商</a><span class="an-en" lang="en">Compact Hausdorff spaces are quotients of free ones</span><code>prop.chaus-quotient-of-free</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>每个紧 Hausdorff 空间 <span class="mx">$S$</span> 都是某个自由紧 Hausdorff 空间的<strong>连续满像</strong>：取 <span class="mx">$S$</span> 上的离散拓扑，则</p><div class="mx mx-d">$$F := \beta\, S^{\mathrm{disc}} \longrightarrow S$$</div><p>是连续满射。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.free-compact-hausdorff.html">自由紧 Hausdorff 空间</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a></p>
+</li>
+<li class="an" id="prop.coproduct-chaus">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.coproduct-chaus.html">不交并是紧 Hausdorff 的余积</a><span class="an-en" lang="en">Disjoint unions are coproducts of compact Hausdorff spaces</span><code>prop.coproduct-chaus</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>在<strong>紧 Hausdorff</strong> 空间范畴里（自由紧 Hausdorff 空间之间也一样），<strong>不交并</strong>是<strong>余积</strong>：</p><div class="mx mx-d">$$\operatorname{Hom}(S \sqcup T,\ Z) \;\cong\; \operatorname{Hom}(S, Z) \times \operatorname{Hom}(T, Z).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> · <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/def.free-compact-hausdorff.html">自由紧 Hausdorff 空间</a></p>
+</li>
+<li class="an" id="prop.free-projective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.free-projective.html">自由紧 Haus 是投射对象</a><span class="an-en" lang="en">Free compact Hausdorff spaces are projective</span><code>prop.free-projective</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>自由紧 Hausdorff 空间是 <span class="mx">$\mathbf{CHaus}$</span> 中的投射对象。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> · <a href="../nodes/def.free-compact-hausdorff.html">自由紧 Hausdorff 空间</a></p>
+</li>
+<li class="an" id="cor.chaus-free-presentation">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.chaus-free-presentation.html">紧 Haus 都有自由表示</a><span class="an-en" lang="en">Every compact Hausdorff space has a free presentation</span><code>cor.chaus-free-presentation</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>每个紧 Hausdorff 空间 <span class="mx">$S$</span> 都有自由表示。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.free-presentation.html">自由表示</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.stone-cech.html">imp.stone-cech</a> <span class="pf-rel"><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/prop.chaus-reflective.html">紧 Haus 是反射子范畴</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.zorn-minimal-closed.html">imp.zorn-minimal-closed</a> <span class="pf-rel"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/lem.minimal-closed-surjection.html">满射的极小闭子集</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ac-set-projective.html">imp.ac-set-projective</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟹</span> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.chaus-quotient-equiv.html">imp.chaus-quotient-equiv</a> <span class="pf-rel"><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="op">+</span> <a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.chaus-quotient-equiv.html">紧 Hausdorff 上商映射的四种说法</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topology.metric.html">← 度量空间</a><a href="./">目录 Atlas</a><a href="topo.stone.html">Stone 与 Stonean →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

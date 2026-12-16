@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同伦族上的延拓连续 单值 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：解析延拓 + 绕数的同伦不变性 ⟹ 单值性定理。设 γ0, γ1 在 Ω 内同伦，同伦 H(s, t) 。对每个 s ，沿 γs = H(s, ·) 延拓，得到终点处的元素 φ(s) 。 连续性：延拓链对参数连续依赖（这是链定义里的第 3 条），故 φ 连续。 取值离散： φ(s)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e23.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.entire.html#proofs">解析延拓与整函数</a><span class="sep">›</span><span aria-current="page">e23.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e23.implication</code></p>
+  <h1>同伦族上的延拓连续 <span class="mx">$\implies$</span> 单值</h1>
+  <p class="pf-rel big"><a href="../nodes/def.analytic-continuation.html">解析延拓</a> <span class="op">+</span> <a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="op">⟹</span> <a href="../nodes/thm.monodromy.html">单值性定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.analytic-continuation.html">解析延拓</a> <span class="an-en" lang="en">Analytical continuation</span> <code>def.analytic-continuation</code>
+  <div class="an-stm"><p><strong>函数元素</strong>是一个二元组 <span class="mx">$(f, D)$</span>：<span class="mx">$D$</span> 是开圆盘，<span class="mx">$f$</span> 在 <span class="mx">$D$</span> 上全纯。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="an-en" lang="en">Homotopy invariance of the winding number</span> <code>thm.winding-homotopy</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma_{0}, \gamma_{1}$</span> 是 <span class="mx">$\mathbb{C} \setminus \{a\}$</span> 中同伦的闭曲线（同伦 <span class="mx">$H : [0,1]^{2} \to \mathbb{C}\setminus\{a\}$</span> 两端分别给出 <span class="mx">$\gamma_{0}, \gamma_{1}$</span>，且对每个 <span class="mx">$s \in [0,1]$</span>，<span class="mx">$H(\cdot, s)$</span> 是闭曲线，即 <span class="mx">$H(0, s) = H(1, s)$</span>）。则</p><div class="mx mx-d">$$n(\gamma_{0}, a) = n(\gamma_{1}, a).$$</div><p>推论（Cauchy 定理的同伦形式）：<span class="mx">$f$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯，<span class="mx">$\gamma_{0}, \gamma_{1}$</span> 在 <span class="mx">$\Omega$</span> 内同伦，则 <span class="mx">$\displaystyle\oint_{\gamma_{0}} f\,\mathrm{d}z = \oint_{\gamma_{1}} f\,\mathrm{d}z$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.monodromy.html">单值性定理</a> <span class="an-en" lang="en">Monodromy theorem</span> <code>thm.monodromy</code>
+  <div class="an-stm"><p>设 <span class="mx">$\Omega \subset \mathbb{C}$</span> 是<strong>单连通</strong>区域，<span class="mx">$(f, D)$</span> 是 <span class="mx">$\Omega$</span> 内某点的函数元素，且 <span class="mx">$f$</span> 能沿 <span class="mx">$\Omega$</span> 中每条曲线解析延拓。则存在 <span class="mx">$\Omega$</span> 上的<strong>单值</strong>全纯函数 <span class="mx">$F$</span>，它在 <span class="mx">$D$</span> 上与 <span class="mx">$f$</span> 相同。</p><p>等价说法：若 <span class="mx">$\gamma_{0}, \gamma_{1}$</span> 是 <span class="mx">$\Omega$</span> 中从同一点出发、终点相同的两条曲线，则在 <span class="mx">$\Omega$</span> 内同伦的它们给出<strong>相同</strong>的延拓终值。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\gamma_{0}, \gamma_{1}$</span> 在 <span class="mx">$\Omega$</span> 内同伦，同伦 <span class="mx">$H(s, t)$</span>。对每个 <span class="mx">$s$</span>，沿 <span class="mx">$\gamma_{s} = H(s, \cdot)$</span>延拓，得到终点处的元素 <span class="mx">$\varphi(s)$</span>。</p><p><strong>连续性</strong>：延拓链对参数连续依赖（这是链定义里的第 3 条），故 <span class="mx">$\varphi$</span> 连续。</p><p><strong>取值离散</strong>：<span class="mx">$\varphi(s)$</span> 与 <span class="mx">$\varphi(0)$</span> 相等这件事是闭条件 —— 两个全纯函数在一点邻域内相等，取极限仍相等。同时由唯一性定理，局部相等即整体相等，故该集合开。</p><p><span class="mx">$[0,1]$</span> 连通，既开又闭的非空子集是全体，于是 <span class="mx">$\varphi(1) = \varphi(0)$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>单值是「同伦不变」的直接翻译 —— 与 <a class="pn-xlink" data-xlink="thm.winding-homotopy" href="#" title="thm.winding-homotopy">绕数的同伦不变性</a> 是同一个技术：连续 + 离散 <span class="mx">$\implies$</span> 常值。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e23.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.monodromy.html#e-e23.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.entire.html#proofs">解析延拓与整函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e23.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

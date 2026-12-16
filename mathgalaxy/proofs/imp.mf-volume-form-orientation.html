@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jacobi 行列式同号 处处非零的最高次形式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：可定向流形 + 微分形式（欧氏开集） + 光滑单位分解 ⟹ 体积与定向。（ ⟹ ）有定向就有体积形式。 取定向图册 {(Uα,φα)} 与从属于它的光滑单位分解 {ρα} （thm.smooth-partitio…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-volume-form-orientation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">imp.mf-volume-form-orientation</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.mf-volume-form-orientation</code></p>
+  <h1>Jacobi 行列式同号 <span class="mx">$\iff$</span> 处处非零的最高次形式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.orientable-manifold.html">可定向流形</a> <span class="op">+</span> <a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> <span class="op">+</span> <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="op">⟹</span> <a href="../nodes/prop.volume-form-orientation.html">体积与定向</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.orientable-manifold.html">可定向流形</a> <span class="an-en" lang="en">Orientable Manifold</span> <code>def.orientable-manifold</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：能不能在整张流形上一致地规定「哪个方向是正的」—— 判据是换卡时 Jacobi 行列式恒为正，也就是搬坐标牌时不出现镜像翻转。</p><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维光滑流形。图册 <span class="mx">$\mathcal{A}$</span> 叫<strong>定向图册</strong>，如果其中任意两张卡 <span class="mx">$(U,\varphi)$</span>、<span class="mx">$(V,\psi)$</span> 在重叠处满足</p><div class="mx mx-d">$$\det\Bigl(\mathrm{d}(\psi \circ \varphi^{-1})_{x}\Bigr) &gt; 0\qquad \bigl(x \in \varphi(U \cap V)\bigr).$$</div><p>若 <span class="mx">$M$</span> 上存在定向图册，称 <span class="mx">$M$</span> <strong>可定向</strong>。<span class="mx">$M$</span> 的一个<strong>定向</strong>是一个极大定向图册。可定向且连通时，恰有两个定向（互为<strong>相反定向</strong>）。</p><p><strong>白话判据</strong>：把 <span class="mx">$\mathbb{R}^{n}$</span> 上的「右手系」沿图册搬到流形上；搬得到处一致（不出现镜像翻转）当且仅当可定向。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> <span class="an-en" lang="en">Differential Form: Coordinate Model on Euclidean Open Sets</span> <code>def.differential-form</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「在每点吃进 <span class="mx">$k$</span> 个切向量、吐出一个数，并且对换两个变元要变号」这件事做成光滑对象 —— 微分形式就是流形上那类能被拉回、能被积分的量。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="an-en" lang="en">Smooth Partition of Unity</span> <code>thm.smooth-partition-unity</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「局部造出来的东西」粘成整体的通用工具：每块地皮上各造一份，乘上权重函数加起来，权重由光滑单位分解提供。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.volume-form-orientation.html">体积与定向</a> <span class="an-en" lang="en">Orientation and Volume Forms</span> <code>prop.volume-form-orientation</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给「可定向」一个不需要图册的判据 —— 只要能在整张流形上写出一个处处不为零的 <span class="mx">$n$</span>-形式。</p><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维光滑流形。则 <span class="mx">$M$</span> 可定向，当且仅当存在处处非零的 <span class="mx">$n$</span>-形式</p><div class="mx mx-d">$$\omega \in \Omega^{n}(M),\qquad \omega_{p} \ne 0\ \ \bigl(\forall p \in M\bigr).$$</div><p>更精确地：两个处处非零的 <span class="mx">$n$</span>-形式 <span class="mx">$\omega, \omega_{1}$</span> 必满足 <span class="mx">$\omega_{1} = f\,\omega$</span>，其中 <span class="mx">$f$</span> 是处处非零的光滑函数；它们给出<strong>同一个定向</strong>当且仅当 <span class="mx">$f &gt; 0$</span> 处处成立。</p><p>于是在连通流形上，「处处非零的 <span class="mx">$n$</span>-形式模掉正光滑函数」恰好就是「定向」，与 <a class="pn-xlink" data-xlink="def.orientable-manifold" href="#" title="def.orientable-manifold">可定向流形</a> 的极大定向图册一一对应。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（<span class="mx">$\implies$</span>）有定向就有体积形式。</strong> 取定向图册 <span class="mx">$\{(U_{\alpha},\varphi_{\alpha})\}$</span> 与从属于它的光滑单位分解 <span class="mx">$\{\rho_{\alpha}\}$</span>（<a class="pn-xlink" data-xlink="thm.smooth-partition-unity" href="#" title="thm.smooth-partition-unity">光滑单位分解</a>，先加细成局部有限）。令</p><div class="mx mx-d">$$\omega := \sum_{\alpha}\rho_{\alpha}\,\varphi_{\alpha}^{\ast}\bigl(\mathrm{d}x^{1}\wedge\cdots\wedge\mathrm{d}x^{n}\bigr),$$</div><p>其中 <span class="mx">$\rho_{\alpha}$</span> 在指标集外面延拓为 <span class="mx">$0$</span>。</p><p>每一项在 <span class="mx">$p$</span> 处都 <span class="mx">$\ge 0$</span> 倍的「正体积形式」：因为定向图册里任意两张卡的转移 Jacobi 行列式 <span class="mx">$&gt; 0$</span>，所以同一张卡上两张卡给的正体积形式只差一个<strong>正</strong>的系数。</p><p>于是局部只有有限项非零、且没有异号项，<span class="mx">$\omega_{p}$</span> 是若干非负倍数之和，而至少有一项系数 <span class="mx">$\rho_{\alpha}(p) &gt; 0$</span>（和为 <span class="mx">$1$</span>）且那项在局部坐标下系数为正 —— 故 <span class="mx">$\omega_{p} \ne 0$</span>。</p><p><strong>（<span class="mx">$\Longleftarrow$</span>）有体积形式就有定向。</strong> 设 <span class="mx">$\omega$</span> 处处非零。</p><p>覆盖 <span class="mx">$M$</span> 的每张卡 <span class="mx">$(U_{\alpha},\varphi_{\alpha})$</span> 上，<span class="mx">$\omega\big|_{U_{\alpha}} = f_{\alpha}\,\mathrm{d}x^{1}\wedge\cdots\wedge\mathrm{d}x^{n}$</span> 且 <span class="mx">$f_{\alpha}$</span> 处处非零。</p><p>把 <span class="mx">$f_{\alpha} &lt; 0$</span> 的那些卡换成 <span class="mx">$(U_{\alpha}, \sigma \circ \varphi_{\alpha})$</span>，其中 <span class="mx">$\sigma$</span> 在 <span class="mx">$n\ge 2$</span> 时交换前两个坐标、在 <span class="mx">$n = 1$</span> 时取 <span class="mx">$x\mapsto -x$</span> —— 两者都把 <span class="mx">$\mathrm{d}x^{1}\wedge\cdots\wedge\mathrm{d}x^{n}$</span> 变号。</p><p>这族卡仍覆盖 <span class="mx">$M$</span>、仍两两相容（只差一个固定微分同胚），而新坐标系下系数全为正。</p><p>于是任意两张卡的转移映射满足</p><div class="mx mx-d">$$\omega = f_{\beta}\,\mathrm{d}y^{\beta} = f_{\alpha}\,\det\Bigl(\frac{\partial y}{\partial x}\Bigr)\,\mathrm{d}x^{\alpha},\qquad f_{\alpha}, f_{\beta} &gt; 0 ,$$</div><p>故 <span class="mx">$\det(\partial y/\partial x) &gt; 0$</span> —— 这是定向图册。</p><p><strong>「同一个定向」的判据。</strong> 处处非零的 <span class="mx">$\omega_{1}, \omega$</span> 满足 <span class="mx">$\omega_{1} = f\omega$</span>，<span class="mx">$f$</span> 处处非零。</p><p>逐点看体积形式的符号：<span class="mx">$f &gt; 0$</span> 时两者在每张卡上给出同一个正方向，故同一定向；</p><p><span class="mx">$f$</span> 在某点 <span class="mx">$&lt; 0$</span> 则两族卡在该点的换序不同，定向相反。</p><p>连通性只在「<span class="mx">$f$</span> 不能变号」这一步用到（<span class="mx">$f$</span> 连续且无零点）。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-volume-form-orientation">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.volume-form-orientation.html#e-imp.mf-volume-form-orientation">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-volume-form-orientation.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>、 的乘积公式：指数独立选取 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：算术基本定理 ⟹ τ 与 σ 的乘积公式。由唯一分解， d mid n 当且仅当 d = p1^f1⋯ pr^fr 且 0 ≤ fi ≤ ei ，且这种 (f1,⋯,fr) 与 d 一一对应。 于是因数集与 ∏i[0, ei] 的整数点一一对应，个数为 ∏(ei+1) 。 σ ：按…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-divisor-formula.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.nt-divisor-formula</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-divisor-formula</code></p>
+  <h1><span class="mx">$\tau$</span>、<span class="mx">$\sigma$</span> 的乘积公式：指数独立选取</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="op">⟹</span> <a href="../nodes/thm.divisor-formula.html">τ 与 σ 的乘积公式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="an-en" lang="en">Fundamental theorem of arithmetic</span> <code>thm.fundamental-arithmetic</code>
+  <div class="an-stm"><p>每个整数 <span class="mx">$n &gt; 1$</span> 都能唯一地写成</p><div class="mx mx-d">$$n = p_{1}^{e_{1}} p_{2}^{e_{2}} \cdots p_{r}^{e_{r}},$$</div><p>其中 <span class="mx">$p_{1} &lt; p_{2} &lt; \cdots &lt; p_{r}$</span> 是素数，<span class="mx">$e_{i} \in \mathbb{Z}_{\ge 1}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.divisor-formula.html">τ 与 σ 的乘积公式</a> <span class="an-en" lang="en">Product formula for divisor functions</span> <code>thm.divisor-formula</code>
+  <div class="an-stm"><p>设 <span class="mx">$n = p_{1}^{e_{1}} \cdots p_{r}^{e_{r}}$</span>。则</p><div class="mx mx-d">$$\tau(n) = \prod_{i=1}^{r} (e_{i} + 1), \qquad \sigma(n) = \prod_{i=1}^{r} \frac{p_{i}^{\,e_{i}+1} - 1}{p_{i} - 1} .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由唯一分解，<span class="mx">$d \mid n$</span> 当且仅当 <span class="mx">$d = p_{1}^{f_{1}}\cdots p_{r}^{f_{r}}$</span> 且 <span class="mx">$0 \le f_{i} \le e_{i}$</span>，且这种 <span class="mx">$(f_{1},\cdots,f_{r})$</span> 与 <span class="mx">$d$</span> 一一对应。</p><p>于是因数集与 <span class="mx">$\prod_{i}[0, e_{i}]$</span> 的整数点一一对应，个数为 <span class="mx">$\prod(e_{i}+1)$</span>。</p><p><span class="mx">$\sigma$</span>：按上述对应，<span class="mx">$\sigma(n) = \sum_{f_{1}=0}^{e_{1}}\cdots\sum_{f_{r}=0}^{e_{r}} p_{1}^{f_{1}}\cdots p_{r}^{f_{r}} = \prod_{i}\left(\sum_{f=0}^{e_{i}}p_{i}^{f}\right)$</span>，内层是等比数列，和为 <span class="mx">$(p_{i}^{e_{i}+1}-1)/(p_{i}-1)$</span>。</p><p>两个公式都是「乘积」而不是「和」，正是因为因数分解与指数选取都是<strong>独立</strong>的。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-divisor-formula">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.divisor-formula.html#e-imp.nt-divisor-formula">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-divisor-formula.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

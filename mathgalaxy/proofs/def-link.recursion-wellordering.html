@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>超限递归把选择函数展开成良序 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：超限递归 ⟹ 良序定理。良序定理的证明：给定集合 X 与选择函数 c （取 X 的每个非空子集的一个元素），沿序数递归定义 f(α) ：若 X∖ f[α] 非空则 f(α)=c(X∖ f[α]) ，否则停。thm.recursion-wellorder 保证「按前段已取到的值定义下…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/def-link.recursion-wellordering.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/order.choice.html#proofs">选择原理</a><span class="sep">›</span><span aria-current="page">def-link.recursion-wellordering</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>def-link.recursion-wellordering</code></p>
+  <h1>超限递归把选择函数展开成良序</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.recursion-wellorder.html">超限递归</a> <span class="op">⟹</span> <a href="../nodes/thm.wellordering.html">良序定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.recursion-wellorder.html">超限递归</a> <span class="an-en" lang="en">Transfinite recursion</span> <code>thm.recursion-wellorder</code>
+  <div class="an-stm"><p>设 <span class="mx">$(W, \preceq )$</span> 是<strong>良序集</strong>，<span class="mx">$G$</span> 是任给的函数（可以取在一个比任何集合都大的收集上）。记 <span class="mx">$W_{&lt; w} = \{ v \in W : v \prec w \}$</span>。则存在<strong>唯一</strong>的函数 <span class="mx">$F$</span> 定义在 <span class="mx">$W$</span> 上，使</p><div class="mx mx-d">$$F(w) = G\big( F \upharpoonright W_{&lt; w} \big), \qquad \forall w \in W$$</div><p>也就是说：<strong>每一步只依赖前面已经取到的值</strong>。</p><p><strong>推论（超限归纳）</strong>：若 <span class="mx">$S \subseteq W$</span> 且 <span class="mx">$\forall w \in W\; ( W_{&lt; w} \subseteq S \to w \in S )$</span>，则 <span class="mx">$S = W$</span>。</p><p>取 <span class="mx">$W = \omega$</span>，就是 <span class="mx">$\mathbb{N}$</span> 上的<strong>递推定义</strong>与<strong>数学归纳法</strong>；<span class="mx">$W$</span> 取任意良序集，就是<strong>超限递归</strong>与<strong>超限归纳</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.wellordering.html">良序定理</a> <span class="an-en" lang="en">Well-ordering theorem</span> <code>thm.wellordering</code>
+  <div class="an-stm"><p>每个集合都能被赋予一个良序：对任何集合 <span class="mx">$X$</span>，都存在 <span class="mx">$X$</span> 上的良序关系 <span class="mx">$\preceq$</span>。</p><p>换句话说：任何集合 <span class="mx">$X$</span> 都与某个序数等势。</p><p>特别地，每个集合都有基数；实数集上存在良序（但这个良序无法被显式写出）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>良序定理的证明：给定集合 <span class="mx">$X$</span> 与选择函数 <span class="mx">$c$</span>（取 <span class="mx">$X$</span> 的每个非空子集的一个元素），沿序数递归定义 <span class="mx">$f(\alpha)$</span>：若 <span class="mx">$X\setminus f[\alpha]$</span> 非空则 <span class="mx">$f(\alpha)=c(X\setminus f[\alpha])$</span>，否则停。<a class="pn-xlink" data-xlink="thm.recursion-wellorder" href="#" title="thm.recursion-wellorder">超限递归</a> 保证「按前段已取到的值定义下一步」是合法的集合构造，于是「一直取下去」这件事本身是一个对象而非过程。取尽时 <span class="mx">$\alpha$</span> 段的序经 <span class="mx">$f$</span> 拉回给出 <span class="mx">$X$</span> 的良序；未取尽则得到 <span class="mx">$X$</span> 到某段序数的单射，与 Hartogs 定理矛盾。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明良序定理时用超限递归沿良序一步步往下取元素。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=def-link.recursion-wellordering">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.wellordering.html#e-def-link.recursion-wellordering">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/order.choice.html#proofs">选择原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="def-link.recursion-wellordering.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

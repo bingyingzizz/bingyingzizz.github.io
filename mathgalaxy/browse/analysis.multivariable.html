@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多元微分（Multivariable Differentiation）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="多元微分 / Multivariable Differentiation：25 个概念。造出「把微分学线性代数化」的整套装置：偏导 / 方向导数 → 可微 = 存在一个线性映射 → 梯度、Jacobi、Hessian → 链式法则（矩阵乘法）→ 混合偏导可交换 → 中值定理与 Taylor → 极值判别（Hess…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.multivariable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">多元微分</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>多元微分 <span lang="en">Multivariable Differentiation</span></h1>
+  <p class="lede">造出「把微分学线性代数化」的整套装置：偏导 / 方向导数 → **可微 = 存在一个线性映射** → 梯度、Jacobi、Hessian → 链式法则（矩阵乘法）→ 混合偏导可交换 → 中值定理与 Taylor → 极值判别（Hessian 正定 <span class="mx">$\iff$</span> 极小）。后半段是「局部 → 标准形」：压缩映射原理当引擎，撑起逆映射定理、隐函数定理、**秩定理**，再加上浸入 / 淹没、正则值原像、Lagrange 乘子、Morse 引理与 Sard 定理。</p>
+  <p class="at-meta"><code>analysis.multivariable</code> · 25 个概念 concepts · 17 个证明页 proof pages ·
+    <a href="../#c=analysis.multivariable">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.contraction">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.contraction.html">压缩映射</a><span class="an-en" lang="en">Contraction Mapping</span><code>def.contraction</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, d)$</span> 是度量空间，<span class="mx">$T : X \to X$</span>。<span class="mx">$T$</span> 叫<strong>压缩映射</strong>，当且仅当存在常数 <span class="mx">$q \in [0, 1)$</span> 使</p><div class="mx mx-d">$$d(Tx, Ty) \le q\, d(x, y) \qquad (x, y \in X)$$</div><p>最小的这样的 <span class="mx">$q$</span> 叫 <span class="mx">$T$</span> 的<strong>压缩系数</strong>。（<span class="mx">$q = 1$</span> 时叫非扩张映射，那时结论会变。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a></p>
+</li>
+<li class="an" id="def.submersion-immersion">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.submersion-immersion.html">浸入 / 淹没 / 嵌入</a><span class="an-en" lang="en">Immersion, Submersion and Embedding</span><code>def.submersion-immersion</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$a \in U$</span>。</p><ul><li><span class="mx">$f$</span> 在 <span class="mx">$a$</span> 是<strong>浸入</strong>，当且仅当 <span class="mx">$Df(a)$</span> 是单射（等价地 <span class="mx">$\operatorname{rank} Df(a) = n \le m$</span>）；</li><li><span class="mx">$f$</span> 在 <span class="mx">$a$</span> 是<strong>淹没</strong>，当且仅当 <span class="mx">$Df(a)$</span> 是满射（等价地 <span class="mx">$\operatorname{rank} Df(a) = m \le n$</span>）；</li><li><span class="mx">$f$</span> 是<strong>嵌入</strong>，当且仅当它是浸入，且 <span class="mx">$f$</span> 作为 <span class="mx">$U \to f(U)$</span> 的同胚。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rank.html">秩</a></p>
+</li>
+<li class="an" id="thm.banach-fixed-point">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.banach-fixed-point.html">压缩映射原理</a><span class="an-en" lang="en">Banach Fixed Point Theorem</span><code>thm.banach-fixed-point</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, d)$</span> 是<strong>非空</strong>的<strong>完备</strong>度量空间（<a class="pn-xlink" data-xlink="def.complete" href="#" title="def.complete">完备</a>），<span class="mx">$T : X \to X$</span> 是以 <span class="mx">$q &lt; 1$</span> 为系数的压缩映射。则</p><ul><li><span class="mx">$T$</span> 有<strong>唯一</strong>不动点 <span class="mx">$x^{\ast} \in X$</span>（即 <span class="mx">$Tx^{\ast} = x^{\ast}$</span>）；</li><li>对<strong>任意</strong>初值 <span class="mx">$x_0 \in X$</span>，迭代列 <span class="mx">$x_{k+1} := T x_k$</span> 收敛到 <span class="mx">$x^{\ast}$</span>；</li><li>并有先验误差估计与后验误差估计</li></ul><div class="mx mx-d">$$d(x_k, x^{\ast}) \le \frac{q^{k}}{1 - q}\, d(x_0, x_1), \qquad d(x_k, x^{\ast}) \le \frac{q}{1 - q}\, d(x_k, x_{k-1})$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.contraction.html">压缩映射</a> + <a href="../nodes/def.complete.html">完备</a> <a class="pf" href="../proofs/imp.banach-fixed-point.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.gradient">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.gradient.html">梯度</a><span class="an-en" lang="en">Gradient</span><code>def.gradient</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 在 <span class="mx">$a$</span> 可微。</p><p>则 <span class="mx">$Df(a)$</span> 是 <span class="mx">$\mathbb{R}^{n} \to \mathbb{R}$</span> 的线性映射，即对偶空间 <span class="mx">$(\mathbb{R}^{n})^{\ast}$</span> 中的元素。</p><p>由 <span class="mx">$\mathbb{R}^{n}$</span> 的标准内积与 Riesz 表示，存在<strong>唯一</strong>的 <span class="mx">$\nabla f(a) \in \mathbb{R}^{n}$</span> 使</p><div class="mx mx-d">$$Df(a)(v) = \langle \nabla f(a),\ v \rangle \qquad (v \in \mathbb{R}^{n})$$</div><p>它叫 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 的<strong>梯度</strong>。在标准内积与标准基下</p><div class="mx mx-d">$$\nabla f(a) = \bigl( \partial_1 f(a), \ldots, \partial_n f(a) \bigr)^{\mathsf{T}}$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.inner-product.html">内积</a> · <a href="../nodes/def.dual-space.html">对偶空间</a></p>
+</li>
+<li class="an" id="def.normed-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.normed-space.html">赋范空间</a><span class="an-en" lang="en">Normed Space</span><code>def.normed-space</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间（<span class="mx">$K = \mathbb{R}$</span> 或 <span class="mx">$\mathbb{C}$</span>）。<span class="mx">$V$</span> 上的<strong>范数</strong>就是「范数」（<a class="pn-xlink" data-xlink="def.norm" href="#" title="def.norm">范数</a>）里定义的那三条公理在 <span class="mx">$V$</span> 上的实例。</p><p>（正定、绝对齐次、三角不等式；公理原文见 <a class="pn-xlink" data-xlink="def.norm" href="#" title="def.norm">范数</a>，此处不再重写。）</p><p>配了范数的 <span class="mx">$V$</span> 叫<strong>赋范空间</strong>。它按 <span class="mx">$d(v, w) := \|v - w\|$</span> 成为度量空间，于是「收敛」「连续」「完备」「紧」这些说法全都继承过来。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vs.html">线性无关与基</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.norm.html">范数</a> · <a href="../nodes/def.metric-space.html">距离空间</a></p>
+</li>
+<li class="an" id="def.partial-derivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.partial-derivative.html">偏导数</a><span class="an-en" lang="en">Partial Derivative</span><code>def.partial-derivative</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 是开集，<span class="mx">$f : U \to \mathbb{R}^{m}$</span>，<span class="mx">$a \in U$</span>。<span class="mx">$f$</span> 在 <span class="mx">$a$</span> 处关于第 <span class="mx">$j$</span> 个变元的<strong>偏导数</strong>是（若该极限存在）</p><div class="mx mx-d">$$\frac{\partial f}{\partial x_j}(a) := \lim_{h \to 0} \frac{f(a + h e_j) - f(a)}{h}$$</div><p>其中 <span class="mx">$e_j$</span> 是第 <span class="mx">$j$</span> 个标准基向量。也就是说，<strong>只让第 <span class="mx">$j$</span> 个坐标动</strong>，其余固定，就是一个一元导数。</p><p>高阶偏导写成 <span class="mx">$\partial^{\alpha} f = \partial_1^{\alpha_1} \cdots \partial_n^{\alpha_n} f$</span>（<span class="mx">$\alpha = (\alpha_1, \ldots, \alpha_n)$</span> 是多重指标，<span class="mx">$|\alpha| = \alpha_1 + \cdots + \alpha_n$</span>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.derivative.html">导数</a></p>
+</li>
+<li class="an" id="def.banach-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.banach-space.html">Banach 空间</a><span class="an-en" lang="en">Banach Space</span><code>def.banach-space</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$V$</span> 叫<strong>完备</strong>的，当且仅当它按度量 <span class="mx">$d(v, w) = \|v - w\|$</span> 完备，即每个 Cauchy 列都收敛。完备的赋范空间叫 <strong>Banach 空间</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complete.html">完备</a> · <a href="../nodes/def.normed-space.html">赋范空间</a></p>
+</li>
+<li class="an" id="def.directional-derivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.directional-derivative.html">方向导数</a><span class="an-en" lang="en">Directional Derivative</span><code>def.directional-derivative</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span>，<span class="mx">$a \in U$</span>，<span class="mx">$v \in \mathbb{R}^{n}$</span>。<span class="mx">$f$</span> 在 <span class="mx">$a$</span> 沿方向 <span class="mx">$v$</span> 的<strong>方向导数</strong>是（若该极限存在）</p><div class="mx mx-d">$$D_v f(a) := \lim_{t \to 0} \frac{f(a + t v) - f(a)}{t}$$</div><p>即「从 <span class="mx">$a$</span> 出发沿直线 <span class="mx">$t \mapsto a + t v$</span> 走」的瞬时变化率。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.partial-derivative.html">偏导数</a></p>
+</li>
+<li class="an" id="def.hessian">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.hessian.html">Hessian 矩阵</a><span class="an-en" lang="en">Hessian Matrix</span><code>def.hessian</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 在 <span class="mx">$a$</span> 的二阶偏导都存在。<strong>Hessian 矩阵</strong>是</p><div class="mx mx-d">$$H_f(a) := \Bigl( \frac{\partial^{2} f}{\partial x_i \,\partial x_j}(a) \Bigr)_{1 \le i, j \le n} \in M_n(\mathbb{R})$$</div><p>若 <span class="mx">$f \in C^{2}$</span>，则 <span class="mx">$H_f(a)$</span> 是<strong>对称</strong>矩阵。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.partial-derivative.html">偏导数</a> · <a href="../nodes/def.bilinear-form.html">双线性型</a></p>
+</li>
+<li class="an" id="def.total-differential">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.total-differential.html">可微与全微分</a><span class="an-en" lang="en">Differentiability and the Total Differential</span><code>def.total-differential</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span>，<span class="mx">$a \in U$</span>。称 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> <strong>可微</strong>，当且仅当存在<strong>线性映射</strong> <span class="mx">$L : \mathbb{R}^{n} \to \mathbb{R}^{m}$</span> 使</p><div class="mx mx-d">$$f(a + h) = f(a) + L(h) + o(\|h\|) \qquad (\|h\| \to 0)$$</div><p>这样的 <span class="mx">$L$</span> 若存在则<strong>唯一</strong>，记 <span class="mx">$Df(a)$</span>，叫 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 的<strong>导数</strong>（也叫<strong>全微分</strong>）。</p><p>由偏导定义的线性映射「<span class="mx">$h \mapsto \bigl(\sum_j \partial_j f_i(a)\, h_j\bigr)_i$</span>」在偏导连续时就是 <span class="mx">$Df(a)$</span>；<span class="mx">$f$</span> 在 <span class="mx">$U$</span> 上各偏导存在且连续时记 <span class="mx">$f \in C^{1}(U)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.linear-map.html">线性映射</a> · <a href="../nodes/def.directional-derivative.html">方向导数</a></p>
+</li>
+<li class="an" id="def.jacobian">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.jacobian.html">Jacobi 矩阵</a><span class="an-en" lang="en">Jacobian Matrix</span><code>def.jacobian</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f = (f_1, \ldots, f_m) : U \to \mathbb{R}^{m}$</span> 在 <span class="mx">$a$</span> 处各偏导都存在。<span class="mx">$f$</span> 在 <span class="mx">$a$</span> 的 <strong>Jacobi 矩阵</strong>是</p><div class="mx mx-d">$$J_f(a) := \Bigl( \frac{\partial f_i}{\partial x_j}(a) \Bigr)_{\substack{1 \le i \le m \\ 1 \le j \le n}} \in M_{m \times n}(\mathbb{R})$$</div><p>若 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 可微，则 <span class="mx">$J_f(a)$</span> 正是线性映射 <span class="mx">$Df(a)$</span> 在标准基下的矩阵。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.total-differential.html">可微与全微分</a> · <a href="../nodes/def.matrix.html">矩阵</a></p>
+</li>
+<li class="an" id="thm.chain-rule-multi">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.chain-rule-multi.html">多元链式法则</a><span class="an-en" lang="en">Chain Rule in Several Variables</span><code>thm.chain-rule-multi</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span>、<span class="mx">$V \subseteq \mathbb{R}^{m}$</span> 开，<span class="mx">$f : U \to V$</span> 在 <span class="mx">$a \in U$</span> 可微，<span class="mx">$g : V \to \mathbb{R}^{p}$</span> 在 <span class="mx">$b = f(a)$</span> 可微。则复合 <span class="mx">$g \circ f$</span> 在 <span class="mx">$a$</span> 可微，且</p><div class="mx mx-d">$$D(g \circ f)(a) = Dg\bigl(f(a)\bigr) \circ Df(a)$$</div><p>写成矩阵就是</p><div class="mx mx-d">$$J_{g \circ f}(a) = J_g\bigl(f(a)\bigr)\, J_f(a)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.total-differential.html">可微与全微分</a> + <a href="../nodes/def.jacobian.html">Jacobi 矩阵</a> <a class="pf" href="../proofs/imp.chain-rule-multi.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.mean-value-multi">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mean-value-multi.html">多元中值定理</a><span class="an-en" lang="en">Mean Value Theorem in Several Variables</span><code>thm.mean-value-multi</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p><strong>中值定理</strong>：设 <span class="mx">$f : U \to \mathbb{R}$</span> 在开集 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 上可微，<span class="mx">$a, a + h \in U$</span> 且线段 <span class="mx">$[a, a+h] \subset U$</span>。则存在 <span class="mx">$\theta \in (0, 1)$</span> 使</p><div class="mx mx-d">$$f(a + h) - f(a) = Df(a + \theta h)(h)$$</div><p><strong>中值不等式</strong>：若 <span class="mx">$f : U \to \mathbb{R}^{m}$</span> 可微，则</p><div class="mx mx-d">$$\|f(a + h) - f(a)\| \le \Bigl( \sup_{[a, a+h]} \|Df\| \Bigr) \|h\|$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> + <a href="../nodes/thm.chain-rule-multi.html">多元链式法则</a> <a class="pf" href="../proofs/imp.mean-value-multi.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.mixed-partials">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mixed-partials.html">混合偏导相等</a><span class="an-en" lang="en">Equality of Mixed Partial Derivatives</span><code>thm.mixed-partials</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 的二阶偏导 <span class="mx">$\partial_i \partial_j f$</span> 与 <span class="mx">$\partial_j \partial_i f$</span> 都在 <span class="mx">$a$</span> 的某邻域里存在，且在 <span class="mx">$a$</span> 处连续。则</p><div class="mx mx-d">$$\partial_i \partial_j f(a) = \partial_j \partial_i f(a)$$</div><p>特别地，<span class="mx">$f \in C^{2}$</span> 时 <span class="mx">$H_f(a)$</span> 是对称矩阵。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> + <a href="../nodes/def.partial-derivative.html">偏导数</a> <a class="pf" href="../proofs/imp.mixed-partials.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.inverse-function">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.inverse-function.html">逆映射定理</a><span class="an-en" lang="en">Inverse Function Theorem</span><code>thm.inverse-function</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{n}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$a \in U$</span> 且 <span class="mx">$Df(a)$</span> <strong>可逆</strong>。</p><p>则存在 <span class="mx">$a$</span> 的开邻域 <span class="mx">$V \subseteq U$</span> 与 <span class="mx">$f(a)$</span> 的开邻域 <span class="mx">$W$</span>，使限制 <span class="mx">$f\bigl|_{V}$</span> 是 <span class="mx">$V \to W$</span> 的<strong>双射</strong>，</p><div class="mx mx-d">$$f\bigl|_{V} : V \to W \quad \text{bijective},$$</div><p>且其逆 <span class="mx">$g := (f\bigl|_{V})^{-1} : W \to V$</span> 也是 <span class="mx">$C^{1}$</span>，并且对一切 <span class="mx">$y \in W$</span></p><div class="mx mx-d">$$Dg(y) = \bigl( Df(g(y)) \bigr)^{-1}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.banach-fixed-point.html">压缩映射原理</a> + <a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> + <a href="../nodes/thm.chain-rule-multi.html">多元链式法则</a> <a class="pf" href="../proofs/imp.inverse-function.html" title="证明 · proof">⊢</a> · <a href="../nodes/cor.rank-theorem.html">常秩定理</a> <a class="pf" href="../proofs/imp.derived-inverse-from-rank.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.taylor-multi">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a><span class="an-en" lang="en">Taylor Formula in Several Variables</span><code>thm.taylor-multi</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 是 <span class="mx">$C^{k+1}$</span>，<span class="mx">$a \in U$</span>。则对 <span class="mx">$h$</span> 充分小，</p><div class="mx mx-d">$$f(a + h) = \sum_{|\alpha| \le k} \frac{D^{\alpha} f(a)}{\alpha!}\, h^{\alpha} + R_k(h)$$</div><p>其中余项可写成（某个 <span class="mx">$\theta \in (0,1)$</span>）</p><div class="mx mx-d">$$R_k(h) = \sum_{|\alpha| = k+1} \frac{D^{\alpha} f(a + \theta h)}{\alpha!}\, h^{\alpha} = O\bigl(\|h\|^{k+1}\bigr)$$</div><p>最常用的两档：</p><div class="mx mx-d">$$f(a+h) = f(a) + Df(a)(h) + o(\|h\|)$$</div><div class="mx mx-d">$$f(a+h) = f(a) + Df(a)(h) + \frac{1}{2}\, D^{2}f(a)(h, h) + o\bigl(\|h\|^{2}\bigr)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> <a class="pf" href="../proofs/imp.taylor-multi.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.implicit-function">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.implicit-function.html">隐函数定理</a><span class="an-en" lang="en">Implicit Function Theorem</span><code>thm.implicit-function</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n} \times \mathbb{R}^{m}$</span> 开，<span class="mx">$F : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$(a, b) \in U$</span> 满足 <span class="mx">$F(a, b) = 0$</span>，且 <span class="mx">$D_y F(a, b)$</span> <strong>可逆</strong>：</p><div class="mx mx-d">$$F(a, b) = 0, \qquad D_y F(a, b) \in M_m(\mathbb{R})\ \text{invertible}$$</div><p>（<span class="mx">$D_y F$</span> 指只对后 <span class="mx">$m$</span> 个变元求导的偏导数矩阵。）则存在 <span class="mx">$a$</span> 的开邻域 <span class="mx">$V \subseteq \mathbb{R}^{n}$</span>、<span class="mx">$b$</span> 的开邻域 <span class="mx">$W \subseteq \mathbb{R}^{m}$</span> 与<strong>唯一</strong>的 <span class="mx">$C^{1}$</span> 映射 <span class="mx">$g : V \to W$</span> 使</p><div class="mx mx-d">$$g(a) = b, \qquad F\bigl(x,\ g(x)\bigr) = 0 \quad (x \in V)$$</div><p>并且</p><div class="mx mx-d">$$Dg(x) = - \bigl( D_y F(x, g(x)) \bigr)^{-1} D_x F(x, g(x))$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.inverse-function.html">逆映射定理</a> <a class="pf" href="../proofs/imp.implicit-function.html" title="证明 · proof">⊢</a> · <a href="../nodes/cor.rank-theorem.html">常秩定理</a> <a class="pf" href="../proofs/imp.derived-implicit-from-rank.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.inverse-function-banach">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.inverse-function-banach.html">逆映射定理（Banach 版）</a><span class="an-en" lang="en">Inverse Function Theorem in Banach Spaces</span><code>thm.inverse-function-banach</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是 <strong>Banach 空间</strong>，<span class="mx">$U \subseteq E$</span> 开，<span class="mx">$f : U \to F$</span> 是 <span class="mx">$C^{1}$</span>（Fréchet 意义：全微分 <span class="mx">$Df(x) \in \mathcal{L}(E, F)$</span> 存在且连续），<span class="mx">$a \in U$</span> 且 <span class="mx">$Df(a)$</span> <strong>是拓扑线性同构</strong>（有界且逆有界）：</p><div class="mx mx-d">$$Df(a) : E \to F \quad \text{topological linear isomorphism}$$</div><p>则存在 <span class="mx">$a$</span> 的邻域 <span class="mx">$V$</span> 与 <span class="mx">$f(a)$</span> 的邻域 <span class="mx">$W$</span>，使 <span class="mx">$f|_{V} : V \to W$</span> 是同胚，逆映射 <span class="mx">$g$</span> 是 <span class="mx">$C^{1}$</span>，且 <span class="mx">$Dg(y) = (Df(g(y)))^{-1}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.inverse-function.html">逆映射定理</a> + <a href="../nodes/def.banach-space.html">Banach 空间</a> + <a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> <a class="pf" href="../proofs/imp.inverse-function-banach.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a> · <a href="../nodes/thm.frechet-derivative.html">Fréchet 导数</a></p>
+</li>
+<li class="an" id="thm.morse-lemma">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.morse-lemma.html">Morse 引理</a><span class="an-en" lang="en">Morse Lemma</span><code>thm.morse-lemma</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 是 <span class="mx">$C^{m+2}$</span>（<span class="mx">$m \ge 1$</span>），<span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>非退化临界点</strong>（即 <span class="mx">$\nabla f(a) = 0$</span> 且 <span class="mx">$\det H_f(a) \ne 0$</span>）。</p><p>记 <span class="mx">$H_f(a)$</span> 的负特征值个数为 <span class="mx">$\lambda$</span>（<strong>Morse 指标</strong>；⚠ 不要与光滑度用同一个字母）。</p><p>则存在 <span class="mx">$a$</span> 附近的 <strong><span class="mx">$C^{m}$</span> 坐标</strong> <span class="mx">$u = (u_1, \ldots, u_n)$</span>（<span class="mx">$u(a) = 0$</span>）使（⚠ 坐标光滑度跟着 <span class="mx">$f$</span> 走：<span class="mx">$f \in C^{m+2}$</span> 只给 <span class="mx">$C^{m}$</span>；<span class="mx">$f$</span> 光滑才给光滑坐标）</p><div class="mx mx-d">$$f = f(a) - u_1^{2} - \cdots - u_{\lambda}^{2} + u_{\lambda+1}^{2} + \cdots + u_n^{2}$$</div><p><span class="mx">$\lambda$</span> 叫 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 的 <strong>Morse 指数</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> + <a href="../nodes/thm.mixed-partials.html">混合偏导相等</a> <a class="pf" href="../proofs/imp.morse-lemma.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.sard">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.sard.html">Sard 定理</a><span class="an-en" lang="en">Sard's Theorem</span><code>thm.sard</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{k}$</span> 且 <span class="mx">$k &gt; n - m$</span>（<span class="mx">$C^{\infty}$</span> 时自然满足）。则 <span class="mx">$f$</span> 的<strong>临界值</strong>全体</p><div class="mx mx-d">$$f\bigl( \{ x \in U : \operatorname{rank} Df(x) &lt; m \} \bigr) \subseteq \mathbb{R}^{m}$$</div><p>是 <span class="mx">$\mathbb{R}^{m}$</span> 中的<strong>零测集</strong>（<a class="pn-xlink" data-xlink="def.null-set" href="#" title="def.null-set">零集与完备</a>，Lebesgue 测度为零）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> <a class="pf" href="../proofs/imp.sard.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.null-set.html">零集与完备</a></p>
+</li>
+<li class="an" id="cor.rank-theorem">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.rank-theorem.html">常秩定理</a><span class="an-en" lang="en">Constant Rank Theorem</span><code>cor.rank-theorem</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，且 Jacobi 矩阵的秩在 <span class="mx">$U$</span> 上<strong>恒等于</strong> <span class="mx">$r$</span>（即 <span class="mx">$\operatorname{rank} Df(x) = r$</span> 对一切 <span class="mx">$x \in U$</span>）。</p><p>则对每个 <span class="mx">$a \in U$</span>，存在 <span class="mx">$a$</span> 附近的 <strong><span class="mx">$C^{1}$</span> 坐标变换</strong> <span class="mx">$\varphi$</span> 与 <span class="mx">$f(a)$</span> 附近的 <strong><span class="mx">$C^{1}$</span> 坐标变换</strong> <span class="mx">$\psi$</span>，使（⚠ 坐标的光滑程度跟着 <span class="mx">$f$</span> 走：<span class="mx">$f \in C^{1}$</span> 只给 <span class="mx">$C^{1}$</span> 坐标；<span class="mx">$f \in C^{k}$</span> 给 <span class="mx">$C^{k}$</span>，<span class="mx">$C^{\infty}$</span> 才给光滑坐标）</p><div class="mx mx-d">$$\psi \circ f \circ \varphi^{-1} (x_1, \ldots, x_n) = (x_1, \ldots, x_r, 0, \ldots, 0)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.inverse-function.html">逆映射定理</a> + <a href="../nodes/thm.implicit-function.html">隐函数定理</a> <a class="pf" href="../proofs/imp.rank-theorem.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.implicit-function-banach">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.implicit-function-banach.html">隐函数定理（Banach 版）</a><span class="an-en" lang="en">Implicit Function Theorem in Banach Spaces</span><code>thm.implicit-function-banach</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E, F, G$</span> 是 Banach 空间，<span class="mx">$U \subseteq E \times F$</span> 开，<span class="mx">$F_0 : U \to G$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$(a, b) \in U$</span> 满足 <span class="mx">$F_0(a, b) = 0$</span> 且偏导</p><p>而 <span class="mx">$D_y F_0(a, b) : F \to G$</span> 是<strong>拓扑线性同构</strong>。</p><p>则存在 <span class="mx">$a$</span> 的邻域 <span class="mx">$V \subseteq E$</span> 与唯一的 <span class="mx">$C^{1}$</span> 映射 <span class="mx">$g : V \to F$</span> 使 <span class="mx">$g(a) = b$</span>、<span class="mx">$F_0(x, g(x)) = 0$</span>，且</p><div class="mx mx-d">$$Dg(x) = -\bigl( D_y F_0(x, g(x)) \bigr)^{-1} D_x F_0(x, g(x))$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.implicit-function.html">隐函数定理</a> + <a href="../nodes/thm.inverse-function-banach.html">逆映射定理（Banach 版）</a> <a class="pf" href="../proofs/imp.implicit-function-banach.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="thm.regular-value">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.regular-value.html">正则值原像定理</a><span class="an-en" lang="en">Regular Value Theorem</span><code>thm.regular-value</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>（<span class="mx">$m \le n$</span>）。</p><p>点 <span class="mx">$c \in \mathbb{R}^{m}$</span> 叫 <span class="mx">$f$</span> 的<strong>正则值</strong>，当且仅当对每个 <span class="mx">$x \in f^{-1}(c)$</span>，<span class="mx">$Df(x)$</span> 都<strong>满射</strong>；</p><p>否则叫<strong>临界值</strong>。</p><p>若 <span class="mx">$c$</span> 是正则值且 <span class="mx">$f^{-1}(c) \ne \emptyset$</span>，则 <span class="mx">$f^{-1}(c)$</span> 是 <span class="mx">$\mathbb{R}^{n}$</span> 的 <span class="mx">$n - m$</span> 维<strong>子流形</strong>：每点附近它都能写成<strong>一个 <span class="mx">$C^{1}$</span> 函数的图像</strong>（等价地，每点附近它能由 <span class="mx">$m$</span> 个独立的方程「解出」<span class="mx">$m$</span> 个坐标）。⚠ 这里只假设了 <span class="mx">$f \in C^{1}$</span>，所以得到的是 <strong><span class="mx">$C^{1}$</span> 子流形</strong>；若 <span class="mx">$f$</span> 是 <span class="mx">$C^{\infty}$</span>，同一个论证给出 <span class="mx">$C^{\infty}$</span> 子流形（正则值定理的常见叙述默认了光滑性）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.implicit-function.html">隐函数定理</a> <a class="pf" href="../proofs/imp.regular-value.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.lagrange-multiplier">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lagrange-multiplier.html">Lagrange 乘子法</a><span class="an-en" lang="en">Lagrange Multipliers</span><code>thm.lagrange-multiplier</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 与 <span class="mx">$g = (g_1, \ldots, g_m) : U \to \mathbb{R}^{m}$</span> 都是 <span class="mx">$C^{1}$</span>，<span class="mx">$a \in U$</span> 满足</p><div class="mx mx-d">$$g(a) = 0, \qquad \operatorname{rank} Dg(a) = m$$</div><p>若 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 在约束集 <span class="mx">$M := g^{-1}(0)$</span> 上的局部极值点，则存在 <span class="mx">$\lambda = (\lambda_1, \ldots, \lambda_m) \in \mathbb{R}^{m}$</span> 使</p><div class="mx mx-d">$$\nabla f(a) = \sum_{i=1}^{m} \lambda_i \nabla g_i(a)$$</div><p>（<span class="mx">$\lambda_i$</span> 叫 <strong>Lagrange 乘子</strong>。等价说法：<span class="mx">$\nabla f(a) \in \operatorname{span}\{\nabla g_1(a), \ldots, \nabla g_m(a)\}$</span>。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.regular-value.html">正则值原像定理</a> <a class="pf" href="../proofs/imp.lagrange-multiplier.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.second-derivative-test">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.second-derivative-test.html">极值判别（Hessian 判据）</a><span class="an-en" lang="en">Second Derivative Test</span><code>thm.second-derivative-test</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 是 <span class="mx">$C^{2}$</span>，<span class="mx">$a \in U$</span> 是<strong>临界点</strong>（<span class="mx">$\nabla f(a) = 0$</span>）。则</p><ul><li><span class="mx">$H_f(a)$</span> <strong>正定</strong> <span class="mx">$\implies$</span> <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的局部严格极小点；</li><li><span class="mx">$H_f(a)$</span> <strong>负定</strong> <span class="mx">$\implies$</span> <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的局部严格极大点；</li><li><span class="mx">$H_f(a)$</span> <strong>不定</strong>（同时有正、负特征值）<span class="mx">$\implies$</span> <span class="mx">$a$</span> 既非局部极小也非局部极大（<strong>鞍点</strong>）；</li><li><span class="mx">$H_f(a)$</span> 半定或退化（有零特征值）<span class="mx">$\implies$</span> <strong>本判据失效</strong>，需要更高阶的信息。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> + <a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <a class="pf" href="../proofs/imp.second-derivative-test.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quadratic-form.html">二次型</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">17</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.chain-rule-multi.html">imp.chain-rule-multi</a> <span class="pf-rel"><a href="../nodes/def.total-differential.html">可微与全微分</a> <span class="op">+</span> <a href="../nodes/def.jacobian.html">Jacobi 矩阵</a> <span class="op">⟹</span> <a href="../nodes/thm.chain-rule-multi.html">多元链式法则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mixed-partials.html">imp.mixed-partials</a> <span class="pf-rel"><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">+</span> <a href="../nodes/def.partial-derivative.html">偏导数</a> <span class="op">⟹</span> <a href="../nodes/thm.mixed-partials.html">混合偏导相等</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mean-value-multi.html">imp.mean-value-multi</a> <span class="pf-rel"><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">+</span> <a href="../nodes/thm.chain-rule-multi.html">多元链式法则</a> <span class="op">⟹</span> <a href="../nodes/thm.mean-value-multi.html">多元中值定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.taylor-multi.html">imp.taylor-multi</a> <span class="pf-rel"><a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.second-derivative-test.html">imp.second-derivative-test</a> <span class="pf-rel"><a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> <span class="op">+</span> <a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="op">⟹</span> <a href="../nodes/thm.second-derivative-test.html">极值判别（Hessian 判据）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.banach-fixed-point.html">imp.banach-fixed-point</a> <span class="pf-rel"><a href="../nodes/def.contraction.html">压缩映射</a> <span class="op">+</span> <a href="../nodes/def.complete.html">完备</a> <span class="op">⟹</span> <a href="../nodes/thm.banach-fixed-point.html">压缩映射原理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.inverse-function.html">imp.inverse-function</a> <span class="pf-rel"><a href="../nodes/thm.banach-fixed-point.html">压缩映射原理</a> <span class="op">+</span> <a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> <span class="op">+</span> <a href="../nodes/thm.chain-rule-multi.html">多元链式法则</a> <span class="op">⟹</span> <a href="../nodes/thm.inverse-function.html">逆映射定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.implicit-function.html">imp.implicit-function</a> <span class="pf-rel"><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="op">⟹</span> <a href="../nodes/thm.implicit-function.html">隐函数定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.inverse-function-banach.html">imp.inverse-function-banach</a> <span class="pf-rel"><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.inverse-function-banach.html">逆映射定理（Banach 版）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.implicit-function-banach.html">imp.implicit-function-banach</a> <span class="pf-rel"><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="op">+</span> <a href="../nodes/thm.inverse-function-banach.html">逆映射定理（Banach 版）</a> <span class="op">⟹</span> <a href="../nodes/thm.implicit-function-banach.html">隐函数定理（Banach 版）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rank-theorem.html">imp.rank-theorem</a> <span class="pf-rel"><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="op">+</span> <a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="op">⟹</span> <a href="../nodes/cor.rank-theorem.html">常秩定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.regular-value.html">imp.regular-value</a> <span class="pf-rel"><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="op">⟹</span> <a href="../nodes/thm.regular-value.html">正则值原像定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lagrange-multiplier.html">imp.lagrange-multiplier</a> <span class="pf-rel"><a href="../nodes/thm.regular-value.html">正则值原像定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange-multiplier.html">Lagrange 乘子法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.morse-lemma.html">imp.morse-lemma</a> <span class="pf-rel"><a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> <span class="op">+</span> <a href="../nodes/thm.mixed-partials.html">混合偏导相等</a> <span class="op">⟹</span> <a href="../nodes/thm.morse-lemma.html">Morse 引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.sard.html">imp.sard</a> <span class="pf-rel"><a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> <span class="op">⟹</span> <a href="../nodes/thm.sard.html">Sard 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-inverse-from-rank.html">imp.derived-inverse-from-rank</a> <span class="pf-rel"><a href="../nodes/cor.rank-theorem.html">常秩定理</a> <span class="op">⟹</span> <a href="../nodes/thm.inverse-function.html">逆映射定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-implicit-from-rank.html">imp.derived-implicit-from-rank</a> <span class="pf-rel"><a href="../nodes/cor.rank-theorem.html">常秩定理</a> <span class="op">⟹</span> <a href="../nodes/thm.implicit-function.html">隐函数定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.uniform.html">← 函数列、幂级数与初等函数</a><a href="./">目录 Atlas</a><a href="analysis.setclass.html">集合族与 σ-代数 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

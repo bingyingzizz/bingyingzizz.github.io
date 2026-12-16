@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stone 空间 投射有限空间 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：全不连通与 Stone 空间 + 投射有限空间 + Stone 空间是紧 Hausdorff 空间的反射子范畴 + 基与子基 ⟹ Stone ⟺ 投射有限。（ ⟸ ） 投射有限空间是 Stone 空间的有向极限。Stone 空间对极限封闭（Stone 空间是反射子范畴的推论），而有…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.stone-profinite.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.stone.html#proofs">Stone 与 Stonean</a><span class="sep">›</span><span aria-current="page">imp.stone-profinite</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.stone-profinite</code></p>
+  <h1>Stone 空间 <span class="mx">$\iff$</span> 投射有限空间</h1>
+  <p class="pf-rel big"><a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> <span class="op">+</span> <a href="../nodes/def.profinite.html">投射有限空间</a> <span class="op">+</span> <a href="../nodes/prop.stone-reflective.html">Stone 空间是紧 Hausdorff 空间的反射子范畴</a> <span class="op">+</span> <a href="../nodes/def.topology-base.html">基与子基</a> <span class="op">⟹</span> <a href="../nodes/thm.stone-profinite.html">Stone ⟺ 投射有限</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> <span class="an-en" lang="en">Stone space and Stonean space</span> <code>def.stone-space</code>
+  <div class="an-stm"><ul><li><span class="mx">$X$</span> <strong>全不连通</strong>（totally disconnected），如果其中每个连通分量都是单点；</li><li><span class="mx">$X$</span> <strong>极端不连通</strong>（extremally disconnected），如果任一开集的<strong>闭包仍是闭开集</strong>；</li><li><strong>Stone 空间</strong> = 全不连通的紧 Hausdorff 空间；</li><li><strong>Stonean 空间</strong> = 极端不连通的紧 Hausdorff 空间。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.profinite.html">投射有限空间</a> <span class="an-en" lang="en">Profinite space</span> <code>def.profinite</code>
+  <div class="an-stm"><p><strong>投射有限空间</strong>是有限离散空间沿一个<strong>有向</strong>系统取极限得到的拓扑空间：</p><div class="mx mx-d">$$X \;=\; \varprojlim_{i \in I} X_{i},$$</div><p>其中每个 <span class="mx">$X_{i}$</span> 是<strong>有限离散</strong>空间、<span class="mx">$I$</span> 是<strong>有向</strong>集。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.stone-reflective.html">Stone 空间是紧 Hausdorff 空间的反射子范畴</a> <span class="an-en" lang="en">Stone spaces are a reflective subcategory of compact Hausdorff spaces</span> <code>prop.stone-reflective</code>
+  <div class="an-stm"><p>Stone 空间构成的范畴是 <span class="mx">$\mathbf{CHaus}$</span> 的反射子范畴。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.topology-base.html">基与子基</a> <span class="an-en" lang="en">Base and subbase</span> <code>def.topology-base</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间，<span class="mx">$\mathcal{B} \subseteq \mathcal{T}$</span>。<span class="mx">$\mathcal{B}$</span> 是拓扑 <span class="mx">$\mathcal{T}$</span> 的一组<strong>基</strong>，当且仅当每个开集都是 <span class="mx">$\mathcal{B}$</span> 中若干成员之并。若再要求 <span class="mx">$\mathcal{T}$</span> <strong>恰好</strong>是 <span class="mx">$\mathcal{B}$</span> 生成的拓扑（即 <span class="mx">$\mathcal{B} \subseteq \mathcal{T}$</span>，且 <span class="mx">$\mathcal{T}$</span> 恰为「<span class="mx">$\mathcal{B}$</span> 中若干成员之并」的全体），则等价于：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.stone-profinite.html">Stone ⟺ 投射有限</a> <span class="an-en" lang="en">Stone duality</span> <code>thm.stone-profinite</code>
+  <div class="an-stm"><p>拓扑空间是 Stone 空间 <span class="mx">$\iff$</span> 它是投射有限空间。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（<span class="mx">$\Longleftarrow$</span>）</strong> 投射有限空间是 Stone 空间的有向极限。Stone 空间对极限封闭（Stone 空间是反射子范畴的推论），而有限离散空间显然是 Stone 空间，所以极限仍是 Stone。∎</p><p><strong>（<span class="mx">$\Longrightarrow$</span>）</strong> 设 <span class="mx">$S$</span> 是 Stone 空间。先证<strong>闭开集构成拓扑基</strong>。</p><p>取 <span class="mx">$x \in S$</span> 与开邻域 <span class="mx">$O \ni x$</span>。</p><p>令 <span class="mx">$\mathcal{F} = \{K : K \text{ 闭开},\ x \in K\} \cup \{\, O^{c} \,\}$</span>，则 <span class="mx">$\bigcap \mathcal{F} = \emptyset$</span>：<span class="mx">$O^{c}$</span> 与「含 <span class="mx">$x$</span> 的闭开集」的交为空，因为 <span class="mx">$x \notin O^{c}$</span>。</p><p>由 <span class="mx">$S$</span> 紧，存在有限个 <span class="mx">$K_{1}, \ldots, K_{n}$</span> 使</p><div class="mx mx-d">$$(K_{1} \cap \ldots \cap K_{n}) \cap O^{c} = \emptyset$$</div><p>令 <span class="mx">$U := K_{1} \cap \ldots \cap K_{n}$</span>，它是闭开的、含 <span class="mx">$x$</span>、且 <span class="mx">$U \subseteq O$</span>。所以闭开集构成基。</p><p>现在看<strong>有限闭开划分</strong>的集合：<span class="mx">$\mathcal{E} := \{\, E \subseteq \operatorname{Open}(S) \setminus \{\emptyset\} : E \text{ 有限},\ E \text{ 中元素两两不交且闭开},\ \bigcup E = S \,\}$</span>，按「加细」构成一个逆向系统（加细是部分序，任意两个划分都有公共加细，所以它是有向的）。</p><p>每个划分 <span class="mx">$E$</span> 给出商映射 <span class="mx">$S \to E$</span>（送 <span class="mx">$x$</span> 到包含它的那一块），目标有限离散。</p><p>由此得到连续映射 <span class="mx">$S \to \varprojlim_{E} E$</span>。它是<strong>连续双射</strong>：闭开集构成基保证任何两个单点都能被某个划分分开（单射），而满射性由每块都非空得到。紧空间到 Hausdorff 空间的连续双射是同胚，于是 <span class="mx">$S \cong \varprojlim_{E} E$</span>，即 <span class="mx">$S$</span> 投射有限。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两头各用了一条前面的结论：正向用<strong>闭开集构成基</strong>（这是「全不连通 + 紧」的直接后果），反向用 <strong>Stone 空间对极限封闭</strong>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.stone-profinite">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.stone-profinite.html#e-imp.stone-profinite">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.stone.html#proofs">Stone 与 Stonean 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.stone-profinite.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

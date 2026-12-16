@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限三角部分和与尾项估计推出 Cauchy 乘积公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：绝对收敛 ⟹ 收敛 + 极限的四则运算与保序性 + 单调有界定理 + 模长的三角不等式 ⟹ Cauchy 乘积。记 AN=∑n=0^N an 、 BN=∑n=0^N bn ，以及 U=∑n=0^∞|an| 、 V=∑n=0^∞|bn| 。由绝对收敛蕴含收敛， AN→ A 、 BN→…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.series-product.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.series-product</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.series-product</code></p>
+  <h1>有限三角部分和与尾项估计推出 Cauchy 乘积公式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">+</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">+</span> <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.series-product.html">Cauchy 乘积</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="an-en" lang="en">Absolute convergence implies convergence</span> <code>thm.absolute-implies-convergent</code>
+  <div class="an-stm"><p>设 <span class="mx">$(a_n)$</span> 为实数列或复数列。若 <span class="mx">$\sum |a_n|$</span> 收敛，则 <span class="mx">$\sum a_n$</span> 收敛，且</p><div class="mx mx-d">$$\Bigl| \sum_{n=1}^{\infty} a_n \Bigr| \le \sum_{n=1}^{\infty} |a_n|$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="an-en" lang="en">Arithmetic of limits and preservation of order</span> <code>prop.limit-arithmetic</code>
+  <div class="an-stm"><p>设 <span class="mx">$x_n \to x$</span>、<span class="mx">$y_n \to y$</span>（有限），<span class="mx">$c \in \mathbb{R}$</span>。则</p><ul><li><span class="mx">$x_n \pm y_n \to x \pm y$</span>，<span class="mx">$c\,x_n \to c\,x$</span>，<span class="mx">$x_n y_n \to xy$</span>；</li><li>若 <span class="mx">$y \ne 0$</span>，则当 <span class="mx">$n$</span> 充分大时 <span class="mx">$y_n \ne 0$</span>，且 <span class="mx">$x_n / y_n \to x / y$</span>；</li><li><span class="mx">$|x_n| \to |x|$</span>；</li><li><strong>保序性</strong>：若存在 <span class="mx">$N_0$</span> 使 <span class="mx">$n \ge N_0$</span> 时 <span class="mx">$x_n \le y_n$</span>，则 <span class="mx">$x \le y$</span>。</li></ul><p>函数版逐字照搬（把「存在 <span class="mx">$N$</span>」换成「存在 <span class="mx">$\delta$</span>」）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="an-en" lang="en">Monotone bounded convergence theorem</span> <code>thm.monotone-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span>。</p><ul><li>若 <span class="mx">$x_n$</span> 递增（<span class="mx">$x_1 \le x_2 \le \cdots$</span>）且有上界，则 <span class="mx">$\{x_n\}$</span> 收敛，且</li></ul><div class="mx mx-d">$$\lim_{n \to \infty} x_n = \sup_{n} x_n$$</div><ul><li>若 <span class="mx">$x_n$</span> 递减且有下界，则 <span class="mx">$\{x_n\}$</span> 收敛，且 <span class="mx">$\lim_{n \to \infty} x_n = \inf_{n} x_n$</span>。</li></ul></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <span class="an-en" lang="en">Triangle Inequality for Moduli</span> <code>prop.complex-triangle</code>
+  <div class="an-stm"><p><strong>白话</strong>：和的模不超过模的和；取等号的唯一情形是这些复数「方向一致」。</p><p>对任意 <span class="mx">$z_1, \cdots, z_n \in \mathbb{C}$</span>，</p><div class="mx mx-d">$$\left| \sum_{k=1}^{n} z_k \right| \le \sum_{k=1}^{n} |z_k|.$$</div><p>等号成立当且仅当：非零的那些 <span class="mx">$z_k$</span> 有<strong>相同的辐角</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.series-product.html">Cauchy 乘积</a> <span class="an-en" lang="en">Cauchy product of series</span> <code>thm.series-product</code>
+  <div class="an-stm"><p>设 <span class="mx">$(a_n)_{n\ge0}$</span> 与 <span class="mx">$(b_n)_{n\ge0}$</span> 同为实数列或同为复数列，且 <span class="mx">$\sum a_n$</span> 与 <span class="mx">$\sum b_n$</span> 都<strong>绝对收敛</strong>。令</p><div class="mx mx-d">$$c_n := \sum_{k=0}^{n} a_k b_{n-k}$$</div><p>为 Cauchy 乘积的系数。则 <span class="mx">$\sum c_n$</span> 绝对收敛，且</p><div class="mx mx-d">$$\sum_{n=0}^{\infty} c_n = \Bigl( \sum_{n=0}^{\infty} a_n \Bigr)\Bigl( \sum_{n=0}^{\infty} b_n \Bigr)$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$A_N=\sum_{n=0}^N a_n$</span>、<span class="mx">$B_N=\sum_{n=0}^N b_n$</span>，以及 <span class="mx">$U=\sum_{n=0}^{\infty}|a_n|$</span>、<span class="mx">$V=\sum_{n=0}^{\infty}|b_n|$</span>。由绝对收敛蕴含收敛，<span class="mx">$A_N\to A$</span>、<span class="mx">$B_N\to B$</span>。实数乘积的极限由极限四则运算给出。对复数情形，把乘法展开为实部和虚部的实数乘积与和，仍由同一运算律得 <span class="mx">$A_NB_N\to AB$</span>（实部与虚部的收敛等价于复数收敛，由模的上下界可见）。</p><p>令 <span class="mx">$T_N=\sum_{k=0}^N c_k=\sum_{m+n\le N}a_mb_n$</span>，这里 <span class="mx">$m,n\ge0$</span>，等式只重组有限项。取 <span class="mx">$M=\lfloor N/2\rfloor$</span>。方形 <span class="mx">$0\le m,n\le M$</span> 包含于三角形 <span class="mx">$m+n\le N$</span>，其和为 <span class="mx">$A_MB_M$</span>。差集中每项满足 <span class="mx">$m&gt;M$</span> 或 <span class="mx">$n&gt;M$</span>，故由有限三角不等式、模的乘法性与有限和分配律，</p><div class="mx mx-d">$$|T_N-A_MB_M|\le V\sum_{m&gt;M}|a_m|+U\sum_{n&gt;M}|b_n|\longrightarrow0.$$</div><p>因为 <span class="mx">$A_MB_M\to AB$</span>，所以 <span class="mx">$T_N\to AB$</span>。另有</p><div class="mx mx-d">$$\sum_{k=0}^N|c_k|\le \sum_{m+n\le N}|a_m b_n|\le \left(\sum_{m=0}^N|a_m|\right)\left(\sum_{n=0}^N|b_n|\right)\le UV.$$</div><p>各非负绝对值级数的部分和分别以其和为上界。上式表明卷积系数的绝对值部分和非递减且有上界，由单调有界定理收敛。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>三角部分和与内接方形部分和之差由两列绝对值级数的尾和控制。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.series-product">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.series-product.html#e-imp.series-product">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.series-product.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

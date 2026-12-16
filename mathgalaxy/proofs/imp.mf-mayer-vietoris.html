@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>形式的短正合列取上同调 长正合列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：de Rham 上同调 + 光滑单位分解 ⟹ Mayer–Vietoris 序列。短正合列。 记 W = U ∩ V 。限制与差给出 0 → Ω^k(M) → Ω^k(U) ⊕ Ω^k(V) → Ω^k(W) → 0 , r(ω) = (ω|U, ω|V), s(ωU, ωV) =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-mayer-vietoris.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">imp.mf-mayer-vietoris</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf-mayer-vietoris</code></p>
+  <h1>形式的短正合列取上同调 <span class="mx">$\implies$</span> 长正合列</h1>
+  <p class="pf-rel big"><a href="../nodes/def.de-rham-complex.html">de Rham 上同调</a> <span class="op">+</span> <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="op">⟹</span> <a href="../nodes/thm.mayer-vietoris.html">Mayer–Vietoris 序列</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.de-rham-complex.html">de Rham 上同调</a> <span class="an-en" lang="en">De Rham Complex and Cohomology</span> <code>def.de-rham-complex</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：外微分满足 <span class="mx">$\mathrm{d}^{2} = 0$</span>，于是 <span class="mx">$k$</span>-形式排成一串「链」；闭形式模掉恰当形式剩下的那部分就是上同调 —— 它量的是「有多少闭形式是假闭的」。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="an-en" lang="en">Smooth Partition of Unity</span> <code>thm.smooth-partition-unity</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「局部造出来的东西」粘成整体的通用工具：每块地皮上各造一份，乘上权重函数加起来，权重由光滑单位分解提供。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mayer-vietoris.html">Mayer–Vietoris 序列</a> <span class="an-en" lang="en">Mayer–Vietoris Sequence</span> <code>thm.mayer-vietoris</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把一个大流形的上同调，拆成两块以及它们交叠的上同调 —— 这是「打补丁」计算上同调的标准机器。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>短正合列。</strong> 记 <span class="mx">$W = U \cap V$</span>。限制与差给出</p><div class="mx mx-d">$$0 \to \Omega^{k}(M) \xrightarrow{\ r\ } \Omega^{k}(U) \oplus \Omega^{k}(V) \xrightarrow{\ s\ } \Omega^{k}(W) \to 0 ,$$</div><div class="mx mx-d">$$r(\omega) = (\omega|_{U}, \omega|_{V}),\qquad s(\omega_{U}, \omega_{V}) = \omega_{U}|_{W} - \omega_{V}|_{W} .$$</div><p><strong>单射。</strong> <span class="mx">$r(\omega) = 0$</span> 说明 <span class="mx">$\omega$</span> 在 <span class="mx">$U$</span> 与 <span class="mx">$V$</span> 上都为零，而 <span class="mx">$M = U \cup V$</span>，故 <span class="mx">$\omega = 0$</span>。 <strong>满射。</strong> 取从属于 <span class="mx">$\{U, V\}$</span> 的光滑单位分解 <span class="mx">$\rho_{U} + \rho_{V} = 1$</span>（<a class="pn-xlink" data-xlink="thm.smooth-partition-unity" href="#" title="thm.smooth-partition-unity">光滑单位分解</a>）。对 <span class="mx">$\omega \in \Omega^{k}(W)$</span> 令 <span class="mx">$a_{U} = \rho_{V}\omega$</span>（在 <span class="mx">$U$</span> 上，<span class="mx">$U \setminus W$</span> 外延拓为 <span class="mx">$0$</span>）、<span class="mx">$a_{V} = -\rho_{U}\omega$</span>（在 <span class="mx">$V$</span> 上，延拓为 <span class="mx">$0$</span>）。则 <span class="mx">$a_{U}, a_{V}$</span> 光滑（<span class="mx">$\rho_{V}$</span> 在 <span class="mx">$U \setminus V$</span> 上为零、<span class="mx">$\rho_{U}$</span> 在 <span class="mx">$V \setminus U$</span> 上为零），且 <span class="mx">$s(a_{U}, a_{V}) = (\rho_{U} + \rho_{V})\omega = \omega$</span>。 <strong>核等于像。</strong> <span class="mx">$s(\omega_{U},\omega_{V}) = 0$</span> 说明两块在 <span class="mx">$W$</span> 上相等，于是拼成 <span class="mx">$\Omega^{k}(M)$</span> 中的整体形式。所以这是链复形的短正合列。 <strong>连接同态。</strong> 蛇引理给出长正合列，其 <span class="mx">$\delta$</span> 可显式写成</p><div class="mx mx-d">$$\delta[\omega] = [\Omega],\qquad \Omega = \begin{cases} \mathrm{d}(\rho_{V}\omega) &amp; \text{在}\ U\ \text{上},\\ -\mathrm{d}(\rho_{U}\omega) &amp; \text{在}\ V\ \text{上}.\end{cases}$$</div><p>两式在 <span class="mx">$W$</span> 上相等（<span class="mx">$\mathrm{d}\omega = 0$</span>），故 <span class="mx">$\Omega$</span> 是 <span class="mx">$M$</span> 上整体闭形式；换代表元或换单位分解只差 <span class="mx">$\mathrm{d}$</span>-恰当项，故 <span class="mx">$\delta$</span> 良定义。 <strong>正合性。</strong> 三个位置逐一验证：<span class="mx">$\ker s^{*} = \operatorname{im} r^{*}$</span>（若 <span class="mx">$\omega_{U}|_{W} - \omega_{V}|_{W} = \mathrm{d}\gamma$</span>，取 <span class="mx">$\omega = \rho_{U}\omega_{U} + \rho_{V}\omega_{V} + \mathrm{d}\rho_{U}\wedge\gamma$</span>，则 <span class="mx">$\mathrm{d}\omega = 0$</span> 且 <span class="mx">$\omega|_{U} - \omega_{U} = -\mathrm{d}(\rho_{V}\gamma)$</span>、<span class="mx">$\omega|_{V} - \omega_{V} = \mathrm{d}(\rho_{U}\gamma)$</span>）；<span class="mx">$\operatorname{im} s^{*} = \ker\delta$</span>（若 <span class="mx">$\delta[\omega] = \mathrm{d}\Psi$</span>，取 <span class="mx">$\alpha = \rho_{V}\omega - \Psi$</span>、<span class="mx">$\beta = -\rho_{U}\omega - \Psi$</span>，则 <span class="mx">$\alpha, \beta$</span> 闭且 <span class="mx">$\alpha|_{W} - \beta|_{W} = \omega$</span>）；<span class="mx">$H^{k}(M)$</span> 处由 <span class="mx">$r^{*}$</span> 单与上一条。完整逐项计算见 <a class="pn-xlink" data-xlink="thm.mayer-vietoris" href="#" title="thm.mayer-vietoris">Mayer–Vietoris 序列</a> 的注。∎ ⭐ 唯一用到流形结构的地方是「满射」那一步的单位分解；其余全部是同调代数。所以 Mayer–Vietoris 对任何层都成立，形式只是其中一个特例。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-mayer-vietoris">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.mayer-vietoris.html#e-imp.mf-mayer-vietoris">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-mayer-vietoris.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正则曲面 存在光滑的活动标架 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：曲面与参数化 ⟹ 活动标架。取 ru, rv, n 。正则性 ru× rv ≠ 0 保证三者在每点线性无关；Gram–Schmidt 给出正交基： e1 := fracrulVert rurVert, e2 := fracrv-⟨ rv, e1⟩ e1lVert rv-⟨ rv…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.dg-frame-exists.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">imp.dg-frame-exists</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dg-frame-exists</code></p>
+  <h1>正则曲面 <span class="mx">$\implies$</span> 存在光滑的活动标架</h1>
+  <p class="pf-rel big"><a href="../nodes/def.regular-surface.html">曲面与参数化</a> <span class="op">⟹</span> <a href="../nodes/def.moving-frame.html">活动标架</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.regular-surface.html">曲面与参数化</a> <span class="an-en" lang="en">Regular Surface and Gauss Map</span> <code>def.regular-surface</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{2}$</span> 是开集，<span class="mx">$r\colon U \to \mathbb{R}^{3}$</span> 是 <span class="mx">$C^{2}$</span> 映射，记 <span class="mx">$r_{u} := \partial r/\partial u$</span>、<span class="mx">$r_{v} := \partial r/\partial v$</span>。若处处有</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.moving-frame.html">活动标架</a> <span class="an-en" lang="en">Moving Frame</span> <code>def.moving-frame</code>
+  <div class="an-stm"><p>设 <span class="mx">$U_{0} \subseteq S$</span> 是曲面上的开集。<strong>活动标架</strong>是三个 <span class="mx">$C^{1}$</span> 向量场 <span class="mx">$e_{1}, e_{2}, e_{3}$</span>，使每点的 <span class="mx">$(e_{1}, e_{2}, e_{3})$</span> 都是 <span class="mx">$\mathbb{R}^{3}$</span> 的标准正交基（随点移动而变，故名「活动」）。<strong>对偶余标架</strong>是</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$r_{u}, r_{v}, n$</span>。正则性 <span class="mx">$r_{u}\times r_{v} \ne 0$</span> 保证三者在每点线性无关；Gram–Schmidt 给出正交基：</p><div class="mx mx-d">$$e_{1} := \frac{r_{u}}{\lVert r_{u}\rVert},\qquad e_{2} := \frac{r_{v}-\langle r_{v}, e_{1}\rangle e_{1}}{\lVert r_{v}-\langle r_{v}, e_{1}\rangle e_{1}\rVert},\qquad e_{3} := e_{1}\times e_{2},$$</div><p>再取符号使之等于 <span class="mx">$n$</span>（若 <span class="mx">$e_{1}\times e_{2} = -n$</span>，把 <span class="mx">$e_{2}$</span> 换成 <span class="mx">$-e_{2}$</span>）。</p><p><span class="mx">$r$</span> 是 <span class="mx">$C^{2}$</span>，故 <span class="mx">$n$</span> 是 <span class="mx">$C^{1}$</span>，右端全是 <span class="mx">$C^{1}$</span> 表达式，于是 <span class="mx">$(e_{1}, e_{2}, e_{3})$</span> 是 <span class="mx">$C^{1}$</span> 标架场；</p><p>对偶余标架 <span class="mx">$\omega^{i} = \langle \cdot, e_{i}\rangle$</span> 也随之 <span class="mx">$C^{1}$</span>。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dg-frame-exists">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.moving-frame.html#e-imp.dg-frame-exists">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dg-frame-exists.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

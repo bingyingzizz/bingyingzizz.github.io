@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>维数转移的显式形式 一阶扩展与扩张的等价类一一对应 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：维数转移 ⟹ 一阶扩展的分类。取投射预覆盖 0 → K → P → M → 0 。由维数转移（ n = 0 的那一档展开成余核） Ext^1R(M, N) ≅ coker(Hom(P, N) → Hom(K, N)). 扩张 → 类：沿 p 拉回得 0 → N → E0 → P →…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.dimshift-ext1.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.resolution.html#proofs">消解与维数</a><span class="sep">›</span><span aria-current="page">imp-link.dimshift-ext1</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.dimshift-ext1</code></p>
+  <h1>维数转移的显式形式 <span class="mx">$\implies$</span> 一阶扩展与扩张的等价类一一对应</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.dimension-shift.html">维数转移</a> <span class="op">⟹</span> <a href="../nodes/thm.ext1-extensions.html">一阶扩展的分类</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.dimension-shift.html">维数转移</a> <span class="an-en" lang="en">Dimension Shift</span> <code>prop.dimension-shift</code>
+  <div class="an-stm"><p>设 <span class="mx">$0 \to K \to P \xrightarrow{\ \pi\ } M \to 0$</span> 是 <span class="mx">$R$</span>-模的短正合列，且 <span class="mx">$P$</span> <strong>投射</strong>（等价地：<span class="mx">$K$</span> 是 <span class="mx">$M$</span> 的一个合冲）。则对一切 <span class="mx">$n \ge 1$</span> 与任意 <span class="mx">$R$</span>-模 <span class="mx">$N$</span>：</p><div class="mx mx-d">$$\operatorname{Ext}^{n+1}_{R}(M, N) \;\cong\; \operatorname{Ext}^{n}_{R}(K, N), \qquad \operatorname{Tor}_{n+1}^{R}(M, N) \;\cong\; \operatorname{Tor}_{n}^{R}(K, N).$$</div><p>反复使用即得：对 <span class="mx">$k \ge 0$</span>，<span class="mx">$\operatorname{Ext}^{n+k}_{R}(M, N) \cong \operatorname{Ext}^{n}_{R}(\Omega^{k}M, N)$</span>（<span class="mx">$n \ge 1$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ext1-extensions.html">一阶扩展的分类</a> <span class="an-en" lang="en">First Ext Classifies Extensions</span> <code>thm.ext1-extensions</code>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是 <span class="mx">$R$</span>-模。<span class="mx">$N$</span> 被 <span class="mx">$M$</span> 的一个<strong>扩张</strong>是一条短正合列</p><div class="mx mx-d">$$0 \to N \to E \xrightarrow{\ \pi\ } M \to 0 .$$</div><p>两个扩张之间若有使两个方形都交换的同构（在 <span class="mx">$N$</span> 与 <span class="mx">$M$</span> 上都取恒等），就叫<strong>等价</strong>。则：等价类与 <span class="mx">$\operatorname{Ext}^{1}_{R}(M, N)$</span> <strong>一一对应</strong>；在等价类上取 <strong>Baer 和</strong>使它成为一个阿贝尔群，与之同构。</p><p>其中<strong>分裂扩张</strong>（<span class="mx">$E \cong N\oplus M$</span>）恰对应零元。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取投射预覆盖 <span class="mx">$0 \to K \to P \xrightarrow{p} M \to 0$</span>。由维数转移（<span class="mx">$n = 0$</span> 的那一档展开成余核）</p><div class="mx mx-d">$$\operatorname{Ext}^{1}_{R}(M, N) \cong \operatorname{coker}\bigl(\operatorname{Hom}(P, N) \xrightarrow{\ \circ d\ } \operatorname{Hom}(K, N)\bigr).$$</div><p><strong>扩张 <span class="mx">$\to$</span> 类</strong>：沿 <span class="mx">$p$</span> 拉回得 <span class="mx">$0 \to N \to E_{0} \to P \to 0$</span>，<span class="mx">$P$</span> 投射使这条列分裂，取截面 <span class="mx">$\sigma$</span> 后复合出 <span class="mx">$K \to N$</span>；换一个截面差一个 <span class="mx">$\operatorname{Hom}(P, N)$</span> 的元素，故在<strong>余核</strong>里良定义 ✓。 <strong>类 <span class="mx">$\to$</span> 扩张</strong>：给定 <span class="mx">$\theta : K \to N$</span>，作推出 <span class="mx">$E := (P\oplus N)/\{(k, -\theta k)\}$</span>，得 <span class="mx">$0 \to N \to E \to M \to 0$</span> ✓。 两个方向逐条对消（拉回再推出同构于原扩张；推出再拉回还原 <span class="mx">$\theta$</span> 的类）<span class="mx">$\implies$</span> 一一对应 ✓。 <strong>群结构</strong>：Baer 和（纤维积后商掉反对角线）逐条满足结合、交换、零元（分裂扩张）、逆元（把 <span class="mx">$N$</span> 反号），而上面那个双射把它送到余核里的加法 —— 因为两条扩张可以<strong>共用</strong>一次拉回与一个截面，于是 <span class="mx">$\theta$</span> 直接相加 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.dimshift-ext1">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.ext1-extensions.html#e-imp-link.dimshift-ext1">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.resolution.html#proofs">消解与维数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.dimshift-ext1.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

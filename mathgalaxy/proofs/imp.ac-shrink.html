@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>选择公理：把指标集良序化后再逐个收缩 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：选择公理 ⟹ 收缩引理。收缩引理要对每个 i ∈ I 造开集 Vi 且维护「去掉 Ui 后仍覆盖」这一不变量；逐个处理时，必须能按顺序遍历 I 。 把 I 良序化（ ⟺ AC，见良序定理与选择公理的等价链）后：对 i 逐个处理，用正规性（或仿紧性的局部有限加细）在剩余覆盖里为这点挑…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ac-shrink.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解</a><span class="sep">›</span><span aria-current="page">imp.ac-shrink</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ac-shrink</code></p>
+  <h1>选择公理：把指标集良序化后再逐个收缩</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟹</span> <a href="../nodes/lem.shrink.html">收缩引理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.choice.html">选择公理</a> <span class="an-en" lang="en">Axiom of choice</span> <code>ax.choice</code>
+  <div class="an-stm"><p>任意一族非空集合都可以「同时」各挑出一个元素。写成选择函数的形式：</p><p><span class="mx">$\operatorname{dom}$</span> 只对函数有定义，所以这句说的是「存在函数 <span class="mx">$f$</span>，<span class="mx">$\operatorname{dom} f = F$</span>，且每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$f(X) \in X$</span>」：</p><p><span class="mx">$\forall F [ ( \forall X \in F, X \ne \emptyset ) \to \exists f ( \operatorname{dom} f = F \wedge  \forall X \in F, f(X) \in X ) ]$</span></p><p>另一种常见形式（两两不交形式）：若 <span class="mx">$F$</span> 是两两不交的非空集合族，则存在集合 <span class="mx">$C$</span>，使对每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$\#(C \cap X) = 1$</span>。</p><p>选择函数 <span class="mx">$f$</span> 就是「同时挑元素」的工具；AC 断言这种同时挑选永远做得到。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.shrink.html">收缩引理</a> <span class="an-en" lang="en">Shrinking Lemma</span> <code>lem.shrink</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正规</strong>空间，<span class="mx">$\mathcal{U} = \{ U_{i} \}_{i \in I}$</span> 是 <span class="mx">$X$</span> 的<strong>局部有限开覆盖</strong>。则存在 <span class="mx">$X$</span> 的开覆盖 <span class="mx">$\mathcal{V} = \{ V_{i} \}_{i \in I}$</span>（<strong>指标集相同</strong>）使</p><div class="mx mx-d">$$V_{i} \subseteq \overline{V_{i}} \subseteq U_{i}\qquad (i \in I),$$</div><p>并且 <span class="mx">$\mathcal{V}$</span> 仍然局部有限。这样的 <span class="mx">$\mathcal{V}$</span> 叫 <span class="mx">$\mathcal{U}$</span> 的一个<strong>收缩</strong>（shrinking）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>收缩引理要对每个 <span class="mx">$i \in I$</span> 造开集 <span class="mx">$V_{i}$</span> 且维护「去掉 <span class="mx">$U_{i}$</span> 后仍覆盖」这一不变量；逐个处理时，必须能按顺序遍历 <span class="mx">$I$</span>。</p><p>把 <span class="mx">$I$</span> <strong>良序化</strong>（<span class="mx">$\iff$</span> AC，见良序定理与选择公理的等价链）后：对 <span class="mx">$i$</span> 逐个处理，用正规性（或仿紧性的局部有限加细）在剩余覆盖里为这点挑一个更小的闭包 <span class="mx">$\mathrm{cl} V_{i} \subseteq U_{i}$</span>，并保持覆盖 —— 超限归纳可行，是因为每个 <span class="mx">$i$</span> 只有前驱已定。</p><p>没有良序（或没有某种选择），「逐个」这一步没有意义：<span class="mx">$I$</span> 可能是不可良序化的（在 ZF 里无法保证）。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ac-shrink">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.shrink.html#e-imp.ac-shrink">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ac-shrink.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

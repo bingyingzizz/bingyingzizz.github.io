@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.simplicial-to-chain · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单纯对象 + 上链复形 + 加法范畴 ⟹ 单纯对象给出链复形。证明。 展开 dn-1dn = ∑j=0^n-1∑i=0^n (-1)^i+j d^n-1j d^ni. 由单纯恒等式， i ≤ j-1 时 d^n-1j d^ni = d^n-1i d^nj+1 ；因此每一对 (i,j…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.simplicial-to-chain.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.simplicial-to-chain</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.simplicial-to-chain</code></p>
+  <h1><a href="../nodes/def.simplicial.html">单纯对象</a> <span class="op">+</span> <a href="../nodes/def.cochain-complex.html">上链复形</a> <span class="op">+</span> <a href="../nodes/def.additive-category.html">加法范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.simplicial-to-chain.html">单纯对象给出链复形</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.simplicial.html">单纯对象</a> <span class="op">+</span> <a href="../nodes/def.cochain-complex.html">上链复形</a> <span class="op">+</span> <a href="../nodes/def.additive-category.html">加法范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.simplicial-to-chain.html">单纯对象给出链复形</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.simplicial.html">单纯对象</a> <span class="an-en" lang="en">Simplicial object</span> <code>def.simplicial</code>
+  <div class="an-stm"><p><strong>单纯形范畴</strong> <span class="mx">$\Delta$</span> 的对象是</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cochain-complex.html">上链复形</a> <span class="an-en" lang="en">Cochain complex</span> <code>def.cochain-complex</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是加法范畴。<strong>（上）链复形</strong>是 <span class="mx">$\mathcal{C}$</span> 中的（长）序列（见 <a class="pn-xlink" data-xlink="def.sequence-of-morphisms" href="#" title="def.sequence-of-morphisms">态射序列</a>）<span class="mx">$K$</span>，且满足 <span class="mx">$d^{n} \circ d^{n-1} = 0$</span> 对每个 <span class="mx">$n$</span> 成立；<span class="mx">$d$</span> 叫<strong>微分</strong>。 把箭头反向（或等价地在 <span class="mx">$\mathcal{C}^{\mathrm{op}}$</span> 里取）得<strong>链复形</strong>，记 <span class="mx">$K_{n} := K^{-n}$</span>、<span class="mx">$d_{n} := d^{-n}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.additive-category.html">加法范畴</a> <span class="an-en" lang="en">Additive category</span> <code>def.additive-category</code>
+  <div class="an-stm"><p><strong>加法范畴</strong>是满足以下两条的预加法范畴：</p><ol><li value="1">有<strong>零对象</strong>（<span class="mx">$\operatorname{End}(M) = 1$</span>，即 <span class="mx">$1_{M} = 0_{M}$</span> 的对象，见 <a class="pn-xlink" data-xlink="def.zero-object" href="#" title="def.zero-object">零对象与直和</a>）；</li><li value="2">任意两个对象有<strong>直和</strong> <span class="mx">$M = M_{1} \oplus M_{2}$</span>：存在态射 <span class="mx">$p_{k} : M \to M_{k}$</span>、<span class="mx">$i_{k} : M_{k} \to M$</span> 使 <span class="mx">$p_{1} i_{1} = 1_{M_{1}}$</span>、<span class="mx">$p_{2} i_{2} = 1_{M_{2}}$</span>、<span class="mx">$i_{1} p_{1} + i_{2} p_{2} = 1_{M}$</span>。</li></ol><p>等价地：加法范畴是「有限积与有限余积都存在、且二者重合（双积）」的预加法范畴。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.simplicial-to-chain.html">单纯对象给出链复形</a> <span class="an-en" lang="en">Alternating Sum of a Simplicial Object</span> <code>prop.simplicial-to-chain</code>
+  <div class="an-stm"><p>设 <span class="mx">$K_{\bullet}$</span> 是加法范畴 <span class="mx">$\mathcal{C}$</span> 中的（半）<strong>单纯对象</strong>，记 <span class="mx">$K_{n} := K_{\bullet}([n])$</span>、面映射 <span class="mx">$d^{n}_{i} : K_{n} \to K_{n-1}$</span>（<span class="mx">$i = 0, \ldots, n$</span>）。令</p><div class="mx mx-d">$$d_{n} := \sum_{i=0}^{n} (-1)^{i} d^{n}_{i} : K_{n} \longrightarrow K_{n-1}.$$</div><p>则 <span class="mx">$d_{n-1} \circ d_{n} = 0$</span>，于是 <span class="mx">$K_{\bullet}$</span> 成为一个<strong>链复形</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 展开</p><div class="mx mx-d">$$d_{n-1}d_{n} = \sum_{j=0}^{n-1}\sum_{i=0}^{n} (-1)^{i+j} d^{n-1}_{j} d^{n}_{i}.$$</div><p>由单纯恒等式，<span class="mx">$i \le j-1$</span> 时 <span class="mx">$d^{n-1}_{j} d^{n}_{i} = d^{n-1}_{i} d^{n}_{j+1}$</span>；因此每一对 <span class="mx">$(i,j)$</span> 与 <span class="mx">$i &gt; j$</span> 的那一对 <span class="mx">$(j, i+1)$</span> 给出<strong>同一项</strong>，而符号为 <span class="mx">$(-1)^{i+j}$</span> 与 <span class="mx">$(-1)^{j+i+1}$</span> —— 恰好相反，两两抵消 ✓。</p><p>于是 <span class="mx">$d^{2} = 0$</span> ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.simplicial-to-chain">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.simplicial-to-chain.html#e-imp.simplicial-to-chain">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.simplicial-to-chain.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

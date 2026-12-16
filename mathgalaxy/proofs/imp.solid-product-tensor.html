@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>幺半性 + 乘积公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：固态张量积 + 连续函数群是自由的 ⟹ 大乘积的固态张量积。写 M = Hom(M',ℤ) 、 N = Hom(N',ℤ) （ M', N' 自由）。要证 Hom(M',ℤ) ⊗^L■ Hom(N',ℤ) ≅ Hom(M' ⊗ N', ℤ). 把 M' 、 N' 分别写成 C(S…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.solid-product-tensor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.solid.html#proofs">固态阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.solid-product-tensor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.solid-product-tensor</code></p>
+  <h1>幺半性 + <span class="mx">$C(S)\otimes C(T) = C(S\times T)$</span> <span class="mx">$\implies$</span> 乘积公式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.solid-tensor.html">固态张量积</a> <span class="op">+</span> <a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> <span class="op">⟹</span> <a href="../nodes/prop.solid-product-tensor.html">大乘积的固态张量积</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.solid-tensor.html">固态张量积</a> <span class="an-en" lang="en">Solid tensor product</span> <code>thm.solid-tensor</code>
+  <div class="an-stm"><p><strong>(i)</strong> <span class="mx">$\mathbf{Solid}$</span> 上有唯一的对称幺半张量积 <span class="mx">$\otimes^{\blacksquare}$</span>，使固态化函子 <span class="mx">$M \mapsto M^{\blacksquare}$</span> 对称幺半；具体地</p><div class="mx mx-d">$$M \otimes^{\blacksquare} N := (M \otimes N)^{\blacksquare}.$$</div><p><strong>(ii)</strong> <span class="mx">$D(\mathbf{Solid})$</span> 上有唯一的对称幺半结构 <span class="mx">$\otimes^{L\blacksquare}$</span>，使 <span class="mx">$C \mapsto C^{L\blacksquare}$</span> 对称幺半；它是 <span class="mx">$\otimes^{\blacksquare}$</span> 的左导出。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> <span class="an-en" lang="en">C(S,Z) is a free abelian group</span> <code>thm.csz-free</code>
+  <div class="an-stm"><p>白话：一件反直觉的事 —— 「<span class="mx">$S$</span> 上取整数值的连续函数」看上去像「无穷多个 <span class="mx">$\mathbb{Z}$</span> 拼起来」的东西，它却<strong>总是</strong>自由阿贝尔群（有基、无关系）。这是整块固态理论能立住的那根钉子。</p><p>对任意 profinite 集 <span class="mx">$S$</span>，连续函数群 <span class="mx">$C(S, \mathbb{Z})$</span>（见 <a class="pn-xlink" data-xlink="def.cond-measure" href="#" title="def.cond-measure">整值测度</a>）</p><div class="mx mx-d">$$C(S, \mathbb{Z}) = \{\, f : S \to \mathbb{Z}\ \mid f \text{continuous}\, \}$$</div><p>是<strong>自由阿贝尔群</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.solid-product-tensor.html">大乘积的固态张量积</a> <span class="an-en" lang="en">Solid tensor product and large products</span> <code>prop.solid-product-tensor</code>
+  <div class="an-stm"><p>设 <span class="mx">$M = \prod_I \mathbb{Z}$</span>、<span class="mx">$N = \prod_J \mathbb{Z}$</span>。则</p><div class="mx mx-d">$$M \otimes^{L\blacksquare} N \cong \prod_{I \times J} \mathbb{Z},$$</div><p>特别地 <span class="mx">$M \otimes^{L\blacksquare} N$</span> 集中在同调次数 <span class="mx">$0$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>写 <span class="mx">$M = \operatorname{Hom}(M',\mathbb{Z})$</span>、<span class="mx">$N = \operatorname{Hom}(N',\mathbb{Z})$</span>（<span class="mx">$M', N'$</span> 自由）。要证</p><div class="mx mx-d">$$\operatorname{Hom}(M',\mathbb{Z}) \otimes^{L\blacksquare} \operatorname{Hom}(N',\mathbb{Z}) \cong \operatorname{Hom}(M' \otimes N',\ \mathbb{Z}).$$</div><p>把 <span class="mx">$M'$</span>、<span class="mx">$N'$</span> 分别写成 <span class="mx">$C(S,\mathbb{Z})$</span>、<span class="mx">$C(T,\mathbb{Z})$</span> 的收缩（<a class="pn-xlink" data-xlink="thm.csz-free" href="#" title="thm.csz-free">连续函数群是自由的</a>），归约到 <span class="mx">$M' = C(S,\mathbb{Z})$</span>、<span class="mx">$N' = C(T,\mathbb{Z})$</span>。</p><p>此时 <span class="mx">$M' \otimes N' = C(S \times T,\mathbb{Z})$</span>，命题变成</p><div class="mx mx-d">$$Z[S]^{\blacksquare} \otimes^{L\blacksquare} Z[T]^{\blacksquare} \cong Z[S \times T]^{\blacksquare},$$</div><p>即 <a class="pn-xlink" data-xlink="thm.solid-tensor" href="#" title="thm.solid-tensor">固态张量积</a> 的幺半性。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.solid-product-tensor">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.solid-product-tensor.html#e-imp.solid-product-tensor">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.solid.html#proofs">固态阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.solid-product-tensor.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

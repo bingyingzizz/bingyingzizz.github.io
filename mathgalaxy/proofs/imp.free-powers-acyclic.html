@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>离散指标的自由模 离散空间上零调 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：离散空间上自由模的导出 Hom ⟹ 离散空间上零调。第 1 条直接由 RHomℤ(ℤ[E], N) ≅ N^E （ E 离散）落在 0 次得到： H^ncond(E,M) = Ext^n(ℤ[E],M) = 0 （ n0 ）。 第 2 条（ E × S ， S Stonean）是同…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.free-powers-acyclic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算</a><span class="sep">›</span><span aria-current="page">imp.free-powers-acyclic</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.free-powers-acyclic</code></p>
+  <h1>离散指标的自由模 <span class="mx">$\implies$</span> 离散空间上零调</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.rhom-ze-powers.html">离散空间上自由模的导出 Hom</a> <span class="op">⟹</span> <a href="../nodes/prop.condab-discrete-acyclic.html">离散空间上零调</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.rhom-ze-powers.html">离散空间上自由模的导出 Hom</a> <span class="an-en" lang="en">Derived Hom of Free Modules over Discrete Spaces</span> <code>prop.rhom-ze-powers</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是<strong>离散</strong>拓扑空间，<span class="mx">$N$</span> 是凝聚态阿贝尔群。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}\bigl(\mathbb{Z}[E],\ N\bigr) \;\cong\; N^{E} \;=\; \prod_{e \in E} N$$</div><p>（同样理解为集中在 <span class="mx">$0$</span> 次的复形）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.condab-discrete-acyclic.html">离散空间上零调</a> <span class="an-en" lang="en">Acyclicity on Discrete and Discrete Times Stonean Spaces</span> <code>prop.condab-discrete-acyclic</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是凝聚态阿贝尔群。则</p><ol><li value="1"><span class="mx">$E$</span> 是<strong>离散</strong>拓扑空间时 <span class="mx">$H^{n}_{\mathrm{cond}}(E, M) = 0$</span>（<span class="mx">$n &gt; 0$</span>）；</li><li value="2">更一般地，<span class="mx">$E$</span> 离散、<span class="mx">$S$</span> <strong>Stonean</strong> 时 <span class="mx">$H^{n}_{\mathrm{cond}}(E \times S,\ M) = 0$</span>（<span class="mx">$n &gt; 0$</span>）。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>第 1 条直接由 <span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(\mathbb{Z}[E], N) \cong N^{E}$</span>（<span class="mx">$E$</span> 离散）落在 <span class="mx">$0$</span> 次得到：<span class="mx">$H^{n}_{\mathrm{cond}}(E,M) = \operatorname{Ext}^{n}(\mathbb{Z}[E],M) = 0$</span>（<span class="mx">$n&gt;0$</span>）。</p><p>第 2 条（<span class="mx">$E \times S$</span>，<span class="mx">$S$</span> Stonean）是同一台机器配上截面公式：<span class="mx">$\operatorname{Ext}^{n}(\mathbb{Z}[E\times S], M) \cong \operatorname{Ext}^{n}(\mathbb{Z}[E], M)(S) = 0$</span>。</p><p>⚠ <strong>本图没有单独立节点</strong>的是「<span class="mx">$\mathbb{Z}[E \times S] = \mathbb{Z}[E]\otimes_{\mathbb{Z}}\mathbb{Z}[S]$</span> 与截面公式的合成」这一步，它在凝聚态理论里是标准的张量积相容性。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.free-powers-acyclic">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.condab-discrete-acyclic.html#e-imp.free-powers-acyclic">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.free-powers-acyclic.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

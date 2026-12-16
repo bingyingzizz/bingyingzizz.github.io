@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>仿紧与单位分解（Paracompact Spaces and Partitions of Unity）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="仿紧与单位分解 / Paracompact Spaces and Partitions of Unity：11 个概念。把「局部有限」这件技术做成可用的工具：仿紧的定义与等价刻画 → 收缩引理 → Hausdorff 仿紧空间正规 → 单位分解的存在 → 它在分析（光滑化）与层论（Čech 等于层上同调）里的两个…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topology.paracompact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">仿紧与单位分解</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>仿紧与单位分解 <span lang="en">Paracompact Spaces and Partitions of Unity</span></h1>
+  <p class="lede">把「局部有限」这件技术做成可用的工具：仿紧的定义与等价刻画 → 收缩引理 → Hausdorff 仿紧空间正规 → 单位分解的存在 → 它在分析（光滑化）与层论（Čech 等于层上同调）里的两个用途。</p>
+  <p class="at-meta"><code>topology.paracompact</code> · 11 个概念 concepts · 7 个证明页 proof pages ·
+    <a href="../#c=topology.paracompact">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.discrete-family">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.discrete-family.html">离散族</a><span class="an-en" lang="en">Discrete Family of Sets</span><code>def.discrete-family</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p><span class="mx">$X$</span> 的一族子集 <span class="mx">$\mathcal{A} = \{ A_{s} \}_{s \in S}$</span> 叫<strong>离散的</strong>，如果每个点都有<strong>开邻域</strong>至多与<strong>一个</strong>成员相交：对每个 <span class="mx">$x \in X$</span> 都存在开集 <span class="mx">$U \ni x$</span>，使</p><div class="mx mx-d">$$\#\{\, s \in S : U \cap A_{s} \ne \emptyset \,\} \le 1.$$</div><p>离散 <span class="mx">$\implies$</span> 局部有限 <span class="mx">$\implies$</span> 点有限；两个反向都不成立。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.refinement">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.refinement.html">覆盖的加细</a><span class="an-en" lang="en">Refinement of a Cover</span><code>def.refinement</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{U} = \{ U_{i} \}_{i \in I}$</span> 与 <span class="mx">$\mathcal{V} = \{ V_{s} \}_{s \in S}$</span> 都是 <span class="mx">$X$</span> 的覆盖。<span class="mx">$\mathcal{V}$</span> 是 <span class="mx">$\mathcal{U}$</span> 的<strong>加细</strong>，如果每个 <span class="mx">$V_{s}$</span> 都落在某个 <span class="mx">$U_{i}$</span> 里：</p><div class="mx mx-d">$$\forall s \in S,\ \exists i \in I :\quad V_{s} \subseteq U_{i}.$$</div><p>不要求指标集相同，也不要求单射：多个 <span class="mx">$V_{s}$</span> 可以落在同一个 <span class="mx">$U_{i}$</span> 里。</p><p>若 <span class="mx">$\mathcal{V}$</span> 的成员全是开集（闭集），叫<strong>开加细</strong>（<strong>闭加细</strong>）；若 <span class="mx">$\mathcal{V}$</span> 作为族局部有限（<span class="mx">$\sigma$</span>-局部有限、离散），就叫<strong>局部有限加细</strong>（相应地 <span class="mx">$\sigma$</span>-局部有限加细、离散加细）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.locally-finite-family">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.locally-finite-family.html">局部有限族</a><span class="an-en" lang="en">Locally Finite Family</span><code>def.locally-finite-family</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间，<span class="mx">$\mathcal{A} = \{ A_{s} \}_{s \in S}$</span> 是 <span class="mx">$X$</span> 的一族子集。<span class="mx">$\mathcal{A}$</span> 叫<strong>局部有限的</strong>，如果每个点都有<strong>开邻域</strong>只与<strong>有限多个</strong>成员相交：对每个 <span class="mx">$x \in X$</span> 都存在开集 <span class="mx">$U \ni x$</span>，使</p><div class="mx mx-d">$$\{\, s \in S : U \cap A_{s} \ne \emptyset \,\}\ \text{finite}.$$</div><p>把「开邻域」换成「点本身」，得到弱一些的<strong>点有限族</strong>：每个点只属于有限多个 <span class="mx">$A_{s}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.discrete-family.html">离散族</a></p>
+</li>
+<li class="an" id="thm.michael-paracompact">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.michael-paracompact.html">Michael 仿紧判别法</a><span class="an-en" lang="en">Michael's Theorem on Paracompactness</span><code>thm.michael-paracompact</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正则</strong>空间。则 <span class="mx">$X$</span> <strong>仿紧</strong>，当且仅当它的每个开覆盖都有<strong>局部有限的加细</strong>（加细的成员不必是开集）：</p><p><span class="mx">$X$</span> <strong>仿紧</strong> <span class="mx">$\iff$</span> 每个开覆盖都有局部有限的加细</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.refinement.html">覆盖的加细</a></p>
+</li>
+<li class="an" id="def.paracompact">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.paracompact.html">仿紧空间</a><span class="an-en" lang="en">Paracompact Space</span><code>def.paracompact</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>仿紧的</strong>，如果它的<strong>每个开覆盖都有局部有限的开加细</strong>：对每个开覆盖 <span class="mx">$\mathcal{U}$</span>，都存在开覆盖 <span class="mx">$\mathcal{V}$</span>，使</p><div class="mx mx-d">$$\mathcal{V}\ \text{refines}\ \mathcal{U}\quad\text{and}\quad \mathcal{V}\ \text{is locally finite}.$$</div><p>⚠️ <strong>约定</strong>：本图<strong>不</strong>把 Hausdorff 并进「仿紧」的定义（有些书并进去）。需要分离性时一律显式写「仿紧 Hausdorff」。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.compact.html">紧</a> <a class="pf" href="../proofs/imp.compact-paracompact.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.metric-space.html">距离空间</a> <a class="pf" href="../proofs/imp.metric-paracompact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-finite-family.html">局部有限族</a> · <a href="../nodes/def.refinement.html">覆盖的加细</a></p>
+</li>
+<li class="an" id="def.partition-of-unity">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.partition-of-unity.html">单位分解</a><span class="an-en" lang="en">Partition of Unity</span><code>def.partition-of-unity</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{U} = \{ U_{i} \}_{i \in I}$</span> 是 <span class="mx">$X$</span> 的开覆盖。一族连续函数 <span class="mx">$\rho_{i} : X \to [0, 1]$</span>（<span class="mx">$i \in I$</span>）叫<strong>从属于 <span class="mx">$\mathcal{U}$</span> 的单位分解</strong>，如果</p><ol><li value="1"><strong>支撑在成员里</strong>：<span class="mx">$\operatorname{supp} \rho_{i} := \overline{\{\, x : \rho_{i}(x) \ne 0 \,\}} \subseteq U_{i}$</span>；</li><li value="2"><strong>支撑族局部有限</strong>：<span class="mx">$\{\, \operatorname{supp} \rho_{i} \,\}_{i \in I}$</span> 是局部有限的族；</li><li value="3"><strong>和恒为 1</strong>：<span class="mx">$\sum_{i \in I} \rho_{i}(x) = 1$</span> 对每个 <span class="mx">$x \in X$</span> 成立。</li></ol><p>由 2，每点附近只有有限多个 <span class="mx">$\rho_{i}$</span> 不恒为零，所以 3 里的和是<strong>局部有限和</strong>：它逐点有意义，并且作为函数连续（有限个连续函数之和）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-finite-family.html">局部有限族</a> · <a href="../nodes/def.continuous-map.html">连续映射</a></p>
+</li>
+<li class="an" id="def.sigma-locally-finite">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.sigma-locally-finite.html">可数并的局部有限族</a><span class="an-en" lang="en">Sigma-Locally Finite Family</span><code>def.sigma-locally-finite</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p><span class="mx">$X$</span> 的一族子集 <span class="mx">$\mathcal{A}$</span> 叫 <strong><span class="mx">$\sigma$</span>-局部有限的</strong>，如果它是<strong>可数多个</strong>局部有限族之并：存在局部有限的族 <span class="mx">$\mathcal{A}_{n}$</span>（<span class="mx">$n \ge 1$</span>）使</p><div class="mx mx-d">$$\mathcal{A} = \bigcup_{n \ge 1} \mathcal{A}_{n}.$$</div><p>把「局部有限」换成「离散」，得到 <strong><span class="mx">$\sigma$</span>-离散族</strong>。等价的说法：<span class="mx">$\mathcal{A}$</span> 可以<strong>分层编号</strong>成 <span class="mx">$\{\, A_{n,s} \,\}$</span>，使每一层 <span class="mx">$\{\, A_{n,s} \,\}_{s}$</span> 局部有限（相应地离散）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-finite-family.html">局部有限族</a> · <a href="../nodes/def.discrete-family.html">离散族</a></p>
+</li>
+<li class="an" id="thm.paracompact-hausdorff-normal">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a><span class="an-en" lang="en">Paracompact Hausdorff Spaces Are Normal</span><code>thm.paracompact-hausdorff-normal</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>仿紧</strong>的 <strong>Hausdorff</strong> 空间。则 <span class="mx">$X$</span> 是<strong>正规</strong>的；证明会先得到更强的中间结论：<span class="mx">$X$</span> 已经是<strong>正则</strong>的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.paracompact.html">仿紧空间</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <a class="pf" href="../proofs/imp.pcp-paracompact-hausdorff-normal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.paracompact.html">仿紧空间</a> · <a href="../nodes/def.normal-space.html">正规空间</a></p>
+</li>
+<li class="an" id="lem.shrink">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.shrink.html">收缩引理</a><span class="an-en" lang="en">Shrinking Lemma</span><code>lem.shrink</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正规</strong>空间，<span class="mx">$\mathcal{U} = \{ U_{i} \}_{i \in I}$</span> 是 <span class="mx">$X$</span> 的<strong>局部有限开覆盖</strong>。则存在 <span class="mx">$X$</span> 的开覆盖 <span class="mx">$\mathcal{V} = \{ V_{i} \}_{i \in I}$</span>（<strong>指标集相同</strong>）使</p><div class="mx mx-d">$$V_{i} \subseteq \overline{V_{i}} \subseteq U_{i}\qquad (i \in I),$$</div><p>并且 <span class="mx">$\mathcal{V}$</span> 仍然局部有限。这样的 <span class="mx">$\mathcal{V}$</span> 叫 <span class="mx">$\mathcal{U}$</span> 的一个<strong>收缩</strong>（shrinking）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> <a class="pf" href="../proofs/imp.ac-shrink.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-finite-family.html">局部有限族</a> · <a href="../nodes/def.normal-space.html">正规空间</a></p>
+</li>
+<li class="an" id="prop.paracompact-closed-refinement">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.paracompact-closed-refinement.html">闭加细</a><span class="an-en" lang="en">Closed Refinements of Paracompact Spaces</span><code>prop.paracompact-closed-refinement</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>仿紧 Hausdorff</strong> 空间，<span class="mx">$\mathcal{U}$</span> 是 <span class="mx">$X$</span> 的开覆盖。</p><p>则 <span class="mx">$\mathcal{U}$</span> 有<strong>局部有限的闭加细</strong> <span class="mx">$\mathcal{F} = \{ F_{i} \}_{i \in I}$</span>：每个 <span class="mx">$F_{i}$</span> 是闭集、含于 <span class="mx">$\mathcal{U}$</span> 的某个成员、族 <span class="mx">$\mathcal{F}$</span> 局部有限，且 <span class="mx">$\bigcup_{i} F_{i} = X$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a> + <a href="../nodes/lem.shrink.html">收缩引理</a> <a class="pf" href="../proofs/imp.pcp-shrink-closed-refinement.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.paracompact.html">仿紧空间</a></p>
+</li>
+<li class="an" id="prop.paracompact-partition-unity">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a><span class="an-en" lang="en">Paracompactness and partitions of unity</span><code>prop.paracompact-partition-unity</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>对拓扑空间 <span class="mx">$X$</span>：</p><ol><li value="1"><span class="mx">$X$</span> 是<strong>仿紧 Hausdorff</strong> 空间 <span class="mx">$\implies$</span> 每个开覆盖都有一族从属于它的<strong>单位分解</strong>（逆向需补分离假设：至少两点的平凡拓扑里常函数 <span class="mx">$1$</span> 就是单位分解，但空间既非 Hausdorff 也非 <span class="mx">$T_1$</span>）；</li><li value="2"><span class="mx">$X$</span> 是<strong>正规</strong>空间 <span class="mx">$\implies$</span> 每个<strong>局部有限</strong>开覆盖都有一族从属于它的单位分解（逆向同样需 <span class="mx">$T_1$</span>/Hausdorff）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.urysohn.html">Урысон 引理</a> <a class="pf" href="../proofs/imp.pcpu-urysohn.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a> + <a href="../nodes/lem.shrink.html">收缩引理</a> <a class="pf" href="../proofs/imp.pcp-shrink-unity.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-space.html">正规空间</a> · <a href="../nodes/def.partition-of-unity.html">单位分解</a> · <a href="../nodes/def.paracompact.html">仿紧空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">7</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pcpu-urysohn.html">imp.pcpu-urysohn</a> <span class="pf-rel"><a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="op">⟹</span> <a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pcp-paracompact-hausdorff-normal.html">imp.pcp-paracompact-hausdorff-normal</a> <span class="pf-rel"><a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pcp-shrink-closed-refinement.html">imp.pcp-shrink-closed-refinement</a> <span class="pf-rel"><a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a> <span class="op">+</span> <a href="../nodes/lem.shrink.html">收缩引理</a> <span class="op">⟹</span> <a href="../nodes/prop.paracompact-closed-refinement.html">闭加细</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pcp-shrink-unity.html">imp.pcp-shrink-unity</a> <span class="pf-rel"><a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a> <span class="op">+</span> <a href="../nodes/lem.shrink.html">收缩引理</a> <span class="op">⟹</span> <a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ac-shrink.html">imp.ac-shrink</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟹</span> <a href="../nodes/lem.shrink.html">收缩引理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.compact-paracompact.html">imp.compact-paracompact</a> <span class="pf-rel"><a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/def.paracompact.html">仿紧空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.metric-paracompact.html">imp.metric-paracompact</a> <span class="pf-rel"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/def.paracompact.html">仿紧空间</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="hom.group.html">← 群上同调</a><a href="./">目录 Atlas</a><a href="topology.metrizable.html">可度量化 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

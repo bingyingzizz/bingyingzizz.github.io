@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.riemann-lebesgue-oscillatory · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Riemann 可积 + Riemann 和 ⟹ Riemann–Lebesgue 引理。证明（阶梯函数逼近）。 分三步，核心是「可积函数可以用阶梯函数在 L^1 意义下逼近到任意精度」。 ① 阶梯函数：设 ψ = ∑k ck 1[xk-1, xk] 是阶梯函数。直接算 ∫a^b…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.riemann-lebesgue-oscillatory.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.riemann.html#proofs">Riemann 积分</a><span class="sep">›</span><span aria-current="page">imp.riemann-lebesgue-oscillatory</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.riemann-lebesgue-oscillatory</code></p>
+  <h1><a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="op">+</span> <a href="../nodes/def.riemann-sum.html">Riemann 和</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-lebesgue.html">Riemann–Lebesgue 引理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="op">+</span> <a href="../nodes/def.riemann-sum.html">Riemann 和</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-lebesgue.html">Riemann–Lebesgue 引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="an-en" lang="en">Riemann Integrable Function</span> <code>def.riemann-integrable</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。称 <span class="mx">$f$</span> <strong>Riemann 可积</strong>，当且仅当存在实数 <span class="mx">$I$</span> 使</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists \delta &gt; 0 :\ \|P\| &lt; \delta \implies \bigl| S(f, P, \xi) - I \bigr| &lt; \varepsilon$$</div><p>对<strong>任意</strong>分割 <span class="mx">$P$</span> 与<strong>任意</strong>标记 <span class="mx">$\xi$</span> 成立。此时 <span class="mx">$I$</span> 唯一，记作</p><div class="mx mx-d">$$I = \int_a^b f = \int_a^b f(x)\,dx$$</div><p>约定 <span class="mx">$\int_b^a f := -\int_a^b f$</span>，<span class="mx">$\int_a^a f := 0$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.riemann-sum.html">Riemann 和</a> <span class="an-en" lang="en">Riemann Sum</span> <code>def.riemann-sum</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : [a, b] \to \mathbb{R}$</span>（<strong>不要求有界</strong>），<span class="mx">$P = \{ x_0 &lt; \cdots &lt; x_n \}$</span> 是分割，并在每个小区间里各取一个<strong>标记点</strong> <span class="mx">$\xi_i \in I_i$</span>。<strong>Riemann 和</strong>是</p><div class="mx mx-d">$$S(f, P, \xi) := \sum_{i=1}^{n} f(\xi_i)\,\Delta x_i$$</div><p>它依赖三样东西：<span class="mx">$f$</span>、分割 <span class="mx">$P$</span>、以及标记点 <span class="mx">$\xi_1, \ldots, \xi_n$</span> 的取法。</p><p>⚠️ <strong>有界性在这里用不上</strong>：每个 <span class="mx">$f(\xi_i)$</span> 都是实数，有限和总有定义。有界性要到讨论「Riemann <strong>可积</strong>」时才需要 —— 那里的 Darboux 上下和才要 <span class="mx">$\sup/\inf$</span> 有限。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.riemann-lebesgue.html">Riemann–Lebesgue 引理</a> <span class="an-en" lang="en">Riemann-Lebesgue Lemma</span> <code>thm.riemann-lebesgue</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：高频振荡把积分抹平。它既是 Fourier 级数收敛性的第一步，也是「Riemann 可积函数在频率轴上衰减」的定量说法。</p><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上 <strong>Riemann 可积</strong>。则</p><div class="mx mx-d">$$\lim_{|\lambda| \to \infty} \int_{a}^{b} f(x)\, e^{i\lambda x}\, dx = 0 .$$</div><p>取实部、虚部（或把 <span class="mx">$e^{i\lambda x}$</span> 换成 <span class="mx">$\cos \lambda x$</span>、<span class="mx">$\sin \lambda x$</span>）就是最常见的两条形式：<strong>Fourier 系数 <span class="mx">$\hat{f}(n) \to 0$</span>（<span class="mx">$|n| \to \infty$</span>）</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（阶梯函数逼近）。</strong> 分三步，核心是「可积函数可以用阶梯函数在 <span class="mx">$L^{1}$</span> 意义下逼近到任意精度」。</p><p>① <strong>阶梯函数</strong>：设 <span class="mx">$\psi = \sum_{k} c_{k}\,\mathbf{1}_{[x_{k-1}, x_{k}]}$</span> 是阶梯函数。直接算</p><div class="mx mx-d">$$\int_{a}^{b} \psi(x)\,e^{i\lambda x}dx = \sum_{k} c_{k}\int_{x_{k-1}}^{x_{k}} e^{i\lambda x}dx = \sum_{k} c_{k}\,\frac{e^{i\lambda x_{k}} - e^{i\lambda x_{k-1}}}{i\lambda} ,$$</div><p>右端绝对值不超过 <span class="mx">$\frac{2\sum_{k}|c_{k}|}{|\lambda|} \to 0$</span>。所以结论对阶梯函数成立。</p><p>② <strong>逼近</strong>：对 <span class="mx">$\varepsilon &gt; 0$</span>，取阶梯函数 <span class="mx">$\psi$</span> 使 <span class="mx">$\int_{a}^{b}|f - \psi| &lt; \varepsilon/2$</span>（Riemann 可积的定义直接给这一步：可积函数被阶梯函数在 <span class="mx">$L^{1}$</span> 意义下逼近）。</p><p>③ <strong>合并</strong>：</p><div class="mx mx-d">$$\Bigl|\int_{a}^{b} f e^{i\lambda x}\Bigr| \le \int_{a}^{b} |f - \psi| + \Bigl|\int_{a}^{b}\psi\, e^{i\lambda x}\Bigr| &lt; \frac{\varepsilon}{2} + \frac{\varepsilon}{2} ,$$</div><p>最后一个不等号对足够大的 <span class="mx">$|\lambda|$</span> 成立（由①）。<span class="mx">$\square$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.riemann-lebesgue-oscillatory">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.riemann-lebesgue.html#e-imp.riemann-lebesgue-oscillatory">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.riemann.html#proofs">Riemann 积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.riemann-lebesgue-oscillatory.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

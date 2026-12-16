@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cayley–Hamilton 且同根 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cayley–Hamilton 定理 + 极小多项式 ⟹ 极小多项式整除特征多项式。整除：由 Cayley–Hamilton， χT(T) = 0 ，即 χT ∈ IT = (μT) ，故 μT mid χT 。由此 deg μT ≤ deg χT = n 。 χT 的根都是 μT…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.minimal-poly-divisor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.minimal-poly-divisor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.minimal-poly-divisor</code></p>
+  <h1>Cayley–Hamilton <span class="mx">$\implies \mu_T \mid \chi_T$</span> 且同根</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cayley-hamilton.html">Cayley–Hamilton 定理</a> <span class="op">+</span> <a href="../nodes/def.minimal-poly.html">极小多项式</a> <span class="op">⟹</span> <a href="../nodes/thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cayley-hamilton.html">Cayley–Hamilton 定理</a> <span class="an-en" lang="en">Cayley–Hamilton theorem</span> <code>thm.cayley-hamilton</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 是有限维 <span class="mx">$K$</span>-向量空间上的线性映射，<span class="mx">$\chi_T$</span> 是它的特征多项式。把 <span class="mx">$\chi_T$</span> 里出现的 <span class="mx">$x$</span> 换成 <span class="mx">$T$</span>（常数项乘 <span class="mx">$I$</span>），得到算子 <span class="mx">$\chi_T(T)$</span>。则</p><div class="mx mx-d">$$\chi_T(T) = 0$$</div><p>（右边是<strong>零算子</strong>；矩阵形式是零矩阵。）</p><p>矩阵形式：对 <span class="mx">$A \in M_n(K)$</span> 有 <span class="mx">$\chi_A(A) = 0$</span>（零矩阵）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.minimal-poly.html">极小多项式</a> <span class="an-en" lang="en">Minimal polynomial</span> <code>def.minimal-poly</code>
+  <div class="an-stm"><p>设 <span class="mx">$\dim V &lt; \infty$</span>，<span class="mx">$T : V \to V$</span>。集合</p><div class="mx mx-d">$$I_T := \{\, p \in K[x] : p(T) = 0 \,\}$$</div><p>是 <span class="mx">$K[x]$</span> 的一个非零理想（由 Cayley–Hamilton，<span class="mx">$\chi_T \in I_T$</span>）。由于 <span class="mx">$K[x]$</span> 是主理想整环，存在<strong>唯一</strong>的首一多项式 <span class="mx">$\mu_T$</span> 使 <span class="mx">$I_T = (\mu_T)$</span>。</p><p><span class="mx">$\mu_T$</span> 叫 <span class="mx">$T$</span> 的<strong>极小多项式</strong>。它是零化 <span class="mx">$T$</span> 的<strong>次数最低</strong>的首一多项式（唯一）。</p><p>⚠️ 与域论里的「代数元的极小多项式」（<a class="pn-xlink" data-xlink="def.algebraic-element" href="#" title="def.algebraic-element">代数元与极小多项式</a>，本图已收录）区分：一个是零化算子的、一个是零化代数元的，形式上是一回事，名字要分开。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.minimal-poly-divisor.html">极小多项式整除特征多项式</a> <span class="an-en" lang="en">The minimal polynomial divides the characteristic polynomial</span> <code>thm.minimal-poly-divisor</code>
+  <div class="an-stm"><p>设 <span class="mx">$\dim V = n &lt; \infty$</span>，<span class="mx">$T : V \to V$</span>。则</p><ul><li><span class="mx">$\mu_T \mid \chi_T$</span>（极小多项式整除特征多项式）；特别地 <span class="mx">$\deg \mu_T \le n$</span>；</li><li><span class="mx">$\mu_T$</span> 与 <span class="mx">$\chi_T$</span> 在 <span class="mx">$K$</span> 的代数闭包中<strong>有完全相同的根</strong>（即相同的特征值集合）；</li><li>因此 <span class="mx">$T$</span> 可对角化（在代数闭包上看）<span class="mx">$\iff$</span> <span class="mx">$\mu_T$</span> 无重根。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><ol><li value="1"><strong>整除</strong>：由 Cayley–Hamilton，<span class="mx">$\chi_T(T) = 0$</span>，即 <span class="mx">$\chi_T \in I_T = (\mu_T)$</span>，故 <span class="mx">$\mu_T \mid \chi_T$</span>。由此 <span class="mx">$\deg \mu_T \le \deg \chi_T = n$</span>。</li><li value="2"><strong><span class="mx">$\chi_T$</span> 的根都是 <span class="mx">$\mu_T$</span> 的根</strong>：由第 1 步与「<span class="mx">$\mu_T$</span> 非零」得 <span class="mx">$\mu_T \mid \chi_T$</span>，故 <span class="mx">$\chi_T$</span> 的每个根也是 <span class="mx">$\mu_T$</span> 的根。</li><li value="3"><strong><span class="mx">$\mu_T$</span> 的根都是 <span class="mx">$\chi_T$</span> 的根</strong>：设 <span class="mx">$\mu_T(\lambda) = 0$</span>。</li></ol><p>由 <span class="mx">$\mu_T \ne 0$</span> 且 <span class="mx">$\mu_T \mid \chi_T$</span>，把 <span class="mx">$\mu_T$</span> 在 <span class="mx">$K$</span> 的代数闭包中分解为 <span class="mx">$\prod (x - \lambda_j)^{e_j}$</span>；</p><p>对每个 <span class="mx">$j$</span> 取非零向量 <span class="mx">$v_j \in \ker(T - \lambda_j I)^{e_j}$</span>（由第 4 步非零），则 <span class="mx">$v := v_j$</span> 满足 <span class="mx">$\mu_T(T) v = 0$</span>。</p><p>若 <span class="mx">$\lambda_j$</span> 不是特征值，则 <span class="mx">$T - \lambda_j I$</span> 可逆，于是 <span class="mx">$(T - \lambda_j I)^{e_j}$</span> 可逆，<span class="mx">$\ker = \{0\}$</span>，矛盾。</p><p>故每个 <span class="mx">$\lambda_j$</span> 都是特征值，即 <span class="mx">$\chi_T(\lambda_j) = 0$</span>。</p><ol><li value="4"><strong>每个 <span class="mx">$\ker (T - \lambda_j I)^{e_j} \ne \{0\}$</span></strong>：若全为零，则 <span class="mx">$\mu_T$</span> 的每个因子都可逆、乘积可逆，而 <span class="mx">$\mu_T(T) = 0$</span> 与可逆性矛盾（<span class="mx">$n \ge 1$</span> 时 <span class="mx">$V \ne 0$</span>）。</li></ol><p>于是两者的根集合相同。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 3、4 步合起来是一个<strong>双向夹逼</strong>：既要说明 <span class="mx">$\mu_T$</span> 的根一定是特征值，也要先证明那些核非零 —— 后者看起来显然，其实是「<span class="mx">$\mu_T(T) = 0$</span> 而 <span class="mx">$T$</span> 非平凡」的推论。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.minimal-poly-divisor">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.minimal-poly-divisor.html#e-imp.minimal-poly-divisor">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.minimal-poly-divisor.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

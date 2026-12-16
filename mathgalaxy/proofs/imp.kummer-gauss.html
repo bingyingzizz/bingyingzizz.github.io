@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gauss 判别法：由 Raabe 处理 ， 单独比较 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：拉阿伯判别法（Raabe） + p-级数 ⟹ 高斯判别法（Gauss）。设 fracanan+1=1+(μ)/(n)+O(n^-1-δ) ， δ0 。 μ≠1 ：Raabe 量 n(fracanan+1-1)=μ+O(n^-δ)→μ ，故 μ1 收敛、 μ&lt;1 发散（thm.raa…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.kummer-gauss.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.kummer-gauss</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.kummer-gauss</code></p>
+  <h1>Gauss 判别法：由 Raabe 处理 <span class="mx">$\mu\ne1$</span>，<span class="mx">$\mu=1$</span> 单独比较</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.raabe-test.html">拉阿伯判别法（Raabe）</a> <span class="op">+</span> <a href="../nodes/thm.p-series.html">p-级数</a> <span class="op">⟹</span> <a href="../nodes/thm.gauss-test.html">高斯判别法（Gauss）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.raabe-test.html">拉阿伯判别法（Raabe）</a> <span class="an-en" lang="en">Raabe's test</span> <code>thm.raabe-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$a_n&gt;0$</span>，<span class="mx">$R=\lim_{n\to\infty} n\Bigl(\frac{a_n}{a_{n+1}}-1\Bigr)$</span>。则</p><ol><li value="1"><span class="mx">$R&gt;1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；</li><li value="2"><span class="mx">$R&lt;1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；</li><li value="3"><span class="mx">$R=1$</span> 时判别法失效。</li></ol></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.p-series.html">p-级数</a> <span class="an-en" lang="en">P-series</span> <code>thm.p-series</code>
+  <div class="an-stm"><p>设 <span class="mx">$p \in \mathbb{R}$</span>。则级数</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} \frac{1}{n^{p}}$$</div><p>收敛<strong>当且仅当</strong> <span class="mx">$p &gt; 1$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.gauss-test.html">高斯判别法（Gauss）</a> <span class="an-en" lang="en">Gauss's test</span> <code>thm.gauss-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$a_n&gt;0$</span>，且存在 <span class="mx">$\mu\in\mathbb{R}$</span> 与 <span class="mx">$\delta&gt;0$</span>，使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac{\mu}{n}+O\Bigl(\frac{1}{n^{1+\delta}}\Bigr)\qquad(n\to\infty).$$</div><p>则 <span class="mx">$\mu&gt;1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；<span class="mx">$\mu\le1$</span> 时 <span class="mx">$\sum a_n$</span> 发散。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\frac{a_n}{a_{n+1}}=1+\frac{\mu}{n}+O(n^{-1-\delta})$</span>，<span class="mx">$\delta&gt;0$</span>。 <span class="mx">$\mu\ne1$</span>：Raabe 量 <span class="mx">$n\bigl(\frac{a_n}{a_{n+1}}-1\bigr)=\mu+O(n^{-\delta})\to\mu$</span>，故 <span class="mx">$\mu&gt;1$</span> 收敛、<span class="mx">$\mu&lt;1$</span> 发散（<a class="pn-xlink" data-xlink="thm.raabe-test" href="#" title="thm.raabe-test">拉阿伯判别法（Raabe）</a>）。 <span class="mx">$\mu=1$</span>：令 <span class="mx">$b_n=na_n&gt;0$</span>。由展开</p><div class="mx mx-d">$$\frac{b_n}{b_{n+1}}=\frac{n}{n+1}\Bigl(1+\frac1n+O(n^{-1-\delta})\Bigr)=1+O(n^{-1-\delta}).$$</div><p>因为 <span class="mx">$\sum n^{-1-\delta}&lt;\infty$</span>，无穷乘积 <span class="mx">$\prod b_n/b_{n+1}$</span> 收敛到正数，故 <span class="mx">$b_n\to b&gt;0$</span>，即 <span class="mx">$a_n\sim b/n$</span>。由 <span class="mx">$p$</span>-级数 <span class="mx">$p=1$</span> 发散（<a class="pn-xlink" data-xlink="thm.p-series" href="#" title="thm.p-series">p-级数</a>）得 <span class="mx">$\sum a_n$</span> 发散。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.kummer-gauss">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.gauss-test.html#e-imp.kummer-gauss">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.kummer-gauss.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

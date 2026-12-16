@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.tensor-rhom-natural-map · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：内 Hom + 阿贝尔层的张量积 ⟹ 张量与导出 Hom 的配对。证明（由两条配对拼出来）。 求值配对： RHom(M, P) ⊗^L M → P （把映射作用在元素上，由内部 Hom 与导出张量的伴随给出）✓； 复合配对： P ⊗^L RHom(P, N) → N ，同理 ✓。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tensor-rhom-natural-map.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheaf.html#proofs">阿贝尔层</a><span class="sep">›</span><span aria-current="page">imp.tensor-rhom-natural-map</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tensor-rhom-natural-map</code></p>
+  <h1><a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-rhom-natural-map.html">张量与导出 Hom 的配对</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-rhom-natural-map.html">张量与导出 Hom 的配对</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="an-en" lang="en">Internal hom</span> <code>def.internal-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$X \in \mathcal{T}$</span>、<span class="mx">$M \in \mathcal{T}(\mathbf{Ab})$</span>。则</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="an-en" lang="en">Tensor Product of Abelian Sheaves</span> <code>def.tensor-abelian-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$M, N \in \mathcal{T}(\mathbf{Ab})$</span>。函子</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.tensor-rhom-natural-map.html">张量与导出 Hom 的配对</a> <span class="an-en" lang="en">Pairing of Tensor with Derived Hom</span> <code>prop.tensor-rhom-natural-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$M, N, P$</span> 是 <span class="mx">$\mathcal{T}$</span> 中的阿贝尔群。则存在自然映射</p><div class="mx mx-d">$$M \otimes^{\mathbf{L}}_{\mathbb{Z}} \operatorname{RHom}_{\mathbb{Z}}(P,\ N) \longrightarrow \operatorname{RHom}_{\mathbb{Z}}\bigl(\operatorname{RHom}_{\mathbb{Z}}(M,\ P),\ N\bigr).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（由两条配对拼出来）。</strong></p><ul><li><strong>求值配对</strong>：<span class="mx">$\operatorname{RHom}(M, P) \otimes^{\mathbf{L}} M \to P$</span>（把映射作用在元素上，由内部 Hom 与导出张量的伴随给出）✓；</li><li><strong>复合配对</strong>：<span class="mx">$P \otimes^{\mathbf{L}} \operatorname{RHom}(P, N) \to N$</span>，同理 ✓。</li></ul><p>把两者张量起来：</p><div class="mx mx-d">$$M \otimes^{\mathbf{L}} \operatorname{RHom}(M, P) \otimes^{\mathbf{L}} \operatorname{RHom}(P, N) \longrightarrow P \otimes^{\mathbf{L}} \operatorname{RHom}(P, N) \longrightarrow N.$$</div><p>再用<strong>内部 Hom 与导出张量的伴随</strong>（<span class="mx">$A \otimes^{\mathbf{L}} X \to N$</span> 等价于 <span class="mx">$X \to \operatorname{RHom}(A, N)$</span>），取 <span class="mx">$A = \operatorname{RHom}(M, P)$</span>、<span class="mx">$X = M \otimes^{\mathbf{L}} \operatorname{RHom}(P, N)$</span>，上面这个映射一一对应于</p><div class="mx mx-d">$$M \otimes^{\mathbf{L}} \operatorname{RHom}(P, N) \longrightarrow \operatorname{RHom}\bigl(\operatorname{RHom}(M, P),\ N\bigr) ✓$$</div><p>自然性来自两层配对都自然（伴随同构对三个变量都自然）✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tensor-rhom-natural-map">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.tensor-rhom-natural-map.html#e-imp.tensor-rhom-natural-map">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheaf.html#proofs">阿贝尔层 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tensor-rhom-natural-map.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

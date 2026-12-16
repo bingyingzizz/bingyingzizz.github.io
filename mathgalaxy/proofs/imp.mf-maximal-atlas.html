@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>相容性传递 极大图册存在且唯一 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：图卡 ⟹ 极大图册。把「与 A 中每张卡都 C^∞ -相容的卡」全部收进来，得到 A^+ 。逐条验证。 关于 2（相容性；传递性）。 取 (V,ψ), (W,θ) ∈ A^+ ，要证 θ ∘ ψ^-1 光滑。 在 V ∩ W 上任取 p ，由 A 覆盖 M 取含 p 的一张卡 (U…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-maximal-atlas.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">imp.mf-maximal-atlas</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf-maximal-atlas</code></p>
+  <h1>相容性传递 <span class="mx">$\implies$</span> 极大图册存在且唯一</h1>
+  <p class="pf-rel big"><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">⟹</span> <a href="../nodes/prop.maximal-atlas.html">极大图册</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="an-en" lang="en">Chart and Transition Maps</span> <code>def.manifold-chart</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：流形没有天生的坐标，所以「坐标」必须一张张地发 —— 一张卡就是「一块地皮 + 一块坐标牌」，换牌子时必须换得光滑。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.maximal-atlas.html">极大图册</a> <span class="an-en" lang="en">Maximal Atlas</span> <code>prop.maximal-atlas</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「一族相容的卡」补到不能再补 —— 补满之后，「光滑」才成为流形自己的性质，而不是某族卡的性质。补满的结果就是光滑结构。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>把「与 <span class="mx">$\mathcal{A}$</span> 中每张卡都 <span class="mx">$C^{\infty}$</span>-相容的卡」全部收进来，得到 <span class="mx">$\mathcal{A}^{+}$</span>。逐条验证。</p><p><strong>关于 2（相容性；传递性）。</strong> 取 <span class="mx">$(V,\psi), (W,\theta) \in \mathcal{A}^{+}$</span>，要证 <span class="mx">$\theta \circ \psi^{-1}$</span> 光滑。</p><p>在 <span class="mx">$V \cap W$</span> 上任取 <span class="mx">$p$</span>，由 <span class="mx">$\mathcal{A}$</span> 覆盖 <span class="mx">$M$</span> 取含 <span class="mx">$p$</span> 的一张卡 <span class="mx">$(U,\varphi) \in \mathcal{A}$</span>。</p><p>在 <span class="mx">$\varphi(U \cap V \cap W)$</span> 上</p><div class="mx mx-d">$$\theta \circ \psi^{-1} = (\theta \circ \varphi^{-1}) \circ (\varphi \circ \psi^{-1}),$$</div><p>右边两个因子都是 <span class="mx">$\mathbb{R}^{n}$</span> 开集之间的 <span class="mx">$C^{\infty}$</span> 映射（这正是「与 <span class="mx">$\varphi$</span> 相容」的意思），故复合光滑。<span class="mx">$p$</span> 任意，得该转移映射处处光滑 —— 这就是相容性的传递性。</p><p><strong>关于 1 与 3（包含、覆盖，故是图册）。</strong> <span class="mx">$(V,\psi) \in \mathcal{A}$</span> 时它与 <span class="mx">$\mathcal{A}$</span> 中每张卡相容（<span class="mx">$\mathcal{A}$</span> 本身相容），故 <span class="mx">$\mathcal{A} \subseteq \mathcal{A}^{+}$</span>；</p><p><span class="mx">$\mathcal{A}^{+}$</span> 覆盖 <span class="mx">$M$</span> 因为它含覆盖的 <span class="mx">$\mathcal{A}$</span>。</p><p>由上面的相容性它是图册。</p><p><strong>关于 4（极大）。</strong> 设 <span class="mx">$\mathcal{B} \supseteq \mathcal{A}^{+}$</span> 是图册，取 <span class="mx">$(V,\theta) \in \mathcal{B}$</span>。</p><p>由 <span class="mx">$\mathcal{A} \subseteq \mathcal{A}^{+} \subseteq \mathcal{B}$</span> 与 <span class="mx">$\mathcal{B}$</span> 内两两相容，<span class="mx">$(V,\theta)$</span> 与 <span class="mx">$\mathcal{A}$</span> 中每张卡相容，故 <span class="mx">$(V,\theta) \in \mathcal{A}^{+}$</span>。</p><p>于是 <span class="mx">$\mathcal{B} = \mathcal{A}^{+}$</span>。</p><p><strong>唯一性（陈述末句）。</strong> 若 <span class="mx">$\mathcal{A}_{1}^{+}, \mathcal{A}_{2}^{+}$</span> 都是包含 <span class="mx">$\mathcal{A}$</span> 的极大图册，对 <span class="mx">$\mathcal{A}_{1}^{+}$</span> 用一次 (3) 得 <span class="mx">$\mathcal{A}_{2}^{+} \subseteq \mathcal{A}_{1}^{+}$</span>、对 <span class="mx">$\mathcal{A}_{2}^{+}$</span> 用一次得反向包含，故两者相等。</p><p>∎</p><p>⭐ 全程只用了一次「光滑映射的复合仍光滑」。光滑结构的<strong>存在性</strong>没有深层内容；难的是「同一个拓扑空间上能有几个光滑结构」，那属于 Milnor 那类结果，与本条无关。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-maximal-atlas">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.maximal-atlas.html#e-imp.mf-maximal-atlas">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-maximal-atlas.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

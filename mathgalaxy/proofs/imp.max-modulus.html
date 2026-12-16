@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy 积分公式 平均值公式 最大模原理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy 积分公式 ⟹ 最大模原理。平均值公式。 设 B(z, r) ⊂ Ω 。 在 Cauchy 积分公式里取 ∂Ω = ∂ B(z, r) ，参数化 ζ = z + re^iθ （ dζ = ire^iθdθ ）： f(z) = (1)/(2π i)∫0^2π fracf(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.max-modulus.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">imp.max-modulus</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.max-modulus</code></p>
+  <h1>Cauchy 积分公式 <span class="mx">$\implies$</span> 平均值公式 <span class="mx">$\implies$</span> 最大模原理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">⟹</span> <a href="../nodes/thm.max-modulus.html">最大模原理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="an-en" lang="en">Cauchy Integral Formula</span> <code>thm.cauchy-integral-formula</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在内部一点的值，由它在边界上的值<strong>完全决定</strong> —— 内部的每一点都在「听」边界的话。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.max-modulus.html">最大模原理</a> <span class="an-en" lang="en">Maximum Modulus Principle</span> <code>thm.max-modulus</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数的模，不可能在区域内部取到最大值 —— 除非它是常数。最大值只可能出现在边界上。</p><p>设 <span class="mx">$\Omega$</span> 是平面区域（连通开集），<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯。则或者 <span class="mx">$f$</span> 是常数，或者</p><div class="mx mx-d">$$|f(z)| &lt; \|f\|_{\Omega} := \sup_{\zeta \in \Omega} |f(\zeta)|, \qquad \forall z \in \Omega.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>平均值公式。</strong> 设 <span class="mx">$\overline{B(z, r)} \subset \Omega$</span>。</p><p>在 Cauchy 积分公式里取 <span class="mx">$\partial\Omega = \partial B(z, r)$</span>，参数化 <span class="mx">$\zeta = z + re^{i\theta}$</span>（<span class="mx">$\mathrm{d}\zeta = ire^{i\theta}\mathrm{d}\theta$</span>）：</p><div class="mx mx-d">$$f(z) = \frac{1}{2\pi i}\int_0^{2\pi} \frac{f(z + re^{i\theta})}{re^{i\theta}}\, i r e^{i\theta}\,\mathrm{d}\theta = \frac{1}{2\pi}\int_0^{2\pi} f(z + re^{i\theta})\,\mathrm{d}\theta.$$</div><p>即：<strong>函数在中心的值 = 它在圆周上的平均值</strong>。</p><p><strong>取最大值的点附近。</strong> 设 <span class="mx">$M = \sup_\Omega |f|$</span> 在<strong>内点</strong> <span class="mx">$z_0$</span> 被取到（即 <span class="mx">$|f(z_0)| = M$</span>，且 <span class="mx">$M &lt; \infty$</span>）。对任意 <span class="mx">$r$</span> 使 <span class="mx">$\overline{B(z_0, r)} \subset \Omega$</span>：</p><div class="mx mx-d">$$M = |f(z_0)| = \left| \frac{1}{2\pi}\int_0^{2\pi} f(z_0 + re^{i\theta})\mathrm{d}\theta \right| \le \frac{1}{2\pi}\int_0^{2\pi} |f(z_0 + re^{i\theta})|\,\mathrm{d}\theta \le M.$$</div><p>两端都是 <span class="mx">$M$</span>，中间被夹住；而 <span class="mx">$M - |f| \ge 0$</span> 连续且积分为零，故 <span class="mx">$|f| \equiv M$</span> 在整个圆周上。</p><p><strong>传播到全区域。</strong> 令 <span class="mx">$E = \{ z \in \Omega : |f(z)| = M \}$</span>。</p><p><span class="mx">$E$</span> 非空（含 <span class="mx">$z_0$</span>）；<span class="mx">$E$</span> 在 <span class="mx">$\Omega$</span> 中<strong>开</strong>（上面刚证：<span class="mx">$z \in E$</span> 时整个小圆周都在 <span class="mx">$E$</span> 里）；</p><p><span class="mx">$E$</span> 在 <span class="mx">$\Omega$</span> 中<strong>闭</strong>（<span class="mx">$|f|$</span> 连续）。</p><p><span class="mx">$\Omega$</span> 连通，故 <span class="mx">$E = \Omega$</span>。</p><p><strong>常数。</strong> <span class="mx">$|f| \equiv M$</span> 且 <span class="mx">$f$</span> 全纯：由 CR 方程与 <span class="mx">$|f|^2 = u^2 + v^2$</span> 为常数，得 <span class="mx">$u u_x + v v_x = 0$</span>、<span class="mx">$u u_y + v v_y = 0$</span>，与 <span class="mx">$u_x = v_y$</span>、<span class="mx">$u_y = -v_x$</span> 联立解得 <span class="mx">$u_x = u_y = v_x = v_y = 0$</span>，故 <span class="mx">$f$</span> 局部为常数、再由连通性为常数。</p><p>所以非常数全纯函数的模在内部取不到上确界 —— 这正是要证的。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.max-modulus">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.max-modulus.html#e-imp.max-modulus">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.max-modulus.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

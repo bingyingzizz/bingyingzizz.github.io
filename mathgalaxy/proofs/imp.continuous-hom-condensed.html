@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.continuous-hom-condensed · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：凝聚态阿贝尔群 + 拓扑阿贝尔群 + 内 Hom + 拓扑阿贝尔群嵌入凝聚态 ⟹ 连续同态与内部 Hom。证明。 记左边的凝聚态阿贝尔群为 S ↦ C(S, Cℤ(M,N)) 。对紧 Hausdorff 的 S…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.continuous-hom-condensed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.topo.html#proofs">拓扑阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.continuous-hom-condensed</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.continuous-hom-condensed</code></p>
+  <h1><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/prop.abtop-to-abcond.html">拓扑阿贝尔群嵌入凝聚态</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-hom-condensed.html">连续同态与内部 Hom</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/prop.abtop-to-abcond.html">拓扑阿贝尔群嵌入凝聚态</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-hom-condensed.html">连续同态与内部 Hom</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="an-en" lang="en">Condensed abelian group</span> <code>def.condensed-abelian-group</code>
+  <div class="an-stm"><p><strong>凝聚态阿贝尔群</strong>就是 <span class="mx">$\mathrm{Cond}$</span> 上的<strong>阿贝尔层</strong>。四种说法给出同一个范畴：</p><div class="mx mx-d">$$\mathrm{Ab}(\mathrm{Cond}) \;\simeq\; \mathrm{Cond}(\mathrm{Ab}) \;\simeq\; \widehat{\mathbf{CHaus}}(\mathrm{Ab}) \;\simeq\; \widehat{\mathbf{FCHaus}}(\mathrm{Ab})$$</div><p>记作 <span class="mx">$\mathrm{CondAb}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="an-en" lang="en">Topological abelian group</span> <code>def.topo-ab-group</code>
+  <div class="an-stm"><p><strong>拓扑阿贝尔群</strong> <span class="mx">$(M, +, \tau)$</span> 是一个<strong>阿贝尔群</strong> <span class="mx">$M$</span> 连带一个拓扑 <span class="mx">$\tau$</span>，使运算连续：</p><div class="mx mx-d">$$+ : M \times M \longrightarrow M, \qquad - : M \longrightarrow M.$$</div><p>两个拓扑阿贝尔群之间的<strong>连续同态</strong>记作</p><div class="mx mx-d">$$C_{\mathbb{Z}}(M, N) \;\subseteq\; C(M, N),$$</div><p>右边带<strong>紧开拓扑</strong>，左边取<strong>子空间拓扑</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="an-en" lang="en">Internal hom</span> <code>def.internal-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$X \in \mathcal{T}$</span>、<span class="mx">$M \in \mathcal{T}(\mathbf{Ab})$</span>。则</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.abtop-to-abcond.html">拓扑阿贝尔群嵌入凝聚态</a> <span class="an-en" lang="en">Topological abelian groups embed into condensed ones</span> <code>prop.abtop-to-abcond</code>
+  <div class="an-stm"><p>存在<strong>保所有极限</strong>的<strong>忠实</strong>函子</p><div class="mx mx-d">$$\mathbf{AbTop} \longrightarrow \mathrm{AbCond}, \qquad M \longmapsto \underline{M}.$$</div><p>它在<strong>紧生成</strong>阿贝尔群这一部分上是<strong>全忠实</strong>的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.continuous-hom-condensed.html">连续同态与内部 Hom</a> <span class="an-en" lang="en">Continuous homomorphisms and the internal hom</span> <code>prop.continuous-hom-condensed</code>
+  <div class="an-stm"><p>若 <span class="mx">$M, N$</span> 是两个拓扑阿贝尔群、且 <span class="mx">$M$</span> <strong>紧生成</strong>，则存在凝聚态阿贝尔群的自然同构 <span class="mx">$C_{\mathbb{Z}}(M, N) \cong \operatorname{Hom}_{\mathbb{Z}}(M, N)$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记左边的凝聚态阿贝尔群为 <span class="mx">$S \mapsto C(S, C_{\mathbb{Z}}(M,N))$</span>。对紧 Hausdorff 的 <span class="mx">$S$</span>，两边逐项算：</p><ul><li>右边：</li></ul><div class="mx mx-d">$$\operatorname{Hom}_{\mathbb{Z}}(\underline{M},\underline{N})(S) = \operatorname{Hom}\bigl(S, \operatorname{Hom}_{\mathbb{Z}}(\underline{M},\underline{N})\bigr) = \operatorname{Hom}_{\mathbb{Z}}\bigl(\underline{M},\ \operatorname{Hom}(S, \underline{N})\bigr) = \operatorname{Hom}_{\mathbb{Z}}\bigl(\underline{M},\ C(S, N)\bigr) = C_{\mathbb{Z}}\bigl(M,\ C(S,N)\bigr),$$</div><p>第二步是 <span class="mx">$(S, -)$</span> 与内部 Hom 的伴随，最后一步用「<span class="mx">$M$</span> 紧生成时 <span class="mx">$\underline{M}$</span> 是全忠实嵌入」（上一条）；</p><ul><li>左边：<span class="mx">$C_{\mathbb{Z}}(M,N)(S) = \operatorname{Hom}\bigl(S, C_{\mathbb{Z}}(M,N)\bigr) = C\bigl(S,\ C_{\mathbb{Z}}(M,N)\bigr)$</span>；</li><li>两端之间由<strong>指数律</strong>（紧生成 / 局部紧下成立）搭桥：</li></ul><div class="mx mx-d">$$C\bigl(M,\ C(S,N)\bigr) \cong C(M\times S,\ N) \cong C\bigl(S,\ C(M,N)\bigr).$$</div><p>三条串起来就是所要的自然同构（同态条件在指数律下逐点对应）。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.continuous-hom-condensed">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.continuous-hom-condensed.html#e-imp.continuous-hom-condensed">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.topo.html#proofs">拓扑阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.continuous-hom-condensed.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

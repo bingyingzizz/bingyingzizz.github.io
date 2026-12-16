@@ -1,119 +1,152 @@
 /* ==========================================================================
-   个人站点 · 全局样式（首页 + 阅读页共用）
+   个人站点 · 全局样式（首页 + 阅读页 + 研究列表共用）——「星图集 Atlas」设计（2026-12）
    --------------------------------------------------------------------------
    这份文件是**站点源码**，由 tools/publish.mjs 原样拷到 dist-site/assets/。
    改观感改这里；改「有哪些页面、页面里有什么」改 tools/publish.mjs。
+
+   设计语言与星图界面（src/ui/styles.css）同一套：白纸黑墨 / 夜空，衬线只给名字，
+   小节标题用小号字距排版，一个功能色（星蓝）+ 一个点缀色（铜）。
+   ⚠️ read.css 依赖这里的 --ink / --soft / --faint / --line / --accent / --accent-soft / --ease：
+      这几个名字不能改。深色只对首页（body.home）生效 —— 阅读页的配色是写死的浅色。
    ========================================================================== */
 
 :root{
-  --ink:#15171c;          /* 正文 */
-  --soft:#5b6068;         /* 次要文字 */
-  --faint:#9aa0a8;        /* 极淡：小标题、页脚 */
-  --line:rgba(20,22,28,.10);
-  --accent:#4f7cf5;
-  --accent-soft:rgba(79,124,245,.10);
-  --code-bg:rgba(20,22,28,.055);
+  --ink:#16181d;          /* 正文 */
+  --soft:#50565f;         /* 次要文字 */
+  --faint:#8d939c;        /* 极淡：小标题、页脚 */
+  --line:rgba(22,24,29,.10);
+  --line-strong:rgba(22,24,29,.18);
+  --accent:#3552d8;
+  --accent-soft:rgba(53,82,216,.09);
+  --brass:#a8741a;
+  --code-bg:rgba(22,24,29,.055);
+  --paper:#ffffff;
+  --raised:#fafaf8;
+  /* 夜空（首屏带与深色模式）= 星图画布的深色底 #0B0E14 */
+  --night:#0b0e14;
+  --night-2:#121826;
+  --night-ink:#e8edf6;
+  --night-soft:#aeb8c8;
+  --night-faint:#7e8899;
+  --night-line:rgba(255,255,255,.12);
+  --night-accent:#9fb4ff;
+  --night-brass:#e2b65c;
+  /* 四种边 + 推论（= src/core/config.js 的 MG.theme.schemes.light） */
+  --e-imp:#1c1c1e; --e-def:rgb(60,112,245); --e-ana:rgb(138,106,214); --e-der:#e0446b;
 
   --font:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",
          "Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
-  --mono:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,
+  /* 衬线只服务拉丁字母；中文落到下一档有中文字形的字体（Windows 上是雅黑，避开宋体） */
+  --serif:"Iowan Old Style","Palatino Linotype","Book Antiqua",Palatino,
+          "Noto Serif SC","Source Han Serif SC","Songti SC","Microsoft YaHei",Georgia,serif;
+  --mono:ui-monospace,SFMono-Regular,"Cascadia Mono","JetBrains Mono",Menlo,Consolas,
          "Courier New",monospace;
 
   --ease:cubic-bezier(.2,.7,.2,1);
-
-  /* 入场错峰用：第 n 个元素延迟 n×60ms（见 .enter） */
-  --step:60ms;
+  /* 入场错峰用：第 n 个元素延迟 n×50ms（见 .enter） */
+  --step:50ms;
 }
 
 *{box-sizing:border-box}
-html,body{margin:0;padding:0;background:#fff;color:var(--ink);font-family:var(--font);
+html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font-family:var(--font);
   font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased;
   text-rendering:optimizeLegibility}
 ::selection{background:var(--accent-soft)}
 a{color:var(--accent);text-decoration:none}
-a:hover{text-decoration:underline}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid rgba(53,82,216,.55);outline-offset:2px;border-radius:4px}
 [hidden]{display:none!important}
+code{font-family:var(--mono);font-size:.86em;background:var(--code-bg);padding:1px 5px;border-radius:5px}
 
-/* ------------------------------------------------------------------ 首页 */
-.wrap{max-width:760px;margin:0 auto;padding:clamp(40px,10vh,120px) 24px 80px}
-h1{font-size:clamp(26px,5vw,38px);letter-spacing:-.02em;margin:0 0 6px;font-weight:700}
-.sub{color:var(--soft);margin:0 0 40px;font-size:15px}
-h2{font-size:13px;letter-spacing:.12em;color:var(--faint);
-  margin:44px 0 14px;font-weight:600}
-footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);
+/* ------------------------------------------------------------------ 版心 */
+.wrap{max-width:980px;margin:0 auto;padding:clamp(40px,8vh,96px) 28px 72px}
+h1{font-family:var(--serif);font-size:clamp(28px,5vw,42px);letter-spacing:-.015em;margin:0 0 6px;font-weight:600;line-height:1.15}
+.sub{color:var(--soft);margin:0 0 36px;font-size:15px}
+h2{display:flex;align-items:center;gap:14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--faint);margin:56px 0 16px;font-weight:600}
+h2::after{content:'';flex:1 1 auto;height:1px;background:var(--line)}
+footer{margin-top:72px;padding-top:22px;border-top:1px solid var(--line);
   color:var(--faint);font-size:13px}
 footer a{color:var(--soft)}
 
-/* 「关于这张图」：中英两段同一处排版。字号略小于正文、颜色略淡 ——
-   它是说明性文字，不与上面的入口争轻重。 */
-.about{margin:0 0 8px}
-.about p{margin:0 0 14px;color:var(--soft);font-size:15px;line-height:1.72}
+/* 「关于这张图」：中英两段同一处排版。字号略小于正文、颜色略淡 —— 说明性文字 */
+.about{margin:0 0 8px;max-width:760px}
+.about p{margin:0 0 14px;color:var(--soft);font-size:15px;line-height:1.75}
 .about b{color:var(--ink);font-weight:600}
-.about code{font-family:var(--mono);font-size:.88em;background:var(--code-bg);
-  padding:1px 5px;border-radius:5px}
 .about .meta-en{color:var(--faint);font-size:13.5px;margin-bottom:0}
-/* 首页「索引」那一节：五条入口 + 分支名。用圆点列表而不是卡片 ——
-   这里要的是短、能扫，卡片太占高度。 */
+/* 「索引」那一节：几条入口 + 分支名。用圆点列表而不是卡片 —— 要短、能扫。 */
 .idx{margin:0 0 14px;padding:0;list-style:none}
-.idx li{position:relative;margin:0 0 7px;padding-left:15px;color:var(--soft);font-size:15px;line-height:1.66}
+.idx li{position:relative;margin:0 0 7px;padding-left:16px;color:var(--soft);font-size:15px;line-height:1.66}
 .idx li::before{content:'';position:absolute;left:0;top:.68em;width:5px;height:5px;border-radius:50%;
-  background:var(--accent);opacity:.55}
-.idx a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
-.idx a:hover{border-bottom-color:var(--accent)}
+  background:var(--accent);opacity:.6}
+.idx a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-strong)}
+.idx a:hover{border-bottom-color:var(--accent);color:var(--accent)}
 
-/* ------------------------------------------------------------ 卡片（首页） */
-/* 首屏的三个任务入口（浏览索引 / 看前置 / 随便探索）—— 搜索框单独在它们上面。
-   ⚠️ 窄屏必须降成一列：手机上三列会把字挤成竖线。 */
-.tasks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 10px}
-.tasks a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:12px;
-  color:inherit;transition:border-color .2s var(--ease),box-shadow .24s var(--ease)}
-.tasks a:hover{text-decoration:none;border-color:rgba(20,22,28,.20);
-  box-shadow:0 6px 20px rgba(16,20,30,.07)}
-.tasks b{display:block;font-size:14.5px;font-weight:650;margin-bottom:3px}
-.tasks span{display:block;color:var(--soft);font-size:12.5px;line-height:1.6}
-.try{margin:0 0 40px;color:var(--soft);font-size:13.5px}
+/* ------------------------------------------------------------ 卡片 */
+/* 三个任务入口（浏览索引 / 看前置 / 随便探索）。⚠️ 窄屏必须降成一列。 */
+.tasks{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 8px}
+.tasks a{position:relative;display:block;padding:20px 20px 18px;border:1px solid var(--line);border-radius:16px;
+  background:var(--paper);color:inherit;
+  transition:border-color .2s var(--ease),box-shadow .24s var(--ease),transform .24s var(--ease)}
+.tasks a:hover{text-decoration:none;border-color:rgba(53,82,216,.35);
+  box-shadow:0 10px 30px rgba(16,20,30,.08);transform:translateY(-2px)}
+.tasks .tk-n{display:block;font-style:normal;font-family:var(--mono);font-size:11px;color:var(--brass);
+  letter-spacing:.1em;margin-bottom:10px}
+.tasks b{display:block;font-family:var(--serif);font-size:18px;font-weight:600;margin-bottom:4px;letter-spacing:-.005em}
+.tasks span{display:block;color:var(--soft);font-size:13px;line-height:1.6}
+.try{margin:0 0 30px;color:var(--soft);font-size:13.5px}
 .try a{margin-right:14px;white-space:nowrap}
 
-/* 首屏搜索框（K1，2026-11-03）：提交后跳到 `mathgalaxy/#q=<词>`，星图页把词
-   填进搜索框并列出结果。⛔ 不引 JS 框架 —— 只有 index.html 里那几行内联。 */
-.find{display:flex;gap:8px;margin:0 0 12px}
-.find input[type=search]{flex:1;min-width:0;font:inherit;font-size:14.5px;
-  padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fff;color:inherit;
+/* 搜索框：提交后跳到 `mathgalaxy/#q=<词>`。⛔ 不引 JS 框架 —— 只有 index.html 里那几行内联。 */
+.find{position:relative;display:flex;gap:8px;margin:0 0 14px}
+.find .find-ico{position:absolute;left:16px;top:50%;width:18px;height:18px;margin-top:-9px;
+  fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;color:var(--faint);pointer-events:none}
+.find input[type=search]{flex:1;min-width:0;font:inherit;font-size:15px;
+  padding:14px 16px 14px 44px;border:1px solid var(--line-strong);border-radius:14px;background:var(--paper);color:inherit;
   transition:border-color .2s var(--ease),box-shadow .24s var(--ease)}
 .find input[type=search]::placeholder{color:var(--faint)}
-.find input[type=search]:focus{outline:none;border-color:rgba(20,22,28,.28);
-  box-shadow:0 0 0 3px rgba(79,124,245,.14)}
-.find button{font:inherit;font-size:14px;font-weight:650;padding:13px 18px;white-space:nowrap;
-  border:1px solid transparent;border-radius:12px;background:var(--accent);color:#fff;cursor:pointer;
+.find input[type=search]:focus{outline:none;border-color:rgba(53,82,216,.5);
+  box-shadow:0 0 0 4px rgba(53,82,216,.14)}
+.find button{font:inherit;font-size:14.5px;font-weight:600;padding:14px 20px;white-space:nowrap;
+  border:1px solid transparent;border-radius:14px;background:var(--accent);color:#fff;cursor:pointer;
   transition:filter .2s var(--ease),box-shadow .24s var(--ease)}
-.find button:hover{filter:brightness(.95);box-shadow:0 6px 20px rgba(79,124,245,.22)}
-@media (max-width:640px){.tasks{grid-template-columns:1fr}.try a{display:block;margin:4px 0;white-space:normal}
-  .find{flex-direction:column}}
-.card{position:relative;display:block;padding:18px 52px 18px 22px;border:1px solid var(--line);
-  border-radius:14px;margin-bottom:12px;color:inherit;overflow:hidden;
-  transition:border-color .2s var(--ease),box-shadow .28s var(--ease),
-             transform .24s var(--ease)}
-.card:hover{border-color:rgba(20,22,28,.20);box-shadow:0 8px 28px rgba(16,20,30,.08);
+.find button:hover{filter:brightness(1.06);box-shadow:0 8px 24px rgba(53,82,216,.3)}
+
+.card{position:relative;display:block;padding:20px 56px 20px 24px;border:1px solid var(--line);
+  border-radius:16px;margin-bottom:12px;color:inherit;overflow:hidden;background:var(--paper);
+  transition:border-color .2s var(--ease),box-shadow .28s var(--ease),transform .24s var(--ease)}
+.card:hover{border-color:rgba(53,82,216,.3);box-shadow:0 10px 32px rgba(16,20,30,.08);
   text-decoration:none;transform:translateY(-2px)}
 .card:active{transform:translateY(0);box-shadow:0 3px 12px rgba(16,20,30,.07)}
-
 /* 左侧那条会「长出来」的色条 —— 比整块变色安静 */
-.card::before{content:'';position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;
+.card::before{content:'';position:absolute;left:0;top:16px;bottom:16px;width:3px;border-radius:0 3px 3px 0;
   background:var(--accent);opacity:.85;transform:scaleX(0);transform-origin:left;
   transition:transform .3s var(--ease)}
 .card:hover::before{transform:scaleX(1)}
-
 /* 右侧的箭头：hover 时向右滑一点 */
-.card .go{position:absolute;right:22px;top:50%;font-style:normal;font-size:15px;
-  color:var(--faint);opacity:.45;transform:translateY(-50%);
+.card .go{position:absolute;right:24px;top:50%;font-style:normal;font-size:16px;
+  color:var(--faint);opacity:.5;transform:translateY(-50%);
   transition:transform .28s var(--ease),color .28s var(--ease),opacity .28s var(--ease)}
 .card:hover .go{transform:translate(4px,-50%);color:var(--accent);opacity:1}
-.card b{display:block;font-size:16.5px;margin-bottom:3px;font-weight:650}
-.card span{color:var(--soft);font-size:13.5px;line-height:1.7}
-
+.card b{display:block;font-family:var(--serif);font-size:19px;margin-bottom:4px;font-weight:600;letter-spacing:-.005em}
+.card span{color:var(--soft);font-size:14px;line-height:1.72}
 /* 「下载」这类卡片：不抢注意力，色条换成灰的 */
 .card.dl::before{background:#8a94a6;opacity:.5}
 .card.dl:hover .go{color:var(--soft)}
+.card.feature{background:linear-gradient(180deg,var(--raised),var(--paper))}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grid2 .card{margin:0}
+
+@media (max-width:760px){
+  .tasks{grid-template-columns:1fr}
+  .grid2{grid-template-columns:1fr}
+  .try a{display:block;margin:4px 0;white-space:normal}
+  .find{flex-direction:column}
+  .find .find-ico{top:27px}
+  .wrap{padding:40px 18px 60px}
+  .card{padding:18px 46px 18px 20px}
+  .card .go{right:18px}
+}
 
 /* -------------------------------------------------------------- 入场动画 */
 /* 首屏元素一条条浮上来。没有 JS 也照跑（纯 CSS）。 */
@@ -123,40 +156,47 @@ footer a{color:var(--soft)}
 }
 
 /* ---------------------------------------------------------- 跨页过渡 ------- */
-/* View Transitions：点卡片换页时，旧页轻轻退、新页浮上来。
-   不支持的浏览器（老 Firefox）就是普通跳转，没有任何副作用。 */
+/* View Transitions：点卡片换页时，旧页轻轻退、新页浮上来。不支持的浏览器就是普通跳转。 */
 @view-transition{navigation:auto}
-
 @media (prefers-reduced-motion: no-preference){
   @keyframes vt-out{to{opacity:0;transform:translateY(-8px)}}
   @keyframes vt-in{from{opacity:0;transform:translateY(14px)}}
-
   ::view-transition-old(root){animation:vt-out .26s var(--ease) both}
   ::view-transition-new(root){animation:vt-in .44s var(--ease) both}
-
   /* 卡片标题 → 阅读页大标题的「变形」：JS 临时给两边挂上同名 doc-hero */
   ::view-transition-group(doc-hero){animation-duration:.42s;animation-timing-function:var(--ease)}
 }
-
 @media (prefers-reduced-motion: reduce){
-  /* 不动画，但要留住「一次跳转」这件事本身：把过渡压成 0 */
   ::view-transition-old(root),::view-transition-new(root),
   ::view-transition-group(doc-hero){animation:none!important}
 }
 
 /* ------------------------------------------------------ 顶栏与语言开关 ------ */
-/* 全站统一的「中文 / EN」。落地页、研究列表、索引页用这条吸顶条；
-   阅读页塞进它自己已有的 .rhead，概念页塞进面包屑那一行。
-   ⛔ 吸顶元素不挂 backdrop-filter —— 它每帧都参与合成，不值得。 */
-.topbar{position:sticky;top:0;z-index:40;background:#fff;border-bottom:1px solid var(--line)}
+/* 全站统一的顶栏。⛔ 吸顶元素不挂 backdrop-filter —— 它每帧都参与合成，不值得。 */
+.topbar{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
 .topbar .in{display:flex;align-items:center;gap:14px;
   max-width:760px;margin:0 auto;padding:8px 24px}
 .topbar .sp{flex:1}
 .topbar .who{font-size:12.5px;font-weight:650;color:var(--ink);text-decoration:none;white-space:nowrap}
 .topbar .who:hover{color:var(--accent)}
+/* 首页的宽版顶栏：品牌 + 导航 + 语言 */
+.home .topbar .in{max-width:1180px;padding:10px 28px;gap:22px}
+.brand{display:inline-flex;align-items:center;gap:9px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand:hover{text-decoration:none}
+.brand-mark{width:24px;height:24px;flex:none}
+.brand-mark path{fill:none;stroke:var(--accent);stroke-width:1.4;opacity:.45}
+.brand-mark circle{fill:var(--accent)}
+.brand-mark circle.b{fill:var(--brass)}
+.brand-name{font-family:var(--serif);font-size:18px;font-weight:600;letter-spacing:.005em}
+.brand-zh{font-size:12px;color:var(--faint);letter-spacing:.14em;padding-left:9px;border-left:1px solid var(--line-strong)}
+.sitenav{display:flex;align-items:center;gap:2px;flex:1 1 auto;min-width:0;overflow-x:auto;scrollbar-width:none}
+.sitenav::-webkit-scrollbar{display:none}
+.sitenav a{padding:6px 12px;border-radius:9px;color:var(--soft);font-size:14px;white-space:nowrap;
+  transition:background .18s var(--ease),color .18s var(--ease)}
+.sitenav a:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
 
 .lang-switch{display:inline-flex;align-items:center;gap:1px;padding:2px;
-  border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.92);
+  border:1px solid var(--line);border-radius:999px;background:var(--paper);
   font-family:var(--font);line-height:1;white-space:nowrap;flex:0 0 auto}
 .lang-switch .ls-item{display:inline-block;padding:5px 10px;border-radius:999px;
   border:0;background:none;font:inherit;font-size:12.5px;font-weight:600;color:var(--soft);
@@ -164,33 +204,132 @@ footer a{color:var(--soft)}
   transition:background .18s var(--ease),color .18s var(--ease)}
 .lang-switch .ls-item:hover{background:var(--accent-soft);color:var(--accent);text-decoration:none}
 .lang-switch .ls-item[aria-pressed="true"],
-.lang-switch .ls-item[aria-current="true"]{background:var(--accent);color:#fff}
+.lang-switch .ls-item[aria-current="true"]{background:var(--ink);color:var(--paper)}
 .lang-switch .ls-sep{color:var(--faint);font-size:11.5px;padding:0 1px;user-select:none}
 /* 这一页没有那种语言的内容：不链过去（不造 404），只标灰并说明原因 */
 .lang-switch .ls-off{opacity:.4;cursor:not-allowed}
 .lang-switch .ls-off:hover{background:none;color:var(--soft)}
 @media (max-width:640px){
   .topbar .in{padding:7px 18px;gap:10px}
+  .home .topbar .in{padding:8px 14px;gap:10px}
+  .brand-zh{display:none}
+  .sitenav a{padding:6px 8px;font-size:13.5px}
+  /* 手机：导航单独占第二行（可横滑，右缘渐隐提示还有），不和语言切换挤在一行里互相压住 */
+  .home .topbar .in{flex-wrap:wrap;row-gap:2px}
+  .home .topbar .brand{flex:1 1 auto}
+  .home .sitenav{order:3;flex:1 1 100%;margin:0 -6px;
+    -webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
   .lang-switch .ls-item{padding:5px 9px;font-size:12px}
+}
+
+/* ---------------------------------------------------------- 首屏：夜空带 ---- */
+.hero{position:relative;background:
+    radial-gradient(1200px 520px at 78% 30%,rgba(90,120,255,.16),transparent 60%),
+    radial-gradient(900px 480px at 10% 110%,rgba(226,182,92,.08),transparent 60%),
+    var(--night);
+  color:var(--night-ink);overflow:hidden;border-bottom:1px solid var(--night-line)}
+.hero-in{position:relative;max-width:1180px;margin:0 auto;padding:clamp(48px,9vh,104px) 28px clamp(40px,7vh,80px);
+  display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero .eyebrow{margin:0 0 14px;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--night-brass)}
+.hero h1{font-size:clamp(34px,5.4vw,60px);color:#fff;margin:0 0 10px;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--night-accent)}
+.hero .sub{color:var(--night-soft);margin:0 0 30px;font-size:15.5px}
+.hero .find input[type=search]{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.18);color:#fff}
+.hero .find input[type=search]::placeholder{color:var(--night-faint)}
+.hero .find input[type=search]:focus{border-color:rgba(159,180,255,.65);box-shadow:0 0 0 4px rgba(159,180,255,.16);background:rgba(255,255,255,.08)}
+.hero .find .find-ico{color:var(--night-faint)}
+.hero .find button{background:var(--night-accent);color:#0b0e14}
+.hero .find button:hover{box-shadow:0 8px 26px rgba(159,180,255,.32)}
+.hero .try{color:var(--night-faint);margin-bottom:30px}
+.hero .try a{color:var(--night-accent)}
+.stats{display:flex;flex-wrap:wrap;gap:10px 34px;margin:0 0 10px;padding:18px 0 0;border-top:1px solid var(--night-line)}
+.stats div{min-width:0}
+.stats dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--night-faint)}
+.stats dd{margin:2px 0 0;font-family:var(--serif);font-size:30px;font-weight:600;color:#fff;
+  font-variant-numeric:lining-nums tabular-nums;letter-spacing:-.01em}
+.snap{margin:0;font-size:12px;color:var(--night-faint)}
+.snap code{background:rgba(255,255,255,.07);color:var(--night-soft)}
+.hero-sky{margin:0;position:relative}
+.hero-sky a{display:block;border-radius:22px;overflow:hidden;
+  background:radial-gradient(closest-side,rgba(159,180,255,.07),transparent);
+  transition:transform .5s var(--ease),filter .5s var(--ease)}
+.hero-sky a:hover{transform:scale(1.015);filter:brightness(1.12)}
+.hero-sky img{display:block;width:100%;height:auto;aspect-ratio:640/560}
+.hero-sky figcaption{margin-top:10px;font-size:12px;color:var(--night-faint);text-align:center}
+@media (max-width:900px){
+  .hero-in{grid-template-columns:1fr;gap:28px;padding:44px 18px 40px}
+  /* 手机 / 平板：先给搜索框（这一屏要能直接用），星空图放到数字下面、缩小 */
+  .hero-sky{max-width:420px;margin:0 auto;width:100%}
+  .hero-sky figcaption{display:none}
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 12px}
+  .stats dt{font-size:10px;letter-spacing:.1em}
+  .stats dd{font-size:22px}
+}
+
+/* ---------------------------------------------------- 线的语义（首页图例） ---- */
+.kinds{margin-top:44px}
+.kind-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.kind-list li{padding:14px 16px 14px;border:1px solid var(--line);border-radius:14px;background:var(--raised)}
+.kind-list svg{display:block;width:64px;height:12px;margin-bottom:10px;overflow:visible}
+.kind-list b{display:block;font-family:var(--serif);font-size:16px;font-weight:600;margin-bottom:2px}
+.kind-list span{display:block;font-size:12.5px;color:var(--soft);line-height:1.6}
+.k-imp{stroke:var(--e-imp);stroke-width:1.8;fill:none}
+.k-imp-h{fill:var(--e-imp)}
+.k-eq{stroke:var(--e-imp);stroke-width:2.6;fill:none}
+.k-def{stroke:var(--e-def);stroke-width:1.6;fill:none;opacity:.75}
+.k-ana{stroke:var(--e-ana);stroke-width:1.8;fill:none;stroke-dasharray:5 4;opacity:.8}
+.k-der{stroke:var(--e-der);stroke-width:1.8;fill:none}
+.k-der-h{fill:var(--e-der)}
+
+/* ---------------------------------------------------------- 给 AI ------------ */
+.ai{border:1px solid var(--line);border-radius:18px;padding:22px 24px 18px;background:var(--raised)}
+.ai > div p{margin:0 0 14px;color:var(--soft);font-size:15px;line-height:1.72}
+.ai > div b{color:var(--ink)}
+.route{list-style:none;counter-reset:r;margin:0 0 14px;padding:0}
+.route li{counter-increment:r;display:grid;grid-template-columns:28px minmax(180px,auto) 1fr;gap:4px 12px;align-items:baseline;
+  padding:9px 0;border-top:1px dashed var(--line-strong)}
+.route li::before{content:counter(r);font-family:var(--mono);font-size:11.5px;color:var(--brass)}
+.route a{font-family:var(--mono);font-size:13.5px;color:var(--ink);border-bottom:1px solid var(--line-strong)}
+.route a:hover{color:var(--accent);border-bottom-color:var(--accent);text-decoration:none}
+.route span{color:var(--soft);font-size:13.5px}
+.dl-row{margin:6px 0 0;padding-top:12px;border-top:1px solid var(--line);font-size:13px;color:var(--faint)}
+.dl-row a{display:inline-block;margin:2px 12px 2px 0;font-family:var(--mono);font-size:12.5px;color:var(--soft)}
+.dl-row small{color:var(--faint);font-family:var(--font)}
+@media (max-width:640px){
+  .route li{grid-template-columns:22px 1fr}
+  .route span{grid-column:2}
+  .ai{padding:18px 16px 14px}
 }
 
 /* ---------------------------------------------------------- 双语内容 -------- */
 /* 同一份 HTML 里放两套文案，靠 <html data-lang> 二选一显示：
      <span class="zh">中文</span><span class="en">English</span>
-   ⚠️ 只作用于 body.bi。node.css 里 `.np-head h1 .en` 是「永远显示的英文名副其实」，
+   ⚠️ 只作用于 body.bi。node.css 里 `.np-head h1 .en` 是「永远显示的英文名」，
       不能套一条全局的 .en{display:none} 把它一起藏掉 —— 概念页因此不加 body.bi。 */
 html[data-lang="en"] .bi .zh{display:none}
 html:not([data-lang="en"]) .bi .en{display:none}
-
-/* 双语块里的英文用同一行的余量排，不另起一段（搜索框按钮、卡片标题这类） */
 .bi .en{font-style:normal}
-
-/* 双语 span 只是包装，不该接管父元素的排版：.tasks span / .card span 都是**后代**
-   选择器，会把标题里的 .zh/.en 一起改成 12.5px 并 block 掉。 */
+/* 双语 span 只是包装，不该接管父元素的排版（.tasks span / .card span 是后代选择器） */
 .tasks b .zh,.tasks b .en,.card b .zh,.card b .en,
 .tasks > a > span > .zh,.tasks > a > span > .en,
-.card > span > .zh,.card > span > .en{
+.card > span > .zh,.card > span > .en,
+.kind-list b .zh,.kind-list b .en,.kind-list span > .zh,.kind-list span > .en,
+.route span > .zh,.route span > .en,.stats dt .zh,.stats dt .en{
   display:inline;color:inherit;font-size:inherit;line-height:inherit;font-weight:inherit;margin:0}
-
-/* 让「怎么读 / 下载」这类小节标题的中英并排时不挤成两行 */
 .sub .en,.card b .en{display:inline}
+/* ⚠️ 上面这些 display:inline 的特异度（≤ 0,2,2）都低于隐藏规则 `html[data-lang] .bi .zh`（0,3,1），
+   所以「另一种语言照样隐藏」不受影响 —— 加新的双语包装时保持这个关系。 */
+
+/* ------------------------------------------------- 首页深色（跟随系统） ------ */
+@media (prefers-color-scheme: dark){
+  body.home{
+    --ink:#e8edf6;--soft:#aeb8c8;--faint:#7e8899;
+    --line:rgba(255,255,255,.11);--line-strong:rgba(255,255,255,.2);
+    --accent:#9fb4ff;--accent-soft:rgba(130,156,255,.14);--brass:#e2b65c;
+    --code-bg:rgba(255,255,255,.07);--paper:#0b0e14;--raised:#111621;
+    --e-imp:#d7deea;--e-def:rgb(130,170,255);--e-ana:rgb(185,166,255);--e-der:#ff7a9c;
+    background:var(--paper);color:var(--ink)}
+  html:has(body.home){background:#0b0e14}
+  body.home .find button{color:#0b0e14}
+  body.home .lang-switch .ls-item[aria-pressed="true"]{background:var(--ink);color:#0b0e14}
+}

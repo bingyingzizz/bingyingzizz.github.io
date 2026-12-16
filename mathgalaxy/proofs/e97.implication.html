@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保圆性 = 共圆判据 + 交比不变 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：交比为实 ⟺ 四点共圆 + 分式线性变换 ⟹ 保圆性。设 C 是圆或直线， T 是分式线性变换。取 C 上四个互异点 z1, …, z4 ，由 prop.cross-ratio-real 它们的交比是实数。 由 def.cross-ratio 的不变性， (Tz1, …; Tz4)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e97.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e97.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e97.implication</code></p>
+  <h1>保圆性 = 共圆判据 + 交比不变</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a> <span class="op">+</span> <a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/prop.mobius-circle.html">保圆性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a> <span class="an-en" lang="en">Real cross ratio iff concyclic</span> <code>prop.cross-ratio-real</code>
+  <div class="an-stm"><p>设 <span class="mx">$z_{1}, z_{2}, z_{3}, z_{4}$</span> 互不相同。则</p><div class="mx mx-d">$$(z_{1}, z_{2}; z_{3}, z_{4}) \in \mathbb{R}$$</div><p>当且仅当 <span class="mx">$z_{1}, z_{2}, z_{3}, z_{4}$</span> <strong>四点共圆或共线</strong>。</p><p>（在扩充平面上「圆」与「直线」是同一类对象，所以这句话不必分两种情形。）</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="an-en" lang="en">Möbius Transformation</span> <code>def.mobius</code>
+  <div class="an-stm"><p><strong>白话</strong>：分式线性变换是复球面上最「刚性」的一类全纯双射 —— 它把圆（含直线）送到圆，并且保持交比不变。</p><p>形如</p><div class="mx mx-d">$$f(z) = \frac{az + b}{cz + d}, \qquad a, b, c, d \in \mathbb{C},\ ad - bc \ne 0$$</div><p>的映射称为<strong>分式线性变换</strong>（Möbius 变换）。</p><p>它延拓成 Riemann 球面 <span class="mx">$\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$</span> 到自身的双射：<span class="mx">$c \ne 0$</span> 时 <span class="mx">$f(-d/c) = \infty$</span>、<span class="mx">$f(\infty) = a/c$</span>；</p><p><span class="mx">$c = 0$</span> 时 <span class="mx">$f(\infty) = \infty$</span>。</p><p>逆映射仍是分式线性变换：</p><div class="mx mx-d">$$f^{-1}(w) = \frac{dw - b}{-cw + a}.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.mobius-circle.html">保圆性</a> <span class="an-en" lang="en">Möbius transformations preserve circles</span> <code>prop.mobius-circle</code>
+  <div class="an-stm"><p>分式线性变换把 <span class="mx">$\widehat{\mathbb{C}}$</span> 中的<strong>圆与直线</strong>（合称「圆」）映成圆或直线。等价说法：把 <span class="mx">$\mathbb{R} \cup \{\infty\}$</span> 的像总是一个圆或一条直线。</p><p>推论：任意两个圆盘（或半平面）之间都有分式线性变换把它们互相映过去；特别地，任意圆盘都共形等价于上半平面，也等价于单位圆盘。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$C$</span> 是圆或直线，<span class="mx">$T$</span> 是分式线性变换。取 <span class="mx">$C$</span> 上四个互异点 <span class="mx">$z_{1}, \ldots, z_{4}$</span>，由 <a class="pn-xlink" data-xlink="prop.cross-ratio-real" href="#" title="prop.cross-ratio-real">交比为实 ⟺ 四点共圆</a> 它们的交比是实数。</p><p>由 <a class="pn-xlink" data-xlink="def.cross-ratio" href="#" title="def.cross-ratio">交比</a> 的不变性，<span class="mx">$(Tz_{1}, \ldots; Tz_{4})$</span> 仍是实数，再用一次 <a class="pn-xlink" data-xlink="prop.cross-ratio-real" href="#" title="prop.cross-ratio-real">交比为实 ⟺ 四点共圆</a>：<span class="mx">$Tz_{1}, \ldots, Tz_{4}$</span> 共圆或共线。四点定一个圆/线，故 <span class="mx">$T(C)$</span> 仍是一个圆或直线。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「保圆」这条在扩充平面里只有一句话：直线也算圆。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e97.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.mobius-circle.html#e-e97.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e97.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

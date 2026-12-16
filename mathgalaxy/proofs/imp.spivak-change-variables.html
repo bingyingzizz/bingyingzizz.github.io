@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保向不变性 + 单位分解 流形上的换元公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：形式的积分 + 仿紧性与单位分解 ⟹ 流形上的换元公式。（1）拆到卡里。 设 M,N 各有保向图册，取从属于它们的单位分解 {ρα} （在 M 上）与 {σβ} （在 N 上）。 把 ω 写成 ∑βσβω ，每一项支在一张保向卡 Vβ⊆ N 里； f^ast 保求和，故只需处理「…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.spivak-change-variables.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">imp.spivak-change-variables</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.spivak-change-variables</code></p>
+  <h1>保向不变性 + 单位分解 <span class="mx">$\implies$</span> 流形上的换元公式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.integral-form.html">形式的积分</a> <span class="op">+</span> <a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a> <span class="op">⟹</span> <a href="../nodes/thm.change-of-variables-manifold.html">流形上的换元公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.integral-form.html">形式的积分</a> <span class="an-en" lang="en">Integral of a Differential Form</span> <code>def.integral-form</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「<span class="mx">$n$</span>-形式在一个定向区域上积起来」说清楚 —— 它是唯一能自然积分的东西，因为换元时只有最高次外形式的变换因子恰好是行列式（不带绝对值）。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a> <span class="an-en" lang="en">Paracompactness and partitions of unity</span> <code>prop.paracompact-partition-unity</code>
+  <div class="an-stm"><p>对拓扑空间 <span class="mx">$X$</span>：</p><ol><li value="1"><span class="mx">$X$</span> 是<strong>仿紧 Hausdorff</strong> 空间 <span class="mx">$\implies$</span> 每个开覆盖都有一族从属于它的<strong>单位分解</strong>（逆向需补分离假设：至少两点的平凡拓扑里常函数 <span class="mx">$1$</span> 就是单位分解，但空间既非 Hausdorff 也非 <span class="mx">$T_1$</span>）；</li><li value="2"><span class="mx">$X$</span> 是<strong>正规</strong>空间 <span class="mx">$\implies$</span> 每个<strong>局部有限</strong>开覆盖都有一族从属于它的单位分解（逆向同样需 <span class="mx">$T_1$</span>/Hausdorff）。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.change-of-variables-manifold.html">流形上的换元公式</a> <span class="an-en" lang="en">Change of Variables on Manifolds</span> <code>thm.change-of-variables-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：换元公式在流形上的样子 —— 沿微分同胚把形式搬过去，积分不变；搬的方向反了就变号。它其实是「<span class="mx">$n$</span>-形式是唯一能自然积分的东西」的另一种说法。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（1）拆到卡里。</strong> 设 <span class="mx">$M,N$</span> 各有保向图册，取从属于它们的单位分解 <span class="mx">$\{\rho_{\alpha}\}$</span>（在 <span class="mx">$M$</span> 上）与 <span class="mx">$\{\sigma_{\beta}\}$</span>（在 <span class="mx">$N$</span> 上）。</p><p>把 <span class="mx">$\omega$</span> 写成 <span class="mx">$\sum_{\beta}\sigma_{\beta}\omega$</span>，每一项支在一张保向卡 <span class="mx">$V_{\beta}\subseteq N$</span> 里；</p><p><span class="mx">$f^{\ast}$</span> 保求和，故只需处理「<span class="mx">$\omega$</span> 支在一张卡里」的情形。</p><p>再用 <span class="mx">$M$</span> 侧的 <span class="mx">$\{\rho_{\alpha}\}$</span> 把 <span class="mx">$f^{\ast}\omega$</span> 拆开。</p><p>有限多项相加，逐项证完即可。</p><p><strong>（2）化到 <span class="mx">$\mathbb{R}^{n}$</span>。</strong> 于是只需处理开集之间的微分同胚 <span class="mx">$g : U\to V$</span>（<span class="mx">$U,V\subseteq\mathbb{R}^{n}$</span>）与 <span class="mx">$\omega = \beta\,\mathrm{d}y^{1}\wedge\cdots\wedge\mathrm{d}y^{n}$</span>。</p><p>拉回给出</p><div class="mx mx-d">$$g^{\ast}\omega = (\beta\circ g)\,\det\Bigl(\frac{\partial g}{\partial x}\Bigr)\,\mathrm{d}x^{1}\wedge\cdots\wedge\mathrm{d}x^{n} ,$$</div><p>因为 <span class="mx">$g^{\ast}(\mathrm{d}y^{1}\wedge\cdots\wedge\mathrm{d}y^{n})$</span> 是 <span class="mx">$U$</span> 上的顶次形式，其唯一系数正是 Jacobi 行列式（顶次外形式在微分同胚下按 <span class="mx">$\det$</span> 变换 —— 这正是 <a class="pn-xlink" data-xlink="def.integral-form" href="#" title="def.integral-form">形式的积分</a> 的良定性所用的那一条）。</p><p><strong>（3）用一次换元公式。</strong></p><div class="mx mx-d">$$\int_{U}g^{\ast}\omega = \int_{U}(\beta\circ g)\,\det\Bigl(\frac{\partial g}{\partial x}\Bigr)\mathrm{d}x = \pm\int_{U}(\beta\circ g)\Bigl|\det\Bigl(\frac{\partial g}{\partial x}\Bigr)\Bigr|\mathrm{d}x = \pm\int_{V}\beta\,\mathrm{d}y ,$$</div><p>中间的 <span class="mx">$\pm$</span> 只在 <span class="mx">$\det&lt;0$</span> 时出现；最后一步就是 <span class="mx">$\mathbb{R}^{n}$</span> 上的换元公式（它自带 <span class="mx">$|\det|$</span>）。<span class="mx">$g$</span> 保向等价于 <span class="mx">$\det&gt;0$</span> 处处成立（<span class="mx">$U$</span> 连通时），此时取 <span class="mx">$+$</span>。</p><p><strong>（4）拼回去。</strong> 逐项相加，再用单位分解「和为一」把系数约掉，得 <span class="mx">$\int_{M}f^{\ast}\omega = \varepsilon\int_{N}\omega$</span>。∎</p><p>⭐ 绝对值的有无就是「有没有定向」：<span class="mx">$n$</span>-形式自带符号，故换元带 <span class="mx">$\det$</span>；密度不带符号，故换元带 <span class="mx">$|\det|$</span>。两条公式的差别全在这里。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.spivak-change-variables">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.change-of-variables-manifold.html#e-imp.spivak-change-variables">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.spivak-change-variables.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

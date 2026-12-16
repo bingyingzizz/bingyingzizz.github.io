@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自伴性 + 紧性 谱定理（实对称） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正规算子 + 可对角化判据 + 最值定理 + 正交补 ⟹ 谱定理（实对称）。设 T 是有限维实内积空间上的自伴算子。 存在实特征值：单位球面 S := {v : |v| = 1} 是紧集，函数 f(v) := ⟨ Tv, v⟩ 连续，故在某点 v0 取到最大值 λ （最值定理）。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.spectral-theorem.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.spectral-theorem</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.spectral-theorem</code></p>
+  <h1>自伴性 + 紧性 <span class="mx">$\implies$</span> 谱定理（实对称）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.normal-operator.html">正规算子</a> <span class="op">+</span> <a href="../nodes/thm.diagonalizable.html">可对角化判据</a> <span class="op">+</span> <a href="../nodes/thm.evt.html">最值定理</a> <span class="op">+</span> <a href="../nodes/def.orthogonal-complement.html">正交补</a> <span class="op">⟹</span> <a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.normal-operator.html">正规算子</a> <span class="an-en" lang="en">Normal operator</span> <code>def.normal-operator</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 是有限维内积空间上的线性算子。</p><ul><li><span class="mx">$T$</span> <strong>自伴</strong>（实数情形叫<strong>对称</strong>，复数情形叫 <strong>Hermite</strong>）：<span class="mx">$T^{\ast} = T$</span>；</li><li><span class="mx">$T$</span> <strong>正规</strong>：<span class="mx">$T^{\ast}T = T T^{\ast}$</span>（与自己的伴随交换）；</li><li><span class="mx">$T$</span> <strong>酉</strong>（正交）：<span class="mx">$T^{\ast}T = T T^{\ast} = I$</span>。</li></ul><p>层次：<span class="mx">$\{$</span>酉<span class="mx">$\} \subset \{$</span>正规<span class="mx">$\}$</span>，<span class="mx">$\{$</span>自伴<span class="mx">$\} \subset \{$</span>正规<span class="mx">$\}$</span>，两者的交是「自伴且酉」（即 <span class="mx">$T^{2} = I$</span> 的对称变换）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.diagonalizable.html">可对角化判据</a> <span class="an-en" lang="en">Criterion for diagonalisability</span> <code>thm.diagonalizable</code>
+  <div class="an-stm"><p>设 <span class="mx">$\dim V = n &lt; \infty$</span>，<span class="mx">$T : V \to V$</span> 线性，<span class="mx">$T$</span> 的<strong>特征多项式在 <span class="mx">$K$</span> 上完全分裂</strong>，<span class="mx">$\lambda_1, \ldots, \lambda_m$</span> 是它在 <span class="mx">$K$</span> 中互异的特征值。则下列命题等价：</p><p><strong>(1)</strong> <span class="mx">$T$</span> <strong>可对角化</strong>：存在基使 <span class="mx">$T$</span> 的矩阵是对角阵；</p><p><strong>(2)</strong> <span class="mx">$V = E_{\lambda_1} \oplus \cdots \oplus E_{\lambda_m}$</span>，即特征向量张成整个 <span class="mx">$V$</span>；</p><p><strong>(3)</strong> <span class="mx">$\sum_i \dim E_{\lambda_i} = n$</span>（几何重数之和达到 <span class="mx">$n$</span>）；</p><p><strong>(4)</strong> 每个特征值的几何重数等于代数重数；</p><p><strong>(5)</strong> 存在<strong>互异</strong>的 <span class="mx">$\lambda_i$</span> 使 <span class="mx">$T$</span> 满足 <span class="mx">$\prod_i (T - \lambda_i I) = 0$</span>（即 <span class="mx">$T$</span> 被一个无重根的多项式零化）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.evt.html">最值定理</a> <span class="an-en" lang="en">Extreme value theorem</span> <code>thm.evt</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>非空</strong>的紧度量空间，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> <strong>取到</strong>最大值与最小值：存在 <span class="mx">$x_{\min}, x_{\max} \in X$</span>，使对一切 <span class="mx">$x \in X$</span> 有</p><div class="mx mx-d">$$f(x_{\min}) \le f(x) \le f(x_{\max})$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.orthogonal-complement.html">正交补</a> <span class="an-en" lang="en">Orthogonal complement</span> <code>def.orthogonal-complement</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq V$</span> 是子空间。<span class="mx">$U$</span> 的<strong>正交补</strong>定义为</p><div class="mx mx-d">$$U^{\perp} := \{\, v \in V : \langle u, v \rangle = 0 \ \text{for all}\ u \in U \,\}$$</div><p>它是 <span class="mx">$V$</span> 的子空间，并且</p><ul><li><span class="mx">$U \cap U^{\perp} = \{0\}$</span>；</li><li><span class="mx">$U \subseteq (U^{\perp})^{\perp}$</span>；</li><li><strong>有限维时</strong> <span class="mx">$V = U \oplus U^{\perp}$</span>，且 <span class="mx">$(U^{\perp})^{\perp} = U$</span>、<span class="mx">$\dim U^{\perp} = \dim V - \dim U$</span>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="an-en" lang="en">Spectral theorem for real symmetric operators</span> <code>thm.spectral-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维<strong>实</strong>内积空间，<span class="mx">$T : V \to V$</span> <strong>自伴</strong>（即实对称）。则存在 <span class="mx">$V$</span> 的<strong>标准正交基</strong>，使 <span class="mx">$T$</span> 在其中是对角阵：</p><div class="mx mx-d">$$V = E_{\lambda_1} \oplus \cdots \oplus E_{\lambda_m}$$</div><p>（这些特征子空间<strong>两两正交</strong>。）</p><p>并且所有特征值 <span class="mx">$\lambda_i$</span> <strong>都是实数</strong>。矩阵形式：实对称矩阵 <span class="mx">$A$</span> 存在正交矩阵 <span class="mx">$Q$</span> 使 <span class="mx">$Q^{\mathsf{T}} A Q = \operatorname{diag}(\lambda_1, \ldots, \lambda_n)$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$T$</span> 是有限维实内积空间上的自伴算子。</p><ol><li value="1"><strong>存在实特征值</strong>：单位球面 <span class="mx">$S := \{v : \|v\| = 1\}$</span> 是紧集，函数 <span class="mx">$f(v) := \langle Tv, v\rangle$</span> 连续，故在某点 <span class="mx">$v_0$</span> 取到最大值 <span class="mx">$\lambda$</span>（<strong>最值定理</strong>）。</li></ol><p>用 Lagrange 乘子（或直接对 <span class="mx">$v_0$</span> 附近扰动求导）可得 <span class="mx">$Tv_0 = \lambda v_0$</span>：即在约束 <span class="mx">$\|v\|^{2} = 1$</span> 下 <span class="mx">$f$</span> 的极值点满足 <span class="mx">$\nabla f = \lambda \nabla(\|v\|^{2})$</span>，而两个梯度分别是 <span class="mx">$2Tv_0$</span> 与 <span class="mx">$2v_0$</span>。</p><p>于是 <span class="mx">$\lambda$</span> 是特征值，且由 <span class="mx">$\lambda = \langle Tv_0, v_0\rangle \in \mathbb{R}$</span> 知它是实数。</p><ol><li value="2"><strong>特征子空间的不变性</strong>：<span class="mx">$U := E_\lambda$</span> 是 <span class="mx">$T$</span>-不变的；由<strong>自伴性</strong>，<span class="mx">$U^{\perp}$</span> 也是 <span class="mx">$T$</span>-不变的：若 <span class="mx">$w \perp U$</span>，则对 <span class="mx">$u \in U$</span>，<span class="mx">$\langle u, Tw\rangle = \langle Tu, w\rangle = \langle \lambda u, w\rangle = \lambda\langle u, w\rangle = 0$</span>，即 <span class="mx">$Tw \perp U$</span>。</li><li value="3"><strong>归纳</strong>：<span class="mx">$T|_{U^{\perp}}$</span> 仍自伴，对 <span class="mx">$\dim U^{\perp} &lt; \dim V$</span> 用归纳假设，得 <span class="mx">$U^{\perp} = E_{\lambda_2}\oplus\cdots$</span>（两两正交）。</li></ol><p>于是 <span class="mx">$V = E_{\lambda} \oplus U^{\perp}$</span> 是所有特征子空间的正交直和。</p><ol><li value="4">在每个 <span class="mx">$E_{\lambda_i}$</span> 里取标准正交基（Gram–Schmidt），拼起来就是 <span class="mx">$V$</span> 的标准正交基，<span class="mx">$T$</span> 在其中是对角阵。∎</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 1 步是<strong>分析输入</strong>（紧集上连续函数取最值），第 2 步是<strong>自伴性唯一</strong>被用到的地方。这也解释了为什么谱定理在实情形必须要求对称：没有自伴性，<span class="mx">$U^{\perp}$</span> 不必不变，归纳断掉。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.spectral-theorem">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.spectral-theorem.html#e-imp.spectral-theorem">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.spectral-theorem.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

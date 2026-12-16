@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>法坐标下的三阶偏导抵消 第二比安基恒等式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Riemann 曲率张量 + 曲率张量的对称性 ⟹ 比安基恒等式。第二比安基。 取 p∈ M 处的法坐标（指数映射给的坐标，见 指数映射）： Γ^kij(p) = 0 、 ∂igjk(p) = 0 ，于是 p 处 ∇i = ∂i ，且由 R^ellijk = ∂iΓ^elljk-∂…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-bianchi.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.tu-bianchi</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-bianchi</code></p>
+  <h1>法坐标下的三阶偏导抵消 <span class="mx">$\implies$</span> 第二比安基恒等式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a> <span class="op">⟹</span> <a href="../nodes/thm.bianchi-identity.html">比安基恒等式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="an-en" lang="en">Riemann Curvature Tensor</span> <code>def.curvature-tensor</code>
+  <div class="an-stm"><p>白话：<strong>曲率张量量的是「沿两个方向搬来搬去，顺序换一下，结果差多少」</strong>。在平坦的平面里怎么换都对，差为零；在球面上换顺序就会差一点，那一点就是曲率。它是内蕴的：公式里只出现 <span class="mx">$g$</span> 与它的导数，没有法向、没有第二基本形式。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a> <span class="an-en" lang="en">Symmetries of the Curvature Tensor</span> <code>prop.curvature-tensor-symmetries</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：清点曲率张量到底有几个独立分量 —— 四条对称性把它从 <span class="mx">$n^{4}$</span> 砍到 <span class="mx">$n^{2}(n^{2}-1)/12$</span>。这是「二维曲率只有一个数、四维有两个张量」的算术来源。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bianchi-identity.html">比安基恒等式</a> <span class="an-en" lang="en">Bianchi Identities</span> <code>thm.bianchi-identity</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：曲率张量除了代数对称性，还必须满足一条<strong>微分</strong>恒等式 —— 它是「Einstein 张量散度为零」的几何来源，也是广义相对论里能量守恒的对应物。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第二比安基。</strong> 取 <span class="mx">$p\in M$</span> 处的<strong>法坐标</strong>（指数映射给的坐标，见 指数映射）：<span class="mx">$\Gamma^{k}_{ij}(p) = 0$</span>、<span class="mx">$\partial_{i}g_{jk}(p) = 0$</span>，于是 <span class="mx">$p$</span> 处 <span class="mx">$\nabla_{i} = \partial_{i}$</span>，且由 <span class="mx">$R^{\ell}_{ijk} = \partial_{i}\Gamma^{\ell}_{jk}-\partial_{j}\Gamma^{\ell}_{ik}$</span> 与 <span class="mx">$\Gamma$</span> 的公式得</p><div class="mx mx-d">$$R_{ijk\ell} = \frac{1}{2}\bigl(\partial_{i}\partial_{k}g_{j\ell}-\partial_{i}\partial_{\ell}g_{jk}-\partial_{j}\partial_{k}g_{i\ell}+\partial_{j}\partial_{\ell}g_{ik}\bigr).$$</div><p>把 <span class="mx">$\nabla_{i}R_{jk\ell m}+\nabla_{j}R_{ki\ell m}+\nabla_{k}R_{ij\ell m}$</span> 在 <span class="mx">$p$</span> 处写成 <span class="mx">$g$</span> 的三阶偏导：三条轮流展开后，每一个三阶偏导 <span class="mx">$\partial\partial\partial g$</span> 恰好出现两次、符号相反，逐项抵消。</p><p>于是等式在 <span class="mx">$p$</span> 处成立；</p><p><span class="mx">$p$</span> 任意且两边都是张量，故恒等式处处成立。</p><p><strong>缩并形式。</strong> 对第二比安基先用 <span class="mx">$g^{i\ell}$</span> 缩并一次、再用 <span class="mx">$g^{jm}$</span> 缩并一次，并用 (3)（两对指标可交换）把指标搬正，得</p><div class="mx mx-d">$$\nabla^{i}R_{ij}-\frac{1}{2}\nabla_{j}S = 0 ,$$</div><p>即 <span class="mx">$\nabla^{i}G_{ij} = 0$</span>，其中 <span class="mx">$G_{ij} = R_{ij}-\frac{1}{2}Sg_{ij}$</span>。（这一步只做指标记账，不逐项抄系数。）</p><p><strong>第一比安基</strong>已在 <a class="pn-xlink" data-xlink="prop.curvature-tensor-symmetries" href="#" title="prop.curvature-tensor-symmetries">曲率张量的对称性</a> 里证过（无挠的推论），这里只是把代数版与微分版并列。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-bianchi">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.bianchi-identity.html#e-imp.tu-bianchi">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-bianchi.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

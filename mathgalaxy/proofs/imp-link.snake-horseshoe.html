@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>长正合列（蛇引理） 马蹄引理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：蛇引理 + 长正合列 ⟹ 马蹄引理。按马蹄引理的构造，取 Rn = Pn⊕ Qn 、微分 dn = beginpmatrix dn^P &amp; χn 0 &amp; enendpmatrix ，其中 χn 归纳地由 Qn 的投射性抬升得出，使 d^2 = 0 ✓。 于是 0 → Pbullet…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.snake-horseshoe.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.resolution.html#proofs">消解与维数</a><span class="sep">›</span><span aria-current="page">imp-link.snake-horseshoe</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.snake-horseshoe</code></p>
+  <h1>长正合列（蛇引理）<span class="mx">$\implies$</span> 马蹄引理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.snake-lemma.html">蛇引理</a> <span class="op">+</span> <a href="../nodes/thm.long-exact.html">长正合列</a> <span class="op">⟹</span> <a href="../nodes/lem.horseshoe.html">马蹄引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/thm.snake-lemma.html">蛇引理</a> <span class="an-en" lang="en">Snake lemma</span> <code>thm.snake-lemma</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，下面这张交换图的两行都正合：</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.long-exact.html">长正合列</a> <span class="an-en" lang="en">Long exact sequence</span> <code>thm.long-exact</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$0 \to K \to L \to M \to 0$</span> 是复形的短正合列。则存在<strong>长正合列</strong></p><div class="mx mx-d">$$\cdots \to H^{n}(K) \to H^{n}(L) \to H^{n}(M) \xrightarrow{\ \delta\ } H^{n+1}(K) \to \cdots$$</div><p>其中 <span class="mx">$\delta$</span> 叫<strong>连接同态</strong>。</p><p>推论：<span class="mx">$H^{n} : \mathbf{K}(\mathcal{A}) \to \mathcal{A}$</span> 是<strong>上同调函子</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.horseshoe.html">马蹄引理</a> <span class="an-en" lang="en">Horseshoe Lemma</span> <code>lem.horseshoe</code>
+  <div class="an-stm"><p>设 <span class="mx">$0 \to M_{1} \xrightarrow{\ i\ } M \xrightarrow{\ p\ } M_{2} \to 0$</span> 是 <span class="mx">$R$</span>-模的短正合列，两端各有投射消解</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按马蹄引理的构造，取 <span class="mx">$R_{n} = P_{n}\oplus Q_{n}$</span>、微分 <span class="mx">$d_{n} = \begin{pmatrix} d_{n}^{P} &amp; \chi_{n} \\ 0 &amp; e_{n}\end{pmatrix}$</span>，其中 <span class="mx">$\chi_{n}$</span> 归纳地由 <span class="mx">$Q_{n}$</span> 的投射性抬升得出，使 <span class="mx">$d^{2} = 0$</span> ✓。 于是 <span class="mx">$0 \to P_{\bullet} \to R_{\bullet} \to Q_{\bullet} \to 0$</span> 是<strong>逐项分裂</strong>的复形短正合列。对它用「短正合列给出长正合列」：</p><div class="mx mx-d">$$\cdots \to H_{n}(P) \to H_{n}(R) \to H_{n}(Q) \xrightarrow{\ \delta\ } H_{n-1}(P) \to \cdots$$</div><p>两端是消解，故 <span class="mx">$H_{n}(P) = H_{n}(Q) = 0$</span>（<span class="mx">$n \ge 1$</span>）、<span class="mx">$H_{0}(P) \cong M_{1}$</span>、<span class="mx">$H_{0}(Q) \cong M_{2}$</span> ✓。</p><p>逐段读：<span class="mx">$n \ge 2$</span> 时 <span class="mx">$H_{n}(R)$</span> 被两个零夹住；</p><p><span class="mx">$n = 1$</span> 时 <span class="mx">$0 \to H_{1}(R) \to 0$</span>；</p><p><span class="mx">$n = 0$</span> 时 <span class="mx">$M_{1} \to H_{0}(R) \to M_{2} \to 0$</span> 与原来的短正合列比较得 <span class="mx">$H_{0}(R) \cong M$</span> ✓。 （追图部分用蛇引理把 <span class="mx">$\delta$</span> 与边际映射对齐，正是「长正合列」那条定理证明里的那一步。）于是 <span class="mx">$R_{\bullet}$</span> 是 <span class="mx">$M$</span> 的投射消解 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.snake-horseshoe">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.horseshoe.html#e-imp-link.snake-horseshoe">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.resolution.html#proofs">消解与维数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.snake-horseshoe.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

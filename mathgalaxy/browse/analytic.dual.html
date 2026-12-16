@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>相干对偶（Coherent Duality）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="相干对偶 / Coherent Duality：8 个概念。造出 6-函子形式与固态 Serre 对偶：开浸入的 j! → f! = f^ad/Y j! → f^! 的扭转与平坦基变换 → 正则闭浸入与光滑映射的对偶复形 → 迹配对。来源：Clausen–Scholze 讲义 Lecture XI。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analytic.dual.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analytic">解析空间</a><span class="sep">›</span><span aria-current="page">相干对偶</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#7A4E9E">
+  <p class="eyebrow">解析空间 · Analytic Spaces · 星团 cluster</p>
+  <h1>相干对偶 <span lang="en">Coherent Duality</span></h1>
+  <p class="lede">造出 6-函子形式与固态 Serre 对偶：开浸入的 <span class="mx">$j_!$</span> → <span class="mx">$f_! = f^{\mathrm{ad}/Y}_* j_!$</span> → <span class="mx">$f^!$</span> 的扭转与平坦基变换 → 正则闭浸入与光滑映射的对偶复形 → 迹配对。来源：Clausen–Scholze 讲义 Lecture XI。</p>
+  <p class="at-meta"><code>analytic.dual</code> · 8 个概念 concepts · 5 个证明页 proof pages ·
+    <a href="../#c=analytic.dual">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.six-functors">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.six-functors.html">6-函子形式</a><span class="an-en" lang="en">Six functor formalism</span><code>def.six-functors</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>白话：<strong>6-函子形式 = 给每个空间配「换底、推前、对偶」六个操作，并且要求它们像经典的 Poincaré / Serre 对偶那样相容</strong>。目的只有一个：把「上同调」变成「内积」，于是能把上同调类互相点乘、并算出结果。经典几何（层、<span class="mx">$\ell$</span>-进上同调）和固态几何都各自有一套这样的六个函子。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.analytic-ring.html">解析环</a></p>
+</li>
+<li class="an" id="prop.open-immersion-shriek">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.open-immersion-shriek.html">开浸入的 j_!</a><span class="an-en" lang="en">The lower shriek of an open immersion</span><code>prop.open-immersion-shriek</code><span class="lay" title="依赖深度 dependency depth">L24</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>白话：<strong>开浸入 <span class="mx">$j$</span>（把开子集塞进去）总该有一个「反常」的推前 <span class="mx">$j_!$</span>：只在开子集里面存东西、外面一律零</strong>。经典层论里这是显然的（直接令 <span class="mx">$j_!\mathcal{F}$</span> 在 <span class="mx">$U$</span> 外为 <span class="mx">$0$</span>），但在固态模里要证明它存在 —— 这需要 <span class="mx">$\prod$</span> 与局部化交换，正是固态理论刚好补上的那块。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.submersion-immersion.html">浸入 / 淹没 / 嵌入</a> · <a href="../nodes/def.six-functors.html">6-函子形式</a></p>
+</li>
+<li class="an" id="def.f-shriek">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.f-shriek.html">紧支撑推前 f_!</a><span class="an-en" lang="en">Compactly supported pushforward</span><code>def.f-shriek</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>白话：<strong><span class="mx">$f_!$</span> 就是「先在开的地方塞进去、再沿相对化的空间正常推前」两步的复合</strong>；它的右伴随 <span class="mx">$f^!$</span> 就是对偶复形函子。名字里的「紧支撑」来自直觉：<span class="mx">$f_!$</span> 只记得「支撑在每根纤维的紧集上」的那部分上同调，就像积分只在有界区域上算。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.discrete-adic-space.html">离散 adic 空间</a> · <a href="../nodes/thm.coherent-duality.html">仿射相干对偶</a></p>
+</li>
+<li class="an" id="prop.f-shriek-base-change">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.f-shriek-base-change.html">对偶函子的扭转与基变换</a><span class="an-en" lang="en">Base change for the exceptional inverse image</span><code>prop.f-shriek-base-change</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>白话：<strong><span class="mx">$f^!$</span> 不必单独造 —— 它就是「先 <span class="mx">$f^*$</span> 拉回来，再乘一个固定的东西 <span class="mx">$f^!R$</span>」</strong>。这个固定的东西叫<strong>对偶复形</strong>（扭转，twist：把 <span class="mx">$f^*$</span> 扭一下）。于是算对偶这件事被压成算一个复形 <span class="mx">$f^!R$</span>；再往下两个节点就是把这个复形算出来（正则闭浸入、光滑映射）。</p><p>设 <span class="mx">$f : R \to A$</span> 是有限生成、有限 Tor 维数的环映射（诺特环之间映射的基变换）。则自然映射</p><div class="mx mx-d">$$f^!R \otimes^{L}_{A_\blacksquare} f^* \longrightarrow f^!$$</div><p>是函子的等价。若 <span class="mx">$g : R \to S$</span> 平坦、<span class="mx">$f' : S \to B = A \otimes_R S$</span> 是基变换（<span class="mx">$g' : A \to B$</span>），则</p><div class="mx mx-d">$$g'^* f^! \;\simeq\; f'^! g^* : D(R_\blacksquare) \longrightarrow D(B_\blacksquare).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.f-shriek.html">紧支撑推前 f_!</a> + <a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a> <a class="pf" href="../proofs/imp.f-shriek-base-change.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.f-shriek-existence">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.f-shriek-existence.html">紧支撑推前的存在性</a><span class="an-en" lang="en">F-shriek existence</span><code>thm.f-shriek-existence</code><span class="lay" title="依赖深度 dependency depth">L27</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 是<strong>分离、有限型</strong>的概形映射。则一般（紧支撑）推前</p><div class="mx mx-d">$$f_{!} : D(X) \longrightarrow D(Y)$$</div><p><strong>存在</strong>：它是「先沿开浸入推出、再沿相对化空间正常推前」的复合 <span class="mx">$f_{!} = (f_{\mathrm{ad}/Y})_{*} \circ j_{!}$</span>（定义见 <a class="pn-xlink" data-xlink="def.f-shriek" href="#" title="def.f-shriek">紧支撑推前 f_!</a>）。并且 <span class="mx">$f_{!}$</span> <strong>保直和</strong>，因此它的右伴随 <span class="mx">$f^{!}$</span> 也存在。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.open-immersion-shriek.html">开浸入的 j_!</a> + <a href="../nodes/def.six-functors.html">6-函子形式</a> <a class="pf" href="../proofs/imp.f-shriek.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.f-shriek.html">紧支撑推前 f_!</a></p>
+</li>
+<li class="an" id="prop.regular-immersion-dualizing">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.regular-immersion-dualizing.html">正则闭浸入的对偶复形</a><span class="an-en" lang="en">Dualizing complex of a regular closed immersion</span><code>prop.regular-immersion-dualizing</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>白话：<strong>闭浸入（把 <span class="mx">$\operatorname{Spec} A$</span> 塞进 <span class="mx">$\operatorname{Spec} R$</span>）情形下，对偶复形能算成一行</strong>：就是「法丛的行列式」挪到余维那么多次。</p><p>所谓「正则」，是说 <span class="mx">$A$</span> 由 <span class="mx">$R$</span> 模掉一个<strong>正则序列</strong>（<span class="mx">$f_1, \ldots, f_c$</span>：每个 <span class="mx">$f_i$</span> 都不是前面那些的零因子，像「切得干净、不打架」）得到；</p><p>此时余维处处是 <span class="mx">$c$</span>。</p><p>设 <span class="mx">$f : R \to A$</span> 是<strong>正则闭浸入</strong>：<span class="mx">$f$</span> 满射，核 <span class="mx">$I$</span> 在 <span class="mx">$\operatorname{Spec} R$</span> 上局部由正则序列生成；并设 <span class="mx">$\operatorname{Spec} A \subset \operatorname{Spec} R$</span> 处处纯余维 <span class="mx">$c$</span>。则</p><div class="mx mx-d">$$f^!R = \operatorname{RHom}_R(A, R) \;\cong\; \det\nolimits_A(I/I^2)^*[-c].$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.f-shriek-base-change.html">对偶函子的扭转与基变换</a> + <a href="../nodes/def.f-shriek.html">紧支撑推前 f_!</a> <a class="pf" href="../proofs/imp.regular-immersion-dualizing.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.smooth-duality">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.smooth-duality.html">光滑映射的对偶复形</a><span class="an-en" lang="en">Dualizing complex of a smooth map</span><code>thm.smooth-duality</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>白话：<strong>光滑映射情形下 <span class="mx">$f^!R$</span> 是一条「扭过来的线丛」，由微分形式的行列式给出</strong>。这就是经典几何里的<strong>对偶丛</strong> <span class="mx">$\omega_{X/Y}$</span>（典范丛）。</p><p>这里 <span class="mx">$\Omega^1_{A/R}$</span> 是<strong>相对 Kähler 微分模</strong>：形式上由 <span class="mx">$\mathrm{d}a$</span>（<span class="mx">$a \in A$</span>）生成、模掉 Leibniz 规则 <span class="mx">$\mathrm{d}(ab) = a\,\mathrm{d}b + b\,\mathrm{d}a$</span> 与 <span class="mx">$\mathrm{d}r = 0$</span>（<span class="mx">$r \in R$</span>），即「<span class="mx">$A$</span> 相对 <span class="mx">$R$</span> 的微分形式」全体（它是 <span class="mx">$A$</span>-模，<span class="mx">$\det$</span> 指取它的最高外幂）。</p><p><span class="mx">$d$</span> 是相对维数，公式里的 <span class="mx">$[d]$</span> 表示整个复形挪到同调次数 <span class="mx">$d$</span>。</p><p>设 <span class="mx">$f : R \to A$</span> 是维数 <span class="mx">$d$</span> 的光滑环映射。则存在自然同构</p><div class="mx mx-d">$$f^!R \;\cong\; \det\nolimits_A\bigl(\Omega^1_{A/R}\bigr)[d].$$</div><p>由于同构自然、且一切都局部定义，它整体化到任意光滑映射 <span class="mx">$f : X \to Y$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.regular-immersion-dualizing.html">正则闭浸入的对偶复形</a> + <a href="../nodes/prop.f-shriek-base-change.html">对偶函子的扭转与基变换</a> <a class="pf" href="../proofs/imp.smooth-duality.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.poincare-solid">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.poincare-solid.html">固态 Serre 对偶</a><span class="an-en" lang="en">Solid Serre duality</span><code>thm.poincare-solid</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>白话：<strong>这就是固态版的 Serre 对偶 / Poincaré 对偶 —— 一句话：「上同调上的内积非退化」</strong>。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.smooth-duality.html">光滑映射的对偶复形</a> + <a href="../nodes/def.six-functors.html">6-函子形式</a> + <a href="../nodes/thm.coherent-duality.html">仿射相干对偶</a> <a class="pf" href="../proofs/imp.poincare-solid.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.f-shriek.html">紧支撑推前 f_!</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">5</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.f-shriek.html">imp.f-shriek</a> <span class="pf-rel"><a href="../nodes/prop.open-immersion-shriek.html">开浸入的 j_!</a> <span class="op">+</span> <a href="../nodes/def.six-functors.html">6-函子形式</a> <span class="op">⟹</span> <a href="../nodes/thm.f-shriek-existence.html">紧支撑推前的存在性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.f-shriek-base-change.html">imp.f-shriek-base-change</a> <span class="pf-rel"><a href="../nodes/def.f-shriek.html">紧支撑推前 f_!</a> <span class="op">+</span> <a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a> <span class="op">⟹</span> <a href="../nodes/prop.f-shriek-base-change.html">对偶函子的扭转与基变换</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.regular-immersion-dualizing.html">imp.regular-immersion-dualizing</a> <span class="pf-rel"><a href="../nodes/prop.f-shriek-base-change.html">对偶函子的扭转与基变换</a> <span class="op">+</span> <a href="../nodes/def.f-shriek.html">紧支撑推前 f_!</a> <span class="op">⟹</span> <a href="../nodes/prop.regular-immersion-dualizing.html">正则闭浸入的对偶复形</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.smooth-duality.html">imp.smooth-duality</a> <span class="pf-rel"><a href="../nodes/prop.regular-immersion-dualizing.html">正则闭浸入的对偶复形</a> <span class="op">+</span> <a href="../nodes/prop.f-shriek-base-change.html">对偶函子的扭转与基变换</a> <span class="op">⟹</span> <a href="../nodes/thm.smooth-duality.html">光滑映射的对偶复形</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.poincare-solid.html">imp.poincare-solid</a> <span class="pf-rel"><a href="../nodes/thm.smooth-duality.html">光滑映射的对偶复形</a> <span class="op">+</span> <a href="../nodes/def.six-functors.html">6-函子形式</a> <span class="op">+</span> <a href="../nodes/thm.coherent-duality.html">仿射相干对偶</a> <span class="op">⟹</span> <a href="../nodes/thm.poincare-solid.html">固态 Serre 对偶</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analytic.adic.html">← adic 空间</a><a href="./">目录 Atlas</a><a href="hom.module.html">模的张量积与标量限制 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

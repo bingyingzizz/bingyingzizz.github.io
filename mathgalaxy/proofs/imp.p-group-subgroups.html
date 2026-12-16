@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.p-group-subgroups · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：p-群 + 类方程 ⟹ p-群的真子群严格小于其正规化子。对 |G|=p^n 归纳。 n=1 时 G 没有真子群，结论真空成立。 设 n1 ，由类方程 Z(G)≠{e} ；记 Z=Z(G) 。 情形 1： HZ&lt;G 。 因为 Z 中心， HZ=ZH 是子群，且 H≤ HZ 。分两种…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.p-group-subgroups.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.group-action.html#proofs">群作用与置换</a><span class="sep">›</span><span aria-current="page">imp.p-group-subgroups</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.p-group-subgroups</code></p>
+  <h1><a href="../nodes/def.p-group.html">p-群</a> <span class="op">+</span> <a href="../nodes/thm.class-equation.html">类方程</a> <span class="op">⟹</span> <a href="../nodes/lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.p-group.html">p-群</a> <span class="op">+</span> <a href="../nodes/thm.class-equation.html">类方程</a> <span class="op">⟹</span> <a href="../nodes/lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.p-group.html">p-群</a> <span class="an-en" lang="en">P-group</span> <code>def.p-group</code>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是素数，<span class="mx">$G$</span> 是有限群。若 <span class="mx">$|G| = p^{n}$</span>（<span class="mx">$n \ge 0$</span>），称 <span class="mx">$G$</span> 是 <strong><span class="mx">$p$</span>-群</strong>。 等价地，<span class="mx">$G$</span> 的每个元素的阶都是 <span class="mx">$p$</span> 的幂：元素的阶整除 <span class="mx">$|G|$</span>，故只能是 <span class="mx">$p$</span> 的幂；反之若每个元素的阶都是 <span class="mx">$p$</span> 的幂，由 Cauchy 定理 <span class="mx">$|G|$</span> 没有其他素因子，故 <span class="mx">$|G|$</span> 是 <span class="mx">$p$</span> 的幂。</p><p>子群 <span class="mx">$H \le G$</span> 若本身是 <span class="mx">$p$</span>-群，称 <strong><span class="mx">$p$</span>-子群</strong>；<span class="mx">$G$</span> 的极大 <span class="mx">$p$</span>-子群（按包含关系）叫 <strong>Sylow <span class="mx">$p$</span>-子群</strong>，见 <a class="pn-xlink" data-xlink="def.sylow-subgroup" href="#" title="def.sylow-subgroup">Sylow 子群</a>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.class-equation.html">类方程</a> <span class="an-en" lang="en">Class equation</span> <code>thm.class-equation</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$Z(G)$</span> 是它的中心，<span class="mx">$x_1, \ldots, x_r$</span> 是<strong>非中心共轭类</strong>的一组代表元，<span class="mx">$C_G(x)$</span> 是 <span class="mx">$x$</span> 的中心化子（见 <a class="pn-xlink" data-xlink="def.centralizer" href="#" title="def.centralizer">中心化子</a>）。则</p><div class="mx mx-d">$$|G| = |Z(G)| + \sum_{i=1}^{r} \bigl[ G : C_G(x_i) \bigr]$$</div><p>其中每一项 <span class="mx">$[G : C_G(x_i)]$</span> 都整除 <span class="mx">$|G|$</span>，且 <span class="mx">$\ge 2$</span>。</p><p><strong>推论</strong>：若 <span class="mx">$|G| = p^{n}$</span>（<span class="mx">$p$</span> 素、<span class="mx">$n \ge 1$</span>），则 <span class="mx">$p \mid |Z(G)|$</span>，特别地 <span class="mx">$Z(G) \ne \{e\}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a> <span class="an-en" lang="en">P-group subgroup lemma</span> <code>lem.p-group-subgroups</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限 <span class="mx">$p$</span>-群，<span class="mx">$H &lt; G$</span> 是真子群。则 <span class="mx">$H &lt; N_G(H),$</span> 即 <span class="mx">$H$</span> 真包含于它在 <span class="mx">$G$</span> 中的正规化子。</p><p>特别地，指数 <span class="mx">$p$</span> 的子群正规；并且 <span class="mx">$p$</span>-群的中心非平凡。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对 <span class="mx">$|G|=p^{n}$</span> 归纳。<span class="mx">$n=1$</span> 时 <span class="mx">$G$</span> 没有真子群，结论真空成立。</p><p>设 <span class="mx">$n&gt;1$</span>，由类方程 <span class="mx">$Z(G)\ne\{e\}$</span>；记 <span class="mx">$Z=Z(G)$</span>。</p><p><strong>情形 1：<span class="mx">$HZ&lt;G$</span>。</strong> 因为 <span class="mx">$Z$</span> 中心，<span class="mx">$HZ=ZH$</span> 是子群，且 <span class="mx">$H\le HZ$</span>。分两种子情形。<strong>1a：<span class="mx">$HZ&gt;H$</span>。</strong> 由 <span class="mx">$Z\ne\{e\}$</span> 且 <span class="mx">$HZ&gt;H$</span> 知 <span class="mx">$HZ$</span> 是比 <span class="mx">$G$</span> 小的 <span class="mx">$p$</span>-群；对 <span class="mx">$(HZ,H)$</span> 用归纳假设，得 <span class="mx">$H&lt;N_{HZ}(H)\le N_G(H)$</span>。<strong>1b：<span class="mx">$HZ=H$</span></strong>（即 <span class="mx">$Z\subseteq H$</span>）。此时 <span class="mx">$H/Z$</span> 是 <span class="mx">$G/Z$</span> 的真子群，而 <span class="mx">$|G/Z|=p^{n-1}&lt;p^{n}=|G|$</span>；对 <span class="mx">$(G/Z,H/Z)$</span> 用归纳假设，得 <span class="mx">$H/Z&lt;N_{G/Z}(H/Z)$</span>。又 <span class="mx">$N_{G/Z}(H/Z)=N_G(H)/Z$</span>（<span class="mx">$Z$</span> 中心且 <span class="mx">$Z\subseteq H$</span>），故 <span class="mx">$H&lt;N_G(H)$</span>。</p><p><strong>情形 2：<span class="mx">$HZ=G$</span>。</strong> 任取 <span class="mx">$g\in G$</span>，写 <span class="mx">$g=hz$</span>（<span class="mx">$h\in H,z\in Z$</span>）。则 <span class="mx">$gHg^{-1}=hzHz^{-1}h^{-1}=hHh^{-1}=H$</span>，故 <span class="mx">$H\trianglelefteq G$</span>，即 <span class="mx">$N_G(H)=G&gt;H$</span>。</p><p>两种情形都给出 <span class="mx">$H&lt;N_G(H)$</span>。指数 <span class="mx">$p$</span> 的子群自动正规：这时 <span class="mx">$[G:N_G(H)]$</span> 整除 <span class="mx">$p$</span> 且 <span class="mx">$N_G(H)&gt;H$</span>，故 <span class="mx">$N_G(H)=G$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>多源：<span class="mx">$p$</span>-群的定义与类方程（中心非平凡）共同支撑；证明按 <span class="mx">$HZ$</span> 是否等于 <span class="mx">$G$</span> 分情形。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.p-group-subgroups">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.p-group-subgroups.html#e-imp.p-group-subgroups">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.group-action.html#proofs">群作用与置换 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.p-group-subgroups.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

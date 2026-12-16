@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>F 的预测度 上的 Borel 测度 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：F 给出的预测度 + 扩张的唯一性 ⟹ F ↔ Borel 测度。设 F 递增右连续。由前一条命题， μ 0((a, b]) = F(b) - F(a) 扩充成半开区间生成的代数 A 上的预测度。 ① 存在性。 由 Carathéodory 扩张定理， μ 0 诱导的外测度限制在…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ls-premeasure-to-measure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.ls-premeasure-to-measure</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ls-premeasure-to-measure</code></p>
+  <h1>F 的预测度 <span class="mx">$\implies \mathbb{R}$</span> 上的 Borel 测度</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.ls-premeasure.html">F 给出的预测度</a> <span class="op">+</span> <a href="../nodes/thm.caratheodory-uniqueness.html">扩张的唯一性</a> <span class="op">⟹</span> <a href="../nodes/thm.ls-exists.html">F ↔ Borel 测度</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ls-premeasure.html">F 给出的预测度</a> <span class="an-en" lang="en">The premeasure given by a monotone function</span> <code>prop.ls-premeasure</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span> 是<strong>递增</strong>且<strong>右连续</strong>的函数。在半开区间的全体上定义</p><div class="mx mx-d">$$\mu_0( (a, b] ) = F(b) - F(a)$$</div><p>（并规定 <span class="mx">$\mu _{0}(\emptyset ) = 0$</span>，扩充到由这些区间做有限不交并得到的<strong>环</strong> <span class="mx">$\mathfrak{A}$</span> 上（它不含 <span class="mx">$\mathbb{R}$</span>、对补集不封闭 —— 是环不是代数）。）则 <span class="mx">$\mu _{0}$</span> 是 <span class="mx">$\mathfrak{A}$</span> 上的一个<strong>预测度</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.caratheodory-uniqueness.html">扩张的唯一性</a> <span class="an-en" lang="en">Uniqueness of the Carathéodory extension</span> <code>thm.caratheodory-uniqueness</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu _{0}$</span> 是<strong>环</strong> <span class="mx">$\mathfrak{A}$</span> 上的预测度（Carathéodory 唯一性对环已成立；<span class="mx">$\mathfrak{A}$</span> 是代数时是特例），<span class="mx">$\mu := \mu^{*}|_\mathcal{M}$</span> 是它经 Carathéodory 得到的扩张。若 <span class="mx">$\nu$</span> 是 <span class="mx">$\mathcal{M}(\mathfrak{A})$</span> 上<strong>另一个</strong>扩张 <span class="mx">$\mu _{0}$</span> 的测度，则</p><div class="mx mx-d">$$\nu(E) \le \mu(E)\quad  \forall E \in \mathcal{M}(\mathfrak{A})$$</div><p>且当 <span class="mx">$\mu(E) &lt; \infty$</span> 时等号成立；进而，若 <span class="mx">$\mu$</span> 是 <span class="mx">$\sigma$</span>有限的，则 <span class="mx">$\nu = \mu$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ls-exists.html">F ↔ Borel 测度</a> <span class="an-en" lang="en">Lebesgue–Stieltjes measures and Borel measures</span> <code>thm.ls-exists</code>
+  <div class="an-stm"><p>对每个递增右连续的 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span>，存在 <span class="mx">$\mathbb{R}$</span> 上的一个 Borel 测度 <span class="mx">$\mu _F$</span> 使</p><div class="mx mx-d">$$\mu_F( (a, b] ) = F(b) - F(a)\quad  \forall a &lt; b$$</div><p>且这样的 <span class="mx">$\mu _F$</span> 与 <span class="mx">$F$</span> 的对应在<strong>相差一个常数</strong>的意义下是一一的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$F$</span> 递增右连续。由前一条命题，<span class="mx">$\mu _{0}((a, b]) = F(b) - F(a)$</span> 扩充成半开区间生成的代数 <span class="mx">$\mathfrak{A}$</span> 上的<strong>预测度</strong>。</p><p><strong>① 存在性。</strong> 由 Carathéodory 扩张定理，<span class="mx">$\mu _{0}$</span> 诱导的外测度限制在 <span class="mx">$\mathcal{M}(\mathfrak{A})$</span> 上就是一个测度 <span class="mx">$\mu _F$</span>，且在 <span class="mx">$\mathfrak{A}$</span> 上还原成 <span class="mx">$\mu _{0}$</span>。</p><p>特别地 <span class="mx">$\mu _F((a, b]) = F(b) - F(a)$</span>。</p><p><strong>② 它是 Borel 测度。</strong> 每个开区间 (a, b) 是可数个 <span class="mx">$(a, b - 1/n]$</span> 之并，故属于 <span class="mx">$\mathcal{M}(\mathfrak{A})$</span>；于是 <span class="mx">$\mathcal{M}(\mathfrak{A})$</span> 包含 <span class="mx">$\mathbb{R}$</span> 的全体开集（<span class="mx">$\mathbb{R}$</span> 的开集是可数个开区间之并），从而 <span class="mx">$\mathfrak{B}_\mathbb{R} \subseteq \mathcal{M}(\mathfrak{A})$</span>。</p><p><strong>③ 唯一性。</strong> <span class="mx">$F$</span> 递增实值 <span class="mx">$\implies \mu _F((-n, n]) = F(n) - F(-n) &lt; \infty$</span>，所以 <span class="mx">$\mu _F$</span> 是 <span class="mx">$\sigma$</span>有限的（<span class="mx">$\mathbb{R} = \bigcup _{n} (-n, n]$</span>）。由 <span class="mx">$\sigma$</span>有限时的唯一性，扩张唯一。</p><p><strong>④ 「差常数」的来源。</strong> <span class="mx">$\mu _F$</span> 只看增量：把 <span class="mx">$F$</span> 换成 F + c，对一切 (a, b] 有 <span class="mx">$F(b) - F(a)$</span> 不变，故预测度不变、扩张不变。</p><p>反过来若 <span class="mx">$\mu _F = \mu _G$</span>，则对一切 <span class="mx">$a &lt; b$</span>，<span class="mx">$F(b) - F(a) = G(b) - G(a)$</span>，固定 <span class="mx">$a$</span> 即得 <span class="mx">$F - G$</span> 是常数。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ls-premeasure-to-measure">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.ls-exists.html#e-imp.ls-premeasure-to-measure">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ls-premeasure-to-measure.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

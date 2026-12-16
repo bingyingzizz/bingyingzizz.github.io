@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>辛流形与 Hamilton 力学（Symplectic Manifolds and Hamiltonian Mechanics）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="辛流形与 Hamilton 力学 / Symplectic Manifolds and Hamiltonian Mechanics：6 个概念。造出「经典力学的相空间」：辛流形（闭的非退化 2-形式）→ Darboux 定理（局部全一样，所以没有局部不变量）→ Hamilton 向量场（函数 ⟹ 流）→ Pois…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/diffgeom.symplectic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#diffgeom">微分几何</a><span class="sep">›</span><span aria-current="page">辛流形与 Hamilton 力学</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C2703F">
+  <p class="eyebrow">微分几何 · Differential Geometry · 星团 cluster</p>
+  <h1>辛流形与 Hamilton 力学 <span lang="en">Symplectic Manifolds and Hamiltonian Mechanics</span></h1>
+  <p class="lede">造出「经典力学的相空间」：辛流形（闭的非退化 2-形式）→ **Darboux 定理**（局部全一样，所以没有局部不变量）→ Hamilton 向量场（函数 ⟹ 流）→ Poisson 括号（函数代数的 Lie 结构）→ Lagrange 子流形（局部是函数的图像）→ Lagrange 括号（与 Poisson 互为逆矩阵，正则变换的旧写法）。线性那半在代数星系的「多重线性与张量」。</p>
+  <p class="at-meta"><code>diffgeom.symplectic</code> · 6 个概念 concepts · 2 个证明页 proof pages ·
+    <a href="../#c=diffgeom.symplectic">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.symplectic-manifold">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.symplectic-manifold.html">辛流形</a><span class="an-en" lang="en">Symplectic Manifold</span><code>def.symplectic-manifold</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把辛向量空间「铺到流形上」。每一处切空间都带一个辛形式，而且要求这些形式<strong>整体闭</strong>（<span class="mx">$d\omega = 0$</span>）—— 那一条微分条件就是整个辛几何的刚性来源。</p><p>设 <span class="mx">$M$</span> 是光滑流形（<strong>不必先假设偶数维</strong>，见下面的收尾）。<span class="mx">$M$</span> 上的<strong>辛形式</strong>是一个 2-形式 <span class="mx">$\omega \in \Omega^{2}(M)$</span>，满足</p><ol><li value="1"><strong>闭</strong>：<span class="mx">$d\omega = 0$</span>；</li><li value="2"><strong>非退化</strong>：对每点 <span class="mx">$p$</span>，<span class="mx">$\omega_{p} : T_{p}M \times T_{p}M \to \mathbb{R}$</span> 非退化（<a class="pn-xlink" data-xlink="def.symplectic-form" href="#" title="def.symplectic-form">辛形式</a> 的流形版）。</li></ol><p>称 <span class="mx">$(M, \omega)$</span> 为<strong>辛流形</strong>。由非退化性知 <span class="mx">$\dim M = 2n$</span>（<a class="pn-xlink" data-xlink="thm.symplectic-normal-form" href="#" title="thm.symplectic-normal-form">辛标准形定理</a> 逐点成立）。</p><p><strong>标准例子</strong>：<span class="mx">$\mathbb{R}^{2n} = T^{*}\mathbb{R}^{n}$</span>（余切丛）上取</p><div class="mx mx-d">$$\omega_{0} = \sum_{i=1}^{n} dq_{i} \wedge dp_{i} ,$$</div><p>这就是经典力学的相空间。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.form-on-manifold.html">微分形式</a> · <a href="../nodes/prop.exterior-derivative-manifold.html">外微分</a> · <a href="../nodes/def.symplectic-form.html">辛形式</a> · <a href="../nodes/def.smooth-manifold.html">光滑流形</a> · <a href="../nodes/def.cotangent-bundle.html">余切丛</a></p>
+</li>
+<li class="an" id="def.lagrangian-submanifold">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lagrangian-submanifold.html">Lagrange 子流形</a><span class="an-en" lang="en">Lagrangian Submanifold</span><code>def.lagrangian-submanifold</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 <a class="pn-xlink" data-xlink="def.lagrangian-subspace" href="#" title="def.lagrangian-subspace">Lagrange 子空间</a> 逐点铺到流形上。它是辛几何里「最大的一块什么都不测」的子流形，也是物理里「构型空间」的数学身份。</p><p>设 <span class="mx">$(M^{2n}, \omega)$</span> 是辛流形。浸入子流形 <span class="mx">$L \subseteq M$</span> 叫 <strong>Lagrange 子流形</strong>（Lagrangian submanifold），若</p><ol><li value="1"><span class="mx">$\dim L = n$</span>（即 <span class="mx">$\dim M$</span> 的一半）；</li><li value="2"><span class="mx">$\omega|_{L} = 0$</span>（<span class="mx">$L$</span> 上 <span class="mx">$\omega$</span> 恒为零，即 <span class="mx">$L$</span> 迷向）。</li></ol><p>等价说法：对每个 <span class="mx">$p \in L$</span>，<span class="mx">$T_{p}L$</span> 是 <span class="mx">$T_{p}M$</span> 的 Lagrange 子空间。</p><p><strong>标准例子</strong>：</p><ul><li><span class="mx">$\mathbb{R}^{2n}$</span> 的零截面 <span class="mx">$\{p = 0\}$</span>（这里是「位置空间」，动量全零）；</li><li>更一般地，<strong>任意函数的图像</strong> <span class="mx">$\{(q, p) : p = dF(q)\}$</span> 是 Lagrange 子流形 —— 因为 <span class="mx">$\omega|_{L} = dq \wedge d(dF) = 0$</span>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lagrangian-subspace.html">Lagrange 子空间</a> · <a href="../nodes/def.symplectic-manifold.html">辛流形</a> · <a href="../nodes/def.smooth-manifold.html">光滑流形</a></p>
+</li>
+<li class="an" id="def.hamiltonian-vector-field">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.hamiltonian-vector-field.html">Hamilton 向量场</a><span class="an-en" lang="en">Hamiltonian Vector Field</span><code>def.hamiltonian-vector-field</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：辛流形上「函数 <span class="mx">$\implies$</span> 向量场」的那台转换机。它把能量函数（Hamiltonian）变成运动方程 —— 这是整个分析力学的形式化核心。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.symplectic-manifold.html">辛流形</a> · <a href="../nodes/def.vector-field.html">向量场</a> · <a href="../nodes/def.interior-product.html">内乘</a> · <a href="../nodes/def.volume-form.html">体积形式</a></p>
+</li>
+<li class="an" id="def.poisson-bracket">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.poisson-bracket.html">Poisson 括号</a><span class="an-en" lang="en">Poisson Bracket</span><code>def.poisson-bracket</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「向量场」这一层再翻译回「函数」—— 两个函数配出一个函数。它让 <span class="mx">$C^{\infty}(M)$</span> 变成一个 Lie 代数，也是量子化时 <span class="mx">$\{,\}$</span> 变 <span class="mx">$\frac{1}{i\hbar}[,]$</span> 的那个东西。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hamiltonian-vector-field.html">Hamilton 向量场</a> · <a href="../nodes/def.symplectic-manifold.html">辛流形</a></p>
+</li>
+<li class="an" id="thm.darboux">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.darboux.html">Darboux 定理</a><span class="an-en" lang="en">Darboux’s Theorem</span><code>thm.darboux</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：辛几何的「没有局部不变量」定理。每一点附近都能找到坐标使 <span class="mx">$\omega$</span> 变成 <span class="mx">$\omega_{0}$</span> —— 所以辛流形的全部信息都在<strong>整体</strong>。</p><p>设 <span class="mx">$(M^{2n}, \omega)$</span> 是辛流形，<span class="mx">$p \in M$</span>。则存在 <span class="mx">$p$</span> 的坐标邻域与坐标 <span class="mx">$(q_{1}, \ldots, q_{n}, p_{1}, \ldots, p_{n})$</span> 使</p><div class="mx mx-d">$$\omega = \sum_{i=1}^{n} dq_{i} \wedge dp_{i}$$</div><p>在该邻域上成立。这组坐标叫 <strong>Darboux 坐标</strong>（正则坐标）。</p><p><strong>与 Riemann 几何的尖锐对照</strong>：Riemann 度量<strong>一般做不到</strong>这一点 —— 曲率是局部不变量，只有<strong>曲率恒为零</strong>（平坦）的度量才能局部化成 <span class="mx">$\delta_{ij}$</span>。而辛形式<strong>永远</strong>能。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.symplectic-normal-form.html">辛标准形定理</a> <a class="pf" href="../proofs/dep.darb-snf.html" title="证明 · proof">⊢</a> · <a href="../nodes/lem.poincare-lemma.html">Poincaré 引理</a> + <a href="../nodes/thm.flow-local.html">局部流</a> <a class="pf" href="../proofs/imp.darboux.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.symplectic-manifold.html">辛流形</a> · <a href="../nodes/def.smooth-manifold.html">光滑流形</a></p>
+</li>
+<li class="an" id="def.lagrange-bracket">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lagrange-bracket.html">Lagrange 括号</a><span class="an-en" lang="en">Lagrange Bracket</span><code>def.lagrange-bracket</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：比 Poisson 括号更早（Lagrange 1808，Poisson 1809）的版本，本质是「Poisson 括号矩阵的逆」。它衡量的是「两族曲线之间的面积」，所以在正则变换理论里更自然。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poisson-bracket.html">Poisson 括号</a> · <a href="../nodes/def.cotangent-bundle.html">余切丛</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">2</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.darb-snf.html">dep.darb-snf</a> <span class="pf-rel"><a href="../nodes/thm.symplectic-normal-form.html">辛标准形定理</a> <span class="op">⟹</span> <a href="../nodes/thm.darboux.html">Darboux 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.darboux.html">imp.darboux</a> <span class="pf-rel"><a href="../nodes/lem.poincare-lemma.html">Poincaré 引理</a> <span class="op">+</span> <a href="../nodes/thm.flow-local.html">局部流</a> <span class="op">⟹</span> <a href="../nodes/thm.darboux.html">Darboux 定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="diffgeom.form.html">← 微分形式、积分与 de Rham</a><a href="./">目录 Atlas</a><a href="diffgeom.lieg.html">Lie 群 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

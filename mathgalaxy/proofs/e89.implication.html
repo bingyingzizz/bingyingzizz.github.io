@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两个可缩开半球 + 交叠形变收缩到赤道 只剩两个非零 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Mayer–Vietoris（同调） + H₀ 与分支 ⟹ 球面的同调。开覆盖：令 U := S^n ∖ {北极 N} 、 V := S^n ∖ {南极 S} 。两者都是开集且覆盖 S^n ，各自经球极投影同胚于 ℝ^n ，因而可缩。 可缩 ⟹ 约化同调为零：恒等映射 ≃ 常值映射…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e89.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.homology.html#proofs">同调群</a><span class="sep">›</span><span aria-current="page">e89.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e89.implication</code></p>
+  <h1>两个可缩开半球 + 交叠形变收缩到赤道 <span class="mx">$\implies$</span> 只剩两个非零</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.mv-homology.html">Mayer–Vietoris（同调）</a> <span class="op">+</span> <a href="../nodes/prop.h0-components.html">H₀ 与分支</a> <span class="op">⟹</span> <a href="../nodes/thm.sphere-homology.html">球面的同调</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mv-homology.html">Mayer–Vietoris（同调）</a> <span class="an-en" lang="en">Mayer–Vietoris sequence in homology</span> <code>thm.mv-homology</code>
+  <div class="an-stm"><p>设 <span class="mx">$X = U \cup V$</span>，<span class="mx">$U, V \subseteq X$</span> 是<strong>开集</strong>（更一般：<span class="mx">$U, V$</span> 的内部覆盖 <span class="mx">$X$</span>）。记 <span class="mx">$i_{*}, j_{*}$</span> 为 <span class="mx">$U \cap V \hookrightarrow U, V$</span> 的包含映射诱导的映射。则存在长正合列</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.h0-components.html">H₀ 与分支</a> <span class="an-en" lang="en">H0 and path components</span> <code>prop.h0-components</code>
+  <div class="an-stm"><p>设 <span class="mx">$X \ne \emptyset$</span>，<span class="mx">$\pi_{0}(X)$</span> 是它的<strong>道路连通分支</strong>之集。则</p><div class="mx mx-d">$$H_{0}(X) \;\cong\; \bigoplus_{C \in \pi_{0}(X)} \mathbb{Z}.$$</div><p>更精确：从每个分支 <span class="mx">$C$</span> 中取一点 <span class="mx">$x_{C}$</span>，则类 <span class="mx">$[x_{C}]$</span> 构成 <span class="mx">$H_{0}(X)$</span> 的一组基。特别地</p><div class="mx mx-d">$$\tilde{H}_{0}(X) = 0 \iff X \text{ is path-connected}.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.sphere-homology.html">球面的同调</a> <span class="an-en" lang="en">Homology of spheres</span> <code>thm.sphere-homology</code>
+  <div class="an-stm"><p>对 <span class="mx">$n \ge 1$</span>：</p><div class="mx mx-d">$$H_{0}(S^{n}) = \mathbb{Z},\qquad H_{n}(S^{n}) = \mathbb{Z},$$</div><div class="mx mx-d">$$H_{p}(S^{n}) = 0 \quad (p \ne 0, n).$$</div><p>用<strong>约化</strong>同调可以对着所有 <span class="mx">$p$</span>（含 <span class="mx">$n = 0$</span>）统一写成</p><div class="mx mx-d">$$\tilde{H}_{p}(S^{n}) = \mathbb{Z} \ (p = n),\qquad \tilde{H}_{p}(S^{n}) = 0 \ (p \ne n).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>开覆盖</strong>：令 <span class="mx">$U := S^{n} \setminus \{\text{北极 } N\}$</span>、<span class="mx">$V := S^{n} \setminus \{\text{南极 } S\}$</span>。两者都是开集且覆盖 <span class="mx">$S^{n}$</span>，各自经球极投影同胚于 <span class="mx">$\mathbb{R}^{n}$</span>，因而可缩。</p><p><strong>可缩 <span class="mx">$\implies$</span> 约化同调为零</strong>：恒等映射 <span class="mx">$\simeq$</span> 常值映射，同调不变性给出两者诱导相同的映射；而常值映射在约化同调上是零（<span class="mx">$\tilde{H}_{0}$</span> 上：<span class="mx">$\varepsilon(1 \cdot x) = 1$</span> 但约化同调里点类为零；<span class="mx">$p \ge 1$</span> 上：链映射经过 <span class="mx">$S_{*}(\mathrm{pt})$</span> —— 注意 <span class="mx">$S_{p}(\mathrm{pt}) \cong \mathbb{Z}$</span>（每个 <span class="mx">$p$</span> <strong>恰有一个</strong>奇异 <span class="mx">$p$</span>-单纯形，不是「没有链」），但边缘映射 <span class="mx">$S_{p}(\mathrm{pt}) \to S_{p-1}(\mathrm{pt})$</span> 是同构，所以同调为零）。</p><p>故 <span class="mx">$\tilde{H}_{p}(U) = \tilde{H}_{p}(V) = 0$</span> 对一切 <span class="mx">$p$</span>。</p><p><strong>交叠</strong>：<span class="mx">$U \cap V = S^{n} \setminus \{N, S\}$</span> 沿经线把每点推到赤道，给出到 <span class="mx">$S^{n-1}$</span> 的<strong>形变收缩</strong>，故 <span class="mx">$\tilde{H}_{p}(U \cap V) \cong \tilde{H}_{p}(S^{n-1})$</span>。</p><p><strong>代入 MV（约化版）</strong>：序列在每处 <span class="mx">$p$</span> 上是</p><div class="mx mx-d">$$\tilde{H}_{p}(U \cap V) \to 0 \to \tilde{H}_{p}(S^{n})$$</div><div class="mx mx-d">$$\to \tilde{H}_{p-1}(U \cap V) \to 0,$$</div><p>（这两处 <span class="mx">$0$</span> 是 <span class="mx">$\tilde{H}_{p}(U) \oplus \tilde{H}_{p}(V)$</span>，两块都为零。）</p><p>两端为零 <span class="mx">$\implies$</span> 中间的映射被夹成同构：<span class="mx">$\tilde{H}_{p}(S^{n}) \cong \tilde{H}_{p-1}(U \cap V) \cong \tilde{H}_{p-1}(S^{n-1})$</span>。</p><p><strong>基础情形</strong> <span class="mx">$n = 0$</span>：<span class="mx">$S^{0}$</span> 是两点，由 <a class="pn-xlink" data-xlink="prop.h0-components" href="#" title="prop.h0-components">H₀ 与分支</a>，<span class="mx">$H_{0}(S^{0}) = \mathbb{Z}^{2}$</span>，取约化得 <span class="mx">$\tilde{H}_{0}(S^{0}) = \mathbb{Z}$</span>。</p><p><strong>归纳</strong>：反复用上式把维数降下来，得 <span class="mx">$\tilde{H}_{p}(S^{n}) = \tilde{H}_{p-(n)}(S^{0})$</span> 型的平移，故只有 <span class="mx">$p = n$</span> 处为 <span class="mx">$\mathbb{Z}$</span>、其余为零。非约化版 <span class="mx">$H_{0} = \mathbb{Z}$</span>（<span class="mx">$n \ge 1$</span> 连通）与之相容。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条链子用到了「同伦不变性」（写在 <a class="pn-xlink" data-xlink="def.singular-homology" href="#" title="def.singular-homology">奇异同调群</a> 的陈述里）与 MV 的骨架证明，如实标注。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e89.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.sphere-homology.html#e-e89.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.homology.html#proofs">同调群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e89.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

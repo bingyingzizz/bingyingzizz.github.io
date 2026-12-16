@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实数与极限（Real Numbers and Limits）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="实数与极限 / Real Numbers and Limits：17 个概念。在造好的 ℝ 上搭起分析的语言：区间 → 数列极限与级数 → 连续 → 导数。确界原理（ℝ 是完备有序域）也在这里 —— 它是分析学的引擎。（ℝ 与 ℂ 本身的构造在「数系的构造」里。）">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.real.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">实数与极限</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>实数与极限 <span lang="en">Real Numbers and Limits</span></h1>
+  <p class="lede">在造好的 ℝ 上搭起分析的语言：区间 → 数列极限与级数 → 连续 → 导数。**确界原理**（ℝ 是完备有序域）也在这里 —— 它是分析学的引擎。（ℝ 与 ℂ 本身的构造在「数系的构造」里。）</p>
+  <p class="at-meta"><code>analysis.real</code> · 17 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=analysis.real">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.extended-real">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.extended-real.html">扩充实数 [−∞,+∞]</a><span class="an-en" lang="en">Extended real</span><code>def.extended-real</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{R}$</span> 上添两个记号 <span class="mx">$+\infty$</span>、<span class="mx">$-\infty$</span>，得到<strong>扩充实数系</strong></p><div class="mx mx-d">$$\overline{\mathbb{R}} := \mathbb{R} \cup \{ -\infty, +\infty \}$$</div><p>规定 <span class="mx">$-\infty &lt; x &lt; +\infty$</span> 对一切 <span class="mx">$x \in \mathbb{R}$</span> 成立，于是 <span class="mx">$\overline{\mathbb{R}}$</span> 仍是全序集；并约定</p><div class="mx mx-d">$$x + (\pm\infty) = \pm\infty, \qquad 0 \cdot (\pm\infty) = 0$$</div><p>而 <span class="mx">$\infty - \infty$</span> 与 <span class="mx">$\infty / \infty$</span> <strong>不定义</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a></p>
+</li>
+<li class="an" id="def.interval">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.interval.html">区间</a><span class="an-en" lang="en">Interval</span><code>def.interval</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbb{R}$</span> 的<strong>区间</strong>是满足下式的子集 <span class="mx">$I$</span>：</p><div class="mx mx-d">$$a, b \in I,\ a \le x \le b \implies x \in I$$</div><p>即「中间不空」。常见的有界区间写成</p><div class="mx mx-d">$$(a, b), \quad [a, b], \quad [a, b), \quad (a, b]$$</div><p>按端点是否取到区分；另有 <span class="mx">$(-\infty, b)$</span>、<span class="mx">$(a, +\infty)$</span>、<span class="mx">$\mathbb{R}$</span> 等无界区间，以及单点集 <span class="mx">$[a, a]$</span>。</p><p><strong>长度</strong>（Lebesgue 测度 <span class="mx">$m$</span> 的约定）就是 <span class="mx">$b - a$</span>（要求 <span class="mx">$a \le b$</span>；<span class="mx">$a &gt; b$</span> 时 <span class="mx">$(a, b] = \emptyset$</span>，要另行约定）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a></p>
+</li>
+<li class="an" id="def.limsup-liminf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.limsup-liminf.html">上极限与下极限</a><span class="an-en" lang="en">Limit superior and limit inferior</span><code>def.limsup-liminf</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>对实数列 <span class="mx">$\{x_n\}$</span>，令</p><div class="mx mx-d">$$\limsup_{n \to \infty} x_n := \lim_{n \to \infty} \Bigl( \sup_{k \ge n} x_k \Bigr), \qquad \liminf_{n \to \infty} x_n := \lim_{n \to \infty} \Bigl( \inf_{k \ge n} x_k \Bigr)$$</div><p>（<span class="mx">$n \mapsto \sup_{k \ge n} x_k$</span> 单调递减、<span class="mx">$n \mapsto \inf_{k \ge n} x_k$</span> 单调递增，所以在 <span class="mx">$\overline{\mathbb{R}}$</span> 里的这两个极限<strong>总是存在</strong>。）</p><p>并且数列的极限存在（允许取值 <span class="mx">$\pm\infty$</span>），当且仅当上下极限相等，即</p><div class="mx mx-d">$$\liminf_{n \to \infty} x_n = \limsup_{n \to \infty} x_n$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bound.html">界与确界</a> · <a href="../nodes/def.real.html">实数系 ℝ</a></p>
+</li>
+<li class="an" id="def.sequence-limit">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.sequence-limit.html">数列极限</a><span class="an-en" lang="en">Limit of a sequence</span><code>def.sequence-limit</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>数列 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span> <strong>收敛到</strong> <span class="mx">$x$</span>（记 <span class="mx">$x_n \to x$</span> 或 <span class="mx">$\lim_{n \to \infty} x_n = x$</span>），当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0, \exists N, \forall n \ge N : |x_n - x| &lt; \varepsilon$$</div><p>即：不管给出多小的 <span class="mx">$\varepsilon$</span>，从某一项之后，所有项都落在 <span class="mx">$x$</span> 的 <span class="mx">$\varepsilon$</span> 邻域里。</p><p>不收敛的数列叫<strong>发散</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="def.cauchy-sequence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cauchy-sequence.html">Cauchy 列</a><span class="an-en" lang="en">Cauchy sequence</span><code>def.cauchy-sequence</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>实数列 <span class="mx">$\{x_n\}$</span> 是 <strong>Cauchy 列</strong>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall m, n \ge N :\ |x_m - x_n| &lt; \varepsilon$$</div><p>即：只要取得足够靠后，<strong>任意两项</strong>都互相接近。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="def.function-limit">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.function-limit.html">函数极限</a><span class="an-en" lang="en">Limit of a function</span><code>def.function-limit</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 的某个<strong>去心邻域</strong>上有定义，<span class="mx">$L \in \mathbb{R}$</span>。称 <span class="mx">$x \to x_0$</span> 时 <span class="mx">$f(x)$</span> 趋于 <span class="mx">$L$</span>（记 <span class="mx">$\lim_{x \to x_0} f(x) = L$</span>），当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists \delta &gt; 0 :\ 0 &lt; |x - x_0| &lt; \delta \implies |f(x) - L| &lt; \varepsilon$$</div><p><strong>Heine 刻画</strong>：<span class="mx">$\lim_{x \to x_0} f(x) = L$</span>，当且仅当对每个满足 <span class="mx">$x_n \ne x_0$</span> 且 <span class="mx">$x_n \to x_0$</span> 的数列，都有 <span class="mx">$f(x_n) \to L$</span>。</p><p>把 <span class="mx">$0 &lt; |x - x_0| &lt; \delta$</span> 换成别的范围（<span class="mx">$x &gt; M$</span>、<span class="mx">$x \to x_0^{+}$</span>、<span class="mx">$|x| &gt; M$</span> 等），就得到 <span class="mx">$x \to \pm\infty$</span>、单侧极限等各式各样的变体。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="def.real-metric-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.real-metric-space.html">实数的度量</a><span class="an-en" lang="en">Real line as a metric space</span><code>def.real-metric-space</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{R}$</span> 上定义 <span class="mx">$d(x, y) = |x - y|$</span>。则 <span class="mx">$(\mathbb{R}, d)$</span> 是完备的可分度量空间，其度量拓扑就是 <span class="mx">$\mathbb{R}$</span> 的标准拓扑（开区间为基）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.real.html">实数系 ℝ</a></p>
+</li>
+<li class="an" id="prop.limit-basic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.limit-basic.html">极限的基本性质</a><span class="an-en" lang="en">Basic properties of limits</span><code>prop.limit-basic</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设数列 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span> 收敛到 <span class="mx">$x$</span>。则：</p><p><strong>(i) 唯一性</strong>：若 <span class="mx">$x_n \to x$</span> 且 <span class="mx">$x_n \to x'$</span>，则 <span class="mx">$x = x'$</span>；</p><p><strong>(ii) 有界性</strong>：存在 <span class="mx">$M$</span> 使 <span class="mx">$|x_n| \le M$</span> 对一切 <span class="mx">$n$</span> 成立；</p><p><strong>(iii) 保号性</strong>：若 <span class="mx">$x &gt; 0$</span>，则存在 <span class="mx">$N$</span> 使 <span class="mx">$n \ge N$</span> 时 <span class="mx">$x_n &gt; x/2 &gt; 0$</span>；若 <span class="mx">$x &lt; 0$</span>，则存在 <span class="mx">$N$</span> 使 <span class="mx">$n \ge N$</span> 时 <span class="mx">$x_n &lt; x/2 &lt; 0$</span>；</p><p><strong>(iv) 子列</strong>：任何子列 <span class="mx">$x_{n_k} \to x$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> + <a href="../nodes/prop.order-rules.html">序与四则运算</a> <a class="pf" href="../proofs/imp.limit-basic.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.cesaro-mean-limit">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cesaro-mean-limit.html">Cesàro 平均收敛</a><span class="an-en" lang="en">Cesàro mean limit</span><code>thm.cesaro-mean-limit</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>若实数列 <span class="mx">$a_n \to L$</span>，则其前 <span class="mx">$n$</span> 项算术平均 <span class="mx">$\sigma_n := \dfrac{a_1 + \cdots + a_n}{n}$</span> 也满足 <span class="mx">$\sigma_n \to L$</span>。逆命题不成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> <a class="pf" href="../proofs/imp.cesaro-mean.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.stolz-cesaro">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.stolz-cesaro.html">Stolz–Cesàro 定理</a><span class="an-en" lang="en">Stolz–Cesàro theorem</span><code>thm.stolz-cesaro</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{x_n\}$</span>、<span class="mx">$\{y_n\}$</span> 是实数列，<span class="mx">$y_n$</span> 严格单调。</p><ul><li><strong><span class="mx">$0/0$</span> 型</strong>：若 <span class="mx">$x_n \to 0$</span>、<span class="mx">$y_n \to 0$</span>，且</li></ul><div class="mx mx-d">$$\lim_{n \to \infty} \frac{x_{n+1} - x_n}{y_{n+1} - y_n} = L,$$</div><p>则 <span class="mx">$\dfrac{x_n}{y_n} \to L$</span>。</p><ul><li><strong><span class="mx">$*/\infty$</span> 型</strong>：若 <span class="mx">$y_n$</span> 严格递增且 <span class="mx">$y_n \to +\infty$</span>，同样条件成立时 <span class="mx">$\dfrac{x_n}{y_n} \to L$</span>。</li></ul><p>这里 <span class="mx">$L$</span> 可以是有限实数，也可以是 <span class="mx">$\pm\infty$</span>（按扩展实数理解）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> <a class="pf" href="../proofs/imp.stolz-cesaro.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sequence-limit.html">数列极限</a></p>
+</li>
+<li class="an" id="def.continuous">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/def.continuous.html">连续（ε-δ 判据）</a><span class="an-en" lang="en">Continuous</span><code>def.continuous</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p><strong>定理（<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 判据）</strong>：下面这个条件不是定义，而是度量连续性的判据；定义见 <a class="pn-xlink" data-xlink="def.metric-continuity" href="#" title="def.metric-continuity">度量空间的连续</a>，<span class="mx">$\mathbb{R}$</span> 上的度量见 <a class="pn-xlink" data-xlink="def.real-metric-space" href="#" title="def.real-metric-space">实数的度量</a>。 <span class="mx">$f : \mathbb{R} \to \mathbb{R}$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0, \exists \delta &gt; 0 : |x - x_0| &lt; \delta \implies |f(x) - f(x_0)| &lt; \varepsilon$$</div><p>等价说法：<span class="mx">$\lim_{x \to x_0} f(x) = f(x_0)$</span>（极限存在且等于函数值）。</p><p><span class="mx">$f$</span> <strong>连续</strong>（在 <span class="mx">$\mathbb{R}$</span> 上连续）当且仅当它在每一点连续。</p><p><strong>一致连续</strong>是更强的要求：<span class="mx">$\delta$</span> 只依赖 <span class="mx">$\varepsilon$</span>，不依赖 <span class="mx">$x_0$</span>。</p></div>
+  
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> · <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> · <a href="../nodes/def.real-metric-space.html">实数的度量</a> · <a href="../nodes/def.continuous-map.html">连续映射</a> · <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="def.function-limit-onesided">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.function-limit-onesided.html">单侧极限</a><span class="an-en" lang="en">One-sided limit</span><code>def.function-limit-onesided</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p><strong>左极限</strong> <span class="mx">$\lim_{x \to x_0^{-}} f(x) = L$</span> 指</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists \delta &gt; 0 :\ x_0 - \delta &lt; x &lt; x_0 \implies |f(x) - L| &lt; \varepsilon$$</div><p><strong>右极限</strong> <span class="mx">$\lim_{x \to x_0^{+}} f(x) = L$</span> 把条件换成 <span class="mx">$x_0 &lt; x &lt; x_0 + \delta$</span>。</p><p>于是得到极限存在的<strong>判别法</strong>：极限 <span class="mx">$\lim_{x \to x_0} f(x)$</span> 存在，当且仅当左右极限都存在且相等，即</p><div class="mx mx-d">$$\lim_{x \to x_0^{-}} f(x) = \lim_{x \to x_0^{+}} f(x)$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function-limit.html">函数极限</a></p>
+</li>
+<li class="an" id="prop.limit-arithmetic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a><span class="an-en" lang="en">Arithmetic of limits and preservation of order</span><code>prop.limit-arithmetic</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$x_n \to x$</span>、<span class="mx">$y_n \to y$</span>（有限），<span class="mx">$c \in \mathbb{R}$</span>。则</p><ul><li><span class="mx">$x_n \pm y_n \to x \pm y$</span>，<span class="mx">$c\,x_n \to c\,x$</span>，<span class="mx">$x_n y_n \to xy$</span>；</li><li>若 <span class="mx">$y \ne 0$</span>，则当 <span class="mx">$n$</span> 充分大时 <span class="mx">$y_n \ne 0$</span>，且 <span class="mx">$x_n / y_n \to x / y$</span>；</li><li><span class="mx">$|x_n| \to |x|$</span>；</li><li><strong>保序性</strong>：若存在 <span class="mx">$N_0$</span> 使 <span class="mx">$n \ge N_0$</span> 时 <span class="mx">$x_n \le y_n$</span>，则 <span class="mx">$x \le y$</span>。</li></ul><p>函数版逐字照搬（把「存在 <span class="mx">$N$</span>」换成「存在 <span class="mx">$\delta$</span>」）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.function-limit.html">函数极限</a> <a class="pf" href="../proofs/imp.limit-arithmetic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="thm.squeeze">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.squeeze.html">夹逼定理</a><span class="an-en" lang="en">Squeeze theorem</span><code>thm.squeeze</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p><strong>(数列版)</strong> 设存在 <span class="mx">$N_0$</span>，使 <span class="mx">$n \ge N_0$</span> 时 <span class="mx">$a_n \le x_n \le b_n$</span>。若 <span class="mx">$a_n \to L$</span> 且 <span class="mx">$b_n \to L$</span>，则 <span class="mx">$x_n \to L$</span>。</p><p><strong>(函数版)</strong> 设 <span class="mx">$g(x) \le f(x) \le h(x)$</span> 在 <span class="mx">$x_0$</span> 的某个去心邻域上成立。若</p><div class="mx mx-d">$$\lim_{x \to x_0} g(x) = \lim_{x \to x_0} h(x) = L$$</div><p>则 <span class="mx">$\lim_{x \to x_0} f(x) = L$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> + <a href="../nodes/def.function-limit.html">函数极限</a> <a class="pf" href="../proofs/imp.squeeze.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="def.derivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.derivative.html">导数</a><span class="an-en" lang="en">Derivative</span><code>def.derivative</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p><span class="mx">$F : (a, b) \to \mathbb{C}$</span> 在 <span class="mx">$x_0 \in (a, b)$</span> <strong>可导</strong>，当且仅当极限</p><div class="mx mx-d">$$F'(x_0) := \lim_{h \to 0} \frac{F(x_0 + h) - F(x_0)}{h}$$</div><p>存在（有限）。这个数叫 <span class="mx">$F$</span> 在 <span class="mx">$x_0$</span> 的<strong>导数</strong>。</p><p>在 <span class="mx">$(a, b)$</span> 上处处可导，就得到一个函数 <span class="mx">$F'$</span>；称 <span class="mx">$F$</span> <strong>可导</strong>。</p><p>若不要求极限存在而允许 <span class="mx">$\pm\infty$</span>，得到的是<strong>广义导数</strong>，单调函数的导数理论要用它。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> · <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.series">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.series.html">级数收敛</a><span class="an-en" lang="en">Series</span><code>def.series</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>给定数列 <span class="mx">$\{a_n\}$</span>，令<strong>部分和</strong> <span class="mx">$s_N := \sum_{n=1}^{N} a_n$</span>。</p><p>称级数 <span class="mx">$\sum_{n=1}^{\infty} a_n$</span> <strong>收敛</strong>，当且仅当部分和数列 <span class="mx">$\{s_N\}$</span> 收敛，此时记</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_n := \lim_{N \to \infty} s_N$$</div><p><strong>非负项级数</strong>（<span class="mx">$a_n \ge 0$</span>）特别干净：部分和递增，于是</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_n = \sup_N s_N \in [0, +\infty]$$</div><p>一定有意义（可能是 <span class="mx">$+\infty$</span>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> · <a href="../nodes/def.bound.html">界与确界</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.dini-derivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dini-derivative.html">Dini 导数</a><span class="an-en" lang="en">Dini derivative</span><code>def.dini-derivative</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 的某个邻域内有定义。四个 Dini 导数用差商的 <span class="mx">$\limsup$</span> 与 <span class="mx">$\liminf$</span> 定义： <span class="mx">$D^{+}f(x_0) = \limsup_{h \to 0^{+}} \frac{f(x_0 + h) - f(x_0)}{h}$</span>，<span class="mx">$D_{+}f(x_0) = \liminf_{h \to 0^{+}} \frac{f(x_0 + h) - f(x_0)}{h}$</span>， <span class="mx">$D^{-}f(x_0) = \limsup_{h \to 0^{-}} \frac{f(x_0 + h) - f(x_0)}{h}$</span>，<span class="mx">$D_{-}f(x_0) = \liminf_{h \to 0^{-}} \frac{f(x_0 + h) - f(x_0)}{h}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.derivative.html">导数</a> · <a href="../nodes/def.limsup-liminf.html">上极限与下极限</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.real-continuity-epsilon-delta.html">eq.real-continuity-epsilon-delta</a> <span class="pf-rel"><a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">⟺</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.stolz-cesaro.html">imp.stolz-cesaro</a> <span class="pf-rel"><a href="../nodes/def.sequence-limit.html">数列极限</a> <span class="op">⟹</span> <a href="../nodes/thm.stolz-cesaro.html">Stolz–Cesàro 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cesaro-mean.html">imp.cesaro-mean</a> <span class="pf-rel"><a href="../nodes/def.sequence-limit.html">数列极限</a> <span class="op">⟹</span> <a href="../nodes/thm.cesaro-mean-limit.html">Cesàro 平均收敛</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.squeeze.html">imp.squeeze</a> <span class="pf-rel"><a href="../nodes/def.sequence-limit.html">数列极限</a> <span class="op">+</span> <a href="../nodes/def.function-limit.html">函数极限</a> <span class="op">⟹</span> <a href="../nodes/thm.squeeze.html">夹逼定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.limit-arithmetic.html">imp.limit-arithmetic</a> <span class="pf-rel"><a href="../nodes/def.function-limit.html">函数极限</a> <span class="op">⟹</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.limit-basic.html">imp.limit-basic</a> <span class="pf-rel"><a href="../nodes/def.sequence-limit.html">数列极限</a> <span class="op">+</span> <a href="../nodes/prop.order-rules.html">序与四则运算</a> <span class="op">⟹</span> <a href="../nodes/prop.limit-basic.html">极限的基本性质</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topo.cg.html">← 紧生成空间与弱 Hausdorff</a><a href="./">目录 Atlas</a><a href="analysis.real-calc.html">实数的运算与不等式 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

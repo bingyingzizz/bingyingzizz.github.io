@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>赋范空间与有界算子（Normed Spaces and Bounded Operators）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="赋范空间与有界算子 / Normed Spaces and Bounded Operators：32 个概念。选出「度量」里能算长度的那一层（范数 → 等价范数 → 单位球紧 ⟺ 有限维），再把线性算子装上算子范数：有界 ⟺ 连续 → B(E,F) 是 Banach → 对偶 E^ 。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/fa.norm.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#functional-analysis">泛函分析</a><span class="sep">›</span><span aria-current="page">赋范空间与有界算子</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#2C7FA8">
+  <p class="eyebrow">泛函分析 · Functional Analysis · 星团 cluster</p>
+  <h1>赋范空间与有界算子 <span lang="en">Normed Spaces and Bounded Operators</span></h1>
+  <p class="lede">选出「度量」里能算长度的那一层（范数 → 等价范数 → 单位球紧 ⟺ 有限维），再把线性算子装上算子范数：有界 ⟺ 连续 → B(E,F) 是 Banach → 对偶 <span class="mx">$E^*$</span>。</p>
+  <p class="at-meta"><code>fa.norm</code> · 32 个概念 concepts · 19 个证明页 proof pages ·
+    <a href="../#c=fa.norm">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.norm">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.norm.html">范数</a><span class="an-en" lang="en">Norm and normed space</span><code>def.norm</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是 <span class="mx">$\mathbb{K}$</span>（<span class="mx">$\mathbb{K} = \mathbb{R}$</span> 或 <span class="mx">$\mathbb{C}$</span>）上的向量空间。函数 <span class="mx">$\|\cdot\| : E \to [0, +\infty)$</span> 叫<strong>范数</strong>，若</p><ol><li value="1"><span class="mx">$\|x\| = 0 \iff x = 0$</span>；</li><li value="2"><span class="mx">$\|\lambda x\| = |\lambda|\,\|x\|$</span>；</li><li value="3"><span class="mx">$\|x + y\| \le \|x\| + \|y\|$</span>。</li></ol><p>带范数的空间叫<strong>赋范空间</strong>。只满足 2、3（允许非零元素有零范数）叫<strong>半范数</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.vs.html">线性无关与基</a></p>
+</li>
+<li class="an" id="def.ell2-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ell2-space.html">ℓ²(I)</a><span class="an-en" lang="en">The space l2 of index set I</span><code>def.ell2-space</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>对任意指标集 <span class="mx">$I$</span>，令</p><div class="mx mx-d">$$\ell^2(I) := \left\{ x = (x_i)_{i \in I} \subseteq \mathbb{K} \ : \ \|x\|_2 := \sup_{\substack{J \subseteq I \\ \#J &lt; \infty}} \Bigl( \sum_{j \in J} |x_j|^2 \Bigr)^{1/2} &lt; \infty \right\} ,$$</div><p>内积 <span class="mx">$\langle x, y\rangle := \sum_{i \in I} x_i \overline{y_i}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.inner-product.html">内积</a></p>
+</li>
+<li class="an" id="def.norm-equivalence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.norm-equivalence.html">等价范数</a><span class="an-en" lang="en">Equivalent norms</span><code>def.norm-equivalence</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 是 <span class="mx">$E$</span> 上两个范数。称 <span class="mx">$p$</span> <strong>强于</strong> <span class="mx">$q$</span>（记 <span class="mx">$q \preceq p$</span>），若存在 <span class="mx">$C &gt; 0$</span> 使</p><div class="mx mx-d">$$q(x) \le C\,p(x) \qquad \forall x \in E .$$</div><p>若互相强于，称 <span class="mx">$p$</span> 与 <span class="mx">$q$</span> <strong>等价</strong>，记 <span class="mx">$p \sim q$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.norm.html">范数</a></p>
+</li>
+<li class="an" id="prop.norm-induces-metric">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.norm-induces-metric.html">范数诱导的距离</a><span class="an-en" lang="en">The metric induced by a norm</span><code>prop.norm-induces-metric</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>令 <span class="mx">$d(x, y) := \|x - y\|$</span>。则 <span class="mx">$d$</span> 是 <span class="mx">$E$</span> 上的距离，并且</p><ul><li><strong>平移不变</strong>：<span class="mx">$d(x + z,\ y + z) = d(x, y)$</span>；</li><li><strong>齐次</strong>：<span class="mx">$d(\lambda x,\ \lambda y) = |\lambda|\,d(x, y)$</span>；</li><li>每个球 <span class="mx">$B(x, r)$</span> 都是<strong>凸</strong>的。</li></ul><p>反过来，若距离满足平移不变与齐次，则 <span class="mx">$\|x\| := d(x, 0)$</span> 是范数，且它诱导回这个距离。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.norm.html">范数</a> <a class="pf" href="../proofs/imp.fa-norm-metric.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a></p>
+</li>
+<li class="an" id="def.bounded-operator">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bounded-operator.html">有界线性算子</a><span class="an-en" lang="en">Bounded operator and operator norm</span><code>def.bounded-operator</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$u : E \to F$</span> 线性。称 <span class="mx">$u$</span> <strong>有界</strong>，若存在 <span class="mx">$C$</span> 使 <span class="mx">$\|u(x)\| \le C\|x\|$</span> 对一切 <span class="mx">$x$</span> 成立。全体记 <span class="mx">$B(E, F)$</span>，并记 <span class="mx">$B(E) := B(E, E)$</span>。定义</p><div class="mx mx-d">$$\|u\| := \sup_{\|x\| \le 1} \|u(x)\| = \sup_{\|x\| = 1} \|u(x)\| = \sup_{x \ne 0} \frac{\|u(x)\|}{\|x\|} ,$$</div><p>它使 <span class="mx">$B(E, F)$</span> 成为赋范空间（<span class="mx">$E = 0$</span> 时约定 <span class="mx">$\|u\| = 0$</span>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normed-space.html">赋范空间</a> · <a href="../nodes/def.linear-map.html">线性映射</a> · <a href="../nodes/def.norm.html">范数</a></p>
+</li>
+<li class="an" id="def.schauder-basis">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.schauder-basis.html">Schauder 基</a><span class="an-en" lang="en">Schauder basis</span><code>def.schauder-basis</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$E$</span> 的序列 <span class="mx">$(e_n)_{n \in \mathbb{N}}$</span> 叫 <strong>Schauder 基</strong>，若对每个 <span class="mx">$x \in E$</span> 存在<strong>唯一</strong>的标量列 <span class="mx">$(a_n)$</span> 使</p><div class="mx mx-d">$$x = \sum_{n=1}^{\infty} a_n e_n \qquad (\text{按范数收敛}) .$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normed-space.html">赋范空间</a> · <a href="../nodes/def.norm.html">范数</a></p>
+</li>
+<li class="an" id="def.strictly-convex">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.strictly-convex.html">严格凸</a><span class="an-en" lang="en">Strictly convex space</span><code>def.strictly-convex</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>称赋范空间 <span class="mx">$(X, \|\cdot\|)$</span> <strong>严格凸</strong>（strictly convex），若单位球面不含线段：</p><p><span class="mx">$\|x\| = \|y\| = 1,\quad x \ne y \implies \left\|\frac{x + y}{2}\right\| &lt; 1 .$</span></p><p>等价地：<span class="mx">$\|x + y\| = \|x\| + \|y\|$</span> 且 <span class="mx">$x, y \ne 0$</span> 时必有 <span class="mx">$y = \lambda x$</span>（<span class="mx">$\lambda &gt; 0$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.uniformly-convex.html">一致凸</a> <a class="pf" href="../proofs/imp.fa-uniformconvex-strict.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.norm.html">范数</a> · <a href="../nodes/def.normed-space.html">赋范空间</a></p>
+</li>
+<li class="an" id="def.weak-star-topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.weak-star-topology.html">弱*拓扑</a><span class="an-en" lang="en">Weak-star topology</span><code>def.weak-star-topology</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是赋范空间，<span class="mx">$E^{*}$</span> 是其连续对偶。<span class="mx">$E^{*}$</span> 上的<strong>弱*拓扑</strong> <span class="mx">$\sigma(E^{*},E)$</span> 是使所有求值泛函 <span class="mx">$\varphi\mapsto\varphi(x)$</span>（<span class="mx">$x\in E$</span>）都连续的最弱拓扑；等价地，它由半范数族 <span class="mx">$p_{x}(\varphi)=|\varphi(x)|$</span>（<span class="mx">$x\in E$</span>）生成。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dual-space.html">对偶空间</a> · <a href="../nodes/def.normed-space.html">赋范空间</a></p>
+</li>
+<li class="an" id="lem.almost-orthogonal">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.almost-orthogonal.html">几乎正交引理</a><span class="an-en" lang="en">Almost orthogonal lemma</span><code>lem.almost-orthogonal</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \subset E$</span> 是赋范空间 <span class="mx">$E$</span> 的<strong>闭</strong>真子空间。则对每个 <span class="mx">$\varepsilon \in (0,1)$</span> 存在 <span class="mx">$e \in E$</span> 使</p><div class="mx mx-d">$$\|e\| = 1, \qquad d(e, F) := \inf_{y \in F} \|e - y\| \ge 1 - \varepsilon .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.normed-space.html">赋范空间</a> + <a href="../nodes/def.norm.html">范数</a> <a class="pf" href="../proofs/imp.almost-orthogonal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normed-space.html">赋范空间</a> · <a href="../nodes/def.norm.html">范数</a></p>
+</li>
+<li class="an" id="thm.hahn-banach">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.hahn-banach.html">Hahn–Banach 定理</a><span class="an-en" lang="en">Hahn–Banach</span><code>thm.hahn-banach</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>实</strong>向量空间，<span class="mx">$p : X \to \mathbb{R}$</span> 是<strong>次线性</strong>的（<span class="mx">$p(x + y) \le p(x) + p(y)$</span>，且 <span class="mx">$p(tx) = t\,p(x)$</span> 对 <span class="mx">$t \ge 0$</span>），<span class="mx">$M \subseteq X$</span> 是子空间，<span class="mx">$f : M \to \mathbb{R}$</span> 线性且满足 <span class="mx">$f \le p$</span> 于 <span class="mx">$M$</span>。则存在线性 <span class="mx">$F : X \to \mathbb{R}$</span> 使 <span class="mx">$F|_M = f$</span> 且 <span class="mx">$F \le p$</span>。</p><p><strong>保范延拓（推论）</strong>：设 <span class="mx">$X$</span> 是赋范空间，<span class="mx">$M \subseteq X$</span> 子空间，<span class="mx">$\varphi \in M^{*}$</span>。则存在 <span class="mx">$\Phi \in X^{*}$</span> 使 <span class="mx">$\Phi|_M = \varphi$</span> 且 <span class="mx">$\|\Phi\| = \|\varphi\|$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.zorn.html">Zorn 引理</a> <a class="pf" href="../proofs/imp.hahn-banach-zorn.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.norm.html">范数</a> · <a href="../nodes/def.normed-space.html">赋范空间</a></p>
+</li>
+<li class="an" id="thm.norm-equiv-finite-dim">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.norm-equiv-finite-dim.html">有限维范数等价</a><span class="an-en" lang="en">All norms are equivalent in finite dimension</span><code>thm.norm-equiv-finite-dim</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\dim E &lt; \infty$</span>。则 <span class="mx">$E$</span> 上任意两个范数等价；等价地，任取一组基 <span class="mx">$e_1, \ldots, e_n$</span>，则存在 <span class="mx">$\alpha, \beta &gt; 0$</span> 使</p><div class="mx mx-d">$$\alpha\,\|x\|_\infty \le \|x\| \le \beta\,\|x\|_\infty , \qquad \|x\|_\infty := \max_{1 \le k \le n} |x_k| .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.norm.html">范数</a> + <a href="../nodes/def.norm-equivalence.html">等价范数</a> + <a href="../nodes/def.compact.html">紧</a> + <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <a class="pf" href="../proofs/imp.norm-equiv-finite-dim-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.norm-equivalence.html">等价范数</a> · <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="def.banach-algebra">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.banach-algebra.html">Banach 代数</a><span class="an-en" lang="en">Banach algebra</span><code>def.banach-algebra</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>结合代数 <span class="mx">$\mathcal{A}$</span> 配范数 <span class="mx">$\|\cdot\|$</span> 叫 <strong>Banach 代数</strong>，若</p><ol><li value="1"><span class="mx">$(\mathcal{A}, \|\cdot\|)$</span> 是 Banach 空间；</li><li value="2">乘法次可乘：<span class="mx">$\|xy\| \le \|x\|\,\|y\|$</span>。</li></ol><p>若还有单位元且 <span class="mx">$\|1\| = 1$</span>，叫<strong>含单位 Banach 代数</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="def.complemented-subspace">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.complemented-subspace.html">可补子空间</a><span class="an-en" lang="en">Complemented subspace</span><code>def.complemented-subspace</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是赋范空间，<span class="mx">$X, Y \subseteq E$</span> 是线性子空间。</p><ol><li value="1">称 <span class="mx">$X, Y$</span> <strong>代数互补</strong>（记 <span class="mx">$\mathrm{AC}$</span>），若 <span class="mx">$X + Y = E$</span> 且 <span class="mx">$X \cap Y = \{0\}$</span>。此时每个 <span class="mx">$e \in E$</span> 唯一写成 <span class="mx">$e = x + y$</span>，定义<strong>投影</strong> <span class="mx">$P_X e := x$</span>、<span class="mx">$P_Y e := y$</span>。</li><li value="2">称 <span class="mx">$X, Y$</span> <strong>拓扑互补</strong>（记 <span class="mx">$\mathrm{TC}$</span>），若 <span class="mx">$P_X$</span>（等价地 <span class="mx">$P_Y = I - P_X$</span>）是<strong>有界</strong>线性算子。</li><li value="3">称子空间 <span class="mx">$X \subseteq E$</span> <strong>可补</strong>，若存在子空间 <span class="mx">$Y \subseteq E$</span> 使 <span class="mx">$X, Y$</span> 拓扑互补。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-space.html">向量空间</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="def.dual-banach">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dual-banach.html">连续对偶空间</a><span class="an-en" lang="en">The continuous dual space</span><code>def.dual-banach</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$E$</span> 的<strong>对偶空间</strong>指</p><div class="mx mx-d">$$E^* := B(E, \mathbb{K}) , \qquad \|\varphi\| := \sup_{\|x\| \le 1} |\varphi(x)| .$$</div><p>由「<span class="mx">$B(E,F)$</span> 完备」，<span class="mx">$E^*$</span> 永远是 Banach 空间。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dual-space.html">对偶空间</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="def.reflexive-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.reflexive-space.html">自反空间</a><span class="an-en" lang="en">Reflexive Banach space</span><code>def.reflexive-space</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是 Banach 空间，<span class="mx">$J_X : X \to X^{**}$</span> 是自然嵌入 <span class="mx">$J_X(x)(\varphi) = \varphi(x)$</span>。称 <span class="mx">$X$</span> <strong>自反</strong>（reflexive），若 <span class="mx">$J_X$</span> 是满射（从而是等距同构）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dual-space.html">对偶空间</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="def.uniformly-convex">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.uniformly-convex.html">一致凸</a><span class="an-en" lang="en">Uniformly convex space</span><code>def.uniformly-convex</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>称赋范空间 <span class="mx">$(X, \|\cdot\|)$</span> <strong>一致凸</strong>（uniformly convex），若对每个 <span class="mx">$\varepsilon \in (0, 2]$</span> 存在 <span class="mx">$\delta &gt; 0$</span>，使得</p><p><span class="mx">$\|x\| = \|y\| = 1,\quad \|x - y\| \ge \varepsilon \implies \left\|\frac{x + y}{2}\right\| \le 1 - \delta .$</span></p><p>即「单位球面上相距不近的两点，中点严格深入球内，且深入量只依赖距离」。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.norm.html">范数</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="def.weak-topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.weak-topology.html">弱拓扑</a><span class="an-en" lang="en">Weak topology</span><code>def.weak-topology</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是赋范空间，<span class="mx">$E^{*}$</span> 是其连续对偶。<span class="mx">$E$</span> 上的<strong>弱拓扑</strong> <span class="mx">$\sigma(E,E^{*})$</span> 是使所有 <span class="mx">$\varphi\in E^{*}$</span> 都连续的最弱拓扑；等价地，它由半范数族 <span class="mx">$p_{\varphi}(x)=|\varphi(x)|$</span>（<span class="mx">$\varphi\in E^{*}$</span>）生成。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a> · <a href="../nodes/def.dual-space.html">对偶空间</a></p>
+</li>
+<li class="an" id="prop.operator-algebra">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.operator-algebra.html">算子乘法的范数不等式</a><span class="an-en" lang="en">Submultiplicativity of the operator norm</span><code>prop.operator-algebra</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$u \in B(E, F)$</span>，<span class="mx">$v \in B(F, G)$</span>。则 <span class="mx">$v \circ u \in B(E, G)$</span> 且</p><div class="mx mx-d">$$\|v \circ u\| \le \|v\| \, \|u\| .$$</div><p>特别地 <span class="mx">$B(E)$</span> 是<strong>赋范代数</strong>（乘法连续）；<span class="mx">$E \ne \{0\}$</span> 时 <span class="mx">$\|\mathrm{id}\| = 1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bounded-operator.html">有界线性算子</a> + <a href="../nodes/def.norm.html">范数</a> <a class="pf" href="../proofs/imp.operator-algebra-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-operator.html">有界线性算子</a></p>
+</li>
+<li class="an" id="thm.bounded-extension">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bounded-extension.html">有界算子的延拓</a><span class="an-en" lang="en">Extension of bounded operators from a dense subspace</span><code>thm.bounded-extension</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 都是 Banach 空间，<span class="mx">$G \subseteq E$</span> 是<strong>稠密</strong>子空间，<span class="mx">$u : G \to F$</span> 有界（线性）。则存在<strong>唯一</strong>的有界线性 <span class="mx">$\tilde u : E \to F$</span> 使 <span class="mx">$\tilde u|_G = u$</span>，并且</p><div class="mx mx-d">$$\|\tilde u\| = \|u\| .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.complete.html">完备</a> <a class="pf" href="../proofs/imp.fa-extension.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="thm.bounded-operators-banach">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a><span class="an-en" lang="en">Bounded operators form a Banach space</span><code>thm.bounded-operators-banach</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 赋范、<span class="mx">$F$</span> Banach。则 <span class="mx">$(B(E, F), \|\cdot\|)$</span> 是 Banach 空间。特别地，对偶空间 <span class="mx">$E^* = B(E, \mathbb{K})$</span> <strong>总是</strong> Banach（不论 <span class="mx">$E$</span> 是否完备）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bounded-operator.html">有界线性算子</a> + <a href="../nodes/def.banach-space.html">Banach 空间</a> + <a href="../nodes/def.complete.html">完备</a> <a class="pf" href="../proofs/imp.bounded-operators-banach-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complete.html">完备</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="thm.linear-continuous-bounded">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.linear-continuous-bounded.html">连续 ⟺ 有界</a><span class="an-en" lang="en">A linear map is continuous iff bounded</span><code>thm.linear-continuous-bounded</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是赋范空间，<span class="mx">$u : E \to F$</span> 线性。则下列<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$u$</span> 连续；</li><li value="2"><span class="mx">$u$</span> 在<strong>某一点</strong>连续；</li><li value="3"><span class="mx">$u$</span> 在 <span class="mx">$0$</span> 连续；</li><li value="4"><span class="mx">$u$</span> 有界（即 <span class="mx">$\|u(x)\| \le C\|x\|$</span>）；</li><li value="5"><span class="mx">$u$</span> 是 Lipschitz 的。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bounded-operator.html">有界线性算子</a> <a class="pf" href="../proofs/imp.fa-lincont-bounded.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normed-space.html">赋范空间</a></p>
+</li>
+<li class="an" id="thm.riesz-ball-compact">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riesz-ball-compact.html">单位球紧 ⟺ 有限维</a><span class="an-en" lang="en">The closed unit ball is compact iff finite dimensional</span><code>thm.riesz-ball-compact</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$E$</span> 的闭单位球 <span class="mx">$B_E = \{x \in E : \|x\| \le 1\}$</span> 紧 <span class="mx">$\iff$</span> <span class="mx">$\dim E &lt; \infty$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.norm-equiv-finite-dim.html">有限维范数等价</a> <a class="pf" href="../proofs/imp.fa-findim-riesz.html" title="证明 · proof">⊢</a> · <a href="../nodes/lem.almost-orthogonal.html">几乎正交引理</a> <a class="pf" href="../proofs/imp.fa-almostorth-riesz.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="def.perfect-pairing">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.perfect-pairing.html">完美配对</a><span class="an-en" lang="en">Perfect pairing</span><code>def.perfect-pairing</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y$</span> 是 <span class="mx">$\mathbb{K}$</span> 上的赋范空间，<span class="mx">$\langle\cdot,\cdot\rangle : X \times Y \to \mathbb{K}$</span> 是双线性映射（<span class="mx">$\mathbb{K} = \mathbb{C}$</span> 时对第二变元共轭线性）。称它是<strong>完美配对</strong>，若</p><ol><li value="1"><strong>非退化</strong>：<span class="mx">$\langle x, y\rangle = 0$</span> 对一切 <span class="mx">$y$</span> 成立 <span class="mx">$\implies x = 0$</span>；<span class="mx">$\langle x, y\rangle = 0$</span> 对一切 <span class="mx">$x$</span> 成立 <span class="mx">$\implies y = 0$</span>；</li><li value="2"><strong>有界</strong>：<span class="mx">$|\langle x, y\rangle| \le \|x\|\,\|y\|$</span>；</li><li value="3"><strong>两侧都定范</strong>：<span class="mx">$\|x\| = \sup_{\|y\| \le 1} |\langle x, y\rangle|$</span>，<span class="mx">$\|y\| = \sup_{\|x\| \le 1} |\langle x, y\rangle|$</span>。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dual-banach.html">连续对偶空间</a> · <a href="../nodes/def.norm.html">范数</a></p>
+</li>
+<li class="an" id="thm.banach-alaoglu">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.banach-alaoglu.html">Banach–Alaoglu 定理</a><span class="an-en" lang="en">Banach–Alaoglu</span><code>thm.banach-alaoglu</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是赋范空间，<span class="mx">$X^{*}$</span> 其连续对偶，<span class="mx">$B_{X^{*}} = \{\varphi \in X^{*} : \|\varphi\| \le 1\}$</span>。则 <span class="mx">$B_{X^{*}}$</span> 在<strong>弱*拓扑</strong> <span class="mx">$\sigma(X^{*}, X)$</span>（由半范数 <span class="mx">$\varphi \mapsto |\varphi(x)|$</span>，<span class="mx">$x \in X$</span> 生成）下紧。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.tykhonov.html">Tychonoff 定理</a> <a class="pf" href="../proofs/imp.banach-alaoglu-tychonoff.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dual-banach.html">连续对偶空间</a> · <a href="../nodes/def.weak-star-topology.html">弱*拓扑</a></p>
+</li>
+<li class="an" id="thm.frechet-derivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/thm.frechet-derivative.html">Fréchet 导数</a><span class="an-en" lang="en">Fréchet Derivative</span><code>thm.frechet-derivative</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「导数是一个线性映射」这句话搬到赋范空间上。关键不是「<span class="mx">$f$</span> 有多光滑」，而是 <strong>「线性主部」必须是连续的</strong>（即有界算子）—— 这一条是赋范空间版本与有限维版本唯一实质的差别。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-operator.html">有界线性算子</a> · <a href="../nodes/def.norm.html">范数</a> · <a href="../nodes/def.total-differential.html">可微与全微分</a></p>
+</li>
+<li class="an" id="thm.neumann-series">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.neumann-series.html">Neumann 级数</a><span class="an-en" lang="en">Neumann series</span><code>thm.neumann-series</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> Banach，<span class="mx">$u \in B(E)$</span>，<span class="mx">$\|u\| &lt; 1$</span>。则 <span class="mx">$I - u$</span> 可逆，且</p><div class="mx mx-d">$$(I - u)^{-1} = \sum_{k=0}^{\infty} u^k , \qquad \|(I - u)^{-1}\| \le \frac{1}{1 - \|u\|} ,$$</div><p>右端按算子范数绝对收敛。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.operator-algebra.html">算子乘法的范数不等式</a> + <a href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a> <a class="pf" href="../proofs/imp.fa-neumann.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="thm.complemented-subspace-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.complemented-subspace-criterion.html">可补子空间的判别</a><span class="an-en" lang="en">Criterion for complemented subspaces</span><code>thm.complemented-subspace-criterion</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是赋范空间，<span class="mx">$X, Y \subseteq E$</span> 代数互补，<span class="mx">$\Phi : X \times Y \to E$</span>，<span class="mx">$\Phi(x, y) := x + y$</span>。则</p><div class="mx mx-d">$$X, Y \text{ 拓扑互补} \iff \Phi \text{ 是同胚（有界双射且逆有界）}.$$</div><p>若 <span class="mx">$E$</span> 还是 Banach 空间，则进一步有</p><div class="mx mx-d">$$X, Y \text{ 拓扑互补} \iff X, Y \text{ 都闭}.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.bounded-inverse.html">逆算子定理</a> <a class="pf" href="../proofs/imp.fa-openmap-complemented.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complemented-subspace.html">可补子空间</a></p>
+</li>
+<li class="an" id="thm.goldstine">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.goldstine.html">Goldstine 定理</a><span class="an-en" lang="en">Goldstine theorem</span><code>thm.goldstine</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是赋范空间，<span class="mx">$J_X : X \to X^{**}$</span> 是自然嵌入。则 <span class="mx">$J_X(B_X)$</span> 在 <span class="mx">$B_{X^{**}}$</span> 的<strong>弱*拓扑</strong>下稠密。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.hahn-banach.html">Hahn–Banach 定理</a> <a class="pf" href="../proofs/imp.goldstine-hahn-banach.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.banach-alaoglu.html">Banach–Alaoglu 定理</a> <a class="pf" href="../proofs/imp.goldstine-banach-alaoglu.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.weak-star-topology.html">弱*拓扑</a></p>
+</li>
+<li class="an" id="thm.james">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.james.html">James 定理</a><span class="an-en" lang="en">James's theorem</span><code>thm.james</code><span class="lay" title="依赖深度 dependency depth">L27</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>Banach 空间 <span class="mx">$X$</span> 自反（<a class="pn-xlink" data-xlink="def.reflexive-space" href="#" title="def.reflexive-space">自反空间</a>）当且仅当每个 <span class="mx">$\varphi \in X^*$</span> 都在单位球 <span class="mx">$B_X$</span> 上达到其范数：存在 <span class="mx">$x \in B_X$</span> 使 <span class="mx">$\varphi(x) = \|\varphi\|$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.banach-alaoglu.html">Banach–Alaoglu 定理</a> <a class="pf" href="../proofs/imp.james-banach-alaoglu.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.reflexive-space.html">自反空间</a> · <a href="../nodes/def.weak-topology.html">弱拓扑</a></p>
+</li>
+<li class="an" id="thm.riesz-perfect-pairing">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riesz-perfect-pairing.html">Riesz 表示的配对版</a><span class="an-en" lang="en">Riesz representation via perfect pairings</span><code>thm.riesz-perfect-pairing</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, Y, \langle\cdot,\cdot\rangle)$</span> 是完美配对（<a class="pn-xlink" data-xlink="def.perfect-pairing" href="#" title="def.perfect-pairing">完美配对</a>）。则</p><p>(a) <span class="mx">$x \mapsto \langle x, \cdot\rangle$</span> 是等距同构 <span class="mx">$X \to Y^*$</span> 的像，<span class="mx">$y \mapsto \langle \cdot, y\rangle$</span> 是 <span class="mx">$Y \to X^*$</span> 的等距嵌入；</p><p>(b) 若 <span class="mx">$T : X \to Y^*$</span> 满射且 <span class="mx">$Y$</span> 自反，则 <span class="mx">$S : Y \to X^*$</span> 也满射；对称地，若 <span class="mx">$S$</span> 满射且 <span class="mx">$X$</span> 自反，则 <span class="mx">$T$</span> 满射。特别地，<span class="mx">$X,Y$</span> 都自反时 <span class="mx">$T$</span> 满当且仅当 <span class="mx">$S$</span> 满，且此时 <span class="mx">$X \cong Y^*$</span>、<span class="mx">$Y \cong X^*$</span>（等距同构）；</p><p>(c) Hilbert 空间 <span class="mx">$H$</span> 与 <span class="mx">$L^p$</span>（<span class="mx">$1 &lt; p &lt; \infty$</span>，<span class="mx">$1/p + 1/q = 1$</span>）的配对满足满射性（Hilbert 情形用投影定理，<span class="mx">$L^p$</span> 情形用 Radon–Nikodym）；因此 <span class="mx">$H^* \cong H$</span>、<span class="mx">$(L^p)^* \cong L^q$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.perfect-pairing.html">完美配对</a> + <a href="../nodes/def.reflexive-space.html">自反空间</a> + <a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a> + <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <a class="pf" href="../proofs/imp.fa-perfectpairing-riesz.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.perfect-pairing.html">完美配对</a> · <a href="../nodes/def.dual-banach.html">连续对偶空间</a></p>
+</li>
+<li class="an" id="thm.milman-pettis">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.milman-pettis.html">Milman–Pettis 定理</a><span class="an-en" lang="en">Milman–Pettis theorem</span><code>thm.milman-pettis</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>一致凸 Banach 空间（<a class="pn-xlink" data-xlink="def.uniformly-convex" href="#" title="def.uniformly-convex">一致凸</a>）是自反的（<a class="pn-xlink" data-xlink="def.reflexive-space" href="#" title="def.reflexive-space">自反空间</a>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.goldstine.html">Goldstine 定理</a> + <a href="../nodes/def.uniformly-convex.html">一致凸</a> <a class="pf" href="../proofs/imp.milman-pettis.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.uniformly-convex.html">一致凸</a> · <a href="../nodes/def.reflexive-space.html">自反空间</a></p>
+</li>
+<li class="an" id="def.separable-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.separable-space.html">可分空间</a><span class="an-en" lang="en">Separable space</span><code>def.separable-space</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>拓扑空间（特别地赋范空间）<span class="mx">$E$</span> 叫<strong>可分</strong>，若它含一个可数稠密子集。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.lp-banach.html">L^p 是 Banach 空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">19</span></h2>
+<ul class="pf-list">
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.fa-perfectpairing-riesz.html">imp.fa-perfectpairing-riesz</a> <span class="pf-rel"><a href="../nodes/def.perfect-pairing.html">完美配对</a> <span class="op">+</span> <a href="../nodes/def.reflexive-space.html">自反空间</a> <span class="op">+</span> <a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-perfect-pairing.html">Riesz 表示的配对版</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.fa-uniformconvex-strict.html">imp.fa-uniformconvex-strict</a> <span class="pf-rel"><a href="../nodes/def.uniformly-convex.html">一致凸</a> <span class="op">⟹</span> <a href="../nodes/def.strictly-convex.html">严格凸</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-openmap-complemented.html">imp.fa-openmap-complemented</a> <span class="pf-rel"><a href="../nodes/thm.bounded-inverse.html">逆算子定理</a> <span class="op">⟹</span> <a href="../nodes/thm.complemented-subspace-criterion.html">可补子空间的判别</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.hahn-banach-zorn.html">imp.hahn-banach-zorn</a> <span class="pf-rel"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.hahn-banach.html">Hahn–Banach 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.banach-alaoglu-tychonoff.html">imp.banach-alaoglu-tychonoff</a> <span class="pf-rel"><a href="../nodes/thm.tykhonov.html">Tychonoff 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.banach-alaoglu.html">Banach–Alaoglu 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.goldstine-hahn-banach.html">imp.goldstine-hahn-banach</a> <span class="pf-rel"><a href="../nodes/thm.hahn-banach.html">Hahn–Banach 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.goldstine.html">Goldstine 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.goldstine-banach-alaoglu.html">imp.goldstine-banach-alaoglu</a> <span class="pf-rel"><a href="../nodes/thm.banach-alaoglu.html">Banach–Alaoglu 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.goldstine.html">Goldstine 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.milman-pettis.html">imp.milman-pettis</a> <span class="pf-rel"><a href="../nodes/thm.goldstine.html">Goldstine 定理</a> <span class="op">+</span> <a href="../nodes/def.uniformly-convex.html">一致凸</a> <span class="op">⟹</span> <a href="../nodes/thm.milman-pettis.html">Milman–Pettis 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.james-banach-alaoglu.html">imp.james-banach-alaoglu</a> <span class="pf-rel"><a href="../nodes/thm.banach-alaoglu.html">Banach–Alaoglu 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.james.html">James 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.norm-equiv-finite-dim-proof.html">imp.norm-equiv-finite-dim-proof</a> <span class="pf-rel"><a href="../nodes/def.norm.html">范数</a> <span class="op">+</span> <a href="../nodes/def.norm-equivalence.html">等价范数</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="op">⟹</span> <a href="../nodes/thm.norm-equiv-finite-dim.html">有限维范数等价</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bounded-operators-banach-proof.html">imp.bounded-operators-banach-proof</a> <span class="pf-rel"><a href="../nodes/def.bounded-operator.html">有界线性算子</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/def.complete.html">完备</a> <span class="op">⟹</span> <a href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.operator-algebra-proof.html">imp.operator-algebra-proof</a> <span class="pf-rel"><a href="../nodes/def.bounded-operator.html">有界线性算子</a> <span class="op">+</span> <a href="../nodes/def.norm.html">范数</a> <span class="op">⟹</span> <a href="../nodes/prop.operator-algebra.html">算子乘法的范数不等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-norm-metric.html">imp.fa-norm-metric</a> <span class="pf-rel"><a href="../nodes/def.norm.html">范数</a> <span class="op">⟹</span> <a href="../nodes/prop.norm-induces-metric.html">范数诱导的距离</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-findim-riesz.html">imp.fa-findim-riesz</a> <span class="pf-rel"><a href="../nodes/thm.norm-equiv-finite-dim.html">有限维范数等价</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-ball-compact.html">单位球紧 ⟺ 有限维</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-almostorth-riesz.html">imp.fa-almostorth-riesz</a> <span class="pf-rel"><a href="../nodes/lem.almost-orthogonal.html">几乎正交引理</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-ball-compact.html">单位球紧 ⟺ 有限维</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-lincont-bounded.html">imp.fa-lincont-bounded</a> <span class="pf-rel"><a href="../nodes/def.bounded-operator.html">有界线性算子</a> <span class="op">⟹</span> <a href="../nodes/thm.linear-continuous-bounded.html">连续 ⟺ 有界</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-neumann.html">imp.fa-neumann</a> <span class="pf-rel"><a href="../nodes/prop.operator-algebra.html">算子乘法的范数不等式</a> <span class="op">+</span> <a href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a> <span class="op">⟹</span> <a href="../nodes/thm.neumann-series.html">Neumann 级数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-extension.html">imp.fa-extension</a> <span class="pf-rel"><a href="../nodes/def.complete.html">完备</a> <span class="op">⟹</span> <a href="../nodes/thm.bounded-extension.html">有界算子的延拓</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.almost-orthogonal.html">imp.almost-orthogonal</a> <span class="pf-rel"><a href="../nodes/def.normed-space.html">赋范空间</a> <span class="op">+</span> <a href="../nodes/def.norm.html">范数</a> <span class="op">⟹</span> <a href="../nodes/lem.almost-orthogonal.html">几乎正交引理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.lp.html">← L^p 空间</a><a href="./">目录 Atlas</a><a href="fa.hilbert.html">Hilbert 空间 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

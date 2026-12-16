@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.stone-constant-acyclic · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：凝聚态集 + Čech 复形 + Čech 上同调 + 紧 Hausdorff 空间范畴 ⟹ Stone 上常系数零调。证法。把 S 与它的一个 Stone 满射 S0 ↠ S 都写成有限离散空间的滤过逆极限（Stone 空间按定义就是投射有限空间的逆极限）。增广 Čech 复形逐…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.stone-constant-acyclic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算</a><span class="sep">›</span><span aria-current="page">imp.stone-constant-acyclic</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.stone-constant-acyclic</code></p>
+  <h1><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/lem.stone-constant-acyclic.html">Stone 上常系数零调</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/lem.stone-constant-acyclic.html">Stone 上常系数零调</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="an-en" lang="en">Condensed set</span> <code>def.condensed-set</code>
+  <div class="an-stm"><p><strong>凝聚态集</strong>是 <span class="mx">$\mathbf{CHaus}$</span> 上的（集合值）<strong>层</strong>。其范畴记</p><div class="mx mx-d">$$\mathrm{Cond} \;:=\; \widehat{\mathbf{CHaus}}$$</div><p>这里 <span class="mx">$\mathbf{CHaus}$</span> 配的是它的<strong>预标准拓扑</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="an-en" lang="en">Čech complex</span> <code>def.cech-complex</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是<strong>有纤维积</strong>的景，<span class="mx">$\mathfrak{X}=(X_{i}\to X)_{i\in I}$</span> 是 <span class="mx">$X\in\mathcal{C}$</span> 上的覆盖，<span class="mx">$M$</span> 是阿贝尔预层。<span class="mx">$\mathfrak{X}$</span> 的 <strong>Čech 复形</strong> <span class="mx">$\check{C}^{\bullet}(\mathfrak{X},M)$</span> 是上链复形</p><div class="mx mx-d">$$\check{C}^{n}(\mathfrak{X},M)=\prod_{i_{0}&lt;\cdots&lt;i_{n}}\Gamma\bigl(X_{i_{0}}\times_{X}\cdots\times_{X}X_{i_{n}},\,M\bigr),$$</div><p>微分 <span class="mx">$d^{n}=\sum_{k=0}^{n+1}(-1)^{k}(\text{第 }k\text{ 个面拉回})$</span>，且 <span class="mx">$d^{n+1}d^{n}=0$</span>。对预层复形 <span class="mx">$M^{\bullet}$</span>，取相应双复形的总复形。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="an-en" lang="en">Čech Cohomology</span> <code>def.cech-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔预层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它的第 <span class="mx">$n$</span> 个 <strong>Čech 上同调群</strong>是</p><div class="mx mx-d">$$\check{H}^{n}(X, M^{\bullet}) := \Gamma\bigl(X,\ \check{H}^{n}(M^{\bullet})\bigr).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="an-en" lang="en">Compact Hausdorff</span> <code>def.chaus</code>
+  <div class="an-stm"><p><strong>紧 Hausdorff 空间</strong>是既紧又 Hausdorff 的拓扑空间。以它们为对象、连续映射为态射，得到范畴 <span class="mx">$\mathbf{CHaus}$</span>。含入函子记 <span class="mx">$\mathbf{CHaus} \hookrightarrow \mathbf{Top}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.stone-constant-acyclic.html">Stone 上常系数零调</a> <span class="an-en" lang="en">Stone acyclic constant</span> <code>lem.stone-constant-acyclic</code>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是 <strong>Stone 空间</strong>（紧、Hausdorff、全不连通），<span class="mx">$A$</span> 是普通阿贝尔群（看作常值凝聚态阿贝尔群 <span class="mx">$\underline{A}$</span>）。则对一切 <span class="mx">$n &gt; 0$</span></p><div class="mx mx-d">$$H^{n}_{\mathrm{cond}}(S,\ \underline{A}) = 0.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证法</strong>。把 <span class="mx">$S$</span> 与它的一个 Stone 满射 <span class="mx">$S_{0} \twoheadrightarrow S$</span> 都写成<strong>有限离散空间</strong>的滤过<strong>逆</strong>极限（Stone 空间按定义就是投射有限空间的逆极限）。增广 Čech 复形逐段零调（有限离散情形是好算的），而滤过逆极限沿着正合列取极限仍然正合，于是整体零调。</p><p><strong>为什么值得单列</strong>：常系数是最常用的系数，这条让「Stone 空间上的常系数上同调」这一整类计算直接归零。</p><p><strong>证明（先有限、再取逆极限）。</strong> 由「无环 <span class="mx">$\iff$</span> Čech 上同调为零」，只需对 Stone 空间之间的<strong>满射</strong> <span class="mx">$f : S_{0} \twoheadrightarrow S$</span> 证明增广 Čech 复形 <span class="mx">$\check{C}^{\bullet}\bigl((S_{0}\to S)^{+}, M\bigr)$</span> 零调（有限<strong>不交</strong>覆盖那情形由「有限不交覆盖的高次 Čech 为零」给出）。</p><ul><li><strong><span class="mx">$S, S_{0}$</span> 有限的情形</strong>：此时它们是有限离散集，<span class="mx">$f$</span> 是有限满射，增广 Čech 复形是<strong>零伦</strong>的（有截面的态射那条），故零调。</li><li><strong>一般情形</strong>：Stone 空间是<strong>投射有限空间</strong>的滤过逆极限，写 <span class="mx">$S_{0} = \varprojlim_{k} S_{0,k}$</span>（<span class="mx">$S_{0,k}$</span> 有限），记 <span class="mx">$S_{k}$</span> 为 <span class="mx">$S_{0,k}$</span> 在 <span class="mx">$S$</span> 里的像。<span class="mx">$M$</span> <strong>离散</strong>，于是交叠上的连续函数就是逐块给定的，而逆极限的取值是滤过余极限：</li></ul><div class="mx mx-d">$$\check{C}^{\bullet}\bigl((S_{0}\to S)^{+},\ M\bigr) = \varinjlim_{k} \check{C}^{\bullet}\bigl((S_{0,k}\to S_{k})^{+},\ M\bigr).$$</div><ul><li><strong>滤过余极限正合</strong>（AB5），所以「每一项都零调」沿这个余极限传下去：整体零调。</li></ul><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.stone-constant-acyclic">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.stone-constant-acyclic.html#e-imp.stone-constant-acyclic">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.stone-constant-acyclic.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

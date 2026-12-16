@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy 不等式给出导数界 等度连续 对角取子列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Arzelà–Ascoli 定理 + Weierstrass 收敛性定理 + Cauchy 不等式 ⟹ Montel 定理。取紧集穷竭 K1 ⊂ K2 ⊂ ⋯ 。设在 Kj 的 rj -邻域上 |f| ≤ Mj （由局部一致有界性，紧集上有限覆盖可得）。thm.cauchy-ine…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e13.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e13.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e13.implication</code></p>
+  <h1>Cauchy 不等式给出导数界 <span class="mx">$\implies$</span> 等度连续 <span class="mx">$\implies$</span> 对角取子列</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="op">+</span> <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.montel.html">Montel 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="an-en" lang="en">Arzelà–Ascoli theorem</span> <code>thm.arzela-ascoli</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧距离空间，<span class="mx">$\mathcal{F} \subset C(X)$</span>（连续函数，取一致范数）满足</p><ol><li value="1"><strong>一致有界</strong>：存在 <span class="mx">$M$</span> 使 <span class="mx">$|f(x)| \le M$</span> 对一切 <span class="mx">$f \in \mathcal{F}$</span>、<span class="mx">$x \in X$</span> 成立；</li><li value="2"><strong>等度连续</strong>：<span class="mx">$\forall \varepsilon &gt; 0$</span> 存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$d(x, y) &lt; \delta$</span> 时 <span class="mx">$|f(x) - f(y)| &lt; \varepsilon$</span> 对<strong>一切</strong> <span class="mx">$f \in \mathcal{F}$</span> 同时成立。</li></ol><p>则 <span class="mx">$\mathcal{F}$</span> 在 <span class="mx">$C(X)$</span> 中<strong>相对紧</strong>：<span class="mx">$\mathcal{F}$</span> 中每个序列都有在一致范数下收敛的子列。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="an-en" lang="en">Weierstrass convergence theorem</span> <code>thm.weierstrass-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_{k}$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯，且在每个紧集 <span class="mx">$K \subset \Omega$</span> 上一致收敛于 <span class="mx">$f$</span>。则</p><ol><li value="1"><span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯；</li><li value="2">对每个 <span class="mx">$m \ge 1$</span>，<span class="mx">$f_{k}^{(m)} \to f^{(m)}$</span> 在每个紧集上一致收敛。</li></ol></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="an-en" lang="en">Cauchy's Inequality</span> <code>thm.cauchy-inequality</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$n$</span> 阶导数是一个半径 <span class="mx">$R$</span> 的圆周上的积分，所以它的模被「圆上 <span class="mx">$|f|$</span> 的最大值除以 <span class="mx">$R^n$</span>」卡住 —— 半径越大，导数估计越好。</p><p>设 <span class="mx">$f$</span> 在圆盘 <span class="mx">$B(z_0, R)$</span> 上全纯，记</p><div class="mx mx-d">$$M(R) := \sup_{z \in B(z_0, R)} |f(z)|.$$</div><p>则对每个 <span class="mx">$n = 0, 1, 2, \cdots$</span>，</p><div class="mx mx-d">$$\left| f^{(n)}(z_0) \right| \le \frac{n!}{R^n}\,M(R).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.montel.html">Montel 定理</a> <span class="an-en" lang="en">Montel's theorem</span> <code>thm.montel</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{F}$</span> 是区域 <span class="mx">$\Omega$</span> 上的全纯函数族，且<strong>局部一致有界</strong>：每个点有邻域，族在其上一致有界（等价地：在每个紧集 <span class="mx">$K \subset \Omega$</span> 上一致有界）。则 <span class="mx">$\mathcal{F}$</span> 是<strong>正规族</strong>：每个序列 <span class="mx">$f_{n} \in \mathcal{F}$</span> 都有子列在内闭一致收敛（极限全纯）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取紧集穷竭 <span class="mx">$K_{1} \subset K_{2} \subset \cdots$</span>。设在 <span class="mx">$K_{j}$</span> 的 <span class="mx">$r_{j}$</span>-邻域上 <span class="mx">$|f| \le M_{j}$</span>（由局部一致有界性，紧集上有限覆盖可得）。<a class="pn-xlink" data-xlink="thm.cauchy-inequality" href="#" title="thm.cauchy-inequality">Cauchy 不等式</a> 给出</p><div class="mx mx-d">$$|f'(z)| \le \frac{M_{j}}{r_{j}},\qquad z \in K_{j},\ f \in \mathcal{F},$$</div><p>右端与 <span class="mx">$f$</span> 无关 <span class="mx">$\implies$</span> <span class="mx">$\mathcal{F}|_{K_{j}}$</span> 等度连续；又一致有界。由 <a class="pn-xlink" data-xlink="thm.arzela-ascoli" href="#" title="thm.arzela-ascoli">Arzelà–Ascoli 定理</a>，它在 <span class="mx">$K_{j}$</span> 上有一致收敛子列。对 <span class="mx">$j = 1, 2, \ldots$</span> 逐层取对角线，得到在每个 <span class="mx">$K_{j}$</span> 上一致收敛的子列，即内闭一致收敛。极限全纯由 <a class="pn-xlink" data-xlink="thm.weierstrass-convergence" href="#" title="thm.weierstrass-convergence">Weierstrass 收敛性定理</a>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>Montel = Arzelà–Ascoli + Cauchy 不等式：复分析里「有界」自动变成「等度连续」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e13.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.montel.html#e-e13.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e13.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

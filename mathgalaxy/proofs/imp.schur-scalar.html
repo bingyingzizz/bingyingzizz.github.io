@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.schur-scalar · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Schur 引理 + 代数闭域 + 除法代数 ⟹ 代数闭域上的 Schur 推论。Schur 给出 D=EndA(V) 是有限维除法代数。任取 a∈ D ， F(a) 是 F 的有限扩张； F 代数闭，故 F(a)=F ，即 a∈ F 。因此 D=F ，所有自同态都是纯量。∎">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.schur-scalar.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.representation.html#proofs">群与代数表示</a><span class="sep">›</span><span aria-current="page">imp.schur-scalar</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.schur-scalar</code></p>
+  <h1><a href="../nodes/thm.schur-lemma.html">Schur 引理</a> <span class="op">+</span> <a href="../nodes/def.algebraically-closed.html">代数闭域</a> <span class="op">+</span> <a href="../nodes/def.division-algebra.html">除法代数</a> <span class="op">⟹</span> <a href="../nodes/cor.schur-scalar.html">代数闭域上的 Schur 推论</a></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.schur-lemma.html">Schur 引理</a> <span class="op">+</span> <a href="../nodes/def.algebraically-closed.html">代数闭域</a> <span class="op">+</span> <a href="../nodes/def.division-algebra.html">除法代数</a> <span class="op">⟹</span> <a href="../nodes/cor.schur-scalar.html">代数闭域上的 Schur 推论</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.schur-lemma.html">Schur 引理</a> <span class="an-en" lang="en">Schur lemma</span> <code>thm.schur-lemma</code>
+  <div class="an-stm"><p>设 <span class="mx">$V_1,V_2$</span> 是 <span class="mx">$A$</span> 的不可约表示。任意非零 <span class="mx">$A$</span>-线性映射 <span class="mx">$h:V_1\to V_2$</span> 是同构；特别地，<span class="mx">$\operatorname{End}_A(V)$</span> 是除法代数。<span class="mx">$F$</span> 代数闭时的纯量结论见推论 cor.schur-scalar。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.algebraically-closed.html">代数闭域</a> <span class="an-en" lang="en">Algebraically closed field</span> <code>def.algebraically-closed</code>
+  <div class="an-stm"><p>域 <span class="mx">$K$</span> 叫<strong>代数闭</strong>的，如果 <span class="mx">$K[x]$</span> 中每个<strong>非常数</strong>多项式都在 <span class="mx">$K[x]$</span> 中分解成一次因子的乘积（等价地：每个非常数 <span class="mx">$f \in K[x]$</span> 在 <span class="mx">$K$</span> 中有根）。</p><p>若 <span class="mx">$\overline{F}/F$</span> 是代数扩张且 <span class="mx">$\overline{F}$</span> 代数闭，则称 <span class="mx">$\overline{F}$</span> 是 <span class="mx">$F$</span> 的<strong>代数闭包</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.division-algebra.html">除法代数</a> <span class="an-en" lang="en">Division Algebra</span> <code>def.division-algebra</code>
+  <div class="an-stm"><p><span class="mx">$F$</span> 上的除法代数是一个含幺 <span class="mx">$F$</span>-代数 <span class="mx">$D$</span>（不假定交换），其中每个非零元素可逆；等价地，<span class="mx">$D$</span> 是作为 <span class="mx">$F$</span>-代数的除环。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.schur-scalar.html">代数闭域上的 Schur 推论</a> <span class="an-en" lang="en">Schur corollary over algebraically closed fields</span> <code>cor.schur-scalar</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 代数闭，<span class="mx">$V$</span> 是 <span class="mx">$A$</span> 的有限维不可约表示。则 <span class="mx">$\operatorname{End}_A(V)=F\cdot\operatorname{id}_V$</span>，即每个 <span class="mx">$A$</span>-自同态都是纯量。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>Schur 给出 <span class="mx">$D=\operatorname{End}_A(V)$</span> 是有限维除法代数。任取 <span class="mx">$a\in D$</span>，<span class="mx">$F(a)$</span> 是 <span class="mx">$F$</span> 的有限扩张；<span class="mx">$F$</span> 代数闭，故 <span class="mx">$F(a)=F$</span>，即 <span class="mx">$a\in F$</span>。因此 <span class="mx">$D=F$</span>，所有自同态都是纯量。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.schur-scalar">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.schur-scalar.html#e-imp.schur-scalar">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.representation.html#proofs">群与代数表示 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.schur-scalar.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.constant-sheaf-preserves-limits · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：预层 + 层 + 集合范畴 ⟹ 常层函子保极限。证明。 1. 预层范畴里的极限与余极限是逐点计算的： (varprojlim Δ Ei)(X) = varprojlim (Δ Ei)(X) = varprojlim Ei = E = (Δ E)(X) ，且这在 X 上自然（转移映射…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.constant-sheaf-preserves-limits.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.sheaf.html#proofs">层与拓扑</a><span class="sep">›</span><span aria-current="page">imp.constant-sheaf-preserves-limits</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.constant-sheaf-preserves-limits</code></p>
+  <h1><a href="../nodes/def.presheaf.html">预层</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.constant-sheaf-preserves-limits.html">常层函子保极限</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.presheaf.html">预层</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.constant-sheaf-preserves-limits.html">常层函子保极限</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.presheaf.html">预层</a> <span class="an-en" lang="en">Presheaf</span> <code>def.presheaf</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 上的<strong>（集合值）预层</strong>是函子</p><div class="mx mx-d">$$T : \mathcal{C}^{\mathrm{op}} \longrightarrow \mathbf{Set}$$</div><p>预层之间的<strong>态射</strong>就是它们之间的自然变换。记法：对态射 <span class="mx">$f : Y \to X$</span> 记 <span class="mx">$f^{-1} = T(f) : T(X) \to T(Y)$</span>；对 <span class="mx">$s \in T(X)$</span> 记 <span class="mx">$s|_Y = f^{-1}(s)$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sheaf.html">层</a> <span class="an-en" lang="en">Sheaf</span> <code>def.sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是景，<span class="mx">$F : \mathcal{C}^{\mathrm{op}} \to \mathbf{Set}$</span> 是预层。</p><ul><li><span class="mx">$F$</span> 叫<strong>分离的</strong>，如果对每个 <span class="mx">$X$</span> 与每个 <span class="mx">$R \in J(X)$</span>，限制映射</li></ul><div class="mx mx-d">$$\operatorname{Hom}(h_{X}, F) \longrightarrow \operatorname{Hom}(R, F)$$</div><p>是<strong>单射</strong>；</p><ul><li><span class="mx">$F$</span> 叫<strong>层</strong>，如果这个映射是<strong>双射</strong>。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="an-en" lang="en">Category of sets</span> <code>def.category-of-sets</code>
+  <div class="an-stm"><p><strong>集合范畴</strong> <span class="mx">$\mathbf{Set}$</span>：对象是集合，态射是函数，复合是映射复合，单位是恒等映射。 <span class="mx">$\mathbf{Set}$</span> 中积是笛卡尔积 <span class="mx">$X\times Y$</span>（投影为坐标映射），终对象是单点集，等化子是 <span class="mx">$\{x:f(x)=g(x)\}$</span>，拉回是纤维积 <span class="mx">$X\times_Z Y$</span>；余积是不交并 <span class="mx">$X\sqcup Y$</span>，始对象是空集，余等化子是商 <span class="mx">$Y/\sim$</span>（由 <span class="mx">$f(x)\sim g(x)$</span> 生成），推出是粘合。它是遗忘函子的标准靶。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.constant-sheaf-preserves-limits.html">常层函子保极限</a> <span class="an-en" lang="en">The Constant Sheaf Functor Preserves Limits</span> <code>prop.constant-sheaf-preserves-limits</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是景，<span class="mx">$\Delta : \mathbf{Set} \to \widehat{\mathcal{C}}$</span> 把集合 <span class="mx">$E$</span> 送到<strong>常预层</strong>，<span class="mx">$\underline{(-)}$</span> 表示对应的<strong>常层</strong>。则：</p><ol><li value="1">若 <span class="mx">$E = \varprojlim_{i} E_{i}$</span> 是集合里的极限，则 <span class="mx">$\Delta E = \varprojlim_{i}\Delta E_{i}$</span>；</li><li value="2">常层函子 <span class="mx">$\underline{(-)}$</span> 保<strong>有限</strong>极限：若 <span class="mx">$E = \varprojlim_{i} E_{i}$</span> 是有限极限，则 <span class="mx">$\underline{E} = \varprojlim_{i}\underline{E_{i}}$</span>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong>1.</strong> 预层范畴里的极限与余极限是<strong>逐点计算</strong>的：<span class="mx">$(\varprojlim \Delta E_{i})(X) = \varprojlim (\Delta E_{i})(X) = \varprojlim E_{i} = E = (\Delta E)(X)$</span>，且这在 <span class="mx">$X$</span> 上自然（转移映射都是恒等）✓。于是 <span class="mx">$\Delta E = \varprojlim \Delta E_{i}$</span> ✓。 <strong>2.</strong> 常层函子 <span class="mx">$\underline{(-)} = a\circ\Delta$</span>，其中 <span class="mx">$a$</span> 是层化（<span class="mx">$i\dashv a$</span>，<span class="mx">$i$</span> 为含入）。<span class="mx">$a$</span> 作为左伴随保余极限，且<strong>左正合</strong>，故保有限极限：对有限指标集 <span class="mx">$I$</span>，</p><div class="mx mx-d">$$\underline{E}=a(\Delta E)=a(\varprojlim_{i\in I}\Delta E_{i})=\varprojlim_{i\in I}a(\Delta E_{i})=\varprojlim_{i\in I}\underline{E_{i}}\ ✓.$$</div><p>无限极限不保：取 Cantor 空间 <span class="mx">$S=\{0,1\}^{\mathbb N}$</span>、<span class="mx">$E_{n}=\{0,1\}^{n}$</span>，则 <span class="mx">$E=\varprojlim E_{n}=\{0,1\}^{\mathbb N}$</span>；恒等映射 <span class="mx">$u:S\to E$</span> 不是局部常值（<span class="mx">$S$</span> 的 clopen 只依赖有限多个坐标），故相容族 <span class="mx">$(u_{n})$</span> 不在 <span class="mx">$\underline{E}(S)$</span> 的像里，<span class="mx">$\underline{E}(S)\ne\varprojlim\underline{E_{n}}(S)$</span> ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.constant-sheaf-preserves-limits">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.constant-sheaf-preserves-limits.html#e-imp.constant-sheaf-preserves-limits">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.sheaf.html#proofs">层与拓扑 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.constant-sheaf-preserves-limits.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

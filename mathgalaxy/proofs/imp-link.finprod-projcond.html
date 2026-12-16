@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>底空间保有限积 + -化与积 投影公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：底空间保有限积 + k-化与积 ⟹ 投影公式。（一） S 紧 Hausdorff 的情形。 此时 S 本身紧、 S(·) = S ✓。由「底空间保有限积」 (S × X)(·) ≅ k(S(·) × X(·)) = k(S × X(·)) ✓ 而 S 紧 Hausdorff 因而局…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.finprod-projcond.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp-link.finprod-projcond</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.finprod-projcond</code></p>
+  <h1>底空间保有限积 + <span class="mx">$k$</span>-化与积 <span class="mx">$\implies$</span> 投影公式</h1>
+  <p class="pf-rel big"><a href="../nodes/cor.cond-ktop-finite-products.html">底空间保有限积</a> <span class="op">+</span> <a href="../nodes/prop.k-product.html">k-化与积</a> <span class="op">⟹</span> <a href="../nodes/prop.projection-formula-cond.html">投影公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.cond-ktop-finite-products.html">底空间保有限积</a> <span class="an-en" lang="en">The Underlying Space Preserves Finite Products</span> <code>cor.cond-ktop-finite-products</code>
+  <div class="an-stm"><p>函子 <span class="mx">$\mathrm{Cond} \to k\mathbf{Top}$</span>，<span class="mx">$X \mapsto X(\cdot)$</span>，<strong>保有限积</strong>：对任意 <span class="mx">$X, Y \in \mathrm{Cond}$</span>，</p><div class="mx mx-d">$$(X \times Y)(\cdot) \;\cong\; k\bigl(X(\cdot) \times Y(\cdot)\bigr).$$</div><p>（右端必须先 <span class="mx">$k$</span>-化：<span class="mx">$\mathbf{Top}$</span> 里那个积一般是紧生成的。）</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.k-product.html">k-化与积</a> <span class="an-en" lang="en">K-ification and Products</span> <code>prop.k-product</code>
+  <div class="an-stm"><p>对任何 <span class="mx">$X, Y \in \mathbf{Top}$</span>，</p><div class="mx mx-d">$$k(kX \times Y) \;=\; k(X \times Y).$$</div><p>若 <span class="mx">$Y$</span> 还<strong>局部紧 Hausdorff</strong>，则更强：</p><div class="mx mx-d">$$kX \times Y \;=\; k(X \times Y).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.projection-formula-cond.html">投影公式</a> <span class="an-en" lang="en">Projection Formula for Condensed Sets</span> <code>prop.projection-formula-cond</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是凝聚态集，<span class="mx">$S$</span> 是<strong>局部紧 Hausdorff</strong> 拓扑空间。则</p><div class="mx mx-d">$$S \times X(\cdot) \;\cong\; (S \times X)(\cdot).$$</div><p>（左边是底空间 <span class="mx">$X(\cdot)$</span> 与 <span class="mx">$S$</span> 的拓扑积；<span class="mx">$S$</span> 紧 Hausdorff 时这就是「把 <span class="mx">$S$</span> 拉进来不影响 <span class="mx">$k$</span>-化」。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（一）<span class="mx">$S$</span> 紧 Hausdorff 的情形。</strong> 此时 <span class="mx">$S$</span> 本身紧、<span class="mx">$S(\cdot) = S$</span> ✓。由「底空间保有限积」</p><div class="mx mx-d">$$(S \times X)(\cdot) \;\cong\; k\bigl(S(\cdot) \times X(\cdot)\bigr) = k\bigl(S \times X(\cdot)\bigr) ✓$$</div><p>而 <span class="mx">$S$</span> 紧 Hausdorff 因而局部紧，由「<span class="mx">$k$</span>-化与积」<span class="mx">$k\bigl(S \times X(\cdot)\bigr) \cong S \times X(\cdot)$</span> ✓ —— 这一步正是「乘一个局部紧空间」与 <span class="mx">$k$</span>-化交换。 <strong>（二）<span class="mx">$S$</span> 只假设局部紧 Hausdorff 的情形（思路）。</strong> 两边作为集合都是 <span class="mx">$S \times X(\ast)$</span> ✓；而底空间的拓扑由「紧 Hausdorff 空间到它的映射」决定（底空间的定义）✓。<span class="mx">$S$</span> 局部紧 Hausdorff 时是它自己的紧子空间的滤过余极限，把 (一) 逐块用上去即可 ✓。 两步合起来即得 <span class="mx">$S \times X(\cdot) \cong (S \times X)(\cdot)$</span> ✓。∎ ⚠️ <strong>(二) 只是化归的思路</strong>：真正的证明要把「底空间的拓扑由紧块决定」这句话在两边各写清楚（左边靠底空间的定义、右边靠 <span class="mx">$k$</span>-化的定义）。这一步不做也没有数学风险，但严格说这里只到「化归到紧的情形」为止。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.finprod-projcond">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.projection-formula-cond.html#e-imp-link.finprod-projcond">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.finprod-projcond.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

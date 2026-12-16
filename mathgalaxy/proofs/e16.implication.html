@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圆盘上的度量、等距群 = 自同构，Schwarz–Pick 是等距性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Riemann 映射定理 + Schwarz–Pick 定理 ⟹ Poincaré 圆盘与双曲几何。拉回计算：设 φ : D → D 全纯，Poincaré 度量沿 φ 拉回的系数为 frac4|φ'(z)|^2(1 - |φ(z)|^2)^2 ，与原度量之比恰是 (frac|φ'…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e16.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e16.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e16.implication</code></p>
+  <h1>圆盘上的度量、等距群 = 自同构，Schwarz–Pick 是等距性</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.riemann-mapping.html">Riemann 映射定理</a> <span class="op">+</span> <a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.poincare-disk.html">Poincaré 圆盘与双曲几何</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.riemann-mapping.html">Riemann 映射定理</a> <span class="an-en" lang="en">Riemann mapping theorem</span> <code>thm.riemann-mapping</code>
+  <div class="an-stm"><p>设 <span class="mx">$\Omega \subset \mathbb{C}$</span> 是<strong>单连通</strong>区域且 <span class="mx">$\Omega \ne \mathbb{C}$</span>，<span class="mx">$z_{0} \in \Omega$</span>。则存在唯一的双全纯映射</p><div class="mx mx-d">$$f : \Omega \longrightarrow \mathbb{D} = \{\, |z| &lt; 1 \,\}$$</div><p>且 <span class="mx">$f(z_{0}) = 0$</span>、<span class="mx">$f'(z_{0}) &gt; 0$</span>。</p><p>于是「<span class="mx">$\mathbb{C}$</span> 的任意单连通真子区域」在共形等价意义下<strong>只有单位圆盘一个</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a> <span class="an-en" lang="en">Schwarz–Pick theorem</span> <code>thm.schwarz-pick</code>
+  <div class="an-stm"><p><strong>白话</strong>：把「圆盘到圆盘」的全纯映射用分式线性变换把两个点各自挪到原点之后，Schwarz 引理就成了一条不含原点的、对任意基准点都成立的估计。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.poincare-disk.html">Poincaré 圆盘与双曲几何</a> <span class="an-en" lang="en">Poincaré disk and hyperbolic geometry</span> <code>prop.poincare-disk</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{D}$</span> 上赋<strong>Poincaré 度量</strong></p><div class="mx mx-d">$$\mathrm{d}s^{2} = \frac{4\,|\mathrm{d}z|^{2}}{\left(1 - |z|^{2}\right)^{2}}.$$</div><p>则：(1) 它的曲率恒为 <span class="mx">$-1$</span>；(2) 测地线是<strong>与边界圆周正交</strong>的圆弧（直径是特例）；(3) 双全纯 <span class="mx">$\varphi : \mathbb{D} \to \mathbb{D}$</span> 恰是这个度量的<strong>等距</strong>，而 <strong>Schwarz–Pick 定理</strong>正是这句话的微分形式。</p><p>经 <a class="pn-xlink" data-xlink="thm.riemann-mapping" href="#" title="thm.riemann-mapping">Riemann 映射定理</a>，任何单连通真区域 <span class="mx">$\Omega \subset \mathbb{C}$</span> 都由此获得一个曲率 <span class="mx">$-1$</span> 的完备度量。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>拉回计算</strong>：设 <span class="mx">$\varphi : \mathbb{D} \to \mathbb{D}$</span> 全纯，Poincaré 度量沿 <span class="mx">$\varphi$</span> 拉回的系数为 <span class="mx">$\frac{4|\varphi'(z)|^{2}}{(1 - |\varphi(z)|^{2})^{2}}$</span>，与原度量之比恰是 <span class="mx">$\left(\frac{|\varphi'(z)|}{1 - |\varphi(z)|^{2}}\Big/\frac{1}{1 - |z|^{2}}\right)^{2}$</span>。</p><p><strong>Schwarz–Pick</strong>（<a class="pn-xlink" data-xlink="thm.schwarz-pick" href="#" title="thm.schwarz-pick">Schwarz–Pick 定理</a>）说这个比值 <span class="mx">$\le 1$</span>，即 <span class="mx">$\varphi$</span> 不放大双曲长度；等号成立时 <span class="mx">$\varphi$</span> 是自同构。故「双全纯 <span class="mx">$\mathbb{D} \to \mathbb{D}$</span>」<span class="mx">$=$</span>「Poincaré 度量的等距」。</p><p><strong>曲率</strong>：在度量 <span class="mx">$\lambda^{2}|\mathrm{d}z|^{2}$</span>（<span class="mx">$\lambda = 2/(1-|z|^{2})$</span>）下，Gauss 曲率为 <span class="mx">$K = -\lambda^{-2}\Delta \log \lambda$</span>；代入 <span class="mx">$\log\lambda = \log 2 - \log(1 - |z|^{2})$</span> 与 <span class="mx">$\Delta = 4\partial_{z}\partial_{\bar z}$</span> 得 <span class="mx">$K \equiv -1$</span>。</p><p><strong>任意单连通真区域</strong>：由 <a class="pn-xlink" data-xlink="thm.riemann-mapping" href="#" title="thm.riemann-mapping">Riemann 映射定理</a> 取双全纯 <span class="mx">$f : \Omega \to \mathbb{D}$</span>，把度量拉回即可；双全纯不改变曲率，故 <span class="mx">$\Omega$</span> 上也有曲率 <span class="mx">$-1$</span> 的完备度量。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>三种常曲率几何的入口：圆盘 = 双曲，球面 = 椭圆，平面 = 欧氏。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e16.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.poincare-disk.html#e-e16.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e16.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

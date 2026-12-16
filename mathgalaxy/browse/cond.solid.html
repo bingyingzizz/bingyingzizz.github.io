@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>固态阿贝尔群（Solid Abelian Groups）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="固态阿贝尔群 / Solid Abelian Groups：13 个概念。造出凝聚态世界里的完备化 / 完备张量积：测度 M(S,ℤ) → 自由固态 Z[S]^■ → 固态群（唯一延拓）→ C(S,ℤ) 自由（Specker–Nöbeling）→ 固态子范畴是阿贝尔的、以 ∏I ℤ 为紧投射生成元 → 固态张量积…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cond.solid.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#condensed">凝聚态数学</a><span class="sep">›</span><span aria-current="page">固态阿贝尔群</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1F8A70">
+  <p class="eyebrow">凝聚态数学 · Condensed Mathematics · 星团 cluster</p>
+  <h1>固态阿贝尔群 <span lang="en">Solid Abelian Groups</span></h1>
+  <p class="lede">造出凝聚态世界里的**完备化 / 完备张量积**：测度 <span class="mx">$M(S,\mathbb{Z})$</span> → 自由固态 <span class="mx">$Z[S]^{\blacksquare}$</span> → 固态群（唯一延拓）→ <span class="mx">$C(S,\mathbb{Z})$</span> 自由（Specker–Nöbeling）→ 固态子范畴是阿贝尔的、以 <span class="mx">$\prod_I \mathbb{Z}$</span> 为紧投射生成元 → 固态张量积 <span class="mx">$\otimes^{\blacksquare}$</span>。来源：Clausen–Scholze 讲义 Lectures V–VI。</p>
+  <p class="at-meta"><code>cond.solid</code> · 13 个概念 concepts · 10 个证明页 proof pages ·
+    <a href="../#c=cond.solid">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.cond-measure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cond-measure.html">整值测度</a><span class="an-en" lang="en">Integer-valued measures</span><code>def.cond-measure</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>白话：<span class="mx">$S$</span> 上取值在 <span class="mx">$\mathbb{Z}$</span> 的连续函数全体记作 <span class="mx">$C(S,\mathbb{Z})$</span>（按逐点相加成群）；<strong>整值测度</strong>就是「能对这些函数做带权和（也就是『积分』）的东西」，即从 <span class="mx">$C(S,\mathbb{Z})$</span> 到 <span class="mx">$\mathbb{Z}$</span> 的群同态。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.profinite.html">投射有限空间</a></p>
+</li>
+<li class="an" id="thm.csz-free">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.csz-free.html">连续函数群是自由的</a><span class="an-en" lang="en">C(S,Z) is a free abelian group</span><code>thm.csz-free</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>白话：一件反直觉的事 —— 「<span class="mx">$S$</span> 上取整数值的连续函数」看上去像「无穷多个 <span class="mx">$\mathbb{Z}$</span> 拼起来」的东西，它却<strong>总是</strong>自由阿贝尔群（有基、无关系）。这是整块固态理论能立住的那根钉子。</p><p>对任意 profinite 集 <span class="mx">$S$</span>，连续函数群 <span class="mx">$C(S, \mathbb{Z})$</span>（见 <a class="pn-xlink" data-xlink="def.cond-measure" href="#" title="def.cond-measure">整值测度</a>）</p><div class="mx mx-d">$$C(S, \mathbb{Z}) = \{\, f : S \to \mathbb{Z}\ \mid f \text{continuous}\, \}$$</div><p>是<strong>自由阿贝尔群</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.profinite.html">投射有限空间</a> + <a href="../nodes/def.cond-measure.html">整值测度</a> <a class="pf" href="../proofs/imp.csz-free.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.free-solid-product">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a><span class="an-en" lang="en">Free solid group as a large product</span><code>cor.free-solid-product</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>对任意 profinite 集 <span class="mx">$S$</span>，存在集合 <span class="mx">$I$</span>（<span class="mx">$\#I \le 2^{\#S}$</span>）与凝聚态阿贝尔群的同构</p><div class="mx mx-d">$$Z[S]^{\blacksquare} \cong \prod_{I} \mathbb{Z}.$$</div><p>其下垫阿贝尔群就是测度群 <span class="mx">$M(S,\mathbb{Z})$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> <a class="pf" href="../proofs/imp.free-solid-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+<li class="an" id="def.solid-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.solid-group.html">固态阿贝尔群</a><span class="an-en" lang="en">Solid abelian group</span><code>def.solid-group</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>白话：<strong>固态群 = 一个凝聚态阿贝尔群 <span class="mx">$A$</span>，其中「<span class="mx">$S$</span> 上的任意函数」都能唯一地求和（积分）成 <span class="mx">$A$</span> 里的元素</strong>。它要回答的问题是「无穷和什么时候有意义」。下面 (i) 先造自由的那一个，(ii) 用「唯一延拓」把「固态」这个词定死，(iii) 再把同一句话搬到复形上。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> · <a href="../nodes/def.cond-measure.html">整值测度</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.solid-hypercover">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.solid-hypercover.html">固态化把超覆盖变成正合列</a><span class="an-en" lang="en">Solidification turns hypercovers into exact sequences</span><code>prop.solid-hypercover</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S_\bullet \to S$</span> 是 profinite 集的一个 hypercover（<strong>超覆盖</strong>：一般的「覆盖」只铺一层 <span class="mx">$S_0 \to S$</span>，超覆盖用一列 <span class="mx">$S_0, S_1, S_2, \ldots$</span> 层层记录「上一层哪里重叠、重叠又怎么重叠」，形如单纯对象 <span class="mx">$S_\bullet$</span> 配上增广 <span class="mx">$S_\bullet \to S$</span>，且每一层的退化都是同伦等价）。</p><p>则凝聚态阿贝尔群的复形</p><div class="mx mx-d">$$\cdots \longrightarrow Z[S_1]^{\blacksquare} \longrightarrow Z[S_0]^{\blacksquare} \longrightarrow Z[S]^{\blacksquare} \longrightarrow 0$$</div><p>正合。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> + <a href="../nodes/def.cond-measure.html">整值测度</a> <a class="pf" href="../proofs/imp.solid-hypercover.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+<li class="an" id="lem.solid-completion-criterion">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.solid-completion-criterion.html">完备化判据</a><span class="an-en" lang="en">Criterion for solid completeness</span><code>lem.solid-completion-criterion</code><span class="lay" title="依赖深度 dependency depth">L23</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>白话：这条引理是一把<strong>通用扳手</strong> —— 想说明「某个子范畴像模范畴一样好用（有紧对象、有左伴随、导出范畴全忠实）」，不用逐条验，只要验一条 <span class="mx">$\operatorname{RHom}$</span> 条件。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> · <a href="../nodes/def.generator.html">生成元集</a> · <a href="../nodes/def.derived-category.html">导出范畴</a></p>
+</li>
+<li class="an" id="prop.free-solid-solid">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.free-solid-solid.html">自由固态群是固态的</a><span class="an-en" lang="en">The free solid group is solid</span><code>prop.free-solid-solid</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>对任意 profinite 集 <span class="mx">$S$</span>，<span class="mx">$Z[S]^{\blacksquare}$</span> 是固态阿贝尔群；并且 <span class="mx">$Z[S]^{\blacksquare}[0] \in D(\operatorname{Cond}(\mathbf{Ab}))$</span> 是固态复形。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> + <a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> + <a href="../nodes/prop.solid-hypercover.html">固态化把超覆盖变成正合列</a> <a class="pf" href="../proofs/imp.free-solid-solid.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.solid-group.html">固态阿贝尔群</a></p>
+</li>
+<li class="an" id="thm.solid-abelian">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a><span class="an-en" lang="en">Solid abelian groups form an abelian subcategory</span><code>thm.solid-abelian</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>白话：<strong>固态子范畴 <span class="mx">$\mathbf{Solid}$</span> 是一个「像模范畴一样好用」的地方</strong> —— 它有足够多的紧投射对象（<span class="mx">$\prod_I \mathbb{Z}$</span>），所以能造张量积、Ext、导出范畴而不出怪事。这是整套理论的引擎。</p><p>设 <span class="mx">$\mathbf{Solid} \subset \operatorname{Cond}(\mathbf{Ab})$</span> 是固态阿贝尔群的全子范畴。则：</p><p><strong>(i)</strong> <span class="mx">$\mathbf{Solid}$</span> 是阿贝尔子范畴，对一切极限、余极限与扩张稳定；对象 <span class="mx">$\prod_I \mathbb{Z}$</span>（<span class="mx">$I$</span> 任意）构成一族<strong>紧投射生成元</strong>；含入有左伴随</p><div class="mx mx-d">$$M \longmapsto M^{\blacksquare} : \operatorname{Cond}(\mathbf{Ab}) \longrightarrow \mathbf{Solid},$$</div><p>它是 <span class="mx">$\mathbb{Z}[S] \mapsto Z[S]^{\blacksquare}$</span> 的唯一保余极限延拓（<strong>固态化</strong>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.solid-completion-criterion.html">完备化判据</a> + <a href="../nodes/prop.free-solid-solid.html">自由固态群是固态的</a> + <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> + <a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> <a class="pf" href="../proofs/imp.solid-abelian.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.solid-group.html">固态阿贝尔群</a> · <a href="../nodes/def.derived-category.html">导出范畴</a></p>
+</li>
+<li class="an" id="cor.solid-compact-generators">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a><span class="an-en" lang="en">Compact projective objects in solid modules</span><code>cor.solid-compact-generators</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>白话：固态范畴里「最好用」的对象（紧对象兼投射对象）不多不少，正好是那些大乘积 <span class="mx">$\prod_I \mathbb{Z}$</span> —— 有限自由模的无穷版。而且 <span class="mx">$D(\mathbf{Solid})$</span> 整个由它们生成，所以对它做同调代数就像对 <span class="mx">$D^b(\mathbb{Z})$</span> 做一样。</p><p><strong>(i)</strong> <span class="mx">$\mathbf{Solid}$</span> 的紧投射对象恰为形如 <span class="mx">$\prod_I \mathbb{Z}$</span> 的群（<span class="mx">$I$</span> 任意）。</p><p><strong>(ii)</strong> <span class="mx">$D(\mathbf{Solid})$</span> 由紧对象生成，紧对象是各项为 <span class="mx">$\prod_I \mathbb{Z}$</span> 的有界复形；函子</p><div class="mx mx-d">$$D^b(\mathbb{Z})^{\mathrm{op}} \longrightarrow D(\mathbf{Solid})^\omega, \qquad C \longmapsto \operatorname{RHom}(C, \mathbb{Z})$$</div><p>是范畴等价。</p><p><strong>(iii)</strong> <span class="mx">$\mathbb{R}$</span> 的导出固态化消失：<span class="mx">$\mathbb{R}^{L\blacksquare} = 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> + <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <a class="pf" href="../proofs/imp.solid-compact-generators.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.solid-derived">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.solid-derived.html">固态复形与导出范畴</a><span class="an-en" lang="en">Solid complexes and the derived category</span><code>thm.solid-derived</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>(ii)</strong> 函子 <span class="mx">$D(\mathbf{Solid}) \to D(\operatorname{Cond}(\mathbf{Ab}))$</span> 全忠实，其本质像恰为 <span class="mx">$D(\operatorname{Cond}(\mathbf{Ab}))$</span> 中的固态复形。</p><p>复形 <span class="mx">$C$</span> 固态当且仅当所有 <span class="mx">$H^i(C)$</span> 都是固态阿贝尔群。</p><p>含入有左伴随</p><div class="mx mx-d">$$C \longmapsto C^{L\blacksquare} : D(\operatorname{Cond}(\mathbf{Ab})) \longrightarrow D(\mathbf{Solid}),$$</div><p>它是 <span class="mx">$M \mapsto M^{\blacksquare}$</span> 的左导出函子。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> + <a href="../nodes/lem.solid-completion-criterion.html">完备化判据</a> <a class="pf" href="../proofs/imp.solid-derived.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.solid-group.html">固态阿贝尔群</a></p>
+</li>
+<li class="an" id="thm.solid-tensor">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.solid-tensor.html">固态张量积</a><span class="an-en" lang="en">Solid tensor product</span><code>thm.solid-tensor</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>(i)</strong> <span class="mx">$\mathbf{Solid}$</span> 上有唯一的对称幺半张量积 <span class="mx">$\otimes^{\blacksquare}$</span>，使固态化函子 <span class="mx">$M \mapsto M^{\blacksquare}$</span> 对称幺半；具体地</p><div class="mx mx-d">$$M \otimes^{\blacksquare} N := (M \otimes N)^{\blacksquare}.$$</div><p><strong>(ii)</strong> <span class="mx">$D(\mathbf{Solid})$</span> 上有唯一的对称幺半结构 <span class="mx">$\otimes^{L\blacksquare}$</span>，使 <span class="mx">$C \mapsto C^{L\blacksquare}$</span> 对称幺半；它是 <span class="mx">$\otimes^{\blacksquare}$</span> 的左导出。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a> + <a href="../nodes/thm.solid-derived.html">固态复形与导出范畴</a> <a class="pf" href="../proofs/imp.solid-tensor.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.solid-product-tensor">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.solid-product-tensor.html">大乘积的固态张量积</a><span class="an-en" lang="en">Solid tensor product and large products</span><code>prop.solid-product-tensor</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M = \prod_I \mathbb{Z}$</span>、<span class="mx">$N = \prod_J \mathbb{Z}$</span>。则</p><div class="mx mx-d">$$M \otimes^{L\blacksquare} N \cong \prod_{I \times J} \mathbb{Z},$$</div><p>特别地 <span class="mx">$M \otimes^{L\blacksquare} N$</span> 集中在同调次数 <span class="mx">$0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.solid-tensor.html">固态张量积</a> + <a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> <a class="pf" href="../proofs/imp.solid-product-tensor.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="ex.solid-tensor-computations">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.solid-tensor-computations.html">固态张量积的计算</a><span class="an-en" lang="en">Computations with solid tensor products</span><code>ex.solid-tensor-computations</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p \ne \ell$</span> 是两个素数。则</p><div class="mx mx-d">$$\mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{R} = 0, \qquad \mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{Z}_\ell = 0, \qquad \mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{Z}_p = \mathbb{Z}_p,$$</div><div class="mx mx-d">$$\mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{Z}[[T]] = \mathbb{Z}_p[[T]], \qquad \mathbb{Z}[[U]] \otimes^{L\blacksquare} \mathbb{Z}[[T]] = \mathbb{Z}[[U,T]].$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.solid-product-tensor.html">大乘积的固态张量积</a> + <a href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a> <a class="pf" href="../proofs/imp.solid-tensor-computations.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.solid-group.html">固态阿贝尔群</a> · <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">10</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.csz-free.html">imp.csz-free</a> <span class="pf-rel"><a href="../nodes/def.profinite.html">投射有限空间</a> <span class="op">+</span> <a href="../nodes/def.cond-measure.html">整值测度</a> <span class="op">⟹</span> <a href="../nodes/thm.csz-free.html">连续函数群是自由的</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.free-solid-product.html">imp.free-solid-product</a> <span class="pf-rel"><a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> <span class="op">⟹</span> <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.solid-hypercover.html">imp.solid-hypercover</a> <span class="pf-rel"><a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> <span class="op">+</span> <a href="../nodes/def.cond-measure.html">整值测度</a> <span class="op">⟹</span> <a href="../nodes/prop.solid-hypercover.html">固态化把超覆盖变成正合列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.free-solid-solid.html">imp.free-solid-solid</a> <span class="pf-rel"><a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <span class="op">+</span> <a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> <span class="op">+</span> <a href="../nodes/prop.solid-hypercover.html">固态化把超覆盖变成正合列</a> <span class="op">⟹</span> <a href="../nodes/prop.free-solid-solid.html">自由固态群是固态的</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.solid-abelian.html">imp.solid-abelian</a> <span class="pf-rel"><a href="../nodes/lem.solid-completion-criterion.html">完备化判据</a> <span class="op">+</span> <a href="../nodes/prop.free-solid-solid.html">自由固态群是固态的</a> <span class="op">+</span> <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <span class="op">+</span> <a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> <span class="op">⟹</span> <a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.solid-derived.html">imp.solid-derived</a> <span class="pf-rel"><a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> <span class="op">+</span> <a href="../nodes/lem.solid-completion-criterion.html">完备化判据</a> <span class="op">⟹</span> <a href="../nodes/thm.solid-derived.html">固态复形与导出范畴</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.solid-compact-generators.html">imp.solid-compact-generators</a> <span class="pf-rel"><a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> <span class="op">+</span> <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <span class="op">⟹</span> <a href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.solid-tensor.html">imp.solid-tensor</a> <span class="pf-rel"><a href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a> <span class="op">+</span> <a href="../nodes/thm.solid-derived.html">固态复形与导出范畴</a> <span class="op">⟹</span> <a href="../nodes/thm.solid-tensor.html">固态张量积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.solid-product-tensor.html">imp.solid-product-tensor</a> <span class="pf-rel"><a href="../nodes/thm.solid-tensor.html">固态张量积</a> <span class="op">+</span> <a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> <span class="op">⟹</span> <a href="../nodes/prop.solid-product-tensor.html">大乘积的固态张量积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.solid-tensor-computations.html">imp.solid-tensor-computations</a> <span class="pf-rel"><a href="../nodes/prop.solid-product-tensor.html">大乘积的固态张量积</a> <span class="op">+</span> <a href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a> <span class="op">⟹</span> <a href="../nodes/ex.solid-tensor-computations.html">固态张量积的计算</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cond.compute.html">← 导出 Hom 的具体计算</a><a href="./">目录 Atlas</a><a href="cond.analytic.html">解析环与固态模 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

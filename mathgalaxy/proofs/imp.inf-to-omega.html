@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>无穷公理 + 分离公理模式 存在 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：无穷公理 + 分离公理模式 ⟹ 自然数集存在。由无穷公理取一个归纳集 I 。称 J ⊆ I 是归纳的，若 ∅ ∈ J 且 ∀ x (x ∈ J → x ∪ {x} ∈ J) 。 不需要幂集公理：分离公理模式的公式里本来就允许对集合量化，故可直接从 I 里取出交（不用先把 P(I)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.inf-to-omega.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.numbers.html#proofs">数系的构造</a><span class="sep">›</span><span aria-current="page">imp.inf-to-omega</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.inf-to-omega</code></p>
+  <h1>无穷公理 + 分离公理模式 <span class="mx">$\implies \omega$</span> 存在</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.inf.html">无穷公理</a> <span class="op">+</span> <a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">⟹</span> <a href="../nodes/thm.omega.html">自然数集存在</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.inf.html">无穷公理</a> <span class="an-en" lang="en">Infinity</span> <code>ax.inf</code>
+  <div class="an-stm"><p>存在一个「归纳集」——含有 <span class="mx">$\emptyset$</span> 且对后继封闭的集合：</p><div class="mx mx-d">$$\exists I [ \emptyset \in I \wedge  \forall x ( x \in I \to x \cup \{ x \} \in I ) ]$$</div><p><span class="mx">$\emptyset \in I$</span> 这一项<strong>不能省</strong>：<span class="mx">$I = \omega \setminus \{0\}$</span> 非空、对后继封闭（<span class="mx">$x \ne 0 \implies S(x) \ne 0$</span>），却不含 <span class="mx">$\emptyset$</span> —— 「非空 + 对后继封闭」推不出 <span class="mx">$\emptyset \in I$</span>。这个例子在已知 <span class="mx">$\omega$</span> 存在的背景下说明两个条件有区别，不是公理独立性的证明。 这条公理宣告了无穷集合的存在，是从中构造自然数集 <span class="mx">$\omega$</span> 的唯一来源。</p></div></li><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.sep.html">分离公理模式</a> <span class="an-en" lang="en">Separation schema</span> <code>ax.sep</code>
+  <div class="an-stm"><p>对每个公式 <span class="mx">$\varphi (x, p)$</span>（其中 <span class="mx">$B$</span> 不出现），下面是一条公理：</p><div class="mx mx-d">$$\forall p \forall A \exists B \forall x [ x \in B \leftrightarrow  ( x \in A \wedge  \varphi(x, p) ) ]$$</div><p>由外延公理，这样的 <span class="mx">$B$</span> 唯一，记作 <span class="mx">$B = \{ x \in A : \varphi (x, p) \}$</span>。俗称「子集公理」。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.omega.html">自然数集存在</a> <span class="an-en" lang="en">Natural numbers</span> <code>thm.omega</code>
+  <div class="an-stm"><p>存在<strong>最小归纳集</strong> <span class="mx">$\omega$</span>：它含有 <span class="mx">$\emptyset$</span>，对 <span class="mx">$x \mapsto x \cup \{x\}$</span> 封闭，且含于一切归纳集之中：</p><div class="mx mx-d">$$\omega = \{ \emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}, \{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}\}, \ldots  \}$$</div><p>把 <span class="mx">$\in$</span> 读作 <span class="mx">$&lt;$</span>，<span class="mx">$\langle \omega , \in \rangle$</span> 就是自然数系 <span class="mx">$\langle \mathbb{N}, &lt;\rangle$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><ol><li value="1">由无穷公理取一个归纳集 <span class="mx">$I$</span>。称 <span class="mx">$J \subseteq I$</span> 是<strong>归纳的</strong>，若 <span class="mx">$\emptyset \in J$</span> 且 <span class="mx">$\forall x (x \in J \to x \cup \{x\} \in J)$</span>。</li><li value="2"><strong>不需要幂集公理</strong>：分离公理模式的公式里本来就允许对集合量化，故可直接从 <span class="mx">$I$</span> 里取出交（不用先把 <span class="mx">$\mathcal{P}(I)$</span> 或归纳子集之族造出来）。令</li></ol><div class="mx mx-d">$$\omega = \{ x \in I : \forall J \bigl( (J \subseteq I \wedge J\text{ 是归纳的}) \to x \in J \bigr) \}$$</div><p>即 <span class="mx">$\omega$</span> 是所有归纳子集的交。</p><ol><li value="4"><span class="mx">$\omega$</span> 是归纳集：<span class="mx">$\emptyset$</span> 属于每个归纳子集 <span class="mx">$J \subseteq I$</span>，故 <span class="mx">$\emptyset \in \omega$</span>；若 <span class="mx">$x \in \omega$</span>，则 <span class="mx">$x$</span> 属于每个归纳子集 <span class="mx">$J \subseteq I$</span>，从而 <span class="mx">$x \cup \{x\}$</span> 属于每个归纳子集 <span class="mx">$J \subseteq I$</span>，故 <span class="mx">$x \cup \{x\} \in \omega$</span>。</li><li value="5"><span class="mx">$\omega$</span> 含于一切归纳集：若 <span class="mx">$K$</span> 是归纳集，则 <span class="mx">$K \cap I$</span> 也是归纳集且 <span class="mx">$K \cap I \subseteq I$</span>，由 <span class="mx">$\omega$</span> 的定义 <span class="mx">$\omega \subseteq K \cap I \subseteq K$</span>。</li></ol><p>故 <span class="mx">$\omega$</span> 是最小归纳集，即自然数集。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.inf-to-omega">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.omega.html#e-imp.inf-to-omega">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.numbers.html#proofs">数系的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.inf-to-omega.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

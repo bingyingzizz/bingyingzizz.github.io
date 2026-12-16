@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>范畴里的代数结构（Algebraic Structures in a Category）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="范畴里的代数结构 / Algebraic Structures in a Category：11 个概念。把「集合 + 运算 + 公理」搬到任意有有限积的范畴里：幺半群对象 → 群对象 → 阿贝尔群对象。⭐ Ab(Set)=Ab 、 Ab(Top) = 拓扑阿贝尔群、 Ab(Cond)=CondAb —— 代数那…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cat.algebra.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#category">范畴论</a><span class="sep">›</span><span aria-current="page">范畴里的代数结构</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#B03A5B">
+  <p class="eyebrow">范畴论 · Category Theory · 星团 cluster</p>
+  <h1>范畴里的代数结构 <span lang="en">Algebraic Structures in a Category</span></h1>
+  <p class="lede">把「集合 + 运算 + 公理」搬到任意有有限积的范畴里：幺半群对象 → 群对象 → 阿贝尔群对象。⭐ <span class="mx">$\mathrm{Ab}(\mathbf{Set})=\mathbf{Ab}$</span>、<span class="mx">$\mathrm{Ab}(\mathbf{Top})$</span> = 拓扑阿贝尔群、<span class="mx">$\mathrm{Ab}(\mathrm{Cond})=\mathrm{CondAb}$</span> —— 代数那条线与凝聚态那条线在这里接上。</p>
+  <p class="at-meta"><code>cat.algebra</code> · 11 个概念 concepts · 2 个证明页 proof pages ·
+    <a href="../#c=cat.algebra">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.monoid-object">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.monoid-object.html">幺半群对象</a><span class="an-en" lang="en">Monoid object</span><code>def.monoid-object</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是有<strong>有限积</strong>的范畴（也叫<strong>笛卡尔范畴</strong>），<span class="mx">$1$</span> 是它的终对象。<span class="mx">$\mathcal{C}$</span> 中的<strong>幺半群对象</strong>是一个对象 <span class="mx">$G$</span> 连同一个<strong>乘法</strong></p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/def.final-initial.html">终对象 / 始对象</a></p>
+</li>
+<li class="an" id="def.group-object">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-object.html">群对象与阿贝尔群对象</a><span class="an-en" lang="en">Group object</span><code>def.group-object</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是笛卡尔范畴 <span class="mx">$\mathcal{C}$</span> 里的一个<strong>幺半群对象</strong>。若存在态射</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.monoid-object.html">幺半群对象</a> · <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="prop.algebra-categories-limits">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.algebra-categories-limits.html">代数范畴里的极限与余极限</a><span class="an-en" lang="en">Limits and colimits in categories of algebras</span><code>prop.algebra-categories-limits</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal C$</span> 为 <span class="mx">$\mathbf{Mon}$</span>、<span class="mx">$\mathbf{Grp}$</span>、<span class="mx">$\mathbf{Rng}$</span>、<span class="mx">$G\text{-}\mathbf{Set}$</span>、<span class="mx">$R\text{-}\mathbf{Mod}$</span>、<span class="mx">$R\text{-}\mathbf{Alg}$</span>、<span class="mx">$\mathbf{Vect}_K$</span>、<span class="mx">$\mathbf{Set}$</span>、<span class="mx">$\mathbf{Top}$</span>、<span class="mx">$\mathbf{Ab}$</span> 之一（环不要求含幺；含幺结合代数允许零代数）。则 <span class="mx">$\mathcal C$</span> 有所有小极限，遗忘函子 <span class="mx">$U:\mathcal C\to\mathbf{Set}$</span> 创建极限（在集合极限上赋予唯一使其成为极限的相容结构）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.product.html">积 / 余积</a> + <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> + <a href="../nodes/def.final-initial.html">终对象 / 始对象</a> + <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> + <a href="../nodes/def.monoid.html">幺半群</a> + <a href="../nodes/def.group.html">群</a> + <a href="../nodes/def.ring.html">环</a> + <a href="../nodes/def.category-of-sets.html">集合范畴</a> + <a href="../nodes/def.group-action.html">群作用</a> + <a href="../nodes/def.module.html">模</a> + <a href="../nodes/def.algebra-over-ring.html">环上的代数</a> <a class="pf" href="../proofs/imp.algebra-categories-limits.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.category-of-groups.html">群范畴</a> · <a href="../nodes/def.category-of-monoids.html">幺半群范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.category-of-rings.html">环范畴</a> · <a href="../nodes/def.category-of-g-sets.html">G-集范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.category-of-algebras.html">R-代数范畴</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.product.html">积 / 余积</a> · <span class="more">+11</span></p>
+</li>
+<li class="an" id="prop.bialgebra-examples">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.bialgebra-examples.html">双代数的例子</a><span class="an-en" lang="en">Examples of bialgebras</span><code>prop.bialgebra-examples</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p><strong>双代数</strong> = <span class="mx">$k$</span>-代数范畴的反范畴里的<strong>幺半群</strong>。<span class="mx">$k[t]$</span> 带 <span class="mx">$t \mapsto t \otimes 1 + 1 \otimes t$</span>、<span class="mx">$k[t, 1/t]$</span> 带 <span class="mx">$t \mapsto t \otimes t$</span> 都是双代数。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.monoid-object.html">幺半群对象</a></p>
+</li>
+<li class="an" id="prop.forgetful-exactness">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.forgetful-exactness.html">遗忘与含入函子的正合性</a><span class="an-en" lang="en">Exactness of forgetful and inclusion functors</span><code>prop.forgetful-exactness</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>代数遗忘函子<strong>保极限但不保余极限</strong>；含入 <span class="mx">$\widetilde{\mathcal{C}} \hookrightarrow \widehat{\mathcal{C}}$</span> 保极限不保余极限，而它的左伴随（<strong>层化</strong>）<strong>正合</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exact-functor.html">正合函子</a></p>
+</li>
+<li class="an" id="prop.forgetful-preserves-limits">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.forgetful-preserves-limits.html">代数遗忘函子保极限</a><span class="an-en" lang="en">Forgetful functors for algebras preserve limits</span><code>prop.forgetful-preserves-limits</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbf{Mon}$</span>、<span class="mx">$\mathbf{Gr}$</span>、<span class="mx">$\mathbf{Rng}$</span>、<span class="mx">$G\text{-}\mathbf{Set}$</span>、<span class="mx">$A\text{-}\mathbf{Mod}$</span>、<span class="mx">$k\text{-}\mathbf{Alg}$</span> 到 <span class="mx">$\mathbf{Set}$</span> 的遗忘函子都<strong>保所有极限</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.forgetful-functor.html">遗忘函子</a> · <a href="../nodes/def.monoid-object.html">幺半群对象</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-monoids.html">幺半群范畴</a> · <a href="../nodes/def.category-of-groups.html">群范畴</a> · <a href="../nodes/def.category-of-rings.html">环范畴</a> · <a href="../nodes/def.category-of-g-sets.html">G-集范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.category-of-algebras.html">R-代数范畴</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.free-objects-examples">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.free-objects-examples.html">自由对象的例子</a><span class="an-en" lang="en">Examples of free objects</span><code>prop.free-objects-examples</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>「自由」在几个代数范畴里的样子：<span class="mx">$\mathbf{Mon}$</span> 里是以 <span class="mx">$X$</span> 为生成元的<strong>字幺半群</strong>；<span class="mx">$\mathbf{Gr}$</span> 里是<strong>字群</strong>（允许消去）；<span class="mx">$\mathbf{Rng}$</span> 里是非交换多项式环；</p><p><span class="mx">$G\text{-}\mathbf{Set}$</span> 里是 <span class="mx">$G \times X$</span>（<strong>左</strong>正则作用 <span class="mx">$g \cdot (h, x) = (gh, x)$</span>；<span class="mx">$X$</span> 为单点时就退化成 <span class="mx">$G$</span> 本身）；</p><p><span class="mx">$A\text{-}\mathbf{Mod}$</span> 里是 <span class="mx">$A^{(X)}$</span>；</p><p><span class="mx">$k\text{-}\mathbf{Alg}$</span> 里是<strong>张量代数</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.monoid-object.html">幺半群对象</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-monoids.html">幺半群范畴</a> · <a href="../nodes/def.category-of-groups.html">群范畴</a> · <a href="../nodes/def.category-of-rings.html">环范畴</a> · <a href="../nodes/def.category-of-g-sets.html">G-集范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.category-of-algebras.html">R-代数范畴</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.op-category-is-modules">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.op-category-is-modules.html">带算子的对象就是模</a><span class="an-en" lang="en">Objects with operators are modules</span><code>prop.op-category-is-modules</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>记 <span class="mx">$\operatorname{Op}(\mathcal{C}) \subseteq \operatorname{Mor}(\mathcal{C})$</span> 为由「<strong>定义域 = 余定义域</strong>」的态射组成的<strong>满子范畴</strong>（带算子的对象）。</p><p><span class="mx">$k$</span> 交换时 <span class="mx">$\operatorname{Op}(k\text{-}\mathbf{Mod}) \simeq k[T]\text{-}\mathbf{Mod}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.monoid-object.html">幺半群对象</a></p>
+</li>
+<li class="an" id="prop.functor-preserves-monoid-objects">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.functor-preserves-monoid-objects.html">保有限积的函子作用于代数对象</a><span class="an-en" lang="en">Functors preserving finite products act on algebraic objects</span><code>prop.functor-preserves-monoid-objects</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> <strong>保有限积</strong>（含终对象），则</p><p><span class="mx">$F$</span> 把<strong>幺半群对象</strong>送到幺半群对象、<strong>群对象</strong>送到群对象、<strong>环对象</strong>送到环对象。</p><p>以及 <span class="mx">$G$</span>-对象、<span class="mx">$A$</span>-模、<span class="mx">$k$</span>-代数同理 —— 于是它诱导出 <span class="mx">$\mathrm{Mon}(\mathcal{C}) \to \mathrm{Mon}(\mathcal{D})$</span> 等一串函子。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.monoid-object.html">幺半群对象</a> · <a href="../nodes/def.group-object.html">群对象与阿贝尔群对象</a></p>
+</li>
+<li class="an" id="prop.algebra-categories-colimits">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.algebra-categories-colimits.html">代数范畴的余极限</a><span class="an-en" lang="en">Colimits in algebraic categories</span><code>prop.algebra-categories-colimits</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal C\in\{\mathbf{Mon},\mathbf{Grp},\mathbf{Rng},G\text{-}\mathbf{Set},R\text{-}\mathbf{Mod},R\text{-}\mathbf{Alg}\}$</span>（各范畴按对应节点的约定）。则 <span class="mx">$\mathcal C$</span> 余完备：余积分别是自由积（<span class="mx">$\mathbf{Mon},\mathbf{Grp},\mathbf{Rng},R\text{-}\mathbf{Alg}$</span>）、不交并（<span class="mx">$G\text{-}\mathbf{Set}$</span>）、直和（<span class="mx">$R\text{-}\mathbf{Mod}$</span>）；余等化子分别是商幺半群、商群、商环、商 <span class="mx">$G$</span>-集、商模、商代数（取生成的同余或双边理想）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.universal-colimit.html">万有关系</a> + <a href="../nodes/def.product.html">积 / 余积</a> + <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> + <a href="../nodes/def.final-initial.html">终对象 / 始对象</a> + <a href="../nodes/def.monoid.html">幺半群</a> + <a href="../nodes/def.group.html">群</a> + <a href="../nodes/def.ring.html">环</a> + <a href="../nodes/def.category-of-g-sets.html">G-集范畴</a> + <a href="../nodes/def.module-category.html">模范畴</a> + <a href="../nodes/def.category-of-algebras.html">R-代数范畴</a> + <a href="../nodes/def.category-of-sets.html">集合范畴</a> <a class="pf" href="../proofs/imp.algebra-categories-colimits.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.category-of-groups.html">群范畴</a> · <a href="../nodes/def.category-of-monoids.html">幺半群范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.category-of-rings.html">环范畴</a> · <a href="../nodes/def.category-of-g-sets.html">G-集范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.category-of-algebras.html">R-代数范畴</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.universal-colimit.html">万有关系</a> · <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> · <a href="../nodes/def.final-initial.html">终对象 / 始对象</a> · <span class="more">+8</span></p>
+</li>
+<li class="an" id="ex.ab-of-categories">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.ab-of-categories.html">Ab(C) 的例子</a><span class="an-en" lang="en">Examples of abelian categories</span><code>ex.ab-of-categories</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><ul><li><span class="mx">$\mathrm{Ab}(\mathbf{Set}) = \mathbf{Ab}$</span>；</li><li><span class="mx">$\mathrm{Ab}(\mathbf{Top})$</span> = <strong>拓扑阿贝尔群</strong>；</li><li><span class="mx">$\mathrm{Ab}(\mathbf{Manifold})$</span> = 阿贝尔 Lie 群；</li><li><span class="mx">$\mathrm{Ab}(\mathbf{Grp}) = \mathbf{Ab}$</span>（群对象之间的运算是逐点的）；</li><li><span class="mx">$\mathrm{Ab}(\mathrm{Cond}) = \mathrm{CondAb}$</span>；</li><li><span class="mx">$\mathrm{Ab}(\widehat{\mathcal{C}})$</span> = 预层范畴里的阿贝尔群对象 <span class="mx">$\simeq$</span> 值在 <span class="mx">$\mathbf{Ab}$</span> 的预层。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> · <a href="../nodes/def.group-object.html">群对象与阿贝尔群对象</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">2</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.algebra-categories-limits.html">imp.algebra-categories-limits</a> <span class="pf-rel"><a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.product.html">积 / 余积</a> <span class="op">+</span> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> <span class="op">+</span> <a href="../nodes/def.final-initial.html">终对象 / 始对象</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.monoid.html">幺半群</a> <span class="op">+</span> <a href="../nodes/def.group.html">群</a> <span class="op">+</span> <a href="../nodes/def.ring.html">环</a> <span class="op">+</span> <a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">+</span> <a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/def.module.html">模</a> <span class="op">+</span> <a href="../nodes/def.algebra-over-ring.html">环上的代数</a> <span class="op">⟹</span> <a href="../nodes/prop.algebra-categories-limits.html">代数范畴里的极限与余极限</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.algebra-categories-colimits.html">imp.algebra-categories-colimits</a> <span class="pf-rel"><a href="../nodes/def.universal-colimit.html">万有关系</a> <span class="op">+</span> <a href="../nodes/def.product.html">积 / 余积</a> <span class="op">+</span> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> <span class="op">+</span> <a href="../nodes/def.final-initial.html">终对象 / 始对象</a> <span class="op">+</span> <a href="../nodes/def.monoid.html">幺半群</a> <span class="op">+</span> <a href="../nodes/def.group.html">群</a> <span class="op">+</span> <a href="../nodes/def.ring.html">环</a> <span class="op">+</span> <a href="../nodes/def.category-of-g-sets.html">G-集范畴</a> <span class="op">+</span> <a href="../nodes/def.module-category.html">模范畴</a> <span class="op">+</span> <a href="../nodes/def.category-of-algebras.html">R-代数范畴</a> <span class="op">+</span> <a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.algebra-categories-colimits.html">代数范畴的余极限</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cat.structure.html">← 单满、子对象与像</a><a href="./">目录 Atlas</a><a href="cat.yoneda.html">预层与米田 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

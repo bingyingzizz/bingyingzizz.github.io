@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>陪集构成划分 + 平移是双射 Lagrange · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：子群 ⟹ Lagrange 定理。第一步：左陪集是等价类。 在 G 上定义关系 g1 ∼ g2 :⟺ g1^-1 g2 ∈ H 。 它自反（ g^-1g = e ∈ H ）、对称（ g1^-1g2 ∈ H ⟹ (g1^-1g2)^-1 = g2^-1g1 ∈ H ）、传递（相乘仍属…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lagrange.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.group-action.html#proofs">群作用与置换</a><span class="sep">›</span><span aria-current="page">imp.lagrange</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lagrange</code></p>
+  <h1>陪集构成划分 + 平移是双射 <span class="mx">$\implies$</span> Lagrange</h1>
+  <p class="pf-rel big"><a href="../nodes/def.subgroup.html">子群</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subgroup.html">子群</a> <span class="an-en" lang="en">Subgroup</span> <code>def.subgroup</code>
+  <div class="an-stm"><p>设 <span class="mx">$(G, \cdot)$</span> 是群，<span class="mx">$H \subseteq G$</span>。称 <span class="mx">$H$</span> 是 <span class="mx">$G$</span> 的<strong>子群</strong>（记 <span class="mx">$H \le G$</span>），如果 <span class="mx">$H$</span> 在<strong>限制过来的运算</strong>下自己构成一个群 —— 也就是：</p><ul><li><span class="mx">$e \in H$</span>；</li><li><span class="mx">$a, b \in H \implies ab \in H$</span>（对运算封闭）；</li><li><span class="mx">$a \in H \implies a^{-1} \in H$</span>（对逆封闭）。</li></ul><p>（结合律是从 <span class="mx">$G$</span> 里继承的，不必重查。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="an-en" lang="en">Lagrange's theorem</span> <code>thm.lagrange</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群、<span class="mx">$H \le G$</span>。对 <span class="mx">$g \in G$</span> 记<strong>左陪集</strong> <span class="mx">$gH := \{\, gh : h \in H \,\}$</span>。则左陪集构成 <span class="mx">$G$</span> 的一个划分，每个左陪集与 <span class="mx">$H$</span> 等势，于是</p><div class="mx mx-d">$$|G| = [G : H] \cdot |H|, \qquad |H| \mid |G|$$</div><p>其中 <span class="mx">$[G : H] := |G|/|H|$</span> 叫 <span class="mx">$H$</span> 在 <span class="mx">$G$</span> 中的<strong>指数</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：左陪集是等价类。</strong> 在 <span class="mx">$G$</span> 上定义关系 <span class="mx">$g_1 \sim g_2 :\iff g_1^{-1} g_2 \in H$</span>。</p><p>它自反（<span class="mx">$g^{-1}g = e \in H$</span>）、对称（<span class="mx">$g_1^{-1}g_2 \in H \implies (g_1^{-1}g_2)^{-1} = g_2^{-1}g_1 \in H$</span>）、传递（相乘仍属 <span class="mx">$H$</span>），故是等价关系。</p><p>而</p><div class="mx mx-d">$$g_1 \sim g_2 \iff g_1^{-1} g_2 \in H \iff g_2 \in g_1 H,$$</div><p>所以等价类正是左陪集。等价类构成划分，故<strong>左陪集两两不交且覆盖 <span class="mx">$G$</span></strong>。</p><p><strong>第二步：每个左陪集与 <span class="mx">$H$</span> 等势。</strong> 映射 <span class="mx">$\varphi : H \to gH$</span>，<span class="mx">$h \mapsto gh$</span>，有逆 <span class="mx">$gh \mapsto h$</span>（良定义：<span class="mx">$gh_1 = gh_2 \implies h_1 = h_2$</span>）。故 <span class="mx">$|gH| = |H|$</span>。</p><p><strong>第三步：数个数。</strong> 设不同左陪集为 <span class="mx">$g_1H, \ldots, g_k H$</span>。由第一步 <span class="mx">$G = \bigsqcup_{i} g_i H$</span>，两边取基数并用第二步：</p><div class="mx mx-d">$$|G| = \sum_{i=1}^{k} |g_i H| = k \, |H|,$$</div><p>故 <span class="mx">$|H| \mid |G|$</span> 且 <span class="mx">$k = |G|/|H| = [G : H]$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 整个证明没有用到任何关于群结构的东西 —— 只用了「<span class="mx">$H$</span> 对乘法封闭且含逆」这两个子群条件。所以 Lagrange 是一条<strong>纯计数</strong>定理。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lagrange">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lagrange.html#e-imp.lagrange">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.group-action.html#proofs">群作用与置换 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lagrange.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>系数对称 Weingarten 变换自伴 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：第二基本形式对称 ⟹ Weingarten 变换。W(ej) = -dn(ej) = -∑icijei = ∑ihijei ，故 W 相对正交基 (e1, e2) 的矩阵就是 (hij) 。于是 ⟨ W(ei), ej⟩ = hij = hji = ⟨ ei, W(ej)⟩ , 即…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.dg-Wselfadj.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.surface.html#proofs">曲面论</a><span class="sep">›</span><span aria-current="page">imp.dg-Wselfadj</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dg-Wselfadj</code></p>
+  <h1>系数对称 <span class="mx">$\implies$</span> Weingarten 变换自伴</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.second-form-symmetric.html">第二基本形式对称</a> <span class="op">⟹</span> <a href="../nodes/def.weingarten-map.html">Weingarten 变换</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.second-form-symmetric.html">第二基本形式对称</a> <span class="an-en" lang="en">Symmetry of the Second Fundamental Form</span> <code>lem.second-form-symmetric</code>
+  <div class="an-stm"><p>在 <span class="mx">$e_{3} = n$</span> 的标架下记 <span class="mx">$\omega^{i}_{\ 3} = \sum_{j}c_{ij}\omega^{j}$</span>（<span class="mx">$i, j = 1,2$</span>）。则</p><div class="mx mx-d">$$c_{12} = c_{21}.$$</div><p>令 <span class="mx">$h_{ij} := -c_{ij}$</span>，则 <span class="mx">$(h_{ij})$</span> 也对称，于是</p><div class="mx mx-d">$$II = \sum_{i,j=1}^{2}h_{ij}\,\omega^{i}\omega^{j} = h_{11}(\omega^{1})^{2}+2h_{12}\omega^{1}\omega^{2}+h_{22}(\omega^{2})^{2}$$</div><p>是对称双线性形式（<span class="mx">$\omega^{i}\omega^{j}$</span> 指对称积）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.weingarten-map.html">Weingarten 变换</a> <span class="an-en" lang="en">Weingarten Map (Shape Operator)</span> <code>def.weingarten-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$e_{3} = n$</span>。<strong>Weingarten 变换</strong>定义为 Gauss 映射微分的相反数：</p><div class="mx mx-d">$$W(v) := -\mathrm{d}n(v) = -\mathrm{d}e_{3}(v),\qquad W\colon T_{p}S \to T_{p}S .$$</div><p>它确实落在切平面里（因为 <span class="mx">$\langle \mathrm{d}n(v), n\rangle = 0$</span>）。相对标架 <span class="mx">$e_{1}, e_{2}$</span>：</p><div class="mx mx-d">$$W(e_{j}) = \sum_{i=1}^{2}h_{ij}\,e_{i},\qquad h_{ij} := -c_{ij} = -\omega^{i}_{\ 3}(e_{j}),$$</div><p>并且 <span class="mx">$W$</span> 自伴：<span class="mx">$\langle W(v), w\rangle = \langle v, W(w)\rangle$</span>，即 <span class="mx">$(h_{ij})$</span> 对称。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$W(e_{j}) = -\mathrm{d}n(e_{j}) = -\sum_{i}c_{ij}e_{i} = \sum_{i}h_{ij}e_{i}$</span>，故 <span class="mx">$W$</span> 相对正交基 <span class="mx">$(e_{1}, e_{2})$</span> 的矩阵就是 <span class="mx">$(h_{ij})$</span>。于是</p><div class="mx mx-d">$$\langle W(e_{i}), e_{j}\rangle = h_{ij} = h_{ji} = \langle e_{i}, W(e_{j})\rangle ,$$</div><p>即 <span class="mx">$W$</span> 自伴。又 <span class="mx">$\langle \mathrm{d}n(v), n\rangle = \tfrac{1}{2}\,\mathrm{d}\langle n, n\rangle(v) = 0$</span>，所以 <span class="mx">$W$</span> 确实把切平面映进切平面（而不是映到法向上）。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dg-Wselfadj">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.weingarten-map.html#e-imp.dg-Wselfadj">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.surface.html#proofs">曲面论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dg-Wselfadj.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

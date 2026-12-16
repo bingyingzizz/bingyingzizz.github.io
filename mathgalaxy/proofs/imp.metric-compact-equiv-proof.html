@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧 列紧 完备且全有界 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：距离空间 + 紧 + 列紧 + 完备 + 全有界 + 勒贝格数 ⟹ 紧的三个等价刻画。记 d 为 X 上的度量。 (a) ⟹ (b)：设 X 紧而 (xn) 无收敛子列。则每点 x 有开球 B(x,rx) 只含有…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.metric-compact-equiv-proof.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metric.html#proofs">度量空间</a><span class="sep">›</span><span aria-current="page">imp.metric-compact-equiv-proof</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.metric-compact-equiv-proof</code></p>
+  <h1>紧 <span class="mx">$\iff$</span> 列紧 <span class="mx">$\iff$</span> 完备且全有界</h1>
+  <p class="pf-rel big"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/def.sequentially-compact.html">列紧</a> <span class="op">+</span> <a href="../nodes/def.complete.html">完备</a> <span class="op">+</span> <a href="../nodes/def.totally-bounded.html">全有界</a> <span class="op">+</span> <a href="../nodes/def.lebesgue-number.html">勒贝格数</a> <span class="op">⟹</span> <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">6</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-space.html">距离空间</a> <span class="an-en" lang="en">Metric space</span> <code>def.metric-space</code>
+  <div class="an-stm"><p><strong>距离空间</strong>是一对 (X, d)：<span class="mx">$X$</span> 是集合，<span class="mx">$d : X \times X \to [0, +\infty )$</span> 是 <span class="mx">$X$</span> 上的<strong>距离</strong>，满足</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact.html">紧</a> <span class="an-en" lang="en">Compact</span> <code>def.compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>拓扑空间</strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong>开覆盖</strong>都有有限子覆盖：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p>子集 <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配子空间拓扑后是紧空间。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sequentially-compact.html">列紧</a> <span class="an-en" lang="en">Sequentially compact</span> <code>def.sequentially-compact</code>
+  <div class="an-stm"><p>距离空间 <span class="mx">$(X, d)$</span> <strong>列紧</strong>（序列紧），当且仅当 <span class="mx">$X$</span> 中每个序列都有收敛到 <span class="mx">$X$</span> 中的子列：</p><div class="mx mx-d">$$\forall\{x_n\} \subseteq X,\ \exists\{x_{n_k}\},\ \exists x \in X : x_{n_k} \to x$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complete.html">完备</a> <span class="an-en" lang="en">Complete</span> <code>def.complete</code>
+  <div class="an-stm"><p>序列 <span class="mx">$\{x_{n}\}$</span> 是 <strong>Cauchy 列</strong>，当且仅当</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0, \exists N : m, n \ge N \implies d(x_m, x_n) &lt; \varepsilon$$</div><p>距离空间 <span class="mx">$(X, d)$</span> <strong>完备</strong>，当且仅当 <span class="mx">$X$</span> 中每个 Cauchy 列都在 <span class="mx">$X$</span> 中收敛：</p><div class="mx mx-d">$$\{x_n\}\ \text{Cauchy} \implies \exists x \in X : x_n \to x$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.totally-bounded.html">全有界</a> <span class="an-en" lang="en">Totally bounded</span> <code>def.totally-bounded</code>
+  <div class="an-stm"><p>距离空间 <span class="mx">$(X, d)$</span> <strong>全有界</strong>（也叫<strong>预紧</strong>），当且仅当对每个 <span class="mx">$\varepsilon &gt; 0$</span> 都存在<strong>有限的 <span class="mx">$\varepsilon$</span>-网</strong>：</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lebesgue-number.html">勒贝格数</a> <span class="an-en" lang="en">Lebesgue Number</span> <code>def.lebesgue-number</code>
+  <div class="an-stm"><p><strong>要解决什么问题</strong>：紧性只保证「每个开覆盖有有限子覆盖」，但<strong>没说每个点周围能有多小</strong>。连续性的 <span class="mx">$\varepsilon$</span>-论证需要「存在一个统一的尺度 <span class="mx">$\delta$</span>，使任何直径小于 <span class="mx">$\delta$</span> 的集合都落在某个覆盖成员里」—— 这就是勒贝格数。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="an-en" lang="en">Heine-Borel</span> <code>thm.metric-compact-equiv</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是距离空间，度量记作 <span class="mx">$d$</span>。则以下三条<strong>彼此等价</strong>：</p><ul><li>(a) <span class="mx">$X$</span> <strong>紧</strong>：每个开覆盖有有限子覆盖；</li><li>(b) <span class="mx">$X$</span> <strong>列紧</strong>：每个序列都有收敛（于 <span class="mx">$X$</span> 中）的子列；</li><li>(c) <span class="mx">$X$</span> <strong>完备且全有界</strong>。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$d$</span> 为 <span class="mx">$X$</span> 上的度量。</p><p><strong>(a)<span class="mx">$\implies$</span>(b)</strong>：设 <span class="mx">$X$</span> 紧而 <span class="mx">$(x_n)$</span> 无收敛子列。则每点 <span class="mx">$x$</span> 有开球 <span class="mx">$B(x,r_x)$</span> 只含有限多个 <span class="mx">$x_n$</span>（否则取 <span class="mx">$r=1/k$</span> 可抽出收敛于 <span class="mx">$x$</span> 的子列）。这些球覆盖 <span class="mx">$X$</span>，紧性给有限子覆盖，故 <span class="mx">$(x_n)$</span> 只有有限多项，矛盾。</p><p><strong>(b)<span class="mx">$\implies$</span>(c)</strong>：完备性——若 <span class="mx">$(x_n)$</span> 是 Cauchy 列，列紧给收敛子列 <span class="mx">$x_{n_k}\to x$</span>；对 <span class="mx">$\varepsilon&gt;0$</span> 取 <span class="mx">$N$</span> 使 <span class="mx">$m,n\ge N$</span> 时 <span class="mx">$d(x_m,x_n)&lt;\varepsilon/2$</span>，再取 <span class="mx">$k$</span> 使 <span class="mx">$n_k\ge N$</span> 且 <span class="mx">$d(x_{n_k},x)&lt;\varepsilon/2$</span>，则 <span class="mx">$n\ge N$</span> 时 <span class="mx">$d(x_n,x)&lt;\varepsilon$</span>。全有界性——若某 <span class="mx">$\varepsilon&gt;0$</span> 不能用有限个 <span class="mx">$\varepsilon$</span>-球覆盖，归纳取 <span class="mx">$x_{n+1}\notin\bigcup_{k\le n}B(x_k,\varepsilon)$</span>，则 <span class="mx">$m\ne n$</span> 时 <span class="mx">$d(x_m,x_n)\ge\varepsilon$</span>，此列无 Cauchy 子列，与 (b) 矛盾。</p><p><strong>(c)<span class="mx">$\implies$</span>(a)</strong>：先证 Lebesgue 数引理：对开覆盖 <span class="mx">$\mathcal U$</span>，存在 <span class="mx">$\varepsilon&gt;0$</span> 使每个 <span class="mx">$\varepsilon$</span>-球含于某个 <span class="mx">$U\in\mathcal U$</span>。否则对每个 <span class="mx">$n$</span> 取 <span class="mx">$x_n$</span> 使 <span class="mx">$B(x_n,1/n)$</span> 不含于任何 <span class="mx">$U$</span>；全有界给 Cauchy 子列（从而收敛子列）<span class="mx">$x_{n_k}\to x$</span>，取 <span class="mx">$U_0\ni x$</span> 与 <span class="mx">$r&gt;0$</span> 使 <span class="mx">$B(x,r)\subseteq U_0$</span>；<span class="mx">$k$</span> 充分大时 <span class="mx">$d(x_{n_k},x)&lt;r/2$</span>、<span class="mx">$1/n_k&lt;r/2$</span>，于是 <span class="mx">$B(x_{n_k},1/n_k)\subseteq B(x,r)\subseteq U_0$</span>，矛盾。</p><p>取上述 <span class="mx">$\varepsilon$</span>，用全有界性取有限 <span class="mx">$\varepsilon$</span>-网 <span class="mx">$y_1,\ldots,y_m$</span>，并取 <span class="mx">$U_i\in\mathcal U$</span> 使 <span class="mx">$B(y_i,\varepsilon)\subseteq U_i$</span>。对任意 <span class="mx">$x\in X$</span> 有 <span class="mx">$d(x,y_i)&lt;\varepsilon$</span> 的 <span class="mx">$i$</span>，故 <span class="mx">$x\in B(y_i,\varepsilon)\subseteq U_i$</span>。于是 <span class="mx">$U_1,\ldots,U_m$</span> 覆盖 <span class="mx">$X$</span>，<span class="mx">$X$</span> 紧。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>紧性、列紧性与完备+全有界是同一性质的不同表述；证明用到 Lebesgue 数引理，各概念同处基础层，故本边不参与分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.metric-compact-equiv-proof">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.metric-compact-equiv.html#e-imp.metric-compact-equiv-proof">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metric.html#proofs">度量空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.metric-compact-equiv-proof.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

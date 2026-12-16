@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>链式法则 与 交换 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：外微分（欧氏开集） ⟹ 拉回（开集间）。只需验证 ω = f dx^I ，再用线性拼起来。由已证的保楔积与 F^astf = f∘ F ： F^ast(dω) = F^ast(∑j∂jf dx^j∧dx^I) = ∑j(∂jf∘ F) dF^j∧dF^I. 另一方面 d(F^ast…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-pullback-d.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">imp.tu-pullback-d</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-pullback-d</code></p>
+  <h1>链式法则 <span class="mx">$+$</span> <span class="mx">$\mathrm{d}^{2}=0$</span> <span class="mx">$\implies$</span> <span class="mx">$F^{\ast}$</span> 与 <span class="mx">$\mathrm{d}$</span> 交换</h1>
+  <p class="pf-rel big"><a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="op">⟹</span> <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="an-en" lang="en">Exterior Derivative: Coordinate Formula on Euclidean Open Sets</span> <code>def.exterior-derivative</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给形式配一个导数，把 <span class="mx">$k$</span>-形式送到 <span class="mx">$(k+1)$</span>-形式，并满足 <span class="mx">$\mathrm{d}^{2} = 0$</span> —— 这一步把微积分写成不依赖坐标的样子。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a> <span class="an-en" lang="en">Pullback: Between Open Sets</span> <code>prop.pullback-forms</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把形式沿着光滑映射「搬回去」—— 这是形式特有的能力（向量场只能正着推），也是「<span class="mx">$\mathrm{d}$</span> 与坐标无关」的正式说法。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>只需验证 <span class="mx">$\omega = f\,\mathrm{d}x^{I}$</span>，再用线性拼起来。由已证的保楔积与 <span class="mx">$F^{\ast}f = f\circ F$</span>：</p><div class="mx mx-d">$$F^{\ast}(\mathrm{d}\omega) = F^{\ast}\Bigl(\sum_{j}\partial_{j}f\ \mathrm{d}x^{j}\wedge\mathrm{d}x^{I}\Bigr) = \sum_{j}(\partial_{j}f\circ F)\ \mathrm{d}F^{j}\wedge\mathrm{d}F^{I}.$$</div><p>另一方面</p><div class="mx mx-d">$$\mathrm{d}(F^{\ast}\omega) = \mathrm{d}\bigl((f\circ F)\,\mathrm{d}F^{I}\bigr) = \mathrm{d}(f\circ F)\wedge\mathrm{d}F^{I}+(f\circ F)\,\mathrm{d}\bigl(\mathrm{d}F^{I}\bigr).$$</div><p>第二项为零：每个 <span class="mx">$\mathrm{d}F^{j}$</span> 都是恰当形式（<span class="mx">$\mathrm{d}F^{j} = \mathrm{d}(F^{j})$</span>），而 <span class="mx">$\mathrm{d}^{2} = 0$</span>，故 <span class="mx">$\mathrm{d}(\mathrm{d}F^{I}) = 0$</span>。第一项用链式法则</p><div class="mx mx-d">$$\mathrm{d}(f\circ F) = \sum_{j}(\partial_{j}f\circ F)\,\mathrm{d}F^{j} ,$$</div><p>代回即与上式相同（注意 <span class="mx">$\mathrm{d}F^{I} = \mathrm{d}F^{i_{1}}\wedge\cdots\wedge\mathrm{d}F^{i_{k}}$</span> 与 <span class="mx">$F^{\ast}\mathrm{d}x^{I}$</span> 是同一个东西）。∎</p><p>⭐ 唯一的实质内容是<strong>链式法则 + <span class="mx">$\mathrm{d}^{2}=0$</span></strong> 这两条；所有「<span class="mx">$\mathrm{d}$</span> 与坐标无关」的说法最终都归结到这里。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-pullback-d">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.pullback-forms.html#e-imp.tu-pullback-d">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-pullback-d.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

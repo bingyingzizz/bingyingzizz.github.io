@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可除的定义 商仍可除 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可除群 ⟹ 可除群的商。记 π : D → D/H 。给定 x ∈ D/H 与 n ≠ 0 ，取代表 x ∈ D ；由 D 可除，存在 y ∈ D 使 n y = x 。于是 n y = n y = x, 即 n · : D/H → D/H 满 ✓。对一切 n ≠ 0 成立，故 D…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.divisible-quotient.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.injective.html#proofs">内射模与可除群</a><span class="sep">›</span><span aria-current="page">imp.divisible-quotient</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.divisible-quotient</code></p>
+  <h1>可除的定义 <span class="mx">$\implies$</span> 商仍可除</h1>
+  <p class="pf-rel big"><a href="../nodes/def.divisible-group.html">可除群</a> <span class="op">⟹</span> <a href="../nodes/prop.divisible-quotient.html">可除群的商</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.divisible-group.html">可除群</a> <span class="an-en" lang="en">Divisible Group</span> <code>def.divisible-group</code>
+  <div class="an-stm"><p>阿贝尔群 <span class="mx">$D$</span> 叫<strong>可除的</strong>（divisible），如果对每个 <span class="mx">$d \in D$</span> 与每个 <span class="mx">$0 \ne n \in \mathbb{Z}$</span>，方程</p><div class="mx mx-d">$$n x = d$$</div><p>在 <span class="mx">$D$</span> 中有解；等价地：乘法映射 <span class="mx">$n \cdot : D \to D$</span> 对每个 <span class="mx">$n \ne 0$</span> 都<strong>满射</strong>。</p><p><span class="mx">$\mathbb{Z}$</span>-模就是阿贝尔群（<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="#" title="prop.zmod-is-ab">Z-模就是阿贝尔群</a>），所以「可除群」正是「可除 <span class="mx">$\mathbb{Z}$</span>-模」，它也可以对任意环上的模照搬定义（把 <span class="mx">$\mathbb{Z}$</span> 换成 <span class="mx">$R$</span>、<span class="mx">$n$</span> 换成非零因子）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.divisible-quotient.html">可除群的商</a> <span class="an-en" lang="en">Quotients of Divisible Groups</span> <code>prop.divisible-quotient</code>
+  <div class="an-stm"><p>若 <span class="mx">$D$</span> 是可除群、<span class="mx">$H \subseteq D$</span> 是子群，则 <span class="mx">$D/H$</span> 可除。</p><p>（同一条论证对任意环上的可除模成立；在 <span class="mx">$\mathbb{Z}$</span> 上「可除」即「内射」，所以这同时说明 <span class="mx">$\mathbb{Z}$</span>-模里内射对象的商仍内射。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$\pi : D \to D/H$</span>。给定 <span class="mx">$\bar{x} \in D/H$</span> 与 <span class="mx">$n \ne 0$</span>，取代表 <span class="mx">$x \in D$</span>；由 <span class="mx">$D$</span> 可除，存在 <span class="mx">$y \in D$</span> 使 <span class="mx">$n y = x$</span>。于是</p><div class="mx mx-d">$$n \bar{y} = \overline{n y} = \bar{x},$$</div><p>即 <span class="mx">$n \cdot : D/H \to D/H$</span> 满 ✓。对一切 <span class="mx">$n \ne 0$</span> 成立，故 <span class="mx">$D/H$</span> 可除 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>对比：可除群的<strong>子群</strong>不必可除（<span class="mx">$\mathbb{Z} \subseteq \mathbb{Q}$</span>）。所以「可除」对商封闭、对子不封闭。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.divisible-quotient">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.divisible-quotient.html#e-imp.divisible-quotient">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.injective.html#proofs">内射模与可除群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.divisible-quotient.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

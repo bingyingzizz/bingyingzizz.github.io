@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>层上同调（Sheaf Cohomology）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="层上同调 / Sheaf Cohomology：44 个概念。把导出函子开到层上： H^n(X, M) = R^nΓ(X, M) → Čech 上同调（便宜的算法）→ Cartan–Leray 谱序列把它们接起来 → 无环层 → 拓扑斯态射的导出函子。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.sheafcoh.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">层上同调</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>层上同调 <span lang="en">Sheaf Cohomology</span></h1>
+  <p class="lede">把导出函子开到层上：<span class="mx">$H^{n}(X, M) = R^{n}\Gamma(X, M)$</span> → Čech 上同调（便宜的算法）→ Cartan–Leray 谱序列把它们接起来 → 无环层 → 拓扑斯态射的导出函子。</p>
+  <p class="at-meta"><code>hom.sheafcoh</code> · 44 个概念 concepts · 24 个证明页 proof pages ·
+    <a href="../#c=hom.sheafcoh">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.etale-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.etale-space.html">étale 空间</a><span class="an-en" lang="en">Étale Space</span><code>def.etale-space</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。</p><p>连续映射 <span class="mx">$p : E \to X$</span> 叫 <strong>étale 映射</strong>（局部同胚），如果每个 <span class="mx">$e \in E$</span> 都有开邻域 <span class="mx">$V \ni e$</span> 使得 <span class="mx">$p(V)$</span> 是 <span class="mx">$X$</span> 中的开集、且 <span class="mx">$p|_{V} : V \to p(V)$</span> 是同胚。</p><p>此时 <span class="mx">$(E, p)$</span> 叫 <span class="mx">$X$</span> 上的一个 <strong>étale 空间</strong>（espace étalé）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.continuous-map.html">连续映射</a></p>
+</li>
+<li class="an" id="def.cech-complex">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cech-complex.html">Čech 复形</a><span class="an-en" lang="en">Čech complex</span><code>def.cech-complex</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是<strong>有纤维积</strong>的景，<span class="mx">$\mathfrak{X}=(X_{i}\to X)_{i\in I}$</span> 是 <span class="mx">$X\in\mathcal{C}$</span> 上的覆盖，<span class="mx">$M$</span> 是阿贝尔预层。<span class="mx">$\mathfrak{X}$</span> 的 <strong>Čech 复形</strong> <span class="mx">$\check{C}^{\bullet}(\mathfrak{X},M)$</span> 是上链复形</p><div class="mx mx-d">$$\check{C}^{n}(\mathfrak{X},M)=\prod_{i_{0}&lt;\cdots&lt;i_{n}}\Gamma\bigl(X_{i_{0}}\times_{X}\cdots\times_{X}X_{i_{n}},\,M\bigr),$$</div><p>微分 <span class="mx">$d^{n}=\sum_{k=0}^{n+1}(-1)^{k}(\text{第 }k\text{ 个面拉回})$</span>，且 <span class="mx">$d^{n+1}d^{n}=0$</span>。对预层复形 <span class="mx">$M^{\bullet}$</span>，取相应双复形的总复形。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cochain-complex.html">上链复形</a></p>
+</li>
+<li class="an" id="def.etale-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.etale-sheaf.html">étale 层</a><span class="an-en" lang="en">Étale Sheaf</span><code>def.etale-sheaf</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是概形。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.sheaf.html">层</a></p>
+</li>
+<li class="an" id="def.fine-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.fine-sheaf.html">细层</a><span class="an-en" lang="en">Fine sheaf</span><code>def.fine-sheaf</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是仿紧 Hausdorff 空间，<span class="mx">$\mathcal{F}$</span> 是 <span class="mx">$X$</span> 上的阿贝尔群层。称 <span class="mx">$\mathcal{F}$</span> 为<strong>细层</strong>，如果 <span class="mx">$\mathcal{F}$</span> 具有局部有限单位分解作用：对 <span class="mx">$X$</span> 的任意局部有限开覆盖 <span class="mx">$\{U_{i}\}$</span>，存在层自同态 <span class="mx">$\eta_{i}:\mathcal{F}\to\mathcal{F}$</span>，满足 <span class="mx">$\operatorname{supp}\eta_{i}\subseteq U_{i}$</span> 且局部有限和 <span class="mx">$\sum_{i}\eta_{i}=\operatorname{id}_{\mathcal{F}}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf.html">层</a> · <a href="../nodes/def.partition-of-unity.html">单位分解</a></p>
+</li>
+<li class="an" id="def.flabby-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.flabby-sheaf.html">松弛层</a><span class="an-en" lang="en">Flabby sheaf</span><code>def.flabby-sheaf</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间，<span class="mx">$\mathcal{F}$</span> 是 <span class="mx">$X$</span> 上的阿贝尔群层。称 <span class="mx">$\mathcal{F}$</span> 为<strong>松弛层</strong>（或<strong>软弛层</strong>、flabby sheaf），如果对任意开集 <span class="mx">$U\subseteq X$</span>，限制映射 <span class="mx">$\Gamma(X,\mathcal{F})\to\Gamma(U,\mathcal{F})$</span> 是满射：即每个开集上的截面都能延拓为全空间上的截面。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf.html">层</a></p>
+</li>
+<li class="an" id="def.skyscraper-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.skyscraper-sheaf.html">天际线层</a><span class="an-en" lang="en">Skyscraper Sheaf</span><code>def.skyscraper-sheaf</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群，<span class="mx">$i_{x} : \{x\} \hookrightarrow X$</span> 是含入。<strong><span class="mx">$x$</span> 处取值 <span class="mx">$A$</span> 的天际线层</strong>（skyscraper sheaf）是推前层</p><div class="mx mx-d">$$i_{x,*}A : \quad U \;\longmapsto\; \begin{cases} A, &amp; x \in U, \\ 0, &amp; x \notin U . \end{cases}$$</div><p>限制映射：<span class="mx">$x \in U \subseteq V$</span> 时是 <span class="mx">$\mathrm{id}_{A}$</span>，其余情形是零映射。等价地，<span class="mx">$i_{x,*}A$</span> 是把 <span class="mx">$A$</span> <strong>架在单点</strong> <span class="mx">$x$</span> 上、别处一点也不留的层。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf.html">层</a></p>
+</li>
+<li class="an" id="def.cech-cohomology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cech-cohomology.html">Čech 上同调</a><span class="an-en" lang="en">Čech Cohomology</span><code>def.cech-cohomology</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔预层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它的第 <span class="mx">$n$</span> 个 <strong>Čech 上同调群</strong>是</p><div class="mx mx-d">$$\check{H}^{n}(X, M^{\bullet}) := \Gamma\bigl(X,\ \check{H}^{n}(M^{\bullet})\bigr).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cech-complex.html">Čech 复形</a> · <a href="../nodes/def.cech-functor.html">Čech 函子</a></p>
+</li>
+<li class="an" id="def.sheaf-cohomology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.sheaf-cohomology.html">层上同调</a><span class="an-en" lang="en">Sheaf cohomology</span><code>def.sheaf-cohomology</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它在 <span class="mx">$X$</span> 上的<strong>第 <span class="mx">$n$</span> 个上同调群</strong>是</p><div class="mx mx-d">$$H^{n}(X, M^{\bullet}) := R^{n}\Gamma(X, M^{\bullet}),$$</div><p>其中 <span class="mx">$\Gamma(X, -)$</span> 是 <span class="mx">$X$</span> 处的<strong>截面函子</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.section-functor.html">截面函子</a> · <a href="../nodes/def.right-derived-functor.html">右导出函子</a></p>
+</li>
+<li class="an" id="prop.etale-sheaf-examples">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.etale-sheaf-examples.html">étale 层的例子</a><span class="an-en" lang="en">Examples of Étale Sheaves</span><code>prop.etale-sheaf-examples</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是概形。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.etale-sheaf.html">étale 层</a> + <a href="../nodes/def.etale-space.html">étale 空间</a> <a class="pf" href="../proofs/imp.etale-examples.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.etale-sheaf.html">étale 层</a></p>
+</li>
+<li class="an" id="prop.skyscraper-stalks">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a><span class="an-en" lang="en">Stalks of a Skyscraper Sheaf</span><code>prop.skyscraper-stalks</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群。则天际线层 <span class="mx">$i_{x,*}A$</span> 在 <span class="mx">$y \in X$</span> 处的茎是</p><div class="mx mx-d">$$(i_{x,*}A)_{y} \;=\; \begin{cases} A, &amp; y \in \overline{\{x\}}, \\ 0, &amp; y \notin \overline{\{x\}} . \end{cases}$$</div><p>特别地 <span class="mx">$(i_{x,*}A)_{x} = A$</span>；若 <span class="mx">$X$</span> 是 <span class="mx">$T_{1}$</span> 空间（Hausdorff 就够），则 <span class="mx">$y \ne x$</span> 时 <span class="mx">$(i_{x,*}A)_{y} = 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.skyscraper-sheaf.html">天际线层</a> <a class="pf" href="../proofs/imp.skyscraper-stalks.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.skyscraper-sheaf.html">天际线层</a></p>
+</li>
+<li class="an" id="cor.homotopy-invariant-cohomology">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.homotopy-invariant-cohomology.html">层上同调是同伦不变量</a><span class="an-en" lang="en">Sheaf Cohomology Is a Homotopy Invariant</span><code>cor.homotopy-invariant-cohomology</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>常值</strong>阿贝尔群。</p><ol><li value="1">若 <span class="mx">$f \simeq g : X \to Y$</span> 是<strong>同伦</strong>的连续映射，则 <span class="mx">$f$</span> 与 <span class="mx">$g$</span> 诱导的上同调映射相同；</li><li value="2">若 <span class="mx">$f : X \to Y$</span> 是<strong>同伦等价</strong>，则 <span class="mx">$H^{n}(Y, M) \cong H^{n}(X, M)$</span>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> + <a href="../nodes/def.homotopy.html">同伦</a> + <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <a class="pf" href="../proofs/imp.homotopy-invariant-cohomology.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> · <a href="../nodes/def.homotopy.html">同伦</a></p>
+</li>
+<li class="an" id="def.acyclic-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.acyclic-sheaf.html">无环层</a><span class="an-en" lang="en">Acyclic sheaf</span><code>def.acyclic-sheaf</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>景 <span class="mx">$\mathcal{C}$</span> 上的阿贝尔层 <span class="mx">$M$</span> 叫<strong>无环的</strong>，如果 <span class="mx">$H^{n}(M) = 0$</span> 对一切 <span class="mx">$n \ne 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="method.simplicial-cohomology">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/method.simplicial-cohomology.html">单纯方法算层上同调</a><span class="an-en" lang="en">Simplicial Method for Sheaf Cohomology</span><code>method.simplicial-cohomology</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的阿贝尔层，<span class="mx">$X \in \mathcal{C}$</span>。取 <span class="mx">$M$</span> 的一个<strong>超覆盖</strong>（即一个复形 <span class="mx">$F_{\bullet} \to M$</span>，其中每个 <span class="mx">$F_{n}$</span> 是若干可表层的直和，且增广后处处正合）。则 <span class="mx">$M$</span> 的上同调等于「逐层取截面」得到的<strong>单纯阿贝尔群</strong>的同伦群：</p><div class="mx mx-d">$$H^{n}(X,\ M) \cong \pi^{n}\bigl(\Gamma(X,\ F_{\bullet})\bigr).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.cech-complex.html">Čech 复形</a> + <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> + <a href="../nodes/def.injective-module.html">内射模</a> + <a href="../nodes/def.simplex-category.html">单纯形范畴</a> <a class="pf" href="../proofs/imp.simplicial-cohomology.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> · <a href="../nodes/def.simplicial.html">单纯对象</a> · <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a></p>
+</li>
+<li class="an" id="prop.cech-as-colim">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cech-as-colim.html">Čech 上同调是沿覆盖筛的余极限</a><span class="an-en" lang="en">Čech Cohomology as a Colimit</span><code>prop.cech-as-colim</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$M$</span> 是阿贝尔预层，则 <span class="mx">$\check{H}^{n}(X, M) = \varinjlim_{R \in J(X)} H^{n}(R, M)$</span>（沿 <span class="mx">$X$</span> 上所有覆盖筛 <span class="mx">$R$</span> 取滤过余极限）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> + <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> + <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a> <a class="pf" href="../proofs/imp.cech-as-colim.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> · <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a></p>
+</li>
+<li class="an" id="prop.cech-interval-vanishing">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cech-interval-vanishing.html">区间上没有高阶 Čech 上同调</a><span class="an-en" lang="en">Čech Cohomology of an Interval</span><code>prop.cech-interval-vanishing</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$[0,1]$</span> 上的<strong>常</strong>阿贝尔群。则</p><div class="mx mx-d">$$\check{H}^{n}\bigl([0,1],\ M\bigr) = 0 \qquad (n \ne 0).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a></p>
+</li>
+<li class="an" id="prop.cech-section-vanishing">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cech-section-vanishing.html">带截面的覆盖上 Čech 零调</a><span class="an-en" lang="en">Covers with Sections Have Acyclic Čech Complexes</span><code>prop.cech-section-vanishing</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$X_{0} \xrightarrow{\ p\ } X$</span> 是态射且<strong>有截面</strong> <span class="mx">$s$</span>（<span class="mx">$p s = 1_{X}$</span>）。记</p><div class="mx mx-d">$$X_{n} := X_{0} \times_{X} \cdots \times_{X} X_{0},$$</div><p>（共 <span class="mx">$n+1$</span> 个因子。）</p><p>则对 <span class="mx">$\mathcal{T}$</span> 中任何阿贝尔群 <span class="mx">$M$</span>，增广 Čech 复形 <span class="mx">$\check{C}^{\bullet}\bigl((X_{0} \to X)^{+}, M\bigr)$</span> 是<strong>同伦平凡</strong>的；特别地</p><div class="mx mx-d">$$\check{H}^{n}\bigl((X_{0} \to X),\ M\bigr) = 0 \qquad (n &gt; 0).$$</div><p>同伦的形状是 <span class="mx">$f \mapsto f \circ s^{n}$</span>，其中 <span class="mx">$s^{n} : X_{n} \to X_{n+1}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.topos.html">拓扑斯</a> + <a href="../nodes/def.cech-functor.html">Čech 函子</a> + <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <a class="pf" href="../proofs/imp.cech-section-vanishing.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cech-functor.html">Čech 函子</a> · <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> · <a href="../nodes/def.topos.html">拓扑斯</a></p>
+</li>
+<li class="an" id="prop.chaus-cech-eq-h">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.chaus-cech-eq-h.html">紧 Hausdorff 上 Čech 就是上同调</a><span class="an-en" lang="en">Čech Cohomology on Compact Hausdorff Spaces</span><code>prop.chaus-cech-eq-h</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$X$</span> 是<strong>紧 Hausdorff</strong> 空间，则 <span class="mx">$\check{H}^{n}(X, M) = H^{n}(X, M)$</span>（对一切阿贝尔层 <span class="mx">$M$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> + <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <a class="pf" href="../proofs/imp.chaus-cech-eq-h.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> · <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="prop.cohomology-functoriality">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cohomology-functoriality.html">上同调的函子性</a><span class="an-en" lang="en">Functoriality of Cohomology</span><code>prop.cohomology-functoriality</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : \mathcal{T} \to \mathcal{T}'$</span> 是拓扑斯态射。则对 <span class="mx">$X' \in \mathcal{T}'$</span> 与复形 <span class="mx">$M^{\bullet}$</span>，存在<strong>典范映射</strong></p><div class="mx mx-d">$$H^{n}\bigl(X',\ M^{\bullet}\bigr) \longrightarrow H^{n}\bigl(f^{-1}(X'),\ f^{-1}M^{\bullet}\bigr).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="prop.cohomology-of-coproduct">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cohomology-of-coproduct.html">上同调与不交并</a><span class="an-en" lang="en">Cohomology of a Coproduct</span><code>prop.cohomology-of-coproduct</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$(X_{i})_{i \in I}$</span> 是一族对象，<span class="mx">$M$</span> 是 <span class="mx">$\mathcal{T}$</span> 中的阿贝尔群。则对一切 <span class="mx">$n \ge 0$</span></p><div class="mx mx-d">$$H^{n}\Bigl(\coprod_{i \in I} X_{i},\ M\Bigr) \;\cong\; \prod_{i \in I} H^{n}(X_{i},\ M).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> + <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <a class="pf" href="../proofs/imp.cohomology-of-coproduct.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> · <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a></p>
+</li>
+<li class="an" id="prop.cohomology-presheaf-H">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cohomology-presheaf-H.html">层化不改变导出的整体截面</a><span class="an-en" lang="en">Derived Global Sections Depend Only on the Associated Sheaf</span><code>prop.cohomology-presheaf-H</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$M^{\bullet}$</span> 是阿贝尔层复形，<span class="mx">$\mathcal{H}$</span> 记「把阿贝尔层当预层看」的含入函子。则</p><div class="mx mx-d">$$\Gamma\bigl(X,\ R\mathcal{H}(M^{\bullet})\bigr) \;=\; R\Gamma\bigl(X,\ M^{\bullet}\bigr), \qquad \Gamma\bigl(X,\ \mathcal{H}^{n}(M^{\bullet})\bigr) \;=\; H^{n}\bigl(X,\ M^{\bullet}\bigr).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="prop.cohomology-via-associated-sheaf">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cohomology-via-associated-sheaf.html">用关联层算上同调</a><span class="an-en" lang="en">Cohomology via the Associated Sheaf</span><code>prop.cohomology-via-associated-sheaf</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$\underline{X} = h_{X}^{\#}$</span> 是它的<strong>关联层</strong>。则</p><div class="mx mx-d">$$\mathrm{R}\Gamma\bigl(X,\ M^{\bullet}\bigr) \;=\; \mathrm{R}\Gamma\bigl(\underline{X},\ M^{\bullet}\bigr), \qquad \mathrm{H}^{n}\bigl(\underline{X},\ M^{\bullet}\bigr) = \mathrm{H}^{n}\bigl(X,\ M^{\bullet}\bigr).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="prop.filtered-limit-cohomology">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.filtered-limit-cohomology.html">滤过极限的上同调</a><span class="an-en" lang="en">Cohomology of a Filtered Limit</span><code>prop.filtered-limit-cohomology</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$X = \varprojlim_{i \in I} X_{i}$</span> 是紧 Hausdorff 空间的<strong>滤过极限</strong>（过渡映射满）、<span class="mx">$M$</span> 是<strong>常值</strong>阿贝尔群，则</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.filtered-category.html">滤过范畴</a> · <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a></p>
+</li>
+<li class="an" id="prop.higher-cohomology-presheaf-zero">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.higher-cohomology-presheaf-zero.html">高次上同调预层的关联层为零</a><span class="an-en" lang="en">Higher Cohomology Presheaves Sheafify to Zero</span><code>prop.higher-cohomology-presheaf-zero</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的阿贝尔层、<span class="mx">$n \ne 0$</span>。则预层</p><div class="mx mx-d">$$U \longmapsto H^{n}(U,\ M)$$</div><p>的<strong>关联层为零</strong>：它的层化是零层。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="prop.presheaf-representable-acyclic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.presheaf-representable-acyclic.html">预层在可表示对象上没有高次上同调</a><span class="an-en" lang="en">Representable Presheaves Are Acyclic</span><code>prop.presheaf-representable-acyclic</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是任意范畴、<span class="mx">$\widehat{\mathcal{C}}$</span> 配标准拓扑，<span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$M$</span> 是 <span class="mx">$\widehat{\mathcal{C}}$</span> 上的阿贝尔<strong>预层</strong>。则</p><div class="mx mx-d">$$H^{n}\bigl(h_{X},\ M\bigr) = 0 \qquad (n &gt; 0).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.presheaf.html">预层</a> + <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> + <a href="../nodes/def.exact-functor.html">正合函子</a> + <a href="../nodes/lem.yoneda.html">米田引理</a> <a class="pf" href="../proofs/imp.presheaf-representable-acyclic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.presheaf.html">预层</a> · <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="prop.skyscraper-injective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.skyscraper-injective.html">天际线层是内射层</a><span class="an-en" lang="en">Skyscraper Sheaves Are Injective</span><code>prop.skyscraper-injective</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群。若 <span class="mx">$A$</span> 在 <span class="mx">$\mathbf{Ab}$</span> 中是<strong>内射对象</strong>（即 <span class="mx">$A$</span> 是可除群），则天际线层 <span class="mx">$i_{x,*}A$</span> 在阿贝尔层范畴 <span class="mx">$\mathbf{Ab}(X)$</span> 中是<strong>内射对象</strong>。</p><p>反过来，若 <span class="mx">$i_{x,*}A$</span> 在 <span class="mx">$\mathbf{Ab}(X)$</span> 中内射，则 <span class="mx">$A$</span> 在 <span class="mx">$\mathbf{Ab}$</span> 中内射。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.skyscraper-sheaf.html">天际线层</a> + <a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a> <a class="pf" href="../proofs/imp.skyscraper-injective.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.skyscraper-sheaf.html">天际线层</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="def.soft-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.soft-sheaf.html">软层</a><span class="an-en" lang="en">Soft sheaf</span><code>def.soft-sheaf</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间，<span class="mx">$\mathcal{F}$</span> 是 <span class="mx">$X$</span> 上的阿贝尔群层。称 <span class="mx">$\mathcal{F}$</span> 为<strong>软层</strong>，如果对任意闭集 <span class="mx">$A\subseteq X$</span>，限制映射 <span class="mx">$\Gamma(X,\mathcal{F})\to\Gamma(A,\mathcal{F})$</span> 是满射：即闭集上的每个截面都能延拓为全空间上的截面。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf.html">层</a> · <a href="../nodes/def.acyclic-sheaf.html">无环层</a> · <a href="../nodes/def.paracompact.html">仿紧空间</a></p>
+</li>
+<li class="an" id="lem.covering-free-acyclic">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.covering-free-acyclic.html">覆盖给出的自由复形零调</a><span class="an-en" lang="en">The Free Complex of a Cover Is Acyclic</span><code>lem.covering-free-acyclic</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$X = (X_{i} \to X)_{i \in I}$</span> 是 <span class="mx">$\mathcal{T}$</span> 中的一个<strong>覆盖</strong>（即 <span class="mx">$\coprod_{i} X_{i} \to X$</span> 是满态射）。记它的 <strong>Čech 脉</strong>为</p><div class="mx mx-d">$$X_{n} \;:=\; \coprod_{i_{0}, \ldots, i_{n}} X_{i_{0}} \times_{X} \cdots \times_{X} X_{i_{n}},$$</div><p>则增广复形 <span class="mx">$\mathbb{Z}\cdot X_{\bullet} \to \mathbb{Z}\cdot X$</span> <strong>零调</strong>：</p><div class="mx mx-d">$$H^{n}\bigl(\mathbb{Z}\cdot X_{\bullet}\bigr) = 0 \qquad (n \ge 0).$$</div><p>这里 <span class="mx">$\mathbb{Z}\cdot X$</span> 是 <span class="mx">$X$</span> 生成的<strong>自由阿贝尔群层</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.cech-section-vanishing.html">带截面的覆盖上 Čech 零调</a> + <a href="../nodes/thm.sheafification.html">层化</a> <a class="pf" href="../proofs/imp-link.sect-covac.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cech-functor.html">Čech 函子</a></p>
+</li>
+<li class="an" id="prop.acyclic-equivalent-conditions">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.acyclic-equivalent-conditions.html">无环性的四条等价说法</a><span class="an-en" lang="en">Equivalent Conditions for Acyclicity</span><code>prop.acyclic-equivalent-conditions</code><span class="lay" title="依赖深度 dependency depth">L21</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的阿贝尔层。以下四条等价：</p><ol><li value="1"><span class="mx">$M$</span> <strong>无环</strong>：<span class="mx">$H^{n}(M) = 0$</span>（<span class="mx">$n \ne 0$</span>）；</li><li value="2">对每个 <span class="mx">$X \in \mathcal{C}$</span>：<span class="mx">$H^{n}(X, M) = 0$</span>（<span class="mx">$n \ne 0$</span>）；</li><li value="3">对每个覆盖族 <span class="mx">$\mathfrak{X}$</span>：<span class="mx">$\check{H}^{n}(\mathfrak{X}, M) = 0$</span>（<span class="mx">$n \ne 0$</span>）；</li><li value="4">对每个 <span class="mx">$X \in \mathcal{C}$</span>：<span class="mx">$\check{H}^{n}(X, M) = 0$</span>（<span class="mx">$n \ne 0$</span>）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.acyclic-sheaf.html">无环层</a> + <a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <a class="pf" href="../proofs/imp.acyclic-equivalent-conditions.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.acyclic-sheaf.html">无环层</a></p>
+</li>
+<li class="an" id="prop.acyclic-iff-cech">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.acyclic-iff-cech.html">无环 ⟺ Čech 上同调为零</a><span class="an-en" lang="en">Acyclicity and Vanishing Čech Cohomology</span><code>prop.acyclic-iff-cech</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathcal{C}$</span> 上的阿贝尔层 <span class="mx">$M$</span> <strong>无环</strong> <span class="mx">$\iff \check{H}^{n}(M) = 0$</span> 对一切 <span class="mx">$n \ne 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.acyclic-sheaf.html">无环层</a> + <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> + <a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <a class="pf" href="../proofs/imp.acyclic-iff-cech.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.acyclic-sheaf.html">无环层</a> · <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a></p>
+</li>
+<li class="an" id="prop.cech-cochain-formula">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cech-cochain-formula.html">Čech 上链的具体公式</a><span class="an-en" lang="en">Explicit Formula for Čech Cochains</span><code>prop.cech-cochain-formula</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设景 <span class="mx">$\mathcal{C}$</span> 有纤维积，<span class="mx">$\mathfrak{X} = (X_{i} \to X)_{i \in I}$</span> 是一族态射，<span class="mx">$M$</span> 是阿贝尔层。则</p><div class="mx mx-d">$$\check{C}^{n}(\mathfrak{X}, M) \;=\; \prod_{i_{0}, \ldots, i_{n}} M\bigl(X_{i_{0}} \times_{X} \cdots \times_{X} X_{i_{n}}\bigr).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.cech-functor.html">Čech 函子</a> + <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a> <a class="pf" href="../proofs/imp.cech-cochain-formula.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cech-functor.html">Čech 函子</a> · <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a></p>
+</li>
+<li class="an" id="prop.cech-higher-cohomology-presheaf">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cech-higher-cohomology-presheaf.html">高次上同调预层没有 Čech 上同调</a><span class="an-en" lang="en">Čech Cohomology of Higher Cohomology Presheaves</span><code>prop.cech-higher-cohomology-presheaf</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是景上的阿贝尔层、<span class="mx">$n \ne 0$</span>，并把 <span class="mx">$H^{n}(M)$</span> 记作预层 <span class="mx">$U \mapsto H^{n}(U, M)$</span>。则</p><div class="mx mx-d">$$\check{H}^{p}\bigl(H^{n}(M)\bigr) = 0 \qquad (\forall p \ge 0).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.higher-cohomology-presheaf-zero.html">高次上同调预层的关联层为零</a> <a class="pf" href="../proofs/imp-link.higherpresheaf0-cechhigher.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a></p>
+</li>
+<li class="an" id="prop.cohomology-as-ext">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cohomology-as-ext.html">上同调就是 Ext</a><span class="an-en" lang="en">Cohomology as Ext</span><code>prop.cohomology-as-ext</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$X \in \mathcal{T}$</span>，<span class="mx">$M^{\bullet}$</span> 是 <span class="mx">$\mathcal{T}$</span> 中阿贝尔群的复形。则</p><div class="mx mx-d">$$\operatorname{R}\Gamma(X,\ M^{\bullet}) \;\cong\; \operatorname{RHom}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot X,\ M^{\bullet}\bigr), \qquad H^{n}(X,\ M^{\bullet}) \;\cong\; \operatorname{Ext}^{n}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot X,\ M^{\bullet}\bigr).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> + <a href="../nodes/def.internal-hom.html">内 Hom</a> <a class="pf" href="../proofs/imp.cohomology-as-ext.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> · <a href="../nodes/def.internal-hom.html">内 Hom</a></p>
+</li>
+<li class="an" id="prop.stone-acyclic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.stone-acyclic.html">Stone 空间上的上同调为零</a><span class="an-en" lang="en">Sheaf Cohomology on Stone Spaces</span><code>prop.stone-acyclic</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$S$</span> 是 <strong>Stone</strong> 空间（= 紧 Hausdorff 完全不连通空间），则对任何阿贝尔层 <span class="mx">$M$</span>，<span class="mx">$H^{n}(S, M) = 0$</span> 对一切 <span class="mx">$n \ne 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> + <a href="../nodes/def.clopen.html">闭开集</a> + <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> + <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <a class="pf" href="../proofs/imp.stone-acyclic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+<li class="an" id="prop.topos-morphism-derived">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.topos-morphism-derived.html">拓扑斯态射的导出函子</a><span class="an-en" lang="en">Derived Functors of a Topos Morphism</span><code>prop.topos-morphism-derived</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$f : \mathcal{T} \to \mathcal{T}'$</span> 是<strong>拓扑斯的态射</strong>，则 <span class="mx">$R^{n}f_{*}M$</span> 是预层 <span class="mx">$X' \mapsto H^{n}\bigl(f^{-1}(X'),\ M\bigr)$</span> 所<strong>层化</strong>得到的层。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.topos.html">拓扑斯</a> + <a href="../nodes/def.sheaf.html">层</a> + <a href="../nodes/def.right-derived-functor.html">右导出函子</a> + <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <a class="pf" href="../proofs/imp.topos-morphism-derived.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos-morphism.html">拓扑斯的态射</a> · <a href="../nodes/def.right-derived-functor.html">右导出函子</a></p>
+</li>
+<li class="an" id="thm.pushforward-enough-injectives">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.pushforward-enough-injectives.html">足够多内射层</a><span class="an-en" lang="en">Abelian Sheaves Have Enough Injectives</span><code>thm.pushforward-enough-injectives</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。则阿贝尔层范畴 <span class="mx">$\mathbf{Ab}(X)$</span> <strong>有足够多内射对象</strong>：对每个 <span class="mx">$\mathcal{F} \in \mathbf{Ab}(X)$</span>，把每根茎嵌进它在 <span class="mx">$\mathbf{Ab}$</span> 里的内射包 <span class="mx">$\mathcal{F}_{x} \rightarrowtail I_{x}$</span>，则自然映射</p><div class="mx mx-d">$$\mathcal{F} \longrightarrow \prod_{x \in X} i_{x,*}\, I_{x}$$</div><p>是<strong>单射</strong>，且目标是<strong>内射层</strong>。于是：</p><ol><li value="1">每个层都有内射消解，且可取<strong>下有界</strong>的；</li><li value="2">截面函子 <span class="mx">$\Gamma(X, -)$</span> 与任意连续映射 <span class="mx">$f$</span> 的推前 <span class="mx">$f_{*}$</span> 的右导出函子 <span class="mx">$R^{q}\Gamma$</span>、<span class="mx">$R^{q}f_{*}$</span> 对下有界复形有定义，且与内射消解的选取无关；</li><li value="3"><span class="mx">$f_{*}$</span> 把内射层送到内射层（<span class="mx">$f^{-1}$</span> 正合、<span class="mx">$f^{-1} \dashv f_{*}$</span>），所以「<span class="mx">$f_{*}$</span> 这一侧的内射类」也够用来算 <span class="mx">$Rf_{*}$</span>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.skyscraper-injective.html">天际线层是内射层</a> + <a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a> <a class="pf" href="../proofs/imp.enough-injectives-sheaf.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="def.godement-resolution">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.godement-resolution.html">Godement 消解</a><span class="an-en" lang="en">Godement resolution</span><code>def.godement-resolution</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{F}$</span> 是 <span class="mx">$X$</span> 上的阿贝尔群层。<strong>Godement 消解</strong>是复形 <span class="mx">$0\to\mathcal{F}\to\mathcal{C}^{0}(\mathcal{F})\to\mathcal{C}^{1}(\mathcal{F})\to\cdots$</span>，其中 <span class="mx">$\mathcal{C}^{q}(\mathcal{F})(U)=\prod_{x\in U}\mathcal{F}_{x}$</span>（<span class="mx">$q\ge0$</span>），微分由茎的交替和给出。每个 <span class="mx">$\mathcal{C}^{q}(\mathcal{F})$</span> 是松弛层（flabby）。它是无环消解这件事条件于 flabby acyclicity（松弛层无环，Godement 定理）；本图未证，见 <a class="pn-xlink" data-xlink="thm.soft-sheaf-acyclic" href="#" title="thm.soft-sheaf-acyclic">软层无环（Godement）</a> 的第 3 步。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flabby-sheaf.html">松弛层</a> · <a href="../nodes/def.soft-sheaf.html">软层</a> · <a href="../nodes/def.sheaf.html">层</a> · <a href="../nodes/def.acyclic-sheaf.html">无环层</a> · <a href="../nodes/def.right-derived-functor.html">右导出函子</a></p>
+</li>
+<li class="an" id="lem.cartan-eilenberg">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.cartan-eilenberg.html">Cartan–Eilenberg 分解</a><span class="an-en" lang="en">Cartan-Eilenberg</span><code>lem.cartan-eilenberg</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K^{\bullet}$</span> 是阿贝尔范畴中的<strong>下有界</strong>复形。则存在下有界<strong>双复形</strong> <span class="mx">$I^{\bullet,\bullet}$</span>（即 <span class="mx">$I^{p,q} = 0$</span> 对 <span class="mx">$q &lt; 0$</span>）与复形态射 <span class="mx">$K^{\bullet} \to I^{\bullet,0}$</span>，使得</p><ul><li>每个 <span class="mx">$K^{p} \to I^{p,\bullet}$</span> 是<strong>内射消解</strong>；</li><li>每个 <span class="mx">$H^{p}(K^{\bullet}) \to H^{p}(I^{\bullet,\bullet})$</span> 也是<strong>内射消解</strong>。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.injective-module.html">内射模</a> + <a href="../nodes/def.spectral-sequence.html">谱序列</a> + <a href="../nodes/def.bicomplex.html">双复形</a> + <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <a class="pf" href="../proofs/imp.cartan-eilenberg.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bicomplex.html">双复形</a> · <a href="../nodes/def.spectral-sequence.html">谱序列</a></p>
+</li>
+<li class="an" id="prop.derived-pushforward-composition">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.derived-pushforward-composition.html">推前的复合</a><span class="an-en" lang="en">Composition of Derived Pushforwards</span><code>prop.derived-pushforward-composition</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T} \xrightarrow{\ f\ } \mathcal{T}' \xrightarrow{\ f'\ } \mathcal{T}''$</span> 是拓扑斯态射的序列。则</p><div class="mx mx-d">$$Rf'_{*} \circ Rf_{*} \;=\; R(f' \circ f)_{*},$$</div><p>并且有谱序列 <span class="mx">$E^{p,q}_{2} = R^{p}f'_{*}\bigl(R^{q}f_{*}M\bigr) \implies R^{p+q}(f' \circ f)_{*}M$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos-morphism.html">拓扑斯的态射</a> · <a href="../nodes/def.spectral-sequence.html">谱序列</a></p>
+</li>
+<li class="an" id="thm.cartan-leray">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a><span class="an-en" lang="en">Cartan-Leray</span><code>thm.cartan-leray</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathfrak{X}$</span> 是 <span class="mx">$X$</span> 的一个<strong>覆盖</strong>、<span class="mx">$M$</span> 是阿贝尔层，则存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{2} := \check{H}^{p}\bigl(\mathfrak{X},\ H^{q}(M)\bigr) \;\Longrightarrow\; H^{p+q}(X, M).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> · <a href="../nodes/def.spectral-sequence.html">谱序列</a></p>
+</li>
+<li class="an" id="cor.cech-cohomology-spectral">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.cech-cohomology-spectral.html">Čech 到上同调的谱序列</a><span class="an-en" lang="en">Čech-to-Cohomology Spectral Sequence</span><code>cor.cech-cohomology-spectral</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是有纤维积的景、<span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$M$</span> 是 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔层</strong>。则存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{2} \;=\; \check{H}^{p}\bigl(X,\ H^{q}(M)\bigr) \;\Longrightarrow\; H^{p+q}(X,\ M),$$</div><p>其中 <span class="mx">$H^{q}(M)$</span> 记预层 <span class="mx">$U \mapsto H^{q}(U, M)$</span>，而 <span class="mx">$\check{H}^{p}(X, -)$</span> 是沿覆盖取滤过余极限的 Čech 上同调。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> + <a href="../nodes/prop.cech-as-colim.html">Čech 上同调是沿覆盖筛的余极限</a> <a class="pf" href="../proofs/imp-link.cartanleray-cechss.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="thm.leray-spectral-sequence">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.leray-spectral-sequence.html">Leray 谱序列</a><span class="an-en" lang="en">Leray Spectral Sequence</span><code>thm.leray-spectral-sequence</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : \mathcal{T} \to \mathcal{T}'$</span> 是拓扑斯态射、<span class="mx">$X' \in \mathcal{T}'$</span>、<span class="mx">$M^{\bullet}$</span> 是 <span class="mx">$\mathcal{T}$</span> 里的阿贝尔群复形。则存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{2} \;=\; H^{p}\bigl(X',\ R^{q}f_{*}M^{\bullet}\bigr) \;\Longrightarrow\; H^{p+q}\bigl(f^{-1}(X'),\ M^{\bullet}\bigr).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/cor.grothendieck-spectral.html">Grothendieck 谱序列</a> <a class="pf" href="../proofs/imp-link.grothendieck-leray.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="thm.soft-sheaf-acyclic">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.soft-sheaf-acyclic.html">软层无环（Godement）</a><span class="an-en" lang="en">Soft acyclicity</span><code>thm.soft-sheaf-acyclic</code><span class="lay" title="依赖深度 dependency depth">L23</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是仿紧 Hausdorff 空间，<span class="mx">$\mathcal{F}$</span> 是 <span class="mx">$X$</span> 上的软层。则对一切 <span class="mx">$n \ge 1$</span>，<span class="mx">$H^{n}(X,\mathcal{F}) = 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.soft-sheaf.html">软层</a> · <a href="../nodes/def.flabby-sheaf.html">松弛层</a> · <a href="../nodes/def.paracompact.html">仿紧空间</a> · <a href="../nodes/def.godement-resolution.html">Godement 消解</a> · <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="prop.cech-h1-equals-h1">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cech-h1-equals-h1.html">一次 Čech 就是一次上同调</a><span class="an-en" lang="en">First Čech Cohomology Equals First Cohomology</span><code>prop.cech-h1-equals-h1</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是有纤维积的景、<span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$M$</span> 是阿贝尔层。则</p><div class="mx mx-d">$$\check{H}^{1}(X,\ M) \;\cong\; H^{1}(X,\ M).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/cor.cech-cohomology-spectral.html">Čech 到上同调的谱序列</a> + <a href="../nodes/prop.cech-higher-cohomology-presheaf.html">高次上同调预层没有 Čech 上同调</a> + <a href="../nodes/prop.five-term-spectral-sequence.html">谱序列的五项正合列</a> <a class="pf" href="../proofs/imp-link.cechhigher-h1.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.paracompact-cech-equals-sheaf">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.paracompact-cech-equals-sheaf.html">仿紧空间上的 Čech 就是上同调</a><span class="an-en" lang="en">Čech Cohomology Equals Sheaf Cohomology on Paracompact Spaces</span><code>thm.paracompact-cech-equals-sheaf</code><span class="lay" title="依赖深度 dependency depth">L24</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>仿紧 Hausdorff</strong> 空间（仿紧性的定义与等价刻画见拓扑那一团的 <a class="pn-xlink" data-xlink="def.paracompact" href="#" title="def.paracompact">仿紧空间</a>）。则对任意阿贝尔层 <span class="mx">$\mathcal{M}$</span> 与任意 <span class="mx">$n \ge 0$</span>，</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> + <a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a> + <a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> + <a href="../nodes/cor.cech-cohomology-spectral.html">Čech 到上同调的谱序列</a> + <a href="../nodes/def.right-derived-functor.html">右导出函子</a> + <a href="../nodes/thm.derived-long-exact.html">导出函子的长正合列</a> <a class="pf" href="../proofs/imp.paracompact-cech.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.paracompact.html">仿紧空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">24</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.sect-covac.html">imp-link.sect-covac</a> <span class="pf-rel"><a href="../nodes/prop.cech-section-vanishing.html">带截面的覆盖上 Čech 零调</a> <span class="op">+</span> <a href="../nodes/thm.sheafification.html">层化</a> <span class="op">⟹</span> <a href="../nodes/lem.covering-free-acyclic.html">覆盖给出的自由复形零调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.cartanleray-cechss.html">imp-link.cartanleray-cechss</a> <span class="pf-rel"><a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <span class="op">+</span> <a href="../nodes/prop.cech-as-colim.html">Čech 上同调是沿覆盖筛的余极限</a> <span class="op">⟹</span> <a href="../nodes/cor.cech-cohomology-spectral.html">Čech 到上同调的谱序列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.higherpresheaf0-cechhigher.html">imp-link.higherpresheaf0-cechhigher</a> <span class="pf-rel"><a href="../nodes/prop.higher-cohomology-presheaf-zero.html">高次上同调预层的关联层为零</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-higher-cohomology-presheaf.html">高次上同调预层没有 Čech 上同调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.cechhigher-h1.html">imp-link.cechhigher-h1</a> <span class="pf-rel"><a href="../nodes/cor.cech-cohomology-spectral.html">Čech 到上同调的谱序列</a> <span class="op">+</span> <a href="../nodes/prop.cech-higher-cohomology-presheaf.html">高次上同调预层没有 Čech 上同调</a> <span class="op">+</span> <a href="../nodes/prop.five-term-spectral-sequence.html">谱序列的五项正合列</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-h1-equals-h1.html">一次 Čech 就是一次上同调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.grothendieck-leray.html">imp-link.grothendieck-leray</a> <span class="pf-rel"><a href="../nodes/cor.grothendieck-spectral.html">Grothendieck 谱序列</a> <span class="op">⟹</span> <a href="../nodes/thm.leray-spectral-sequence.html">Leray 谱序列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.skyscraper-stalks.html">imp.skyscraper-stalks</a> <span class="pf-rel"><a href="../nodes/def.skyscraper-sheaf.html">天际线层</a> <span class="op">⟹</span> <a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.skyscraper-injective.html">imp.skyscraper-injective</a> <span class="pf-rel"><a href="../nodes/def.skyscraper-sheaf.html">天际线层</a> <span class="op">+</span> <a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a> <span class="op">⟹</span> <a href="../nodes/prop.skyscraper-injective.html">天际线层是内射层</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.enough-injectives-sheaf.html">imp.enough-injectives-sheaf</a> <span class="pf-rel"><a href="../nodes/prop.skyscraper-injective.html">天际线层是内射层</a> <span class="op">+</span> <a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a> <span class="op">⟹</span> <a href="../nodes/thm.pushforward-enough-injectives.html">足够多内射层</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.paracompact-cech.html">imp.paracompact-cech</a> <span class="pf-rel"><a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a> <span class="op">+</span> <a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <span class="op">+</span> <a href="../nodes/cor.cech-cohomology-spectral.html">Čech 到上同调的谱序列</a> <span class="op">+</span> <a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="op">+</span> <a href="../nodes/thm.derived-long-exact.html">导出函子的长正合列</a> <span class="op">⟹</span> <a href="../nodes/thm.paracompact-cech-equals-sheaf.html">仿紧空间上的 Čech 就是上同调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.etale-examples.html">imp.etale-examples</a> <span class="pf-rel"><a href="../nodes/def.etale-sheaf.html">étale 层</a> <span class="op">+</span> <a href="../nodes/def.etale-space.html">étale 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.etale-sheaf-examples.html">étale 层的例子</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.homotopy-invariant-cohomology.html">imp.homotopy-invariant-cohomology</a> <span class="pf-rel"><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.homotopy.html">同伦</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">⟹</span> <a href="../nodes/cor.homotopy-invariant-cohomology.html">层上同调是同伦不变量</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.acyclic-equivalent-conditions.html">imp.acyclic-equivalent-conditions</a> <span class="pf-rel"><a href="../nodes/def.acyclic-sheaf.html">无环层</a> <span class="op">+</span> <a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.acyclic-equivalent-conditions.html">无环性的四条等价说法</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.acyclic-iff-cech.html">imp.acyclic-iff-cech</a> <span class="pf-rel"><a href="../nodes/def.acyclic-sheaf.html">无环层</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.acyclic-iff-cech.html">无环 ⟺ Čech 上同调为零</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.cech-as-colim.html">imp.cech-as-colim</a> <span class="pf-rel"><a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-as-colim.html">Čech 上同调是沿覆盖筛的余极限</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cech-cochain-formula.html">imp.cech-cochain-formula</a> <span class="pf-rel"><a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="op">+</span> <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-cochain-formula.html">Čech 上链的具体公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cech-section-vanishing.html">imp.cech-section-vanishing</a> <span class="pf-rel"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="op">+</span> <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-section-vanishing.html">带截面的覆盖上 Čech 零调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.chaus-cech-eq-h.html">imp.chaus-cech-eq-h</a> <span class="pf-rel"><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.chaus-cech-eq-h.html">紧 Hausdorff 上 Čech 就是上同调</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.cohomology-as-ext.html">imp.cohomology-as-ext</a> <span class="pf-rel"><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-as-ext.html">上同调就是 Ext</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.cohomology-of-coproduct.html">imp.cohomology-of-coproduct</a> <span class="pf-rel"><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-of-coproduct.html">上同调与不交并</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.presheaf-representable-acyclic.html">imp.presheaf-representable-acyclic</a> <span class="pf-rel"><a href="../nodes/def.presheaf.html">预层</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/prop.presheaf-representable-acyclic.html">预层在可表示对象上没有高次上同调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.stone-acyclic.html">imp.stone-acyclic</a> <span class="pf-rel"><a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> <span class="op">+</span> <a href="../nodes/def.clopen.html">闭开集</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.stone-acyclic.html">Stone 空间上的上同调为零</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.topos-morphism-derived.html">imp.topos-morphism-derived</a> <span class="pf-rel"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-morphism-derived.html">拓扑斯态射的导出函子</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.simplicial-cohomology.html">imp.simplicial-cohomology</a> <span class="pf-rel"><a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.injective-module.html">内射模</a> <span class="op">+</span> <a href="../nodes/def.simplex-category.html">单纯形范畴</a> <span class="op">⟹</span> <a href="../nodes/method.simplicial-cohomology.html">单纯方法算层上同调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cartan-eilenberg.html">imp.cartan-eilenberg</a> <span class="pf-rel"><a href="../nodes/def.injective-module.html">内射模</a> <span class="op">+</span> <a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">+</span> <a href="../nodes/def.bicomplex.html">双复形</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/lem.cartan-eilenberg.html">Cartan–Eilenberg 分解</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="hom.spectral.html">← 过滤与谱序列</a><a href="./">目录 Atlas</a><a href="hom.sheaf.html">阿贝尔层 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schur 三角化 谱定理（矩阵版） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Schur 三角化 ⟹ 谱定理（矩阵版）。( ⟸ ) 若 A = UΛ U^ ，则 AA^ = UΛ U^UΛ^U^ = UΛΛ^U^ ，而 A^A = UΛ^Λ U^ ；对角阵的乘法可交换， ΛΛ^ = Λ^Λ ，故 AA^ = A^A —— A 正规。 ( ⟹ ) 设 A 正规…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.spectral-matrix.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.spectral-matrix</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.spectral-matrix</code></p>
+  <h1>Schur 三角化 <span class="mx">$\Longrightarrow$</span> 谱定理（矩阵版）</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.schur-triangularization.html">Schur 三角化</a> <span class="op">⟹</span> <a href="../nodes/thm.spectral-matrix.html">谱定理（矩阵版）</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.schur-triangularization.html">Schur 三角化</a> <span class="an-en" lang="en">Schur Triangularization</span> <code>thm.schur-triangularization</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：酉对角化要求太强（只有正规矩阵做得到，<a class="pn-xlink" data-xlink="thm.spectral-matrix" href="#" title="thm.spectral-matrix">谱定理（矩阵版）</a>）。退一步只要求<strong>上三角</strong>，那就不挑矩阵了 —— 任何复方阵都行。</p><p>设 <span class="mx">$A \in M_{n}(\mathbb{C})$</span>。则存在<strong>酉</strong>矩阵 <span class="mx">$U$</span> 使</p><div class="mx mx-d">$$U^{*}AU = T ,$$</div><p>其中 <span class="mx">$T$</span> 是<strong>上三角</strong>矩阵，且 <span class="mx">$T$</span> 的对角元恰是 <span class="mx">$A$</span> 的特征值（按任意事先指定的次序排列）。</p><p>实情形：任意实方阵正交相似于<strong>实 Schur 形</strong>，即分块上三角，对角块为 <span class="mx">$1\times 1$</span> 或 <span class="mx">$2\times 2$</span>（对应成对的共轭复特征值）。</p><p><strong>特例</strong>：<span class="mx">$A$</span> 正规时 <span class="mx">$T$</span> 必是对角阵 —— 这就是谱定理（<a class="pn-xlink" data-xlink="thm.spectral-matrix" href="#" title="thm.spectral-matrix">谱定理（矩阵版）</a>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.spectral-matrix.html">谱定理（矩阵版）</a> <span class="an-en" lang="en">Spectral Theorem (Matrices)</span> <code>thm.spectral-matrix</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把两条已有的算子版谱定理（<a class="pn-xlink" data-xlink="thm.spectral-theorem" href="#" title="thm.spectral-theorem">谱定理（实对称）</a> 实对称、<a class="pn-xlink" data-xlink="cor.spectral-normal" href="#" title="cor.spectral-normal">谱定理（复正规）</a> 复正规）落到<strong>矩阵</strong>上，并给出精确的充要条件。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(<span class="mx">$\Longleftarrow$</span>)</strong> 若 <span class="mx">$A = U\Lambda U^{*}$</span>，则 <span class="mx">$AA^{*} = U\Lambda U^{*}U\Lambda^{*}U^{*} = U\Lambda\Lambda^{*}U^{*}$</span>，而 <span class="mx">$A^{*}A = U\Lambda^{*}\Lambda U^{*}$</span>；对角阵的乘法可交换，<span class="mx">$\Lambda\Lambda^{*} = \Lambda^{*}\Lambda$</span>，故 <span class="mx">$AA^{*} = A^{*}A$</span> —— <span class="mx">$A$</span> 正规。</p><p><strong>(<span class="mx">$\Longrightarrow$</span>)</strong> 设 <span class="mx">$A$</span> 正规。由 Schur 三角化，存在酉 <span class="mx">$U$</span> 使 <span class="mx">$T = U^{*}AU$</span> 上三角。正规性在酉相似下保持：<span class="mx">$T^{*}T = U^{*}A^{*}UU^{*}AU = U^{*}A^{*}AU$</span>，<span class="mx">$TT^{*} = U^{*}AUU^{*}A^{*}U = U^{*}AA^{*}U$</span>，两者相等。</p><p>对 <span class="mx">$T$</span> 的第 <span class="mx">$(1,1)$</span> 元比较：<span class="mx">$(T^{*}T)_{11} = \sum_{j}|t_{j1}|^{2} = |t_{11}|^{2}$</span>（第一列只有 <span class="mx">$t_{11}$</span>），<span class="mx">$(TT^{*})_{11} = \sum_{j}|t_{1j}|^{2}$</span>；相等给出 <span class="mx">$t_{12} = \cdots = t_{1n} = 0$</span>。于是 <span class="mx">$T = \operatorname{diag}(t_{11}, T_{1})$</span>，<span class="mx">$T_{1}$</span> 仍上三角且正规；对 <span class="mx">$T_{1}$</span> 重复该论证，归纳得 <span class="mx">$T$</span> 对角。故 <span class="mx">$A = UTU^{*}$</span> 酉可对角化。</p><p><strong>实情形</strong>：实对称矩阵是正规矩阵，故有复谱分解 <span class="mx">$A = U\Lambda U^{*}$</span>。其特征值全实：若 <span class="mx">$Ax = \lambda x$</span>、<span class="mx">$x \ne 0$</span>，则 <span class="mx">$\lambda\|x\|^{2} = \langle Ax, x\rangle = \langle x, Ax\rangle = \overline{\lambda}\|x\|^{2}$</span>，故 <span class="mx">$\lambda = \overline{\lambda}$</span>。对实特征值 <span class="mx">$\lambda$</span>，<span class="mx">$(A - \lambda I)x = 0$</span> 是实系数方程组，其解空间有实基，故特征向量可取实；于是 <span class="mx">$U$</span> 可取为实正交矩阵 <span class="mx">$Q$</span>，<span class="mx">$Q^{T}AQ$</span> 为实对角阵。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.spectral-matrix">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.spectral-matrix.html#e-imp.spectral-matrix">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.spectral-matrix.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Чебышёв 估计： 的上下界 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：τ 与 σ 的乘积公式 ⟹ Чебышёв 估计。下界（ π 不能太小）：取 N = binom2nn ，则 N ≥ dfrac4^n2n+1 （中间项是最大项，总和 4^n 不超过 (2n+1) 倍最大项）。 另一方面 N ≤ (2n)^π(2n) ：因为 N = frac(2n…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-chebyshev.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.nt-chebyshev</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-chebyshev</code></p>
+  <h1>Чебышёв 估计：<span class="mx">$\binom{2n}{n}$</span> 的上下界</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.divisor-formula.html">τ 与 σ 的乘积公式</a> <span class="op">⟹</span> <a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.divisor-formula.html">τ 与 σ 的乘积公式</a> <span class="an-en" lang="en">Product formula for divisor functions</span> <code>thm.divisor-formula</code>
+  <div class="an-stm"><p>设 <span class="mx">$n = p_{1}^{e_{1}} \cdots p_{r}^{e_{r}}$</span>。则</p><div class="mx mx-d">$$\tau(n) = \prod_{i=1}^{r} (e_{i} + 1), \qquad \sigma(n) = \prod_{i=1}^{r} \frac{p_{i}^{\,e_{i}+1} - 1}{p_{i} - 1} .$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="an-en" lang="en">Chebyshev estimate</span> <code>thm.chebyshev-estimate</code>
+  <div class="an-stm"><p>存在常数 <span class="mx">$0 &lt; c_{1} &lt; c_{2}$</span> 使对一切 <span class="mx">$x \ge 2$</span>，</p><div class="mx mx-d">$$c_{1}\,\frac{x}{\log x} &lt; \pi(x) &lt; c_{2}\,\frac{x}{\log x} .$$</div><p>（<span class="mx">$\pi(x) \asymp x/\log x$</span>；初等证明给出的常数例如 <span class="mx">$0.28$</span> 与 <span class="mx">$6$</span>。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>下界</strong>（<span class="mx">$\pi$</span> 不能太小）：取 <span class="mx">$N = \binom{2n}{n}$</span>，则 <span class="mx">$N \ge \dfrac{4^{n}}{2n+1}$</span>（中间项是最大项，总和 <span class="mx">$4^{n}$</span> 不超过 <span class="mx">$(2n+1)$</span> 倍最大项）。</p><p>另一方面 <span class="mx">$N \le (2n)^{\pi(2n)}$</span>：因为 <span class="mx">$N = \frac{(2n)!}{(n!)^{2}}$</span> 是整数，它的每个素因子 <span class="mx">$\le 2n$</span>，而 <span class="mx">$v_{p}(N) \le \frac{\log N}{\log p}$</span> 的粗估计可换成 <span class="mx">$v_{p}(N) \le \frac{\log(2n)}{\log p}$</span>（用 <span class="mx">$\lfloor 2x\rfloor - 2\lfloor x\rfloor \in \{0,1\}$</span> 逐项累加与 <span class="mx">$p^{k} \le 2n$</span> 截断）。</p><p>两式合并：<span class="mx">$\dfrac{4^{n}}{2n+1} \le (2n)^{\pi(2n)}$</span>，取对数得 <span class="mx">$\pi(2n) \ge \dfrac{2n\log 2 - \log(2n+1)}{\log(2n)} \ge c\,\dfrac{n}{\log n}$</span>。</p><p><strong>上界</strong>：对 <span class="mx">$n &lt; p \le 2n$</span> 的素数，<span class="mx">$p$</span> 整除 <span class="mx">$N$</span> 而 <span class="mx">$p &gt; n$</span> 保证 <span class="mx">$p^{2} \nmid N$</span>（<span class="mx">$v_{p}(N) = \lfloor 2n/p\rfloor - 2\lfloor n/p\rfloor \le 1$</span>）。</p><p>于是 <span class="mx">$\prod_{n&lt;p\le 2n}p \le N \le 4^{n}$</span>，取对数得 <span class="mx">$\theta(2n) - \theta(n) \le 2n\log 2$</span>；</p><p>把它沿 <span class="mx">$n, n/2, n/4, \cdots$</span> 累加得 <span class="mx">$\theta(x) \le C x$</span>，再由 <span class="mx">$\theta \ge (\log x)\,\pi(\sqrt{x}) + \cdots$</span> 的初等关系得 <span class="mx">$\pi(x) \le C' x/\log x$</span>。</p><p>⚠ 这是骨架：常数都没优化，第四步的拼接（<span class="mx">$2n$</span>  推出  一般 <span class="mx">$x$</span>）省了细节。细节见华罗庚《数论导引》第九章。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-chebyshev">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.chebyshev-estimate.html#e-imp.nt-chebyshev">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-chebyshev.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>流形与向量丛（Manifolds and Vector Bundles）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="流形与向量丛 / Manifolds and Vector Bundles：22 个概念。把「曲面」换成一般的流形：图卡与图册 → 光滑映射与光滑结构 → 切丛与向量丛 → 截面、纤维度量 → 定向与体积形式。这一团是后面几团的地基（丛上「多一层结构」的东西在「示性类与丛的分类」那团）。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/diffgeom.manifold.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#diffgeom">微分几何</a><span class="sep">›</span><span aria-current="page">流形与向量丛</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C2703F">
+  <p class="eyebrow">微分几何 · Differential Geometry · 星团 cluster</p>
+  <h1>流形与向量丛 <span lang="en">Manifolds and Vector Bundles</span></h1>
+  <p class="lede">把「曲面」换成一般的流形：图卡与图册 → 光滑映射与光滑结构 → 切丛与向量丛 → 截面、纤维度量 → 定向与体积形式。这一团是后面几团的地基（丛上「多一层结构」的东西在「示性类与丛的分类」那团）。</p>
+  <p class="at-meta"><code>diffgeom.manifold</code> · 22 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=diffgeom.manifold">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.invariant-polynomial">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.invariant-polynomial.html">不变多项式</a><span class="an-en" lang="en">Invariant Polynomial</span><code>def.invariant-polynomial</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：示性类要用「曲率矩阵的多项式」来算，而曲率换基会变（<span class="mx">$F \mapsto g^{-1}Fg$</span>）。所以必须挑出<strong>在共轭下不变</strong>的那些多项式 —— 它们才是几何量。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.linear-map.html">线性映射</a> · <a href="../nodes/def.polynomial-ring.html">多项式环</a></p>
+</li>
+<li class="an" id="def.manifold-chart">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.manifold-chart.html">图卡</a><span class="an-en" lang="en">Chart and Transition Maps</span><code>def.manifold-chart</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：流形没有天生的坐标，所以「坐标」必须一张张地发 —— 一张卡就是「一块地皮 + 一块坐标牌」，换牌子时必须换得光滑。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.homeomorphism.html">同胚</a> · <a href="../nodes/def.real.html">实数系 ℝ</a></p>
+</li>
+<li class="an" id="def.topological-manifold">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.topological-manifold.html">拓扑流形</a><span class="an-en" lang="en">Topological manifold</span><code>def.topological-manifold</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n \ge 0$</span>。一个<strong>拓扑空间</strong> <span class="mx">$M$</span> 叫 <strong><span class="mx">$n$</span> 维拓扑流形</strong>，如果</p><ul><li><span class="mx">$M$</span> 是 <strong>Hausdorff</strong> 的；</li><li><span class="mx">$M$</span> 是<strong>第二可数</strong>的；</li><li>每一点 <span class="mx">$p \in M$</span> 都有开邻域 <span class="mx">$U$</span> 与一个<strong>同胚</strong> <span class="mx">$\varphi : U \to V$</span>，其中 <span class="mx">$V \subseteq \mathbb{R}^{n}$</span> 是开集。</li></ul><p>这样的 <span class="mx">$(U, \varphi)$</span> 叫 <span class="mx">$M$</span> 的一张<strong>图卡</strong>，<span class="mx">$n$</span> 叫<strong>维数</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.homeomorphism.html">同胚</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.second-countable.html">第二可数空间</a> · <a href="../nodes/def.real.html">实数系 ℝ</a></p>
+</li>
+<li class="an" id="prop.maximal-atlas">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.maximal-atlas.html">极大图册</a><span class="an-en" lang="en">Maximal Atlas</span><code>prop.maximal-atlas</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「一族相容的卡」补到不能再补 —— 补满之后，「光滑」才成为流形自己的性质，而不是某族卡的性质。补满的结果就是光滑结构。</p><p>设 <span class="mx">$\mathcal{A}$</span> 是拓扑空间 <span class="mx">$M$</span> 上的 <span class="mx">$n$</span> 维图册，<span class="mx">$\mathcal{A}^{+}$</span> 是 <span class="mx">$M$</span> 上所有与 <span class="mx">$\mathcal{A}$</span> 中每张卡都 <span class="mx">$C^{\infty}$</span>-相容的图卡组成的族。则</p><ol><li value="1"><span class="mx">$\mathcal{A} \subseteq \mathcal{A}^{+}$</span>；</li><li value="2"><span class="mx">$\mathcal{A}^{+}$</span> 中任意两张卡相容；</li><li value="3"><span class="mx">$\mathcal{A}^{+}$</span> 覆盖 <span class="mx">$M$</span>，故它是图册；</li><li value="4"><span class="mx">$\mathcal{A}^{+}$</span> 是<strong>极大</strong>的：任何包含 <span class="mx">$\mathcal{A}^{+}$</span> 的图册都等于 <span class="mx">$\mathcal{A}^{+}$</span>。</li></ol><p>满足这四条的图册是唯一的，叫 <span class="mx">$\mathcal{A}$</span> 生成的<strong>极大图册</strong>，也叫 <span class="mx">$M$</span> 上的一个<strong>光滑结构</strong>（<span class="mx">$C^{\infty}$</span>-结构）。同样有 <span class="mx">$C^{k}$</span>-结构与实解析结构，本图只用 <span class="mx">$C^{\infty}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.manifold-chart.html">图卡</a> <a class="pf" href="../proofs/imp.mf-maximal-atlas.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.manifold-chart.html">图卡</a></p>
+</li>
+<li class="an" id="def.local-trivialization">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.local-trivialization.html">局部平凡化</a><span class="an-en" lang="en">Local Trivialization</span><code>def.local-trivialization</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：丛之所以叫「丛」，全靠这一条 —— 它在局部一定能摊平成一个乘积。纤维丛、向量丛、主丛、覆叠空间的定义里那句「每点有邻域使…」，说的都是它。</p><p>设 <span class="mx">$\pi : E\to B$</span> 是连续满射，<span class="mx">$F$</span> 是拓扑空间，<span class="mx">$U\subseteq B$</span> 是开集。连续映射</p><div class="mx mx-d">$$\Phi : \pi^{-1}(U)\longrightarrow U\times F$$</div><p>叫 <span class="mx">$\pi$</span> 在 <span class="mx">$U$</span> 上的一个<strong>局部平凡化</strong>，若 <span class="mx">$\Phi$</span> 是同胚、且与投影交换：</p><div class="mx mx-d">$$\operatorname{pr}_{1}\circ\Phi = \pi .$$</div><p>于是 <span class="mx">$\Phi$</span> 把丛在 <span class="mx">$U$</span> 上的那一块摊成了<strong>平凡积</strong> <span class="mx">$U\times F$</span>：每根纤维 <span class="mx">$E_{b} := \pi^{-1}(b)$</span> 被送到 <span class="mx">$\{b\}\times F$</span>，从而同胚于 <span class="mx">$F$</span>。若 <span class="mx">$B$</span> 的每点都有这样的开邻域与局部平凡化，就说 <span class="mx">$\pi$</span> 是<strong>局部平凡</strong>的。</p><p><strong>光滑情形</strong>：<span class="mx">$E, B, F$</span> 都是光滑流形、<span class="mx">$\pi$</span> 光滑时，定义里把「同胚」换成「<strong>微分同胚</strong>」，这才是光滑丛的局部平凡化 —— 否则连切丛都不是光滑丛。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.product-topology.html">积拓扑</a> · <a href="../nodes/def.homeomorphism.html">同胚</a> · <a href="../nodes/def.smooth-manifold.html">光滑流形</a></p>
+</li>
+<li class="an" id="def.orientable-manifold">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.orientable-manifold.html">可定向流形</a><span class="an-en" lang="en">Orientable Manifold</span><code>def.orientable-manifold</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：能不能在整张流形上一致地规定「哪个方向是正的」—— 判据是换卡时 Jacobi 行列式恒为正，也就是搬坐标牌时不出现镜像翻转。</p><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维光滑流形。图册 <span class="mx">$\mathcal{A}$</span> 叫<strong>定向图册</strong>，如果其中任意两张卡 <span class="mx">$(U,\varphi)$</span>、<span class="mx">$(V,\psi)$</span> 在重叠处满足</p><div class="mx mx-d">$$\det\Bigl(\mathrm{d}(\psi \circ \varphi^{-1})_{x}\Bigr) &gt; 0\qquad \bigl(x \in \varphi(U \cap V)\bigr).$$</div><p>若 <span class="mx">$M$</span> 上存在定向图册，称 <span class="mx">$M$</span> <strong>可定向</strong>。<span class="mx">$M$</span> 的一个<strong>定向</strong>是一个极大定向图册。可定向且连通时，恰有两个定向（互为<strong>相反定向</strong>）。</p><p><strong>白话判据</strong>：把 <span class="mx">$\mathbb{R}^{n}$</span> 上的「右手系」沿图册搬到流形上；搬得到处一致（不出现镜像翻转）当且仅当可定向。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.determinant.html">行列式</a></p>
+</li>
+<li class="an" id="prop.volume-form-orientation">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.volume-form-orientation.html">体积与定向</a><span class="an-en" lang="en">Orientation and Volume Forms</span><code>prop.volume-form-orientation</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：给「可定向」一个不需要图册的判据 —— 只要能在整张流形上写出一个处处不为零的 <span class="mx">$n$</span>-形式。</p><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维光滑流形。则 <span class="mx">$M$</span> 可定向，当且仅当存在处处非零的 <span class="mx">$n$</span>-形式</p><div class="mx mx-d">$$\omega \in \Omega^{n}(M),\qquad \omega_{p} \ne 0\ \ \bigl(\forall p \in M\bigr).$$</div><p>更精确地：两个处处非零的 <span class="mx">$n$</span>-形式 <span class="mx">$\omega, \omega_{1}$</span> 必满足 <span class="mx">$\omega_{1} = f\,\omega$</span>，其中 <span class="mx">$f$</span> 是处处非零的光滑函数；它们给出<strong>同一个定向</strong>当且仅当 <span class="mx">$f &gt; 0$</span> 处处成立。</p><p>于是在连通流形上，「处处非零的 <span class="mx">$n$</span>-形式模掉正光滑函数」恰好就是「定向」，与 <a class="pn-xlink" data-xlink="def.orientable-manifold" href="#" title="def.orientable-manifold">可定向流形</a> 的极大定向图册一一对应。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.orientable-manifold.html">可定向流形</a> + <a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> + <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <a class="pf" href="../proofs/imp.mf-volume-form-orientation.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.orientable-manifold.html">可定向流形</a></p>
+</li>
+<li class="an" id="thm.smooth-partition-unity">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a><span class="an-en" lang="en">Smooth Partition of Unity</span><code>thm.smooth-partition-unity</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「局部造出来的东西」粘成整体的通用工具：每块地皮上各造一份，乘上权重函数加起来，权重由光滑单位分解提供。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a> + <a href="../nodes/def.partition-of-unity.html">单位分解</a> <a class="pf" href="../proofs/imp.mf-smooth-partition-unity.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.partition-of-unity.html">单位分解</a> · <a href="../nodes/def.second-countable.html">第二可数空间</a></p>
+</li>
+<li class="an" id="def.smooth-map">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.smooth-map.html">光滑映射</a><span class="an-en" lang="en">Smooth Map</span><code>def.smooth-map</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：两个流形之间「映射光滑」只有一种可能的解释 —— 下到卡里之后是 <span class="mx">$\mathbb{R}^{n}$</span> 之间的光滑映射。而这件事只需查图册里的卡就够，不必查所有卡。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.smooth-manifold.html">光滑流形</a> · <a href="../nodes/def.partial-derivative.html">偏导数</a></p>
+</li>
+<li class="an" id="def.boundary-manifold">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.boundary-manifold.html">带边流形</a><span class="an-en" lang="en">Manifold with Boundary</span><code>def.boundary-manifold</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把一个方向上砍掉一边，让「闭区间」「闭圆盘」这类带边的对象也成了流形 —— 有了它，「边界」才能有自己的维度、自己的积分、自己的 <span class="mx">$(n-1)$</span> 维几何。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.smooth-manifold.html">光滑流形</a> · <a href="../nodes/def.smooth-map.html">光滑映射</a></p>
+</li>
+<li class="an" id="def.vector-bundle">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.vector-bundle.html">向量丛</a><span class="an-en" lang="en">Vector Bundle</span><code>def.vector-bundle</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：把「每点挂一个向量空间、并且挂得光滑」这件事公理化 —— 切丛、余切丛、张量丛都是它的例子。判据是「局部长得像 <span class="mx">$U \times \mathbb{R}^{k}$</span>」。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vs.html">线性无关与基</a> · <a href="../nodes/def.local-trivialization.html">局部平凡化</a> · <a href="../nodes/def.linear-isomorphism.html">线性同构</a> · <a href="../nodes/def.smooth-map.html">光滑映射</a></p>
+</li>
+<li class="an" id="def.bundle-section">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bundle-section.html">丛的截面</a><span class="an-en" lang="en">Section of a Vector Bundle</span><code>def.bundle-section</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：截面就是「在每根纤维里各挑一个元素、且挑得光滑」—— 它是向量场在一般向量丛里的替身。函数、向量场、微分形式都是截面。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-bundle.html">向量丛</a> · <a href="../nodes/def.local-trivialization.html">局部平凡化</a> · <a href="../nodes/def.smooth-map.html">光滑映射</a></p>
+</li>
+<li class="an" id="def.fiber-bundle">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.fiber-bundle.html">纤维丛</a><span class="an-en" lang="en">Fiber Bundle</span><code>def.fiber-bundle</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：向量丛只要求「纤维是向量空间」。把向量空间换成一个<strong>任意的流形 <span class="mx">$F$</span></strong>，就得到纤维丛 —— 覆叠空间、主丛、向量丛全都落在这一条之下。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.manifold-chart.html">图卡</a> · <a href="../nodes/def.smooth-map.html">光滑映射</a> · <a href="../nodes/def.local-trivialization.html">局部平凡化</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a></p>
+</li>
+<li class="an" id="prop.bundle-metric">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.bundle-metric.html">纤维度量</a><span class="an-en" lang="en">Fiber Metric on a Vector Bundle</span><code>prop.bundle-metric</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「每根纤维上装一个内积」整体地做出来 —— 局部总有，用单位分解粘成整体。这是「每个流形都能配黎曼度量」的一般版本。</p><p>设 <span class="mx">$\pi : E \to M$</span> 是秩 <span class="mx">$k$</span> 的光滑向量丛。<strong>纤维度量</strong>是每根纤维 <span class="mx">$E_{p}$</span> 上的内积 <span class="mx">$\langle\cdot,\cdot\rangle_{p}$</span>，使对任意两个光滑截面 <span class="mx">$s, t \in \Gamma(E)$</span>，函数</p><div class="mx mx-d">$$p \longmapsto \langle s(p), t(p)\rangle_{p}$$</div><p>光滑。则<strong>每个光滑向量丛都存在纤维度量</strong>。</p><p>特例：<span class="mx">$E = TM$</span> 时纤维度量就是黎曼度量（<a class="pn-xlink" data-xlink="def.riemannian-metric" href="#" title="def.riemannian-metric">Riemann 度量</a>）；<span class="mx">$E$</span> 为线丛时它就是「处处正定的对称双线性型」。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <a class="pf" href="../proofs/dep.mf-bundlemetric-pu.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a> + <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <a class="pf" href="../proofs/imp.mf-bundle-metric.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.local-trivialization.html">局部平凡化</a></p>
+</li>
+<li class="an" id="def.tangent-bundle">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tangent-bundle.html">切丛</a><span class="an-en" lang="en">Tangent Bundle</span><code>def.tangent-bundle</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：把所有点的切空间按「住在哪个点」摞起来，得到一个维数翻倍的新流形 —— 流形上每点长着一根切线，切丛就是这束线的全体。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.manifold-chart.html">图卡</a> + <a href="../nodes/def.tangent-space-manifold.html">切空间</a> <a class="pf" href="../proofs/imp.mf-tangent-bundle-smooth.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.tangent-space-manifold.html">切空间</a> · <a href="../nodes/def.manifold-chart.html">图卡</a> · <a href="../nodes/def.local-trivialization.html">局部平凡化</a> · <a href="../nodes/def.jacobian.html">Jacobi 矩阵</a></p>
+</li>
+<li class="an" id="def.transition-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.transition-function.html">转移函数</a><span class="an-en" lang="en">Transition Function</span><code>def.transition-function</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：丛不是由一片片「<span class="mx">$U \times F$</span>」决定的，而是由<strong>重叠处怎么对齐</strong>决定的。这些对齐就是转移函数 —— 丛的一切（同构类、结构群、联络、特征类）都从它读出来。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.local-trivialization.html">局部平凡化</a> · <a href="../nodes/def.fiber-bundle.html">纤维丛</a> · <a href="../nodes/def.smooth-manifold.html">光滑流形</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a></p>
+</li>
+<li class="an" id="def.cotangent-bundle">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cotangent-bundle.html">余切丛</a><span class="an-en" lang="en">Cotangent Bundle</span><code>def.cotangent-bundle</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：切空间装的是「往哪走」，余切空间装的是「怎么量」。把每点的对偶空间摞起来，就得到 1-形式的住处 —— 微分形式不是凭空出现的算式，它是这个丛的截面。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tangent-bundle.html">切丛</a> · <a href="../nodes/def.dual-space.html">对偶空间</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a> · <a href="../nodes/def.manifold-chart.html">图卡</a> · <a href="../nodes/def.local-trivialization.html">局部平凡化</a></p>
+</li>
+<li class="an" id="ex.s1-tangent-bundle">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.s1-tangent-bundle.html">圆的切丛是平凡丛</a><span class="an-en" lang="en">Tangent bundle of the circle</span><code>ex.s1-tangent-bundle</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>把 <span class="mx">$S^{1} = \{\, z \in \mathbb{C} : |z| = 1 \,\}$</span> 看成光滑流形。它的切丛</p><div class="mx mx-d">$$TS^{1} = \bigsqcup_{z \in S^{1}} T_{z}S^{1}$$</div><p>与乘积 <span class="mx">$S^{1} \times \mathbb{R}$</span> 微分同构：把 <span class="mx">$(z, \lambda)$</span> 送到 <span class="mx">$\lambda\, iz$</span>（<span class="mx">$iz$</span> 是 <span class="mx">$z$</span> 处的单位切向量）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tangent-bundle.html">切丛</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a></p>
+</li>
+<li class="an" id="def.stiefel-whitney-class">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.stiefel-whitney-class.html">Stiefel–Whitney 类</a><span class="an-en" lang="en">Stiefel–Whitney class</span><code>def.stiefel-whitney-class</code><span class="lay" title="依赖深度 dependency depth">L37</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：实向量丛的「<span class="mx">$\mathbb{Z}/2$</span> 版陈类」。系数取 <span class="mx">$\mathbb{Z}/2$</span> 是<strong>被迫</strong>的 —— 实丛的复化才带复结构，而 <span class="mx">$w_{i}$</span> 要避开复数与符号（见注里的挠问题）。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.characteristic-class.html">示性类</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a> · <a href="../nodes/def.cohomology-class.html">上同调类</a> · <a href="../nodes/def.structure-group.html">结构群</a></p>
+</li>
+<li class="an" id="def.pontryagin-class">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pontryagin-class.html">Pontryagin 类</a><span class="an-en" lang="en">Pontryagin class</span><code>def.pontryagin-class</code><span class="lay" title="依赖深度 dependency depth">L38</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：实丛一般没有「<span class="mx">$\mathbb{Z}$</span> 系数」的示性类 —— 例外是<strong>可定向偶秩的顶维欧拉类</strong> <span class="mx">$e$</span>（整系数、只在顶维）；<span class="mx">$w_{i}$</span> 是 <span class="mx">$\mathbb{Z}/2$</span> 系数的，<span class="mx">$p_{i}$</span> 要<strong>复化之后</strong>才取。取复化 <span class="mx">$E \otimes \mathbb{C}$</span> 之后就有整系数陈类了 —— <strong>取其中偶次的那几个</strong>，就是 Pontryagin 类。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.chern-class.html">陈类</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a> · <a href="../nodes/def.stiefel-whitney-class.html">Stiefel–Whitney 类</a> · <a href="../nodes/def.characteristic-class.html">示性类</a> · <a href="../nodes/def.orientable-manifold.html">可定向流形</a></p>
+</li>
+<li class="an" id="prop.orientable-iff-w1">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.orientable-iff-w1.html">定向与 w1 消失</a><span class="an-en" lang="en">Orientability via w1</span><code>prop.orientable-iff-w1</code><span class="lay" title="依赖深度 dependency depth">L38</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「能不能定向」这个几何问题变成一个<strong>上同调类是否为零</strong>的代数判据 —— 这是示性类作为「约化障碍」的第一个实例。</p><p>设 <span class="mx">$E \to B$</span> 是秩 <span class="mx">$k$</span> 的实向量丛。则</p><div class="mx mx-d">$$E\ \text{可定向} \iff w_{1}(E) = 0 .$$</div><p><strong>等价说法（结构群口径）</strong>：<span class="mx">$E$</span> 的结构群可从 <span class="mx">$\mathrm{GL}(k, \mathbb{R})$</span> <strong>约化</strong>到 <span class="mx">$\mathrm{SO}(k)$</span>（<a class="pn-xlink" data-xlink="def.structure-group" href="#" title="def.structure-group">结构群</a>）。</p><p><strong>对切丛</strong>：<span class="mx">$M$</span> 可定向（<a class="pn-xlink" data-xlink="def.orientable-manifold" href="#" title="def.orientable-manifold">可定向流形</a>）<span class="mx">$\iff$</span> <span class="mx">$w_{1}(TM) = 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.stiefel-whitney-class.html">Stiefel–Whitney 类</a> · <a href="../nodes/def.orientable-manifold.html">可定向流形</a> · <a href="../nodes/def.structure-group.html">结构群</a> · <a href="../nodes/def.transition-function.html">转移函数</a> · <a href="../nodes/def.volume-form.html">体积形式</a></p>
+</li>
+<li class="an" id="def.euler-class">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.euler-class.html">Euler 类</a><span class="an-en" lang="en">Euler class</span><code>def.euler-class</code><span class="lay" title="依赖深度 dependency depth">L39</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：可定向实丛上唯一一个「整系数、顶维」的示性类。它在曲面情形就是高斯曲率的积分（Gauss–Bonnet），在一般维数由 Pfaffian 给出。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.chern-weil.html">陈–Weil 同态</a> · <a href="../nodes/def.invariant-polynomial.html">不变多项式</a> · <a href="../nodes/prop.orientable-iff-w1.html">定向与 w1 消失</a> · <a href="../nodes/thm.gauss-bonnet.html">Gauss–Bonnet 定理</a> · <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.mf-bundlemetric-pu.html">dep.mf-bundlemetric-pu</a> <span class="pf-rel"><a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="op">⟹</span> <a href="../nodes/prop.bundle-metric.html">纤维度量</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-maximal-atlas.html">imp.mf-maximal-atlas</a> <span class="pf-rel"><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">⟹</span> <a href="../nodes/prop.maximal-atlas.html">极大图册</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-tangent-bundle-smooth.html">imp.mf-tangent-bundle-smooth</a> <span class="pf-rel"><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">+</span> <a href="../nodes/def.tangent-space-manifold.html">切空间</a> <span class="op">⟹</span> <a href="../nodes/def.tangent-bundle.html">切丛</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-smooth-partition-unity.html">imp.mf-smooth-partition-unity</a> <span class="pf-rel"><a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a> <span class="op">+</span> <a href="../nodes/def.partition-of-unity.html">单位分解</a> <span class="op">⟹</span> <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.mf-volume-form-orientation.html">imp.mf-volume-form-orientation</a> <span class="pf-rel"><a href="../nodes/def.orientable-manifold.html">可定向流形</a> <span class="op">+</span> <a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> <span class="op">+</span> <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="op">⟹</span> <a href="../nodes/prop.volume-form-orientation.html">体积与定向</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-bundle-metric.html">imp.mf-bundle-metric</a> <span class="pf-rel"><a href="../nodes/def.vector-bundle.html">向量丛</a> <span class="op">+</span> <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="op">⟹</span> <a href="../nodes/prop.bundle-metric.html">纤维度量</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.topology-app.html">← 复分析的拓扑应用</a><a href="./">目录 Atlas</a><a href="diffgeom.characteristic.html">丛的示性类 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

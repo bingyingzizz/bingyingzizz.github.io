@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cg-product · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Hausdorff 空间 + 紧生成空间 ⟹ 紧生成空间对积封闭。证明。 用的都是已经有的零件。 X 紧生成 ⟺ X 是它自己那些紧 Hausdorff 块的余极限： X = varinjlimi Si （上一条）， Si 紧 Hausdorff； Y 局部紧 Hausdorff…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cg-product.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff</a><span class="sep">›</span><span aria-current="page">imp.cg-product</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cg-product</code></p>
+  <h1><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">⟹</span> <a href="../nodes/cor.cg-product.html">紧生成空间对积封闭</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">⟹</span> <a href="../nodes/cor.cg-product.html">紧生成空间对积封闭</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="an-en" lang="en">Hausdorff</span> <code>def.hausdorff</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong>Hausdorff 空间</strong>（或 <strong><span class="mx">$T_{2}$</span> 空间</strong>），如果任意两个不同点都<strong>可以被开集分开</strong>：</p><div class="mx mx-d">$$\forall x \ne y \in X,\ \exists U \ni x,\ V \ni y\ \text{open}:\quad U \cap V = \emptyset$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="an-en" lang="en">Compactly generated</span> <code>def.compactly-generated</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>紧生成的</strong>（也叫 <strong><span class="mx">$k$</span>-空间</strong>），如果它是紧 Hausdorff 空间的余极限。</p><p>等价地：<span class="mx">$X$</span> 的拓扑由「从紧 Hausdorff 空间进来的连续映射」完全决定 —— <span class="mx">$Y \subseteq X$</span> 是开（闭）集 <span class="mx">$\iff$</span> 对每个紧 Hausdorff 空间 <span class="mx">$S$</span> 与每个连续映射 <span class="mx">$f : S \to X$</span>，<span class="mx">$f^{-1}(Y)$</span> 在 <span class="mx">$S$</span> 中开（闭）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.cg-product.html">紧生成空间对积封闭</a> <span class="an-en" lang="en">Compactly Generated Spaces Are Closed under Products</span> <code>cor.cg-product</code>
+  <div class="an-stm"><p>若 <span class="mx">$X$</span> 紧生成、<span class="mx">$Y$</span> 局部紧 Hausdorff，则 <span class="mx">$X \times Y$</span> 紧生成。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 用的都是已经有的零件。</p><ul><li><span class="mx">$X$</span> 紧生成 <span class="mx">$\iff$</span> <span class="mx">$X$</span> 是它自己那些紧 Hausdorff 块的余极限：<span class="mx">$X = \varinjlim_{i} S_{i}$</span>（上一条），<span class="mx">$S_{i}$</span> 紧 Hausdorff；</li><li><span class="mx">$Y$</span> 局部紧 Hausdorff <span class="mx">$\implies$</span> 函子 <span class="mx">$-\times Y$</span> <strong>保余极限</strong>（它有右伴随 <span class="mx">$C(Y, -)$</span>）；于是</li></ul><div class="mx mx-d">$$X \times Y = \Bigl(\varinjlim_{i} S_{i}\Bigr) \times Y = \varinjlim_{i}\bigl(S_{i} \times Y\bigr);$$</div><ul><li><strong>每一项 <span class="mx">$S_{i} \times Y$</span> 紧生成</strong>：它是局部紧 Hausdorff 空间（紧 <span class="mx">$\times$</span> 局部紧 <span class="mx">$=$</span> 局部紧 Hausdorff），而局部紧 Hausdorff <span class="mx">$\implies$</span> 紧生成（每个点有紧邻域）✓；</li><li><strong>紧生成空间在 <span class="mx">$\mathbf{Top}$</span> 里的余极限仍紧生成</strong>：含入 <span class="mx">$k\mathbf{Top} \hookrightarrow \mathbf{Top}$</span> 是左伴随（它<strong>有</strong>右伴随 <span class="mx">$k$</span>），左伴随保余极限，故 <span class="mx">$k\mathbf{Top}$</span> 里的余极限就是 <span class="mx">$\mathbf{Top}$</span> 里的余极限，且结果紧生成。</li></ul><p>于是 <span class="mx">$X \times Y$</span> 是紧生成空间的余极限，自身紧生成。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cg-product">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.cg-product.html#e-imp.cg-product">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cg-product.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>反证：像集漏一个圆盘 奇点可去 矛盾 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Laurent 展开定理 + 孤立奇点及其分类 + Riemann 可去奇点定理 ⟹ Casorati–Weierstrass 定理。设存在 w0 , ρ 0 使 f(U) ∩ B(w0, ρ) = ∅ ，其中 U 是 z0 的去心邻域。 令 F(z) := 1/(f(z) - w…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e10.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论</a><span class="sep">›</span><span aria-current="page">e10.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e10.implication</code></p>
+  <h1>反证：像集漏一个圆盘 <span class="mx">$\implies$</span> 奇点可去 <span class="mx">$\implies$</span> 矛盾</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.laurent.html">Laurent 展开定理</a> <span class="op">+</span> <a href="../nodes/def.isolated-singularity.html">孤立奇点及其分类</a> <span class="op">+</span> <a href="../nodes/thm.riemann-removable.html">Riemann 可去奇点定理</a> <span class="op">⟹</span> <a href="../nodes/thm.casorati-weierstrass.html">Casorati–Weierstrass 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.laurent.html">Laurent 展开定理</a> <span class="an-en" lang="en">Laurent Expansion Theorem</span> <code>thm.laurent</code>
+  <div class="an-stm"><p><strong>白话</strong>：环域上的全纯函数一定能展成 Laurent 级数，而且系数由积分<strong>唯一</strong>确定。</p><p>设 <span class="mx">$f$</span> 在环域 <span class="mx">$A_{r,R}(a)$</span> 上全纯（<span class="mx">$0 \le r &lt; R \le +\infty$</span>）。则对每个 <span class="mx">$n \in \mathbb{Z}$</span>，取任意 <span class="mx">$\rho \in (r, R)$</span> 定义</p><div class="mx mx-d">$$c_n := \frac{1}{2\pi i}\oint_{|\zeta - a| = \rho} \frac{f(\zeta)}{(\zeta - a)^{n+1}}\,\mathrm{d}\zeta,$$</div><p>这个值与 <span class="mx">$\rho$</span> 的选取无关，且 <span class="mx">$f(z) = \displaystyle\sum_{n=-\infty}^{\infty} c_n (z - a)^n$</span> 在 <span class="mx">$A_{r,R}(a)$</span> 内成立（在每个紧子集上一致收敛）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.isolated-singularity.html">孤立奇点及其分类</a> <span class="an-en" lang="en">Isolated Singularity and Its Types</span> <code>def.isolated-singularity</code>
+  <div class="an-stm"><p><strong>白话</strong>：函数在某一点「出问题」，但附近别的地方都好 —— 这时按它靠近该点时的三种走法分类：趋近一个有限值、爆掉、或者乱跳。</p><p>设 <span class="mx">$f$</span> 在去心邻域 <span class="mx">$B(a, \varepsilon) \setminus \{a\}$</span> 上全纯，称 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>孤立奇点</strong>。按 <span class="mx">$z \to a$</span> 时的行为分三类：</p><p><strong>(1) 可去奇点</strong>：<span class="mx">$\lim_{z \to a} f(z) = w_0 \in \mathbb{C}$</span> 存在；</p><p><strong>(2) 极点</strong>：<span class="mx">$\lim_{z \to a} f(z) = \infty$</span>；</p><p><strong>(3) 本性奇点</strong>：<span class="mx">$\lim_{z \to a} f(z)$</span> 不存在，也不为 <span class="mx">$\infty$</span>。</p><p>用 Laurent 展开的<strong>主部</strong>刻画：可去对应主部全为 <span class="mx">$0$</span>；极点对应主部只有有限项，若从 <span class="mx">$(z - a)^{-m}$</span> 起步则称 <strong><span class="mx">$m$</span> 阶极点</strong>；本性对应主部有无穷多项。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.riemann-removable.html">Riemann 可去奇点定理</a> <span class="an-en" lang="en">Riemann's Removable Singularity Theorem</span> <code>thm.riemann-removable</code>
+  <div class="an-stm"><p><strong>白话</strong>：如果 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 附近全纯，而且靠近 <span class="mx">$a$</span> 时「爆得比 <span class="mx">$1/|z - a|$</span> 慢」，那 <span class="mx">$a$</span> 这个洞可以补上，补完还是全纯。</p><p>设 <span class="mx">$f$</span> 在 <span class="mx">$B(a, r) \setminus \{a\}$</span> 上全纯，且</p><div class="mx mx-d">$$\lim_{z \to a} (z - a) f(z) = 0.$$</div><p>等价的说法是 <span class="mx">$f(z) = o(|z - a|^{-1})$</span>。</p><p>则 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>可去奇点</strong>：存在 <span class="mx">$f$</span> 在 <span class="mx">$B(a, r)$</span> 上的全纯延拓。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.casorati-weierstrass.html">Casorati–Weierstrass 定理</a> <span class="an-en" lang="en">Casorati–Weierstrass</span> <code>thm.casorati-weierstrass</code>
+  <div class="an-stm"><p>设 <span class="mx">$z_{0}$</span> 是 <span class="mx">$f$</span> 的<strong>本性奇点</strong>（即 Laurent 展开的主部有无穷多项）。则对 <span class="mx">$z_{0}$</span> 的每个去心邻域 <span class="mx">$U = \{\, 0 &lt; |z - z_{0}| &lt; r \,\}$</span>，像集 <span class="mx">$f(U)$</span> 在 <span class="mx">$\mathbb{C}$</span> 中<strong>稠密</strong>：</p><div class="mx mx-d">$$\forall\, w \in \mathbb{C},\ \forall\, \varepsilon &gt; 0,\ \exists\, z \in U:\ |f(z) - w| &lt; \varepsilon.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设存在 <span class="mx">$w_{0}$</span>, <span class="mx">$\rho &gt; 0$</span> 使 <span class="mx">$f(U) \cap B(w_{0}, \rho) = \emptyset$</span>，其中 <span class="mx">$U$</span> 是 <span class="mx">$z_{0}$</span> 的去心邻域。</p><p>令 <span class="mx">$F(z) := 1/(f(z) - w_{0})$</span>，则 <span class="mx">$|F| &lt; 1/\rho$</span> 在 <span class="mx">$U$</span> 上有界。由 <a class="pn-xlink" data-xlink="thm.riemann-removable" href="#" title="thm.riemann-removable">Riemann 可去奇点定理</a>，<span class="mx">$z_{0}$</span> 是 <span class="mx">$F$</span> 的可去奇点，<span class="mx">$F$</span> 延拓成 <span class="mx">$z_{0}$</span> 邻域上的全纯函数。</p><p>于是 <span class="mx">$f = w_{0} + 1/F$</span> 在 <span class="mx">$z_{0}$</span> 附近：若 <span class="mx">$F(z_{0}) \ne 0$</span> 则 <span class="mx">$f$</span> 全纯；若 <span class="mx">$F$</span> 在 <span class="mx">$z_{0}$</span> 有 <span class="mx">$m$</span> 阶零点则 <span class="mx">$f$</span> 有 <span class="mx">$m$</span> 阶极点；<span class="mx">$F \equiv 0$</span> 不可能（<span class="mx">$F$</span> 是倒数）。三种情形都与「<span class="mx">$z_{0}$</span> 本性奇点」矛盾，故 <span class="mx">$f(U)$</span> 稠密。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明的力量全在「有界 <span class="mx">$\implies$</span> 可去」这一句。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e10.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.casorati-weierstrass.html#e-e10.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e10.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

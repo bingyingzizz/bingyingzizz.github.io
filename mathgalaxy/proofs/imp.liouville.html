@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.liouville · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：测地曲率 + 标架下的联络系数 ⟹ Liouville 公式。第一步：曲线在正交标架里的绝对导数。 取 e1 = ∂u/sqrt E 、 e2 = ∂v/sqrt G ，写 dotγ = cosθ e1+sinθ e2 （ θ 就是与 u 线的夹角），于是 n×dotγ = -si…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.liouville.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.liouville</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.liouville</code></p>
+  <h1><a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <span class="op">+</span> <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <span class="op">⟹</span> <a href="../nodes/thm.liouville-formula.html">Liouville 公式</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <span class="op">+</span> <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <span class="op">⟹</span> <a href="../nodes/thm.liouville-formula.html">Liouville 公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <span class="an-en" lang="en">Geodesic Curvature</span> <code>def.geodesic-curvature</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma$</span> 是 <span class="mx">$S$</span> 上按弧长参数化的曲线，<span class="mx">$n$</span> 是 <span class="mx">$S$</span> 的单位法向。<strong>测地曲率向量</strong>与<strong>测地曲率</strong>分别是</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <span class="an-en" lang="en">Connection Coefficients in an Orthonormal Frame</span> <code>prop.christoffel-frame</code>
+  <div class="an-stm"><p>设 <span class="mx">$e_{1},e_{2}$</span> 是曲面上的局部单位正交标架，联络形式由 <span class="mx">$\nabla_{X}e_{j} = \omega^{k}_{j}(X)e_{k}$</span> 定义（于是 <span class="mx">$\omega^{k}_{j} = -\omega^{j}_{k}$</span>）。则</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.liouville-formula.html">Liouville 公式</a> <span class="an-en" lang="en">Liouville's Formula</span> <code>thm.liouville-formula</code>
+  <div class="an-stm"><p>白话：<strong>测地曲率 = 曲线自己转的角度减去标架被度量「带着转」的角度</strong>，而后者只由 <span class="mx">$E, G$</span> 的偏导数决定。所以只要知道度量（也就是 <span class="mx">$I$</span>），就能算出任何曲线的测地曲率 —— 不需要曲面怎么嵌在 <span class="mx">$\mathbb{R}^{3}$</span> 里。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：曲线在正交标架里的绝对导数。</strong> 取 <span class="mx">$e_{1} = \partial_{u}/\sqrt E$</span>、<span class="mx">$e_{2} = \partial_{v}/\sqrt G$</span>，写 <span class="mx">$\dot\gamma = \cos\theta\,e_{1}+\sin\theta\,e_{2}$</span>（<span class="mx">$\theta$</span> 就是与 <span class="mx">$u$</span> 线的夹角），于是 <span class="mx">$n\times\dot\gamma = -\sin\theta\,e_{1}+\cos\theta\,e_{2}$</span>。</p><p>由 <span class="mx">$\nabla e_{1} = -\omega^{1}_{2}\otimes e_{2}$</span>、<span class="mx">$\nabla e_{2} = \omega^{1}_{2}\otimes e_{1}$</span> 得</p><div class="mx mx-d">$$\nabla_{\dot\gamma}\dot\gamma = \left(-\sin\theta\,\frac{\mathrm{d}\theta}{\mathrm{d}s}-\cos\theta\,\omega^{1}_{2}(\dot\gamma)\right)e_{1}+\left(\cos\theta\,\frac{\mathrm{d}\theta}{\mathrm{d}s}-\sin\theta\,\omega^{1}_{2}(\dot\gamma)\right)e_{2}.$$</div><p>与 <span class="mx">$n\times\dot\gamma$</span> 作内积，两组交叉项抵消、平方项各给 <span class="mx">$1$</span>：</p><div class="mx mx-d">$$k_{g} = \langle \nabla_{\dot\gamma}\dot\gamma,\,n\times\dot\gamma\rangle = \frac{\mathrm{d}\theta}{\mathrm{d}s}-\omega^{1}_{2}(\dot\gamma).$$</div><p><strong>第二步：代入 <span class="mx">$\omega^{1}_{2}$</span>。</strong> 由「标架下的联络系数」那一条，</p><div class="mx mx-d">$$\omega^{1}_{2} = \frac{(\ln E)_{v}}{2\sqrt G}\,\omega^{1}-\frac{(\ln G)_{u}}{2\sqrt E}\,\omega^{2},$$</div><p>而 <span class="mx">$\omega^{1}(\dot\gamma) = \cos\theta$</span>、<span class="mx">$\omega^{2}(\dot\gamma) = \sin\theta$</span>（因为 <span class="mx">$\dot\gamma$</span> 在这组单位正交余标架下的分量就是 <span class="mx">$\cos\theta,\sin\theta$</span>）。所以</p><div class="mx mx-d">$$\omega^{1}_{2}(\dot\gamma) = \frac{(\ln E)_{v}}{2\sqrt G}\cos\theta-\frac{(\ln G)_{u}}{2\sqrt E}\sin\theta ,$$</div><p>代回第一步即得</p><div class="mx mx-d">$$k_{g}(\gamma) = \frac{\mathrm{d}\theta}{\mathrm{d}s}-\frac{(\ln E)_{v}}{2\sqrt G}\cos\theta+\frac{(\ln G)_{u}}{2\sqrt E}\sin\theta .$$</div><p><strong>第三步：测地线的判据。</strong> 由 <span class="mx">$\gamma$</span> 是测地线 <span class="mx">$\iff k_{g}\equiv0$</span>，上式为零就是测地线在这组坐标下的方程 —— 一个关于 <span class="mx">$\theta$</span> 的一阶方程，比二阶的测地线方程组好用了整整一个量级。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.liouville">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.liouville-formula.html#e-imp.liouville">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.liouville.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

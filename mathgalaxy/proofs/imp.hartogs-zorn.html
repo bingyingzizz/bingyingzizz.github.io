@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>选择公理 + Hartogs 定理 佐恩引理（路线 ） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：选择公理 + Hartogs 定理 ⟹ Zorn 引理。设 (P, ≼ ) 是非空偏序集，且 P 的每个链都有上界。目标是造出一个极大元。 ① 一个选择函数：由 AC， P(P) ∖ {∅ } 上有选择函数 φ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.hartogs-zorn.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/order.choice.html#proofs">选择原理</a><span class="sep">›</span><span aria-current="page">imp.hartogs-zorn</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.hartogs-zorn</code></p>
+  <h1>选择公理 + Hartogs 定理 <span class="mx">$\implies$</span> 佐恩引理（路线 <span class="mx">$1\implies2$</span>）</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">+</span> <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <span class="op">⟹</span> <a href="../nodes/lem.zorn.html">Zorn 引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.choice.html">选择公理</a> <span class="an-en" lang="en">Axiom of choice</span> <code>ax.choice</code>
+  <div class="an-stm"><p>任意一族非空集合都可以「同时」各挑出一个元素。写成选择函数的形式：</p><p><span class="mx">$\operatorname{dom}$</span> 只对函数有定义，所以这句说的是「存在函数 <span class="mx">$f$</span>，<span class="mx">$\operatorname{dom} f = F$</span>，且每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$f(X) \in X$</span>」：</p><p><span class="mx">$\forall F [ ( \forall X \in F, X \ne \emptyset ) \to \exists f ( \operatorname{dom} f = F \wedge  \forall X \in F, f(X) \in X ) ]$</span></p><p>另一种常见形式（两两不交形式）：若 <span class="mx">$F$</span> 是两两不交的非空集合族，则存在集合 <span class="mx">$C$</span>，使对每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$\#(C \cap X) = 1$</span>。</p><p>选择函数 <span class="mx">$f$</span> 就是「同时挑元素」的工具；AC 断言这种同时挑选永远做得到。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <span class="an-en" lang="en">Hartogs</span> <code>thm.hartogs</code>
+  <div class="an-stm"><p>对任意集合 <span class="mx">$X$</span>，都存在一个<strong>不能单射进 <span class="mx">$X$</span></strong> 的序数；取其中最小的那个，记作 <span class="mx">$\aleph (X)$</span>，叫做 <span class="mx">$X$</span> 的 <strong>Hartogs 数</strong>（Hartogs 序数）。</p><div class="mx mx-d">$$\forall X \exists\alpha \bigl[\, \neg(\alpha \hookrightarrow  X)\ \wedge \alpha = \aleph(X)\ \wedge \forall\beta &lt; \alpha,\ \beta \hookrightarrow  X\, \bigr]$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="an-en" lang="en">Zorn's Lemma</span> <code>lem.zorn</code>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<strong>非空</strong>偏序集。若 <span class="mx">$P$</span> 的每个链在 <span class="mx">$P$</span> 中都有上界，则 <span class="mx">$P$</span> 有<strong>极大元</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$(P, \preceq )$</span> 是非空偏序集，且 <span class="mx">$P$</span> 的每个链都有上界。目标是造出一个极大元。</p><p><strong>① 一个选择函数</strong>：由 AC，<span class="mx">$\mathcal{P}(P) \setminus \{\emptyset \}$</span> 上有选择函数 <span class="mx">$\varphi$</span>，即 <span class="mx">$\varphi (A) \in A$</span> 对每个非空 <span class="mx">$A \subseteq P$</span> 成立。整段证明只挑这一次。</p><p><strong>② 链的严格上界</strong>：对链 <span class="mx">$C \subseteq P$</span> 记</p><div class="mx mx-d">$$S(C) = \{ p \in P : \forall c \in C, p \succ  c \}$$</div><p>（约定 <span class="mx">$S(\emptyset ) = P$</span>。）注意「<span class="mx">$C$</span> 有上界」与「<span class="mx">$S(C) \ne \emptyset$</span>」不是一回事：<span class="mx">$S$</span> 要的是<strong>严格</strong>上界。</p><p><strong>③ 超限递归</strong>：只要 <span class="mx">$S$</span> 非空就往下走 ——</p><div class="mx mx-d">$$p(\alpha) = \varphi( S(\{ p(\beta) : \beta &lt; \alpha \}) )\quad \text{ 只要} S(\{ p(\beta) : \beta &lt; \alpha \}) \ne \emptyset;\text{ 一旦} S\text{ 为空就停}$$</div><p>于是得到一列严格递增的 <span class="mx">$p(0) \prec p(1) \prec p(2) \prec \cdots$</span>。第 0 步用 <span class="mx">$S(\emptyset ) = P \ne \emptyset$</span>，所以 <span class="mx">$p(0) = \varphi (P)$</span> 有定义。</p><p><strong>④ 必停</strong>：由 <strong>Hartogs 定理</strong>，<span class="mx">$\aleph (P)$</span> 是不能单射进 <span class="mx">$P$</span> 的最小序数。</p><p>把递归的上限取到 <span class="mx">$\aleph (P)$</span> 就够 —— 若对一切 <span class="mx">$\alpha &lt; \aleph (P)$</span> 都不停，则 <span class="mx">$\alpha \mapsto p(\alpha )$</span> 就是一个单射 <span class="mx">$\aleph (P) \to P$</span>，与 <span class="mx">$\aleph (P)$</span> 的定义矛盾。</p><p>故存在 <span class="mx">$\alpha _{0} &lt; \aleph (P)$</span> 使 <span class="mx">$S(\{ p(\beta ) : \beta &lt; \alpha _{0} \}) = \emptyset$</span>。</p><p>（这一步只用到 ZF，不用 AC。）</p><p><strong>⑤ 停下来就给极大元</strong>：令 <span class="mx">$C = \{ p(\beta ) : \beta &lt; \alpha _{0} \}$</span>，它是 <span class="mx">$P$</span> 的一个链（而且是严格递增的），由题设存在上界 <span class="mx">$u \in P$</span>。</p><p><strong>⑥ <span class="mx">$u$</span> 是极大元</strong>：若存在 <span class="mx">$v \in P$</span> 使 <span class="mx">$u \prec v$</span>，则由 <span class="mx">$u \succeq c$</span>（<span class="mx">$\forall c \in C$</span>）与传递性得 <span class="mx">$v \succ c$</span>（<span class="mx">$\forall c \in C$</span>），即 <span class="mx">$v \in S(C)$</span> —— 与 <span class="mx">$S(C) = \emptyset$</span> 矛盾。</p><p>故 <span class="mx">$u$</span> 是 <span class="mx">$P$</span> 的极大元。</p><p>∎</p><p><span class="mx">$&gt;$</span> 这一路线的分工很干净：<strong>AC 负责「挑」，Hartogs 负责「停」</strong>。对比之下，经由良序定理的证法（见「良序定理 <span class="mx">$\iff$</span> 佐恩引理」那条黑线）是把「停」交给 Burali–Forti 悖论。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>AC、良序、Zorn 三者等价，已经有三条 equivalence 边；这一条是<strong>第二条路线</strong>（借 Hartogs 定理），按推论边处理：真推得通，但不是建造顺序（分层由等价类负责）。</p><p>比走良序定理更直：整段只挑一次元素，终止性由 Hartogs 定理（ZF 可证）兜底。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.hartogs-zorn">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.zorn.html#e-imp.hartogs-zorn">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/order.choice.html#proofs">选择原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.hartogs-zorn.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

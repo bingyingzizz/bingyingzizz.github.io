@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>集合版（截口公式）+ MCT Tonelli · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：乘积测度由截口给出 + 单调收敛定理 ⟹ Fubini–Tonelli 定理。① 指示函数。 取 f = χE （ E ∈ M ⊗ N ）。此时 ∫Y f(x, y) dν(y) = ν(Ex), ∫X f(x, y) dμ(x) = μ(E^y) 于是三重等式正是上一条定理的内容…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tonelli.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini</a><span class="sep">›</span><span aria-current="page">imp.tonelli</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tonelli</code></p>
+  <h1>集合版（截口公式）+ MCT <span class="mx">$\implies$</span> Tonelli</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.product-measure-sections.html">乘积测度由截口给出</a> <span class="op">+</span> <a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">⟹</span> <a href="../nodes/thm.fubini-tonelli.html">Fubini–Tonelli 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.product-measure-sections.html">乘积测度由截口给出</a> <span class="an-en" lang="en">Product measure via sections</span> <code>thm.product-measure-sections</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span>、<span class="mx">$(Y, \mathcal{N}, \nu )$</span> 都是 <strong><span class="mx">$\sigma$</span>有限</strong>的，<span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span>。则</p><ul><li><span class="mx">$x \mapsto \nu(E_x)$</span> 在 <span class="mx">$X$</span> 上可测；</li><li><span class="mx">$y \mapsto \mu(E^y)$</span> 在 <span class="mx">$Y$</span> 上可测；</li></ul><p>并且</p><div class="mx mx-d">$$\mu \times \nu(E) = \int_X \nu(E_x) d\mu(x) = \int_Y \mu(E^y) d\nu(y)$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="an-en" lang="en">Monotone convergence theorem</span> <code>thm.mct</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^+$</span> 是<strong>逐点递增</strong>序列：</p><div class="mx mx-d">$$f_1 \le f_2 \le \cdots, \quad  f_n \uparrow  f$$</div><p>则积分与极限可以交换：</p><div class="mx mx-d">$$\int f = \lim_{n\to\infty} \int f_n$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fubini-tonelli.html">Fubini–Tonelli 定理</a> <span class="an-en" lang="en">Fubini–Tonelli theorem</span> <code>thm.fubini-tonelli</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span>、<span class="mx">$(Y, \mathcal{N}, \nu )$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>的测度空间。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 指示函数。</strong> 取 <span class="mx">$f = \chi_E$</span>（<span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span>）。此时</p><div class="mx mx-d">$$\int_Y f(x, y) d\nu(y) = \nu(E_x), \quad  \int_X f(x, y) d\mu(x) = \mu(E^y)$$</div><p>于是三重等式正是上一条定理的内容。</p><p><strong>② 简单函数。</strong> 由线性推广到 <span class="mx">$f = \sum_j a_j \chi_{E_j}$</span>（<span class="mx">$a_j \ge 0$</span>，<span class="mx">$E_{j}$</span> 不交）。</p><p><strong>③ 非负可测函数。</strong> 取简单函数列 <span class="mx">$\{f_n\} \nearrow  f$</span>（简单函数逼近定理）。令</p><div class="mx mx-d">$$g_n(x) = \int f_n(x, y) d\nu(y), \quad  g(x) = \int f(x, y) d\nu(y)$$</div><p>由 <span class="mx">$f_n \uparrow  f$</span> 与积分的单调性，<span class="mx">$\{g_n\}$</span> 递增；由 <strong>MCT</strong>，<span class="mx">$g = \lim_n g_n$</span> 且</p><div class="mx mx-d">$$\int g d\mu = \lim_n \int g_n d\mu$$</div><p>再由 ② 对每个 <span class="mx">$n$</span> 的三重等式，</p><div class="mx mx-d">$$\int g_n d\mu = \int f_n d(\mu \times \nu)$$</div><p>于是</p><div class="mx mx-d">$$\int_X ( \int_Y f d\nu ) d\mu = \lim_n \int f_n d(\mu \times \nu) = \int f d(\mu \times \nu)$$</div><p>（最后一步又用一次 MCT。）另一边对称。<strong>这就是 Tonelli，全程不需要可积性。</strong></p><p><strong>④ Fubini。</strong> 设 <span class="mx">$f \in L^1(\mu \times \nu)$</span>。</p><p>把 <span class="mx">$f$</span> 拆成 <span class="mx">$\operatorname{Re} f^+, \operatorname{Re} f^-, \operatorname{Im} f^+, \operatorname{Im} f^-$</span> 四个非负部分，对每一部分用 ③。</p><p>由</p><div class="mx mx-d">$$\int |f| d(\mu \times \nu) &lt; \infty$$</div><p>和 ③ 的三重等式，得到 <span class="mx">$\int_X (\int_Y |f| d\nu) d\mu &lt; \infty$</span>，故 <span class="mx">$\int_Y |f(x, \cdot)| d\nu &lt; \infty$</span> 对 <strong>a.e.</strong> <span class="mx">$x$</span> 成立 —— 即 <span class="mx">$f_x \in L^1(\nu)$</span> a.e.；</p><p>同理 <span class="mx">$f^y \in L^1(\mu)$</span> a.e.。</p><p>既然两个累次积分都已经是有限数，就可以直接相减、不再有 <span class="mx">$\infty - \infty$</span> 的危险，三重等式对 <span class="mx">$f$</span> 成立。</p><p>∎</p><p><span class="mx">$&gt;$</span> ⭐ 分工很干净：<strong>Tonelli 负责非负（无条件），Fubini 用「可积」把四个非负部分的结论拼起来</strong>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tonelli">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.fubini-tonelli.html#e-imp.tonelli">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tonelli.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

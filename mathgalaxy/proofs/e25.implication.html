@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用最大模的增长速率为整函数排座次 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：整函数与亚纯函数 + Cauchy 不等式 ⟹ 整函数的阶与型。整函数即 def.entire-meromorphic 里的情形。取 M(r) = max|z| = r|f(z)| ，它对 r 单调不减（最大模原理），故 log^+log^+ M(r) 有意义。 阶有区分力：由 C…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e25.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.entire.html#proofs">解析延拓与整函数</a><span class="sep">›</span><span aria-current="page">e25.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e25.implication</code></p>
+  <h1>用最大模的增长速率为整函数排座次</h1>
+  <p class="pf-rel big"><a href="../nodes/def.entire-meromorphic.html">整函数与亚纯函数</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">⟹</span> <a href="../nodes/def.entire-order.html">整函数的阶与型</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.entire-meromorphic.html">整函数与亚纯函数</a> <span class="an-en" lang="en">Entire and meromorphic functions</span> <code>def.entire-meromorphic</code>
+  <div class="an-stm"><p><strong>白话</strong>：整函数就是在整个复平面上处处全纯的函数；亚纯函数是「除了一堆孤立极点之外处处全纯」的函数，也就是局部上两个全纯函数的商。</p><p><strong>整函数</strong>：<span class="mx">$f$</span> 在 <span class="mx">$\mathbb{C}$</span> 上处处全纯。由 Liouville 定理，有界的整函数必为常数；非常数的整函数在 <span class="mx">$\infty$</span> 处有奇点（多项式是极点，<span class="mx">$e^{z}$</span> 是本性奇点）。</p><p><strong>亚纯函数</strong>：设 <span class="mx">$\Omega$</span> 是区域。若 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上除一个<strong>孤立</strong>点集 <span class="mx">$P$</span> 外全纯，且 <span class="mx">$P$</span> 的每一点都是 <span class="mx">$f$</span> 的极点，称 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上<strong>亚纯</strong>。</p><p>等价刻画：对每个 <span class="mx">$a \in \Omega$</span>，存在 <span class="mx">$a$</span> 的邻域 <span class="mx">$U$</span> 与 <span class="mx">$U$</span> 上的全纯函数 <span class="mx">$p, q$</span>（<span class="mx">$q \not\equiv 0$</span>），使 <span class="mx">$f = p/q$</span> 在 <span class="mx">$U$</span> 上成立。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="an-en" lang="en">Cauchy's Inequality</span> <code>thm.cauchy-inequality</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$n$</span> 阶导数是一个半径 <span class="mx">$R$</span> 的圆周上的积分，所以它的模被「圆上 <span class="mx">$|f|$</span> 的最大值除以 <span class="mx">$R^n$</span>」卡住 —— 半径越大，导数估计越好。</p><p>设 <span class="mx">$f$</span> 在圆盘 <span class="mx">$B(z_0, R)$</span> 上全纯，记</p><div class="mx mx-d">$$M(R) := \sup_{z \in B(z_0, R)} |f(z)|.$$</div><p>则对每个 <span class="mx">$n = 0, 1, 2, \cdots$</span>，</p><div class="mx mx-d">$$\left| f^{(n)}(z_0) \right| \le \frac{n!}{R^n}\,M(R).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.entire-order.html">整函数的阶与型</a> <span class="an-en" lang="en">Order and type of an entire function</span> <code>def.entire-order</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 是整函数。它的<strong>阶</strong>定义为</p><div class="mx mx-d">$$\rho := \limsup_{r \to \infty} \frac{\log^{+} \log^{+} M(r)}{\log r},\qquad M(r) := \max_{|z| = r} |f(z)|.$$</div><p>其中 <span class="mx">$\log^{+} x = \max(\log x, 0)$</span>。若 <span class="mx">$0 &lt; \rho &lt; \infty$</span>，再定义<strong>型</strong></p><div class="mx mx-d">$$\sigma := \limsup_{r \to \infty} \frac{\log^{+} M(r)}{r^{\rho}} \in [0, \infty].$$</div><p>例：多项式的阶为 <span class="mx">$0$</span>；<span class="mx">$e^{z}$</span> 的阶为 <span class="mx">$1$</span>、型为 <span class="mx">$1$</span>；<span class="mx">$e^{z^{2}}$</span> 的阶为 <span class="mx">$2$</span>；<span class="mx">$\cos z$</span> 的阶为 <span class="mx">$1$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>整函数即 <a class="pn-xlink" data-xlink="def.entire-meromorphic" href="#" title="def.entire-meromorphic">整函数与亚纯函数</a> 里的情形。取 <span class="mx">$M(r) = \max_{|z| = r}|f(z)|$</span>，它对 <span class="mx">$r$</span> 单调不减（最大模原理），故 <span class="mx">$\log^{+}\log^{+} M(r)$</span> 有意义。</p><p><strong>阶有区分力</strong>：由 Cauchy 不等式<span class="mx">$|f^{(n)}(0)| \le n!\, M(r)/r^{n}$</span>，故多项式（某个 <span class="mx">$n$</span> 之后系数为零）满足 <span class="mx">$\log M(r) = O(\log r)$</span>，阶为 <span class="mx">$0$</span>；而 <span class="mx">$e^{z}$</span> 有 <span class="mx">$\log M(r) = r$</span>，阶为 <span class="mx">$1$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>阶不是装饰：后面的 Weierstrass 乘积、Hadamard 分解、Picard 都要拿它当标尺。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e25.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.entire-order.html#e-e25.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.entire.html#proofs">解析延拓与整函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e25.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

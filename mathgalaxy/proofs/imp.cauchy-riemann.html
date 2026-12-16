@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全纯的定义 + 复偏导数 Cauchy–Riemann 方程 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：全纯函数 + 复偏导数 ⟹ Cauchy–Riemann 方程。(i) 推出 (iii)。 设 f 在 z0 复可微， A = f'(z0) 。复可微的定义就是 f(z0 + Δ z) - f(z0) = A Δ z + o(Δ z). 这已经是一个形如 AΔ z + BΔ z +…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cauchy-riemann.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">imp.cauchy-riemann</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cauchy-riemann</code></p>
+  <h1>全纯的定义 + 复偏导数 <span class="mx">$\implies$</span> Cauchy–Riemann 方程</h1>
+  <p class="pf-rel big"><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">+</span> <a href="../nodes/def.complex-partial.html">复偏导数</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="an-en" lang="en">Holomorphic Function</span> <code>def.holomorphic</code>
+  <div class="an-stm"><p><strong>白话</strong>：复可微就是「差商在复意义下收敛」—— <span class="mx">$h$</span> 可以从<strong>任何方向、任何方式</strong>趋于 <span class="mx">$0$</span>，但差商必须落到同一个复数。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complex-partial.html">复偏导数</a> <span class="an-en" lang="en">Complex Partial Derivatives</span> <code>def.complex-partial</code>
+  <div class="an-stm"><p><strong>白话</strong>：把实意义下的两个偏导数 <span class="mx">$\partial f/\partial x$</span>、<span class="mx">$\partial f/\partial y$</span> 重新线性组合，得到「沿 <span class="mx">$z$</span> 方向」和「沿 <span class="mx">$\bar z$</span> 方向」的两个复数方向导数。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="an-en" lang="en">Cauchy–Riemann Equations</span> <code>thm.cauchy-riemann</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$f = u + iv$</span> 复可微，当且仅当它实可微、且两个偏导满足一对很具体的方程 —— 「二维的极限条件」被两个一维方程完全替代。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(i) 推出 (iii)。</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 复可微，<span class="mx">$A = f'(z_0)$</span>。复可微的定义就是</p><div class="mx mx-d">$$f(z_0 + \Delta z) - f(z_0) = A\,\Delta z + o(\Delta z).$$</div><p>这已经是一个形如 <span class="mx">$A\Delta z + B\overline{\Delta z} + o(\Delta z)$</span> 的展开，其中 <span class="mx">$B = 0$</span>。</p><p>比较两个表示的系数（分别取 <span class="mx">$\Delta z = t$</span> 与 <span class="mx">$\Delta z = it$</span>，令实数 <span class="mx">$t \to 0$</span>）得 <span class="mx">$\partial f/\partial z(z_0) = A$</span>、<span class="mx">$\partial f/\partial \bar z(z_0) = 0$</span>。</p><p>同时这也说明 <span class="mx">$f$</span> 实可微（因为 <span class="mx">$A\Delta z$</span> 是 <span class="mx">$\Delta z$</span> 的实线性函数）。</p><p><strong>(iii) 与 (ii) 等价。</strong> 把定义逐项算出来：</p><div class="mx mx-d">$$\frac{\partial f}{\partial \bar z} = \frac{1}{2}\left[ (u_x + i v_x) + i(u_y + i v_y) \right] = \frac{1}{2}\left[ (u_x - v_y) + i(v_x + u_y) \right].$$</div><p>故 <span class="mx">$\partial f/\partial \bar z = 0$</span> 等价于 <span class="mx">$u_x = v_y$</span> 且 <span class="mx">$v_x = -u_y$</span> —— 正是 Cauchy–Riemann 方程。</p><p><strong>(iii) 推出 (i)。</strong> 若 <span class="mx">$\partial f/\partial \bar z(z_0) = 0$</span>，则增量展开退化为 <span class="mx">$\Delta f = f_z(z_0)\,\Delta z + o(\Delta z)$</span>，两边除以 <span class="mx">$\Delta z$</span> 并令 <span class="mx">$\Delta z \to 0$</span>，得差商极限存在，即 <span class="mx">$f'(z_0) = f_z(z_0)$</span>。</p><p><strong>导数的分量形式。</strong> 同一次计算给出</p><div class="mx mx-d">$$\frac{\partial f}{\partial z} = \frac{1}{2}\left[ (u_x + i v_x) - i(u_y + i v_y) \right] = \frac{1}{2}\left[ (u_x + v_y) + i(v_x - u_y) \right] = u_x + i v_x,$$</div><p>最后一步用了 CR 方程。</p><p><strong>一个副产品。</strong> <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 的 Jacobi 行列式是 <span class="mx">$u_x v_y - u_y v_x$</span>，代入 CR 得 <span class="mx">$u_x^2 + v_x^2 = |f'(z_0)|^2 \ge 0$</span>：全纯映射（在导数非零处）保向。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cauchy-riemann">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.cauchy-riemann.html#e-imp.cauchy-riemann">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cauchy-riemann.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

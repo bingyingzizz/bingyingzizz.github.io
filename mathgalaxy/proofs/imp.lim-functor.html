@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.lim-functor · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：极限 + 自然变换 ⟹ 极限的函子性。证明。 锥： π^Fi : lim F → F(i) 是 F 的泛锥。对每个 i ， αi∘π^Fi : lim F → G(i) ；由 α 的自然性 G(u)∘αi∘π^Fi = αj∘ F(u)∘π^Fi = αj∘π^Fj, 故这是一族相…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lim-functor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.limit.html#proofs">图与极限</a><span class="sep">›</span><span aria-current="page">imp.lim-functor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lim-functor</code></p>
+  <h1><a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">⟹</span> <a href="../nodes/thm.lim-functor.html">极限的函子性</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">⟹</span> <a href="../nodes/thm.lim-functor.html">极限的函子性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.limit.html">极限</a> <span class="an-en" lang="en">Limit and colimit</span> <code>def.limit</code>
+  <div class="an-stm"><p>图 <span class="mx">$D : I \to \mathcal{C}$</span> 的<strong>极限</strong>是对 <span class="mx">$D$</span> 上的锥具有泛性质的那一个：锥 <span class="mx">$(\lim D,\ p_i)$</span> 使得对任意锥 <span class="mx">$(Y,\ g_i)$</span>，存在<strong>唯一</strong>的态射 <span class="mx">$g : Y \to \lim D$</span> 使</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="an-en" lang="en">Natural transformation</span> <code>def.natural-transformation</code>
+  <div class="an-stm"><p>设 <span class="mx">$F, G : \mathcal{C} \to \mathcal{D}$</span> 是两个函子。从 <span class="mx">$F$</span> 到 <span class="mx">$G$</span> 的<strong>自然变换</strong> <span class="mx">$\alpha : F \implies G$</span> 是一族态射</p><div class="mx mx-d">$$\alpha_X : F(X) \to G(X) \qquad (X \in \mathcal{C})$$</div><p>使得对每条 <span class="mx">$f : X \to Y$</span>，方块交换：</p><div class="mx mx-d">$$G(f) \circ \alpha_X = \alpha_Y \circ F(f)$$</div><p>每个 <span class="mx">$\alpha_X$</span> 都是同构时，<span class="mx">$\alpha$</span> 叫<strong>自然同构</strong>，记 <span class="mx">$F \cong G$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lim-functor.html">极限的函子性</a> <span class="an-en" lang="en">Lim functor</span> <code>thm.lim-functor</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 具有所有以 <span class="mx">$I$</span> 为索引的极限。给定图 <span class="mx">$F, G : I \to \mathcal{C}$</span> 与自然变换 <span class="mx">$\alpha : F \implies G$</span>，族</p><div class="mx mx-d">$$\{\, \alpha_i \circ \pi^{F}_{i} : \lim F \to G(i) \,\}_{i \in I}$$</div><p>是 <span class="mx">$\lim F$</span> 到 <span class="mx">$G$</span> 的一个锥，于是泛性给出<strong>唯一</strong>的态射</p><div class="mx mx-d">$$\lim \alpha : \lim F \longrightarrow \lim G, \qquad \pi^{G}_{i} \circ \lim \alpha = \alpha_i \circ \pi^{F}_{i}$$</div><p>这样得到的 <span class="mx">$\lim : \mathcal{C}^{I} \to \mathcal{C}$</span> 是一个函子。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong></p><ul><li><strong>锥</strong>：<span class="mx">$\pi^{F}_{i} : \lim F \to F(i)$</span> 是 <span class="mx">$F$</span> 的泛锥。对每个 <span class="mx">$i$</span>，<span class="mx">$\alpha_{i}\circ\pi^{F}_{i} : \lim F \to G(i)$</span>；由 <span class="mx">$\alpha$</span> 的自然性</li></ul><div class="mx mx-d">$$G(u)\circ\alpha_{i}\circ\pi^{F}_{i} = \alpha_{j}\circ F(u)\circ\pi^{F}_{i} = \alpha_{j}\circ\pi^{F}_{j},$$</div><p>故这是一族相容的映射，即 <span class="mx">$\lim F$</span> 到 <span class="mx">$G$</span> 的锥 ✓。</p><ul><li><strong>唯一态射</strong>：由 <span class="mx">$\lim G$</span> 的泛性得到唯一的 <span class="mx">$\lim\alpha$</span>，并满足 <span class="mx">$\pi^{G}_{i}\circ\lim\alpha = \alpha_{i}\circ\pi^{F}_{i}$</span> ✓。</li><li><strong>函子性</strong>：<span class="mx">$\lim(\mathrm{id}_{F})$</span> 与 <span class="mx">$\mathrm{id}_{\lim F}$</span> 都是使 <span class="mx">$\pi^{F}_{i}\circ(-) = \pi^{F}_{i}$</span> 的态射，由唯一性相等 ✓；</li></ul><p>同理 <span class="mx">$\lim(\beta\alpha)$</span> 与 <span class="mx">$(\lim\beta)(\lim\alpha)$</span> 都与同一个锥相容，故相等 ✓。 于是 <span class="mx">$\lim : \mathcal{C}^{I}\to\mathcal{C}$</span> 是函子 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lim-functor">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lim-functor.html#e-imp.lim-functor">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.limit.html#proofs">图与极限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lim-functor.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

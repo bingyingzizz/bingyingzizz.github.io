@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>区间可加 + 基本估计 变上限积分的导数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：积分的线性与区间可加 + 积分的保序与估计 + 连续（ε-δ 判据） ⟹ 变上限积分的导数。设 |f| ≤ M 。 (a) 对 x &lt; y ，由区间可加性 F(y) - F(x) = ∫x^y f ，再由基本估计 |F(y) - F(x)| ≤ M(y - x) 。 故 F 是 L…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ftc-part1.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.riemann.html#proofs">Riemann 积分</a><span class="sep">›</span><span aria-current="page">imp.ftc-part1</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ftc-part1</code></p>
+  <h1>区间可加 + 基本估计 <span class="mx">$\implies$</span> 变上限积分的导数</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a> <span class="op">+</span> <a href="../nodes/prop.integral-order.html">积分的保序与估计</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">⟹</span> <a href="../nodes/thm.ftc-riemann-part1.html">变上限积分的导数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a> <span class="an-en" lang="en">Linearity and Additivity of the Integral</span> <code>prop.integral-linear</code>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在 <span class="mx">$[a, b]$</span> 上可积，<span class="mx">$c \in \mathbb{R}$</span>。则 <span class="mx">$f + g$</span> 与 <span class="mx">$cf$</span> 都可积，且</p><div class="mx mx-d">$$\int_a^b (f + g) = \int_a^b f + \int_a^b g, \qquad \int_a^b cf = c\int_a^b f$$</div><p>并且对 <span class="mx">$a &lt; c &lt; b$</span>：<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上可积，当且仅当它在 <span class="mx">$[a, c]$</span> 与 <span class="mx">$[c, b]$</span> 上分别可积，此时</p><div class="mx mx-d">$$\int_a^b f = \int_a^c f + \int_c^b f$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integral-order.html">积分的保序与估计</a> <span class="an-en" lang="en">Monotonicity and Estimates for Integrals</span> <code>prop.integral-order</code>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在 <span class="mx">$[a, b]$</span> 上可积。</p><ul><li><strong>保序</strong>：若 <span class="mx">$f(x) \le g(x)$</span> 处处成立，则 <span class="mx">$\int_a^b f \le \int_a^b g$</span>；特别地 <span class="mx">$f \ge 0 \implies \int_a^b f \ge 0$</span>。</li><li><strong>绝对值</strong>：<span class="mx">$|f|$</span> 可积，且</li></ul><div class="mx mx-d">$$\Bigl| \int_a^b f \Bigr| \le \int_a^b |f|$$</div><ul><li><strong>基本估计</strong>：若 <span class="mx">$|f(x)| \le M$</span> 处处成立，则 <span class="mx">$\bigl| \int_a^b f \bigr| \le M\,(b - a)$</span>。</li></ul></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="an-en" lang="en">Continuous</span> <code>def.continuous</code>
+  <div class="an-stm"><p><strong>定理（<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 判据）</strong>：下面这个条件不是定义，而是度量连续性的判据；定义见 <a class="pn-xlink" data-xlink="def.metric-continuity" href="#" title="def.metric-continuity">度量空间的连续</a>，<span class="mx">$\mathbb{R}$</span> 上的度量见 <a class="pn-xlink" data-xlink="def.real-metric-space" href="#" title="def.real-metric-space">实数的度量</a>。 <span class="mx">$f : \mathbb{R} \to \mathbb{R}$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，当且仅当</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ftc-riemann-part1.html">变上限积分的导数</a> <span class="an-en" lang="en">Fundamental Theorem of Calculus, Part I</span> <code>thm.ftc-riemann-part1</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上可积，定义</p><div class="mx mx-d">$$F(x) := \int_a^x f, \qquad x \in [a, b]$$</div><p>则：</p><p><strong>(a)</strong> <span class="mx">$F$</span> 在 <span class="mx">$[a, b]$</span> 上连续；事实上若 <span class="mx">$|f| \le M$</span> 则 <span class="mx">$|F(y) - F(x)| \le M|y - x|$</span>（即 <span class="mx">$F$</span> 是 Lipschitz 的）。</p><p><strong>(b)</strong> 若 <span class="mx">$f$</span> 在 <span class="mx">$x_0 \in (a, b)$</span> 处连续，则 <span class="mx">$F$</span> 在 <span class="mx">$x_0$</span> 处可导，且</p><div class="mx mx-d">$$F'(x_0) = f(x_0)$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$|f| \le M$</span>。</p><p><strong>(a)</strong> 对 <span class="mx">$x &lt; y$</span>，由区间可加性 <span class="mx">$F(y) - F(x) = \int_x^y f$</span>，再由基本估计 <span class="mx">$|F(y) - F(x)| \le M(y - x)$</span>。</p><p>故 <span class="mx">$F$</span> 是 Lipschitz 的，特别地连续（给定 <span class="mx">$\varepsilon &gt; 0$</span> 取 <span class="mx">$\delta = \varepsilon / M$</span>，<span class="mx">$M = 0$</span> 时平凡）。</p><p><strong>(b)</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 连续，给定 <span class="mx">$\varepsilon &gt; 0$</span>，取 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$|x - x_0| &lt; \delta$</span> 时 <span class="mx">$|f(x) - f(x_0)| &lt; \varepsilon$</span>。则对 <span class="mx">$0 &lt; h &lt; \delta$</span></p><div class="mx mx-d">$$\frac{F(x_0 + h) - F(x_0)}{h} - f(x_0) = \frac{1}{h}\int_{x_0}^{x_0 + h} \bigl( f - f(x_0) \bigr)$$</div><p>（第二个等号用了区间可加性把 <span class="mx">$\int_{x_0}^{x_0+h} f(x_0) = h f(x_0)$</span> 提出来。）右端的绝对值 <span class="mx">$\le \frac{1}{h} \cdot \varepsilon \cdot h = \varepsilon$</span>，由基本估计。</p><p><span class="mx">$h &lt; 0$</span> 时同法（注意商里 <span class="mx">$h$</span> 为负、积分上下限颠倒，两次符号相消）。</p><p>故 <span class="mx">$F'(x_0) = f(x_0)$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>(b) 的证明只用到了 <span class="mx">$f$</span> 在<strong>同一点</strong>的连续性 —— 积分本身在别处的取值完全不参与。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ftc-part1">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.ftc-riemann-part1.html#e-imp.ftc-part1">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.riemann.html#proofs">Riemann 积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ftc-part1.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

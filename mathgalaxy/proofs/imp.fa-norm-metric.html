@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>范数 平移不变、齐次、球凸的距离 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：范数 ⟹ 范数诱导的距离。距离公理： d(x,y) = 0 ⟺ |x - y| = 0 ⟺ x = y ；对称与三角不等式由范数第 2、3 条直接给。 平移不变： d(x+z, y+z) = |x - y| 。齐次： d(λ x, λ y) = |λ| |x - y| 。 球凸…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-norm-metric.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.fa-norm-metric</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-norm-metric</code></p>
+  <h1>范数 <span class="mx">$\implies$</span> 平移不变、齐次、球凸的距离</h1>
+  <p class="pf-rel big"><a href="../nodes/def.norm.html">范数</a> <span class="op">⟹</span> <a href="../nodes/prop.norm-induces-metric.html">范数诱导的距离</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.norm.html">范数</a> <span class="an-en" lang="en">Norm and normed space</span> <code>def.norm</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是 <span class="mx">$\mathbb{K}$</span>（<span class="mx">$\mathbb{K} = \mathbb{R}$</span> 或 <span class="mx">$\mathbb{C}$</span>）上的向量空间。函数 <span class="mx">$\|\cdot\| : E \to [0, +\infty)$</span> 叫<strong>范数</strong>，若</p><ol><li value="1"><span class="mx">$\|x\| = 0 \iff x = 0$</span>；</li><li value="2"><span class="mx">$\|\lambda x\| = |\lambda|\,\|x\|$</span>；</li><li value="3"><span class="mx">$\|x + y\| \le \|x\| + \|y\|$</span>。</li></ol><p>带范数的空间叫<strong>赋范空间</strong>。只满足 2、3（允许非零元素有零范数）叫<strong>半范数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.norm-induces-metric.html">范数诱导的距离</a> <span class="an-en" lang="en">The metric induced by a norm</span> <code>prop.norm-induces-metric</code>
+  <div class="an-stm"><p>令 <span class="mx">$d(x, y) := \|x - y\|$</span>。则 <span class="mx">$d$</span> 是 <span class="mx">$E$</span> 上的距离，并且</p><ul><li><strong>平移不变</strong>：<span class="mx">$d(x + z,\ y + z) = d(x, y)$</span>；</li><li><strong>齐次</strong>：<span class="mx">$d(\lambda x,\ \lambda y) = |\lambda|\,d(x, y)$</span>；</li><li>每个球 <span class="mx">$B(x, r)$</span> 都是<strong>凸</strong>的。</li></ul><p>反过来，若距离满足平移不变与齐次，则 <span class="mx">$\|x\| := d(x, 0)$</span> 是范数，且它诱导回这个距离。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>距离公理：<span class="mx">$d(x,y) = 0 \iff \|x - y\| = 0 \iff x = y$</span>；对称与三角不等式由范数第 2、3 条直接给。 平移不变：<span class="mx">$d(x+z, y+z) = \|x - y\|$</span>。齐次：<span class="mx">$d(\lambda x, \lambda y) = |\lambda|\,\|x - y\|$</span>。 球凸：<span class="mx">$\|u - x\|, \|v - x\| \le r \implies \|tu + (1-t)v - x\| \le t\|u-x\| + (1-t)\|v-x\| \le r$</span>。 反方向：若 <span class="mx">$d$</span> 平移不变且齐次，令 <span class="mx">$\|x\| := d(x, 0)$</span>，则 <span class="mx">$d(x,y) = d(x-y, 0) = \|x-y\|$</span>，且三角不等式由 <span class="mx">$d(x,0) \le d(x,-z) + d(-z,0)$</span> 配合平移不变得到。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条把「赋范」的全部几何内容一次摆出来：平移不变 + 齐次 + 球凸。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-norm-metric">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.norm-induces-metric.html#e-imp.fa-norm-metric">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-norm-metric.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

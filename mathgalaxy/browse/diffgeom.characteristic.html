@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>丛的示性类（Characteristic Classes）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="丛的示性类 / Characteristic Classes：10 个概念。造出「丛的数值不变量」这一整套装置：主丛与结构群 → 帧丛（把主丛变成 GLn -主丛）→ 配丛（结构群的更换）→ 丛的分类（同伦类 = 同构类）→ 陈–Weil 同态（不变多项式 o 上同调类）→ 示性类与陈类 → 线丛的陈类计算 →…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/diffgeom.characteristic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#diffgeom">微分几何</a><span class="sep">›</span><span aria-current="page">丛的示性类</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C2703F">
+  <p class="eyebrow">微分几何 · Differential Geometry · 星团 cluster</p>
+  <h1>丛的示性类 <span lang="en">Characteristic Classes</span></h1>
+  <p class="lede">造出「丛的数值不变量」这一整套装置：主丛与结构群 → 帧丛（把主丛变成 <span class="mx">$GL_{n}$</span>-主丛）→ 配丛（结构群的更换）→ 丛的分类（同伦类 = 同构类）→ 陈–Weil 同态（不变多项式 <span class="mx">$	o$</span> 上同调类）→ 示性类与陈类 → 线丛的陈类计算 → 分裂原理（把任意丛拆成线丛之和来算）。从「流形与向量丛」那一团里分出来，因为它不是地基，而是一套独立的计数器。</p>
+  <p class="at-meta"><code>diffgeom.characteristic</code> · 10 个概念 concepts · 1 个证明页 proof pages ·
+    <a href="../#c=diffgeom.characteristic">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="thm.chern-weil">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.chern-weil.html">陈–Weil 同态</a><span class="an-en" lang="en">Chern-Weil homomorphism</span><code>thm.chern-weil</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「不变多项式」变成「上同调类」，并证明它<strong>不依赖联络的选取</strong> —— 这一步是示性类可计算的根据。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.invariant-polynomial.html">不变多项式</a> · <a href="../nodes/def.connection-form.html">联络形式</a> · <a href="../nodes/def.de-rham-complex.html">de Rham 上同调</a> · <a href="../nodes/def.closed-form.html">闭形式</a></p>
+</li>
+<li class="an" id="def.principal-bundle">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.principal-bundle.html">主丛</a><span class="an-en" lang="en">Principal Bundle</span><code>def.principal-bundle</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：纤维丛里最「自指」的那一类 —— 纤维不是随便一个流形，就是结构群 <span class="mx">$G$</span> 自己，而且 <span class="mx">$G$</span> 在丛上自由地右作用。向量丛都能从主丛造出来（取配丛）。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lie-group.html">Lie 群</a> · <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/def.fiber-bundle.html">纤维丛</a> · <a href="../nodes/def.local-trivialization.html">局部平凡化</a></p>
+</li>
+<li class="an" id="def.frame-bundle">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.frame-bundle.html">帧丛</a><span class="an-en" lang="en">Frame Bundle</span><code>def.frame-bundle</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：向量丛的纤维是<strong>向量空间</strong>（有加法、有零元）；主丛的纤维是 <span class="mx">$G$</span>-<strong>挠集</strong>（torsor：<span class="mx">$G$</span> 自由且传递地作用，自身没有典范的单位元 —— 选定一个基点后才<strong>非典范地</strong>认成 <span class="mx">$G$</span>）。帧丛就是两者之间那座桥：把每根纤维里的「一组基」而不是「一个向量」取出来当新纤维。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-bundle.html">向量丛</a> · <a href="../nodes/def.principal-bundle.html">主丛</a> · <a href="../nodes/def.local-trivialization.html">局部平凡化</a></p>
+</li>
+<li class="an" id="def.associated-bundle">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.associated-bundle.html">配丛</a><span class="an-en" lang="en">Associated Bundle</span><code>def.associated-bundle</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：主丛的纤维是群 <span class="mx">$G$</span>，但你要的纤维常常是别的空间 <span class="mx">$F$</span>（向量空间、球面、旗流形……）。<strong>配丛</strong>就是「把 <span class="mx">$G$</span> 换成 <span class="mx">$F$</span>」的标准手术：拿 <span class="mx">$G$</span> 在 <span class="mx">$F$</span> 上的作用把两者粘起来。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.principal-bundle.html">主丛</a> · <a href="../nodes/def.fiber-bundle.html">纤维丛</a> · <a href="../nodes/def.frame-bundle.html">帧丛</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a></p>
+</li>
+<li class="an" id="def.structure-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.structure-group.html">结构群</a><span class="an-en" lang="en">Structure Group</span><code>def.structure-group</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：同一个纤维 <span class="mx">$F$</span> 可以粘成很多互不同构的丛。<strong>结构群</strong>就是「允许用哪些自同胚去粘」—— 它把「丛的类型」压成一个群。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.transition-function.html">转移函数</a> · <a href="../nodes/def.fiber-bundle.html">纤维丛</a> · <a href="../nodes/def.principal-bundle.html">主丛</a> · <a href="../nodes/def.associated-bundle.html">配丛</a> · <a href="../nodes/prop.bundle-metric.html">纤维度量</a></p>
+</li>
+<li class="an" id="def.characteristic-class">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.characteristic-class.html">示性类</a><span class="an-en" lang="en">Characteristic Class</span><code>def.characteristic-class</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p><strong>要解决什么问题</strong>：丛的同构类由 <span class="mx">$\check{H}^{1}(B; \mathrm{GL}(k))$</span> 分类（<a class="pn-xlink" data-xlink="thm.bundle-classification" href="#" title="thm.bundle-classification">丛的分类</a>），但那个集合非阿贝尔、没法直接算。示性类把「丛」翻译成「上同调类」—— 上同调是群，能算，于是「两个丛不同构」有了可验证的判据。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-bundle.html">向量丛</a> · <a href="../nodes/def.structure-group.html">结构群</a> · <a href="../nodes/def.transition-function.html">转移函数</a></p>
+</li>
+<li class="an" id="thm.bundle-classification">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bundle-classification.html">丛的分类</a><span class="an-en" lang="en">Classification of bundles</span><code>thm.bundle-classification</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：向量丛怎么「粘」，全记在转移函数上；所以「有多少种秩 <span class="mx">$k$</span> 丛」这个问题就是「这些转移函数模掉换基还剩多少」—— 答案是 Čech 的 <span class="mx">$H^{1}$</span>。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.vector-bundle.html">向量丛</a> + <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <a class="pf" href="../proofs/imp.mf2-bundle-classification.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-bundle.html">向量丛</a> · <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> · <a href="../nodes/def.paracompact.html">仿紧空间</a> · <a href="../nodes/def.fiber-bundle.html">纤维丛</a> · <a href="../nodes/def.local-trivialization.html">局部平凡化</a> · <a href="../nodes/def.transition-function.html">转移函数</a> · <a href="../nodes/def.structure-group.html">结构群</a></p>
+</li>
+<li class="an" id="def.chern-class">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.chern-class.html">陈类</a><span class="an-en" lang="en">Chern class</span><code>def.chern-class</code><span class="lay" title="依赖深度 dependency depth">L37</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把陈–Weil 同态用在<strong>特定的不变多项式</strong>上，得到 <span class="mx">$k$</span> 个类 —— 这是复向量丛最完整的示性类。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.chern-weil.html">陈–Weil 同态</a> · <a href="../nodes/def.characteristic-class.html">示性类</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a></p>
+</li>
+<li class="an" id="prop.chern-class-line-bundle">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.chern-class-line-bundle.html">线丛的陈类计算</a><span class="an-en" lang="en">Chern class of a line bundle</span><code>prop.chern-class-line-bundle</code><span class="lay" title="依赖深度 dependency depth">L38</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：秩 <span class="mx">$1$</span> 时整台装置退化成一个可算的公式 —— 这是陈类唯一能「手算」的情形，也是分裂原理把它化归到的情形。</p><p>设 <span class="mx">$L \to B$</span> 是复线丛，<span class="mx">$\nabla$</span> 是联络，<span class="mx">$\Omega$</span> 是它的曲率 <span class="mx">$2$</span>-形式（线丛的曲率就是 <span class="mx">$\mathrm{d}\theta$</span>，因为 <span class="mx">$\operatorname{End}L \cong \mathbb{C}$</span> 可交换）。则</p><div class="mx mx-d">$$c_{1}(L) = \Bigl[\, \frac{i}{2\pi}\,\Omega \,\Bigr] \in H^{2}(B; \mathbb{Z}) , \qquad c_{j}(L) = 0 \ (j \ge 2) .$$</div><p><strong>推论（陈数）</strong>：若 <span class="mx">$B$</span> 是闭合可定向曲面 <span class="mx">$\Sigma$</span>，则</p><div class="mx mx-d">$$\int_{\Sigma} c_{1}(L) = \frac{i}{2\pi}\int_{\Sigma}\Omega \;\in\; \mathbb{Z} .$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.chern-class.html">陈类</a> · <a href="../nodes/def.connection-form.html">联络形式</a></p>
+</li>
+<li class="an" id="thm.splitting-principle">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.splitting-principle.html">分裂原理</a><span class="an-en" lang="en">Splitting Principle</span><code>thm.splitting-principle</code><span class="lay" title="依赖深度 dependency depth">L38</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：陈类在一般秩上的公式难以直接写出来。分裂原理说：<strong>为了算多项式恒等式，可以假装丛是一堆线丛的直和</strong> —— 这不是真的分解，但足够推出一切公式。</p><p>设 <span class="mx">$E \to B$</span> 是秩 <span class="mx">$k$</span> 复向量丛。则存在光滑流形 <span class="mx">$\pi : \tilde B \to B$</span> 与映射 <span class="mx">$\pi^{*}E \cong L_{1} \oplus \cdots \oplus L_{k}$</span>（<span class="mx">$L_{j}$</span> 为线丛），且 <span class="mx">$\pi^{*} : H^{*}(B) \to H^{*}(\tilde B)$</span> 是<strong>单射</strong>（在 <span class="mx">$\mathbb{Q}$</span> 系数下；取 <span class="mx">$\tilde B$</span> 为 <span class="mx">$B$</span> 上的旗丛时更可具体）。</p><p>于是可以形式地写</p><div class="mx mx-d">$$c(E) = \prod_{j=1}^{k}\bigl(1 + x_{j}\bigr), \qquad x_{j} := c_{1}(L_{j}) ,$$</div><p>其中 <span class="mx">$x_{j}$</span> 叫 <span class="mx">$E$</span> 的<strong>陈根</strong>。任何关于陈类的<strong>多项式恒等式</strong>，只要在「<span class="mx">$E$</span> 是线丛直和」的情形验证过，就对一般 <span class="mx">$E$</span> 成立。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.chern-class.html">陈类</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">1</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf2-bundle-classification.html">imp.mf2-bundle-classification</a> <span class="pf-rel"><a href="../nodes/def.vector-bundle.html">向量丛</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">⟹</span> <a href="../nodes/thm.bundle-classification.html">丛的分类</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="diffgeom.manifold.html">← 流形与向量丛</a><a href="./">目录 Atlas</a><a href="diffgeom.vector.html">向量场与 Lie 结构 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

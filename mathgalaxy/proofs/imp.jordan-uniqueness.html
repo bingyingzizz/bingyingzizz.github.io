@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jordan 形 相似分类 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Jordan 标准形 + 相似 ⟹ Jordan 型的唯一性。Jordan 形是由「 V 的一组基」给出的，所以每个算子都有一个 Jordan 形 —— 剩下的问题是唯一性。 不变量：Jordan 形只依赖算子的相似类，因为它是用「核链的维数」造出来的。具体地，对每个特征值 λ 与…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.jordan-uniqueness.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.jordan-uniqueness</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.jordan-uniqueness</code></p>
+  <h1>Jordan 形 <span class="mx">$\implies$</span> 相似分类</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.jordan-canonical-form.html">Jordan 标准形</a> <span class="op">+</span> <a href="../nodes/def.similarity.html">相似</a> <span class="op">⟹</span> <a href="../nodes/cor.jordan-uniqueness.html">Jordan 型的唯一性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.jordan-canonical-form.html">Jordan 标准形</a> <span class="an-en" lang="en">Jordan canonical form</span> <code>thm.jordan-canonical-form</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 代数闭、<span class="mx">$T : V \to V$</span>，<span class="mx">$\dim V &lt; \infty$</span>。则存在 <span class="mx">$V$</span> 的一组基，使 <span class="mx">$T$</span> 的矩阵是<strong>分块对角</strong>的</p><div class="mx mx-d">$$J = \begin{pmatrix} J_{1} &amp; &amp; \\ &amp; \ddots &amp; \\ &amp; &amp; J_{s} \end{pmatrix}, \qquad J_{k} = \begin{pmatrix} \lambda_{k} &amp; 1 &amp; &amp; \\ &amp; \ddots &amp; \ddots &amp; \\ &amp; &amp; \ddots &amp; 1 \\ &amp; &amp; &amp; \lambda_{k} \end{pmatrix}$$</div><p>每个 <span class="mx">$J_k$</span> 是形如 <span class="mx">$\lambda_k I + N_k$</span> 的<strong>Jordan 块</strong>（<span class="mx">$N_k$</span> 是幂零的「上移位」矩阵）。</p><p>等价说法：<span class="mx">$T$</span> 可对角化 <span class="mx">$\iff$</span> 所有 Jordan 块都是 <span class="mx">$1 \times 1$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.similarity.html">相似</a> <span class="an-en" lang="en">Similarity of matrices</span> <code>def.similarity</code>
+  <div class="an-stm"><p>两个方阵 <span class="mx">$A, B \in M_n(K)$</span> 叫<strong>相似</strong>，记 <span class="mx">$A \sim B$</span>，当且仅当存在可逆矩阵 <span class="mx">$P$</span> 使</p><div class="mx mx-d">$$B = P^{-1} A\, P$$</div><p><span class="mx">$P$</span> 叫<strong>过渡矩阵</strong>。相似的<strong>等价</strong>说法：<span class="mx">$A$</span> 与 <span class="mx">$B$</span> 是同一个线性映射在两组基下的矩阵。</p><p>相似的不变量：秩、迹、行列式、特征多项式（从而特征值与它们的代数重数）、极小多项式。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.jordan-uniqueness.html">Jordan 型的唯一性</a> <span class="an-en" lang="en">Uniqueness of the Jordan form</span> <code>cor.jordan-uniqueness</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 的<strong>特征多项式在 <span class="mx">$K$</span> 上分裂</strong>（否则连 Jordan 形都不存在：<span class="mx">$\mathbb{R}$</span> 上的旋转 <span class="mx">$\begin{pmatrix}0 &amp; -1\cr 1 &amp; 0\end{pmatrix}$</span> 就是反例）。在这个前提下，Jordan 标准形在「Jordan 块的排列顺序」之外是<strong>唯一</strong>的，即 <span class="mx">$A \sim B$</span> 当且仅当 <span class="mx">$A$</span> 与 <span class="mx">$B$</span> 有相同的 Jordan 型（不计块的次序）：</p><div class="mx mx-d">$$A \sim B \iff \mu_A(\lambda) = \mu_B(\lambda) \ \ (\forall \lambda)$$</div><p>更定量地：对每个特征值 <span class="mx">$\lambda$</span>，Jordan 块的<strong>尺寸</strong>构成一个分拆 <span class="mx">$\mu(\lambda)$</span>；两个矩阵相似当且仅当对每个 <span class="mx">$\lambda$</span> 都有 <span class="mx">$\mu_A(\lambda) = \mu_B(\lambda)$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>Jordan 形是由「<span class="mx">$V$</span> 的一组基」给出的，所以每个算子都有一个 Jordan 形 —— 剩下的问题是唯一性。</p><ol><li value="1"><strong>不变量</strong>：Jordan 形只依赖算子的相似类，因为它是用「核链的维数」造出来的。具体地，对每个特征值 <span class="mx">$\lambda$</span> 与每个 <span class="mx">$k$</span>，</li></ol><div class="mx mx-d">$$\dim \ker (T - \lambda I)^{k}$$</div><p>是相似不变量（由 <span class="mx">$T$</span> 本身决定，与基无关），而「尺寸 <span class="mx">$\ge k$</span> 的 Jordan 块个数」正好等于 <span class="mx">$\dim \ker(T - \lambda I)^{k} - \dim \ker (T - \lambda I)^{k-1}$</span>。</p><ol><li value="2"><strong>唯一性</strong>：由第 1 步，Jordan 块的尺寸分布 <span class="mx">$\mu(\lambda)$</span> 完全由这些核的维数决定，因此不依赖基的选取；反过来，若两个算子有相同的 <span class="mx">$\mu(\lambda)$</span>（对一切 <span class="mx">$\lambda$</span>），则它们可以配成同一个 Jordan 型的两个写本，从而是同一个算子在两组基下的矩阵，即相似。∎</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明的思路是「<strong>先造一个不变量，再证明它把类分完</strong>」—— 这也是所有分类定理的标准套路（与「基的势是唯一的」那条如出一辙）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.jordan-uniqueness">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.jordan-uniqueness.html#e-imp.jordan-uniqueness">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.jordan-uniqueness.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

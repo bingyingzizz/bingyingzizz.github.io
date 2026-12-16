@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拓扑空间的基本语汇（Topological Spaces and Basic Constructions）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="拓扑空间的基本语汇 / Topological Spaces and Basic Constructions：19 个概念。造出「开集」这套不依赖距离的语言：拓扑空间 → 闭集、闭包与内部 → 基与子基 → 连续映射 → 子空间 / 积 / 商 → 连通与闭开集 → 同胚。⚠️ 2026-11-02 拆团：分离公…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topology.general.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">拓扑空间的基本语汇</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>拓扑空间的基本语汇 <span lang="en">Topological Spaces and Basic Constructions</span></h1>
+  <p class="lede">造出「开集」这套不依赖距离的语言：拓扑空间 → 闭集、闭包与内部 → 基与子基 → 连续映射 → 子空间 / 积 / 商 → 连通与闭开集 → 同胚。⚠️ 2026-11-02 拆团：分离公理（T0–T6、Urysohn、正规与正则那一条线）拆到「分离公理」，网 / 滤子 / 紧化 / 可数性拆到「收敛与紧性」。</p>
+  <p class="at-meta"><code>topology.general</code> · 19 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=topology.general">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.topology.html">拓扑空间与开集</a><span class="an-en" lang="en">Topology</span><code>def.topology</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是集合，<span class="mx">$\mathcal{T} \subseteq \mathcal{P}(X)$</span> 是 <span class="mx">$X$</span> 的一族子集。<span class="mx">$(X, \mathcal{T})$</span> 是一个<strong>拓扑空间</strong>，<span class="mx">$\mathcal{T}$</span> 叫作 <span class="mx">$X$</span> 上的一个<strong>拓扑</strong>，当且仅当：</p><ol><li value="1"><strong>含两端</strong>：<span class="mx">$\emptyset \in \mathcal{T}$</span> 且 <span class="mx">$X \in \mathcal{T}$</span>；</li><li value="2"><strong>任意并封闭</strong>：<span class="mx">$\{ U_i \}_{i \in I} \subseteq \mathcal{T} \implies \bigcup_{i \in I} U_i \in \mathcal{T}$</span>（<span class="mx">$I$</span> 任意，可以不可数）；</li><li value="3"><strong>有限交封闭</strong>：<span class="mx">$U, V \in \mathcal{T} \implies U \cap V \in \mathcal{T}$</span>。</li></ol><p><span class="mx">$\mathcal{T}$</span> 的成员称为<strong>开集</strong>，它们的补集称为<strong>闭集</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power-set.html">幂集 𝒫(X)</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.closed-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.closed-set.html">闭集与闭包</a><span class="an-en" lang="en">Closed set and closure</span><code>def.closed-set</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间。</p><ul><li><span class="mx">$F \subseteq X$</span> 是<strong>闭集</strong>：<span class="mx">$X \setminus F$</span> 是开集；</li><li><span class="mx">$A \subseteq X$</span> 的<strong>闭包</strong> <span class="mx">$\overline{A}$</span>：一切包含 <span class="mx">$A$</span> 的闭集之交（最小的那个闭集）；</li><li><span class="mx">$A$</span> <strong>稠密</strong>：<span class="mx">$\overline{A} = X$</span>；</li><li><span class="mx">$x$</span> 的<strong>邻域</strong>：任何含 <span class="mx">$x$</span> 的开集（的包含者）。</li></ul><p>由 De Morgan 律，开集的三条公理翻译成闭集就是：<span class="mx">$\emptyset, X$</span> 闭；<strong>任意</strong>交闭；<strong>有限</strong>并闭。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.diff-complement.html">差集与补集</a></p>
+</li>
+<li class="an" id="def.connected">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.connected.html">连通与连通分量</a><span class="an-en" lang="en">Connected</span><code>def.connected</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>不连通的</strong>，如果它可以写成两个不交非空开集之并 <span class="mx">$X = U \sqcup V$</span>；否则叫<strong>连通的</strong>。</p><p>固定 <span class="mx">$x \in X$</span>，包含 <span class="mx">$x$</span> 的<strong>连通分量</strong> <span class="mx">$C(x)$</span> 是所有含 <span class="mx">$x$</span> 的连通子集的并 —— 它本身连通，且是极大的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.continuous-map">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.continuous-map.html">连续映射</a><span class="an-en" lang="en">Continuous map</span><code>def.continuous-map</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是拓扑空间。映射 <span class="mx">$f : X \to Y$</span> <strong>连续</strong>，当且仅当<strong>每个开集的原像是开集</strong>：</p><div class="mx mx-d">$$V \in \mathcal{T}_Y \implies f^{-1}(V) \in \mathcal{T}_X$$</div><p>只需对某一组<strong>基</strong>（或子基）验证即可。</p><p>连续的复合仍连续：<span class="mx">$f$</span>、<span class="mx">$g$</span> 连续 <span class="mx">$\implies g \circ f$</span> 连续。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <a class="pf" href="../proofs/imp.metric-continuity-open-preimage.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.subspace-topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.subspace-topology.html">子空间拓扑</a><span class="an-en" lang="en">Subspace topology</span><code>def.subspace-topology</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间，<span class="mx">$Y \subseteq X$</span>。<span class="mx">$Y$</span> 上的<strong>子空间拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, U \cap Y : U \in \mathcal{T} \,\}$$</div><p>这样得到的拓扑是使含入映射 <span class="mx">$Y \hookrightarrow X$</span> 连续的最粗拓扑。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.topology-base">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.topology-base.html">基与子基</a><span class="an-en" lang="en">Base and subbase</span><code>def.topology-base</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间，<span class="mx">$\mathcal{B} \subseteq \mathcal{T}$</span>。<span class="mx">$\mathcal{B}$</span> 是拓扑 <span class="mx">$\mathcal{T}$</span> 的一组<strong>基</strong>，当且仅当每个开集都是 <span class="mx">$\mathcal{B}$</span> 中若干成员之并。若再要求 <span class="mx">$\mathcal{T}$</span> <strong>恰好</strong>是 <span class="mx">$\mathcal{B}$</span> 生成的拓扑（即 <span class="mx">$\mathcal{B} \subseteq \mathcal{T}$</span>，且 <span class="mx">$\mathcal{T}$</span> 恰为「<span class="mx">$\mathcal{B}$</span> 中若干成员之并」的全体），则等价于：</p><ol><li value="1"><span class="mx">$\bigcup \mathcal{B} = X$</span>；</li><li value="2">对 <span class="mx">$B_1, B_2 \in \mathcal{B}$</span> 与 <span class="mx">$x \in B_1 \cap B_2$</span>，存在 <span class="mx">$B_3 \in \mathcal{B}$</span> 使 <span class="mx">$x \in B_3 \subseteq B_1 \cap B_2$</span>。</li></ol><p><span class="mx">$\mathcal{S} \subseteq \mathcal{P}(X)$</span> 是<strong>子基</strong>，当且仅当它的<strong>有限交</strong>全体构成一组基。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.clopen">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.clopen.html">闭开集</a><span class="an-en" lang="en">Clopen</span><code>def.clopen</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p><span class="mx">$X$</span> 的子集 <span class="mx">$K$</span> 叫<strong>闭开集</strong>，如果它同时是开集与闭集。等价地：<span class="mx">$K$</span> 与它的补 <span class="mx">$K^{c}$</span> 都是开集，即 <span class="mx">$X = K \sqcup K^{c}$</span> 是一个不交非空开集之并（<span class="mx">$K$</span> 非平凡时）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a></p>
+</li>
+<li class="an" id="def.interior">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.interior.html">内部</a><span class="an-en" lang="en">Interior</span><code>def.interior</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：闭包的反面。闭包是「把 <span class="mx">$A$</span> 撑到最小闭集」，内部是「把 <span class="mx">$A$</span> 缩到最大开集」—— 两者由取补互相翻译。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.product-topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.product-topology.html">积拓扑</a><span class="an-en" lang="en">Product topology</span><code>def.product-topology</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X_{i}, \mathcal{T}_{i})_{i \in I}$</span> 是一族拓扑空间。<span class="mx">$\prod_{i \in I} X_{i}$</span> 上的<strong>积拓扑</strong>是以</p><div class="mx mx-d">$$\prod_{i \in I} U_{i} \qquad (U_{i} \in \mathcal{T}_{i},$$</div><p>其中<strong>除有限多个 <span class="mx">$i$</span> 之外</strong>都有 <span class="mx">$U_{i} = X_{i}$</span>）</p><p>为基的拓扑 —— 也就是使所有投影 <span class="mx">$\pi_{j} : \prod_{i} X_{i} \to X_{j}$</span> 都连续的<strong>最粗</strong>拓扑。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.topology-base.html">基与子基</a></p>
+</li>
+<li class="an" id="ex.sierpinski-space">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.sierpinski-space.html">Sierpiński 空间</a><span class="an-en" lang="en">Sierpiński space</span><code>ex.sierpinski-space</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>在两点集 <span class="mx">$S = \{0, 1\}$</span> 上取拓扑 <span class="mx">$\mathcal{T} = \{\, \emptyset, \{1\}, \{0,1\} \,\}$</span>（叫 Sierpiński 空间）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.connected.html">连通与连通分量</a></p>
+</li>
+<li class="an" id="prop.closed-map-neighborhood-basis">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a><span class="an-en" lang="en">Neighbourhood basis for closed maps</span><code>prop.closed-map-neighborhood-basis</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\pi : Y \to X$</span> 是<strong>闭</strong>连续映射，<span class="mx">$A \subseteq X$</span>。则「<span class="mx">$A$</span> 的邻域的原像」</p><p><span class="mx">$U$</span> 取遍 <span class="mx">$A$</span> 在 <span class="mx">$X$</span> 中的<strong>邻域</strong>，对应的 <span class="mx">$\pi^{-1}(U)$</span> 全体是</p><div class="mx mx-d">$$\bigl\{\, \pi^{-1}(U) \;:\; U \in \mathcal{N}_{X}(A) \, \bigr\}$$</div><p>构成 <span class="mx">$\pi^{-1}(A)$</span> 在 <span class="mx">$Y$</span> 中的一个<strong>邻域基</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a> + <a href="../nodes/def.continuous-map.html">连续映射</a> <a class="pf" href="../proofs/imp.closed-map-neighborhood-basis.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.continuous-map.html">连续映射</a></p>
+</li>
+<li class="an" id="prop.connected-image-closure">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.connected-image-closure.html">连通的像与闭包</a><span class="an-en" lang="en">Images and closures of connected sets</span><code>prop.connected-image-closure</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><ol><li value="1"><strong>连通</strong>空间在连续映射下的像是连通的；</li><li value="2">连通子集的<strong>闭包</strong>是连通的。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.connected.html">连通与连通分量</a></p>
+</li>
+<li class="an" id="def.quotient-topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quotient-topology.html">商拓扑</a><span class="an-en" lang="en">Quotient topology</span><code>def.quotient-topology</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间，<span class="mx">$\pi : X \twoheadrightarrow Y$</span> 是满射。<span class="mx">$Y$</span> 上的<strong>商拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, V \subseteq Y : \pi^{-1}(V) \in \mathcal{T} \,\}$$</div><p>这是使 <span class="mx">$\pi$</span> 连续的最细拓扑；带这个拓扑的 <span class="mx">$Y$</span> 叫 <span class="mx">$X$</span> 的<strong>商空间</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.homeomorphism">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.homeomorphism.html">同胚</a><span class="an-en" lang="en">Homeomorphism</span><code>def.homeomorphism</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是拓扑空间。<span class="mx">$f : X \to Y$</span> 是<strong>同胚</strong>，当且仅当</p><ul><li><span class="mx">$f$</span> 是双射；</li><li><span class="mx">$f$</span> 与 <span class="mx">$f^{-1}$</span> 都连续。</li></ul><p>此时记 <span class="mx">$X \cong Y$</span>，称两个空间<strong>同胚</strong>。「同胚」是拓扑空间之间的等价关系（恒等、逆、复合都保持）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> · <a href="../nodes/def.continuous-map.html">连续映射</a></p>
+</li>
+<li class="an" id="def.compact">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.compact.html">紧</a><span class="an-en" lang="en">Compact</span><code>def.compact</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>拓扑空间</strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong>开覆盖</strong>都有有限子覆盖：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p>子集 <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配子空间拓扑后是紧空间。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a></p>
+</li>
+<li class="an" id="def.jordan-curve">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.jordan-curve.html">Jordan 曲线</a><span class="an-en" lang="en">Jordan curve</span><code>def.jordan-curve</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>平面 <span class="mx">$\mathbb{R}^{2}$</span>（或 <span class="mx">$\mathbb{C}$</span>）中的一条<strong>Jordan 曲线</strong>（<strong>简单闭曲线</strong>）是单位圆周 <span class="mx">$S^{1} = \{\, z \in \mathbb{C} : |z| = 1 \,\}$</span> 在<strong>同胚</strong>下的像：存在同胚 <span class="mx">$S^{1} \to C \subseteq \mathbb{R}^{2}$</span>（<span class="mx">$C$</span> 带子空间拓扑，见 <a class="pn-xlink" data-xlink="def.homeomorphism" href="#" title="def.homeomorphism">同胚</a>）。</p><p>等价地，<span class="mx">$C$</span> 是 <span class="mx">$\mathbb{R}^{2}$</span> 中一条<strong>连续单射</strong> <span class="mx">$\gamma : S^{1} \to \mathbb{R}^{2}$</span> 的像 —— 因为 <span class="mx">$S^{1}$</span> 紧、<span class="mx">$\mathbb{R}^{2}$</span> Hausdorff，连续单射自动是到其像上的同胚。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.homeomorphism.html">同胚</a> · <a href="../nodes/def.subspace.html">子空间</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="lem.polygon-diagonal">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.polygon-diagonal.html">简单多边形的对角线</a><span class="an-en" lang="en">Polygon diagonal</span><code>lem.polygon-diagonal</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$P = v_0v_1\cdots v_{n-1}$</span> 是简单闭多边形（<a class="pn-xlink" data-xlink="def.jordan-curve" href="#" title="def.jordan-curve">Jordan 曲线</a> 的多边形特例），<span class="mx">$K$</span> 是它围成的多边形区域。若 <span class="mx">$n \ge 4$</span>，则存在两个<strong>不相邻</strong>的顶点 <span class="mx">$v_i, v_j$</span>，使开线段 <span class="mx">$(v_i, v_j)$</span> 落在 <span class="mx">$\operatorname{int}K$</span> 内，且与 <span class="mx">$P$</span> 只交于 <span class="mx">$v_i, v_j$</span>。这样的线段叫 <span class="mx">$P$</span> 的一条<strong>对角线</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.jordan-curve.html">Jordan 曲线</a> + <a href="../nodes/def.convex-set.html">凸集</a> <a class="pf" href="../proofs/imp.polygon-diagonal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.jordan-curve.html">Jordan 曲线</a></p>
+</li>
+<li class="an" id="thm.jordan-curve">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.jordan-curve.html">Jordan 曲线定理</a><span class="an-en" lang="en">Jordan curve theorem</span><code>thm.jordan-curve</code><span class="lay" title="依赖深度 dependency depth">L23</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$C \subseteq \mathbb{R}^{2}$</span> 是一条 Jordan 曲线（见 <a class="pn-xlink" data-xlink="def.jordan-curve" href="#" title="def.jordan-curve">Jordan 曲线</a>）。则补集 <span class="mx">$\mathbb{R}^{2} \setminus C$</span> 恰有两个连通分量：一个有界（<strong>内部</strong>），一个无界（<strong>外部</strong>）；两者都以 <span class="mx">$C$</span> 为边界。</p><p>等价地，<span class="mx">$C$</span> <strong>分离</strong>平面：<span class="mx">$\mathbb{R}^{2} \setminus C$</span> 不连通，且连通分量恰好两个。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.jordan-curve.html">Jordan 曲线</a></p>
+</li>
+<li class="an" id="thm.jordan-polygon">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.jordan-polygon.html">多边形 Jordan 定理</a><span class="an-en" lang="en">Jordan polygon</span><code>thm.jordan-polygon</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$P$</span> 是 <span class="mx">$\mathbb{R}^{2}$</span> 中的简单闭多边形（有限条线段首尾相接、无自交点），<span class="mx">$K$</span> 是它围成的多边形区域。则 <span class="mx">$\mathbb{R}^{2}\setminus P$</span> 恰有两个连通分量：有界的那一个等于 <span class="mx">$\operatorname{int}K$</span>，无界的那一个是 <span class="mx">$\mathbb{R}^{2}\setminus K$</span>；两者都以 <span class="mx">$P$</span> 为边界。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.polygon-diagonal.html">简单多边形的对角线</a> <a class="pf" href="../proofs/imp.jordan-polygon-diagonal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.jordan-curve.html">Jordan 曲线</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.metric-continuity-open-preimage.html">imp.metric-continuity-open-preimage</a> <span class="pf-rel"><a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">⟹</span> <a href="../nodes/def.continuous-map.html">连续映射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.jordan-polygon-diagonal.html">imp.jordan-polygon-diagonal</a> <span class="pf-rel"><a href="../nodes/lem.polygon-diagonal.html">简单多边形的对角线</a> <span class="op">⟹</span> <a href="../nodes/thm.jordan-polygon.html">多边形 Jordan 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.polygon-diagonal.html">imp.polygon-diagonal</a> <span class="pf-rel"><a href="../nodes/def.jordan-curve.html">Jordan 曲线</a> <span class="op">+</span> <a href="../nodes/def.convex-set.html">凸集</a> <span class="op">⟹</span> <a href="../nodes/lem.polygon-diagonal.html">简单多边形的对角线</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.closed-map-neighborhood-basis.html">imp.closed-map-neighborhood-basis</a> <span class="pf-rel"><a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.continuous-map.html">连续映射</a> <span class="op">⟹</span> <a href="../nodes/prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.representation.html">← 群与代数表示</a><a href="./">目录 Atlas</a><a href="topology.separation.html">分离公理 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

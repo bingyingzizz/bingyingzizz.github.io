@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一致收敛 + 连续 极限连续 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：一致收敛 + 连续（ε-δ 判据） ⟹ 一致收敛保连续。设 x0 ∈ X ，给定 ε 0 。 由一致收敛，存在 n ，使对一切 x 有 |fn(x) - f(x)| &lt; ε / 3 。 由 fn 在 x0 连续，存在 δ 0 ，使 d(x, x0) &lt; δ 时 |fn(x) - f…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.uniform-limit-continuous.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">imp.uniform-limit-continuous</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.uniform-limit-continuous</code></p>
+  <h1>一致收敛 + 连续 <span class="mx">$\implies$</span> 极限连续</h1>
+  <p class="pf-rel big"><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">⟹</span> <a href="../nodes/thm.uniform-limit-continuous.html">一致收敛保连续</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="an-en" lang="en">Uniform convergence</span> <code>def.uniform-convergence</code>
+  <div class="an-stm"><p>沿用上面的记号。称 <span class="mx">$\{f_n\}$</span> <strong>一致收敛</strong>到 <span class="mx">$f$</span>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall n \ge N,\ \forall x \in X :\ |f_n(x) - f(x)| &lt; \varepsilon$$</div><p>记 <span class="mx">$f_n \rightrightarrows f$</span>。等价说法（用上确界）：</p><div class="mx mx-d">$$\sup_{x \in X} |f_n(x) - f(x)| \xrightarrow{\;n \to \infty\;} 0$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="an-en" lang="en">Continuous</span> <code>def.continuous</code>
+  <div class="an-stm"><p><strong>定理（<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 判据）</strong>：下面这个条件不是定义，而是度量连续性的判据；定义见 <a class="pn-xlink" data-xlink="def.metric-continuity" href="#" title="def.metric-continuity">度量空间的连续</a>，<span class="mx">$\mathbb{R}$</span> 上的度量见 <a class="pn-xlink" data-xlink="def.real-metric-space" href="#" title="def.real-metric-space">实数的度量</a>。 <span class="mx">$f : \mathbb{R} \to \mathbb{R}$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，当且仅当</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.uniform-limit-continuous.html">一致收敛保连续</a> <span class="an-en" lang="en">A uniform limit of continuous functions is continuous</span> <code>thm.uniform-limit-continuous</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_n : X \to \mathbb{R}$</span> 都连续，且 <span class="mx">$f_n \rightrightarrows f$</span>。则 <span class="mx">$f$</span> 连续。</p><p>特别地：<strong>一致收敛把 <span class="mx">$C^{0}(X)$</span> 变成封闭的</strong>（在这个意义下 <span class="mx">$(C^{0}, \|\cdot\|_{\infty})$</span> 是完备的）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$x_0 \in X$</span>，给定 <span class="mx">$\varepsilon &gt; 0$</span>。</p><ol><li value="1">由一致收敛，存在 <span class="mx">$n$</span>，使<strong>对一切 <span class="mx">$x$</span></strong> 有 <span class="mx">$|f_n(x) - f(x)| &lt; \varepsilon / 3$</span>。</li><li value="2">由 <span class="mx">$f_n$</span> 在 <span class="mx">$x_0$</span> 连续，存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$d(x, x_0) &lt; \delta$</span> 时 <span class="mx">$|f_n(x) - f_n(x_0)| &lt; \varepsilon / 3$</span>。</li><li value="3">对这样的 <span class="mx">$x$</span>，三角不等式给出</li></ol><div class="mx mx-d">$$|f(x) - f(x_0)| \le |f(x) - f_n(x)| + |f_n(x) - f_n(x_0)| + |f_n(x_0) - f(x_0)| &lt; \frac{\varepsilon}{3} + \frac{\varepsilon}{3} + \frac{\varepsilon}{3} = \varepsilon$$</div><p>故 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 连续。由 <span class="mx">$x_0$</span> 任意，<span class="mx">$f$</span> 连续。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 1 步之所以能用一个 <span class="mx">$n$</span> 同时管住 <span class="mx">$x$</span> 与 <span class="mx">$x_0$</span>，正是<strong>一致</strong>收敛的全部内容 —— 换成逐点收敛，第 1 步会给出两个不同的 <span class="mx">$n$</span>，证明立刻断裂。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.uniform-limit-continuous">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.uniform-limit-continuous.html#e-imp.uniform-limit-continuous">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.uniform-limit-continuous.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

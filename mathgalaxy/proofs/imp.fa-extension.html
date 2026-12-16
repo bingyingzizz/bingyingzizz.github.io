@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>完备性 稠密延拓存在 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：完备 ⟹ 有界算子的延拓。给 x ∈ E ，取 gn ∈ G 使 gn → x 。 则 |u(gn) - u(gm)| ≤ |u| |gn - gm| → 0 ，故 (u(gn)) 在 F 中 Cauchy； F 完备，定义 tilde u(x) := limn u(gn) 。 与…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-extension.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.fa-extension</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-extension</code></p>
+  <h1>完备性 <span class="mx">$\implies$</span> 稠密延拓存在</h1>
+  <p class="pf-rel big"><a href="../nodes/def.complete.html">完备</a> <span class="op">⟹</span> <a href="../nodes/thm.bounded-extension.html">有界算子的延拓</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complete.html">完备</a> <span class="an-en" lang="en">Complete</span> <code>def.complete</code>
+  <div class="an-stm"><p>序列 <span class="mx">$\{x_{n}\}$</span> 是 <strong>Cauchy 列</strong>，当且仅当</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0, \exists N : m, n \ge N \implies d(x_m, x_n) &lt; \varepsilon$$</div><p>距离空间 <span class="mx">$(X, d)$</span> <strong>完备</strong>，当且仅当 <span class="mx">$X$</span> 中每个 Cauchy 列都在 <span class="mx">$X$</span> 中收敛：</p><div class="mx mx-d">$$\{x_n\}\ \text{Cauchy} \implies \exists x \in X : x_n \to x$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bounded-extension.html">有界算子的延拓</a> <span class="an-en" lang="en">Extension of bounded operators from a dense subspace</span> <code>thm.bounded-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 都是 Banach 空间，<span class="mx">$G \subseteq E$</span> 是<strong>稠密</strong>子空间，<span class="mx">$u : G \to F$</span> 有界（线性）。则存在<strong>唯一</strong>的有界线性 <span class="mx">$\tilde u : E \to F$</span> 使 <span class="mx">$\tilde u|_G = u$</span>，并且</p><div class="mx mx-d">$$\|\tilde u\| = \|u\| .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>给 <span class="mx">$x \in E$</span>，取 <span class="mx">$g_n \in G$</span> 使 <span class="mx">$g_n \to x$</span>。</p><p>则 <span class="mx">$\|u(g_n) - u(g_m)\| \le \|u\|\,\|g_n - g_m\| \to 0$</span>，故 <span class="mx">$(u(g_n))$</span> 在 <span class="mx">$F$</span> 中 Cauchy；</p><p><span class="mx">$F$</span> 完备，定义 <span class="mx">$\tilde u(x) := \lim_n u(g_n)$</span>。 与取法无关：换一列 <span class="mx">$g_n'$</span> 时 <span class="mx">$\|u(g_n) - u(g_n')\| \to 0$</span>。</p><p>线性与界：<span class="mx">$\|\tilde u(x)\| \le \|u\|\,\|x\|$</span>，且在 <span class="mx">$G$</span> 上与 <span class="mx">$u$</span> 相同故 <span class="mx">$\|\tilde u\| \ge \|u\|$</span>。</p><p>唯一性：<span class="mx">$G$</span> 稠密、两者都连续。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条常被当成「显然」跳过，但它依赖 <span class="mx">$F$</span> 完备。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-extension">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.bounded-extension.html#e-imp.fa-extension">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-extension.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

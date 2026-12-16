@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对合 平坦坐标（流盒拉直 降秩归纳） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：对合分布 + 局部流 + Lie 括号 ⟹ Frobenius 定理。证 (1) ⟹ (2)。对 k 归纳。 k = 0 时 D = 0 ，任意坐标都平坦。设 k ≥ 1 ， p ∈ M 任意。 第一步：把第一个生成元拉直。 取 p 附近处处非零的生成元 X1 （由光滑性， k ≥…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf2-frobenius-flat.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">imp.mf2-frobenius-flat</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf2-frobenius-flat</code></p>
+  <h1>对合 <span class="mx">$\implies$</span> 平坦坐标（流盒拉直 <span class="mx">$+$</span> 降秩归纳）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.involutive-distribution.html">对合分布</a> <span class="op">+</span> <a href="../nodes/thm.flow-local.html">局部流</a> <span class="op">+</span> <a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="op">⟹</span> <a href="../nodes/thm.frobenius.html">Frobenius 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.involutive-distribution.html">对合分布</a> <span class="an-en" lang="en">Involutive distribution</span> <code>def.involutive-distribution</code>
+  <div class="an-stm"><p><strong>白话</strong>：一族方向「对合」，说的是：沿其中两个方向各走一步、交换次序后的那点偏差，仍然落在这族方向里。这一条就是「能被拼成薄片」的全部障碍。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.flow-local.html">局部流</a> <span class="an-en" lang="en">Existence of a local flow</span> <code>thm.flow-local</code>
+  <div class="an-stm"><p><strong>白话</strong>：向量场的积分曲线在局部一定存在、一定唯一，而且这一族解光滑地依赖起点与时间 —— 也就是说，局部一定有流。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="an-en" lang="en">Lie Bracket</span> <code>def.lie-bracket</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：两个向量场各自都不能与另一个「合成」出新的向量场，但它们的交换子可以 —— 两次方向导数相减，二阶项自动抵消，剩下的仍是向量场。这个差值就是 Lie 括号。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.frobenius.html">Frobenius 定理</a> <span class="an-en" lang="en">Frobenius theorem</span> <code>thm.frobenius</code>
+  <div class="an-stm"><p><strong>白话</strong>：一族光滑方向能被拼成薄片，当且仅当这族方向对合 —— 没有别的障碍。这是一阶偏微分方程组可解的几何版本，也是叶状结构的出生证。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>证 (1)<span class="mx">$\implies$</span>(2)。对 <span class="mx">$k$</span> 归纳。<span class="mx">$k = 0$</span> 时 <span class="mx">$\mathcal{D} = 0$</span>，任意坐标都平坦。设 <span class="mx">$k \ge 1$</span>，<span class="mx">$p \in M$</span> 任意。</p><p><strong>第一步：把第一个生成元拉直。</strong> 取 <span class="mx">$p$</span> 附近处处非零的生成元 <span class="mx">$X_{1}$</span>（由光滑性，<span class="mx">$k \ge 1$</span> 时局部总有）。用 <a class="pn-xlink" data-xlink="thm.flow-local" href="#" title="thm.flow-local">局部流</a> 的局部流 <span class="mx">$\varphi_{t}$</span>：取过 <span class="mx">$p$</span> 的横截超曲面 <span class="mx">$H$</span>（<span class="mx">$\dim H = n-1$</span>，与 <span class="mx">$X_{1}(p)$</span> 横截），则</p><div class="mx mx-d">$$\Psi(t, q) := \varphi_{t}(q)\qquad (q \in H,\ |t| &lt; \varepsilon)$$</div><p>在 <span class="mx">$p$</span> 附近是微分同胚（<span class="mx">$\mathrm{d}\Psi$</span> 在 <span class="mx">$(0,p)$</span> 处满秩），于是可以取坐标 <span class="mx">$y^{1} := t$</span>、<span class="mx">$y^{2},\ldots,y^{n}$</span> 为 <span class="mx">$H$</span> 上的坐标。由构造 <span class="mx">$\partial_{1} = X_{1}$</span>，即 <span class="mx">$X_{1}$</span> 已拉直。</p><p><strong>第二步：换成没有 <span class="mx">$\partial_{1}$</span> 分量的生成元。</strong> 设其余生成元为 <span class="mx">$Y_{2},\ldots,Y_{k}$</span>。把每个 <span class="mx">$Y_{i}$</span> 换成</p><div class="mx mx-d">$$\tilde Y_{i} := Y_{i} - \bigl\langle \mathrm{d}y^{1},\ Y_{i}\bigr\rangle\,\partial_{1}\qquad (i = 2,\ldots,k),$$</div><p>它们与 <span class="mx">$\partial_{1}$</span> 一起仍生成 <span class="mx">$\mathcal{D}$</span>（只是把 <span class="mx">$\partial_{1}$</span> 那部分扣掉）。由对合性，<span class="mx">$[\partial_{1},\tilde Y_{i}] \in \Gamma(\mathcal{D})$</span>；而</p><div class="mx mx-d">$$\mathrm{d}y^{1}\bigl([\partial_{1},\tilde Y_{i}]\bigr) = \partial_{1}\bigl(\mathrm{d}y^{1}(\tilde Y_{i})\bigr) - \tilde Y_{i}\bigl(\mathrm{d}y^{1}(\partial_{1})\bigr) = \partial_{1}(0) - 0 = 0,$$</div><p>（用了 <span class="mx">$\mathrm{d}y^{1}$</span> 是闭形式与 <span class="mx">$\mathrm{d}y^{1}(\tilde Y_{i}) = 0$</span>、<span class="mx">$\mathrm{d}y^{1}(\partial_{1}) = 1$</span> 为常数），故 <span class="mx">$[\partial_{1},\tilde Y_{i}]$</span> 落在 <span class="mx">$\mathcal{D} \cap \ker\mathrm{d}y^{1}$</span> 里，也就是落在 <span class="mx">$\tilde Y_{2},\ldots,\tilde Y_{k}$</span> 张成的空间里。</p><p><strong>第三步：在横截超曲面上降秩。</strong> 固定 <span class="mx">$c$</span>，令 <span class="mx">$H_{c} := \{y^{1} = c\}$</span>（<span class="mx">$n-1$</span> 维），<span class="mx">$\mathcal{D}^{\prime} := \mathcal{D}\cap TH_{c}$</span>。</p><p>由第二步，<span class="mx">$\mathcal{D}^{\prime}$</span> 在 <span class="mx">$H_{c}$</span> 上由 <span class="mx">$\tilde Y_{2},\ldots,\tilde Y_{k}$</span> 张成，秩 <span class="mx">$k-1$</span>；</p><p>对 <span class="mx">$i, j \ge 2$</span>，<span class="mx">$[\tilde Y_{i},\tilde Y_{j}] \in \Gamma(\mathcal{D})$</span> 且 <span class="mx">$\mathrm{d}y^{1}([\tilde Y_{i},\tilde Y_{j}]) = 0$</span>（同上计算），故 <span class="mx">$\mathcal{D}^{\prime}$</span> 对合。</p><p>由归纳假设，<span class="mx">$H_{0}$</span> 上有坐标 <span class="mx">$(z^{2},\ldots,z^{n})$</span> 使 <span class="mx">$\mathcal{D}^{\prime}$</span> 由 <span class="mx">$\partial_{z^{2}},\ldots,\partial_{z^{k}}$</span> 张成。</p><p><strong>第四步：沿 <span class="mx">$\partial_{1}$</span> 平移坐标。</strong> 把 <span class="mx">$z^{2},\ldots,z^{n}$</span> 沿 <span class="mx">$\partial_{1}$</span> 的流不变地延拓（即令 <span class="mx">$z^{a}(\varphi_{t}(q)) := z^{a}(q)$</span> 对 <span class="mx">$q \in H_{0}$</span>），并令 <span class="mx">$z^{1} := y^{1}$</span>。</p><p>这是一组坐标（<span class="mx">$\partial_{1}$</span> 横截 <span class="mx">$H_{0}$</span>），且 <span class="mx">$\partial_{1} = \partial_{z^{1}}$</span>、<span class="mx">$\partial_{1}z^{a} = 0$</span>（<span class="mx">$a \ge 2$</span>）。</p><p>剩下要证 <span class="mx">$\tilde Y_{i}$</span> 与切片 <span class="mx">$\{z^{k+1} = c^{k+1},\ldots,z^{n} = c^{n}\}$</span> 相切，即 <span class="mx">$f^{a}_{i} := \tilde Y_{i}z^{a} \equiv 0$</span>（<span class="mx">$a \ge k+1$</span>）。</p><p>在 <span class="mx">$H_{0}$</span> 上 <span class="mx">$f^{a}_{i} = 0$</span>（归纳假设）。</p><p>沿 <span class="mx">$\partial_{1}$</span> 的流线，记 <span class="mx">$[\partial_{1},\tilde Y_{i}] = \sum_{j \ge 2} b^{j}_{\ i}\,\tilde Y_{j}$</span>（第二步给的），则</p><div class="mx mx-d">$$\partial_{1} f^{a}_{i} = \bigl[\partial_{1},\tilde Y_{i}\bigr]\,(z^{a}) + \tilde Y_{i}\bigl(\partial_{1}z^{a}\bigr) = \sum_{j \ge 2} b^{j}_{\ i}\,f^{a}_{j} + 0 .$$</div><p>固定 <span class="mx">$a \ge k+1$</span>，这就是未知向量 <span class="mx">$(f^{a}_{2},\ldots,f^{a}_{k})$</span> 沿流线的一阶<strong>线性</strong>方程组，初值在 <span class="mx">$H_{0}$</span> 上为零；由线性方程解的唯一性，<span class="mx">$f^{a}_{i}$</span> 在每条流线上恒为零。</p><p>故 <span class="mx">$\tilde Y_{i}$</span> 落在 <span class="mx">$\operatorname{span}\{\partial_{z^{1}},\ldots,\partial_{z^{k}}\}$</span> 里，而 <span class="mx">$\partial_{1} = \partial_{z^{1}}$</span> 也在其中，于是 <span class="mx">$\mathcal{D} = \operatorname{span}\{\partial_{1},\tilde Y_{2},\ldots,\tilde Y_{k}\}$</span> 含于 <span class="mx">$\operatorname{span}\{\partial_{z^{1}},\ldots,\partial_{z^{k}}\}$</span>，维数相同故相等 —— <span class="mx">$(z^{1},\ldots,z^{n})$</span> 就是所求的平坦坐标。</p><p>∎</p><p>⭐ 这段证明只用两件东西：<strong>流盒</strong>（把 <span class="mx">$X_{1}$</span> 拉直，来自 <a class="pn-xlink" data-xlink="thm.flow-local" href="#" title="thm.flow-local">局部流</a>）与<strong>括号封闭</strong>（保证 <span class="mx">$\mathcal{D}^{\prime}$</span> 仍对合、且 <span class="mx">$[\partial_{1},\tilde Y_{i}]$</span> 没有 <span class="mx">$\partial_{1}$</span> 分量）。</p><p>对合在这里被用了两次，正好是「必要条件」升级成「充分条件」的全部代价。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf2-frobenius-flat">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.frobenius.html#e-imp.mf2-frobenius-flat">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf2-frobenius-flat.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

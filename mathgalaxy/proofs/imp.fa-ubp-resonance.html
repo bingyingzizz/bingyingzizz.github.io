@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UBP 的补集形态：共振集稠密 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：共鸣定理 ⟹ 共振集是稠密 G_δ。令 M(x) := supn |un x| ， Ωk := {x : M(x) k} = ⋃n {x : |un x| k} ，每个 {⋯} 开，故 Ωk 开； R = ⋂k Ωk 是 Gδ 。 稠密性：若某 Ωk 不稠密，则存在球 B(x0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-ubp-resonance.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">imp.fa-ubp-resonance</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-ubp-resonance</code></p>
+  <h1>UBP 的补集形态：共振集稠密</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.ubp.html">共鸣定理</a> <span class="op">⟹</span> <a href="../nodes/cor.ubp-resonance.html">共振集是稠密 G_δ</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ubp.html">共鸣定理</a> <span class="an-en" lang="en">Uniform boundedness principle (Banach-Steinhaus)</span> <code>thm.ubp</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是 Banach 空间，<span class="mx">$F$</span> 赋范，<span class="mx">$\{u_i\}_{i \in I} \subseteq B(E, F)$</span>。若对每个 <span class="mx">$x \in E$</span>，</p><div class="mx mx-d">$$\sup_{i \in I} \|u_i(x)\| &lt; \infty \qquad (\text{逐点有界}) ,$$</div><p>则 <span class="mx">$\displaystyle \sup_{i \in I}\|u_i\| &lt; \infty$</span>（<strong>一致</strong>有界）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.ubp-resonance.html">共振集是稠密 G_δ</a> <span class="an-en" lang="en">The resonance set is a dense G-delta</span> <code>cor.ubp-resonance</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> Banach，<span class="mx">$F$</span> 赋范，<span class="mx">$u_n \in B(E, F)$</span>，且 <span class="mx">$\sup_n \|u_n\| = \infty$</span>。则</p><div class="mx mx-d">$$R := \Bigl\{ x \in E : \sup_n \|u_n(x)\| = \infty \Bigr\}$$</div><p>是<strong>稠密 <span class="mx">$G_\delta$</span></strong>（特别地非空）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>令 <span class="mx">$M(x) := \sup_n \|u_n x\|$</span>，<span class="mx">$\Omega_k := \{x : M(x) &gt; k\} = \bigcup_n \{x : \|u_n x\| &gt; k\}$</span>，每个 <span class="mx">$\{\cdots\}$</span> 开，故 <span class="mx">$\Omega_k$</span> 开；</p><p><span class="mx">$R = \bigcap_k \Omega_k$</span> 是 <span class="mx">$G_\delta$</span>。 稠密性：若某 <span class="mx">$\Omega_k$</span> 不稠密，则存在球 <span class="mx">$B(x_0, r) \subseteq \Omega_k^c$</span>，即球上 <span class="mx">$M \le k$</span>。</p><p>与 UBP 同样的平移 + 伸缩给出 <span class="mx">$\sup_n \|u_n\| \le 2k/r &lt; \infty$</span>，与 <span class="mx">$\sup_n\|u_n\| = \infty$</span> 矛盾。</p><p>故每个 <span class="mx">$\Omega_k$</span> 稠密，交也稠密（Baire）。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 这条把「一致有界原理」的否定形式写成「发散集是稠密 <span class="mx">$G_\delta$</span>」—— 这才是它在 Fourier 级数、插值算子、数值求积公式里被引用的形态。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-ubp-resonance">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.ubp-resonance.html#e-imp.fa-ubp-resonance">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-ubp-resonance.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

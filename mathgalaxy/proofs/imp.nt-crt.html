@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中国剩余定理：用 Bézout 造出「单位分解」 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Bézout 恒等式 ⟹ 中国剩余定理。由 gcd(N/ni, ni) = 1 与 Bézout，存在 ui, vi 使 ui(N/ni) + vi ni = 1 。令 ei := ui(N/ni) ，则 ei ≡ 1 pmodni, ei ≡ 0 pmodnj (j ≠ i).…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-crt.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.nt-crt</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-crt</code></p>
+  <h1>中国剩余定理：用 Bézout 造出「单位分解」</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <span class="op">⟹</span> <a href="../nodes/thm.crt.html">中国剩余定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <span class="an-en" lang="en">Bézout identity</span> <code>thm.bezout</code>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span> 不全为零，<span class="mx">$d = \gcd(a, b)$</span>。则存在 <span class="mx">$u, v \in \mathbb{Z}$</span> 使</p><div class="mx mx-d">$$u a + v b = d .$$</div><p>更一般地，<span class="mx">$\{\, ua + vb : u, v \in \mathbb{Z} \,\} = d\,\mathbb{Z}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.crt.html">中国剩余定理</a> <span class="an-en" lang="en">Chinese remainder theorem</span> <code>thm.crt</code>
+  <div class="an-stm"><p>设 <span class="mx">$n_{1}, \cdots, n_{k}$</span> 两两互素，<span class="mx">$N = n_{1} \cdots n_{k}$</span>。则</p><div class="mx mx-d">$$\mathbb{Z}/N\mathbb{Z} \;\cong\; \mathbb{Z}/n_{1}\mathbb{Z} \times \cdots \times \mathbb{Z}/n_{k}\mathbb{Z}, \qquad [a] \longmapsto ([a], \cdots, [a])$$</div><p>是环同构。等价说法：同余方程组 <span class="mx">$x \equiv a_{i} \pmod{n_{i}}$</span>（<span class="mx">$i = 1, \cdots, k$</span>）对任意右端都有解，且解模 <span class="mx">$N$</span> 唯一。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <span class="mx">$\gcd(N/n_{i}, n_{i}) = 1$</span> 与 Bézout，存在 <span class="mx">$u_{i}, v_{i}$</span> 使 <span class="mx">$u_{i}(N/n_{i}) + v_{i} n_{i} = 1$</span>。令 <span class="mx">$e_{i} := u_{i}(N/n_{i})$</span>，则</p><div class="mx mx-d">$$e_{i} \equiv 1 \pmod{n_{i}}, \qquad e_{i} \equiv 0 \pmod{n_{j}}\ (j \ne i).$$</div><p>于是对任意右端 <span class="mx">$(a_{1}, \cdots, a_{k})$</span>，<span class="mx">$x := \sum_{i} a_{i} e_{i}$</span> 满足 <span class="mx">$x \equiv a_{i} \pmod{n_{i}}$</span>。</p><p><strong>唯一性</strong>：两解之差被每个 <span class="mx">$n_{i}$</span> 整除，而 <span class="mx">$n_{i}$</span> 两两互素，故被乘积 <span class="mx">$N$</span> 整除。</p><p><strong>同构</strong>：映射 <span class="mx">$[a] \mapsto ([a], \cdots, [a])$</span> 是环同态；上面的构造给出满射，两边的元素个数都是 <span class="mx">$N$</span>（有限环同满射即单射），故是同构。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-crt">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.crt.html#e-imp.nt-crt">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-crt.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

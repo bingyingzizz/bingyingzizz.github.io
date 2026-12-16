@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不可解排除根式解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：对称群的可解性 + 根式可解 与 伽罗瓦群可解 ⟹ 五次方程没有根式解。取 f=x^5-4x+2 。前三步定出伽罗瓦群是 S5 ：不可约 ⟹ 传递含 5 -循环；恰三实根 ⟹ 复共轭给一个换位； 5 -循环加换位生成 S5 。最后一步取逆否：若 f 根式可解，thm.radical…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.snsolvable-quintic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.galois.html#proofs">Galois 理论</a><span class="sep">›</span><span aria-current="page">dep.snsolvable-quintic</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.snsolvable-quintic</code></p>
+  <h1><span class="mx">$S_{5}$</span> 不可解排除根式解</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.sn-solvable.html">对称群的可解性</a> <span class="op">+</span> <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a> <span class="op">⟹</span> <a href="../nodes/thm.quintic-unsolvable.html">五次方程没有根式解</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sn-solvable.html">对称群的可解性</a> <span class="an-en" lang="en">Solvability of symmetric groups</span> <code>prop.sn-solvable</code>
+  <div class="an-stm"><p>对称群 <span class="mx">$S_n$</span> 可解（<a class="pn-xlink" data-xlink="def.solvable-group" href="#" title="def.solvable-group">可解群</a>），当且仅当 <span class="mx">$n \le 4$</span>。</p><p>等价地：<span class="mx">$S_5$</span> 与它的一切 <span class="mx">$S_n$</span>（<span class="mx">$n \ge 5$</span>）都<strong>不</strong>可解，而 <span class="mx">$S_1, S_2, S_3, S_4$</span> 都可解。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a> <span class="an-en" lang="en">Solvable by radicals</span> <code>thm.radical-solvable</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是<strong>特征 0</strong> 的域，<span class="mx">$f \in F[x]$</span> 非零，<span class="mx">$K$</span> 是 <span class="mx">$f$</span> 的分裂域。则</p><p><span class="mx">$f$</span> 的根可以用<strong>根式</strong>（四则运算与开 <span class="mx">$n$</span> 次方）从 <span class="mx">$F$</span> 的元素表示出来 <span class="mx">$\iff$</span> <span class="mx">$\operatorname{Gal}(K/F)$</span> 是<strong>可解群</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.quintic-unsolvable.html">五次方程没有根式解</a> <span class="an-en" lang="en">Insolubility of the quintic</span> <code>thm.quintic-unsolvable</code>
+  <div class="an-stm"><p>存在有理系数的五次多项式 <span class="mx">$f \in \mathbb{Q}[x]$</span>，它的根<strong>不能</strong>用四则运算与开方从 <span class="mx">$\mathbb{Q}$</span> 的元素表示；更准确地说，<span class="mx">$\operatorname{Gal}(f) \cong S_{5}$</span>，而 <span class="mx">$S_{5}$</span> 不可解。</p><p>因此<strong>不存在</strong>用根式写出一般五次方程根的通用公式（Abel–Ruffini，1824）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$f=x^{5}-4x+2$</span>。前三步定出伽罗瓦群是 <span class="mx">$S_{5}$</span>：不可约 <span class="mx">$\implies$</span> 传递含 <span class="mx">$5$</span>-循环；恰三实根 <span class="mx">$\implies$</span> 复共轭给一个换位；<span class="mx">$5$</span>-循环加换位生成 <span class="mx">$S_{5}$</span>。最后一步取逆否：若 <span class="mx">$f$</span> 根式可解，<a class="pn-xlink" data-xlink="thm.radical-solvable" href="#" title="thm.radical-solvable">根式可解 与 伽罗瓦群可解</a> 给出 <span class="mx">$\operatorname{Gal}(f)$</span> 可解；但 <span class="mx">$S_{5}$</span> 不可解 —— 这正是 <a class="pn-xlink" data-xlink="prop.sn-solvable" href="#" title="prop.sn-solvable">对称群的可解性</a> 的内容（<span class="mx">$A_{5}$</span> 单且非交换，故 <span class="mx">$S_{5}$</span> 的换位子列停在 <span class="mx">$A_{5}\ne1$</span>）。矛盾。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><span class="mx">$S_{5}$</span> 不可解（<span class="mx">$A_{5}$</span> 单且非交换）—— 图里那句孤立的话，现在终于有下游了。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.snsolvable-quintic">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.quintic-unsolvable.html#e-dep.snsolvable-quintic">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.galois.html#proofs">Galois 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.snsolvable-quintic.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

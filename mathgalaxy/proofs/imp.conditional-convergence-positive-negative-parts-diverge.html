@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正负部刻画与非负部分和 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：绝对收敛的正负部刻画 + 收敛级数的线性组合 + 单调有界定理 ⟹ 条件收敛的正负部均发散。若两部级数都收敛，正负部刻画给出 ∑ un 绝对收敛，与假设矛盾。若 ∑ un^+ 收敛，由 un^-=un^+-un 和收敛级数的线性性， ∑ un^- 也收敛。若 ∑ un^- 收敛，由…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.conditional-convergence-positive-negative-parts-diverge.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.conditional-convergence-positive-negative-parts-diverge</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.conditional-convergence-positive-negative-parts-diverge</code></p>
+  <h1>正负部刻画与非负部分和</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a> <span class="op">+</span> <a href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a> <span class="op">+</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">⟹</span> <a href="../nodes/thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a> <span class="an-en" lang="en">Absolute convergence via positive and negative parts</span> <code>thm.absolute-convergence-positive-negative-parts</code>
+  <div class="an-stm"><p>实级数 <span class="mx">$\sum u_n$</span> 绝对收敛当且仅当其正部级数 <span class="mx">$\sum u_n^+$</span> 与负部级数 <span class="mx">$\sum u_n^-$</span> 均收敛。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a> <span class="an-en" lang="en">Linearity of convergent series</span> <code>thm.series-linearity</code>
+  <div class="an-stm"><p>设 <span class="mx">$\sum a_n$</span> 与 <span class="mx">$\sum b_n$</span> 是收敛的实级数，<span class="mx">$\lambda,\mu\in\mathbb{R}$</span>。则 <span class="mx">$\sum(\lambda a_n+\mu b_n)$</span> 收敛，且</p><div class="mx mx-d">$$\sum_{n=1}^{\infty}(\lambda a_n+\mu b_n)=\lambda\sum_{n=1}^{\infty}a_n+\mu\sum_{n=1}^{\infty}b_n.$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="an-en" lang="en">Monotone bounded convergence theorem</span> <code>thm.monotone-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span>。</p><ul><li>若 <span class="mx">$x_n$</span> 递增（<span class="mx">$x_1 \le x_2 \le \cdots$</span>）且有上界，则 <span class="mx">$\{x_n\}$</span> 收敛，且</li></ul><div class="mx mx-d">$$\lim_{n \to \infty} x_n = \sup_{n} x_n$$</div><ul><li>若 <span class="mx">$x_n$</span> 递减且有下界，则 <span class="mx">$\{x_n\}$</span> 收敛，且 <span class="mx">$\lim_{n \to \infty} x_n = \inf_{n} x_n$</span>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a> <span class="an-en" lang="en">Divergence of both parts under conditional convergence</span> <code>thm.conditional-convergence-positive-negative-parts-diverge</code>
+  <div class="an-stm"><p>若实级数 <span class="mx">$\sum u_n$</span> 条件收敛，则其正部级数 <span class="mx">$\sum u_n^+$</span> 与负部级数 <span class="mx">$\sum u_n^-$</span> 的部分和均趋于 <span class="mx">$+\infty$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若两部级数都收敛，正负部刻画给出 <span class="mx">$\sum u_n$</span> 绝对收敛，与假设矛盾。若 <span class="mx">$\sum u_n^+$</span> 收敛，由 <span class="mx">$u_n^-=u_n^+-u_n$</span> 和收敛级数的线性性，<span class="mx">$\sum u_n^-$</span> 也收敛。若 <span class="mx">$\sum u_n^-$</span> 收敛，由 <span class="mx">$u_n^+=u_n+u_n^-$</span> 同理得 <span class="mx">$\sum u_n^+$</span> 收敛。因此两部级数都发散。两列部分和非递减，由单调有界定理知它们均无上界，故均趋于 <span class="mx">$+\infty$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.conditional-convergence-positive-negative-parts-diverge">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.conditional-convergence-positive-negative-parts-diverge.html#e-imp.conditional-convergence-positive-negative-parts-diverge">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.conditional-convergence-positive-negative-parts-diverge.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

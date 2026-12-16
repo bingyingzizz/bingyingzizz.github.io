@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拓扑斯（Toposes）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="拓扑斯 / Toposes：36 个概念。造出「几何的代数替身」：预拓扑斯 → 预标准拓扑 → 生成元 → 拓扑斯 → Giraud 定理 → 拟紧拟分离 → 拓扑斯的态射。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cat.topos.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#category">范畴论</a><span class="sep">›</span><span aria-current="page">拓扑斯</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#B03A5B">
+  <p class="eyebrow">范畴论 · Category Theory · 星团 cluster</p>
+  <h1>拓扑斯 <span lang="en">Toposes</span></h1>
+  <p class="lede">造出「几何的代数替身」：预拓扑斯 → 预标准拓扑 → 生成元 → 拓扑斯 → Giraud 定理 → 拟紧拟分离 → 拓扑斯的态射。</p>
+  <p class="at-meta"><code>cat.topos</code> · 36 个概念 concepts · 18 个证明页 proof pages ·
+    <a href="../#c=cat.topos">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.generator">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.generator.html">生成元集</a><span class="an-en" lang="en">Generator</span><code>def.generator</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 的一个集合 <span class="mx">$S \subseteq \mathcal{C}$</span> 叫<strong>生成元集</strong>，如果函子</p><div class="mx mx-d">$$\prod_{a \in S} h_{a} : \mathcal{C} \longrightarrow \mathbf{Set}^{S}, \qquad X \mapsto \bigl(\operatorname{Hom}_{\mathcal{C}}(a, X)\bigr)_{a \in S}$$</div><p>是<strong>忠实</strong>的。等价地：只要 <span class="mx">$f \ne g : X \to Y$</span>，就存在 <span class="mx">$a \in S$</span> 与 <span class="mx">$g_{0} : a \to X$</span> 使 <span class="mx">$f \circ g_{0} \ne g \circ g_{0}$</span>。<span class="mx">$S = \{G\}$</span> 时，<span class="mx">$G$</span> 叫<strong>生成元</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a></p>
+</li>
+<li class="an" id="def.cocontinuous-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cocontinuous-functor.html">余连续函子</a><span class="an-en" lang="en">Cocontinuous</span><code>def.cocontinuous-functor</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$g : \mathcal{C}' \to \mathcal{C}$</span> 是两个景之间的函子。叫<strong>余连续的</strong>，如果函子 <span class="mx">$g^{\sharp}$</span>（把预层沿 <span class="mx">$g$</span> 推出、再层化）<strong>把层送到层</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf.html">层</a></p>
+</li>
+<li class="an" id="def.continuous-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.continuous-functor.html">连续函子（景之间）</a><span class="an-en" lang="en">Continuous functor</span><code>def.continuous-functor</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{C}'$</span> 是两个景。函子</p><div class="mx mx-d">$$f^{-1} := g : \mathcal{C} \longrightarrow \mathcal{C}'$$</div><p>叫<strong>连续的</strong>，如果沿 <span class="mx">$g$</span> 的预复合把 <span class="mx">$\mathcal{C}'$</span> 上的层拉回成 <span class="mx">$\mathcal{C}$</span> 上的层：</p><div class="mx mx-d">$$g^{*} : \widetilde{\mathcal{C}^{\prime}} \longrightarrow \widetilde{\mathcal{C}}, \qquad F \longmapsto F \circ g$$</div><p>（它把层送到层，所以限制在层范畴上。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sheaf.html">层</a></p>
+</li>
+<li class="an" id="def.pretopos">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pretopos.html">预拓扑斯</a><span class="an-en" lang="en">Pretopos</span><code>def.pretopos</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 叫<strong>预拓扑斯</strong>，如果</p><ol><li value="1"><strong>有限极限存在</strong>；</li><li value="2"><strong>有限余积存在</strong>，并且是<strong>不交的</strong>与<strong>万有的</strong>；</li><li value="3"><strong>等价关系是有效的且万有的</strong>；</li><li value="4"><strong>满态射是正则的且万有的</strong>。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.universal-colimit.html">万有关系</a> · <a href="../nodes/def.effective-equivalence.html">有效等价关系</a> · <a href="../nodes/def.regular-epi.html">正则满态射</a></p>
+</li>
+<li class="an" id="def.induced-topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.induced-topology.html">诱导拓扑</a><span class="an-en" lang="en">Induced topology</span><code>def.induced-topology</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}'$</span> 是景，<span class="mx">$f^{-1} : \mathcal{C} \to \mathcal{C}'$</span> 是任何函子。<span class="mx">$\mathcal{C}$</span> 上的<strong>诱导拓扑</strong>是使 <span class="mx">$f^{-1}$</span> <strong>连续</strong>的最细拓扑。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> · <a href="../nodes/def.continuous-functor.html">连续函子（景之间）</a></p>
+</li>
+<li class="an" id="def.morphism-of-sites">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.morphism-of-sites.html">景的态射</a><span class="an-en" lang="en">Morphism of sites</span><code>def.morphism-of-sites</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>景的态射</strong>是一个<strong>连续函子</strong> <span class="mx">$f^{-1} := g : \mathcal{C} \to \mathcal{C}'$</span>，并且要求 <span class="mx">$f^{-1}$</span> 是<strong>左正合</strong>的（保有限极限）。若 <span class="mx">$f^{-1}$</span> 另有右伴随 <span class="mx">$f_{*}$</span>，则记 <span class="mx">$f^{-1} \dashv f_{*}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.continuous-functor.html">连续函子（景之间）</a> · <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="def.precanonical-topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.precanonical-topology.html">预标准拓扑</a><span class="an-en" lang="en">Precanonical topology</span><code>def.precanonical-topology</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>预拓扑斯 <span class="mx">$\mathcal{C}$</span> 上的<strong>预标准预拓扑</strong>由所有<strong>有限</strong>族 <span class="mx">$(X_{i} \to X)_{i \in I}$</span> 组成，使得</p><div class="mx mx-d">$$\coprod_{i \in I} X_{i} \longrightarrow X$$</div><p>是满态射。它生成的 Grothendieck 拓扑叫<strong>预标准拓扑</strong>，配它的 <span class="mx">$\mathcal{C}$</span> 是一个景。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pretopos.html">预拓扑斯</a> · <a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a></p>
+</li>
+<li class="an" id="def.topos">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.topos.html">拓扑斯</a><span class="an-en" lang="en">Topos</span><code>def.topos</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{T}$</span> 叫<strong>拓扑斯</strong>，如果</p><ol><li value="1">存在一个<strong>小</strong>的生成元集；</li><li value="2">有限极限存在；</li><li value="3">余积存在，并且是不交的、万有的（等价地说：所有余极限存在）；</li><li value="4">等价关系是有效的且万有的。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-g-sets.html">G-集范畴</a> · <a href="../nodes/def.pretopos.html">预拓扑斯</a> · <a href="../nodes/def.generator.html">生成元集</a></p>
+</li>
+<li class="an" id="prop.pretopos-factorization">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.pretopos-factorization.html">满-单分解</a><span class="an-en" lang="en">Balanced</span><code>prop.pretopos-factorization</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是预拓扑斯。则</p><ol><li value="1"><span class="mx">$\mathcal{C}$</span> 是<strong>平衡的</strong>：既单又满的态射一定是同构；</li><li value="2">每个态射都是<strong>严格的</strong>：<span class="mx">$\operatorname{im} f \cong \operatorname{coim} f$</span>；</li><li value="3">每个态射都有<strong>唯一</strong>的满-单分解</li></ol><div class="mx mx-d">$$f : X \twoheadrightarrow \overline{X} \rightarrowtail Y, \qquad \overline{X} := X / R,\quad R := X \times_{Y} X$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.pretopos.html">预拓扑斯</a> + <a href="../nodes/def.effective-equivalence.html">有效等价关系</a> + <a href="../nodes/def.regular-epi.html">正则满态射</a> <a class="pf" href="../proofs/imp.pretopos-factorization.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pretopos.html">预拓扑斯</a> · <a href="../nodes/def.image.html">像 / 余像</a></p>
+</li>
+<li class="an" id="prop.subobject-lattice">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.subobject-lattice.html">子对象构成有界格</a><span class="an-en" lang="en">Subobjects Form a Bounded Lattice</span><code>prop.subobject-lattice</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是预拓扑斯，<span class="mx">$X \in \mathcal{C}$</span>。则子对象全体 <span class="mx">$\{X' : X' \rightarrowtail X\}$</span> 构成一个<strong>有界格</strong>：</p><div class="mx mx-d">$$X_{1} \cup X_{2} := \operatorname{im}\bigl(X_{1} \coprod X_{2} \to X\bigr)$$</div><p>而且<strong>拉回是格之间的同态</strong>（保交、保并、保上界）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.subobject.html">子对象</a> + <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> + <a href="../nodes/def.pretopos.html">预拓扑斯</a> <a class="pf" href="../proofs/imp.subobject-lattice.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.intersection-subobject.html">子对象的交</a> · <a href="../nodes/def.pretopos.html">预拓扑斯</a> · <a href="../nodes/def.subobject.html">子对象</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a></p>
+</li>
+<li class="an" id="def.quasi-compact">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quasi-compact.html">拟紧对象</a><span class="an-en" lang="en">Quasi-compact</span><code>def.quasi-compact</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>景 <span class="mx">$\mathcal{C}$</span> 的对象 <span class="mx">$X$</span> 叫<strong>拟紧的</strong>，如果任给生成覆盖筛的族 <span class="mx">$(X_{i} \to X)_{i \in I}$</span>，都存在<strong>有限</strong>的 <span class="mx">$J \subseteq I$</span>，使 <span class="mx">$(X_{i} \to X)_{i \in J}$</span> 生成的筛<strong>也是</strong>覆盖筛。</p><p>在拓扑斯中，等价的说法是：任给满射 <span class="mx">$\coprod_{i \in I} X_{i} \to X$</span>，都存在有限 <span class="mx">$J \subseteq I$</span> 使 <span class="mx">$\coprod_{i \in J} X_{i} \to X$</span> 仍是满射。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a></p>
+</li>
+<li class="an" id="def.topos-morphism">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.topos-morphism.html">拓扑斯的态射</a><span class="an-en" lang="en">Geometric morphism</span><code>def.topos-morphism</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>拓扑斯的<strong>态射</strong> <span class="mx">$f : \mathcal{T} \to \mathcal{T}'$</span> 是一对函子</p><div class="mx mx-d">$$f^{*} : \mathcal{T}' \longrightarrow \mathcal{T}, \qquad f_{*} : \mathcal{T} \longrightarrow \mathcal{T}'$$</div><p>满足 <span class="mx">$f^{*} \dashv f_{*}$</span>，并且 <span class="mx">$f^{*}$</span> <strong>正合</strong>（保有限极限）。<span class="mx">$f^{*}$</span> 叫<strong>拉回函子</strong>，<span class="mx">$f_{*}$</span> 叫<strong>推前函子</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="lem.representable-quotient">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.representable-quotient.html">可表示性的下降</a><span class="an-en" lang="en">Descent for Representability</span><code>lem.representable-quotient</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯（配标准拓扑）。若层之间的满态射</p><div class="mx mx-d">$$\coprod_{i \in I} F_{i} \longrightarrow F$$</div><p>中每个 <span class="mx">$F_{i}$</span> 以及每个 <span class="mx">$F_{i} \times_{F} F_{j}$</span> 都<strong>可表示</strong>，则 <span class="mx">$F$</span> 也可表示。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.topos.html">拓扑斯</a> + <a href="../nodes/def.canonical-topology.html">标准拓扑</a> + <a href="../nodes/def.representable.html">表示函子</a> + <a href="../nodes/def.effective-equivalence.html">有效等价关系</a> <a class="pf" href="../proofs/imp.representable-quotient.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.canonical-topology.html">标准拓扑</a> · <a href="../nodes/def.representable.html">表示函子</a> · <a href="../nodes/def.effective-equivalence.html">有效等价关系</a></p>
+</li>
+<li class="an" id="prop.abelian-slice-adjunction">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.abelian-slice-adjunction.html">切片上的正合左伴随</a><span class="an-en" lang="en">Exact Left Adjoint on the Slice</span><code>prop.abelian-slice-adjunction</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$X \in \mathcal{T}$</span>。则函子</p><div class="mx mx-d">$$j_{X}^{-1} : \mathcal{T}(\mathbf{Ab}) \longrightarrow \mathcal{T}/X(\mathbf{Ab})$$</div><p>有<strong>左伴随</strong> <span class="mx">$j_{X!}$</span>，而且 <span class="mx">$j_{X!}$</span> <strong>正合</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.precanonical-mono-epi">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.precanonical-mono-epi.html">单满在层化后不变</a><span class="an-en" lang="en">Monomorphisms and Epimorphisms under the Precanonical Topology</span><code>prop.precanonical-mono-epi</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是预拓扑斯、配预标准拓扑。对 <span class="mx">$\mathcal{C}$</span> 中的态射 <span class="mx">$f : X \to Y$</span>，</p><p><span class="mx">$f$</span> <strong>是单态射（满态射）</strong> <span class="mx">$\iff X^{\sharp} \to Y^{\sharp}$</span> <strong>是单态射（满态射）</strong></p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> + <a href="../nodes/def.topos.html">拓扑斯</a> + <a href="../nodes/def.sheaf.html">层</a> + <a href="../nodes/lem.yoneda.html">米田引理</a> <a class="pf" href="../proofs/imp.precanonical-mono-epi.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> · <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.sheaf.html">层</a></p>
+</li>
+<li class="an" id="prop.precanonical-preserves">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.precanonical-preserves.html">余积与商在层范畴中不变</a><span class="an-en" lang="en">Coproducts and Quotients under the Precanonical Topology</span><code>prop.precanonical-preserves</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是预拓扑斯、配预标准拓扑。则</p><ol><li value="1"><span class="mx">$I$</span> <strong>有限</strong>时，<span class="mx">$\coprod_{i \in I} X_{i}$</span> 在层范畴中仍然是那个余积；</li><li value="2">若 <span class="mx">$R$</span> 是 <span class="mx">$X$</span> 上的等价关系，则商 <span class="mx">$X/R$</span> 在层范畴中仍然是那个商。</li></ol><p>也就是说：<span class="mx">$\mathcal{C}$</span> 与 <span class="mx">$\mathcal{C}$</span> 中的 <span class="mx">$X \mapsto h_{X}$</span> 之间，余积与商<strong>两边算出来一样</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> + <a href="../nodes/def.sheaf.html">层</a> + <a href="../nodes/def.topos.html">拓扑斯</a> <a class="pf" href="../proofs/imp.precanonical-preserves.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a></p>
+</li>
+<li class="an" id="prop.precanonical-sheaf">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.precanonical-sheaf.html">预标准拓扑下的层</a><span class="an-en" lang="en">Sheaves for the Precanonical Topology</span><code>prop.precanonical-sheaf</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是预拓扑斯、配预标准拓扑。预层 <span class="mx">$F$</span> 是层 <span class="mx">$\iff$</span> 对每个有限族 <span class="mx">$(X_{i} \to X)$</span> 且 <span class="mx">$\coprod_{i} X_{i} \to X$</span> 满，</p><div class="mx mx-d">$$F(X) \;\cong\; \ker\Bigl(\prod_{i} F(X_{i}) \rightrightarrows \prod_{i,j} F(X_{i} \times_{X} X_{j})\Bigr)$$</div><p>等价地，下面两条同时成立：</p><div class="mx mx-d">$$F\Bigl(\coprod_{i \in I} X_{i}\Bigr) \;\cong\; \prod_{i \in I} F(X_{i}),$$</div><p>其中 <span class="mx">$R$</span> 是 <span class="mx">$X$</span> 上的<strong>等价关系</strong>（拓扑斯的覆盖所对应的那个）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> + <a href="../nodes/def.topos.html">拓扑斯</a> + <a href="../nodes/def.sheaf.html">层</a> <a class="pf" href="../proofs/imp.precanonical-sheaf.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> · <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.sheaf.html">层</a></p>
+</li>
+<li class="an" id="prop.quasi-compact-properties">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.quasi-compact-properties.html">拟紧的性质</a><span class="an-en" lang="en">Properties of Quasi-Compact Objects</span><code>prop.quasi-compact-properties</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><ol><li value="1">景 <span class="mx">$\mathcal{C}$</span> 中 <span class="mx">$X$</span> 拟紧 <span class="mx">$\iff$</span> <span class="mx">$X$</span> 在标准拓扑下拟紧；</li><li value="2">若 <span class="mx">$X$</span> 有一个由<strong>拟紧</strong>对象组成的<strong>有限</strong>覆盖，则 <span class="mx">$X$</span> 拟紧；</li><li value="3">预拓扑斯 <span class="mx">$\mathcal{C}$</span>（配预标准拓扑）上的层 <span class="mx">$F$</span> 拟紧 <span class="mx">$\iff$</span> 存在满射 <span class="mx">$X \to F$</span> 且 <span class="mx">$X \in \mathcal{C}$</span>。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> · <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.canonical-topology.html">标准拓扑</a> · <a href="../nodes/def.pretopos.html">预拓扑斯</a> · <a href="../nodes/def.pretopology.html">预拓扑</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a></p>
+</li>
+<li class="an" id="prop.slice-topos">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.slice-topos.html">切片拓扑斯</a><span class="an-en" lang="en">Slice Topos</span><code>prop.slice-topos</code><span class="lay" title="依赖深度 dependency depth">L20</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是景、<span class="mx">$T \in \widehat{\mathcal{C}}$</span>。则</p><ol><li value="1"><span class="mx">$j_{T}$</span> <strong>余连续</strong>，因而给出拓扑斯态射 <span class="mx">$j_{T} : \widetilde{\mathcal{C}/T} \to \widetilde{\mathcal{C}}$</span>；</li><li value="2"><span class="mx">$\widetilde{\mathcal{C}/T} \;\simeq\; \widetilde{\mathcal{C}}/\widetilde{T}$</span>；</li><li value="3">在这个等价下，<span class="mx">$j_{T!}$</span> 对应遗忘函子 <span class="mx">$\widetilde{\mathcal{C}}/\widetilde{T} \to \widetilde{\mathcal{C}}$</span>，<span class="mx">$j_{T}^{-1}$</span> 对应 <span class="mx">$\mathcal{F} \mapsto (\mathcal{F} \times \widetilde{T} \to \widetilde{T})$</span>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.topos.html">拓扑斯</a> + <a href="../nodes/def.slice-category.html">切片范畴</a> + <a href="../nodes/def.cocontinuous-functor.html">余连续函子</a> <a class="pf" href="../proofs/imp.slice-topos.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.slice-category.html">切片范畴</a> · <a href="../nodes/def.topos.html">拓扑斯</a></p>
+</li>
+<li class="an" id="prop.topos-covering-epi">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.topos-covering-epi.html">拓扑斯中覆盖即余积满射</a><span class="an-en" lang="en">Covering Families in a Topos</span><code>prop.topos-covering-epi</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>拓扑斯 <span class="mx">$\mathcal{T}$</span>（配标准拓扑）中，族 <span class="mx">$(X_{i} \to X)_{i \in I}$</span> 是覆盖 <span class="mx">$\iff \coprod_{i \in I} X_{i} \to X$</span> 是满态射。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.topos.html">拓扑斯</a> + <a href="../nodes/def.canonical-topology.html">标准拓扑</a> + <a href="../nodes/prop.sheaf-epi-criterion.html">满态射的局部判据</a> <a class="pf" href="../proofs/imp.topos-covering-epi.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a></p>
+</li>
+<li class="an" id="prop.topos-sheaf-limits">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.topos-sheaf-limits.html">拓扑斯上的层即保极限的预层</a><span class="an-en" lang="en">Sheaves Are Presheaves Preserving Limits</span><code>prop.topos-sheaf-limits</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>拓扑斯 <span class="mx">$\mathcal{T}$</span>（配标准拓扑）上的预层 <span class="mx">$F : \mathcal{T}^{\mathrm{op}} \to \mathbf{Set}$</span> 是层 <span class="mx">$\iff$</span> <span class="mx">$F$</span> 保持所有极限。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.sheaf.html">层</a> + <a href="../nodes/def.canonical-topology.html">标准拓扑</a> <a class="pf" href="../proofs/imp.topos-sheaf-limits.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.sheaf.html">层</a> · <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="def.quasi-separated">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quasi-separated.html">拟分离对象</a><span class="an-en" lang="en">Quasi-separated</span><code>def.quasi-separated</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>拓扑斯 <span class="mx">$\mathcal{T}$</span> 的对象 <span class="mx">$X$</span> 叫<strong>拟分离的</strong>，如果任给 <span class="mx">$Y \to X$</span>、<span class="mx">$Z \to X$</span>（其中 <span class="mx">$Y, Z$</span> 都拟紧），纤维积</p><div class="mx mx-d">$$Y \times_{X} Z$$</div><p>仍然拟紧。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> · <a href="../nodes/def.quasi-compact.html">拟紧对象</a></p>
+</li>
+<li class="an" id="prop.internal-hom-slice-value">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.internal-hom-slice-value.html">内 Hom 的取值</a><span class="an-en" lang="en">Values of the Internal Hom</span><code>prop.internal-hom-slice-value</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$X \in \mathcal{T}$</span>、<span class="mx">$M, N$</span> 是阿贝尔群层。则</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.internal-hom.html">内 Hom</a> <a class="pf" href="../proofs/imp.internal-hom-slice-value.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.internal-hom.html">内 Hom</a></p>
+</li>
+<li class="an" id="prop.qc-sheaf-etale">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.qc-sheaf-etale.html">拟紧层与紧的 étale 空间</a><span class="an-en" lang="en">Quasi-Compact Sheaves and Compact Étale Spaces</span><code>prop.qc-sheaf-etale</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 上的层（对<strong>标准拓扑</strong>而言）<strong>拟紧</strong> <span class="mx">$\iff$</span> 与它对应的 <strong>espace étalé</strong> 是<strong>紧</strong>空间。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quasi-compact.html">拟紧对象</a></p>
+</li>
+<li class="an" id="prop.slice-covering-sieve">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.slice-covering-sieve.html">切片里的覆盖筛</a><span class="an-en" lang="en">Covering Sieves in a Slice</span><code>prop.slice-covering-sieve</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是景、<span class="mx">$T \in \widehat{\mathcal{C}}$</span>、<span class="mx">$s \in T(X)$</span>。则 <span class="mx">$s$</span> 上的一个筛 <span class="mx">$R$</span> 在 <span class="mx">$\mathcal{C}/T$</span> 里是<strong>覆盖</strong> <span class="mx">$\iff$</span> <span class="mx">$\hat j_{T!}R$</span> 是 <span class="mx">$X$</span> 在 <span class="mx">$\mathcal{C}$</span> 里的<strong>覆盖筛</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.slice-topos.html">切片拓扑斯</a> <a class="pf" href="../proofs/imp-link.slicetopos-slicecov.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.slice-shriek-z">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.slice-shriek-z.html">切片左伴随作用在 Z 上</a><span class="an-en" lang="en">The Slice Left Adjoint on the Constant Sheaf</span><code>prop.slice-shriek-z</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$X \in \mathcal{T}$</span>。则</p><div class="mx mx-d">$$j_{X!}\mathbb{Z} \;=\; \mathbb{Z}\cdot X.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a></p>
+</li>
+<li class="an" id="prop.topos-morphism-abelian-adjunction">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.topos-morphism-abelian-adjunction.html">拓扑斯态射在阿贝尔群上给出伴随</a><span class="an-en" lang="en">Topos Morphisms on Abelian Groups</span><code>prop.topos-morphism-abelian-adjunction</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : \mathcal{T} \to \mathcal{T}'$</span> 是拓扑斯态射。则拉回 <span class="mx">$f^{-1} : \mathcal{T}'(\mathbf{Ab}) \to \mathcal{T}(\mathbf{Ab})$</span> 有<strong>右伴随</strong> <span class="mx">$f_{*}$</span>，而且 <span class="mx">$f^{-1}$</span> <strong>正合</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos-morphism.html">拓扑斯的态射</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.topos-morphism-point">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.topos-morphism-point.html">点给出的拓扑斯态射</a><span class="an-en" lang="en">The Topos Morphism Induced by a Point</span><code>prop.topos-morphism-point</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x : \mathbf{1} \to X$</span> 是一个点。则它给出的拓扑斯态射满足</p><div class="mx mx-d">$$(x_{*}E)(U) = \begin{cases} E &amp; x \in U,\\ \emptyset &amp; x \notin U,\end{cases} \qquad x^{-1}\mathcal{F} = \mathcal{F}_{x}.$$</div><p>也就是说：<strong>推前是「只看 <span class="mx">$x$</span> 的开邻域」的常层，拉回就是茎</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos-morphism.html">拓扑斯的态射</a> · <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="thm.giraud">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.giraud.html">Giraud 定理</a><span class="an-en" lang="en">Giraud</span><code>thm.giraud</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>对范畴 <span class="mx">$\mathcal{T}$</span>，下列四条等价：</p><ol><li value="1"><span class="mx">$\mathcal{T}$</span> 是拓扑斯；</li><li value="2"><span class="mx">$\mathcal{T}$</span> 上对<strong>标准拓扑</strong>而言的层都是<strong>可表示的</strong>，且存在小生成元集；</li><li value="3">存在景 <span class="mx">$\mathcal{C}$</span> 使 <span class="mx">$\mathcal{T} \simeq \widehat{\mathcal{C}}$</span>；</li><li value="4">存在范畴使 <span class="mx">$\mathcal{T}$</span> 是它的<strong>反射子范畴</strong>，且反射<strong>正合</strong>（保有限极限）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.topos.html">拓扑斯</a> + <a href="../nodes/def.canonical-topology.html">标准拓扑</a> + <a href="../nodes/def.generator.html">生成元集</a> + <a href="../nodes/lem.representable-quotient.html">可表示性的下降</a> <a class="pf" href="../proofs/imp.giraud.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.canonical-topology.html">标准拓扑</a> · <a href="../nodes/def.representable.html">表示函子</a></p>
+</li>
+<li class="an" id="thm.induced-topos-morphism">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.induced-topos-morphism.html">任意函子诱导拓扑斯态射</a><span class="an-en" lang="en">Every Functor Induces a Topos Morphism</span><code>thm.induced-topos-morphism</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$g : \mathcal{C} \to \mathcal{C}'$</span> 是任意函子。则预复合</p><div class="mx mx-d">$$\hat{g}^{-1} : \widehat{\mathcal{C}'} \longrightarrow \widehat{\mathcal{C}}, \qquad T' \longmapsto T' \circ g^{\mathrm{op}}$$</div><p><strong>既有一个左伴随 <span class="mx">$\hat{g}_{!}$</span>，又有一个右伴随 <span class="mx">$\hat{g}_{*}$</span></strong>。特别地 <span class="mx">$\hat{g}^{-1}$</span> 正合，于是</p><div class="mx mx-d">$$\hat{g} : \widehat{\mathcal{C}} \longrightarrow \widehat{\mathcal{C}'}, \qquad \hat{g}^{*} := \hat{g}^{-1} \ \dashv\ \hat{g}_{*}$$</div><p>是拓扑斯的态射。也就是说，<strong>任意函子都诱导预层范畴之间的态射</strong>，方向与 <span class="mx">$g$</span> 相反。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a> + <a href="../nodes/thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a> <a class="pf" href="../proofs/imp-link.kanex-indtop.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos-morphism.html">拓扑斯的态射</a></p>
+</li>
+<li class="an" id="prop.cohomology-slice-identification">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cohomology-slice-identification.html">切片上的上同调就是原上同调</a><span class="an-en" lang="en">Cohomology on the Slice Is Cohomology of the Original</span><code>prop.cohomology-slice-identification</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$X \in \mathcal{T}$</span>、<span class="mx">$M^{\bullet}$</span> 是阿贝尔群复形。则</p><div class="mx mx-d">$$H^{n}\bigl(\mathbf{1}_{X},\ j_{X}^{-1}M^{\bullet}\bigr) \;=\; H^{n}\bigl(X,\ M^{\bullet}\bigr),$$</div><p>其中 <span class="mx">$\mathbf{1}_{X}$</span> 是切片拓扑斯 <span class="mx">$\mathcal{T}/X$</span> 的终对象。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.slice-shriek-z.html">切片左伴随作用在 Z 上</a> <a class="pf" href="../proofs/imp-link.slicez-cohslice.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.topos-morphism-from-object">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.topos-morphism-from-object.html">对象给出拓扑斯态射</a><span class="an-en" lang="en">An Object Induces a Topos Morphism</span><code>prop.topos-morphism-from-object</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>把 <span class="mx">$X \in \mathcal{C}$</span> 看成函子 <span class="mx">$X : \mathbf{1} \to \mathcal{C}$</span>，它给出拓扑斯态射 <span class="mx">$\widehat{X} : \mathbf{Set} \to \widehat{\mathcal{C}}$</span>，三个函子在对象上由下式给出：</p><p><span class="mx">$\widehat{X}^{-1}(T) = T(X)$</span>；而 <span class="mx">$\widehat{X}_{!}(E)$</span> 在存在 <span class="mx">$Y \to X$</span> 时取 <span class="mx">$E$</span>、<strong>否则取 <span class="mx">$\emptyset$</span></strong>；<span class="mx">$\widehat{X}_{*}(E)$</span> 在存在 <span class="mx">$X \to Y$</span> 时取 <span class="mx">$E$</span>、<strong>否则取 <span class="mx">$\{0\}$</span></strong>：</p><div class="mx mx-d">$$\widehat{X}^{-1}(T) = T(X), \qquad \bigl(\widehat{X}_{!}(E)\bigr)(Y) \in \{\, E,\ \emptyset\, \}, \qquad \bigl(\widehat{X}_{*}(E)\bigr)(Y) \in \{\, E,\ \{0\}\, \}.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.induced-topos-morphism.html">任意函子诱导拓扑斯态射</a> <a class="pf" href="../proofs/imp-link.indtop-topmorobj.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos-morphism.html">拓扑斯的态射</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="thm.pretopos-qcqs">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.pretopos-qcqs.html">预拓扑斯由拓扑斯唯一确定</a><span class="an-en" lang="en">A Pretopos Is Determined by Its Topos</span><code>thm.pretopos-qcqs</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{C}$</span> 是预拓扑斯（配预标准拓扑），则函子</p><div class="mx mx-d">$$X \mapsto h_{X}$$</div><p>给出 <span class="mx">$\mathcal{C}$</span> 与「<span class="mx">$\mathcal{C}$</span> 上<strong>拟紧且拟分离</strong>的层」所成范畴之间的<strong>等价</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.quasi-compact.html">拟紧对象</a> + <a href="../nodes/def.quasi-separated.html">拟分离对象</a> + <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> <a class="pf" href="../proofs/imp.qcqs.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quasi-compact.html">拟紧对象</a> · <a href="../nodes/def.quasi-separated.html">拟分离对象</a></p>
+</li>
+<li class="an" id="prop.inverse-image-tensor">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.inverse-image-tensor.html">拉回与内 Hom、张量积相容</a><span class="an-en" lang="en">Inverse Image Is Compatible with Hom and Tensor</span><code>prop.inverse-image-tensor</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : \mathcal{T} \to \mathcal{T}'$</span> 是拓扑斯态射、<span class="mx">$M, N$</span> 是阿贝尔群层。则</p><div class="mx mx-d">$$f_{*}\operatorname{Hom}_{\mathbb{Z}}\bigl(f^{-1}M,\ N\bigr) = \operatorname{Hom}_{\mathbb{Z}}\bigl(M,\ f_{*}N\bigr), \qquad f^{-1}\bigl(M \otimes_{\mathbb{Z}} N\bigr) \cong f^{-1}M \otimes_{\mathbb{Z}} f^{-1}N.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a></p>
+</li>
+<li class="an" id="prop.topos-morphism-final-map">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.topos-morphism-final-map.html">终映射给出的拓扑斯态射</a><span class="an-en" lang="en">The Topos Morphism Induced by a Map to the Terminal Object</span><code>prop.topos-morphism-final-map</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$p : X \to \mathbf{1}$</span> 是到单点的映射。则它给出的拓扑斯态射满足</p><div class="mx mx-d">$$p_{*}\mathcal{F} = \Gamma(X, \mathcal{F}), \qquad p^{-1}E = \widetilde{E}_{X};$$</div><p>而且对连续映射 <span class="mx">$f : Y \to X$</span>，有 <span class="mx">$\widetilde{E}_{Y} = f^{-1}\widetilde{E}_{X}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.topos-morphism-from-object.html">对象给出拓扑斯态射</a> + <a href="../nodes/prop.constant-sheaf-top.html">拓扑空间上的常层就是离散空间的层</a> <a class="pf" href="../proofs/imp-link.topmorobj-topmorfinal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topos-morphism.html">拓扑斯的态射</a></p>
+</li>
+<li class="an" id="prop.slice-shriek-projection">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.slice-shriek-projection.html">切片的投影公式</a><span class="an-en" lang="en">Projection Formula on the Slice</span><code>prop.slice-shriek-projection</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$X \in \mathcal{T}$</span>。则对 <span class="mx">$M \in \mathrm{Ab}(\mathcal{T}/X)$</span>、<span class="mx">$N \in \mathrm{Ab}(\mathcal{T})$</span> 有</p><div class="mx mx-d">$$j_{X!}\bigl(M \otimes_{\mathbb{Z}} j_{X}^{-1}N\bigr) = j_{X!}M \otimes_{\mathbb{Z}} N,$$</div><p>而对 <span class="mx">$M \in \mathrm{Ab}(\mathcal{T})$</span>、<span class="mx">$N \in \mathrm{Ab}(\mathcal{T}/X)$</span> 有</p><div class="mx mx-d">$$j_{X!}\bigl(j_{X}^{-1}M \otimes_{\mathbb{Z}} N\bigr) = M \otimes_{\mathbb{Z}} j_{X!}N.$$</div><p>特别地（<span class="mx">$M \in \mathrm{Ab}(\mathcal{T})$</span>、<span class="mx">$N = \mathbb{Z}$</span>）</p><div class="mx mx-d">$$M\cdot X \;:=\; M \otimes_{\mathbb{Z}} \mathbb{Z}\cdot X \;=\; j_{X!}j_{X}^{-1}M.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.slice-shriek-z.html">切片左伴随作用在 Z 上</a> + <a href="../nodes/prop.inverse-image-tensor.html">拉回与内 Hom、张量积相容</a> <a class="pf" href="../proofs/imp-link.slicez-sliceproj.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">18</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pretopos-factorization.html">imp.pretopos-factorization</a> <span class="pf-rel"><a href="../nodes/def.pretopos.html">预拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.effective-equivalence.html">有效等价关系</a> <span class="op">+</span> <a href="../nodes/def.regular-epi.html">正则满态射</a> <span class="op">⟹</span> <a href="../nodes/prop.pretopos-factorization.html">满-单分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.giraud.html">imp.giraud</a> <span class="pf-rel"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="op">+</span> <a href="../nodes/def.generator.html">生成元集</a> <span class="op">+</span> <a href="../nodes/lem.representable-quotient.html">可表示性的下降</a> <span class="op">⟹</span> <a href="../nodes/thm.giraud.html">Giraud 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.qcqs.html">imp.qcqs</a> <span class="pf-rel"><a href="../nodes/def.quasi-compact.html">拟紧对象</a> <span class="op">+</span> <a href="../nodes/def.quasi-separated.html">拟分离对象</a> <span class="op">+</span> <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> <span class="op">⟹</span> <a href="../nodes/thm.pretopos-qcqs.html">预拓扑斯由拓扑斯唯一确定</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.topos-sheaf-limits.html">imp.topos-sheaf-limits</a> <span class="pf-rel"><a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-sheaf-limits.html">拓扑斯上的层即保极限的预层</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.kanex-indtop.html">imp-link.kanex-indtop</a> <span class="pf-rel"><a href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a> <span class="op">+</span> <a href="../nodes/thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a> <span class="op">⟹</span> <a href="../nodes/thm.induced-topos-morphism.html">任意函子诱导拓扑斯态射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.slicez-cohslice.html">imp-link.slicez-cohslice</a> <span class="pf-rel"><a href="../nodes/prop.slice-shriek-z.html">切片左伴随作用在 Z 上</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-slice-identification.html">切片上的上同调就是原上同调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.slicez-sliceproj.html">imp-link.slicez-sliceproj</a> <span class="pf-rel"><a href="../nodes/prop.slice-shriek-z.html">切片左伴随作用在 Z 上</a> <span class="op">+</span> <a href="../nodes/prop.inverse-image-tensor.html">拉回与内 Hom、张量积相容</a> <span class="op">⟹</span> <a href="../nodes/prop.slice-shriek-projection.html">切片的投影公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.indtop-topmorobj.html">imp-link.indtop-topmorobj</a> <span class="pf-rel"><a href="../nodes/thm.induced-topos-morphism.html">任意函子诱导拓扑斯态射</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-morphism-from-object.html">对象给出拓扑斯态射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.topmorobj-topmorfinal.html">imp-link.topmorobj-topmorfinal</a> <span class="pf-rel"><a href="../nodes/prop.topos-morphism-from-object.html">对象给出拓扑斯态射</a> <span class="op">+</span> <a href="../nodes/prop.constant-sheaf-top.html">拓扑空间上的常层就是离散空间的层</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-morphism-final-map.html">终映射给出的拓扑斯态射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.slicetopos-slicecov.html">imp-link.slicetopos-slicecov</a> <span class="pf-rel"><a href="../nodes/prop.slice-topos.html">切片拓扑斯</a> <span class="op">⟹</span> <a href="../nodes/prop.slice-covering-sieve.html">切片里的覆盖筛</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.representable-quotient.html">imp.representable-quotient</a> <span class="pf-rel"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="op">+</span> <a href="../nodes/def.representable.html">表示函子</a> <span class="op">+</span> <a href="../nodes/def.effective-equivalence.html">有效等价关系</a> <span class="op">⟹</span> <a href="../nodes/lem.representable-quotient.html">可表示性的下降</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.internal-hom-slice-value.html">imp.internal-hom-slice-value</a> <span class="pf-rel"><a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">⟹</span> <a href="../nodes/prop.internal-hom-slice-value.html">内 Hom 的取值</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.precanonical-mono-epi.html">imp.precanonical-mono-epi</a> <span class="pf-rel"><a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> <span class="op">+</span> <a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/prop.precanonical-mono-epi.html">单满在层化后不变</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.precanonical-preserves.html">imp.precanonical-preserves</a> <span class="pf-rel"><a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">⟹</span> <a href="../nodes/prop.precanonical-preserves.html">余积与商在层范畴中不变</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.precanonical-sheaf.html">imp.precanonical-sheaf</a> <span class="pf-rel"><a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> <span class="op">+</span> <a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">⟹</span> <a href="../nodes/prop.precanonical-sheaf.html">预标准拓扑下的层</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.slice-topos.html">imp.slice-topos</a> <span class="pf-rel"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.slice-category.html">切片范畴</a> <span class="op">+</span> <a href="../nodes/def.cocontinuous-functor.html">余连续函子</a> <span class="op">⟹</span> <a href="../nodes/prop.slice-topos.html">切片拓扑斯</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.subobject-lattice.html">imp.subobject-lattice</a> <span class="pf-rel"><a href="../nodes/def.subobject.html">子对象</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.pretopos.html">预拓扑斯</a> <span class="op">⟹</span> <a href="../nodes/prop.subobject-lattice.html">子对象构成有界格</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.topos-covering-epi.html">imp.topos-covering-epi</a> <span class="pf-rel"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="op">+</span> <a href="../nodes/prop.sheaf-epi-criterion.html">满态射的局部判据</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-covering-epi.html">拓扑斯中覆盖即余积满射</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cat.sheaf.html">← 层与拓扑</a><a href="./">目录 Atlas</a><a href="hom.ab.html">加法与阿贝尔范畴 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

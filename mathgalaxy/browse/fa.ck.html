@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>C(K) 与 Stone–Weierstrass（C(K) and Stone–Weierstrass）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="C(K) 与 Stone–Weierstrass / C(K) and Stone–Weierstrass：11 个概念。一致收敛造出的 Banach 空间： C(K,E) 的完备性 → 等度连续 → 广义 Arzelà–Ascoli → 用代数条件（子代数 + 分离点 + 单位）拿到稠密性。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/fa.ck.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#functional-analysis">泛函分析</a><span class="sep">›</span><span aria-current="page">C(K) 与 Stone–Weierstrass</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#2C7FA8">
+  <p class="eyebrow">泛函分析 · Functional Analysis · 星团 cluster</p>
+  <h1>C(K) 与 Stone–Weierstrass <span lang="en">C(K) and Stone–Weierstrass</span></h1>
+  <p class="lede">一致收敛造出的 Banach 空间：<span class="mx">$C(K,E)$</span> 的完备性 → 等度连续 → 广义 Arzelà–Ascoli → 用代数条件（子代数 + 分离点 + 单位）拿到稠密性。</p>
+  <p class="at-meta"><code>fa.ck</code> · 11 个概念 concepts · 8 个证明页 proof pages ·
+    <a href="../#c=fa.ck">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.equicontinuous">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.equicontinuous.html">等度连续</a><span class="an-en" lang="en">Equicontinuity</span><code>def.equicontinuous</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 拓扑空间、<span class="mx">$(E, d)$</span> 度量、<span class="mx">$\mathcal{H} \subseteq C(K, E)$</span>。</p><ul><li><span class="mx">$\mathcal{H}$</span> 在 <span class="mx">$x_0 \in K$</span> <strong>等度连续</strong>：<span class="mx">$\forall \varepsilon &gt; 0$</span> 存在 <span class="mx">$x_0$</span> 的邻域 <span class="mx">$U$</span> 使 <span class="mx">$d(f(x), f(x_0)) &lt; \varepsilon$</span> 对<strong>一切</strong> <span class="mx">$f \in \mathcal{H}$</span>、<span class="mx">$x \in U$</span> 同时成立。</li><li><span class="mx">$\mathcal{H}$</span> 在 <span class="mx">$K$</span> 上等度连续：在每点 <span class="mx">$x \in K$</span> 等度连续。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.uniformly-equicontinuous.html">一致等度连续</a> <a class="pf" href="../proofs/imp.fa-uniform-eq-pointwise.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.continuous-map.html">连续映射</a></p>
+</li>
+<li class="an" id="def.subalgebra-separating">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.subalgebra-separating.html">子代数与分离点</a><span class="an-en" lang="en">Subalgebra and separating points</span><code>def.subalgebra-separating</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$A \subseteq C(K, \mathbb{K})$</span>。</p><ul><li><span class="mx">$A$</span> 是<strong>子代数</strong>：是向量空间且对乘法封闭；</li><li><span class="mx">$A$</span> <strong>分离点</strong>：<span class="mx">$x \ne y \implies \exists f \in A$</span>，<span class="mx">$f(x) \ne f(y)$</span>；</li><li><span class="mx">$A$</span> 是<strong>格</strong>（lattice）：对 <span class="mx">$\min, \max$</span> 封闭。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vs.html">线性无关与基</a></p>
+</li>
+<li class="an" id="lem.closed-subalgebra-lattice">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.closed-subalgebra-lattice.html">闭子代数是格</a><span class="an-en" lang="en">A closed unital subalgebra is a lattice</span><code>lem.closed-subalgebra-lattice</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$A \subseteq C(K, \mathbb{R})$</span> 是<strong>含单位</strong>的<strong>闭</strong>子代数。则 <span class="mx">$A$</span> 对 <span class="mx">$\min, \max$</span> 封闭。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a> + <a href="../nodes/def.closed-set.html">闭集与闭包</a> <a class="pf" href="../proofs/imp.subalgebra-lattice-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a></p>
+</li>
+<li class="an" id="thm.stone-weierstrass">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.stone-weierstrass.html">Stone–Weierstrass 定理</a><span class="an-en" lang="en">Stone-Weierstrass theorem</span><code>thm.stone-weierstrass</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$A \subseteq C(K, \mathbb{R})$</span> 是<strong>含单位</strong>的<strong>子代数</strong>，且 <span class="mx">$A$</span> <strong>分离点</strong>。则 <span class="mx">$\overline A = C(K, \mathbb{R})$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.closed-subalgebra-lattice.html">闭子代数是格</a> + <a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a> <a class="pf" href="../proofs/imp.fa-closedsubalg-sw.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a></p>
+</li>
+<li class="an" id="def.uniformly-equicontinuous">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.uniformly-equicontinuous.html">一致等度连续</a><span class="an-en" lang="en">Uniform equicontinuity</span><code>def.uniformly-equicontinuous</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(K, \delta)$</span> 度量空间、<span class="mx">$(E, d)$</span> 度量、<span class="mx">$\mathcal{H} \subseteq C(K, E)$</span>。称 <span class="mx">$\mathcal{H}$</span> <strong>一致等度连续</strong>，若</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0\ \exists \eta &gt; 0:\quad \delta(x, y) &lt; \eta \implies d(f(x), f(y)) &lt; \varepsilon \quad (\forall f \in \mathcal{H},\ \forall x, y \in K).$$</div><p>即 <span class="mx">$\eta$</span> 不依赖 <span class="mx">$x, y, f$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a></p>
+</li>
+<li class="an" id="def.ck-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ck-space.html">C(K,E)</a><span class="an-en" lang="en">The space of continuous functions with the uniform metric</span><code>def.ck-space</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$(E, d)$</span> 度量。在 <span class="mx">$C(K, E)$</span> 上定义</p><div class="mx mx-d">$$\Delta(f, g) := \sup_{x \in K} d\bigl(f(x), g(x)\bigr) .$$</div><p><span class="mx">$E$</span> 赋范时它就是一致范数 <span class="mx">$\|f\| = \sup_x \|f(x)\|$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.uniform-convergence.html">一致收敛</a></p>
+</li>
+<li class="an" id="thm.equicontinuous-uniform">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.equicontinuous-uniform.html">等度连续与一致等度连续</a><span class="an-en" lang="en">Equicontinuous implies uniformly equicontinuous on compacta</span><code>thm.equicontinuous-uniform</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(K, \delta)$</span> 紧度量、<span class="mx">$(E, d)$</span> 度量、<span class="mx">$\mathcal{H} \subseteq C(K, E)$</span> 等度连续。则 <span class="mx">$\mathcal{H}$</span> <strong>一致等度连续</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.equicontinuous.html">等度连续</a> + <a href="../nodes/def.compact.html">紧</a> <a class="pf" href="../proofs/imp.fa-equi-uniform.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.uniformly-equicontinuous.html">一致等度连续</a></p>
+</li>
+<li class="an" id="thm.stone-weierstrass-complex">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.stone-weierstrass-complex.html">Stone–Weierstrass（复情形）</a><span class="an-en" lang="en">Stone-Weierstrass theorem, complex case</span><code>thm.stone-weierstrass-complex</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$A \subseteq C(K, \mathbb{C})$</span> 是含单位的子代数、分离点，且<strong>对共轭封闭</strong>（<span class="mx">$f \in A \implies \bar f \in A$</span>）。则 <span class="mx">$\overline A = C(K, \mathbb{C})$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.stone-weierstrass.html">Stone–Weierstrass 定理</a> <a class="pf" href="../proofs/imp.fa-sw-complex.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="thm.arzela-ascoli-general">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.arzela-ascoli-general.html">广义 Arzelà–Ascoli</a><span class="an-en" lang="en">General Arzela-Ascoli theorem</span><code>thm.arzela-ascoli-general</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧、<span class="mx">$(E, d)$</span> 度量、<span class="mx">$\mathcal{H} \subseteq C(K, E)$</span>。则下列<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$\mathcal{H}$</span> 在 <span class="mx">$(C(K,E), \Delta)$</span> 中<strong>全有界</strong>；</li><li value="2">(a) <span class="mx">$\mathcal{H}$</span> 等度连续；(b) <span class="mx">$\mathcal{H}(x) := \{f(x) : f \in \mathcal{H}\}$</span> 对每个 <span class="mx">$x \in K$</span> <strong>全有界</strong>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.equicontinuous-uniform.html">等度连续与一致等度连续</a> + <a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <a class="pf" href="../proofs/imp.fa-ascoli.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.equicontinuous.html">等度连续</a> · <a href="../nodes/def.totally-bounded.html">全有界</a></p>
+</li>
+<li class="an" id="thm.bernstein-approximation">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bernstein-approximation.html">Bernstein 多项式逼近</a><span class="an-en" lang="en">Bernstein polynomial approximation</span><code>thm.bernstein-approximation</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$f \in C[0, 1]$</span>，令</p><div class="mx mx-d">$$B_n f(x) := \sum_{k=0}^{n} \binom{n}{k} f\!\left(\frac{k}{n}\right) x^k (1 - x)^{n-k} .$$</div><p>则 <span class="mx">$\|B_n f - f\|_\infty \to 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> <a class="pf" href="../proofs/imp.bernstein-approximation.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ck-space.html">C(K,E)</a></p>
+</li>
+<li class="an" id="thm.ck-complete">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ck-complete.html">C(K,E) 完备</a><span class="an-en" lang="en">C(K,E) is complete when E is</span><code>thm.ck-complete</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff。<span class="mx">$E$</span> 完备 <span class="mx">$\implies$</span> <span class="mx">$(C(K, E), \Delta)$</span> 完备。<span class="mx">$E$</span> 赋范时 <span class="mx">$C(K, E)$</span> 是 Banach 空间。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ck-space.html">C(K,E)</a> + <a href="../nodes/def.complete.html">完备</a> <a class="pf" href="../proofs/imp.fa-ck-banach.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ck-space.html">C(K,E)</a> · <a href="../nodes/def.totally-bounded.html">全有界</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">8</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-ck-banach.html">imp.fa-ck-banach</a> <span class="pf-rel"><a href="../nodes/def.ck-space.html">C(K,E)</a> <span class="op">+</span> <a href="../nodes/def.complete.html">完备</a> <span class="op">⟹</span> <a href="../nodes/thm.ck-complete.html">C(K,E) 完备</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-equi-uniform.html">imp.fa-equi-uniform</a> <span class="pf-rel"><a href="../nodes/def.equicontinuous.html">等度连续</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/thm.equicontinuous-uniform.html">等度连续与一致等度连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-ascoli.html">imp.fa-ascoli</a> <span class="pf-rel"><a href="../nodes/thm.equicontinuous-uniform.html">等度连续与一致等度连续</a> <span class="op">+</span> <a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.arzela-ascoli-general.html">广义 Arzelà–Ascoli</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-closedsubalg-sw.html">imp.fa-closedsubalg-sw</a> <span class="pf-rel"><a href="../nodes/lem.closed-subalgebra-lattice.html">闭子代数是格</a> <span class="op">+</span> <a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a> <span class="op">⟹</span> <a href="../nodes/thm.stone-weierstrass.html">Stone–Weierstrass 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-sw-complex.html">imp.fa-sw-complex</a> <span class="pf-rel"><a href="../nodes/thm.stone-weierstrass.html">Stone–Weierstrass 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.stone-weierstrass-complex.html">Stone–Weierstrass（复情形）</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.fa-uniform-eq-pointwise.html">imp.fa-uniform-eq-pointwise</a> <span class="pf-rel"><a href="../nodes/def.uniformly-equicontinuous.html">一致等度连续</a> <span class="op">⟹</span> <a href="../nodes/def.equicontinuous.html">等度连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.subalgebra-lattice-proof.html">imp.subalgebra-lattice-proof</a> <span class="pf-rel"><a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a> <span class="op">+</span> <a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">⟹</span> <a href="../nodes/lem.closed-subalgebra-lattice.html">闭子代数是格</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bernstein-approximation.html">imp.bernstein-approximation</a> <span class="pf-rel"><a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> <span class="op">⟹</span> <a href="../nodes/thm.bernstein-approximation.html">Bernstein 多项式逼近</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="fa.hilbert.html">← Hilbert 空间</a><a href="./">目录 Atlas</a><a href="fa.baire.html">Baire 纲与三大定理 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>乘积求导 + Newton–Leibniz 分部积分 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Newton–Leibniz 公式 ⟹ 分部积分。设 F, G 可导、 F', G' 可积。乘积求导法则给出 (FG)' = F'G + FG' 左边可积（可积函数的乘积可积），故右边也可积。对三者在 [a, b] 上用 Newton–Leibniz： F(b)G(b) - F(a…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.by-parts.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.riemann.html#proofs">Riemann 积分</a><span class="sep">›</span><span aria-current="page">imp.by-parts</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.by-parts</code></p>
+  <h1>乘积求导 + Newton–Leibniz <span class="mx">$\implies$</span> 分部积分</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <span class="op">⟹</span> <a href="../nodes/prop.integration-by-parts.html">分部积分</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <span class="an-en" lang="en">Newton–Leibniz Formula</span> <code>thm.ftc-riemann-part2</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : [a, b] \to \mathbb{R}$</span> 可导、<span class="mx">$F'$</span> 在 <span class="mx">$[a, b]$</span> 上可积。则</p><div class="mx mx-d">$$\int_a^b F'(x)\,dx = F(b) - F(a)$$</div><p>（<span class="mx">$F$</span> 称为 <span class="mx">$F'$</span> 的<strong>原函数</strong>；公式的另一种写法：<span class="mx">$\int_a^b f = F\bigr|_a^b$</span>。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integration-by-parts.html">分部积分</a> <span class="an-en" lang="en">Integration by Parts</span> <code>prop.integration-by-parts</code>
+  <div class="an-stm"><p>设 <span class="mx">$F, G : [a, b] \to \mathbb{R}$</span> 可导、<span class="mx">$F', G'$</span> 可积。则</p><div class="mx mx-d">$$\int_a^b F G' = F(b)G(b) - F(a)G(a) - \int_a^b F' G$$</div><p>（写成惯用的形式：<span class="mx">$\int_a^b u\,dv = uv\bigr|_a^b - \int_a^b v\,du$</span>。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$F, G$</span> 可导、<span class="mx">$F', G'$</span> 可积。乘积求导法则给出</p><div class="mx mx-d">$$(FG)' = F'G + FG'$$</div><p>左边可积（可积函数的乘积可积），故右边也可积。对三者在 <span class="mx">$[a, b]$</span> 上用 Newton–Leibniz：</p><div class="mx mx-d">$$F(b)G(b) - F(a)G(a) = \int_a^b (FG)' = \int_a^b F'G + \int_a^b FG'$$</div><p>移项即得 <span class="mx">$\int_a^b FG' = F(b)G(b) - F(a)G(a) - \int_a^b F'G$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「可积函数的乘积可积」这一步值得留意：分部积分把 <span class="mx">$FG'$</span> 的可积性<strong>转嫁</strong>给了 <span class="mx">$F'G$</span> —— 所以公式的真正用处是「换一个更好积的对手」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.by-parts">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.integration-by-parts.html#e-imp.by-parts">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.riemann.html#proofs">Riemann 积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.by-parts.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

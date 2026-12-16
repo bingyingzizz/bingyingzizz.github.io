@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.tietze-banach · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：仿紧空间 + Banach 空间 + 紧 Hausdorff 空间范畴 + 连续（ε-δ 判据） ⟹ Tietze 延拓（Banach 值）。分层归约。 ① 有限维： V = ℝ^m ，逐坐标用经典 Tietze 延拓（正规空间上实值连续函数的延拓，本质是 Urysohn 引理）。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tietze-banach.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.cohomology.html#proofs">凝聚态导出函子</a><span class="sep">›</span><span aria-current="page">imp.tietze-banach</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tietze-banach</code></p>
+  <h1><a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">⟹</span> <a href="../nodes/thm.tietze-banach.html">Tietze 延拓（Banach 值）</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">⟹</span> <a href="../nodes/thm.tietze-banach.html">Tietze 延拓（Banach 值）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="an-en" lang="en">Paracompact Space</span> <code>def.paracompact</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>仿紧的</strong>，如果它的<strong>每个开覆盖都有局部有限的开加细</strong>：对每个开覆盖 <span class="mx">$\mathcal{U}$</span>，都存在开覆盖 <span class="mx">$\mathcal{V}$</span>，使</p><div class="mx mx-d">$$\mathcal{V}\ \text{refines}\ \mathcal{U}\quad\text{and}\quad \mathcal{V}\ \text{is locally finite}.$$</div><p>⚠️ <strong>约定</strong>：本图<strong>不</strong>把 Hausdorff 并进「仿紧」的定义（有些书并进去）。需要分离性时一律显式写「仿紧 Hausdorff」。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="an-en" lang="en">Banach Space</span> <code>def.banach-space</code>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$V$</span> 叫<strong>完备</strong>的，当且仅当它按度量 <span class="mx">$d(v, w) = \|v - w\|$</span> 完备，即每个 Cauchy 列都收敛。完备的赋范空间叫 <strong>Banach 空间</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="an-en" lang="en">Compact Hausdorff</span> <code>def.chaus</code>
+  <div class="an-stm"><p><strong>紧 Hausdorff 空间</strong>是既紧又 Hausdorff 的拓扑空间。以它们为对象、连续映射为态射，得到范畴 <span class="mx">$\mathbf{CHaus}$</span>。含入函子记 <span class="mx">$\mathbf{CHaus} \hookrightarrow \mathbf{Top}$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="an-en" lang="en">Continuous</span> <code>def.continuous</code>
+  <div class="an-stm"><p><strong>定理（<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 判据）</strong>：下面这个条件不是定义，而是度量连续性的判据；定义见 <a class="pn-xlink" data-xlink="def.metric-continuity" href="#" title="def.metric-continuity">度量空间的连续</a>，<span class="mx">$\mathbb{R}$</span> 上的度量见 <a class="pn-xlink" data-xlink="def.real-metric-space" href="#" title="def.real-metric-space">实数的度量</a>。 <span class="mx">$f : \mathbb{R} \to \mathbb{R}$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，当且仅当</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.tietze-banach.html">Tietze 延拓（Banach 值）</a> <span class="an-en" lang="en">Tietze</span> <code>thm.tietze-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正规</strong>拓扑空间，<span class="mx">$K \subseteq X$</span> 是<strong>紧</strong>子集，<span class="mx">$V$</span> 是<strong>实 Banach 空间</strong>。则限制映射</p><div class="mx mx-d">$$C(X,\ V) \twoheadrightarrow C(K,\ V)$$</div><p>是<strong>满</strong>的：每个连续映射 <span class="mx">$K \to V$</span> 都能延拓到 <span class="mx">$X$</span> 上。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>分层归约</strong>。</p><p>① 有限维：<span class="mx">$V = \mathbb{R}^{m}$</span>，逐坐标用经典 Tietze 延拓（正规空间上实值连续函数的延拓，本质是 Urysohn 引理）。</p><p>② 一般可分 Banach：每个可分 Banach 空间都同构于 <span class="mx">$\ell^{\infty}$</span> 的闭子空间，而 <span class="mx">$\ell^{\infty}$</span> 是 <strong>Lipschitz 收缩核</strong> —— 于是可以先把映射延拓到 <span class="mx">$\ell^{\infty}$</span> 再收缩回来。</p><p>③ 不可分的情形用「紧像落在某个可分闭子空间里」再归约到 ②。</p><p>⭐ <strong>为什么凝聚态数学要用它。</strong> §8.2 的主定理「实 Banach 空间在紧 Hausdorff 空间上零调」走的是「把一般紧 Hausdorff 空间 <span class="mx">$S$</span> 用 Stonean 的 <span class="mx">$S_{0}$</span> 覆盖、再把偏差压回去」的路线；</p><p>偏差项住在一个函数空间 <span class="mx">$C(K, V)$</span> 里，而<strong>要把它压掉就得靠延拓</strong>，即这条 Tietze。</p><p>⚠️ <strong>这条一般拓扑里也有实值版本</strong>（Tietze 延拓定理）；这里的增量是：<strong>取值可以让是任意实 Banach 空间</strong>。</p><p><strong>证明（Dugundji 延拓定理）。</strong> 取值在拓扑向量空间里的 Tietze 是 Dugundji 的定理：设 <span class="mx">$X$</span> <strong>仿紧</strong>（度量空间即可）、<span class="mx">$A \subseteq X$</span> <strong>闭</strong>、<span class="mx">$V$</span> 是<strong>局部凸</strong>拓扑向量空间，则存在<strong>线性</strong>延拓算子 <span class="mx">$C(A, V) \to C(X, V)$</span>，特别地限制映射满。</p><ul><li><strong>构造</strong>：仿紧性给出 <span class="mx">$A$</span> 的一个开邻域系 <span class="mx">$\{U_{i}\}$</span> 的局部有限细化与配套的<strong>单位分解</strong> <span class="mx">$\{\varphi_{i}\}$</span>（<span class="mx">$\sum \varphi_{i} = 1$</span>，<span class="mx">$\varphi_{i} \ge 0$</span>，支集在 <span class="mx">$U_{i}$</span> 里）。</li></ul><p>每个 <span class="mx">$U_{i}$</span> 上先把 <span class="mx">$g|_{A \cap U_{i}}$</span> 延拓成一个常值映射 <span class="mx">$g_{i}$</span>（取 <span class="mx">$A\cap U_{i}$</span> 上某点的值）；</p><p>再令</p><div class="mx mx-d">$$G := \sum_{i} \varphi_{i}\, g_{i} .$$</div><ul><li><strong>为什么良定义</strong>：局部有限 <span class="mx">$\implies$</span> 每个点附近只有有限个 <span class="mx">$\varphi_{i}$</span> 非零，和是有限的；<span class="mx">$V$</span> 是<strong>向量空间</strong>，凸组合有意义；<span class="mx">$\varphi_{i}$</span> 连续，故 <span class="mx">$G$</span> 连续。</li><li><strong>为什么是延拓</strong>：若 <span class="mx">$x \in A$</span>，则所有满足 <span class="mx">$\varphi_{i}(x) &gt; 0$</span> 的 <span class="mx">$U_{i}$</span> 都含 <span class="mx">$x$</span>，而每个 <span class="mx">$g_{i}$</span> 在 <span class="mx">$A \cap U_{i}$</span> 上等于 <span class="mx">$g$</span>，于是 <span class="mx">$G(x) = \sum \varphi_{i}(x) g(x) = g(x)$</span>。</li></ul><p><strong>应用到这里</strong>：<span class="mx">$X$</span> 正规（度量 / 仿紧空间都正规）、<span class="mx">$K \subseteq X$</span> 紧故闭，<span class="mx">$V$</span> 实 Banach 空间（局部凸），于是限制映射 <span class="mx">$C(X,V) \twoheadrightarrow C(K,V)$</span> 满。<span class="mx">$V = \mathbb{R}^{m}$</span> 是逐坐标用经典 Tietze。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tietze-banach">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.tietze-banach.html#e-imp.tietze-banach">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.cohomology.html#proofs">凝聚态导出函子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tietze-banach.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

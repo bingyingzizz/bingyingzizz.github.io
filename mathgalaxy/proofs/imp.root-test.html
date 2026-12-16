@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>与几何级数比较 根值判别法 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：比较判别法 ⟹ 根值判别法。α &lt; 1 ：取 q 使 α &lt; q &lt; 1 。 由 limsup sqrt[n]an = α &lt; q ，存在 N 使 n ≥ N 时 sqrt[n]an &lt; q ，即 an &lt; q^n 。 几何级数 ∑ q^n 收敛，由比较判别法 ∑ an 收敛。 α…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.root-test.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.root-test</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.root-test</code></p>
+  <h1>与几何级数比较 <span class="mx">$\implies$</span> 根值判别法</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">⟹</span> <a href="../nodes/thm.root-test.html">根值判别法</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="an-en" lang="en">Comparison test</span> <code>thm.comparison-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$0 \le a_n \le b_n$</span> 对充分大的 <span class="mx">$n$</span> 成立。则</p><ul><li><span class="mx">$\sum b_n$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$\sum a_n$</span> 收敛；</li><li><span class="mx">$\sum a_n$</span> 发散 <span class="mx">$\implies$</span> <span class="mx">$\sum b_n$</span> 发散。</li></ul><p><strong>极限形式</strong>：若 <span class="mx">$a_n, b_n &gt; 0$</span> 且 <span class="mx">$\dfrac{a_n}{b_n} \to L$</span>，则 <span class="mx">$L \in (0, +\infty)$</span> 时两者<strong>同敛散</strong>；<span class="mx">$L = 0$</span> 时由 <span class="mx">$\sum b_n$</span> 收敛推出 <span class="mx">$\sum a_n$</span> 收敛。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.root-test.html">根值判别法</a> <span class="an-en" lang="en">Root test</span> <code>thm.root-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$a_n \ge 0$</span>，记</p><div class="mx mx-d">$$\alpha := \limsup_{n \to \infty} \sqrt[n]{a_n}$$</div><p>则：<span class="mx">$\alpha &lt; 1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；<span class="mx">$\alpha &gt; 1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；<span class="mx">$\alpha = 1$</span> 时<strong>无结论</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><span class="mx">$\alpha &lt; 1$</span></strong>：取 <span class="mx">$q$</span> 使 <span class="mx">$\alpha &lt; q &lt; 1$</span>。</p><p>由 <span class="mx">$\limsup \sqrt[n]{a_n} = \alpha &lt; q$</span>，存在 <span class="mx">$N$</span> 使 <span class="mx">$n \ge N$</span> 时 <span class="mx">$\sqrt[n]{a_n} &lt; q$</span>，即 <span class="mx">$a_n &lt; q^{n}$</span>。</p><p>几何级数 <span class="mx">$\sum q^{n}$</span> 收敛，由比较判别法 <span class="mx">$\sum a_n$</span> 收敛。</p><p><strong><span class="mx">$\alpha &gt; 1$</span></strong>：此时 <span class="mx">$\sqrt[n]{a_n} &gt; 1$</span> 对无穷多个 <span class="mx">$n$</span> 成立（否则 <span class="mx">$\limsup \le 1$</span>），即 <span class="mx">$a_n &gt; 1$</span> 对无穷多个 <span class="mx">$n$</span> 成立。于是 <span class="mx">$a_n \not\to 0$</span>，由级数的必要条件（Cauchy 准则）发散。</p><p><strong><span class="mx">$\alpha = 1$</span></strong>：<span class="mx">$a_n = 1/n$</span>（发散）与 <span class="mx">$a_n = 1/n^{2}$</span>（收敛）都满足 <span class="mx">$\limsup \sqrt[n]{a_n} = 1$</span>，故无结论。</p><p><strong>与比值判别法的比较</strong>：若 <span class="mx">$a_{n+1}/a_n \to L$</span>，则 <span class="mx">$\sqrt[n]{a_n} \to L$</span>（取对数后用 Cesàro 平均），故比值能判的根值也能判；反之（<span class="mx">$a_n = 2^{-n+(-1)^{n}}$</span>）不成立。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><span class="mx">$\alpha &gt; 1$</span> 那一支其实不需要比较判别法 —— 它只用到「通项必须趋于零」这个必要条件。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.root-test">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.root-test.html#e-imp.root-test">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.root-test.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

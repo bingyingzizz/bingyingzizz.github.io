@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>基本群（The Fundamental Group）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="基本群 / The Fundamental Group：18 个概念。把「闭道路绕了几圈」这件事变成一个群：映射同伦 → 道路同伦 → 同伦类上的拼接 → 基本群 π₁ → 诱导同态 → 单连通 → 覆叠空间与唯一提升 → 层数（指数）→ π₁(S¹) = ℤ。有了这台机器才付得起「圆盘不能收缩到边界」「Brou…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topology.fg.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">基本群</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>基本群 <span lang="en">The Fundamental Group</span></h1>
+  <p class="lede">把「闭道路绕了几圈」这件事变成一个群：映射同伦 → 道路同伦 → 同伦类上的拼接 → 基本群 π₁ → 诱导同态 → 单连通 → 覆叠空间与唯一提升 → 层数（指数）→ π₁(S¹) = ℤ。有了这台机器才付得起「圆盘不能收缩到边界」「Brouwer 不动点」「van Kampen 拼空间」这几笔账。</p>
+  <p class="at-meta"><code>topology.fg</code> · 18 个概念 concepts · 12 个证明页 proof pages ·
+    <a href="../#c=topology.fg">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.covering-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.covering-space.html">覆叠空间</a><span class="an-en" lang="en">Covering space</span><code>def.covering-space</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p : E \to B$</span> 连续且满。开集 <span class="mx">$U \subseteq B$</span> 叫<strong>均匀覆叠的</strong>（evenly covered），如果 <span class="mx">$p^{-1}(U)$</span> 是 <span class="mx">$E$</span> 中一族两两不交开集 <span class="mx">$\{V_{j}\}_{j \in J}$</span> 的并，且对每个 <span class="mx">$j$</span> 都有</p><div class="mx mx-d">$$p\big|_{V_{j}} : V_{j} \longrightarrow U$$</div><p>是同胚。若 <span class="mx">$B$</span> 的每个点都有一个均匀覆叠的邻域，则称 <span class="mx">$p$</span> 是<strong>覆叠映射</strong>，<span class="mx">$E$</span> 是 <span class="mx">$B$</span> 的<strong>覆叠空间</strong>，<span class="mx">$B$</span> 叫<strong>底空间</strong>。</p><p><strong>构造性例子</strong>：</p><ul><li><span class="mx">$p(t) = e^{2\pi i t}$</span>，<span class="mx">$p : \mathbb{R} \to S^{1}$</span>：每个 <span class="mx">$t$</span> 的像附近，<span class="mx">$p^{-1}(U)$</span> 是 <span class="mx">$\mathbb{Z}$</span> 份同样的弧；</li><li><span class="mx">$p(z) = z^{n}$</span>，<span class="mx">$p : S^{1} \to S^{1}$</span>：<span class="mx">$n$</span> 层覆叠；</li><li>若 <span class="mx">$B$</span> 道路连通且局部道路连通，则 <span class="mx">$p^{-1}(b)$</span> 的基数与 <span class="mx">$b$</span> 无关，这个基数叫<strong>层数</strong>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.continuous-map.html">连续映射</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a></p>
+</li>
+<li class="an" id="def.homotopy-maps">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.homotopy-maps.html">映射同伦</a><span class="an-en" lang="en">Homotopy of maps</span><code>def.homotopy-maps</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y$</span> 是拓扑空间，<span class="mx">$f, g : X \to Y$</span> 连续。称 <span class="mx">$f$</span> <strong>同伦于</strong> <span class="mx">$g$</span>，如果存在连续映射</p><div class="mx mx-d">$$F : X \times [0, 1] \longrightarrow Y$$</div><p>使 <span class="mx">$F(x, 0) = f(x)$</span> 且 <span class="mx">$F(x, 1) = g(x)$</span> 对一切 <span class="mx">$x \in X$</span> 成立。记 <span class="mx">$f \simeq g$</span>， 把 <span class="mx">$F$</span> 叫一个<strong>同伦</strong>（也叫同伦映射）。</p><p>设 <span class="mx">$A \subseteq X$</span>。若还有 <span class="mx">$F(a, t) = f(a) = g(a)$</span> 对一切 <span class="mx">$a \in A$</span>、<span class="mx">$t \in [0, 1]$</span> 成立， 则称 <span class="mx">$f$</span> 与 <span class="mx">$g$</span> <strong>相对于 <span class="mx">$A$</span> 同伦</strong>，记 <span class="mx">$f \simeq g \; (\operatorname{rel} A)$</span>。</p><p>两个空间<strong>同伦等价</strong>，如果存在连续 <span class="mx">$f : X \to Y$</span>、<span class="mx">$h : Y \to X$</span> 使 <span class="mx">$h \circ f \simeq 1_{X}$</span> 且 <span class="mx">$f \circ h \simeq 1_{Y}$</span>；这时说 <span class="mx">$X, Y$</span> 有相同的<strong>同伦型</strong>。 与某个单点同伦等价的空间叫<strong>可缩的</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.continuous-map.html">连续映射</a></p>
+</li>
+<li class="an" id="lem.free-proper-quotient-manifold">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a><span class="an-en" lang="en">Free proper discontinuous quotient manifold</span><code>lem.free-proper-quotient-manifold</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维光滑流形，有限群 <span class="mx">$\Gamma$</span> 光滑地作用在 <span class="mx">$M$</span> 上，且作用<strong>自由</strong>（<span class="mx">$g\ne e$</span> 时 <span class="mx">$gx\ne x$</span>）、<strong>真不连续</strong>（每个 <span class="mx">$x$</span> 有开邻域 <span class="mx">$U$</span> 使 <span class="mx">$gU\cap U=\emptyset$</span> 对所有 <span class="mx">$g\ne e$</span>）。则轨道空间 <span class="mx">$M/\Gamma$</span> 有唯一的光滑结构使商映射 <span class="mx">$\pi:M\to M/\Gamma$</span> 是局部微分同胚；特别地 <span class="mx">$M/\Gamma$</span> 是 <span class="mx">$n$</span> 维光滑流形。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-action.html">群作用</a> + <a href="../nodes/def.smooth-manifold.html">光滑流形</a> + <a href="../nodes/def.topological-manifold.html">拓扑流形</a> + <a href="../nodes/def.manifold-chart.html">图卡</a> <a class="pf" href="../proofs/imp.free-proper-quotient-manifold.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.smooth-manifold.html">光滑流形</a></p>
+</li>
+<li class="an" id="def.path-homotopy">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.path-homotopy.html">道路同伦</a><span class="an-en" lang="en">Path homotopy</span><code>def.path-homotopy</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><span class="mx">$X$</span> 中的一条<strong>道路</strong>是连续映射 <span class="mx">$\alpha : [0, 1] \to X$</span>；<span class="mx">$\alpha(0)$</span> 是<strong>起点</strong>，<span class="mx">$\alpha(1)$</span> 是<strong>终点</strong>。 起点与终点都是 <span class="mx">$x_{0}$</span> 的道路叫<strong>闭道路</strong>（也叫以 <span class="mx">$x_{0}$</span> 为基点的环路）。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.continuous-map.html">连续映射</a> · <a href="../nodes/def.homotopy.html">同伦</a> · <a href="../nodes/def.homotopy-maps.html">映射同伦</a></p>
+</li>
+<li class="an" id="def.fundamental-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.fundamental-group.html">基本群</a><span class="an-en" lang="en">Fundamental group</span><code>def.fundamental-group</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>固定基点 <span class="mx">$x_{0} \in X$</span>。令</p><div class="mx mx-d">$$\Omega(X, x_{0}) := \{\, \alpha : \alpha(0) = \alpha(1) = x_{0} \,\},$$</div><p>其中 <span class="mx">$\alpha$</span> 取遍 <span class="mx">$[0, 1] \to X$</span> 的连续映射 —— 这是全部的闭道路。<strong>基本群</strong>定义为它的道路同伦类之集</p><div class="mx mx-d">$$\pi_{1}(X, x_{0}) := \Omega(X, x_{0}) \big/ \simeq_{p},$$</div><p>乘法取 <span class="mx">$[\alpha][\beta] := [\alpha * \beta]$</span>，单位元 <span class="mx">$e = [e_{x_{0}}]$</span>，逆元 <span class="mx">$[\alpha]^{-1} = [\bar{\alpha}]$</span>。 <a class="pn-xlink" data-xlink="prop.pi1-group" href="#" title="prop.pi1-group">π₁ 是群</a> 把这三样东西的良定义与群公理逐条对上（依据是 <a class="pn-xlink" data-xlink="lem.path-product" href="#" title="lem.path-product">道路拼接</a>），所以 <span class="mx">$\pi_{1}(X, x_{0})$</span> 确实是一个群。 这里的构造只是「取商集 <span class="mx">$+$</span> 拼接」，<strong>没有</strong>引用任何「满足某组性质的群」式的公理刻画。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.homotopy.html">同伦</a> · <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.path-homotopy.html">道路同伦</a></p>
+</li>
+<li class="an" id="lem.path-product">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.path-product.html">道路拼接</a><span class="an-en" lang="en">Concatenation of paths</span><code>lem.path-product</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\alpha$</span> 是从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x_{1}$</span> 的道路、<span class="mx">$\beta$</span> 是从 <span class="mx">$x_{1}$</span> 到 <span class="mx">$x_{2}$</span> 的道路。它们的<strong>拼接</strong>是「先走 <span class="mx">$\alpha$</span>，再走 <span class="mx">$\beta$</span>，各用一半时间」：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.path-homotopy.html">道路同伦</a> <a class="pf" href="../proofs/e54.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.lifting">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lifting.html">提升定理</a><span class="an-en" lang="en">Lifting theorem</span><code>thm.lifting</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p : E \to B$</span> 是覆叠映射，<span class="mx">$p(e_{0}) = b_{0}$</span>。</p><p><strong>(1) 道路提升</strong>：对任意道路 <span class="mx">$\alpha : [0, 1] \to B$</span> 且 <span class="mx">$\alpha(0) = b_{0}$</span>，存在<strong>唯一</strong>的道路</p><div class="mx mx-d">$$\tilde{\alpha} : [0, 1] \longrightarrow E,\qquad \tilde{\alpha}(0) = e_{0},\quad p \circ \tilde{\alpha} = \alpha.$$</div><p><strong>(2) 同伦提升</strong>：对任意同伦 <span class="mx">$F : [0, 1] \times [0, 1] \to B$</span> 且 <span class="mx">$F(0, 0) = b_{0}$</span>，存在<strong>唯一</strong>的 提升 <span class="mx">$\tilde{F} : [0, 1] \times [0, 1] \to E$</span> 使 <span class="mx">$\tilde{F}(0, 0) = e_{0}$</span>、<span class="mx">$p \circ \tilde{F} = F$</span>。 若 <span class="mx">$F$</span> 是道路同伦（两端固定），则 <span class="mx">$\tilde{F}$</span> 对每个 <span class="mx">$s$</span> 的两个端点也都固定。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.covering-space.html">覆叠空间</a> + <a href="../nodes/def.path-homotopy.html">道路同伦</a> + <a href="../nodes/def.lebesgue-number.html">勒贝格数</a> <a class="pf" href="../proofs/imp.lifting-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.covering-space.html">覆叠空间</a> · <a href="../nodes/def.path-homotopy.html">道路同伦</a></p>
+</li>
+<li class="an" id="def.simply-connected">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simply-connected.html">单连通</a><span class="an-en" lang="en">Simply connected space</span><code>def.simply-connected</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>单连通的</strong>，如果</p><ol><li value="1"><span class="mx">$X$</span> 道路连通，且</li><li value="2"><span class="mx">$\pi_{1}(X, x_{0}) = 1$</span> 对某个（等价地：对每个）<span class="mx">$x_{0} \in X$</span> 成立。</li></ol><p>由 <a class="pn-xlink" data-xlink="prop.simply-connected-basepoint" href="#" title="prop.simply-connected-basepoint">单连通与基点无关</a>，条件 2 里「对某个」与「对每个」等价（道路连通保证换基点给出同构，而「平凡」在同构下不变）。</p><p>等价的说法：<span class="mx">$X$</span> 道路连通，且任意两条有共同端点的道路都道路同伦；等价地，每条闭道路都能在固定端点的前提下连续缩成常值道路。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.fundamental-group.html">基本群</a></p>
+</li>
+<li class="an" id="prop.covering-index">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.covering-index.html">覆叠的指数</a><span class="an-en" lang="en">Index of a covering</span><code>prop.covering-index</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p : (E, e_{0}) \to (B, b_{0})$</span> 是覆叠映射，<span class="mx">$E, B$</span> 道路连通且局部道路连通。则</p><ol><li value="1"><strong>单射</strong>：<span class="mx">$p_{*} : \pi_{1}(E, e_{0}) \to \pi_{1}(B, b_{0})$</span> 是单射；</li><li value="2"><strong>纤维 = 陪集</strong>：存在双射</li></ol><div class="mx mx-d">$$p^{-1}(b_{0}) \;\longleftrightarrow\; \pi_{1}(B, b_{0}) \big/ p_{*}\pi_{1}(E, e_{0}),$$</div><p>把 <span class="mx">$e \in p^{-1}(b_{0})$</span> 送到「从 <span class="mx">$e_{0}$</span> 走到 <span class="mx">$e$</span> 的那条道路的投影」所在的右陪集。</p><p>因此层数 <span class="mx">$\#p^{-1}(b_{0})$</span> 等于指数 <span class="mx">$[\pi_{1}(B) : p_{*}\pi_{1}(E)]$</span>（两者都有限时）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lifting.html">提升定理</a> <a class="pf" href="../proofs/e61.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.covering-space.html">覆叠空间</a></p>
+</li>
+<li class="an" id="prop.induced-homomorphism">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.induced-homomorphism.html">诱导同态</a><span class="an-en" lang="en">Induced homomorphism</span><code>prop.induced-homomorphism</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 连续，<span class="mx">$f(x_{0}) = y_{0}$</span>。定义</p><div class="mx mx-d">$$f_{*} : \pi_{1}(X, x_{0}) \longrightarrow \pi_{1}(Y, y_{0}),$$</div><div class="mx mx-d">$$f_{*}([\alpha]) := [f \circ \alpha].$$</div><p>则：</p><ol><li value="1"><strong>良定义</strong>：<span class="mx">$\alpha \simeq_{p} \beta \implies f \circ \alpha \simeq_{p} f \circ \beta$</span>；</li><li value="2"><strong>同态</strong>：<span class="mx">$f_{*}([\alpha][\beta]) = f_{*}([\alpha])\,f_{*}([\beta])$</span>；</li><li value="3"><strong>函子性</strong>：<span class="mx">$(1_{X})_{*} = \operatorname{id}$</span>，且 <span class="mx">$(g \circ f)_{*} = g_{*} \circ f_{*}$</span>；</li><li value="4"><strong>同伦不变</strong>：若 <span class="mx">$f \simeq g \; (\operatorname{rel} \{x_{0}\})$</span>，则 <span class="mx">$f_{*} = g_{*}$</span>。</li></ol><p>因此 <span class="mx">$\pi_{1}$</span> 是从「带基点拓扑空间」到「群」的<strong>函子</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.path-product.html">道路拼接</a> <a class="pf" href="../proofs/e56.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-hom.html">群同态、核与像</a></p>
+</li>
+<li class="an" id="prop.pi1-group">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.pi1-group.html">π₁ 是群</a><span class="an-en" lang="en">Π₁ is a group</span><code>prop.pi1-group</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x_{0} \in X$</span>。在闭道路的同伦类之集 <span class="mx">$\pi_{1}(X, x_{0})$</span>（<a class="pn-xlink" data-xlink="def.fundamental-group" href="#" title="def.fundamental-group">基本群</a>）上定义</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.path-product.html">道路拼接</a> + <a href="../nodes/def.group.html">群</a> <a class="pf" href="../proofs/imp.pi1-group.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.fundamental-group.html">基本群</a></p>
+</li>
+<li class="an" id="thm.van-kampen">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.van-kampen.html">van Kampen 定理</a><span class="an-en" lang="en">Van Kampen theorem</span><code>thm.van-kampen</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X = U \cup V$</span>，<span class="mx">$U, V \subseteq X$</span> 是<strong>开集</strong>，<span class="mx">$U, V, U \cap V$</span> 都<strong>道路连通</strong>，取基点 <span class="mx">$x_{0} \in U \cap V$</span>。记 <span class="mx">$i : U \cap V \hookrightarrow U$</span>、<span class="mx">$j : U \cap V \hookrightarrow V$</span> 为包含映射。则</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.fundamental-group.html">基本群</a> + <a href="../nodes/def.lebesgue-number.html">勒贝格数</a> + <a href="../nodes/def.path-homotopy.html">道路同伦</a> + <a href="../nodes/def.normal-subgroup.html">正规子群</a> <a class="pf" href="../proofs/imp.van-kampen.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.fundamental-group.html">基本群</a> · <a href="../nodes/def.lebesgue-number.html">勒贝格数</a></p>
+</li>
+<li class="an" id="cor.pi1-sphere">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.pi1-sphere.html">高维球面的基本群</a><span class="an-en" lang="en">The fundamental group of higher spheres</span><code>cor.pi1-sphere</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>对每个 <span class="mx">$n \ge 2$</span>，<span class="mx">$S^{n}$</span> 单连通，即</p><div class="mx mx-d">$$\pi_{1}(S^{n}, x_{0}) = 1 \qquad (n \ge 2).$$</div><p>对 <span class="mx">$n = 1$</span> 结论不成立：<span class="mx">$\pi_{1}(S^{1}) \cong \mathbb{Z}$</span>（<a class="pn-xlink" data-xlink="thm.pi1-circle" href="#" title="thm.pi1-circle">圆周的基本群</a>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.van-kampen.html">van Kampen 定理</a> <a class="pf" href="../proofs/e67.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simply-connected.html">单连通</a></p>
+</li>
+<li class="an" id="def.lens-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lens-space.html">透镜空间</a><span class="an-en" lang="en">Lens space</span><code>def.lens-space</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p\ge 2$</span>，<span class="mx">$q$</span> 是与 <span class="mx">$p$</span> 互素的整数。<strong>透镜空间</strong> <span class="mx">$L(p,q)$</span> 是三维球面 <span class="mx">$S^{3}=\{(z_{1},z_{2})\in\mathbb{C}^{2}:|z_{1}|^{2}+|z_{2}|^{2}=1\}$</span> 在自由作用 <span class="mx">$(z_{1},z_{2})\mapsto(\zeta z_{1},\zeta^{q}z_{2})$</span>（<span class="mx">$\zeta=e^{2\pi i/p}$</span>）下的轨道空间，即 <span class="mx">$L(p,q)=S^{3}/(\mathbb{Z}/p)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/def.covering-space.html">覆叠空间</a> · <a href="../nodes/def.fundamental-group.html">基本群</a> · <a href="../nodes/def.simply-connected.html">单连通</a></p>
+</li>
+<li class="an" id="prop.pi1-basepoint">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.pi1-basepoint.html">基点变换</a><span class="an-en" lang="en">Change of basepoint</span><code>prop.pi1-basepoint</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma : [0, 1] \to X$</span> 是从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x_{1}$</span> 的道路，<span class="mx">$\bar{\gamma}$</span> 是它的反向道路。定义</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.induced-homomorphism.html">诱导同态</a> + <a href="../nodes/lem.path-product.html">道路拼接</a> <a class="pf" href="../proofs/e57.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.pi1-circle">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.pi1-circle.html">圆周的基本群</a><span class="an-en" lang="en">The fundamental group of the circle</span><code>thm.pi1-circle</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>令 <span class="mx">$p : \mathbb{R} \to S^{1}$</span>，<span class="mx">$p(t) = e^{2\pi i t}$</span>（这是覆叠映射）。对以 <span class="mx">$1 \in S^{1}$</span> 为基点的闭道路 <span class="mx">$\alpha$</span>，取唯一提升 <span class="mx">$\tilde{\alpha}$</span> 且 <span class="mx">$\tilde{\alpha}(0) = 0$</span>，定义</p><div class="mx mx-d">$$\deg[\alpha] := \tilde{\alpha}(1) \in \mathbb{Z}$$</div><p>（<strong>绕数</strong>，也叫<strong>度数</strong>）。则 <span class="mx">$\deg$</span> 是良定义的群同构</p><div class="mx mx-d">$$\deg : \pi_{1}(S^{1}, 1) \xrightarrow{\ \cong\ } \mathbb{Z}.$$</div><p>具体地，<span class="mx">$\deg[\alpha] = n$</span> 的生成元类是 <span class="mx">$\alpha_{n}(t) = e^{2\pi i n t}$</span>，<span class="mx">$n &gt; 0$</span> 表示「逆时针绕了 <span class="mx">$n$</span> 圈」，<span class="mx">$n &lt; 0$</span> 表示「顺时针绕了 <span class="mx">$|n|$</span> 圈」。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.covering-index.html">覆叠的指数</a> <a class="pf" href="../proofs/e62.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.simply-connected-basepoint">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.simply-connected-basepoint.html">单连通与基点无关</a><span class="an-en" lang="en">Simple connectivity is basepoint-independent</span><code>prop.simply-connected-basepoint</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 道路连通。则以下两条等价：</p><p>(i) 存在 <span class="mx">$x_{0} \in X$</span> 使 <span class="mx">$\pi_{1}(X, x_{0}) = 1$</span>； (ii) 对每个 <span class="mx">$x \in X$</span> 都有 <span class="mx">$\pi_{1}(X, x) = 1$</span>。</p><p>因此 <a class="pn-xlink" data-xlink="def.simply-connected" href="#" title="def.simply-connected">单连通</a> 的条件 2 里「对某个（等价地：对每个）基点」中的「等价地」是一条<strong>需要证明</strong>的命题，不是定义的直接结果。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.pi1-basepoint.html">基点变换</a> + <a href="../nodes/def.group.html">群</a> <a class="pf" href="../proofs/imp.simply-connected-basepoint.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simply-connected.html">单连通</a></p>
+</li>
+<li class="an" id="thm.no-retraction-disk">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.no-retraction-disk.html">圆盘不收缩</a><span class="an-en" lang="en">The disk does not retract onto the circle</span><code>thm.no-retraction-disk</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>令 <span class="mx">$D^{2} := \{\, z \in \mathbb{C} : |z| \le 1 \,\}$</span>，<span class="mx">$S^{1} = \partial D^{2}$</span>。则<strong>不存在</strong>连续映射</p><div class="mx mx-d">$$r : D^{2} \longrightarrow S^{1}$$</div><p>满足 <span class="mx">$r(z) = z$</span> 对一切 <span class="mx">$z \in S^{1}$</span> 成立。</p><p>这样的 <span class="mx">$r$</span> 若存在就叫 <span class="mx">$S^{1}$</span> 在 <span class="mx">$D^{2}$</span> 中的<strong>收缩</strong>，<span class="mx">$S^{1}$</span> 就叫 <span class="mx">$D^{2}$</span> 的<strong>收缩核</strong>。 等价地：包含映射 <span class="mx">$i : S^{1} \hookrightarrow D^{2}$</span> 没有左逆。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.pi1-circle.html">圆周的基本群</a> + <a href="../nodes/prop.induced-homomorphism.html">诱导同态</a> <a class="pf" href="../proofs/e63.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.continuous-map.html">连续映射</a> · <a href="../nodes/def.section-retraction.html">截面与收缩</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">12</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/e54.implication.html">e54.implication</a> <span class="pf-rel"><a href="../nodes/def.path-homotopy.html">道路同伦</a> <span class="op">⟹</span> <a href="../nodes/lem.path-product.html">道路拼接</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e56.implication.html">e56.implication</a> <span class="pf-rel"><a href="../nodes/lem.path-product.html">道路拼接</a> <span class="op">⟹</span> <a href="../nodes/prop.induced-homomorphism.html">诱导同态</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e57.implication.html">e57.implication</a> <span class="pf-rel"><a href="../nodes/prop.induced-homomorphism.html">诱导同态</a> <span class="op">+</span> <a href="../nodes/lem.path-product.html">道路拼接</a> <span class="op">⟹</span> <a href="../nodes/prop.pi1-basepoint.html">基点变换</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e61.implication.html">e61.implication</a> <span class="pf-rel"><a href="../nodes/thm.lifting.html">提升定理</a> <span class="op">⟹</span> <a href="../nodes/prop.covering-index.html">覆叠的指数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e62.implication.html">e62.implication</a> <span class="pf-rel"><a href="../nodes/prop.covering-index.html">覆叠的指数</a> <span class="op">⟹</span> <a href="../nodes/thm.pi1-circle.html">圆周的基本群</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e63.implication.html">e63.implication</a> <span class="pf-rel"><a href="../nodes/thm.pi1-circle.html">圆周的基本群</a> <span class="op">+</span> <a href="../nodes/prop.induced-homomorphism.html">诱导同态</a> <span class="op">⟹</span> <a href="../nodes/thm.no-retraction-disk.html">圆盘不收缩</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e67.implication.html">e67.implication</a> <span class="pf-rel"><a href="../nodes/thm.van-kampen.html">van Kampen 定理</a> <span class="op">⟹</span> <a href="../nodes/cor.pi1-sphere.html">高维球面的基本群</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pi1-group.html">imp.pi1-group</a> <span class="pf-rel"><a href="../nodes/lem.path-product.html">道路拼接</a> <span class="op">+</span> <a href="../nodes/def.group.html">群</a> <span class="op">⟹</span> <a href="../nodes/prop.pi1-group.html">π₁ 是群</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.simply-connected-basepoint.html">imp.simply-connected-basepoint</a> <span class="pf-rel"><a href="../nodes/prop.pi1-basepoint.html">基点变换</a> <span class="op">+</span> <a href="../nodes/def.group.html">群</a> <span class="op">⟹</span> <a href="../nodes/prop.simply-connected-basepoint.html">单连通与基点无关</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lifting-proof.html">imp.lifting-proof</a> <span class="pf-rel"><a href="../nodes/def.covering-space.html">覆叠空间</a> <span class="op">+</span> <a href="../nodes/def.path-homotopy.html">道路同伦</a> <span class="op">+</span> <a href="../nodes/def.lebesgue-number.html">勒贝格数</a> <span class="op">⟹</span> <a href="../nodes/thm.lifting.html">提升定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.van-kampen.html">imp.van-kampen</a> <span class="pf-rel"><a href="../nodes/def.fundamental-group.html">基本群</a> <span class="op">+</span> <a href="../nodes/def.lebesgue-number.html">勒贝格数</a> <span class="op">+</span> <a href="../nodes/def.path-homotopy.html">道路同伦</a> <span class="op">+</span> <a href="../nodes/def.normal-subgroup.html">正规子群</a> <span class="op">⟹</span> <a href="../nodes/thm.van-kampen.html">van Kampen 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.free-proper-quotient-manifold.html">imp.free-proper-quotient-manifold</a> <span class="pf-rel"><a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="op">+</span> <a href="../nodes/def.topological-manifold.html">拓扑流形</a> <span class="op">+</span> <a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">⟹</span> <a href="../nodes/lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="diffgeom.lieg.html">← Lie 群</a><a href="./">目录 Atlas</a><a href="topology.homology.html">同调群 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

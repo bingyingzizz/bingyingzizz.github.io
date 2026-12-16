@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>满态射判据 开满射是满态射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：凝聚态集满态射的判据 ⟹ 开满射是满态射。按「凝聚态集满态射的判据」，只需对每个自由紧 Hausdorff F 验证 C(F, X) → C(F, Y) 满 ✓。 给 g : F → Y ： g(F) 紧 Hausdorff（ F 紧、 Y 弱 Hausdorff）✓，于是 g(F…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.condepi-opensurj.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp-link.condepi-opensurj</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.condepi-opensurj</code></p>
+  <h1>满态射判据 <span class="mx">$\implies$</span> 开满射是满态射</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.cond-epi.html">凝聚态集满态射的判据</a> <span class="op">⟹</span> <a href="../nodes/prop.cond-epi-open-surjective.html">开满射是满态射</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cond-epi.html">凝聚态集满态射的判据</a> <span class="an-en" lang="en">Epimorphisms of Condensed Sets</span> <code>prop.cond-epi</code>
+  <div class="an-stm"><p>凝聚态集的态射 <span class="mx">$X \to Y$</span> 是满态射 <span class="mx">$\iff$</span> 对每个<strong>自由</strong>紧 Hausdorff 空间 <span class="mx">$F$</span>，<span class="mx">$X(F) \to Y(F)$</span> 是满射。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cond-epi-open-surjective.html">开满射是满态射</a> <span class="an-en" lang="en">Open Surjections Are Epimorphisms of Condensed Sets</span> <code>prop.cond-epi-open-surjective</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 是连续映射。若 <span class="mx">$Y$</span> <strong>弱 Hausdorff</strong>，且每个紧 Hausdorff 子集 <span class="mx">$K \subseteq Y$</span> 都含于某个 <span class="mx">$f(S)$</span>（<span class="mx">$S$</span> 紧 Hausdorff），则 <span class="mx">$f$</span> 在 <span class="mx">$\mathrm{Cond}$</span> 里是<strong>满态射</strong>。</p><p>特例：<span class="mx">$X$</span> 局部紧 Hausdorff、<span class="mx">$Y$</span> 弱 Hausdorff、<span class="mx">$f$</span> <strong>开且满</strong>时，上面的条件自动满足。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按「凝聚态集满态射的判据」，只需对每个自由紧 Hausdorff <span class="mx">$F$</span> 验证 <span class="mx">$C(F, X) \to C(F, Y)$</span> 满 ✓。 给 <span class="mx">$g : F \to Y$</span>：<span class="mx">$g(F)$</span> 紧 Hausdorff（<span class="mx">$F$</span> 紧、<span class="mx">$Y$</span> 弱 Hausdorff）✓，于是 <span class="mx">$g(F) = f(S)$</span> 对某个紧 Hausdorff <span class="mx">$S \subseteq X$</span> ✓；</p><p><span class="mx">$F$</span> 自由因而投射，<span class="mx">$F \to f(S)$</span> 可提升为 <span class="mx">$F \to S \hookrightarrow X$</span> ✓，即 <span class="mx">$g$</span> 有原像 ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.condepi-opensurj">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cond-epi-open-surjective.html#e-imp-link.condepi-opensurj">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.condepi-opensurj.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

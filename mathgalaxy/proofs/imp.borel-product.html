@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.borel-product · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：积 σ-代数 + Borel σ-代数 + 距离空间 ⟹ 可数积的 Borel 代数。证明。 ⊆ ：投影 πj 连续，故 πj^-1(开集) 是 X 的开集（柱集），即每个 πj^-1(Uj) ∈ BX ； 于是生成它们的 σ 代数 ⨂jBXj ⊆ BX ✓。 ⊇ （需要可分）：每…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.borel-product.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini</a><span class="sep">›</span><span aria-current="page">imp.borel-product</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.borel-product</code></p>
+  <h1><a href="../nodes/def.product-sigma.html">积 σ-代数</a> <span class="op">+</span> <a href="../nodes/def.borel.html">Borel σ-代数</a> <span class="op">+</span> <a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/cor.borel-product.html">可数积的 Borel 代数</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.product-sigma.html">积 σ-代数</a> <span class="op">+</span> <a href="../nodes/def.borel.html">Borel σ-代数</a> <span class="op">+</span> <a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/cor.borel-product.html">可数积的 Borel 代数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.product-sigma.html">积 σ-代数</a> <span class="an-en" lang="en">Product sigma-algebra</span> <code>def.product-sigma</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{ (X_\alpha , \mathcal{M}_\alpha ) \}_{\alpha \in A}$</span> 是一族可测空间，<span class="mx">$X = \prod_{\alpha \in A} X_\alpha$</span>，投影 <span class="mx">$\pi _\alpha : X \to X_\alpha$</span>。</p><p><strong>积 <span class="mx">$\sigma$</span>代数</strong>定义为</p><div class="mx mx-d">$$\otimes _{\alpha \in A} \mathcal{M}_\alpha := \mathcal{M}(\{ \pi _\alpha^{-1}(E_\alpha) : E_\alpha \in \mathcal{M}_\alpha, \alpha \in A \})$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.borel.html">Borel σ-代数</a> <span class="an-en" lang="en">Borel</span> <code>def.borel</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。<span class="mx">$X$</span> 上的 <strong>Borel <span class="mx">$\sigma$</span>-代数</strong>是由全体开集生成的 <span class="mx">$\sigma$</span>-代数：</p><p><span class="mx">$\mathfrak{B}_X := \mathcal{M}(\{ U \subseteq X : U$</span> 是开集 <span class="mx">$\})$</span></p><p><span class="mx">$\mathfrak{B}_X$</span> 中的集合称为 <strong>Borel 集</strong>：开集、闭集、可数个开集之交（<span class="mx">$G_\delta$</span>）、可数个闭集之并（<span class="mx">$F_\sigma$</span>）等都属于 <span class="mx">$\mathfrak{B}_X$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-space.html">距离空间</a> <span class="an-en" lang="en">Metric space</span> <code>def.metric-space</code>
+  <div class="an-stm"><p><strong>距离空间</strong>是一对 (X, d)：<span class="mx">$X$</span> 是集合，<span class="mx">$d : X \times X \to [0, +\infty )$</span> 是 <span class="mx">$X$</span> 上的<strong>距离</strong>，满足</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.borel-product.html">可数积的 Borel 代数</a> <span class="an-en" lang="en">The Borel algebra of a countable product</span> <code>cor.borel-product</code>
+  <div class="an-stm"><p>若每个 <span class="mx">$X_j$</span> 都<strong>可分</strong>，则积 <span class="mx">$\sigma$</span>-代数与 Borel <span class="mx">$\sigma$</span>-代数重合：</p><p><span class="mx">$\bigotimes_{j=1}^{\infty} \mathfrak{B}_{X_j} = \mathfrak{B}_{X}$</span></p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong></p><ul><li><strong><span class="mx">$\subseteq$</span></strong>：投影 <span class="mx">$\pi_{j}$</span> 连续，故 <span class="mx">$\pi_{j}^{-1}(\text{开集})$</span> 是 <span class="mx">$X$</span> 的开集（柱集），即每个 <span class="mx">$\pi_{j}^{-1}(U_{j}) \in \mathfrak{B}_{X}$</span>；</li></ul><p>于是生成它们的 <span class="mx">$\sigma$</span>代数 <span class="mx">$\bigotimes_{j}\mathfrak{B}_{X_{j}} \subseteq \mathfrak{B}_{X}$</span> ✓。</p><ul><li><strong><span class="mx">$\supseteq$</span>（需要可分）</strong>：每个 <span class="mx">$X_{j}$</span> <strong>可分</strong>，取可数稠密集 <span class="mx">$C_{j}$</span>，则 <span class="mx">$\{ B(c, r) : c \in C_{j},\ r \in \mathbb{Q}_{&gt;0} \}$</span> 是 <span class="mx">$X_{j}$</span> 的<strong>可数基</strong> ✓。</li></ul><p><span class="mx">$X$</span> 的基本开集形如 <span class="mx">$\bigcap_{j \in F}\pi_{j}^{-1}(U_{j})$</span>（<span class="mx">$F$</span> 有限、<span class="mx">$U_{j}$</span> 取基元素）；每个 <span class="mx">$\pi_{j}^{-1}(U_{j}) \in \bigotimes_{j}\mathfrak{B}_{X_{j}}$</span>，有限交仍在其中，而<strong>开集是基本开集之并</strong>、基又可数 <span class="mx">$\implies$</span> 一切开集属于 <span class="mx">$\bigotimes_{j}\mathfrak{B}_{X_{j}}$</span> <span class="mx">$\implies$</span> <span class="mx">$\mathfrak{B}_{X} \subseteq \bigotimes_{j}\mathfrak{B}_{X_{j}}$</span> ✓。 两边互包即得等号。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.borel-product">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.borel-product.html#e-imp.borel-product">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.borel-product.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

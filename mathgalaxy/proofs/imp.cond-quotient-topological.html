@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cond-quotient-topological · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：凝聚态阿贝尔群 ⟹ 商群在凝聚态意义下一致。证明（思路）。 正合列 0 → N → M → M/N → 0 里， N 闭保证 M/N 是 Hausdorff 的局部紧群 ✓。 要证 underlineM/unde…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cond-quotient-topological.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.ab.html#proofs">凝聚态阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.cond-quotient-topological</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.cond-quotient-topological</code> · <span class="sk">skeleton</span></p>
+  <h1><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.cond-quotient-topological.html">商群在凝聚态意义下一致</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.cond-quotient-topological.html">商群在凝聚态意义下一致</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="an-en" lang="en">Condensed abelian group</span> <code>def.condensed-abelian-group</code>
+  <div class="an-stm"><p><strong>凝聚态阿贝尔群</strong>就是 <span class="mx">$\mathrm{Cond}$</span> 上的<strong>阿贝尔层</strong>。四种说法给出同一个范畴：</p><div class="mx mx-d">$$\mathrm{Ab}(\mathrm{Cond}) \;\simeq\; \mathrm{Cond}(\mathrm{Ab}) \;\simeq\; \widehat{\mathbf{CHaus}}(\mathrm{Ab}) \;\simeq\; \widehat{\mathbf{FCHaus}}(\mathrm{Ab})$$</div><p>记作 <span class="mx">$\mathrm{CondAb}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cond-quotient-topological.html">商群在凝聚态意义下一致</a> <span class="an-en" lang="en">Condensed quotients agree with topological quotients</span> <code>prop.cond-quotient-topological</code>
+  <div class="an-stm"><p>设 <span class="mx">$N$</span> 是局部紧 Hausdorff 阿贝尔群 <span class="mx">$M$</span> 的<strong>闭</strong>子群。则拓扑商群的凝聚态版本与凝聚态商的商一致：</p><div class="mx mx-d">$$\underline{M/N} \;\cong\; \underline{M}\big/\underline{N}.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（思路）。</strong> 正合列 <span class="mx">$0 \to N \to M \to M/N \to 0$</span> 里，<span class="mx">$N$</span> 闭保证 <span class="mx">$M/N$</span> 是 Hausdorff 的局部紧群 ✓。</p><p>要证 <span class="mx">$\underline{M}/\underline{N} \cong \underline{M/N}$</span>。⚠️ 不能写「保极限 <span class="mx">$\implies$</span> 送余核」——保极限只给<strong>核</strong>。正确两步：</p><p>① CondAb 的余核 = 「逐点商」预层 <span class="mx">$U \mapsto \underline{M}(U)/\underline{N}(U)$</span> 的<strong>层化</strong>；</p><p>② 层化后与常层 <span class="mx">$\underline{M/N}$</span> 一致 —— 这一步不能靠普适的范畴论证，而是 LCA 群的一条标准事实：闭子群嵌入 <span class="mx">$N \hookrightarrow M$</span> 在凝聚态阿贝尔群里仍给出短正合列 <span class="mx">$0 \to \underline{N} \to \underline{M} \to \underline{M/N} \to 0$</span>（Clausen–Scholze《Lectures on Condensed Mathematics》Lecture 3：<span class="mx">$\mathrm{LCA} \hookrightarrow \mathrm{Cond(Ab)}$</span> 全忠实且正合）；等价地说，层化把「逐点商」预层补成 <span class="mx">$C(S, M/N)$</span>。<strong>本图不展开层化的计算</strong>，完整论证见 Le Stum, Exercise 6.5 ✓。</p><p>拼起来即得同构 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明只给正合列与商拓扑对应的结论性论证；同构的逐项构造（Le Stum Ex 6.5）未展开。另需 <span class="mx">$\mathrm{LCA}\hookrightarrow\mathrm{Cond(Ab)}$</span> 全忠实且正合（Clausen–Scholze Lect. 3），本图无该节点。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cond-quotient-topological">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cond-quotient-topological.html#e-imp.cond-quotient-topological">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.ab.html#proofs">凝聚态阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cond-quotient-topological.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

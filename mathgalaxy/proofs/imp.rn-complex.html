@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.rn-complex · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：复测度 + 符号测度 + Hahn 分解定理 + Lebesgue–Radon–Nikodym 定理 ⟹ 复测度的 Radon–Nikodym。证明（把复情形拆回已经证过的实情形）。 拆复测度： ν = ν1 + iν2 ， ν1, ν2 是有限符号测度（ ν 有限 ⟹ 其实部虚部…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.rn-complex.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.signed.html#proofs">符号测度与分解</a><span class="sep">›</span><span aria-current="page">imp.rn-complex</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.rn-complex</code></p>
+  <h1><a href="../nodes/def.complex-measure.html">复测度</a> <span class="op">+</span> <a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">+</span> <a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.rn-complex.html">复测度的 Radon–Nikodym</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.complex-measure.html">复测度</a> <span class="op">+</span> <a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">+</span> <a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.rn-complex.html">复测度的 Radon–Nikodym</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complex-measure.html">复测度</a> <span class="an-en" lang="en">Complex measure</span> <code>def.complex-measure</code>
+  <div class="an-stm"><p>可测空间 <span class="mx">$(X, \mathcal{M})$</span> 上的<strong>复测度</strong>是一个映射</p><div class="mx mx-d">$$\nu : \mathcal{M} \to \mathbb{C}$$</div><p>满足</p><div class="mx mx-d">$$\nu(\emptyset) = 0, $$</div><p>且对两两不交的 <span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span>：</p><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j)$$</div><p>（右边的级数绝对收敛。）</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.signed-measure.html">符号测度</a> <span class="an-en" lang="en">Signed measure</span> <code>def.signed-measure</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M})$</span> 是可测空间。<span class="mx">$\nu : \mathcal{M} \to [-\infty, +\infty]$</span> 是<strong>符号测度</strong>，当且仅当</p><ul><li><span class="mx">$\nu(\emptyset) = 0$</span>；</li><li><span class="mx">$\nu$</span> <strong>至多取到 <span class="mx">$\pm \infty$</span> 中的一个</strong>（不能同时取到 <span class="mx">$\infty$</span> 与 <span class="mx">$-\infty$</span>）；</li><li>对两两不交的 <span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span>：</li></ul><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j),$$</div><p>其中右边的级数<strong>绝对收敛</strong>（在 <span class="mx">$|\nu(\bigsqcup_j E_j)| &lt; \infty$</span> 时）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="an-en" lang="en">Hahn decomposition</span> <code>thm.hahn-decomposition</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的符号测度。则存在 <span class="mx">$P, N \in \mathcal{M}$</span> 使</p><div class="mx mx-d">$$P \cup N = X, \quad  P \cap N = \emptyset, $$</div><p>其中 <strong><span class="mx">$P$</span> 是正集、<span class="mx">$N$</span> 是负集</strong>。</p><p>若 <span class="mx">$P', N'$</span> 是另一对这样的集合，则 <span class="mx">$P \triangle  P' = N \triangle  N'$</span> 是 <span class="mx">$\nu$</span>零集。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="an-en" lang="en">Radon-Nikodym theorem</span> <code>thm.lebesgue-radon-nikodym</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>符号测度、<span class="mx">$\mu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>正测度，都在 <span class="mx">$(X, \mathcal{M})$</span> 上。则存在<strong>唯一</strong>的一对 <span class="mx">$\sigma$</span>有限符号测度 <span class="mx">$\lambda$</span>、<span class="mx">$\rho$</span> 使</p><div class="mx mx-d">$$\lambda \perp  \mu, \quad  \rho \ll  \mu, \quad  \nu = \lambda + \rho$$</div><p>且 <span class="mx">$\rho$</span> 可以写成积分：存在广义 <span class="mx">$\mu$</span>可积函数 <span class="mx">$f$</span> 使</p><div class="mx mx-d">$$d\rho = f d\mu$$</div><p>任何两个这样的 <span class="mx">$f$</span> 都在 <span class="mx">$\mu -\text{a.e.}$</span> 意义下相等。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rn-complex.html">复测度的 Radon–Nikodym</a> <span class="an-en" lang="en">Radon–Nikodym for complex measures</span> <code>thm.rn-complex</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是复测度、<span class="mx">$\mu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>测度。则存在复测度 <span class="mx">$\lambda$</span> 与 <span class="mx">$f \in L^1(\mu)$</span> 使</p><div class="mx mx-d">$$d\nu = d\lambda + f d\mu, \quad  \lambda \perp  \mu, $$</div><p>且在 a.e. 意义下唯一。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（把复情形拆回已经证过的实情形）。</strong></p><ul><li><strong>拆复测度</strong>：<span class="mx">$\nu = \nu_{1} + i\nu_{2}$</span>，<span class="mx">$\nu_{1}, \nu_{2}$</span> 是<strong>有限</strong>符号测度（<span class="mx">$\nu$</span> 有限 <span class="mx">$\implies$</span> 其实部虚部有限）✓；</li><li><strong>符号测度</strong>：对有限符号测度 <span class="mx">$\rho$</span> 与 <span class="mx">$\sigma$</span> 有限测度 <span class="mx">$\mu$</span>，先用 Hahn 分解写 <span class="mx">$\rho = \rho^{+} - \rho^{-}$</span>，对两个有限正测度各用一次 Radon–Nikodym：<span class="mx">$d\rho^{\pm} = h^{\pm}\,\mathrm{d}\mu + d\rho^{\pm}_{s}$</span>（<span class="mx">$\rho^{\pm}_{s} \perp \mu$</span>，<span class="mx">$h^{\pm} \in L^{1}(\mu)$</span>）✓；</li></ul><ul><li><strong>拼起来</strong>：令 <span class="mx">$g_{k} := h_{k}^{+} - h_{k}^{-} \in L^{1}(\mu)$</span>、<span class="mx">$\lambda_{k} := \rho_{k,s}^{+} - \rho_{k,s}^{-}$</span>（有限符号测度，<span class="mx">$\lambda_{k}\perp\mu$</span>）。则 <span class="mx">$d\rho_{k}=g_{k}\,\mathrm{d}\mu+d\lambda_{k}$</span>，故 <span class="mx">$d\nu=(g_{1}+ig_{2})\,\mathrm{d}\mu+(\lambda_{1}+i\lambda_{2})$</span>；其中 <span class="mx">$\lambda:=\lambda_{1}+i\lambda_{2}$</span> 是复奇异测度（<span class="mx">$|\lambda|\perp\mu$</span>）✓；</li></ul><ul><li><strong>唯一性</strong>：若 <span class="mx">$d\lambda + f\,\mathrm{d}\mu = d\lambda' + f'\,\mathrm{d}\mu$</span>，与 <span class="mx">$\mu$</span> 取 Lebesgue 分解比奇异部分得 <span class="mx">$\lambda = \lambda'$</span>；</li></ul><p>比绝对连续部分并用密度 a.e. 唯一得 <span class="mx">$f = f'$</span> a.e. ✓。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>本边使用 <a class="pn-xlink" data-xlink="thm.lebesgue-radon-nikodym" href="#" title="thm.lebesgue-radon-nikodym">Lebesgue–Radon–Nikodym 定理</a>（L29），已按真实依赖把目标层升到 L30；无 layer:false。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.rn-complex">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.rn-complex.html#e-imp.rn-complex">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.signed.html#proofs">符号测度与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.rn-complex.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

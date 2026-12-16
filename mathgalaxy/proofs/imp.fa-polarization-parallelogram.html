@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>极化恒等式 平行四边形法则刻画内积 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：极化恒等式 ⟹ 平行四边形法则。必要性：展开 |x pm y|^2 = |x|^2 pm 2Re⟨ x,y⟩ + |y|^2 ，两式相加即得。 充分性（实情形）：令 ⟨ x,y⟩ := frac14(|x+y|^2 - |x-y|^2) 。 对称性显然；线性性把 ⟨ x + x'…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-polarization-parallelogram.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.hilbert.html#proofs">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">imp.fa-polarization-parallelogram</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-polarization-parallelogram</code></p>
+  <h1>极化恒等式 <span class="mx">$\implies$</span> 平行四边形法则刻画内积</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.polarization.html">极化恒等式</a> <span class="op">⟹</span> <a href="../nodes/thm.parallelogram-inner-product.html">平行四边形法则</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.polarization.html">极化恒等式</a> <span class="an-en" lang="en">Polarization identity</span> <code>thm.polarization</code>
+  <div class="an-stm"><p>在实内积空间：</p><div class="mx mx-d">$$\langle x, y\rangle = \tfrac{1}{4}\bigl( \|x + y\|^2 - \|x - y\|^2 \bigr) .$$</div><p>在复内积空间：</p><div class="mx mx-d">$$\langle x, y\rangle = \tfrac{1}{4}\sum_{k=0}^{3} i^k \,\| x + i^k y \|^2 .$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.parallelogram-inner-product.html">平行四边形法则</a> <span class="an-en" lang="en">Parallelogram law characterises inner products</span> <code>thm.parallelogram-inner-product</code>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$E$</span> 的范数来自某个内积 <span class="mx">$\iff$</span> 它对一切 <span class="mx">$x, y$</span> 满足<strong>平行四边形法则</strong></p><div class="mx mx-d">$$\|x + y\|^2 + \|x - y\|^2 = 2\|x\|^2 + 2\|y\|^2 .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>必要性：展开 <span class="mx">$\|x \pm y\|^2 = \|x\|^2 \pm 2\operatorname{Re}\langle x,y\rangle + \|y\|^2$</span>，两式相加即得。 充分性（实情形）：令 <span class="mx">$\langle x,y\rangle := \frac14(\|x+y\|^2 - \|x-y\|^2)$</span>。</p><p>对称性显然；线性性把 <span class="mx">$\langle x + x', y\rangle - \langle x,y\rangle - \langle x',y\rangle$</span> 展开成两两差平方，用平行四边形法则整理得 <span class="mx">$0$</span>；</p><p>齐次性先对整数、再对有理数，最后用范数的<strong>连续性</strong>推到实数。</p><p>复情形另验 <span class="mx">$\langle x, iy\rangle = i\langle x,y\rangle$</span>。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>充分性里唯一的「分析」输入是范数的连续性；其余全是代数。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-polarization-parallelogram">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.parallelogram-inner-product.html#e-imp.fa-polarization-parallelogram">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.hilbert.html#proofs">Hilbert 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-polarization-parallelogram.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

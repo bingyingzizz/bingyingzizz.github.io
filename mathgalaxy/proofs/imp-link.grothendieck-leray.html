@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grothendieck 谱序列 Leray 谱序列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Grothendieck 谱序列 ⟹ Leray 谱序列。由伴随， Γ(f^-1(X'), -) = Γ(X', f-) ✓，即所考虑的函子是 Γ(X',-) 与 f 的复合。 内射层是 f -零调的 ✓，于是 Grothendieck 谱序列给出 E^p,q2 = H^p(X'…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.grothendieck-leray.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp-link.grothendieck-leray</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.grothendieck-leray</code></p>
+  <h1>Grothendieck 谱序列 <span class="mx">$\implies$</span> Leray 谱序列</h1>
+  <p class="pf-rel big"><a href="../nodes/cor.grothendieck-spectral.html">Grothendieck 谱序列</a> <span class="op">⟹</span> <a href="../nodes/thm.leray-spectral-sequence.html">Leray 谱序列</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.grothendieck-spectral.html">Grothendieck 谱序列</a> <span class="an-en" lang="en">Grothendieck spectral sequence</span> <code>cor.grothendieck-spectral</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A} \xrightarrow{F} \mathcal{A}' \xrightarrow{G} \mathcal{A}''$</span> 是<strong>左正合</strong>加法函子，<span class="mx">$\mathcal{A}, \mathcal{A}'$</span> <strong>有足够多内射</strong>、且 <span class="mx">$F$</span> 把内射对象送到 <span class="mx">$G$</span>-零调对象。则存在谱序列（⚠️ 左正合不能省：<span class="mx">$F = \operatorname{Hom}(\mathbb{Z}/2, -)$</span>、<span class="mx">$G = -\otimes \mathbb{Z}/2$</span> 时 <span class="mx">$G$</span> 把内射全杀掉，<span class="mx">$E_{2}$</span> 全零，而 <span class="mx">$GF \cong F$</span> 给 <span class="mx">$R^{0}(GF)(\mathbb{Z}/2) = \mathbb{Z}/2$</span>）</p><div class="mx mx-d">$$E^{p,q}_{2} = R^{p}G\bigl(R^{q}F(M)\bigr) \;\Longrightarrow\; R^{p+q}(G \circ F)(M).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.leray-spectral-sequence.html">Leray 谱序列</a> <span class="an-en" lang="en">Leray Spectral Sequence</span> <code>thm.leray-spectral-sequence</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : \mathcal{T} \to \mathcal{T}'$</span> 是拓扑斯态射、<span class="mx">$X' \in \mathcal{T}'$</span>、<span class="mx">$M^{\bullet}$</span> 是 <span class="mx">$\mathcal{T}$</span> 里的阿贝尔群复形。则存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{2} \;=\; H^{p}\bigl(X',\ R^{q}f_{*}M^{\bullet}\bigr) \;\Longrightarrow\; H^{p+q}\bigl(f^{-1}(X'),\ M^{\bullet}\bigr).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由伴随，<span class="mx">$\Gamma\bigl(f^{-1}(X'), -\bigr) = \Gamma(X', f_{*}-)$</span> ✓，即所考虑的函子是 <span class="mx">$\Gamma(X',-)$</span> 与 <span class="mx">$f_{*}$</span> 的复合。 内射层是 <span class="mx">$f_{*}$</span>-零调的 ✓，于是 Grothendieck 谱序列给出 <span class="mx">$E^{p,q}_{2} = H^{p}(X', R^{q}f_{*}M^{\bullet}) \implies H^{p+q}(f^{-1}X', M^{\bullet})$</span> ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.grothendieck-leray">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.leray-spectral-sequence.html#e-imp-link.grothendieck-leray">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.grothendieck-leray.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

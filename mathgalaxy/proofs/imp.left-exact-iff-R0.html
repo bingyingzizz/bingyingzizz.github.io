@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.left-exact-iff-R0 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：右导出函子 + 正合函子 + 阿贝尔范畴 ⟹ 左正合性与 R⁰。证明。 (⟹) 取 M 的一条内射消解 0 → M → I^0 xrightarrow d^0 I^1 → ⋯ ✓。 F 左正合，所以它把上半段正合列送到正合列 0 ⟶ FM → FI^0 xrightarrow Fd…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.left-exact-iff-R0.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.left-exact-iff-R0</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.left-exact-iff-R0</code></p>
+  <h1><a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="op">+</span> <a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.left-exact-iff-R0.html">左正合性与 R⁰</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="op">+</span> <a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.left-exact-iff-R0.html">左正合性与 R⁰</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="an-en" lang="en">Right derived functor</span> <code>def.right-derived-functor</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{A} \to \mathcal{A}'$</span> 是<strong>加法函子</strong>、<span class="mx">$\mathcal{A}$</span> 有足够多内射对象。<span class="mx">$F$</span> 的<strong>右导出函子</strong> <span class="mx">$RF$</span> 是（在同构意义下唯一的）使下图交换的函子</p><div class="mx mx-d">$$\begin{array}{ccc} K^{+}(\mathcal{A}) &amp; \xrightarrow{\;F\;} &amp; K^{+}(\mathcal{A}') \\[2pt] \big\downarrow &amp; &amp; \\[2pt] K^{+}(\mathcal{I}) &amp; \xrightarrow[\;RF\;]{} &amp; \end{array}$$</div><p>其中竖直箭头表示把对象<strong>换成内射复形</strong>（取内射消解）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exact-functor.html">正合函子</a> <span class="an-en" lang="en">Exact functor</span> <code>def.exact-functor</code>
+  <div class="an-stm"><p>函子 <span class="mx">$F$</span> 叫<strong>左正合的</strong>（left exact），如果它保所有<strong>有限极限</strong>；叫<strong>右正合的</strong>（right exact），如果它保所有<strong>有限余极限</strong>；两者都对时叫<strong>正合的</strong>（exact）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="an-en" lang="en">Abelian category</span> <code>def.abelian-category</code>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.left-exact-iff-R0.html">左正合性与 R⁰</a> <span class="an-en" lang="en">Left Exactness and the Zeroth Derived Functor</span> <code>prop.left-exact-iff-R0</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴（有足够多内射）、<span class="mx">$\mathcal{A}'$</span> 是阿贝尔范畴，<span class="mx">$F : \mathcal{A} \to \mathcal{A}'$</span> 是<strong>加法</strong>函子。则</p><p><span class="mx">$F$</span> <strong>左正合</strong> <span class="mx">$\iff$</span> 对每个 <span class="mx">$M \in \mathcal{A}$</span> 都有 <span class="mx">$R^{0}F(M) \cong F(M)$</span>。</p><p>对偶地（有足够多投射时）：<span class="mx">$F$</span> 右正合 <span class="mx">$\iff L_{0}F \cong F$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong><span class="mx">$(\Longrightarrow)$</span></strong> 取 <span class="mx">$M$</span> 的一条内射消解 <span class="mx">$0 \to M \xrightarrow{\ \varepsilon\ } I^{0} \xrightarrow{\ d^{0}\ } I^{1} \to \cdots$</span> ✓。<span class="mx">$F$</span> <strong>左正合</strong>，所以它把上半段正合列送到正合列</p><div class="mx mx-d">$$0 \longrightarrow FM \xrightarrow{\ F\varepsilon\ } FI^{0} \xrightarrow{\ Fd^{0}\ } FI^{1} ✓$$</div><p>于是由 <span class="mx">$R^{0}F(M) = H^{0}(FI^{\bullet})$</span> 的定义</p><div class="mx mx-d">$$R^{0}F(M) = \ker(Fd^{0}) = \operatorname{im}(F\varepsilon) \cong FM ✓$$</div><p><strong><span class="mx">$(\Longleftarrow)$</span></strong> 设 <span class="mx">$R^{0}F \cong F$</span>。短正合列 <span class="mx">$0 \to M' \to M \to M'' \to 0$</span> 的长正合列开头是</p><div class="mx mx-d">$$0 \to R^{0}F(M') \to R^{0}F(M) \to R^{0}F(M'') \to R^{1}F(M') \to \cdots$$</div><p>用 <span class="mx">$R^{0}F \cong F$</span> 换掉前三项，得到 <span class="mx">$0 \to FM' \to FM \to FM''$</span> <strong>正合</strong> ✓，即 <span class="mx">$F$</span> 左正合 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.left-exact-iff-R0">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.left-exact-iff-R0.html#e-imp.left-exact-iff-R0">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.left-exact-iff-R0.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

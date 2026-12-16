@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在 完备时完备 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有界线性算子 + Banach 空间 + 完备 ⟹ B(E,F) 完备。设 (uk) 是 B(E,F) 中的 Cauchy 列。对每个 x∈ E ， lVert ukx-ulxrVert≤lVert uk-ulrVert lVert xrVert , 故 (ukx) 是 F 中的…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.bounded-operators-banach-proof.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.bounded-operators-banach-proof</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.bounded-operators-banach-proof</code></p>
+  <h1><span class="mx">$B(E,F)$</span> 在 <span class="mx">$F$</span> 完备时完备</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bounded-operator.html">有界线性算子</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/def.complete.html">完备</a> <span class="op">⟹</span> <a href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bounded-operator.html">有界线性算子</a> <span class="an-en" lang="en">Bounded operator and operator norm</span> <code>def.bounded-operator</code>
+  <div class="an-stm"><p>设 <span class="mx">$u : E \to F$</span> 线性。称 <span class="mx">$u$</span> <strong>有界</strong>，若存在 <span class="mx">$C$</span> 使 <span class="mx">$\|u(x)\| \le C\|x\|$</span> 对一切 <span class="mx">$x$</span> 成立。全体记 <span class="mx">$B(E, F)$</span>，并记 <span class="mx">$B(E) := B(E, E)$</span>。定义</p><div class="mx mx-d">$$\|u\| := \sup_{\|x\| \le 1} \|u(x)\| = \sup_{\|x\| = 1} \|u(x)\| = \sup_{x \ne 0} \frac{\|u(x)\|}{\|x\|} ,$$</div><p>它使 <span class="mx">$B(E, F)$</span> 成为赋范空间（<span class="mx">$E = 0$</span> 时约定 <span class="mx">$\|u\| = 0$</span>）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="an-en" lang="en">Banach Space</span> <code>def.banach-space</code>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$V$</span> 叫<strong>完备</strong>的，当且仅当它按度量 <span class="mx">$d(v, w) = \|v - w\|$</span> 完备，即每个 Cauchy 列都收敛。完备的赋范空间叫 <strong>Banach 空间</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complete.html">完备</a> <span class="an-en" lang="en">Complete</span> <code>def.complete</code>
+  <div class="an-stm"><p>序列 <span class="mx">$\{x_{n}\}$</span> 是 <strong>Cauchy 列</strong>，当且仅当</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0, \exists N : m, n \ge N \implies d(x_m, x_n) &lt; \varepsilon$$</div><p>距离空间 <span class="mx">$(X, d)$</span> <strong>完备</strong>，当且仅当 <span class="mx">$X$</span> 中每个 Cauchy 列都在 <span class="mx">$X$</span> 中收敛：</p><div class="mx mx-d">$$\{x_n\}\ \text{Cauchy} \implies \exists x \in X : x_n \to x$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a> <span class="an-en" lang="en">Bounded operators form a Banach space</span> <code>thm.bounded-operators-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 赋范、<span class="mx">$F$</span> Banach。则 <span class="mx">$(B(E, F), \|\cdot\|)$</span> 是 Banach 空间。特别地，对偶空间 <span class="mx">$E^* = B(E, \mathbb{K})$</span> <strong>总是</strong> Banach（不论 <span class="mx">$E$</span> 是否完备）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$(u_k)$</span> 是 <span class="mx">$B(E,F)$</span> 中的 Cauchy 列。对每个 <span class="mx">$x\in E$</span>，</p><div class="mx mx-d">$$\lVert u_kx-u_lx\rVert\le\lVert u_k-u_l\rVert\,\lVert x\rVert ,$$</div><p>故 <span class="mx">$(u_kx)$</span> 是 <span class="mx">$F$</span> 中的 Cauchy 列；<span class="mx">$F$</span> 完备，定义 <span class="mx">$ux=\lim_k u_kx$</span>。</p><p><span class="mx">$u$</span> 线性：<span class="mx">$u(\lambda x+\mu y)=\lim_k(\lambda u_kx+\mu u_ky)=\lambda ux+\mu uy$</span>。</p><p>有界：<span class="mx">$(u_k)$</span> 是 Cauchy 列故有界，设 <span class="mx">$\lVert u_k\rVert\le C$</span>。则 <span class="mx">$\lVert ux\rVert=\lim_k\lVert u_kx\rVert\le C\lVert x\rVert$</span>，故 <span class="mx">$u\in B(E,F)$</span>。</p><p>收敛：给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$N$</span> 使 <span class="mx">$k,l\ge N$</span> 时 <span class="mx">$\lVert u_k-u_l\rVert&lt;\varepsilon$</span>。对任意 <span class="mx">$x$</span> 与 <span class="mx">$k\ge N$</span>，</p><div class="mx mx-d">$$\lVert u_kx-ux\rVert=\lim_l\lVert u_kx-u_lx\rVert\le\varepsilon\lVert x\rVert ,$$</div><p>故 <span class="mx">$\lVert u_k-u\rVert\le\varepsilon$</span>（<span class="mx">$k\ge N$</span>）。于是 <span class="mx">$u_k\to u$</span>。</p><p>特别地 <span class="mx">$E^*=B(E,\mathbb K)$</span> 中 <span class="mx">$\mathbb K$</span> 完备，故对偶空间总是 Banach。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>完整证明见本条边；节点注只保留动机与缺口。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bounded-operators-banach-proof">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.bounded-operators-banach.html#e-imp.bounded-operators-banach-proof">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bounded-operators-banach-proof.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

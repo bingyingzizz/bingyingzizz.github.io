@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy–Goursat 造引理 A，Cauchy 积分 + 有理逼近推 Runge · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy–Goursat 积分定理 + Cauchy 积分公式 ⟹ Runge 逼近定理。引理 A（Cauchy 表示）：设 K 紧、 V ⊃ K 开、 f 在 V 上全纯。取边长 h 的方格网使 h√(2) &lt; dist(K, ℂ∖ V) ，令 S 为所有与 K 相交的闭方格…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.runge.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.entire.html#proofs">解析延拓与整函数</a><span class="sep">›</span><span aria-current="page">imp.runge</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.runge</code></p>
+  <h1>Cauchy–Goursat 造引理 A，Cauchy 积分 + 有理逼近推 Runge</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">⟹</span> <a href="../nodes/thm.runge.html">Runge 逼近定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="an-en" lang="en">Cauchy–Goursat Theorem</span> <code>thm.cauchy-goursat</code>
+  <div class="an-stm"><p><strong>白话</strong>：单连通区域上全纯的函数，沿任何闭曲线的积分都是 <span class="mx">$0$</span> —— 这是整个复分析的引擎。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="an-en" lang="en">Cauchy Integral Formula</span> <code>thm.cauchy-integral-formula</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在内部一点的值，由它在边界上的值<strong>完全决定</strong> —— 内部的每一点都在「听」边界的话。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.runge.html">Runge 逼近定理</a> <span class="an-en" lang="en">Runge approximation theorem</span> <code>thm.runge</code>
+  <div class="an-stm"><p>设 <span class="mx">$K \subset \mathbb{C}$</span> 是紧集，<span class="mx">$f$</span> 在 <span class="mx">$K$</span> 的某个邻域上全纯。若 <span class="mx">$\mathbb{C} \setminus K$</span> 连通（即 <span class="mx">$K$</span> 没有洞），则对每个 <span class="mx">$\varepsilon &gt; 0$</span> 存在<strong>多项式</strong> <span class="mx">$p$</span>，使</p><div class="mx mx-d">$$\sup_{z \in K} |f(z) - p(z)| &lt; \varepsilon.$$</div><p>一般情形（<span class="mx">$\mathbb{C}\setminus K$</span> 有洞）：<span class="mx">$f$</span> 可以用<strong>有理函数</strong>逼近，且这些有理函数的极点可以预先指定在 <span class="mx">$\mathbb{C}\setminus K$</span> 的每个连通分支里各取一点。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>引理 A（Cauchy 表示）</strong>：设 <span class="mx">$K$</span> 紧、<span class="mx">$V \supset K$</span> 开、<span class="mx">$f$</span> 在 <span class="mx">$V$</span> 上全纯。取边长 <span class="mx">$h$</span> 的方格网使 <span class="mx">$h\sqrt{2} &lt; \operatorname{dist}(K, \mathbb{C}\setminus V)$</span>，令 <span class="mx">$S$</span> 为所有与 <span class="mx">$K$</span> 相交的闭方格之并；则 <span class="mx">$K\subset\operatorname{int}S$</span>、<span class="mx">$S\subset V$</span>。对 <span class="mx">$z\in K$</span>，<span class="mx">$h(\zeta) := (f(\zeta)-f(z))/(\zeta-z)$</span>（<span class="mx">$\zeta=z$</span> 处补定义为 <span class="mx">$f'(z)$</span>）在 <span class="mx">$S$</span> 的某个邻域上全纯，故在每个方格 <span class="mx">$Q$</span> 上用 Cauchy–Goursat 得 <span class="mx">$\int_{\partial Q} h = 0$</span>；内部公共边正反定向相消，只剩 <span class="mx">$\Gamma = \partial S$</span>，故 <span class="mx">$f(z) = \frac{1}{2\pi i}\int_{\Gamma}\frac{f(\zeta)}{\zeta-z}\,\mathrm{d}\zeta$</span>（末步用 <span class="mx">$\operatorname{Ind}_{\Gamma}(z)=1$</span>）。</p><p><strong>离散化积分 <span class="mx">$\to$</span> 有理函数</strong>：把 <span class="mx">$\Gamma$</span> 分段，用 Riemann 和逼近上面的积分，得 <span class="mx">$R(z) = \frac{1}{2\pi i}\sum_{j}\frac{f(\zeta_{j})}{\zeta_{j}-z}\,\Delta\zeta_{j}$</span>；<span class="mx">$f(\zeta)/(\zeta-z)$</span> 在 <span class="mx">$\Gamma\times K$</span> 上一致连续，故 <span class="mx">$\sup_{z\in K}|f(z)-R(z)|$</span> 可任意小。<span class="mx">$R$</span> 是以 <span class="mx">$\zeta_{j}\in\Gamma\subset\mathbb{C}\setminus K$</span> 为极点的有理函数。</p><p><strong>推极点</strong>：同一连通分支内用折线把极点逐步搬运：取 <span class="mx">$b_{0},\ldots,b_{N}$</span> 使 <span class="mx">$|b_{i+1}-b_{i}| &lt; \operatorname{dist}(b_{i},K)$</span>，则几何级数 <span class="mx">$\frac{1}{b_{i+1}-z} = \sum_{k\ge0}\frac{(b_{i}-b_{i+1})^{k}}{(b_{i}-z)^{k+1}}$</span> 在 <span class="mx">$K$</span> 上一致收敛，截断即得一致逼近。于是极点可搬到 <span class="mx">$\mathbb{C}\setminus K$</span> 每个分支里预先指定的点；无洞时搬到 <span class="mx">$\infty$</span> 并用 <span class="mx">$\frac{1}{b'-z}=\sum_{k\ge0}\frac{z^{k}}{(b')^{k+1}}$</span> 截断成多项式。有洞时同一条路走不通，只能停在有理函数。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>Runge 与 Mittag-Leffler、Weierstrass 乘积是三兄弟：逼近 / 造主部 / 造零点 —— 这只是类比、不是定理依赖，故 Mittag-Leffler 不在 sources 里。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.runge">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.runge.html#e-imp.runge">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.entire.html#proofs">解析延拓与整函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.runge.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

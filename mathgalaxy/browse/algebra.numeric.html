@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>矩阵分解与最小二乘（Matrix Factorizations and Least Squares）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="矩阵分解与最小二乘 / Matrix Factorizations and Least Squares：5 个概念。「真的把 Ax = b 解出来」的四件工具，靠团外的结果接起来：矩阵范数（量「大小」）· LU（消元的矩阵形式，靠初等矩阵）· QR（Gram–Schmidt 的矩阵形式）· 最小二乘（无解时求最近…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.numeric.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">矩阵分解与最小二乘</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>矩阵分解与最小二乘 <span lang="en">Matrix Factorizations and Least Squares</span></h1>
+  <p class="lede">「真的把 <span class="mx">$Ax = b$</span> 解出来」的四件工具，**靠团外的结果接起来**：矩阵范数（量「大小」）· LU（消元的矩阵形式，靠初等矩阵）· QR（Gram–Schmidt 的矩阵形式）· **最小二乘**（无解时求最近的解，即正交投影）与伪逆（连「解不唯一」也能挑出规范的那个）。团内**真有的链条只有两条**：QR <span class="mx">$\implies$</span> 最小二乘（法方程化成上三角回代）、最小二乘（列满秩）<span class="mx">$\implies$</span> 伪逆就是 <span class="mx">$(A^{T}A)^{-1}A^{T}$</span>。矩阵范数与 LU 的依赖都在团外。⛔ 只写数学（存在性/唯一性/变分刻画），不写数值算法。</p>
+  <p class="at-meta"><code>algebra.numeric</code> · 5 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=algebra.numeric">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="thm.qr-decomposition">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.qr-decomposition.html">QR 分解</a><span class="an-en" lang="en">QR Decomposition</span><code>thm.qr-decomposition</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：Gram–Schmidt 正交化其实也是在乘一串矩阵 —— 把结果记成 <span class="mx">$R$</span>、正交化后的基记成 <span class="mx">$Q$</span>，就得到 <span class="mx">$A = QR$</span>。</p><p>设 <span class="mx">$A \in M_{m\times n}(\mathbb{R})$</span> 的列线性无关（<span class="mx">$m \ge n$</span>）。则存在<strong>唯一</strong>的分解</p><div class="mx mx-d">$$A = QR ,$$</div><p>其中 <span class="mx">$Q \in M_{m\times n}$</span> 的列<strong>标准正交</strong>（<span class="mx">$Q^{T}Q = I_{n}$</span>），<span class="mx">$R \in M_{n}(\mathbb{R})$</span> 是<strong>上三角</strong>且对角元全正。</p><p><strong>复情形</strong>：<span class="mx">$A = QR$</span>，<span class="mx">$Q^{*}Q = I$</span>，<span class="mx">$R$</span> 上三角（对角元取正实数）。</p><p><strong>方阵情形</strong>：<span class="mx">$A$</span> 可逆时 <span class="mx">$Q$</span> 是正交（酉）矩阵 —— 这就是 <span class="mx">$A$</span> 的「正交 <span class="mx">$\times$</span> 上三角」分解，与 LU 的「下三角 <span class="mx">$\times$</span> 上三角」互为对照。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.gram-schmidt.html">Gram–Schmidt 正交化</a> <a class="pf" href="../proofs/dep.qr-gs.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.unitary-matrix.html">酉矩阵与正交矩阵</a></p>
+</li>
+<li class="an" id="thm.lu-decomposition">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lu-decomposition.html">LU 分解</a><span class="an-en" lang="en">LU Decomposition</span><code>thm.lu-decomposition</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：高斯消元其实是在乘一串初等矩阵。把那些初等矩阵乘起来记成 <span class="mx">$L$</span>，消元的结果记成 <span class="mx">$U$</span>，就得到 <span class="mx">$A = LU$</span>。</p><p>设 <span class="mx">$A \in M_{n}(K)$</span>，且它的 <span class="mx">$n$</span> 个<strong>顺序主子式</strong>全非零。则存在唯一的</p><div class="mx mx-d">$$A = LU ,$$</div><p>其中 <span class="mx">$L$</span> 是<strong>单位下三角</strong>（对角元全为 <span class="mx">$1$</span>）、<span class="mx">$U$</span> 是<strong>上三角</strong>。</p><p><strong>置换版本（总是存在）</strong>：对任意可逆 <span class="mx">$A$</span> 都存在置换矩阵 <span class="mx">$P$</span> 使 <span class="mx">$PA = LU$</span>（行交换让主元非零）。</p><p><strong>用途</strong>：解 <span class="mx">$Ax = b$</span> 变成「解 <span class="mx">$Ly = b$</span>（前代）+ 解 <span class="mx">$Ux = y$</span>（回代）」，两个都是 <span class="mx">$O(n^{2})$</span>；而且 <span class="mx">$A$</span> 不变时 <span class="mx">$L, U$</span> 可以反复用。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.matrix.html">矩阵</a> + <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a> + <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a> <a class="pf" href="../proofs/imp.lu-decomposition-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a> · <a href="../nodes/def.positive-definite-matrix.html">正定矩阵</a></p>
+</li>
+<li class="an" id="thm.least-squares">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.least-squares.html">最小二乘</a><span class="an-en" lang="en">Least Squares</span><code>thm.least-squares</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：<span class="mx">$Ax = b$</span> 可能无解（<span class="mx">$b$</span> 不在列空间里）。那就退一步：找一个 <span class="mx">$x$</span> 让 <span class="mx">$Ax$</span> 离 <span class="mx">$b$</span> 最近 —— 这就是最小二乘。</p><p>设 <span class="mx">$A \in M_{m\times n}(\mathbb{R})$</span> 列满秩、<span class="mx">$b \in \mathbb{R}^{m}$</span>。<strong>最小二乘解</strong>是使</p><div class="mx mx-d">$$\lVert Ax - b\rVert_{2}$$</div><p>取最小的 <span class="mx">$x$</span>。它由<strong>法方程</strong>（normal equation）唯一确定：</p><div class="mx mx-d">$$A^{T}A\, x = A^{T} b .$$</div><p>由于列满秩时 <span class="mx">$A^{T}A$</span> 正定（可逆），解为 <span class="mx">$x = (A^{T}A)^{-1}A^{T}b$</span>。</p><p><strong>几何意义</strong>：<span class="mx">$Ax^{*}$</span> 是 <span class="mx">$b$</span> 在 <span class="mx">$A$</span> 的列空间上的<strong>正交投影</strong>，残差 <span class="mx">$b - Ax^{*}$</span> 与列空间正交。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.qr-decomposition.html">QR 分解</a> <a class="pf" href="../proofs/imp.qr-least-squares.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.orthogonal-projection.html">正交投影</a> · <a href="../nodes/def.gram-matrix.html">Gram 矩阵</a> · <a href="../nodes/def.positive-definite-matrix.html">正定矩阵</a></p>
+</li>
+<li class="an" id="def.matrix-norm">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.matrix-norm.html">矩阵范数</a><span class="an-en" lang="en">Matrix Norm</span><code>def.matrix-norm</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：给矩阵量「大小」。有两套口径，必须分清：把矩阵当<strong>一堆数</strong>量（Frobenius），还是当<strong>一个算子</strong>量（算子范数）。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vs.html">线性无关与基</a> · <a href="../nodes/def.inner-product.html">内积</a> · <a href="../nodes/thm.svd.html">奇异值分解</a> · <a href="../nodes/def.spectral-radius.html">谱半径</a> · <a href="../nodes/def.norm.html">范数</a></p>
+</li>
+<li class="an" id="def.pseudoinverse">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pseudoinverse.html">伪逆</a><span class="an-en" lang="en">Moore-Penrose Pseudoinverse</span><code>def.pseudoinverse</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：奇异矩阵、长方矩阵都没有逆，但仍然有「最好用的那个替代品」。伪逆 <span class="mx">$A^{+}$</span> 是唯一满足四条 Penrose 条件的矩阵。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.least-squares.html">最小二乘</a> <a class="pf" href="../proofs/imp.least-squares-pseudoinverse.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.svd.html">奇异值分解</a> · <a href="../nodes/def.idempotent.html">幂等</a> · <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.qr-gs.html">dep.qr-gs</a> <span class="pf-rel"><a href="../nodes/thm.gram-schmidt.html">Gram–Schmidt 正交化</a> <span class="op">⟹</span> <a href="../nodes/thm.qr-decomposition.html">QR 分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lu-decomposition-proof.html">imp.lu-decomposition-proof</a> <span class="pf-rel"><a href="../nodes/def.matrix.html">矩阵</a> <span class="op">+</span> <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a> <span class="op">+</span> <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a> <span class="op">⟹</span> <a href="../nodes/thm.lu-decomposition.html">LU 分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.qr-least-squares.html">imp.qr-least-squares</a> <span class="pf-rel"><a href="../nodes/thm.qr-decomposition.html">QR 分解</a> <span class="op">⟹</span> <a href="../nodes/thm.least-squares.html">最小二乘</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.least-squares-pseudoinverse.html">imp.least-squares-pseudoinverse</a> <span class="pf-rel"><a href="../nodes/thm.least-squares.html">最小二乘</a> <span class="op">⟹</span> <a href="../nodes/def.pseudoinverse.html">伪逆</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.linmap.html">← 线性映射与秩</a><a href="./">目录 Atlas</a><a href="algebra.representation.html">群与代数表示 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

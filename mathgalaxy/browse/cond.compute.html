@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>导出 Hom 的具体计算（Computing Derived Hom）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="导出 Hom 的具体计算 / Computing Derived Hom：21 个概念。把那条谱序列落到具体系数上算完：Stonean / 离散空间上自由模、Stone 上常系数、\mathbb{R}/\mathbb{R}^{\mathrm{disc}} 的截面 → 截面公式 Ext^i(ℤ[S],N) ≅ H^…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cond.compute.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#condensed">凝聚态数学</a><span class="sep">›</span><span aria-current="page">导出 Hom 的具体计算</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1F8A70">
+  <p class="eyebrow">凝聚态数学 · Condensed Mathematics · 星团 cluster</p>
+  <h1>导出 Hom 的具体计算 <span lang="en">Computing Derived Hom</span></h1>
+  <p class="lede">把那条谱序列**落到具体系数上**算完：Stonean / 离散空间上自由模、Stone 上常系数、\mathbb{R}/\mathbb{R}^{\mathrm{disc}}<span class="mx">$ 的截面 → 截面公式 \operatorname{Ext}^{i}(\mathbb{Z}[S],N) \cong H^{i}(S,N)$</span> → 局部紧阿贝尔群的高次 \operatorname{Ext}<span class="mx">$ 消失（只剩 \operatorname{Ext}^{0},\operatorname{Ext}^{1}$</span>）→ \mathbb{Z}, \mathbb{R}, \mathbb{T}<span class="mx">$ 的 \operatorname{RHom}$</span> 计算表 + 有限维 Banach / 连通局部紧 / 非局部紧三个例子。</p>
+  <p class="at-meta"><code>cond.compute</code> · 21 个概念 concepts · 21 个证明页 proof pages ·
+    <a href="../#c=cond.compute">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="lem.cech-finite-disjoint-acyclic">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.cech-finite-disjoint-acyclic.html">有限不交覆盖的 Čech 零调</a><span class="an-en" lang="en">Čech Acyclicity for Finite Disjoint Covers</span><code>lem.cech-finite-disjoint-acyclic</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是凝聚态阿贝尔群，<span class="mx">$S$</span> 是紧 Hausdorff 空间，且</p><div class="mx mx-d">$$S = \bigsqcup_{i=1}^{r} S_{i}$$</div><p>是一个<strong>有限不交覆盖</strong>（<span class="mx">$S_{i}$</span> 两两不交、并为 <span class="mx">$S$</span>）。则</p><div class="mx mx-d">$$\check{H}^{n}(S, M) = 0 \qquad (n &gt; 0).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> · <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+<li class="an" id="lem.stone-constant-acyclic">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.stone-constant-acyclic.html">Stone 上常系数零调</a><span class="an-en" lang="en">Stone acyclic constant</span><code>lem.stone-constant-acyclic</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是 <strong>Stone 空间</strong>（紧、Hausdorff、全不连通），<span class="mx">$A$</span> 是普通阿贝尔群（看作常值凝聚态阿贝尔群 <span class="mx">$\underline{A}$</span>）。则对一切 <span class="mx">$n &gt; 0$</span></p><div class="mx mx-d">$$H^{n}_{\mathrm{cond}}(S,\ \underline{A}) = 0.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.condensed-set.html">凝聚态集</a> + <a href="../nodes/def.cech-complex.html">Čech 复形</a> + <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> + <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <a class="pf" href="../proofs/imp.stone-constant-acyclic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> · <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="prop.condab-quotient-r-disc">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.condab-quotient-r-disc.html">R/R_disc 在 Stone 上的截面</a><span class="an-en" lang="en">Sections of the Quotient of R by Its Discrete Subgroup</span><code>prop.condab-quotient-r-disc</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>记 <span class="mx">$Q := \mathbb{R}/\mathbb{R}^{\mathrm{disc}}$</span>（把 <span class="mx">$\mathbb{R}^{\mathrm{disc}}$</span> 看成离散拓扑的加法群，<span class="mx">$\mathbb{R}$</span> 取通常拓扑，商在凝聚态阿贝尔群里取）。设 <span class="mx">$S$</span> 是 <strong>Stone</strong> 空间。则</p><div class="mx mx-d">$$Q(S) \;=\; C(S, \mathbb{R})\,\big/\,C(S, \mathbb{R}^{\mathrm{disc}}),$$</div><p>即：到 <span class="mx">$\mathbb{R}$</span> 的连续函数，模去<strong>局部常值</strong>函数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> + <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <a class="pf" href="../proofs/imp.condab-quotient-r-disc.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> · <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a></p>
+</li>
+<li class="an" id="prop.discrete-cond-rhom-constant">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.discrete-cond-rhom-constant.html">离散群的导出 Hom 是常层</a><span class="an-en" lang="en">Derived Hom and Tensor of Discrete Groups Are Constant</span><code>prop.discrete-cond-rhom-constant</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是<strong>离散</strong>阿贝尔群，也把它们看成对应的常凝聚态阿贝尔群。则</p><div class="mx mx-d">$$\operatorname{RHom}^{\mathrm{cond}}_{\mathbb{Z}}(M,\ N) \;\cong\; \mathrm{c}\bigl(\operatorname{RHom}^{\mathrm{abs}}_{\mathbb{Z}}(M,\ N)\bigr), \qquad M \otimes^{\mathbf{L},\mathrm{cond}}_{\mathbb{Z}} N \;\cong\; \mathrm{c}\bigl(M \otimes^{\mathbf{L},\mathrm{abs}}_{\mathbb{Z}} N\bigr),$$</div><p>其中上标 <span class="mx">$\mathrm{cond}$</span> 表示「在凝聚态阿贝尔群里算」、<span class="mx">$\mathrm{abs}$</span> 表示「在抽象阿贝尔群里算」，而 <span class="mx">$\mathrm{c}(A)$</span> 表示<strong>常凝聚态群</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.internal-hom.html">内 Hom</a> + <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> + <a href="../nodes/prop.rhom-ze-powers.html">离散空间上自由模的导出 Hom</a> <a class="pf" href="../proofs/imp.discrete-cond-rhom-constant.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.internal-hom.html">内 Hom</a> · <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+<li class="an" id="prop.rhom-ze-powers">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.rhom-ze-powers.html">离散空间上自由模的导出 Hom</a><span class="an-en" lang="en">Derived Hom of Free Modules over Discrete Spaces</span><code>prop.rhom-ze-powers</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是<strong>离散</strong>拓扑空间，<span class="mx">$N$</span> 是凝聚态阿贝尔群。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}\bigl(\mathbb{Z}[E],\ N\bigr) \;\cong\; N^{E} \;=\; \prod_{e \in E} N$$</div><p>（同样理解为集中在 <span class="mx">$0$</span> 次的复形）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> + <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <a class="pf" href="../proofs/imp.rhom-ze-powers.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> · <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+<li class="an" id="prop.condab-discrete-acyclic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.condab-discrete-acyclic.html">离散空间上零调</a><span class="an-en" lang="en">Acyclicity on Discrete and Discrete Times Stonean Spaces</span><code>prop.condab-discrete-acyclic</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是凝聚态阿贝尔群。则</p><ol><li value="1"><span class="mx">$E$</span> 是<strong>离散</strong>拓扑空间时 <span class="mx">$H^{n}_{\mathrm{cond}}(E, M) = 0$</span>（<span class="mx">$n &gt; 0$</span>）；</li><li value="2">更一般地，<span class="mx">$E$</span> 离散、<span class="mx">$S$</span> <strong>Stonean</strong> 时 <span class="mx">$H^{n}_{\mathrm{cond}}(E \times S,\ M) = 0$</span>（<span class="mx">$n &gt; 0$</span>）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.rhom-ze-powers.html">离散空间上自由模的导出 Hom</a> <a class="pf" href="../proofs/imp.free-powers-acyclic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> · <a href="../nodes/def.condensed-set.html">凝聚态集</a></p>
+</li>
+<li class="an" id="thm.dyckhoff">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.dyckhoff.html">局部紧上凝聚态＝层上同调</a><span class="an-en" lang="en">Dyckhoff</span><code>thm.dyckhoff</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>局部紧 Hausdorff</strong> 空间，<span class="mx">$M$</span> 是<strong>离散</strong>阿贝尔群（看作常值凝聚态阿贝尔群）。则对一切 <span class="mx">$n \ge 0$</span></p><div class="mx mx-d">$$H^{n}_{\mathrm{cond}}(X,\ M) \cong H^{n}_{\mathrm{sheaf}}(X,\ M).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.stone-constant-acyclic.html">Stone 上常系数零调</a> <a class="pf" href="../proofs/imp.stone-constant-dyckhoff.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="thm.lc-ext-vanishing">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lc-ext-vanishing.html">局部紧阿贝尔群高次 Ext 消失</a><span class="an-en" lang="en">Ext Vanishes in High Degrees for Locally Compact Abelian Groups</span><code>thm.lc-ext-vanishing</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是<strong>局部紧 Hausdorff 阿贝尔群</strong>。则对一切 <span class="mx">$n \ne 0, 1$</span></p><div class="mx mx-d">$$\operatorname{Ext}^{n}_{\mathbb{Z}}(M, N) = 0.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> + <a href="../nodes/def.ext.html">扩展群 Ext</a> + <a href="../nodes/def.derived-category.html">导出范畴</a> + <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <a class="pf" href="../proofs/imp.lc-ext-vanishing.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.ext.html">扩展群 Ext</a></p>
+</li>
+<li class="an" id="ex.connected-lc-ext">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.connected-lc-ext.html">连通局部紧到离散只剩 Ext一次</a><span class="an-en" lang="en">Connected Locally Compact to Discrete Has Only First Ext</span><code>ex.connected-lc-ext</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>连通</strong>局部紧 Hausdorff 阿贝尔群、<span class="mx">$N$</span> 是<strong>离散</strong>阿贝尔群。则 <span class="mx">$\operatorname{Ext}^{n}_{\mathbb{Z}}(M, N) = 0$</span>，对一切 <span class="mx">$n \ne 1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lc-ext-vanishing.html">局部紧阿贝尔群高次 Ext 消失</a> <a class="pf" href="../proofs/imp.connected-lc-ext.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.connected.html">连通与连通分量</a> · <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.ext.html">扩展群 Ext</a></p>
+</li>
+<li class="an" id="ex.finite-banach-rhom">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.finite-banach-rhom.html">有限维 Banach 空间之间的导出 Hom</a><span class="an-en" lang="en">Derived Hom between Finite-Dimensional Banach Spaces</span><code>ex.finite-banach-rhom</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是有限维实 Banach 空间。则 <span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(M, N) = \operatorname{Hom}_{\mathbb{R}}(M, N)$</span>，其中右边集中在 <strong>0 次</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a> · <a href="../nodes/def.ext.html">扩展群 Ext</a> · <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a></p>
+</li>
+<li class="an" id="lem.ext-stonean-section">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a><span class="an-en" lang="en">Sections of Ext on Stonean Spaces</span><code>lem.ext-stonean-section</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M,N$</span> 是凝聚态阿贝尔群，<span class="mx">$S$</span> 是 Stonean 空间，<span class="mx">$M\cdot S:=M\otimes_{\mathbb{Z}}\mathbb{Z}[S]$</span>，其中 <span class="mx">$\mathbb{Z}[S]$</span> 是自由凝聚态阿贝尔群。记 <span class="mx">$\underline{\operatorname{Ext}}^n$</span> 为内 Hom 关于第二变量的右导出函子，<span class="mx">$\operatorname{Ext}^n$</span> 为普通 Hom 的右导出函子。则对 <span class="mx">$n\ge0$</span> 有自然同构</p><div class="mx mx-d">$$\underline{\operatorname{Ext}}^n_{\mathbb{Z}}(M,N)(S)\cong\operatorname{Ext}^n_{\mathbb{Z}}(M\cdot S,N).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> + <a href="../nodes/def.ext.html">扩展群 Ext</a> + <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> + <a href="../nodes/def.derived-category.html">导出范畴</a> + <a href="../nodes/lem.stonean-projective.html">Stonean 给出有限表现投射对象</a> + <a href="../nodes/def.internal-hom.html">内 Hom</a> + <a href="../nodes/thm.condab-ab.html">凝聚态阿贝尔群满足 AB6 与 AB4*</a> <a class="pf" href="../proofs/imp.ext-stonean-section.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> · <a href="../nodes/def.ext.html">扩展群 Ext</a></p>
+</li>
+<li class="an" id="prop.rhom-banach-discrete-zero">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.rhom-banach-discrete-zero.html">有限维 Banach 到离散群全零</a><span class="an-en" lang="en">Derived Hom from Finite-Dimensional Banach Spaces to Discrete Groups Vanishes</span><code>prop.rhom-banach-discrete-zero</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>有限维实 Banach 空间</strong>、<span class="mx">$N$</span> 是<strong>离散</strong>阿贝尔群。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}(M,\ N) = 0.$$</div><p>更一般地：若 <span class="mx">$V$</span> 是任意 <span class="mx">$\mathbb{R}$</span>-模、<span class="mx">$N$</span> 离散，则 <span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(V, N) = 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a> · <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a> · <a href="../nodes/def.ext.html">扩展群 Ext</a></p>
+</li>
+<li class="an" id="prop.rhom-chaus-banach-zero">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.rhom-chaus-banach-zero.html">紧 Haus 到实 Banach 全零</a><span class="an-en" lang="en">Derived Hom from Compact Hausdorff Spaces to Real Banach Spaces Vanishes</span><code>prop.rhom-chaus-banach-zero</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>紧 Hausdorff 阿贝尔群</strong>、<span class="mx">$N$</span> 是<strong>实 Banach 空间</strong>。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}(M,\ N) = 0.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.spectral-sequence.html">谱序列</a> + <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> + <a href="../nodes/def.banach-space.html">Banach 空间</a> + <a href="../nodes/def.derived-category.html">导出范畴</a> <a class="pf" href="../proofs/imp.rhom-chaus-banach-zero.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> · <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a></p>
+</li>
+<li class="an" id="cor.ext-cond-set-section">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.ext-cond-set-section.html">Ext 的截面公式</a><span class="an-en" lang="en">Section Formula for Ext</span><code>cor.ext-cond-set-section</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是凝聚态集、<span class="mx">$N$</span> 是凝聚态阿贝尔群、<span class="mx">$S$</span> 是 <strong>Stonean</strong> 空间。则对一切 <span class="mx">$n \ge 0$</span></p><div class="mx mx-d">$$\operatorname{Ext}^{n}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot X,\ N\bigr)(S) \;\cong\; H^{n}\bigl(X \times S,\ N\bigr).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <a class="pf" href="../proofs/imp.section-formula-condset.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-set.html">凝聚态集</a> · <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+<li class="an" id="ex.nonlc-rhom">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.nonlc-rhom.html">非局部紧情形的导出 Hom</a><span class="an-en" lang="en">Derived Hom in the Non-Locally-Compact Case</span><code>ex.nonlc-rhom</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>记 <span class="mx">$I$</span> 为任意指标集。则</p><ul><li><span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(\mathbb{R}^{I}, \mathbb{Z}) = 0$</span>；</li><li><span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(\mathbb{Z}^{I}, \mathbb{Z}) = \mathbb{Z} \cdot I$</span>，集中在 0 次。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.rhom-banach-discrete-zero.html">有限维 Banach 到离散群全零</a> <a class="pf" href="../proofs/imp.banach-discrete-nonlc.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ext.html">扩展群 Ext</a></p>
+</li>
+<li class="an" id="prop.rhom-dual-tensor">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.rhom-dual-tensor.html">离散对偶的导出 Hom 与导出张量</a><span class="an-en" lang="en">Derived Hom of the Discrete Dual and Derived Tensor</span><code>prop.rhom-dual-tensor</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是<strong>离散</strong>阿贝尔群，<span class="mx">$T = \mathbb{R}/\mathbb{Z}$</span>。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}\bigl(\operatorname{RHom}_{\mathbb{Z}}(M, T),\ N\bigr) \cong M \otimes^{\mathbf{L}}_{\mathbb{Z}} N[-1].$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.rhom-banach-discrete-zero.html">有限维 Banach 到离散群全零</a> <a class="pf" href="../proofs/imp.banach-discrete-dual-tensor.html" title="证明 · proof">⊢</a> · <a href="../nodes/prop.discrete-cond-rhom-constant.html">离散群的导出 Hom 是常层</a> <a class="pf" href="../proofs/imp.discrete-cond-dual-tensor.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ext.html">扩展群 Ext</a> · <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a></p>
+</li>
+<li class="an" id="prop.rhom-zs-sections">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.rhom-zs-sections.html">Stonean 空间上自由模的导出 Hom</a><span class="an-en" lang="en">Derived Hom of Free Modules over Stonean Spaces</span><code>prop.rhom-zs-sections</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是 <strong>Stonean</strong> 空间，<span class="mx">$N$</span> 是凝聚态阿贝尔群。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}\bigl(\mathbb{Z}[S],\ N\bigr) \;\cong\; N(S)$$</div><p>（右边理解为集中在 <span class="mx">$0$</span> 次的复形，即高次 Ext 全为零）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <a class="pf" href="../proofs/imp.section-formula-free.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> · <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+<li class="an" id="ex.chaus-banach-rhom">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.chaus-banach-rhom.html">紧空间对实 Banach 空间的导出 Hom</a><span class="an-en" lang="en">Derived Hom from Compact Spaces to Real Banach Spaces</span><code>ex.chaus-banach-rhom</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是紧 Hausdorff 空间、<span class="mx">$N$</span> 是实 Banach 空间。则 <span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(\mathbb{Z} \cdot S,\ N) \cong C(S, N)$</span>，集中在 <strong>0 次</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.rhom-zs-sections.html">Stonean 空间上自由模的导出 Hom</a> <a class="pf" href="../proofs/imp.rhom-zs-chaus.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> · <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a></p>
+</li>
+<li class="an" id="prop.dual-rhom-characterization">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.dual-rhom-characterization.html">Pontryagin 对偶的导出 Hom 刻画</a><span class="an-en" lang="en">Pontryagin Dual as a Derived Hom</span><code>prop.dual-rhom-characterization</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>局部紧 Hausdorff 阿贝尔群</strong>，<span class="mx">$M^{\vee}$</span> 是它的 Pontryagin 对偶。则</p><ul><li>一般地 <span class="mx">$M^{\vee} \cong \operatorname{RHom}_{\mathbb{Z}}(M, T)$</span>；</li><li>若 <span class="mx">$M$</span> <strong>紧</strong>，则 <span class="mx">$M^{\vee} \cong \operatorname{RHom}_{\mathbb{Z}}(M, \mathbb{Z})[1]$</span>；</li><li>若 <span class="mx">$M$</span> 是（有限维实）<strong>Banach 空间</strong>，则 <span class="mx">$M^{\vee} \cong \operatorname{RHom}_{\mathbb{Z}}(M, \mathbb{R})$</span>。</li></ul><p>其中 <span class="mx">$T = \mathbb{R}/\mathbb{Z}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.rhom-dual-tensor.html">离散对偶的导出 Hom 与导出张量</a> <a class="pf" href="../proofs/imp.dual-tensor-pontryagin.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pontryagin-dual.html">Pontryagin 对偶</a> · <a href="../nodes/def.ext.html">扩展群 Ext</a></p>
+</li>
+<li class="an" id="prop.stonean-cond-acyclic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.stonean-cond-acyclic.html">Stonean 上凝聚阿贝尔群零调</a><span class="an-en" lang="en">Stonean acyclic</span><code>prop.stonean-cond-acyclic</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是 <strong>Stonean 空间</strong>（极不连通的紧 Hausdorff 空间），<span class="mx">$M$</span> 是凝聚态阿贝尔群。则对一切 <span class="mx">$n &gt; 0$</span></p><div class="mx mx-d">$$H^{n}_{\mathrm{cond}}(S,\ M) = 0.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.rhom-zs-sections.html">Stonean 空间上自由模的导出 Hom</a> <a class="pf" href="../proofs/imp.free-rhom-acyclic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> · <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> · <a href="../nodes/def.sheaf-cohomology.html">层上同调</a></p>
+</li>
+<li class="an" id="table.rhom-zrt">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/table.rhom-zrt.html">Z、R、T 的导出 Hom 计算表</a><span class="an-en" lang="en">Table of Derived Hom for Z, R and T</span><code>table.rhom-zrt</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>下表列出 <span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(M, N)$</span>（行是 <span class="mx">$M$</span>、列是 <span class="mx">$N$</span>）：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.rhom-zs-sections.html">Stonean 空间上自由模的导出 Hom</a> <a class="pf" href="../proofs/imp.table-from-free.html" title="证明 · proof">⊢</a> · <a href="../nodes/prop.rhom-banach-discrete-zero.html">有限维 Banach 到离散群全零</a> <a class="pf" href="../proofs/imp.table-from-banach.html" title="证明 · proof">⊢</a> · <a href="../nodes/prop.rhom-chaus-banach-zero.html">紧 Haus 到实 Banach 全零</a> <a class="pf" href="../proofs/imp.table-from-chaus.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ext.html">扩展群 Ext</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">21</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.section-formula-free.html">imp.section-formula-free</a> <span class="pf-rel"><a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <span class="op">⟹</span> <a href="../nodes/prop.rhom-zs-sections.html">Stonean 空间上自由模的导出 Hom</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.section-formula-condset.html">imp.section-formula-condset</a> <span class="pf-rel"><a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <span class="op">⟹</span> <a href="../nodes/cor.ext-cond-set-section.html">Ext 的截面公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.free-rhom-acyclic.html">imp.free-rhom-acyclic</a> <span class="pf-rel"><a href="../nodes/prop.rhom-zs-sections.html">Stonean 空间上自由模的导出 Hom</a> <span class="op">⟹</span> <a href="../nodes/prop.stonean-cond-acyclic.html">Stonean 上凝聚阿贝尔群零调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.free-powers-acyclic.html">imp.free-powers-acyclic</a> <span class="pf-rel"><a href="../nodes/prop.rhom-ze-powers.html">离散空间上自由模的导出 Hom</a> <span class="op">⟹</span> <a href="../nodes/prop.condab-discrete-acyclic.html">离散空间上零调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rhom-zs-chaus.html">imp.rhom-zs-chaus</a> <span class="pf-rel"><a href="../nodes/prop.rhom-zs-sections.html">Stonean 空间上自由模的导出 Hom</a> <span class="op">⟹</span> <a href="../nodes/ex.chaus-banach-rhom.html">紧空间对实 Banach 空间的导出 Hom</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.banach-discrete-dual-tensor.html">imp.banach-discrete-dual-tensor</a> <span class="pf-rel"><a href="../nodes/prop.rhom-banach-discrete-zero.html">有限维 Banach 到离散群全零</a> <span class="op">⟹</span> <a href="../nodes/prop.rhom-dual-tensor.html">离散对偶的导出 Hom 与导出张量</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.table-from-free.html">imp.table-from-free</a> <span class="pf-rel"><a href="../nodes/prop.rhom-zs-sections.html">Stonean 空间上自由模的导出 Hom</a> <span class="op">⟹</span> <a href="../nodes/table.rhom-zrt.html">Z、R、T 的导出 Hom 计算表</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.table-from-banach.html">imp.table-from-banach</a> <span class="pf-rel"><a href="../nodes/prop.rhom-banach-discrete-zero.html">有限维 Banach 到离散群全零</a> <span class="op">⟹</span> <a href="../nodes/table.rhom-zrt.html">Z、R、T 的导出 Hom 计算表</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.table-from-chaus.html">imp.table-from-chaus</a> <span class="pf-rel"><a href="../nodes/prop.rhom-chaus-banach-zero.html">紧 Haus 到实 Banach 全零</a> <span class="op">⟹</span> <a href="../nodes/table.rhom-zrt.html">Z、R、T 的导出 Hom 计算表</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.connected-lc-ext.html">imp.connected-lc-ext</a> <span class="pf-rel"><a href="../nodes/thm.lc-ext-vanishing.html">局部紧阿贝尔群高次 Ext 消失</a> <span class="op">⟹</span> <a href="../nodes/ex.connected-lc-ext.html">连通局部紧到离散只剩 Ext一次</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.discrete-cond-dual-tensor.html">imp.discrete-cond-dual-tensor</a> <span class="pf-rel"><a href="../nodes/prop.discrete-cond-rhom-constant.html">离散群的导出 Hom 是常层</a> <span class="op">⟹</span> <a href="../nodes/prop.rhom-dual-tensor.html">离散对偶的导出 Hom 与导出张量</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dual-tensor-pontryagin.html">imp.dual-tensor-pontryagin</a> <span class="pf-rel"><a href="../nodes/prop.rhom-dual-tensor.html">离散对偶的导出 Hom 与导出张量</a> <span class="op">⟹</span> <a href="../nodes/prop.dual-rhom-characterization.html">Pontryagin 对偶的导出 Hom 刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.banach-discrete-nonlc.html">imp.banach-discrete-nonlc</a> <span class="pf-rel"><a href="../nodes/prop.rhom-banach-discrete-zero.html">有限维 Banach 到离散群全零</a> <span class="op">⟹</span> <a href="../nodes/ex.nonlc-rhom.html">非局部紧情形的导出 Hom</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.stone-constant-dyckhoff.html">imp.stone-constant-dyckhoff</a> <span class="pf-rel"><a href="../nodes/lem.stone-constant-acyclic.html">Stone 上常系数零调</a> <span class="op">⟹</span> <a href="../nodes/thm.dyckhoff.html">局部紧上凝聚态＝层上同调</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.condab-quotient-r-disc.html">imp.condab-quotient-r-disc</a> <span class="pf-rel"><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.condab-quotient-r-disc.html">R/R_disc 在 Stone 上的截面</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.discrete-cond-rhom-constant.html">imp.discrete-cond-rhom-constant</a> <span class="pf-rel"><a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">+</span> <a href="../nodes/prop.rhom-ze-powers.html">离散空间上自由模的导出 Hom</a> <span class="op">⟹</span> <a href="../nodes/prop.discrete-cond-rhom-constant.html">离散群的导出 Hom 是常层</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rhom-ze-powers.html">imp.rhom-ze-powers</a> <span class="pf-rel"><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.rhom-ze-powers.html">离散空间上自由模的导出 Hom</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.stone-constant-acyclic.html">imp.stone-constant-acyclic</a> <span class="pf-rel"><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/lem.stone-constant-acyclic.html">Stone 上常系数零调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ext-stonean-section.html">imp.ext-stonean-section</a> <span class="pf-rel"><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.derived-category.html">导出范畴</a> <span class="op">+</span> <a href="../nodes/lem.stonean-projective.html">Stonean 给出有限表现投射对象</a> <span class="op">+</span> <a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/thm.condab-ab.html">凝聚态阿贝尔群满足 AB6 与 AB4*</a> <span class="op">⟹</span> <a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rhom-chaus-banach-zero.html">imp.rhom-chaus-banach-zero</a> <span class="pf-rel"><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/def.derived-category.html">导出范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.rhom-chaus-banach-zero.html">紧 Haus 到实 Banach 全零</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lc-ext-vanishing.html">imp.lc-ext-vanishing</a> <span class="pf-rel"><a href="../nodes/def.locally-compact-space.html">局部紧空间</a> <span class="op">+</span> <a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.derived-category.html">导出范畴</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/thm.lc-ext-vanishing.html">局部紧阿贝尔群高次 Ext 消失</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cond.ss.html">← Breen–Deligne 谱序列</a><a href="./">目录 Atlas</a><a href="cond.solid.html">固态阿贝尔群 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>面积形式的整体选取 可定向 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：曲面与参数化 + 面积元 ⟹ R³ 中的可定向曲面。设 S 被参数化族 {rα} 覆盖。 每张卡上有单位法向 nα = (ru× rv)/lVert ru× rvrVert 与面积形式 ω^1α∧ω^2α 。 （ ⟸ ） 若有整体单位法向 n ：在每张卡上 n = εαnα ，而…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-area-orientation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.surface.html#proofs">曲面论</a><span class="sep">›</span><span aria-current="page">imp.tu-area-orientation</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-area-orientation</code></p>
+  <h1>面积形式的整体选取 <span class="mx">$\iff$</span> 可定向</h1>
+  <p class="pf-rel big"><a href="../nodes/def.regular-surface.html">曲面与参数化</a> <span class="op">+</span> <a href="../nodes/def.area-element.html">面积元</a> <span class="op">⟹</span> <a href="../nodes/def.orientable-surface.html">R³ 中的可定向曲面</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.regular-surface.html">曲面与参数化</a> <span class="an-en" lang="en">Regular Surface and Gauss Map</span> <code>def.regular-surface</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{2}$</span> 是开集，<span class="mx">$r\colon U \to \mathbb{R}^{3}$</span> 是 <span class="mx">$C^{2}$</span> 映射，记 <span class="mx">$r_{u} := \partial r/\partial u$</span>、<span class="mx">$r_{v} := \partial r/\partial v$</span>。若处处有</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.area-element.html">面积元</a> <span class="an-en" lang="en">Area Element</span> <code>def.area-element</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给曲面装一把量面积的尺 —— 把参数域里的小矩形映成切平面上的小平行四边形，用它的面积当权重。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.orientable-surface.html">R³ 中的可定向曲面</a> <span class="an-en" lang="en">Orientable Surface</span> <code>def.orientable-surface</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：判断能不能在整张曲面上连续地选一个「正面」—— 这决定了面积元的符号、整体法向与 Gauss 映射的存在，以及 Stokes 型公式能否写下来。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$S$</span> 被参数化族 <span class="mx">$\{r_{\alpha}\}$</span> 覆盖。</p><p>每张卡上有单位法向 <span class="mx">$n_{\alpha} = (r_{u}\times r_{v})/\lVert r_{u}\times r_{v}\rVert$</span> 与面积形式 <span class="mx">$\omega^{1}_{\alpha}\wedge\omega^{2}_{\alpha}$</span>。</p><p><strong>（<span class="mx">$\Longleftarrow$</span>）</strong> 若有整体单位法向 <span class="mx">$n$</span>：在每张卡上 <span class="mx">$n = \varepsilon_{\alpha}n_{\alpha}$</span>，而 <span class="mx">$\varepsilon_{\alpha}$</span> 在连通重叠处连续且只取 <span class="mx">$\pm1$</span>，故为常数。</p><p>把每张卡的面积形式乘上 <span class="mx">$\varepsilon_{\alpha}$</span>，就得到一个整体不换号的 <span class="mx">$2$</span>-形式，于是参数变换的 Jacobi 行列式处处同号 —— 可定向。</p><p><strong>（<span class="mx">$\Longrightarrow$</span>）</strong> 若有 Jacobi 行列式恒 <span class="mx">$&gt;0$</span> 的图册：各卡的 <span class="mx">$n_{\alpha}$</span> 在重叠处相等（Jacobi <span class="mx">$&gt;0$</span> 意味着 <span class="mx">$r_{u}\times r_{v}$</span> 的定向一致），把它们拼起来就是一个连续的整体单位法向 <span class="mx">$n$</span>；等价地，面积形式可以整体选取。∎</p><p>⭐ 所以「可定向」有三种等价说法：整体单位法向、Jacobi 同号的图册、整体不换号的面积形式。它们说的是同一件事，用哪一条取决于手头有什么。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-area-orientation">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.orientable-surface.html#e-imp.tu-area-orientation">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.surface.html#proofs">曲面论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-area-orientation.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

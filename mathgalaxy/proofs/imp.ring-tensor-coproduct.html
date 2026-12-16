@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.ring-tensor-coproduct · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：环 + 张量积 + 环同态 ⟹ 交换环的纤维余积是张量积。证明（验证推出的泛性质）。 记 D := B⊗A C ， β : B→ D 、 γ : C→ D 为 b↦ b⊗ 1 、 c↦ 1⊗ c 。 方块交换： β(a· 1B) = a⊗ 1 = 1⊗ a· 1 = γ(a· 1C…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ring-tensor-coproduct.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.structures.html#proofs">代数结构</a><span class="sep">›</span><span aria-current="page">imp.ring-tensor-coproduct</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ring-tensor-coproduct</code></p>
+  <h1><a href="../nodes/def.ring.html">环</a> <span class="op">+</span> <a href="../nodes/def.tensor-module.html">张量积</a> <span class="op">+</span> <a href="../nodes/def.ring-hom.html">环同态</a> <span class="op">⟹</span> <a href="../nodes/prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.ring.html">环</a> <span class="op">+</span> <a href="../nodes/def.tensor-module.html">张量积</a> <span class="op">+</span> <a href="../nodes/def.ring-hom.html">环同态</a> <span class="op">⟹</span> <a href="../nodes/prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ring.html">环</a> <span class="an-en" lang="en">Ring</span> <code>def.ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$A$</span> 上的两个<strong>二元运算</strong>。称 <span class="mx">$(A, +, \cdot)$</span> 是一个<strong>环</strong>，当且仅当：</p><ul><li><span class="mx">$(A, +)$</span> 是<strong>阿贝尔群</strong>；</li><li><span class="mx">$(A, \cdot)$</span> 满足<strong>结合律</strong>（不要求单位元，也不要求交换）；</li><li><strong>分配律</strong> <span class="mx">$a(b + c) = ab + ac$</span>、<span class="mx">$(a + b)c = ac + bc$</span> 成立。</li></ul><p>乘法还交换的环叫<strong>交换环</strong>；再要求有乘法单位元 <span class="mx">$1 \ne 0$</span> 的环叫<strong>含幺环</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tensor-module.html">张量积</a> <span class="an-en" lang="en">Tensor Product of Modules</span> <code>def.tensor-module</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$M$</span> 是右 <span class="mx">$R$</span>-模、<span class="mx">$N$</span> 是左 <span class="mx">$R$</span>-模。取以 <span class="mx">$M \times N$</span> 为基的自由阿贝尔群 <span class="mx">$F := \mathbb{Z}^{(M \times N)}$</span>，令 <span class="mx">$K \subseteq F$</span> 是由形如</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ring-hom.html">环同态</a> <span class="an-en" lang="en">Ring homomorphism</span> <code>def.ring-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$R, S$</span> 是含幺环。映射 <span class="mx">$f : R \to S$</span> 称为<strong>环同态</strong>，若 <span class="mx">$f(a+b) = f(a)+f(b), \qquad f(ab) = f(a)f(b), \qquad f(1_R) = 1_S$</span> 对一切 <span class="mx">$a, b \in R$</span> 成立。</p><p><strong>核</strong> <span class="mx">$\ker f := \{\, a \in R : f(a) = 0 \,\}$</span> 是 <span class="mx">$R$</span> 的<strong>理想</strong>；<strong>像</strong> <span class="mx">$\operatorname{im} f$</span> 是 <span class="mx">$S$</span> 的子环。<span class="mx">$f$</span> 单当且仅当 <span class="mx">$\ker f = 0$</span>；双射的环同态叫<strong>同构</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ring-tensor-coproduct.html">交换环的纤维余积是张量积</a> <span class="an-en" lang="en">Fiber Coproducts of Commutative Rings Are Tensor Products</span> <code>prop.ring-tensor-coproduct</code>
+  <div class="an-stm"><p>在<strong>交换环</strong>范畴里，沿 <span class="mx">$A \to B$</span>、<span class="mx">$A \to C$</span> 的<strong>纤维余积</strong>（推出）是 <span class="mx">$B \otimes_{A} C$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（验证推出的泛性质）。</strong> 记 <span class="mx">$D := B\otimes_{A} C$</span>，<span class="mx">$\beta : B\to D$</span>、<span class="mx">$\gamma : C\to D$</span> 为 <span class="mx">$b\mapsto b\otimes 1$</span>、<span class="mx">$c\mapsto 1\otimes c$</span>。</p><ul><li><strong>方块交换</strong>：<span class="mx">$\beta(a\cdot 1_{B}) = a\otimes 1 = 1\otimes a\cdot 1 = \gamma(a\cdot 1_{C})$</span>，即 <span class="mx">$\beta\circ(A\to B) = \gamma\circ(A\to C)$</span> ✓；</li><li><strong>泛性质</strong>：任给交换环 <span class="mx">$E$</span> 与同态 <span class="mx">$f : B\to E$</span>、<span class="mx">$g : C\to E$</span> 使 <span class="mx">$f|_{A} = g|_{A}$</span>，定义</li></ul><div class="mx mx-d">$$\varphi\Bigl(\sum_{k} b_{k}\otimes c_{k}\Bigr) := \sum_{k} f(b_{k})\,g(c_{k}) \in E .$$</div><p>它是<strong>良定义</strong>的：<span class="mx">$\otimes$</span> 的双线性关系逐条被 <span class="mx">$f,g$</span> 的乘法性与 <span class="mx">$f|_{A}=g|_{A}$</span> 满足（例如 <span class="mx">$ab\otimes c - b\otimes ac \mapsto f(ab)g(c)-f(b)g(ac) = f(a)f(b)g(c) - f(b)g(a)g(c) = 0$</span>）✓；</p><p>由交换性 <span class="mx">$\varphi$</span> 是环同态 ✓；</p><p>且 <span class="mx">$\varphi\beta = f$</span>、<span class="mx">$\varphi\gamma = g$</span> ✓。</p><ul><li><strong>唯一性</strong>：<span class="mx">$D$</span> 由 <span class="mx">$\beta(B)\cup\gamma(C)$</span> 生成（<span class="mx">$b\otimes c = \beta(b)\gamma(c)$</span>），故在两个生成块上定死就唯一 ✓。</li></ul><p>于是 <span class="mx">$D$</span> 满足推出的泛性质，即 <span class="mx">$B\otimes_{A}C = B\coprod_{A} C$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ring-tensor-coproduct">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ring-tensor-coproduct.html#e-imp.ring-tensor-coproduct">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.structures.html#proofs">代数结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ring-tensor-coproduct.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

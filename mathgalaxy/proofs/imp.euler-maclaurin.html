@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Euler–Maclaurin 公式：逐区间分部积分再望远镜 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：伯努利数 + 分部积分 + Riemann 可积 ⟹ 欧拉–麦克劳林公式。记 Pn(x)=Bn({x}) （周期 Bernoulli 多项式），则 P1(x)={x}-frac12 ，且对 n≥2 ， Pn'=nPn-1 （整数点外）， Pn 在整数点连续。 第一步：在 [k,k+…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.euler-maclaurin.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.euler-maclaurin</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.euler-maclaurin</code></p>
+  <h1>Euler–Maclaurin 公式：逐区间分部积分再望远镜</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bernoulli-number.html">伯努利数</a> <span class="op">+</span> <a href="../nodes/prop.integration-by-parts.html">分部积分</a> <span class="op">+</span> <a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-maclaurin.html">欧拉–麦克劳林公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bernoulli-number.html">伯努利数</a> <span class="an-en" lang="en">Bernoulli number</span> <code>def.bernoulli-number</code>
+  <div class="an-stm"><p><strong>Bernoulli 数</strong> <span class="mx">$B_n$</span> 由 <span class="mx">$B_0=1$</span> 与递推</p><div class="mx mx-d">$$\sum_{k=0}^{n}\binom{n+1}{k}B_k=0\qquad(n\ge1)$$</div><p>确定。等价地，作为形式幂级数（<a class="pn-xlink" data-xlink="def.formal-power-series" href="#" title="def.formal-power-series">形式幂级数</a>）</p><div class="mx mx-d">$$\frac{t}{e^t-1}=\sum_{n\ge0}B_n\frac{t^n}{n!}.$$</div><p>前几项：<span class="mx">$B_0=1$</span>，<span class="mx">$B_1=-\tfrac12$</span>，<span class="mx">$B_2=\tfrac16$</span>，<span class="mx">$B_3=0$</span>，<span class="mx">$B_4=-\tfrac1{30}$</span>，<span class="mx">$B_6=\tfrac1{42}$</span>；且 <span class="mx">$B_{2k+1}=0$</span> 对 <span class="mx">$k\ge1$</span>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integration-by-parts.html">分部积分</a> <span class="an-en" lang="en">Integration by Parts</span> <code>prop.integration-by-parts</code>
+  <div class="an-stm"><p>设 <span class="mx">$F, G : [a, b] \to \mathbb{R}$</span> 可导、<span class="mx">$F', G'$</span> 可积。则</p><div class="mx mx-d">$$\int_a^b F G' = F(b)G(b) - F(a)G(a) - \int_a^b F' G$$</div><p>（写成惯用的形式：<span class="mx">$\int_a^b u\,dv = uv\bigr|_a^b - \int_a^b v\,du$</span>。）</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="an-en" lang="en">Riemann Integrable Function</span> <code>def.riemann-integrable</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。称 <span class="mx">$f$</span> <strong>Riemann 可积</strong>，当且仅当存在实数 <span class="mx">$I$</span> 使</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists \delta &gt; 0 :\ \|P\| &lt; \delta \implies \bigl| S(f, P, \xi) - I \bigr| &lt; \varepsilon$$</div><p>对<strong>任意</strong>分割 <span class="mx">$P$</span> 与<strong>任意</strong>标记 <span class="mx">$\xi$</span> 成立。此时 <span class="mx">$I$</span> 唯一，记作</p><div class="mx mx-d">$$I = \int_a^b f = \int_a^b f(x)\,dx$$</div><p>约定 <span class="mx">$\int_b^a f := -\int_a^b f$</span>，<span class="mx">$\int_a^a f := 0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.euler-maclaurin.html">欧拉–麦克劳林公式</a> <span class="an-en" lang="en">Euler–Maclaurin formula</span> <code>thm.euler-maclaurin</code>
+  <div class="an-stm"><p>设 <span class="mx">$f\in C^{2m}[a,b]$</span>，<span class="mx">$a&lt;b$</span> 为整数。记 <span class="mx">$B_n(\{x\})$</span> 为周期 Bernoulli 多项式（<span class="mx">$B_1(\{x\})=\{x\}-\tfrac12$</span>）。则</p><div class="mx mx-d">$$\sum_{k=a}^{b}f(k)=\int_a^b f(x)\,dx+\frac{f(a)+f(b)}{2}+\sum_{r=1}^{m}\frac{B_{2r}}{(2r)!}\bigl(f^{(2r-1)}(b)-f^{(2r-1)}(a)\bigr)+R_m,$$</div><p>其中余项</p><div class="mx mx-d">$$R_m=-\int_a^b\frac{B_{2m}(\{x\})}{(2m)!}\,f^{(2m)}(x)\,dx .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$P_n(x)=B_n(\{x\})$</span>（周期 Bernoulli 多项式），则 <span class="mx">$P_1(x)=\{x\}-\frac12$</span>，且对 <span class="mx">$n\ge2$</span>，<span class="mx">$P_n'=nP_{n-1}$</span>（整数点外），<span class="mx">$P_n$</span> 在整数点连续。 <strong>第一步</strong>：在 <span class="mx">$[k,k+1]$</span> 上分部积分（<a class="pn-xlink" data-xlink="prop.integration-by-parts" href="#" title="prop.integration-by-parts">分部积分</a>，<span class="mx">$f\in C^{2m}$</span> 故可积），</p><div class="mx mx-d">$$\int_k^{k+1}P_1(x)f'(x)\,dx=\Bigl[P_1f\Bigr]_k^{k+1}-\int_k^{k+1}P_1'f=\frac{f(k+1)+f(k)}{2}-\int_k^{k+1}f .$$</div><p>（<span class="mx">$P_1$</span> 在整数点的跳跃贡献恰为端点值。）移项得</p><div class="mx mx-d">$$f(k)=\int_k^{k+1}f(x)\,dx+\frac{f(k)-f(k+1)}{2}+\int_k^{k+1}P_1(x)f'(x)\,dx .$$</div><p><strong>第二步</strong>：对 <span class="mx">$k=a,\ldots,b-1$</span> 求和，左端加 <span class="mx">$f(b)$</span> 后得</p><div class="mx mx-d">$$\sum_{k=a}^{b}f(k)=\int_a^bf(x)\,dx+\frac{f(a)+f(b)}{2}+\int_a^bP_1(x)f'(x)\,dx .$$</div><p><strong>第三步（归纳）</strong>：设已有 <span class="mx">$\int_a^bP_{2r-1}f^{(2r-1)}=\frac{B_{2r}}{(2r)!}\bigl(f^{(2r-1)}(b)-f^{(2r-1)}(a)\bigr)-\int_a^b\frac{P_{2r}}{(2r)!}f^{(2r)}$</span>。用 <span class="mx">$P_{2r}'=2rP_{2r-1}$</span> 与 <span class="mx">$P_{2r}$</span> 在整数点连续，逐区间分部积分并求和，边界项只剩 <span class="mx">$a,b$</span> 两端，得 <span class="mx">$2r$</span> 阶项与下一阶余项。归纳到 <span class="mx">$2m$</span> 即得公式与余项。 <strong><span class="mx">$m=1$</span> 检验</strong>：<span class="mx">$f=x^2$</span>、<span class="mx">$[0,2]$</span>：左端 <span class="mx">$0+1+4=5$</span>；右端 <span class="mx">$\frac83+2+\frac1{12}(4-0)=5$</span>，<span class="mx">$R_1=-\int_0^2\frac{P_2}{2}\cdot2\,dx=0$</span>（<span class="mx">$P_2$</span> 在一个周期上积分为零）。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.euler-maclaurin">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.euler-maclaurin.html#e-imp.euler-maclaurin">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.euler-maclaurin.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>良序定理 任意两个基数可比 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：良序定理 ⟹ 基数可比定理。设 A 、 B 是任意两个集合。 ① 良序化。 由良序定理， A 上有一个良序 ≼A 、 B 上有一个良序 ≼B 。 ② 换成序数。 每个良序集序同构于唯一的一个序数，记作 α 、 β 。于是只需比较两个序数。 ③ 序数可比。 对任意两个序数 α 、 β…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cardinal-comparable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.cardinal.html#proofs">基数与等势</a><span class="sep">›</span><span aria-current="page">imp.cardinal-comparable</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cardinal-comparable</code></p>
+  <h1>良序定理 <span class="mx">$\implies$</span> 任意两个基数可比</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.wellordering.html">良序定理</a> <span class="op">⟹</span> <a href="../nodes/thm.cardinal-comparable.html">基数可比定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.wellordering.html">良序定理</a> <span class="an-en" lang="en">Well-ordering theorem</span> <code>thm.wellordering</code>
+  <div class="an-stm"><p>每个集合都能被赋予一个良序：对任何集合 <span class="mx">$X$</span>，都存在 <span class="mx">$X$</span> 上的良序关系 <span class="mx">$\preceq$</span>。</p><p>换句话说：任何集合 <span class="mx">$X$</span> 都与某个序数等势。</p><p>特别地，每个集合都有基数；实数集上存在良序（但这个良序无法被显式写出）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cardinal-comparable.html">基数可比定理</a> <span class="an-en" lang="en">Comparability of cardinals</span> <code>thm.cardinal-comparable</code>
+  <div class="an-stm"><p>在<strong>选择公理</strong>下：对任意两个集合 <span class="mx">$A$</span>、<span class="mx">$B$</span>，必有 <span class="mx">$\#A \le \#B$</span> 或 <span class="mx">$\#B \le \#A$</span>。</p><p>即任意两个基数都可以比较大小。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$A$</span>、<span class="mx">$B$</span> 是任意两个集合。</p><p><strong>① 良序化。</strong> 由<strong>良序定理</strong>，<span class="mx">$A$</span> 上有一个良序 <span class="mx">$\preceq_A$</span>、<span class="mx">$B$</span> 上有一个良序 <span class="mx">$\preceq_B$</span>。</p><p><strong>② 换成序数。</strong> 每个良序集序同构于唯一的一个序数，记作 <span class="mx">$\alpha$</span>、<span class="mx">$\beta$</span>。于是只需比较两个序数。</p><p><strong>③ 序数可比。</strong> 对任意两个序数 <span class="mx">$\alpha$</span>、<span class="mx">$\beta$</span>，总有 <span class="mx">$\alpha \in \beta$</span>、<span class="mx">$\alpha = \beta$</span>、<span class="mx">$\beta \in \alpha$</span> 三者之一成立（这一步是序数理论的基本事实，用的是良序性）。</p><ul><li>若 <span class="mx">$\alpha \subseteq \beta$</span>：序同构给出单射 <span class="mx">$A \to B$</span>，于是 <span class="mx">$\#A \le \#B$</span>；</li><li>若 <span class="mx">$\beta \subseteq \alpha$</span>：同理 <span class="mx">$\#B \le \#A$</span>。</li></ul><p>所以必有 <span class="mx">$\#A \le \#B$</span> 或 <span class="mx">$\#B \le \#A$</span>。<span class="mx">$\blacksquare$</span></p><blockquote>反过来说：<strong>基数可比定理 <span class="mx">$\implies$</span> 良序定理</strong>（取 <span class="mx">$A$</span>、<span class="mx">$B$</span> 中能单射进另一个的那个方向，可以良序化较小的集合，再把良序搬到较大集合上）。所以它与 AC、良序定理、佐恩引理是同一件事。</blockquote></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cardinal-comparable">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.cardinal-comparable.html#e-imp.cardinal-comparable">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.cardinal.html#proofs">基数与等势 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cardinal-comparable.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

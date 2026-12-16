@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>算子版谱定理 矩阵版谱定理（实对称） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="等价（equivalence）：谱定理（矩阵版） ⟹ 谱定理（实对称）。设 A 实对称，它定义 ℝ^n （标准正交基）上的自伴算子 T 。谱定理给 T 的一组标准正交特征基 u1,…,un ，以它们为列得正交矩阵 Q ；由 T ui = λi ui 得 AQ = QΛ ，即 Q^mathsfTAQ = Λ 为实对…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.ln-spectral-old.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">dep.ln-spectral-old</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="equivalence">
+  <p class="eyebrow"><span class="kb">等价</span> <span lang="en">equivalence</span> · <code>dep.ln-spectral-old</code></p>
+  <h1>算子版谱定理 <span class="mx">$\iff$</span> 矩阵版谱定理（实对称）</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.spectral-matrix.html">谱定理（矩阵版）</a> <span class="op">⟺</span> <a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a></p>
+  
+</header>
+<section class="sec"><h2>两端 · The two sides</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.spectral-matrix.html">谱定理（矩阵版）</a> <span class="an-en" lang="en">Spectral Theorem (Matrices)</span> <code>thm.spectral-matrix</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把两条已有的算子版谱定理（<a class="pn-xlink" data-xlink="thm.spectral-theorem" href="#" title="thm.spectral-theorem">谱定理（实对称）</a> 实对称、<a class="pn-xlink" data-xlink="cor.spectral-normal" href="#" title="cor.spectral-normal">谱定理（复正规）</a> 复正规）落到<strong>矩阵</strong>上，并给出精确的充要条件。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="an-en" lang="en">Spectral theorem for real symmetric operators</span> <code>thm.spectral-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维<strong>实</strong>内积空间，<span class="mx">$T : V \to V$</span> <strong>自伴</strong>（即实对称）。则存在 <span class="mx">$V$</span> 的<strong>标准正交基</strong>，使 <span class="mx">$T$</span> 在其中是对角阵：</p><div class="mx mx-d">$$V = E_{\lambda_1} \oplus \cdots \oplus E_{\lambda_m}$$</div><p>（这些特征子空间<strong>两两正交</strong>。）</p><p>并且所有特征值 <span class="mx">$\lambda_i$</span> <strong>都是实数</strong>。矩阵形式：实对称矩阵 <span class="mx">$A$</span> 存在正交矩阵 <span class="mx">$Q$</span> 使 <span class="mx">$Q^{\mathsf{T}} A Q = \operatorname{diag}(\lambda_1, \ldots, \lambda_n)$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><h3 class="proof-label">算子版 $\implies$ 矩阵版</h3><p>设 <span class="mx">$A$</span> 实对称，它定义 <span class="mx">$\mathbb{R}^{n}$</span>（标准正交基）上的自伴算子 <span class="mx">$T$</span>。谱定理给 <span class="mx">$T$</span> 的一组标准正交特征基 <span class="mx">$u_1,\ldots,u_n$</span>，以它们为列得正交矩阵 <span class="mx">$Q$</span>；由 <span class="mx">$T u_i = \lambda_i u_i$</span> 得 <span class="mx">$AQ = Q\Lambda$</span>，即 <span class="mx">$Q^{\mathsf{T}}AQ = \Lambda$</span> 为实对角阵。</p></div><div class="proof"><h3 class="proof-label">矩阵版 $\implies$ 算子版</h3><p>设 <span class="mx">$V$</span> 有限维实内积空间、<span class="mx">$T$</span> 自伴。取标准正交基把 <span class="mx">$T$</span> 写成实对称矩阵 <span class="mx">$A$</span>；矩阵版给正交 <span class="mx">$Q$</span> 使 <span class="mx">$Q^{\mathsf{T}}AQ = \Lambda$</span>。<span class="mx">$Q$</span> 的列是 <span class="mx">$V$</span> 的一组标准正交基，且 <span class="mx">$AQ = Q\Lambda$</span> 说明第 <span class="mx">$i$</span> 列是特征值 <span class="mx">$\lambda_i$</span> 的特征向量 —— 这就是谱定理要的特征基，特征值全实由 <span class="mx">$\Lambda$</span> 直接读出。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两条是同一件事的算子语言与矩阵语言；关键一步「在标准正交基下取矩阵」在两个方向上都可逆。原记 analogy，FIX-065 改 equivalence 并补双向推导。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.ln-spectral-old">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.spectral-theorem.html#e-dep.ln-spectral-old">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.ln-spectral-old.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>绕数的积分表示 辐角原理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：绕数的积分表示 ⟹ 辐角原理。设 f 在 γ 内部及 γ 上全纯、边界上无零点。则 f'/f 全纯，且 (1)/(2π i)ointγ(f'(z))/(f(z)) dz = ∑j mj n(γ, zj), 其中 zj 是 f 在 γ 内部的零点、 mj 是阶。右端就是绕数：把 f…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e20.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.residue.html#proofs">留数与辐角原理</a><span class="sep">›</span><span aria-current="page">e20.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e20.implication</code></p>
+  <h1>绕数的积分表示 <span class="mx">$\implies$</span> 辐角原理</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> <span class="op">⟹</span> <a href="../nodes/thm.argument-principle.html">辐角原理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> <span class="an-en" lang="en">Integral formula for the winding number</span> <code>prop.winding-integral</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma : [0,1] \to \mathbb{C}$</span> 是分段 <span class="mx">$C^{1}$</span> 的闭曲线，<span class="mx">$a \notin \gamma([0,1])$</span>。则</p><div class="mx mx-d">$$n(\gamma, a) = \frac{1}{2\pi i} \oint_{\gamma} \frac{\mathrm{d}z}{z - a},$$</div><p>特别地右端<strong>总是整数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.argument-principle.html">辐角原理</a> <span class="an-en" lang="en">Argument principle</span> <code>thm.argument-principle</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数沿闭曲线「转了几圈」，正好等于曲线内部的零点个数减去极点个数（都按重数算）—— 数辐角的变化量就等于数零极点。</p><p>设 <span class="mx">$\gamma$</span> 是<strong>正向、简单</strong>的分段光滑闭曲线（逆时针、不自交），<span class="mx">$\Omega$</span> 含 <span class="mx">$\gamma$</span> 及其内部，<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上除有限个极点外全纯，且在 <span class="mx">$\gamma$</span> 上既无零点也无极点。则</p><div class="mx mx-d">$$\frac{1}{2\pi i}\oint_{\gamma} \frac{f'(z)}{f(z)}\,\mathrm{d}z = Z - P = n(f \circ \gamma,\, 0),$$</div><p>其中 <span class="mx">$Z$</span> 是 <span class="mx">$f$</span> 在 <span class="mx">$\gamma$</span> 内部的零点个数（按重数计），<span class="mx">$P$</span> 是极点个数（按阶数计），<span class="mx">$n$</span> 是绕数。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$\gamma$</span> 内部及 <span class="mx">$\gamma$</span> 上全纯、边界上无零点。则 <span class="mx">$f'/f$</span> 全纯，且</p><div class="mx mx-d">$$\frac{1}{2\pi i}\oint_{\gamma}\frac{f'(z)}{f(z)}\,\mathrm{d}z = \sum_{j} m_{j}\, n(\gamma, z_{j}),$$</div><p>其中 <span class="mx">$z_{j}$</span> 是 <span class="mx">$f$</span> 在 <span class="mx">$\gamma$</span> 内部的零点、<span class="mx">$m_{j}$</span> 是阶。<strong>右端就是绕数</strong>：把 <span class="mx">$f \circ \gamma$</span> 看成一条绕 <span class="mx">$0$</span> 的闭曲线，<span class="mx">$\frac{1}{2\pi i}\oint_{f\circ\gamma}\frac{\mathrm{d}w}{w} = n(f\circ\gamma, 0)$</span>，而换元 <span class="mx">$w = f(z)$</span> 正好把左端变成这个积分。再用 <a class="pn-xlink" data-xlink="prop.winding-integral" href="#" title="prop.winding-integral">绕数的积分表示</a> 把它读成整数。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这是「绕数」进入「数零点」的桥：把 <span class="mx">$f$</span> 的零点个数算成 <span class="mx">$f\circ\gamma$</span> 绕 <span class="mx">$0$</span> 的圈数。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e20.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.argument-principle.html#e-e20.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.residue.html#proofs">留数与辐角原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e20.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

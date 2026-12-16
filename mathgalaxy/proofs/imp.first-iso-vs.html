@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>核 / 像 / 商空间 第一同构定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：核与像 + 商空间 ⟹ 第一同构定理（向量空间版）。令 T(v + ker T) := T(v) 。 良定义：若 v + ker T = v' + ker T ，则 v - v' ∈ ker T ，即 T(v - v') = 0 ，由线性得 T(v) = T(v') 。所以 T 只…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.first-iso-vs.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.linmap.html#proofs">线性映射与秩</a><span class="sep">›</span><span aria-current="page">imp.first-iso-vs</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.first-iso-vs</code></p>
+  <h1>核 / 像 / 商空间 <span class="mx">$\implies$</span> 第一同构定理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.kernel-image-vs.html">核与像</a> <span class="op">+</span> <a href="../nodes/def.quotient-vs.html">商空间</a> <span class="op">⟹</span> <a href="../nodes/thm.first-iso-vs.html">第一同构定理（向量空间版）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.kernel-image-vs.html">核与像</a> <span class="an-en" lang="en">Kernel and image</span> <code>def.kernel-image-vs</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to W$</span> 线性。定义</p><div class="mx mx-d">$$\ker T := \{\, v \in V : T(v) = 0 \,\} \subseteq V, \qquad \operatorname{im} T := \{\, T(v) : v \in V \,\} \subseteq W$$</div><p>分别叫 <span class="mx">$T$</span> 的<strong>核</strong>与<strong>像</strong>。两者都是子空间，并且</p><p><span class="mx">$T$</span> <strong>单射</strong>，当且仅当</p><div class="mx mx-d">$$\ker T = \{0\}$$</div><p><span class="mx">$T$</span> <strong>满射</strong>，当且仅当 <span class="mx">$\operatorname{im} T = W$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quotient-vs.html">商空间</a> <span class="an-en" lang="en">Quotient vector space</span> <code>def.quotient-vs</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq V$</span> 是子空间。在 <span class="mx">$V$</span> 上定义等价关系</p><div class="mx mx-d">$$v \sim v' \iff v - v' \in U$$</div><p>等价类 <span class="mx">$v + U := \{\, v + u : u \in U \,\}$</span> 叫 <span class="mx">$U$</span> 的<strong>陪集</strong>。全体陪集记 <span class="mx">$V / U$</span>，在上面定义</p><div class="mx mx-d">$$(v + U) + (v' + U) := (v + v') + U, \qquad c\,(v + U) := (cv) + U$$</div><p>这两条<strong>与代表元的选取无关</strong>（因为 <span class="mx">$U$</span> 是子空间），于是 <span class="mx">$V / U$</span> 成为一个 <span class="mx">$K$</span>-向量空间，叫<strong>商空间</strong>。</p><p>商映射 <span class="mx">$\pi : V \to V/U$</span>、<span class="mx">$v \mapsto v + U$</span> 是满的线性映射，且 <span class="mx">$\ker \pi = U$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.first-iso-vs.html">第一同构定理（向量空间版）</a> <span class="an-en" lang="en">First isomorphism theorem for vector spaces</span> <code>thm.first-iso-vs</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to W$</span> 是线性映射。则</p><div class="mx mx-d">$$\overline{T} : V / \ker T \longrightarrow \operatorname{im} T, \qquad v + \ker T \longmapsto T(v)$$</div><p>是良定义的<strong>线性同构</strong>。特别地</p><div class="mx mx-d">$$V / \ker T \cong \operatorname{im} T$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>令 <span class="mx">$\overline{T}(v + \ker T) := T(v)$</span>。</p><ol><li value="1"><strong>良定义</strong>：若 <span class="mx">$v + \ker T = v' + \ker T$</span>，则 <span class="mx">$v - v' \in \ker T$</span>，即 <span class="mx">$T(v - v') = 0$</span>，由线性得 <span class="mx">$T(v) = T(v')$</span>。所以 <span class="mx">$\overline{T}$</span> 只依赖陪集。</li><li value="2"><strong>线性</strong>：<span class="mx">$\overline{T}\bigl((v + \ker T) + c(v' + \ker T)\bigr) = \overline{T}\bigl((v + cv') + \ker T\bigr) = T(v + cv') = T(v) + cT(v')$</span>。</li><li value="3"><strong>单射</strong>：若 <span class="mx">$\overline{T}(v + \ker T) = 0$</span>，则 <span class="mx">$T(v) = 0$</span>，即 <span class="mx">$v \in \ker T$</span>，于是 <span class="mx">$v + \ker T$</span> 是零陪集。故 <span class="mx">$\ker \overline{T} = \{0\}$</span>，<span class="mx">$\overline{T}$</span> 单。</li><li value="4"><strong>满射</strong>：<span class="mx">$\operatorname{im} \overline{T} = \operatorname{im} T$</span> 由定义直接得到。</li></ol><p>四步齐备，<span class="mx">$\overline{T}$</span> 是线性同构，<span class="mx">$V/\ker T \cong \operatorname{im} T$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>四步的顺序值得记住：<strong>先良定义、再线性、再单、再满</strong>。所有「商掉之后构造映射」的证明都是这个骨架 —— 群、环、模、拓扑空间（商拓扑）一模一样。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.first-iso-vs">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.first-iso-vs.html#e-imp.first-iso-vs">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.linmap.html#proofs">线性映射与秩 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.first-iso-vs.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

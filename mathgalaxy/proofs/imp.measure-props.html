@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>测度 单调 / 次可加 / 上下连续 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：测度 ⟹ 测度的基本性质。设 μ 是测度。 (a) 单调。 设 E ⊆ F 。则 F = E ∪ (F ∖ E) ，两项不交，故 μ (F) = μ (E) + μ (F ∖ E) ≥ μ (E) （取值非负）。 (b) 次可加。 令 Fj = Ej ∖ (E1 ∪ ⋯ ∪ Ej-…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.measure-props.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.measure-props</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.measure-props</code></p>
+  <h1>测度 <span class="mx">$\implies$</span> 单调 / 次可加 / 上下连续</h1>
+  <p class="pf-rel big"><a href="../nodes/def.measure.html">测度</a> <span class="op">⟹</span> <a href="../nodes/prop.measure-basic.html">测度的基本性质</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.measure.html">测度</a> <span class="an-en" lang="en">Measure</span> <code>def.measure</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{M}$</span> 是 <span class="mx">$X$</span> 上的 <span class="mx">$\sigma$</span>代数。函数 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> 是一个<strong>测度</strong>，当且仅当</p><ul><li><strong>(i)</strong>　<span class="mx">$\mu(\emptyset) = 0$</span></li><li><strong>(ii) 可数可加</strong>：若 <span class="mx">$\{E_{j}\}$</span> 是 <span class="mx">$\mathcal{M}$</span> 中两两不交的集合列，则</li></ul><div class="mx mx-d">$$\mu( \bigcup_{j=1}^{\infty} E_j ) = \sum_{j=1}^{\infty} \mu(E_j)$$</div><p><span class="mx">$(X, \mathcal{M}, \mu )$</span> 称为<strong>测度空间</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.measure-basic.html">测度的基本性质</a> <span class="an-en" lang="en">Basic properties of measures</span> <code>prop.measure-basic</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间，以下集合都取自 <span class="mx">$\mathcal{M}$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\mu$</span> 是测度。</p><p><strong>(a) 单调。</strong> 设 <span class="mx">$E \subseteq F$</span>。则 <span class="mx">$F = E \cup (F \setminus E)$</span>，两项不交，故 <span class="mx">$\mu (F) = \mu (E) + \mu (F \setminus E) \ge \mu (E)$</span>（取值非负）。</p><p><strong>(b) 次可加。</strong> 令 <span class="mx">$F_{j} = E_{j} \setminus (E_{1} \cup \cdots \cup E_{j-1})$</span>，则 <span class="mx">$F_{j}$</span> 两两不交、<span class="mx">$\bigcup F_{j} = \bigcup E_{j}$</span> 且 <span class="mx">$F_{j} \subseteq E_{j}$</span>。由可数可加与 (a)，</p><div class="mx mx-d">$$\mu(\bigcup_j E_j) = \mu(\bigcup_j F_j) = \sum_j \mu(F_j) \le \sum_j \mu(E_j)$$</div><p><strong>(c) 下连续。</strong> 设 <span class="mx">$E_{1} \subseteq E_{2} \subseteq \cdots$</span>。</p><p>令 <span class="mx">$A_{1} = E_{1}$</span>，<span class="mx">$A_{j} = E_{j} \setminus E_{j-1}$</span>（<span class="mx">$j \ge 2$</span>），则 <span class="mx">$A_{j}$</span> 两两不交且 <span class="mx">$\bigcup A_{j} = \bigcup E_{j}$</span>。</p><p>由可数可加，</p><div class="mx mx-d">$$\mu(\bigcup_j E_j) = \sum_j \mu(A_j) = \lim_{n\to\infty} \sum_{j=1}^{n} \mu(A_j) = \lim_{n\to\infty} \mu(E_n)$$</div><p><strong>(d) 上连续。</strong> 设 <span class="mx">$E_{1} \supseteq E_{2} \supseteq \cdots$</span> 且 <span class="mx">$\mu (E_{1}) &lt; \infty$</span>。</p><p>令 <span class="mx">$F_{j} = E_{1} \setminus E_{j}$</span>，则 <span class="mx">$F_{1} \subseteq F_{2} \subseteq \cdots$</span> 且 <span class="mx">$\bigcup F_{j} = E_{1} \setminus \bigcap E_{j}$</span>。</p><p>由 (c) 与 (a)，</p><div class="mx mx-d">$$\mu(E_1) - \mu(\bigcap_j E_j) = \mu(E_1 \setminus \bigcap_j E_j) = \lim_j \mu(F_j) = \lim_j ( \mu(E_1) - \mu(E_j) )$$</div><p>因为 <span class="mx">$\mu (E_{1}) &lt; \infty$</span> 是个有限数，可以从两边同时减掉，得 <span class="mx">$\mu (\bigcap E_{j}) = \lim \mu (E_{j})$</span>。∎</p><p><span class="mx">$&gt;$</span> ⚠ (d) 里的「<span class="mx">$\mu (E_{1}) &lt; \infty$</span>」正是为了让 <span class="mx">$\mu (E_{1})$</span> 能被减掉。没有它，等式会退化成 <span class="mx">$\infty = \infty$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.measure-props">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.measure-basic.html#e-imp.measure-props">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.measure-props.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

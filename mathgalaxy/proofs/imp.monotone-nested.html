@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单调有界定理 闭区间套定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单调有界定理 ⟹ 闭区间套定理。设 In = [an, bn] 嵌套且 bn - an → 0 。 由 In+1 ⊆ In 得 a1 ≤ a2 ≤ ⋯ 且 b1 ≥ b2 ≥ ⋯ 。于是 {an} 递增且有上界 b1 ， {bn} 递减且有下界 a1 。 由单调有界定理， an →…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.monotone-nested.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画</a><span class="sep">›</span><span aria-current="page">imp.monotone-nested</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.monotone-nested</code></p>
+  <h1>单调有界定理 <span class="mx">$\implies$</span> 闭区间套定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">⟹</span> <a href="../nodes/lem.nested-intervals.html">闭区间套定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="an-en" lang="en">Monotone bounded convergence theorem</span> <code>thm.monotone-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span>。</p><ul><li>若 <span class="mx">$x_n$</span> 递增（<span class="mx">$x_1 \le x_2 \le \cdots$</span>）且有上界，则 <span class="mx">$\{x_n\}$</span> 收敛，且</li></ul><div class="mx mx-d">$$\lim_{n \to \infty} x_n = \sup_{n} x_n$$</div><ul><li>若 <span class="mx">$x_n$</span> 递减且有下界，则 <span class="mx">$\{x_n\}$</span> 收敛，且 <span class="mx">$\lim_{n \to \infty} x_n = \inf_{n} x_n$</span>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.nested-intervals.html">闭区间套定理</a> <span class="an-en" lang="en">Nested interval theorem</span> <code>lem.nested-intervals</code>
+  <div class="an-stm"><p>设 <span class="mx">$I_n = [a_n, b_n]$</span> 是一列<strong>闭</strong>区间，满足</p><ul><li><span class="mx">$I_1 \supseteq I_2 \supseteq \cdots$</span>（嵌套），</li><li><span class="mx">$b_n - a_n \to 0$</span>（长度趋于零）。</li></ul><p>则 <span class="mx">$\bigcap_{n=1}^{\infty} I_n$</span> 恰含<strong>一个</strong>点。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$I_n = [a_n, b_n]$</span> 嵌套且 <span class="mx">$b_n - a_n \to 0$</span>。</p><ol><li value="1">由 <span class="mx">$I_{n+1} \subseteq I_n$</span> 得 <span class="mx">$a_1 \le a_2 \le \cdots$</span> 且 <span class="mx">$b_1 \ge b_2 \ge \cdots$</span>。于是 <span class="mx">$\{a_n\}$</span> 递增且有上界 <span class="mx">$b_1$</span>，<span class="mx">$\{b_n\}$</span> 递减且有下界 <span class="mx">$a_1$</span>。</li><li value="2">由单调有界定理，<span class="mx">$a_n \to a$</span>、<span class="mx">$b_n \to b$</span>，其中 <span class="mx">$a = \sup_n a_n$</span>、<span class="mx">$b = \inf_n b_n$</span>。</li><li value="3"><span class="mx">$b - a = \lim (b_n - a_n) = 0$</span>，故 <span class="mx">$a = b$</span>，记这个公共值为 <span class="mx">$x$</span>。</li><li value="4">对每个 <span class="mx">$n$</span> 有 <span class="mx">$a_n \le x \le b_n$</span>（<span class="mx">$x$</span> 是 <span class="mx">$\{a_n\}$</span> 的上界、又是 <span class="mx">$\{b_n\}$</span> 的下界），所以 <span class="mx">$x \in \bigcap_n I_n$</span>。</li><li value="5">若 <span class="mx">$y \in \bigcap_n I_n$</span>，则 <span class="mx">$a_n \le y \le b_n$</span> 对一切 <span class="mx">$n$</span> 成立，令 <span class="mx">$n \to \infty$</span> 得 <span class="mx">$y = x$</span>。故交集恰含一点。∎</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>注意第 3 步用的是「长度趋于零」这个前提，第 4、5 步用的是「闭」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.monotone-nested">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.nested-intervals.html#e-imp.monotone-nested">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.monotone-nested.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

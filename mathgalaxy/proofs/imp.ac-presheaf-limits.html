@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>选择公理：Set 的小积存在 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：选择公理 ⟹ 预层范畴的极限与余极限。要证 Set 有所有小极限，只需：有小积 + 有等化子（极限由两者造）。 等化子显然是子集 {a : f(a) = g(a)} 。 小积：给定一族集合 {Ai}i ∈ I ，乘积 ∏i Ai 是「每个 i 挑一个元素的族」的全体 —— 它非空当…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ac-presheaf-limits.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.yoneda.html#proofs">预层与米田</a><span class="sep">›</span><span aria-current="page">imp.ac-presheaf-limits</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ac-presheaf-limits</code></p>
+  <h1>选择公理：Set 的小积存在</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟹</span> <a href="../nodes/thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.choice.html">选择公理</a> <span class="an-en" lang="en">Axiom of choice</span> <code>ax.choice</code>
+  <div class="an-stm"><p>任意一族非空集合都可以「同时」各挑出一个元素。写成选择函数的形式：</p><p><span class="mx">$\operatorname{dom}$</span> 只对函数有定义，所以这句说的是「存在函数 <span class="mx">$f$</span>，<span class="mx">$\operatorname{dom} f = F$</span>，且每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$f(X) \in X$</span>」：</p><p><span class="mx">$\forall F [ ( \forall X \in F, X \ne \emptyset ) \to \exists f ( \operatorname{dom} f = F \wedge  \forall X \in F, f(X) \in X ) ]$</span></p><p>另一种常见形式（两两不交形式）：若 <span class="mx">$F$</span> 是两两不交的非空集合族，则存在集合 <span class="mx">$C$</span>，使对每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$\#(C \cap X) = 1$</span>。</p><p>选择函数 <span class="mx">$f$</span> 就是「同时挑元素」的工具；AC 断言这种同时挑选永远做得到。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a> <span class="an-en" lang="en">Limits and colimits in presheaf categories</span> <code>thm.presheaf-limits-colimits</code>
+  <div class="an-stm"><p>预层范畴 <span class="mx">$\widehat{\mathcal{C}}$</span> 里<strong>所有小极限与小余极限都存在</strong>，而且都是<strong>逐点</strong>算的：对每个 <span class="mx">$X \in \mathcal{C}$</span>，</p><div class="mx mx-d">$$\Bigl(\varinjlim_{i} T_{i}\Bigr)(X) \;\cong\; \varinjlim_{i} T_{i}(X), \qquad \Bigl(\varprojlim_{i} T_{i}\Bigr)(X) \;\cong\; \varprojlim_{i} T_{i}(X).$$</div><p>等价的说法：对每个 <span class="mx">$X$</span>，<strong>求值函子</strong> <span class="mx">$\widehat{\mathcal{C}} \to \mathbf{Set}$</span>，<span class="mx">$T \mapsto T(X)$</span>，<strong>既保所有极限也保所有余极限</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>要证 <span class="mx">$\mathbf{Set}$</span> 有所有小极限，只需：有小积 + 有等化子（极限由两者造）。</p><p>等化子显然是子集 <span class="mx">$\{a : f(a) = g(a)\}$</span>。</p><p><strong>小积</strong>：给定一族集合 <span class="mx">$\{A_{i}\}_{i \in I}$</span>，乘积 <span class="mx">$\prod_{i} A_{i}$</span> 是「每个 <span class="mx">$i$</span> 挑一个元素的族」的全体 —— 它<strong>非空</strong>当且仅当每个 <span class="mx">$A_{i}$</span> 非空，而「每层非空 <span class="mx">$\implies$</span> 元组存在」正是选择公理。</p><p>（没有 AC 时，<span class="mx">$\prod_{i} A_{i}$</span> 仍然<strong>作为集合存在</strong>（它是 <span class="mx">$\mathcal{P}(I \times \bigcup A_{i})$</span> 的子集），但可能是空集 —— 而范畴论的极限要求「顶点集合非空且满足泛性质」，需要元组存在。）</p><p>所以「<span class="mx">$\mathbf{Set}$</span> 完备」这一步用掉 AC；预层范畴的极限逐点构造，故同一 AC 也支撑了 <a class="pn-xlink" data-xlink="thm.presheaf-limits-colimits" href="#" title="thm.presheaf-limits-colimits">预层范畴的极限与余极限</a> 的第一句话。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ac-presheaf-limits">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.presheaf-limits-colimits.html#e-imp.ac-presheaf-limits">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.yoneda.html#proofs">预层与米田 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ac-presheaf-limits.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

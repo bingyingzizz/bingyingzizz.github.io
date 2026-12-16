@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>闭区间套定理 Bolzano–Weierstrass · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：闭区间套定理 ⟹ Bolzano–Weierstrass 定理。设 {xn} 有界，取 M 0 使一切 xn ∈ [-M, M] 。二分法：令 I0 = [-M, M] 。 归纳地，设 Ik 已作出且其中含有 {xn} 的无穷多项。把 Ik 从中间二等分，两个半区间里至少有一个仍含…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nested-bw.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画</a><span class="sep">›</span><span aria-current="page">imp.nested-bw</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nested-bw</code></p>
+  <h1>闭区间套定理 <span class="mx">$\implies$</span> Bolzano–Weierstrass</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.nested-intervals.html">闭区间套定理</a> <span class="op">⟹</span> <a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.nested-intervals.html">闭区间套定理</a> <span class="an-en" lang="en">Nested interval theorem</span> <code>lem.nested-intervals</code>
+  <div class="an-stm"><p>设 <span class="mx">$I_n = [a_n, b_n]$</span> 是一列<strong>闭</strong>区间，满足</p><ul><li><span class="mx">$I_1 \supseteq I_2 \supseteq \cdots$</span>（嵌套），</li><li><span class="mx">$b_n - a_n \to 0$</span>（长度趋于零）。</li></ul><p>则 <span class="mx">$\bigcap_{n=1}^{\infty} I_n$</span> 恰含<strong>一个</strong>点。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="an-en" lang="en">Bolzano–Weierstrass theorem</span> <code>thm.bolzano-weierstrass</code>
+  <div class="an-stm"><p>每个有界实数列都有收敛子列。等价地：<span class="mx">$\mathbb{R}$</span> 的每个有界无限子集都有聚点。</p><p>在 <span class="mx">$\mathbb{R}^{n}$</span> 里逐坐标使用它，得到：<span class="mx">$\mathbb{R}^{n}$</span> 的有界列必有收敛子列。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\{x_n\}$</span> 有界，取 <span class="mx">$M &gt; 0$</span> 使一切 <span class="mx">$x_n \in [-M, M]$</span>。二分法：令 <span class="mx">$I_0 = [-M, M]$</span>。</p><p>归纳地，设 <span class="mx">$I_k$</span> 已作出且其中含有 <span class="mx">$\{x_n\}$</span> 的无穷多项。把 <span class="mx">$I_k$</span> 从中间二等分，两个半区间里至少有一个仍含无穷多项（否则 <span class="mx">$I_k$</span> 里只有有限多项），取它为 <span class="mx">$I_{k+1}$</span>。于是</p><ul><li><span class="mx">$I_0 \supseteq I_1 \supseteq \cdots$</span>，每个都闭，长度为 <span class="mx">$2M / 2^{k} \to 0$</span>。</li></ul><p>由闭区间套定理，<span class="mx">$\bigcap_k I_k$</span> 恰含一点 <span class="mx">$x$</span>。</p><p>现在构造子列：对每个 <span class="mx">$k$</span>，因为 <span class="mx">$I_k$</span> 含无穷多项，可以取 <span class="mx">$n_k &gt; n_{k-1}$</span> 使 <span class="mx">$x_{n_k} \in I_k$</span>（这一步只用到「无穷多项」可以在选完前一项之后继续往下选）。</p><p>于是 <span class="mx">$x_{n_k}$</span> 与 <span class="mx">$x$</span> 同属 <span class="mx">$I_k$</span>，而 <span class="mx">$\#I_k = 2M/2^{k} \to 0$</span>，故 <span class="mx">$|x_{n_k} - x| \le 2M / 2^{k} \to 0$</span>，即 <span class="mx">$x_{n_k} \to x$</span>。</p><p>∎</p><p>「每个有界无限子集都有聚点」是同一句话的集合版本：把子集排成一个各项互异的数列即可。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><span class="mx">$\mathbb{R}^{n}$</span> 的情形逐坐标使用本定理：一个有界列的第 <span class="mx">$i$</span> 个坐标是有界实数列，先取一个收敛的子列，再在其上对下一个坐标取子列，依次进行 <span class="mx">$n$</span> 次。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nested-bw">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.bolzano-weierstrass.html#e-imp.nested-bw">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nested-bw.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

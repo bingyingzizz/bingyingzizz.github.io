@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Euler 定理：Lagrange 定理在单位群上的特例 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lagrange 定理 ⟹ Euler 定理。设 G = (ℤ/nℤ)^× ， |G| = φ(n) （因为 [a] 可逆 ⟺ gcd(a, n) = 1 ）。 对任意 [a] ∈ G ，考虑由 [a] 生成的循环子群 H = ⟨ [a] ⟩ 。由 Lagrange 定理， |H|…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-lagrange-euler.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.nt-lagrange-euler</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-lagrange-euler</code></p>
+  <h1>Euler 定理：Lagrange 定理在单位群上的特例</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-theorem.html">Euler 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="an-en" lang="en">Lagrange's theorem</span> <code>thm.lagrange</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群、<span class="mx">$H \le G$</span>。对 <span class="mx">$g \in G$</span> 记<strong>左陪集</strong> <span class="mx">$gH := \{\, gh : h \in H \,\}$</span>。则左陪集构成 <span class="mx">$G$</span> 的一个划分，每个左陪集与 <span class="mx">$H$</span> 等势，于是</p><div class="mx mx-d">$$|G| = [G : H] \cdot |H|, \qquad |H| \mid |G|$$</div><p>其中 <span class="mx">$[G : H] := |G|/|H|$</span> 叫 <span class="mx">$H$</span> 在 <span class="mx">$G$</span> 中的<strong>指数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.euler-theorem.html">Euler 定理</a> <span class="an-en" lang="en">Euler theorem</span> <code>thm.euler-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$a, n \ge 1$</span> 且 <span class="mx">$\gcd(a, n) = 1$</span>。则</p><div class="mx mx-d">$$a^{\varphi(n)} \equiv 1 \pmod n .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$G = (\mathbb{Z}/n\mathbb{Z})^{\times}$</span>，<span class="mx">$|G| = \varphi(n)$</span>（因为 <span class="mx">$[a]$</span> 可逆 <span class="mx">$\iff$</span> <span class="mx">$\gcd(a, n) = 1$</span>）。</p><p>对任意 <span class="mx">$[a] \in G$</span>，考虑由 <span class="mx">$[a]$</span> 生成的循环子群 <span class="mx">$H = \langle [a] \rangle$</span>。由 Lagrange 定理，<span class="mx">$|H| \mid |G|$</span>，即 <span class="mx">$|G| = |H| \cdot m$</span>。</p><p>而 <span class="mx">$[a]^{|H|} = 1$</span>（循环群的阶就是元素的阶），故 <span class="mx">$[a]^{|G|} = ([a]^{|H|})^{m} = 1$</span>。换回同余语言：<span class="mx">$a^{\varphi(n)} \equiv 1 \pmod n$</span>。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条证明里只有一步是群论（Lagrange 定理给出 <span class="mx">$|H|\mid|G|$</span>），其余都是同余语言的翻译；显式写出 <span class="mx">$H=\langle[a]\rangle$</span> 只是把这一步落成子群的形式。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-lagrange-euler">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.euler-theorem.html#e-imp.nt-lagrange-euler">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-lagrange-euler.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

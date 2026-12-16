@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.ext-stonean-section · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：投射 / 内射对象 + 扩展群 Ext + 层上同调 + 导出范畴 + Stonean 给出有限表现投射对象 + 内 Hom + 凝聚态阿贝尔群满足 AB6 与 AB4* ⟹ Stonean 上 Ext 的截面公式。取凝聚态阿贝尔群中的内射消解 N→ I^bullet 。由 lem…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ext-stonean-section.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算</a><span class="sep">›</span><span aria-current="page">imp.ext-stonean-section</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ext-stonean-section</code></p>
+  <h1><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.derived-category.html">导出范畴</a> <span class="op">+</span> <a href="../nodes/lem.stonean-projective.html">Stonean 给出有限表现投射对象</a> <span class="op">+</span> <a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/thm.condab-ab.html">凝聚态阿贝尔群满足 AB6 与 AB4*</a> <span class="op">⟹</span> <a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.derived-category.html">导出范畴</a> <span class="op">+</span> <a href="../nodes/lem.stonean-projective.html">Stonean 给出有限表现投射对象</a> <span class="op">+</span> <a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/thm.condab-ab.html">凝聚态阿贝尔群满足 AB6 与 AB4*</a> <span class="op">⟹</span> <a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">7</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="an-en" lang="en">Projective and Injective Objects</span> <code>def.projective-object</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 中对象 <span class="mx">$P$</span> 叫<strong>投射的</strong>，如果函子 <span class="mx">$h_{P} = \operatorname{Hom}_{\mathcal{C}}(P, -)$</span> <strong>保持满态射</strong>。对偶地，<span class="mx">$I$</span> 叫<strong>内射的</strong>，如果 <span class="mx">$h^{I}$</span> 把单态射送到满态射。</p><p>展开成提升条件就是：对每个满态射 <span class="mx">$A \twoheadrightarrow B$</span> 与每个 <span class="mx">$P \to B$</span>，都存在提升 <span class="mx">$P \to A$</span> 使三角形交换：</p><div class="mx mx-d">$$\begin{array}{ccc} &amp; P &amp; \\ \swarrow &amp; \downarrow &amp; \searrow \\ A &amp; \twoheadrightarrow &amp; B \end{array}$$</div><p>对偶地，<span class="mx">$I$</span> 内射说的是每个 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$A \to I$</span> 都能延拓成 <span class="mx">$B \to I$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="an-en" lang="en">Extension group</span> <code>def.ext</code>
+  <div class="an-stm"><p><span class="mx">$L^{\bullet}$</span> 被 <span class="mx">$K^{\bullet}$</span> 的<strong>第 <span class="mx">$n$</span> 个扩展群</strong>是</p><div class="mx mx-d">$$\operatorname{Ext}^{n}(K^{\bullet}, L^{\bullet}) := \operatorname{Hom}_{D(\mathcal{A})}\bigl(K^{\bullet},\ L^{\bullet}[n]\bigr).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="an-en" lang="en">Sheaf cohomology</span> <code>def.sheaf-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它在 <span class="mx">$X$</span> 上的<strong>第 <span class="mx">$n$</span> 个上同调群</strong>是</p><div class="mx mx-d">$$H^{n}(X, M^{\bullet}) := R^{n}\Gamma(X, M^{\bullet}),$$</div><p>其中 <span class="mx">$\Gamma(X, -)$</span> 是 <span class="mx">$X$</span> 处的<strong>截面函子</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.derived-category.html">导出范畴</a> <span class="an-en" lang="en">Derived category</span> <code>def.derived-category</code>
+  <div class="an-stm"><p>阿贝尔范畴 <span class="mx">$\mathcal{A}$</span> 的<strong>导出范畴</strong> <span class="mx">$D(\mathcal{A})$</span> 是<strong>同伦范畴 <span class="mx">$K(\mathcal{A})$</span> 关于拟同构的局部化</strong>。</p><p>于是 <span class="mx">$D(\mathcal{A})$</span> 的对象与 <span class="mx">$K(\mathcal{A})$</span>（等价地 <span class="mx">$C(\mathcal{A})$</span>）相同，而 <span class="mx">$K^{\bullet} \to L^{\bullet}$</span> 的一个态射是一个「屋顶」：</p><div class="mx mx-d">$$K^{\bullet} \xleftarrow{\ \sim\ } K'^{\bullet} \longrightarrow L^{\bullet},$$</div><p>左边的箭头是<strong>拟同构</strong>（已变成同构）。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.stonean-projective.html">Stonean 给出有限表现投射对象</a> <span class="an-en" lang="en">Stonean spaces give finitely presented projective objects</span> <code>lem.stonean-projective</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是<strong>自由紧 Hausdorff 空间</strong>（更一般地，<strong>Stonean 空间</strong>）。则自由凝聚态阿贝尔群 <span class="mx">$\mathbb{Z}\cdot F$</span> 是<strong>有限表现</strong>的<strong>投射</strong>凝聚态阿贝尔群。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="an-en" lang="en">Internal hom</span> <code>def.internal-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$X \in \mathcal{T}$</span>、<span class="mx">$M \in \mathcal{T}(\mathbf{Ab})$</span>。则</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.condab-ab.html">凝聚态阿贝尔群满足 AB6 与 AB4*</a> <span class="an-en" lang="en">Condensed abelian groups satisfy AB6 and AB4*</span> <code>thm.condab-ab</code>
+  <div class="an-stm"><p>在固定小凝聚态景（或固定适当基数的版本）下，<span class="mx">$\mathrm{CondAb}$</span> 是 Grothendieck 范畴，满足 AB6 与 AB4*。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <span class="an-en" lang="en">Sections of Ext on Stonean Spaces</span> <code>lem.ext-stonean-section</code>
+  <div class="an-stm"><p>设 <span class="mx">$M,N$</span> 是凝聚态阿贝尔群，<span class="mx">$S$</span> 是 Stonean 空间，<span class="mx">$M\cdot S:=M\otimes_{\mathbb{Z}}\mathbb{Z}[S]$</span>，其中 <span class="mx">$\mathbb{Z}[S]$</span> 是自由凝聚态阿贝尔群。记 <span class="mx">$\underline{\operatorname{Ext}}^n$</span> 为内 Hom 关于第二变量的右导出函子，<span class="mx">$\operatorname{Ext}^n$</span> 为普通 Hom 的右导出函子。则对 <span class="mx">$n\ge0$</span> 有自然同构</p><div class="mx mx-d">$$\underline{\operatorname{Ext}}^n_{\mathbb{Z}}(M,N)(S)\cong\operatorname{Ext}^n_{\mathbb{Z}}(M\cdot S,N).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取凝聚态阿贝尔群中的内射消解 <span class="mx">$N\to I^\bullet$</span>。由 <a class="pn-xlink" data-xlink="lem.stonean-projective" href="#" title="lem.stonean-projective">Stonean 给出有限表现投射对象</a>，<span class="mx">$\mathbb{Z}[S]$</span> 投射，故普通 Hom 函子 <span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}[S],-)$</span> 正合，并由自由对象的泛性质等于在 <span class="mx">$S$</span> 处取截面。由张量与内 Hom 的伴随，对每个 <span class="mx">$q$</span> 有</p><div class="mx mx-d">$$\underline{\operatorname{Hom}}_{\mathbb{Z}}(M,I^q)(S)\cong\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}[S],\underline{\operatorname{Hom}}_{\mathbb{Z}}(M,I^q))\cong\operatorname{Hom}_{\mathbb{Z}}(M\cdot S,I^q).$$</div><p>这些同构与微分相容。正合截面函子与上同调交换，左端的第 <span class="mx">$n$</span> 次上同调为 <span class="mx">$\underline{\operatorname{Ext}}^n_{\mathbb{Z}}(M,N)(S)$</span>，右端为 <span class="mx">$\operatorname{Ext}^n_{\mathbb{Z}}(M\cdot S,N)$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ext-stonean-section">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.ext-stonean-section.html#e-imp.ext-stonean-section">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ext-stonean-section.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

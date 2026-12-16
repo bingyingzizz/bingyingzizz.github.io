@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.pcp-bing-from-ns · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：局部有限基度量化定理 + 可数并的局部有限族 ⟹ 离散基度量化定理。设 X 正则且有 σ -离散基 B = ⋃n An ，每层 An 离散。 离散 ⟹ 局部有限（每点邻域至多碰一个成员，当然只碰有限个），故每层 An 也局部有限，于是 B 是 σ -局部有限的基。由 Nagata–…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pcp-bing-from-ns.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metrizable.html#proofs">可度量化</a><span class="sep">›</span><span aria-current="page">imp.pcp-bing-from-ns</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pcp-bing-from-ns</code></p>
+  <h1><a href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a> <span class="op">+</span> <a href="../nodes/def.sigma-locally-finite.html">可数并的局部有限族</a> <span class="op">⟹</span> <a href="../nodes/thm.bing-metrization.html">离散基度量化定理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a> <span class="op">+</span> <a href="../nodes/def.sigma-locally-finite.html">可数并的局部有限族</a> <span class="op">⟹</span> <a href="../nodes/thm.bing-metrization.html">离散基度量化定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a> <span class="an-en" lang="en">Nagata–Smirnov Metrization Theorem</span> <code>thm.nagata-smirnov</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正则</strong>（含 <span class="mx">$T_{1}$</span>）空间，且它的拓扑有一个 <strong><span class="mx">$\sigma$</span>-局部有限的基</strong>（基可以写成可数多个局部有限的子族之并）。则 <span class="mx">$X$</span> 是<strong>可度量化的</strong>。</p><p>反过来，每个可度量化的空间都有 <span class="mx">$\sigma$</span>-局部有限的基，所以这是<strong>充要条件</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sigma-locally-finite.html">可数并的局部有限族</a> <span class="an-en" lang="en">Sigma-Locally Finite Family</span> <code>def.sigma-locally-finite</code>
+  <div class="an-stm"><p><span class="mx">$X$</span> 的一族子集 <span class="mx">$\mathcal{A}$</span> 叫 <strong><span class="mx">$\sigma$</span>-局部有限的</strong>，如果它是<strong>可数多个</strong>局部有限族之并：存在局部有限的族 <span class="mx">$\mathcal{A}_{n}$</span>（<span class="mx">$n \ge 1$</span>）使</p><div class="mx mx-d">$$\mathcal{A} = \bigcup_{n \ge 1} \mathcal{A}_{n}.$$</div><p>把「局部有限」换成「离散」，得到 <strong><span class="mx">$\sigma$</span>-离散族</strong>。等价的说法：<span class="mx">$\mathcal{A}$</span> 可以<strong>分层编号</strong>成 <span class="mx">$\{\, A_{n,s} \,\}$</span>，使每一层 <span class="mx">$\{\, A_{n,s} \,\}_{s}$</span> 局部有限（相应地离散）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bing-metrization.html">离散基度量化定理</a> <span class="an-en" lang="en">Bing Metrization Theorem</span> <code>thm.bing-metrization</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正则</strong>（含 <span class="mx">$T_{1}$</span>）空间，且它的拓扑有 <strong><span class="mx">$\sigma$</span>-离散的基</strong>。则 <span class="mx">$X$</span> 是<strong>可度量化的</strong>。</p><p>反过来，每个可度量化的空间都有 <span class="mx">$\sigma$</span>-离散的基，所以这也是<strong>充要条件</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$X$</span> 正则且有 <span class="mx">$\sigma$</span>-离散基 <span class="mx">$\mathcal{B} = \bigcup_{n} \mathcal{A}_{n}$</span>，每层 <span class="mx">$\mathcal{A}_{n}$</span> 离散。 离散 <span class="mx">$\implies$</span> 局部有限（每点邻域至多碰一个成员，当然只碰有限个），故每层 <span class="mx">$\mathcal{A}_{n}$</span> 也局部有限，于是 <span class="mx">$\mathcal{B}$</span> 是 <span class="mx">$\sigma$</span>-局部有限的基。由 Nagata–Smirnov 定理，<span class="mx">$X$</span> 可度量化 ✓。∎ ⭐ 所以 Bing 定理不必单独证明 —— 它的假设是 Nagata–Smirnov 假设的特例。Bing 的独立价值在证明路径（<span class="mx">$\sigma$</span>-离散族的闭包族仍离散，闭包运算与覆盖运算可以交换着算），而不在结论更强。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pcp-bing-from-ns">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.bing-metrization.html#e-imp.pcp-bing-from-ns">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metrizable.html#proofs">可度量化 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pcp-bing-from-ns.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

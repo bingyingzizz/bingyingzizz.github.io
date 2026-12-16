@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限复合域的次数上界 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：秩-零化度定理 + 线性无关与基 ⟹ 有限复合域的次数上界。取 K1/F,K2/F 的基 (ai),(bj) 。在共同扩张内，所有 ai bj 的 F -线性张成空间 V 包含 K1,K2 ，且对乘法封闭，因为两个基各自的乘积仍可在各自基中展开。 V 是有限维含单位整环；对 0≠…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-compositum-degree.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.galois.html#proofs">Galois 理论</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-compositum-degree</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-compositum-degree</code></p>
+  <h1>有限复合域的次数上界</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a> <span class="op">+</span> <a href="../nodes/def.vs.html">线性无关与基</a> <span class="op">⟹</span> <a href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a> <span class="an-en" lang="en">Rank-nullity theorem</span> <code>thm.rank-nullity</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维 <span class="mx">$K$</span>-向量空间，<span class="mx">$T : V \to W$</span> 线性。则</p><div class="mx mx-d">$$\dim V = \operatorname{rank} T + \operatorname{null} T = \dim \operatorname{im} T + \dim \ker T$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.vs.html">线性无关与基</a> <span class="an-en" lang="en">Basis</span> <code>def.vs</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$V$</span> 是 <span class="mx">$K$</span> 上的向量空间，<span class="mx">$S \subseteq V$</span>。</p><ul><li><strong><span class="mx">$S$</span> 线性无关</strong>：<span class="mx">$S$</span> 的每个有限子集都线性无关，即不存在不全为零的 <span class="mx">$c_{1}$</span>…<span class="mx">$c_{n} \in K$</span> 使 <span class="mx">$c_{1}v_{1} + \cdots + c_{n}v_{n} = 0$</span>。</li><li><strong><span class="mx">$S$</span> 生成 <span class="mx">$V$</span></strong>：<span class="mx">$V$</span> 中每个向量都是 <span class="mx">$S$</span> 中有限多个向量的线性组合。</li><li><strong><span class="mx">$S$</span> 是 <span class="mx">$V$</span> 的基</strong>：<span class="mx">$S$</span> 既线性无关又生成 <span class="mx">$V$</span>。</li></ul><p>注意线性无关性是<strong>逐有限子集</strong>定义的性质——这正是它「具有有限特征」的原因。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a> <span class="an-en" lang="en">Degree bound for composita</span> <code>cor.compositum-degree</code>
+  <div class="an-stm"><p>设 <span class="mx">$K_1,K_2$</span> 为共同扩张 <span class="mx">$K/F$</span> 的有限中间扩张，则 <span class="mx">$[K_1K_2:F]\le[K_1:F][K_2:F]$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$K_1/F,K_2/F$</span> 的基 <span class="mx">$(a_i),(b_j)$</span>。在共同扩张内，所有 <span class="mx">$a_i b_j$</span> 的 <span class="mx">$F$</span>-线性张成空间 <span class="mx">$V$</span> 包含 <span class="mx">$K_1,K_2$</span>，且对乘法封闭，因为两个基各自的乘积仍可在各自基中展开。<span class="mx">$V$</span> 是有限维含单位整环；对 <span class="mx">$0\ne v\in V$</span>，乘以 <span class="mx">$v$</span> 的线性映射单射，故满射，因而 <span class="mx">$v^{-1}\in V$</span>。所以 <span class="mx">$V=K_1K_2$</span>，其维数不超过基元素乘积的个数。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-compositum-degree">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.compositum-degree.html#e-imp.mg4h1-compositum-degree">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.galois.html#proofs">Galois 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-compositum-degree.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

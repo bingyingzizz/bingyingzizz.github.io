@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>理想判据 只需有限生成理想（Lambek） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：平坦的等价说法 ⟹ 只需有限生成理想。必要性显然：有限生成右理想也是右理想 ✓。 充分性：要证 M 作为左模平坦：即对一切右模的单射 Q1 →tail Q ， Q1 ⊗R M → Q ⊗R M 单。（⚠ 原稿在这里让 M 同时当左模与右模 —— 那只能验证「射入 M 自身」的平坦性…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lambek.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.flat.html#proofs">平坦模</a><span class="sep">›</span><span aria-current="page">imp.lambek</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lambek</code></p>
+  <h1>理想判据 <span class="mx">$\implies$</span> 只需有限生成理想（Lambek）</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a> <span class="op">⟹</span> <a href="../nodes/thm.lambek.html">只需有限生成理想</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a> <span class="an-en" lang="en">Equivalent Characterizations of Flatness</span> <code>prop.flat-equivalences</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是交换含幺环，<span class="mx">$N$</span> 是 <span class="mx">$R$</span>-模。下列等价：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lambek.html">只需有限生成理想</a> <span class="an-en" lang="en">Lambek's Criterion</span> <code>thm.lambek</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>含幺 Noether 环</strong>，<span class="mx">$M$</span> 是<strong>左</strong> <span class="mx">$R$</span>-模。（一般含幺环上判据仍成立，但下面的归纳证明要用「子模仍有限生成」；非 Noether 情形需改用滤过余极限，本节点不展开。）则 <span class="mx">$M$</span> 平坦，当且仅当：对每个<strong>有限生成右理想</strong> <span class="mx">$I \subseteq R$</span>，乘法映射</p><div class="mx mx-d">$$I \otimes_{R} M \longrightarrow M, \qquad a \otimes m \longmapsto a m$$</div><p>都是单射；也等价于 <span class="mx">$\operatorname{Tor}_{1}^{R}(R/I,\ M) = 0$</span> 对每个有限生成右理想 <span class="mx">$I$</span> 成立。</p><p>（交换环上不必区分左右理想。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>必要性</strong>显然：有限生成右理想也是右理想 ✓。</p><p><strong>充分性</strong>：要证 <span class="mx">$M$</span> 作为<strong>左</strong>模平坦：即对一切<strong>右</strong>模的单射 <span class="mx">$Q_{1} \rightarrowtail Q$</span>，<span class="mx">$Q_{1} \otimes_{R} M \to Q \otimes_{R} M$</span> 单。（⚠ 原稿在这里让 <span class="mx">$M$</span> 同时当左模与右模 —— 那只能验证「射入 <span class="mx">$M$</span> 自身」的平坦性，不是定义里的「一切右模」。）</p><p><strong>第一步（化到有限生成）</strong>：<span class="mx">$Q$</span> 是它有限生成子模的滤过余极限，<span class="mx">$(-) \otimes_{R} M$</span> 保滤过余极限，故只需对<strong>有限生成</strong>的 <span class="mx">$Q$</span> 验证 ✓。</p><p><strong>第二步（化到自由模的子模）</strong>：取满射 <span class="mx">$R^{n} \twoheadrightarrow Q$</span>，令 <span class="mx">$K$</span> 为 <span class="mx">$Q_{1}$</span> 的原像。</p><p>两个短正合列 <span class="mx">$0 \to K \to R^{n} \to Q \to 0$</span> 与 <span class="mx">$0 \to Q_{1} \to Q \to 0$</span> 的张量版本摆成 <span class="mx">$3 \times 3$</span> 图，用蛇引理：若 <span class="mx">$K \otimes M \to R^{n} \otimes M$</span> 单，则 <span class="mx">$Q_{1} \otimes M \to Q \otimes M$</span> 单 ✓。</p><p><strong>第三步（对 <span class="mx">$n$</span> 归纳）</strong>：只需证对每个有限生成右子模 <span class="mx">$K \subseteq R^{n}$</span>，<span class="mx">$K \otimes M \to R^{n} \otimes M$</span> 单。</p><p>⚠ <strong>骨架声明</strong>：这一步只在 <span class="mx">$R$</span> <strong>诺特</strong>时直接成立（那时 <span class="mx">$K_{1} = K \cap R^{n-1}$</span> 自动有限生成）。一般环上 <span class="mx">$K_{1}$</span> 未必有限生成，标准补法是换用「<span class="mx">$K$</span> 在 <span class="mx">$R^{n}$</span> 中的<strong>有限生成子模</strong>上取滤过余极限」的论证（或直接引 Lambek 原文的归纳），<strong>本图没有把这套补法展开</strong> —— 所以下面两行的归纳只当<strong>思路</strong>读，不当完整证明。</p><ul><li><span class="mx">$n = 1$</span>：<span class="mx">$K$</span> 是有限生成右理想，正是假设 ✓。</li><li><span class="mx">$n &gt; 1$</span>：写 <span class="mx">$R^{n} = R^{n-1} \oplus R$</span>，令 <span class="mx">$K_{1} = K \cap R^{n-1}$</span>、<span class="mx">$K_{2}$</span> 为 <span class="mx">$K$</span> 在第二个分量上的投影（<span class="mx">$R$</span> 的有限生成<strong>右</strong>理想 —— 与判据里的右理想同侧；<span class="mx">$K \subseteq R^{n}$</span> 按右子模记账），则 <span class="mx">$0 \to K_{1} \to K \to K_{2} \to 0$</span> 与 <span class="mx">$0 \to R^{n-1} \to R^{n} \to R \to 0$</span> 正合（<strong>归到诺特情形才严格</strong>，见上面的骨架声明）。</li></ul><p>张量后两列竖直映射（<span class="mx">$K_{1} \to$</span> 与 <span class="mx">$K_{2} \to$</span>）按归纳假设与 <span class="mx">$n = 1$</span> 情形是单射，故由蛇引理（两条外层单射夹出中间单射）<span class="mx">$K \otimes M \to R^{n} \otimes M$</span> 单 ✓。</p><p>∎</p><p><strong>等价说法的翻译</strong>：由 <span class="mx">$0 \to I \to R \to R/I \to 0$</span> 与 <span class="mx">$\operatorname{Tor}_{1}^{R}(R, M) = 0$</span> 得 <span class="mx">$\operatorname{Tor}_{1}^{R}(R/I, M) \cong \ker(I \otimes M \to M)$</span>，故「<span class="mx">$I \otimes M \to M$</span> 单」与「<span class="mx">$\operatorname{Tor}_{1}^{R}(R/I, M) = 0$</span>」是同一句话 ✓。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>把「所有理想」压到「有限生成理想」是实质性的：前者常常是巨大的集合，后者在常见环上可数甚至有限。⚠️ 但不能再压到「主理想」—— 那只给无挠。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lambek">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lambek.html#e-imp.lambek">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.flat.html#proofs">平坦模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lambek.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

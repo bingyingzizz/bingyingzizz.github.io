@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZFC 公理系统（The ZFC Axioms）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="ZFC 公理系统 / The ZFC Axioms：9 个概念。造出「集合」这套语言本身：九条公理定下什么叫集合、怎么造集合。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/set.zfc.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#set-theory">集合论</a><span class="sep">›</span><span aria-current="page">ZFC 公理系统</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#4F7CF5">
+  <p class="eyebrow">集合论 · Set Theory · 星团 cluster</p>
+  <h1>ZFC 公理系统 <span lang="en">The ZFC Axioms</span></h1>
+  <p class="lede">造出「集合」这套语言本身：九条公理定下什么叫集合、怎么造集合。</p>
+  <p class="at-meta"><code>set.zfc</code> · 9 个概念 concepts · 2 个证明页 proof pages ·
+    <a href="../#c=set.zfc">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="ax.ext">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.ext.html">外延公理</a><span class="an-en" lang="en">Extensionality</span><code>ax.ext</code><span class="lay" title="依赖深度 dependency depth">L0</span></div>
+  <div class="an-stm"><p>集合由它的元素唯一决定：</p><div class="mx mx-d">$$\forall A \forall B [ \forall x ( x \in A \leftrightarrow  x \in B ) \to A = B ]$$</div><p>反方向（<span class="mx">$A = B \to$</span> 元素完全相同）由等词逻辑自动成立，所以常写成 <span class="mx">$\leftrightarrow$</span>。 这条公理保证了「用条件刻画集合」时结果是唯一的，因此 <span class="mx">$\{ x \in A : \varphi (x) \}$</span> 这种写法不会产生歧义。</p></div>
+  
+  
+  
+</li>
+<li class="an" id="ax.found">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.found.html">正则公理</a><span class="an-en" lang="en">Foundation</span><code>ax.found</code><span class="lay" title="依赖深度 dependency depth">L0</span></div>
+  <div class="an-stm"><p>每个非空集合都有「<span class="mx">$\in$</span>极小元」：</p><div class="mx mx-d">$$\forall A [ A \ne \emptyset \to \exists x ( x \in A \wedge  x \cap A = \emptyset ) ]$$</div><p>等价说法：<span class="mx">$\in$</span> 是良基关系，不存在无穷递减链</p><div class="mx mx-d">$$x_0 \ni  x_1 \ni  x_2 \ni  \cdots$$</div></div>
+  
+  
+  
+</li>
+<li class="an" id="ax.inf">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.inf.html">无穷公理</a><span class="an-en" lang="en">Infinity</span><code>ax.inf</code><span class="lay" title="依赖深度 dependency depth">L0</span></div>
+  <div class="an-stm"><p>存在一个「归纳集」——含有 <span class="mx">$\emptyset$</span> 且对后继封闭的集合：</p><div class="mx mx-d">$$\exists I [ \emptyset \in I \wedge  \forall x ( x \in I \to x \cup \{ x \} \in I ) ]$$</div><p><span class="mx">$\emptyset \in I$</span> 这一项<strong>不能省</strong>：<span class="mx">$I = \omega \setminus \{0\}$</span> 非空、对后继封闭（<span class="mx">$x \ne 0 \implies S(x) \ne 0$</span>），却不含 <span class="mx">$\emptyset$</span> —— 「非空 + 对后继封闭」推不出 <span class="mx">$\emptyset \in I$</span>。这个例子在已知 <span class="mx">$\omega$</span> 存在的背景下说明两个条件有区别，不是公理独立性的证明。 这条公理宣告了无穷集合的存在，是从中构造自然数集 <span class="mx">$\omega$</span> 的唯一来源。</p></div>
+  
+  
+  
+</li>
+<li class="an" id="ax.pair">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.pair.html">配对公理</a><span class="an-en" lang="en">Axiom of pairing</span><code>ax.pair</code><span class="lay" title="依赖深度 dependency depth">L0</span></div>
+  <div class="an-stm"><p>任给两个集合，可以打包成「只含这两个元素的集合」：</p><div class="mx mx-d">$$\forall a \forall b \exists A \forall x [ x \in A \leftrightarrow  ( x = a \vee  x = b ) ]$$</div><p>由外延公理 <span class="mx">$A$</span> 唯一，记作 { a, b }（无序对）。取 <span class="mx">$a = b$</span> 即得单点集 { a }。</p></div>
+  
+  
+  
+</li>
+<li class="an" id="ax.union">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.union.html">并集公理</a><span class="an-en" lang="en">Union</span><code>ax.union</code><span class="lay" title="依赖深度 dependency depth">L0</span></div>
+  <div class="an-stm"><p>一个集合族的所有成员的元素，仍然构成一个集合：</p><div class="mx mx-d">$$\forall F \exists A \forall x [ x \in A \leftrightarrow  \exists Y ( Y \in F \wedge  x \in Y ) ]$$</div><p>记作 <span class="mx">$\bigcup F$</span>。配合配对公理可得二元并 <span class="mx">$a \cup b = \bigcup \{ a, b \}$</span>。</p></div>
+  
+  
+  
+</li>
+<li class="an" id="thm.noself">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.noself.html">无自属集合</a><span class="an-en" lang="en">No set is an element of itself</span><code>thm.noself</code><span class="lay" title="依赖深度 dependency depth">L1</span></div>
+  <div class="an-stm"><div class="mx mx-d">$$\forall A ( A \notin A )$$</div><p>更一般地，正则公理排除了任何有限的 <span class="mx">$\in$</span>循环：</p><div class="mx mx-d">$$A_0 \ni  A_1 \ni  \cdots \ni  A_n = A_0$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.found.html">正则公理</a> + <a href="../nodes/ax.pair.html">配对公理</a> <a class="pf" href="../proofs/imp.found-to-noself.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="ax.power">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.power.html">幂集公理</a><span class="an-en" lang="en">Power set axiom</span><code>ax.power</code><span class="lay" title="依赖深度 dependency depth">L2</span></div>
+  <div class="an-stm"><p>一个集合的所有子集构成一个集合：</p><div class="mx mx-d">$$\forall A \exists P \forall x [ x \in P \leftrightarrow  x \subseteq A ]$$</div><p>记作 <span class="mx">$\mathcal{P}(A)$</span>（或 P(A)）。它把「<span class="mx">$A$</span> 的所有子集」这件事本身变成一个集合 —— 幂集是「造更大的集合」的基本手段。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="ax.repl">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.repl.html">替换公理模式</a><span class="an-en" lang="en">Replacement</span><code>ax.repl</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>若一个公式定义了「函数关系」，则任一集合的像仍是集合。对每个公式 <span class="mx">$\varphi (x, y, p)$</span>（其中 <span class="mx">$B$</span> 不出现）：</p><div class="mx mx-d">$$\forall p [ \forall x\forall y\forall z ( \varphi(x,y,p) \wedge  \varphi(x,z,p) \to y = z ) \to \forall A \exists B \forall y ( y \in B \leftrightarrow  \exists x \in A, \varphi(x,y,p) ) ]$$</div><p>它保证了「替换」不会跑出集合论宇宙：像 <span class="mx">$B$</span> 也是集合。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.formula.html">公式</a> · <a href="../nodes/def.substitution.html">代入</a></p>
+</li>
+<li class="an" id="ax.sep">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.sep.html">分离公理模式</a><span class="an-en" lang="en">Separation schema</span><code>ax.sep</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>对每个公式 <span class="mx">$\varphi (x, p)$</span>（其中 <span class="mx">$B$</span> 不出现），下面是一条公理：</p><div class="mx mx-d">$$\forall p \forall A \exists B \forall x [ x \in B \leftrightarrow  ( x \in A \wedge  \varphi(x, p) ) ]$$</div><p>由外延公理，这样的 <span class="mx">$B$</span> 唯一，记作 <span class="mx">$B = \{ x \in A : \varphi (x, p) \}$</span>。俗称「子集公理」。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.repl.html">替换公理模式</a> <a class="pf" href="../proofs/imp.repl-to-sep.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.formula.html">公式</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">2</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.repl-to-sep.html">imp.repl-to-sep</a> <span class="pf-rel"><a href="../nodes/ax.repl.html">替换公理模式</a> <span class="op">⟹</span> <a href="../nodes/ax.sep.html">分离公理模式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.found-to-noself.html">imp.found-to-noself</a> <span class="pf-rel"><a href="../nodes/ax.found.html">正则公理</a> <span class="op">+</span> <a href="../nodes/ax.pair.html">配对公理</a> <span class="op">⟹</span> <a href="../nodes/thm.noself.html">无自属集合</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="logic.fol.html">← 一阶语言与公式</a><a href="./">目录 Atlas</a><a href="set.construct.html">集合的构造 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rouché 数零点 像含小圆盘 开映射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Rouché 定理 + 最大模原理 + 零点的孤立性与阶 ⟹ 开映射定理。取 z0 ∈ Ω 、 w0 = f(z0) ，平移使 w0 = 0 。由 prop.zero-isolated， z0 是孤立零点，取 ρ 0 使 f 在 0 &lt; |z - z0| ≤ ρ 上无零点，令 δ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e14.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e14.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e14.implication</code></p>
+  <h1>Rouché 数零点 <span class="mx">$\implies$</span> 像含小圆盘 <span class="mx">$\implies$</span> 开映射</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="op">+</span> <a href="../nodes/thm.max-modulus.html">最大模原理</a> <span class="op">+</span> <a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> <span class="op">⟹</span> <a href="../nodes/thm.open-mapping.html">开映射定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="an-en" lang="en">Rouché's theorem</span> <code>thm.rouche</code>
+  <div class="an-stm"><p><strong>白话</strong>：如果两个全纯函数在闭曲线的边界上，「扰动项」的模严格小于「主项」的模，那么加上扰动不会改变曲线内部的零点个数。</p><p>设 <span class="mx">$\gamma$</span> 是<strong>正向、简单</strong>的分段光滑闭曲线（逆时针、不自交），<span class="mx">$f, g$</span> 在 <span class="mx">$\gamma$</span> 及其内部全纯，且在 <span class="mx">$\gamma$</span> 上处处</p><div class="mx mx-d">$$|g(z)| &lt; |f(z)|.$$</div><p>则 <span class="mx">$f$</span> 与 <span class="mx">$f + g$</span> 在 <span class="mx">$\gamma$</span> 内部有同样多的零点（都按重数计）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.max-modulus.html">最大模原理</a> <span class="an-en" lang="en">Maximum Modulus Principle</span> <code>thm.max-modulus</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数的模，不可能在区域内部取到最大值 —— 除非它是常数。最大值只可能出现在边界上。</p><p>设 <span class="mx">$\Omega$</span> 是平面区域（连通开集），<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯。则或者 <span class="mx">$f$</span> 是常数，或者</p><div class="mx mx-d">$$|f(z)| &lt; \|f\|_{\Omega} := \sup_{\zeta \in \Omega} |f(\zeta)|, \qquad \forall z \in \Omega.$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> <span class="an-en" lang="en">Isolated zeros and their order</span> <code>prop.zero-isolated</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯、<span class="mx">$f(z_{0}) = 0$</span> 且 <span class="mx">$f$</span> 在 <span class="mx">$z_{0}$</span> 的每个邻域内都不恒为零。则存在<strong>唯一</strong>的整数 <span class="mx">$m \ge 1$</span> 与在 <span class="mx">$z_{0}$</span> 附近全纯的 <span class="mx">$g$</span>，使</p><div class="mx mx-d">$$f(z) = (z - z_{0})^{m}\, g(z), \qquad g(z_{0}) \ne 0.$$</div><p><span class="mx">$m$</span> 叫 <span class="mx">$z_{0}$</span> 处零点的<strong>阶</strong>。于是 <span class="mx">$z_{0}$</span> 是 <span class="mx">$f$</span> 的孤立零点，并且非零全纯函数的零点集在 <span class="mx">$\Omega$</span> 内<strong>没有聚点</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.open-mapping.html">开映射定理</a> <span class="an-en" lang="en">Open mapping theorem</span> <code>thm.open-mapping</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯且<strong>不是常数</strong>。则 <span class="mx">$f$</span> 是开映射：<span class="mx">$\Omega$</span> 中每个开集的像都是开集。</p><p>推论：</p><ol><li value="1"><strong>最大模原理的另一种说法</strong>：<span class="mx">$|f|$</span> 在 <span class="mx">$\Omega$</span> 内部取不到最大值（否则像不是开集）；</li><li value="2">全纯<strong>单射</strong>必是到像上的双全纯（逆也全纯）；</li><li value="3"><span class="mx">$f$</span> 的像若含于某个开集，则「<span class="mx">$\operatorname{Im} f$</span> 没有内点」与「<span class="mx">$f$</span> 常数」等价。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$z_{0} \in \Omega$</span>、<span class="mx">$w_{0} = f(z_{0})$</span>，平移使 <span class="mx">$w_{0} = 0$</span>。由 <a class="pn-xlink" data-xlink="prop.zero-isolated" href="#" title="prop.zero-isolated">零点的孤立性与阶</a>，<span class="mx">$z_{0}$</span> 是孤立零点，取 <span class="mx">$\rho &gt; 0$</span> 使 <span class="mx">$f$</span> 在 <span class="mx">$0 &lt; |z - z_{0}| \le \rho$</span> 上无零点，令 <span class="mx">$\delta := \min_{|z - z_{0}| = \rho}|f(z)| &gt; 0$</span>。</p><p>任取 <span class="mx">$|w| &lt; \delta$</span>。在圆周 <span class="mx">$|z - z_{0}| = \rho$</span> 上，<span class="mx">$|f(z)| \ge \delta &gt; |w| = |{-w}|$</span>，故按 <strong>Rouché 定理</strong>，<span class="mx">$f$</span> 与 <span class="mx">$f + w$</span> 在圆内零点个数相同。<span class="mx">$f$</span> 在圆内有零点（<span class="mx">$z_{0}$</span>，<span class="mx">$m$</span> 阶），故 <span class="mx">$f + w$</span> 也有零点 <span class="mx">$z$</span>，即 <span class="mx">$f(z) = -w$</span>。</p><p>于是 <span class="mx">$B(0, \delta) \subseteq f(\Omega)$</span>，任一像点是内点 <span class="mx">$\implies$</span> <span class="mx">$f$</span> 开。∎</p><p>（<a class="pn-xlink" data-xlink="thm.max-modulus" href="#" title="thm.max-modulus">最大模原理</a> 作为第二前提：它给出「<span class="mx">$|f|$</span> 在内部无最大」，与开映射互为等价形式，这里作为「非常数」的独立刻画一并挂上。）</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>开映射 = 非常数全纯函数不能把开集压扁。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e14.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.open-mapping.html#e-e14.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e14.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

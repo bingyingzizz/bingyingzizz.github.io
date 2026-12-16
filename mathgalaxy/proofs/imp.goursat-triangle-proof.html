@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全纯 + 围道积分 三角形上的积分为零 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：全纯函数 + 复围道积分 ⟹ Goursat 三角形引理。设 T 是 Ω 内的闭三角形， η=oint∂ T f dz 。把 T 的三条边中点连起来，分成四个全等的小三角形 T1,…,T4 ；沿内部边界的积分两两抵消，故 η=∑j=1^4ηj, ηj=oint∂ Tjf dz. 于…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.goursat-triangle-proof.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论</a><span class="sep">›</span><span aria-current="page">imp.goursat-triangle-proof</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.goursat-triangle-proof</code></p>
+  <h1>全纯 + 围道积分 <span class="mx">$\implies$</span> 三角形上的积分为零</h1>
+  <p class="pf-rel big"><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">+</span> <a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">⟹</span> <a href="../nodes/lem.goursat-triangle.html">Goursat 三角形引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="an-en" lang="en">Holomorphic Function</span> <code>def.holomorphic</code>
+  <div class="an-stm"><p><strong>白话</strong>：复可微就是「差商在复意义下收敛」—— <span class="mx">$h$</span> 可以从<strong>任何方向、任何方式</strong>趋于 <span class="mx">$0$</span>，但差商必须落到同一个复数。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="an-en" lang="en">Contour Integral</span> <code>def.contour-integral</code>
+  <div class="an-stm"><p><strong>白话</strong>：把路径切成很多小段，每段用 <span class="mx">$f$</span> 在该点的值乘上这一小段对应的<strong>复位移</strong>，加起来取极限 —— 就是沿这条路径的积分。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.goursat-triangle.html">Goursat 三角形引理</a> <span class="an-en" lang="en">Goursat's Triangle Lemma</span> <code>lem.goursat-triangle</code>
+  <div class="an-stm"><p><strong>白话</strong>：只要 <span class="mx">$f$</span> 在三角形内部和边界上全纯（别的一概不要求，连 <span class="mx">$f'$</span> 连续都不要），沿三角形边界的积分就是 <span class="mx">$0$</span>。这是 Cauchy 定理的「最小内核」。</p><p>设 <span class="mx">$T$</span> 是闭三角形，<span class="mx">$f$</span> 在包含 <span class="mx">$T$</span> 的某个开集上全纯。则</p><div class="mx mx-d">$$\int_{\partial T} f(z)\,\mathrm{d}z = 0.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$T$</span> 是 <span class="mx">$\Omega$</span> 内的闭三角形，<span class="mx">$\eta=\oint_{\partial T} f\,\mathrm{d}z$</span>。把 <span class="mx">$T$</span> 的三条边中点连起来，分成四个全等的小三角形 <span class="mx">$T_1,\ldots,T_4$</span>；沿内部边界的积分两两抵消，故</p><div class="mx mx-d">$$\eta=\sum_{j=1}^{4}\eta_j,\qquad \eta_j=\oint_{\partial T_j}f\,\mathrm{d}z.$$</div><p>于是有某个 <span class="mx">$j$</span> 使 <span class="mx">$|\eta_j|\ge|\eta|/4$</span>。取 <span class="mx">$T^{(1)}=T_j$</span>，重复这一分法，得到嵌套的闭三角形 <span class="mx">$T\supset T^{(1)}\supset T^{(2)}\supset\cdots$</span>，满足</p><div class="mx mx-d">$$|\eta|\le 4^{n}\,|\eta_n|,\qquad \eta_n=\oint_{\partial T^{(n)}}f\,\mathrm{d}z.$$</div><p>它们的直径按 <span class="mx">$2^{-n}$</span> 收缩，故交集是唯一一点 <span class="mx">$z_0\in T$</span>。<span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 复可微：对任意 <span class="mx">$\varepsilon&gt;0$</span>，当 <span class="mx">$|z-z_0|$</span> 足够小时</p><div class="mx mx-d">$$f(z)=f(z_0)+f'(z_0)(z-z_0)+\rho(z),\qquad |\rho(z)|\le\varepsilon\,|z-z_0|.$$</div><p>线性函数 <span class="mx">$f(z_0)+f'(z_0)(z-z_0)$</span> 有原函数，沿闭曲线积分为零，因此</p><div class="mx mx-d">$$\eta_n=\oint_{\partial T^{(n)}}\rho(z)\,\mathrm{d}z.$$</div><p>在 <span class="mx">$\partial T^{(n)}$</span> 上 <span class="mx">$|z-z_0|\le \operatorname{diam}T^{(n)}=2^{-n}\operatorname{diam}T$</span>，且周长 <span class="mx">$\le 2^{-n}\operatorname{perim}T$</span>，由 ML 估计</p><div class="mx mx-d">$$|\eta_n|\le \varepsilon\cdot 2^{-n}\operatorname{diam}T\cdot 2^{-n}\operatorname{perim}T.$$</div><p>代回得 <span class="mx">$|\eta|\le 4^{n}\cdot\varepsilon\,4^{-n}\operatorname{diam}T\operatorname{perim}T=\varepsilon\operatorname{diam}T\operatorname{perim}T$</span>。</p><p><span class="mx">$\varepsilon$</span> 任意，故 <span class="mx">$\eta=0$</span>。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>二分法只用「<span class="mx">$f$</span> 复可微」，不需要 <span class="mx">$f'$</span> 连续 —— 这正是 Goursat 对 Cauchy 的改进。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.goursat-triangle-proof">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.goursat-triangle.html#e-imp.goursat-triangle-proof">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.goursat-triangle-proof.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

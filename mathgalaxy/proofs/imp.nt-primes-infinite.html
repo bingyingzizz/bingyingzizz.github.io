@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>素数无穷：乘积加一必带新素因子 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：整数的带余除法 ⟹ 素数有无穷多个。反设素数只有 p1, ⋯, pn ，令 N = p1⋯ pn + 1 1 。 N 有素因数 p （这一步用的是「 1 的整数必有素因数」，本质是 ℕ 的良序 + 带余除法）。 若 p = pi ，则 p mid N 且 p mid p1⋯ pn…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-primes-infinite.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.nt-primes-infinite</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-primes-infinite</code></p>
+  <h1>素数无穷：乘积加一必带新素因子</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.int-division.html">整数的带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.euclid-infinite-primes.html">素数有无穷多个</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.int-division.html">整数的带余除法</a> <span class="an-en" lang="en">Division with remainder for integers</span> <code>thm.int-division</code>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span> 且 <span class="mx">$b \ne 0$</span>。则存在<strong>唯一</strong>的 <span class="mx">$q, r \in \mathbb{Z}$</span> 使</p><div class="mx mx-d">$$a = qb + r, \qquad 0 \le r &lt; |b| .$$</div><p><span class="mx">$q$</span> 叫<strong>商</strong>，<span class="mx">$r$</span> 叫<strong>余数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.euclid-infinite-primes.html">素数有无穷多个</a> <span class="an-en" lang="en">There are infinitely many primes</span> <code>thm.euclid-infinite-primes</code>
+  <div class="an-stm"><p>素数有无穷多个。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>反设素数只有 <span class="mx">$p_{1}, \cdots, p_{n}$</span>，令 <span class="mx">$N = p_{1}\cdots p_{n} + 1 &gt; 1$</span>。</p><p><span class="mx">$N$</span> 有素因数 <span class="mx">$p$</span>（这一步用的是「<span class="mx">$&gt;1$</span> 的整数必有素因数」，本质是 <span class="mx">$\mathbb{N}$</span> 的良序 + 带余除法）。</p><p>若 <span class="mx">$p = p_{i}$</span>，则 <span class="mx">$p \mid N$</span> 且 <span class="mx">$p \mid p_{1}\cdots p_{n}$</span>，相减得 <span class="mx">$p \mid 1$</span>，与 <span class="mx">$p$</span> 是素数矛盾。故 <span class="mx">$p$</span> 是新的素数。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-primes-infinite">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.euclid-infinite-primes.html#e-imp.nt-primes-infinite">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-primes-infinite.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

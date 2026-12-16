@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.weak-hausdorff-basic · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：弱 Hausdorff 空间 + 紧 Hausdorff 空间范畴 + 凝聚态集 + 纤维积 / 纤维余积 ⟹ 弱 Hausdorff 的基本性质。证明。 五条都只用定义。 紧 Hausdorff 子空间闭： K ⊆ X 紧 Hausdorff，含入 K ↪ X 就是定义里的那个…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.weak-hausdorff-basic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff</a><span class="sep">›</span><span aria-current="page">imp.weak-hausdorff-basic</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.weak-hausdorff-basic</code></p>
+  <h1><a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">⟹</span> <a href="../nodes/prop.weak-hausdorff-basic.html">弱 Hausdorff 的基本性质</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">⟹</span> <a href="../nodes/prop.weak-hausdorff-basic.html">弱 Hausdorff 的基本性质</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="an-en" lang="en">Weak Hausdorff</span> <code>def.weak-hausdorff</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>弱 Hausdorff</strong> 的，如果对每个连续映射 <span class="mx">$f : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff），像 <span class="mx">$f(S)$</span> 都在 <span class="mx">$X$</span> 中<strong>闭</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="an-en" lang="en">Compact Hausdorff</span> <code>def.chaus</code>
+  <div class="an-stm"><p><strong>紧 Hausdorff 空间</strong>是既紧又 Hausdorff 的拓扑空间。以它们为对象、连续映射为态射，得到范畴 <span class="mx">$\mathbf{CHaus}$</span>。含入函子记 <span class="mx">$\mathbf{CHaus} \hookrightarrow \mathbf{Top}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="an-en" lang="en">Condensed set</span> <code>def.condensed-set</code>
+  <div class="an-stm"><p><strong>凝聚态集</strong>是 <span class="mx">$\mathbf{CHaus}$</span> 上的（集合值）<strong>层</strong>。其范畴记</p><div class="mx mx-d">$$\mathrm{Cond} \;:=\; \widehat{\mathbf{CHaus}}$$</div><p>这里 <span class="mx">$\mathbf{CHaus}$</span> 配的是它的<strong>预标准拓扑</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="an-en" lang="en">Pullback and pushout</span> <code>def.fibered-product</code>
+  <div class="an-stm"><p>形状为 <span class="mx">$X_1 \xrightarrow{f_1} X_0 \xleftarrow{f_2} X_2$</span> 的图的极限叫<strong>纤维积</strong>，记 <span class="mx">$X_1 \times_{X_0} X_2$</span>，也叫 <span class="mx">$f_1$</span> 沿 <span class="mx">$f_2$</span> 的<strong>拉回</strong>。它补成一个交换方块</p><div class="mx mx-d">$$\begin{array}{ccc} X_1 \times_{X_0} X_2 &amp; \longrightarrow &amp; X_2 \\ \downarrow &amp; &amp; \downarrow f_2 \\ X_1 &amp; \xrightarrow{f_1} &amp; X_0 \end{array}$$</div><p>这样的方块叫<strong>笛卡尔的</strong>。对偶地，图的余极限叫<strong>纤维余积</strong>，也叫<strong>推出</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.weak-hausdorff-basic.html">弱 Hausdorff 的基本性质</a> <span class="an-en" lang="en">Basic Properties of Weakly Hausdorff Spaces</span> <code>prop.weak-hausdorff-basic</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 弱 Hausdorff。则</p><ul><li><span class="mx">$X$</span> 的每个紧 Hausdorff 子空间都闭；</li><li><span class="mx">$X$</span> 是 <span class="mx">$T_{1}$</span> 的（单点是紧 Hausdorff 子空间）；</li><li>对每个连续 <span class="mx">$f : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff），<span class="mx">$f(S)$</span> 是<strong>紧 Hausdorff</strong> 的；</li><li><strong>对角</strong> <span class="mx">$\Delta_{X} \subseteq X \times X$</span> 是 <span class="mx">$k$</span>-闭的；反过来，若 <span class="mx">$X$</span> 紧生成，则对角 <span class="mx">$k$</span>-闭 <span class="mx">$\implies$</span> <span class="mx">$X$</span> 弱 Hausdorff；</li><li>若还有 <span class="mx">$Y$</span> 弱 Hausdorff、<span class="mx">$f, g : X \rightrightarrows Y$</span> 连续，则 <span class="mx">$\ker(f, g) = \{\, x : f(x) = g(x) \,\} \subseteq X$</span> 是 <span class="mx">$k$</span>-闭的。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 五条都只用定义。</p><ul><li><strong>紧 Hausdorff 子空间闭</strong>：<span class="mx">$K \subseteq X$</span> 紧 Hausdorff，含入 <span class="mx">$K \hookrightarrow X$</span> 就是定义里的那个 <span class="mx">$f$</span>，故 <span class="mx">$K = f(K)$</span> 闭。</li><li><strong><span class="mx">$T_{1}$</span></strong>：单点 <span class="mx">$\{x\}$</span> 是紧 Hausdorff 空间（它自己的）的像，故闭 —— 单点闭就是 <span class="mx">$T_{1}$</span>。</li><li><strong><span class="mx">$f(S)$</span> 紧 Hausdorff</strong>：<span class="mx">$f(S)$</span> 紧（连续像），且由定义它在 <span class="mx">$X$</span> 中闭；闭子空间的子空间拓扑是 Hausdorff 的，故 <span class="mx">$f(S)$</span> 紧 Hausdorff。</li><li><strong><span class="mx">$\Delta_{X}$</span> 是 <span class="mx">$k$</span>-闭的</strong>：取紧 Hausdorff 的 <span class="mx">$g = (g_{1}, g_{2}) : T \to X\times X$</span>。</li></ul><p><span class="mx">$g_{1}(T)$</span>、<span class="mx">$g_{2}(T)$</span> 由上一款是紧 Hausdorff，故 <span class="mx">$g_{1}(T)\times g_{2}(T)$</span> 紧 Hausdorff，于是 <span class="mx">$\Delta_{X} \cap \bigl(g_{1}(T)\times g_{2}(T)\bigr) = \Delta_{g_{1}(T)}$</span>（两个紧 Hausdorff 集的「相等点」）在其中<strong>闭</strong>；</p><p>而 <span class="mx">$g^{-1}(\Delta_{X}) = g^{-1}\bigl(\Delta_{X}\cap(g_{1}(T)\times g_{2}(T))\bigr)$</span> 是闭集的逆像，闭 ✓。</p><ul><li><strong>反过来（<span class="mx">$X$</span> 紧生成 + <span class="mx">$\Delta$</span> <span class="mx">$k$</span>-闭 <span class="mx">$\implies$</span> 弱 Hausdorff）</strong>：取 <span class="mx">$f : S\to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff），要证 <span class="mx">$f(S)$</span> 闭。</li></ul><p><span class="mx">$X$</span> 紧生成，故只需证对每个紧 Hausdorff 的 <span class="mx">$h : T \to X$</span>，<span class="mx">$h^{-1}\bigl(f(S)\bigr)$</span> 在 <span class="mx">$T$</span> 中闭。</p><p>而</p><div class="mx mx-d">$$h^{-1}\bigl(f(S)\bigr) = \operatorname{pr}_{T}\Bigl(\{(s, t) : f(s) = h(t)\}\Bigr) = \operatorname{pr}_{T}\Bigl((f,h)^{-1}(\Delta_{X})\Bigr),$$</div><p>其中 <span class="mx">$(f,h)^{-1}(\Delta_{X})$</span> 在 <span class="mx">$S\times T$</span> 中闭（<span class="mx">$S\times T$</span> 紧 Hausdorff，<span class="mx">$\Delta$</span> <span class="mx">$k$</span>-闭）；而 <span class="mx">$\operatorname{pr}_{T} : S\times T\to T$</span> 是<strong>闭映射</strong>（<span class="mx">$S$</span> 紧），故 <span class="mx">$h^{-1}(f(S))$</span> 闭 ✓。</p><ul><li><strong><span class="mx">$\ker(f,g)$</span> 是 <span class="mx">$k$</span>-闭的</strong>：<span class="mx">$\ker(f,g) = (f,g)^{-1}(\Delta_{Y})$</span>，而 <span class="mx">$k$</span>-闭集沿连续映射的拉回仍 <span class="mx">$k$</span>-闭（用紧 Hausdorff 测试：<span class="mx">$(f,g)\circ h$</span> 连续，<span class="mx">$h^{-1}(\ker) = ((f,g)\circ h)^{-1}(\Delta_{Y})$</span> 闭）。</li></ul><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.weak-hausdorff-basic">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.weak-hausdorff-basic.html#e-imp.weak-hausdorff-basic">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.weak-hausdorff-basic.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

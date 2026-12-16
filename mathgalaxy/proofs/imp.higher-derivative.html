@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy 积分公式 高阶导数公式（在积分号下求导） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy 积分公式 ⟹ 高阶导数公式。n = 1 ：算出差商与形式导数之差。 记 F(z) = (1)/(2π i)oint∂Ω(f(ζ))/(ζ - z)dζ ，则 F = f 。 对 h ≠ 0 且 |h| &lt; δ/2 （ δ = dist(z, ∂Ω) ），有 (1)/(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.higher-derivative.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论</a><span class="sep">›</span><span aria-current="page">imp.higher-derivative</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.higher-derivative</code></p>
+  <h1>Cauchy 积分公式 <span class="mx">$\implies$</span> 高阶导数公式（在积分号下求导）</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-higher-derivative.html">高阶导数公式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="an-en" lang="en">Cauchy Integral Formula</span> <code>thm.cauchy-integral-formula</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在内部一点的值，由它在边界上的值<strong>完全决定</strong> —— 内部的每一点都在「听」边界的话。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-higher-derivative.html">高阶导数公式</a> <span class="an-en" lang="en">Cauchy Integral Formula for Derivatives</span> <code>thm.cauchy-higher-derivative</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数不但无穷次可微，而且每一阶导数都能用<strong>同一个</strong>边界积分写出来 —— 只把分母的幂次加一。</p><p>设定与 Cauchy 积分公式相同（<span class="mx">$f$</span> 在包含 <span class="mx">$\overline{\Omega}$</span> 的开集上全纯，<span class="mx">$\partial\Omega$</span> 分段光滑简单闭曲线正向）。则对 <span class="mx">$n = 0, 1, 2, \cdots$</span> 与 <span class="mx">$z \in \Omega$</span>，</p><div class="mx mx-d">$$f^{(n)}(z) = \frac{n!}{2\pi i}\oint_{\partial\Omega} \frac{f(\zeta)}{(\zeta - z)^{n+1}}\,\mathrm{d}\zeta.$$</div><p>特别地，<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上<strong>无穷次可微</strong>，且每一阶导数都全纯。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><span class="mx">$n = 1$</span>：算出差商与形式导数之差。</strong> 记 <span class="mx">$F(z) = \dfrac{1}{2\pi i}\oint_{\partial\Omega}\dfrac{f(\zeta)}{\zeta - z}\mathrm{d}\zeta$</span>，则 <span class="mx">$F = f$</span>。</p><p>对 <span class="mx">$h \ne 0$</span> 且 <span class="mx">$|h| &lt; \delta/2$</span>（<span class="mx">$\delta = \operatorname{dist}(z, \partial\Omega)$</span>），有</p><div class="mx mx-d">$$\frac{1}{\zeta - z - h} - \frac{1}{\zeta - z} = \frac{h}{(\zeta - z - h)(\zeta - z)},$$</div><p>所以差商与「形式导数」<span class="mx">$\dfrac{1}{2\pi i}\oint \dfrac{f(\zeta)}{(\zeta - z)^2}\mathrm{d}\zeta$</span> 之差是</p><div class="mx mx-d">$$\frac{1}{2\pi i}\oint f(\zeta)\left[ \frac{1}{(\zeta - z - h)(\zeta - z)} - \frac{1}{(\zeta - z)^2} \right]\mathrm{d}\zeta = \frac{h}{2\pi i}\oint \frac{f(\zeta)\,\mathrm{d}\zeta}{(\zeta - z - h)(\zeta - z)^2}.$$</div><p><strong>统一下界。</strong> <span class="mx">$\zeta \in \partial\Omega$</span> 时 <span class="mx">$|\zeta - z| \ge \delta$</span> 且 <span class="mx">$|\zeta - z - h| \ge \delta - |h| \ge \delta/2$</span>。</p><p>故被积函数的模不超过 <span class="mx">$\dfrac{\|f\|_{\partial\Omega}}{(\delta/2)\delta^2}$</span>，与 <span class="mx">$\zeta$</span>、<span class="mx">$h$</span> 无关。</p><p>由 ML 不等式，整个积分的模不超过 <span class="mx">$|h| \cdot \dfrac{\|f\|_{\partial\Omega}\, L(\partial\Omega)}{\delta^3/2} \to 0$</span>。</p><p>于是 <span class="mx">$f'(z)$</span> 存在且等于那个形式导数 —— 一个<strong>对 <span class="mx">$z$</span> 连续</strong>的表达式。所以 <span class="mx">$f'$</span> 连续，可以对它重做一遍同样的论证得到 <span class="mx">$f''$</span>，归纳得</p><div class="mx mx-d">$$f^{(n)}(z) = \frac{n!}{2\pi i}\oint_{\partial\Omega}\frac{f(\zeta)}{(\zeta - z)^{n+1}}\,\mathrm{d}\zeta.$$</div><p><strong>注意循环论证的风险。</strong> 上面只用到了 <span class="mx">$f$</span> 在 <span class="mx">$\partial\Omega$</span> 上连续（来自 Cauchy 积分公式的成立），<strong>没有</strong>预设 <span class="mx">$f'$</span> 连续 —— 连续性是从结论里赚回来的。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.higher-derivative">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.cauchy-higher-derivative.html#e-imp.higher-derivative">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.higher-derivative.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

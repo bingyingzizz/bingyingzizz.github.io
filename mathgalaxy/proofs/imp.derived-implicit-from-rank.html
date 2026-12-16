@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>秩定理的淹没情形 就是隐函数定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：常秩定理 ⟹ 隐函数定理。沿用隐函数定理的记号： F : U ⊆ ℝ^n × ℝ^m → ℝ^m ， F(a,b) = 0 ， DyF(a,b) 可逆。 ① 秩恒为 m 。 DyF 是 DF 里的一整块 m ×…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-implicit-from-rank.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.derived-implicit-from-rank</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-implicit-from-rank</code></p>
+  <h1>秩定理的淹没情形 <span class="mx">$r = m$</span> 就是隐函数定理</h1>
+  <p class="pf-rel big"><a href="../nodes/cor.rank-theorem.html">常秩定理</a> <span class="op">⟹</span> <a href="../nodes/thm.implicit-function.html">隐函数定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.rank-theorem.html">常秩定理</a> <span class="an-en" lang="en">Constant Rank Theorem</span> <code>cor.rank-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，且 Jacobi 矩阵的秩在 <span class="mx">$U$</span> 上<strong>恒等于</strong> <span class="mx">$r$</span>（即 <span class="mx">$\operatorname{rank} Df(x) = r$</span> 对一切 <span class="mx">$x \in U$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="an-en" lang="en">Implicit Function Theorem</span> <code>thm.implicit-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n} \times \mathbb{R}^{m}$</span> 开，<span class="mx">$F : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$(a, b) \in U$</span> 满足 <span class="mx">$F(a, b) = 0$</span>，且 <span class="mx">$D_y F(a, b)$</span> <strong>可逆</strong>：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>沿用隐函数定理的记号：<span class="mx">$F : U \subseteq \mathbb{R}^{n} \times \mathbb{R}^{m} \to \mathbb{R}^{m}$</span>，<span class="mx">$F(a,b) = 0$</span>，<span class="mx">$D_{y}F(a,b)$</span> 可逆。</p><p><strong>① 秩恒为 <span class="mx">$m$</span>。</strong> <span class="mx">$D_{y}F$</span> 是 <span class="mx">$DF$</span> 里的一整块 <span class="mx">$m \times m$</span> 子矩阵，它可逆 <span class="mx">$\implies \operatorname{rank} DF(a,b) \ge m$</span>；</p><p>而值域是 <span class="mx">$\mathbb{R}^{m}$</span>，故秩恰为 <span class="mx">$m$</span>。</p><p>由 <span class="mx">$\det D_{y}F \ne 0$</span> 在 <span class="mx">$(a,b)$</span> 附近持续成立，秩在邻域上恒为 <span class="mx">$r = m$</span>。</p><p><strong>② 秩定理的坐标片。</strong> 存在光滑坐标 <span class="mx">$\varphi$</span>（在 <span class="mx">$(a,b)$</span> 附近）、<span class="mx">$\psi$</span>（在 <span class="mx">$0$</span> 附近）使</p><div class="mx mx-d">$$\psi \circ F \circ \varphi^{-1}(x_{1}, \ldots, x_{n+m}) = (x_{1}, \ldots, x_{m}) .$$</div><p>于是水平集 <span class="mx">$S := \{ F = 0 \}$</span> 在 <span class="mx">$(a,b)$</span> 附近正好是 <span class="mx">$\varphi^{-1}$</span> 下的坐标片 <span class="mx">$\{ x_{1} = \cdots = x_{m} = c \}$</span>（<span class="mx">$c = \psi(0)$</span>）—— 一张 <span class="mx">$n$</span> 维的 <span class="mx">$C^{1}$</span> 子流形。</p><p><strong>③ 切空间横截。</strong> <span class="mx">$T_{(a,b)}S = \ker DF(a,b)$</span>：一边是「<span class="mx">$F$</span> 在 <span class="mx">$S$</span> 上恒 <span class="mx">$0$</span>」，另一边维数对得上（<span class="mx">$n = (n+m) - m$</span>）。</p><p>而 <span class="mx">$\ker DF \cap (\{0\} \times \mathbb{R}^{m}) = \{0\}$</span> —— 落在后一块里的向量满足 <span class="mx">$D_{y}F \cdot v = 0$</span>，<span class="mx">$D_{y}F$</span> 可逆；</p><p><span class="mx">$\ker DF$</span> 里后一半坐标为零的向量也满足 <span class="mx">$D_{y}F \cdot v = 0$</span>。</p><p><strong>④ 换成「<span class="mx">$y = g(x)$</span>」。</strong> 记 <span class="mx">$\pi_{x}$</span> 为投影到前 <span class="mx">$n$</span> 个原坐标。</p><p>由 ③，<span class="mx">$\pi_{x}|_{S}$</span> 的微分在每点单射，而两侧维数都是 <span class="mx">$n$</span>，故是同构。</p><p>再对 <span class="mx">$\pi_{x} : S \to \mathbb{R}^{n}$</span> 用一次逆映射定理：它在 <span class="mx">$(a,b)$</span> 附近是 <span class="mx">$C^{1}$</span> 微分同胚，故 <span class="mx">$S$</span> 是一张图像 <span class="mx">$y = g(x)$</span>，<span class="mx">$g(a) = b$</span>，<span class="mx">$g$</span> 为 <span class="mx">$C^{1}$</span>。</p><p><strong>⑤ 导数。</strong> 把 <span class="mx">$F(x, g(x)) \equiv 0$</span> 对 <span class="mx">$x$</span> 求导：<span class="mx">$D_{x}F + D_{y}F \cdot Dg = 0$</span>，即 <span class="mx">$Dg = -(D_{y}F)^{-1}D_{x}F$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>课本里那条短路线是「对 <span class="mx">$\Phi(x,y) = (x, F(x,y))$</span> 用逆映射定理」（黑边 <code>imp.implicit-function</code>）；这里走的是秩定理的<strong>淹没情形</strong>，路长一点，但把「隐函数定理也是秩定理的一格」说清楚了。⚠ ④ 用了一次逆映射定理 —— 与黑边那条构成环，粉边的规矩允许（黑边已保证骨架无环）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-implicit-from-rank">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.implicit-function.html#e-imp.derived-implicit-from-rank">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-implicit-from-rank.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

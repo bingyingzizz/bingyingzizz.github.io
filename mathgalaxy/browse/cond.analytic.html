@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>解析环与固态模（Analytic Rings and Solid Modules）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="解析环与固态模 / Analytic Rings and Solid Modules：8 个概念。把「自由完备模」抽成函子：预解析环 → 解析环 → 解析环上的固态模范畴（阿贝尔、有紧投射生成元）→ base change → 有限生成 ℤ -代数的 A■ 是解析环 → 仿射相干对偶 f! ⊣ f^! 。来源：C…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cond.analytic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#condensed">凝聚态数学</a><span class="sep">›</span><span aria-current="page">解析环与固态模</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1F8A70">
+  <p class="eyebrow">凝聚态数学 · Condensed Mathematics · 星团 cluster</p>
+  <h1>解析环与固态模 <span lang="en">Analytic Rings and Solid Modules</span></h1>
+  <p class="lede">把「自由完备模」抽成函子：预解析环 → 解析环 → 解析环上的固态模范畴（阿贝尔、有紧投射生成元）→ base change → 有限生成 <span class="mx">$\mathbb{Z}$</span>-代数的 <span class="mx">$A_\blacksquare$</span> 是解析环 → 仿射相干对偶 <span class="mx">$f_! \dashv f^!$</span>。来源：Clausen–Scholze 讲义 Lectures VII–VIII。</p>
+  <p class="at-meta"><code>cond.analytic</code> · 8 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=cond.analytic">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.pre-analytic-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pre-analytic-ring.html">预解析环</a><span class="an-en" lang="en">Pre-analytic ring</span><code>def.pre-analytic-ring</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>白话：<strong>预解析环 = 一个环 <span class="mx">$A$</span>，加上「<span class="mx">$S$</span> 上的自由完备模长什么样」这套指定</strong>。固态理论真正用到的是后者（自由模），所以干脆把后者抽出来当公理。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-set.html">凝聚态集</a></p>
+</li>
+<li class="an" id="def.analytic-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.analytic-ring.html">解析环</a><span class="an-en" lang="en">Analytic ring</span><code>def.analytic-ring</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>预解析环 <span class="mx">$\mathcal{A}$</span> 叫<strong>解析环</strong>，当且仅当：对任意复形</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pre-analytic-ring.html">预解析环</a></p>
+</li>
+<li class="an" id="thm.za-analytic">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a><span class="an-en" lang="en">Analytic rings from finitely generated algebras</span><code>thm.za-analytic</code><span class="lay" title="依赖深度 dependency depth">L23</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是有限生成 <span class="mx">$\mathbb{Z}$</span>-代数，<span class="mx">$A_\blacksquare$</span> 是自由模为</p><div class="mx mx-d">$$A_\blacksquare[S] := \varprojlim_i A[S_i] \qquad (S = \varprojlim_i S_i)$$</div><p>的预解析环（即 <span class="mx">$A$</span> 值测度 <span class="mx">$M(S,A)$</span>）。则 <span class="mx">$A_\blacksquare$</span> 是解析环，且遗忘函子</p><div class="mx mx-d">$$j^* : D(A_\blacksquare) \hookrightarrow D((A,\mathbb{Z})_\blacksquare)$$</div><p>有左伴随 <span class="mx">$j^* = -\otimes^{L}_{(A,\mathbb{Z})_\blacksquare} A_\blacksquare$</span>，后者又有左伴随</p><div class="mx mx-d">$$j_! : D(A_\blacksquare) \longrightarrow D((A,\mathbb{Z})_\blacksquare),$$</div><p>满足 <span class="mx">$j_! j^* M = M \otimes_{(A,\mathbb{Z})_\blacksquare} j_! A$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.analytic-examples.html">解析环的例子</a> + <a href="../nodes/def.analytic-ring.html">解析环</a> + <a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> + <a href="../nodes/prop.analytic-base-change.html">解析环的 base change</a> <a class="pf" href="../proofs/imp.za-analytic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.analytic-ring.html">解析环</a> · <a href="../nodes/def.pre-analytic-ring.html">预解析环</a></p>
+</li>
+<li class="an" id="thm.analytic-modules">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.analytic-modules.html">解析环上的模</a><span class="an-en" lang="en">Modules over an analytic ring</span><code>thm.analytic-modules</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>白话：解析环上的<strong>固态模</strong>（也就是<strong>完备模</strong>、<span class="mx">$\mathcal{A}$</span>-完备模）就是那些「长得跟自由完备模 <span class="mx">$\mathcal{A}[S]$</span> 一模一样」的 <span class="mx">$A$</span>-模 —— 判别法只有一条：从 <span class="mx">$\mathcal{A}[S]$</span> 出发的线性映射不多不少等于 <span class="mx">$S$</span> 上的「函数」。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.analytic-ring.html">解析环</a> + <a href="../nodes/lem.solid-completion-criterion.html">完备化判据</a> <a class="pf" href="../proofs/imp.analytic-modules.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.coherent-duality">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.coherent-duality.html">仿射相干对偶</a><span class="an-en" lang="en">Affine coherent duality</span><code>thm.coherent-duality</code><span class="lay" title="依赖深度 dependency depth">L24</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是有限生成 <span class="mx">$\mathbb{Z}$</span>-代数，<span class="mx">$f : \operatorname{Spec} A \to \operatorname{Spec} \mathbb{Z}$</span> 是结构映射（把系数环的谱投下来）。定义</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a> + <a href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a> <a class="pf" href="../proofs/imp.coherent-duality.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a></p>
+</li>
+<li class="an" id="prop.analytic-examples">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.analytic-examples.html">解析环的例子</a><span class="an-en" lang="en">Examples of analytic rings</span><code>prop.analytic-examples</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>下列预解析环是解析环：</p><p><strong>(i)</strong> <span class="mx">$\mathbb{Z}_{p,\blacksquare}$</span>（<span class="mx">$p$</span>-进固态环）；</p><p><strong>(ii)</strong> 对任意离散环 <span class="mx">$A$</span>，<span class="mx">$(A, \mathbb{Z})_\blacksquare$</span>，其自由模为</p><div class="mx mx-d">$$(A,\mathbb{Z})_\blacksquare[S] = Z[S]^{\blacksquare} \otimes_{\mathbb{Z}} A.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> + <a href="../nodes/def.analytic-ring.html">解析环</a> <a class="pf" href="../proofs/imp.analytic-examples.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.solid-group.html">固态阿贝尔群</a></p>
+</li>
+<li class="an" id="prop.rl1-not-analytic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.rl1-not-analytic.html">R_{ℓ¹} 不是解析环</a><span class="an-en" lang="en">The l1-solidification is not an analytic ring</span><code>prop.rl1-not-analytic</code><span class="lay" title="依赖深度 dependency depth">L25</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathbb{R}_{\ell^1}$</span> 是如下预解析环：下垫凝聚态环为 <span class="mx">$\mathbb{R}$</span>，对 extremally disconnected 集 <span class="mx">$S$</span> 令</p><div class="mx mx-d">$$\mathbb{R}_{\ell^1}[S] := M_b(S, \mathbb{R})$$</div><p>为<strong>有界</strong> <span class="mx">$\mathbb{R}$</span> 值测度（拓扑对偶于 Banach 空间 <span class="mx">$C(S,\mathbb{R})$</span>），即 <span class="mx">$\ell^1$</span>-范数下补全出来的那一个（把「有限和」补成「可数绝对收敛和」）。则对无限 extremally disconnected 集 <span class="mx">$S$</span>，</p><div class="mx mx-d">$$\operatorname{Ext}^1_{\mathbb{R}}\bigl(\mathbb{R}_{\ell^1}[S],\ \mathbb{R}_{\ell^1}[S]\bigr) \ne 0.$$</div><p>因此 <span class="mx">$\mathbb{R}_{\ell^1}$</span> <strong>不是</strong>解析环。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.analytic-ring.html">解析环</a> + <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <a class="pf" href="../proofs/imp.rl1-not-analytic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="prop.analytic-base-change">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.analytic-base-change.html">解析环的 base change</a><span class="an-en" lang="en">Base change for analytic rings</span><code>prop.analytic-base-change</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : \mathcal{A} \to \mathcal{B}$</span> 是解析环之间的映射（即凝聚态环映射，且每个 <span class="mx">$\mathcal{B}[S]$</span> 作为 <span class="mx">$A$</span>-模落在 <span class="mx">$\operatorname{Mod}^{\mathrm{cond}}_{\mathcal{A}}$</span> 里）。则：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.analytic-ring.html">解析环</a> + <a href="../nodes/prop.analytic-examples.html">解析环的例子</a> <a class="pf" href="../proofs/imp.analytic-base-change.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.analytic-modules.html">imp.analytic-modules</a> <span class="pf-rel"><a href="../nodes/def.analytic-ring.html">解析环</a> <span class="op">+</span> <a href="../nodes/lem.solid-completion-criterion.html">完备化判据</a> <span class="op">⟹</span> <a href="../nodes/thm.analytic-modules.html">解析环上的模</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.analytic-base-change.html">imp.analytic-base-change</a> <span class="pf-rel"><a href="../nodes/def.analytic-ring.html">解析环</a> <span class="op">+</span> <a href="../nodes/prop.analytic-examples.html">解析环的例子</a> <span class="op">⟹</span> <a href="../nodes/prop.analytic-base-change.html">解析环的 base change</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.analytic-examples.html">imp.analytic-examples</a> <span class="pf-rel"><a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> <span class="op">+</span> <a href="../nodes/def.analytic-ring.html">解析环</a> <span class="op">⟹</span> <a href="../nodes/prop.analytic-examples.html">解析环的例子</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.za-analytic.html">imp.za-analytic</a> <span class="pf-rel"><a href="../nodes/prop.analytic-examples.html">解析环的例子</a> <span class="op">+</span> <a href="../nodes/def.analytic-ring.html">解析环</a> <span class="op">+</span> <a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> <span class="op">+</span> <a href="../nodes/prop.analytic-base-change.html">解析环的 base change</a> <span class="op">⟹</span> <a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.coherent-duality.html">imp.coherent-duality</a> <span class="pf-rel"><a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a> <span class="op">+</span> <a href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a> <span class="op">⟹</span> <a href="../nodes/thm.coherent-duality.html">仿射相干对偶</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rl1-not-analytic.html">imp.rl1-not-analytic</a> <span class="pf-rel"><a href="../nodes/def.analytic-ring.html">解析环</a> <span class="op">+</span> <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <span class="op">⟹</span> <a href="../nodes/prop.rl1-not-analytic.html">R_{ℓ¹} 不是解析环</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cond.solid.html">← 固态阿贝尔群</a><a href="./">目录 Atlas</a><a href="analytic.adic.html">adic 空间 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三角不等式 + MCT + DCT 完备 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Minkowski 不等式 + 单调收敛定理 + 控制收敛定理 ⟹ L^p 是 Banach 空间。① 换成级数。 赋范线性空间完备 ⟺ 每个绝对收敛的级数都收敛（标准判据）。所以设 {fk} ⊆ L^p 且 B := ∑k=1^∞ |fk|p &lt; ∞ 目标：证明 ∑k fk 在…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lp-banach.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.lp.html#proofs">L^p 空间</a><span class="sep">›</span><span aria-current="page">imp.lp-banach</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lp-banach</code></p>
+  <h1>三角不等式 + MCT + DCT <span class="mx">$\implies$</span> <span class="mx">$L^p$</span> 完备</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.minkowski.html">Minkowski 不等式</a> <span class="op">+</span> <a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">+</span> <a href="../nodes/thm.dct.html">控制收敛定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lp-banach.html">L^p 是 Banach 空间</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.minkowski.html">Minkowski 不等式</a> <span class="an-en" lang="en">Minkowski</span> <code>thm.minkowski</code>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p &lt; \infty$</span>。则对 <span class="mx">$f, g \in L^p$</span>：</p><div class="mx mx-d">$$\|f + g\|_p \le \|f\|_p + \|g\|_p$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="an-en" lang="en">Monotone convergence theorem</span> <code>thm.mct</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^+$</span> 是<strong>逐点递增</strong>序列：</p><div class="mx mx-d">$$f_1 \le f_2 \le \cdots, \quad  f_n \uparrow  f$$</div><p>则积分与极限可以交换：</p><div class="mx mx-d">$$\int f = \lim_{n\to\infty} \int f_n$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.dct.html">控制收敛定理</a> <span class="an-en" lang="en">Dominated convergence</span> <code>thm.dct</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^1$</span>，<span class="mx">$f$</span> <strong>可测</strong>，<span class="mx">$f_n \to f$</span> a.e.，且存在<strong>控制函数</strong> <span class="mx">$g \in L^1$</span> 使</p><div class="mx mx-d">$$|f_n| \le g\quad  \text{a.e.}\quad  \forall n$$</div><p>则 <span class="mx">$f \in L^1$</span> 且</p><div class="mx mx-d">$$\int f = \lim_{n\to\infty} \int f_n$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lp-banach.html">L^p 是 Banach 空间</a> <span class="an-en" lang="en">Banach</span> <code>thm.lp-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p &lt; \infty$</span>。则 <span class="mx">$L^p(X, \mathcal{M}, \mu)$</span> 关于范数 <span class="mx">$\|\cdot\|_p$</span> 是<strong>完备</strong>的，即它是一个 <strong>Banach 空间</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 换成级数。</strong> 赋范线性空间完备 <span class="mx">$\iff$</span> 每个<strong>绝对收敛</strong>的级数都收敛（标准判据）。所以设 <span class="mx">$\{f_k\} \subseteq L^p$</span> 且</p><div class="mx mx-d">$$B := \sum_{k=1}^{\infty} \|f_k\|_p &lt; \infty$$</div><p>目标：证明 <span class="mx">$\sum_k f_k$</span> 在 <span class="mx">$L^p$</span> 范数下收敛。</p><p><strong>② 先做逐点收敛。</strong> 令</p><div class="mx mx-d">$$G_n := \sum_{k \le n} |f_k|, \qquad G := \sum_{k=1}^{\infty} |f_k|$$</div><p>由 <strong>Minkowski</strong>（三角不等式），<span class="mx">$\|G_n\|_p \le \sum_{k \le n} \|f_k\|_p \le B$</span>，即 <span class="mx">$\int G_n^p \le B^p$</span>。<span class="mx">$G_n \uparrow G$</span>，由 <strong>MCT</strong>，</p><div class="mx mx-d">$$\int G^p = \lim_n \int G_n^p \le B^p$$</div><p>于是 <span class="mx">$G \in L^p$</span>，特别地 <span class="mx">$G &lt; \infty$</span> a.e.。这就说明 <span class="mx">$\sum_k f_k(x)$</span> 对 a.e. <span class="mx">$x$</span> <strong>绝对收敛</strong>，记其和为 <span class="mx">$F$</span>。</p><p><strong>③ 再做范数收敛。</strong> 部分和 <span class="mx">$s_n := \sum_{k \le n} f_k$</span> 满足 <span class="mx">$s_n \to F$</span> a.e.，且</p><div class="mx mx-d">$$|F - s_n|^p \le \left( |F| + |s_n| \right)^p \le (2G)^p \in L^1$$</div><p>（因为 <span class="mx">$|F| \le G$</span>、<span class="mx">$|s_n| \le G$</span>。）由 <strong>DCT</strong>，</p><div class="mx mx-d">$$\left\| F - s_n \right\|_p^p = \int |F - s_n|^p \to 0$$</div><p>即 <span class="mx">$s_n \to F$</span> 于 <span class="mx">$L^p$</span>。故绝对收敛级数都收敛，<span class="mx">$L^p$</span> 完备。∎</p><p><span class="mx">$&gt;$</span> ⭐ 这一段是「用逐点收敛的定理（MCT / DCT）去证范数收敛」的范例：控制函数 <span class="mx">$G$</span> 就是关键桥梁。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lp-banach">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lp-banach.html#e-imp.lp-banach">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.lp.html#proofs">L^p 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lp-banach.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>整环与分解（Integral Domains and Factorisation）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="整环与分解 / Integral Domains and Factorisation：14 个概念。把「唯一分解」这件事本身做成环类：整环（无零因子）→ gcd 整环 / Bézout 整环 / Euclid 整环 → PID → UFD，五个类之间的蕴含都是真蕴含（反例各给一个），外加中国剩余定理的环论形式（互…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.rings.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">整环与分解</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>整环与分解 <span lang="en">Integral Domains and Factorisation</span></h1>
+  <p class="lede">把「唯一分解」这件事本身做成环类：**整环**（无零因子）→ gcd 整环 / Bézout 整环 / Euclid 整环 → **PID** → **UFD**，五个类之间的蕴含都是真蕴含（反例各给一个），外加中国剩余定理的环论形式（互素理想 ⇒ 直积分解）。</p>
+  <p class="at-meta"><code>algebra.rings</code> · 14 个概念 concepts · 10 个证明页 proof pages ·
+    <a href="../#c=algebra.rings">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.int-domain">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.int-domain.html">整环</a><span class="an-en" lang="en">Integral domain</span><code>def.int-domain</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换、含幺、且 <span class="mx">$A \ne \{0\}$</span> 的环。若 <span class="mx">$ab = 0$</span> 只可能 <span class="mx">$a = 0$</span> 或 <span class="mx">$b = 0$</span>，就称 <span class="mx">$A$</span> 是<strong>整环</strong>（<span class="mx">$A$</span> 没有零因子）。</p><p>等价说法（消去律）：对 <span class="mx">$a \ne 0$</span>，<span class="mx">$ab = ac$</span> <span class="mx">$\implies$</span> <span class="mx">$b = c$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="def.irreducible-element">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.irreducible-element.html">相伴、不可约与素</a><span class="an-en" lang="en">Associate irreducible and prime elements</span><code>def.irreducible-element</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是整环，<span class="mx">$a, b \in A$</span> 非零。</p><ul><li><span class="mx">$a$</span> 与 <span class="mx">$b$</span> <strong>相伴</strong>（记 <span class="mx">$a \sim b$</span>），若 <span class="mx">$a = ub$</span> 对某个可逆元 <span class="mx">$u$</span> 成立。</li><li>非零非单位的 <span class="mx">$p$</span> 叫<strong>不可约</strong>，若 <span class="mx">$p = ab$</span> 迫使 <span class="mx">$a$</span> 或 <span class="mx">$b$</span> 可逆（即 <span class="mx">$p$</span> 不能拆成两个非单位的乘积）。</li><li>非零非单位的 <span class="mx">$p$</span> 叫<strong>素</strong>，若 <span class="mx">$p \mid ab$</span> <span class="mx">$\implies$</span> <span class="mx">$p \mid a$</span> 或 <span class="mx">$p \mid b$</span>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="def.euclidean-domain">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.euclidean-domain.html">Euclid 整环</a><span class="an-en" lang="en">Euclidean domain</span><code>def.euclidean-domain</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫 <strong>Euclid 整环</strong>，若存在函数 <span class="mx">$N : A \setminus \{0\} \to \mathbb{N}$</span>（<strong>欧几里得函数</strong>），使对任意 <span class="mx">$a \in A$</span>、<span class="mx">$b \ne 0$</span>，存在 <span class="mx">$q, r \in A$</span> 满足</p><div class="mx mx-d">$$a = q b + r, \qquad r = 0 \ \vee \ N(r) &lt; N(b) .$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.int-domain.html">整环</a></p>
+</li>
+<li class="an" id="def.gcd-domain">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.gcd-domain.html">gcd 整环</a><span class="an-en" lang="en">GCD domain</span><code>def.gcd-domain</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫 <strong>gcd 整环</strong>，若任意 <span class="mx">$a, b \in A$</span> 都有<strong>最大公因子</strong>：存在 <span class="mx">$d$</span> 使</p><div class="mx mx-d">$$d \mid a,\quad d \mid b,$$</div><p>并且<strong>任何同时整除 <span class="mx">$a, b$</span> 的 <span class="mx">$c$</span> 都整除 <span class="mx">$d$</span></strong>。</p><p>注意「最大」是<strong>整除意义下的最大下界</strong>，不是大小比较 —— 整环上没有全序。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ufd.html">唯一分解整环</a> <a class="pf" href="../proofs/imp.ring-ufd-gcd.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.bezout-domain.html">Bézout 整环</a> <a class="pf" href="../proofs/imp.ring-bezout-gcd.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.int-domain.html">整环</a></p>
+</li>
+<li class="an" id="def.ufd">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ufd.html">唯一分解整环</a><span class="an-en" lang="en">Unique factorisation domain</span><code>def.ufd</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫<strong>唯一分解整环</strong>（UFD），若</p><ol><li value="1"><strong>存在性</strong>：每个非零非单位元 <span class="mx">$a$</span> 都能写成有限多个不可约元的乘积；</li><li value="2"><strong>唯一性</strong>：两个这样的分解只差次序与相伴（即把因子逐个配对成相伴元）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.pid.html">主理想整环</a> <a class="pf" href="../proofs/imp.ring-pid-ufd.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.irreducible-element.html">相伴、不可约与素</a> · <a href="../nodes/def.int-domain.html">整环</a></p>
+</li>
+<li class="an" id="lem.finite-domain-field">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.finite-domain-field.html">有限整环是域</a><span class="an-en" lang="en">Finite integral domains are fields</span><code>lem.finite-domain-field</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>任意有限整环均为域。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.int-domain.html">整环</a> + <a href="../nodes/def.field.html">域</a> <a class="pf" href="../proofs/imp.mg4h1-finite-domain-field.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="def.comaximal">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.comaximal.html">互素理想</a><span class="an-en" lang="en">Comaximal ideals</span><code>def.comaximal</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>环 <span class="mx">$A$</span> 的两个理想 <span class="mx">$I, J$</span> 叫<strong>互素</strong>，若</p><div class="mx mx-d">$$I + J = A .$$</div><p>一族理想 <span class="mx">$\{I_{1}, \cdots, I_{k}\}$</span> 叫<strong>两两互素</strong>，若 <span class="mx">$i \ne j$</span> 时 <span class="mx">$I_{i} + I_{j} = A$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a></p>
+</li>
+<li class="an" id="def.noetherian-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.noetherian-ring.html">Noether 环</a><span class="an-en" lang="en">Noetherian ring</span><code>def.noetherian-ring</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>含单位交换环 <span class="mx">$R$</span> 称为 Noether 环，若其每个理想均有限生成。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.ideal.html">理想</a></p>
+</li>
+<li class="an" id="def.bezout-domain">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bezout-domain.html">Bézout 整环</a><span class="an-en" lang="en">Bézout domain</span><code>def.bezout-domain</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫 <strong>Bézout 整环</strong>，若每个<strong>有限生成</strong>理想都是主理想 —— 等价地：任意 <span class="mx">$a, b \in A$</span> 存在 <span class="mx">$d, u, v$</span> 使</p><div class="mx mx-d">$$u a + v b = d = \gcd(a, b) .$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.int-domain.html">整环</a> · <a href="../nodes/def.principal-ideal.html">主理想</a></p>
+</li>
+<li class="an" id="def.pid">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pid.html">主理想整环</a><span class="an-en" lang="en">Principal ideal domain</span><code>def.pid</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫<strong>主理想整环</strong>（PID），若每个理想都是主理想：对任意理想 <span class="mx">$I$</span> 存在 <span class="mx">$a$</span> 使 <span class="mx">$I = (a) = aA$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.euclidean-domain.html">Euclid 整环</a> <a class="pf" href="../proofs/imp.ring-euclid-pid.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a> · <a href="../nodes/def.principal-ideal.html">主理想</a></p>
+</li>
+<li class="an" id="prop.noetherian-acc">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.noetherian-acc.html">Noether 环的升链判据</a><span class="an-en" lang="en">Ascending chain characterization of Noetherian rings</span><code>prop.noetherian-acc</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>含单位交换环 <span class="mx">$R$</span> 为 Noether 环当且仅当每个理想升链 <span class="mx">$I_1\subseteq I_2\subseteq\cdots$</span> 最终稳定。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.noetherian-ring.html">Noether 环</a> <a class="pf" href="../proofs/imp.mg4h1-noetherian-acc.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a> · <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="thm.crt-rings">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.crt-rings.html">中国剩余定理（环论形式）</a><span class="an-en" lang="en">Chinese remainder theorem for rings</span><code>thm.crt-rings</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$I, J$</span> 是环 <span class="mx">$A$</span> 的两个理想且 <span class="mx">$I + J = A$</span>。则</p><div class="mx mx-d">$$A/(I \cap J) \;\cong\; A/I \times A/J, \qquad a \longmapsto (a \bmod I,\ a \bmod J) .$$</div><p>更一般地：若 <span class="mx">$I_{1}, \cdots, I_{k}$</span> 两两互素，则</p><div class="mx mx-d">$$A\Big/\bigcap_{i} I_{i} \;\cong\; \prod_{i=1}^{k} A/I_{i} .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <a class="pf" href="../proofs/imp.crtr-frac.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.comaximal.html">互素理想</a> + <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> + <a href="../nodes/def.quotient-ring.html">商环</a> + <a href="../nodes/def.ideal.html">理想</a> <a class="pf" href="../proofs/imp.crt-rings.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a> · <a href="../nodes/def.comaximal.html">互素理想</a></p>
+</li>
+<li class="an" id="prop.pid-prime-maximal">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.pid-prime-maximal.html">PID 的非零素理想是极大理想</a><span class="an-en" lang="en">Nonzero prime ideals of a PID are maximal</span><code>prop.pid-prime-maximal</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为主理想整环。则 <span class="mx">$R$</span> 的任意非零素理想都是极大理想。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.pid.html">主理想整环</a> + <a href="../nodes/def.prime-ideal.html">素理想</a> + <a href="../nodes/def.int-domain.html">整环</a> <a class="pf" href="../proofs/imp.mg4h1-pid-prime-maximal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.maximal-ideal.html">极大理想</a></p>
+</li>
+<li class="an" id="prop.prime-preimage">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.prime-preimage.html">素理想的逆像</a><span class="an-en" lang="en">Inverse images of prime ideals</span><code>prop.prime-preimage</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi:R\to S$</span> 为含单位交换环之间的保单位同态。若 <span class="mx">$\mathfrak q\subset S$</span> 为素理想，则 <span class="mx">$\varphi^{-1}(\mathfrak q)$</span> 为 <span class="mx">$R$</span> 的素理想。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.prime-ideal.html">素理想</a> + <a href="../nodes/def.ring-hom.html">环同态</a> <a class="pf" href="../proofs/imp.mg4h1-prime-preimage.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">10</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.crtr-frac.html">imp.crtr-frac</a> <span class="pf-rel"><a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <span class="op">⟹</span> <a href="../nodes/thm.crt-rings.html">中国剩余定理（环论形式）</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.ring-euclid-pid.html">imp.ring-euclid-pid</a> <span class="pf-rel"><a href="../nodes/def.euclidean-domain.html">Euclid 整环</a> <span class="op">⟹</span> <a href="../nodes/def.pid.html">主理想整环</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.ring-pid-ufd.html">imp.ring-pid-ufd</a> <span class="pf-rel"><a href="../nodes/def.pid.html">主理想整环</a> <span class="op">⟹</span> <a href="../nodes/def.ufd.html">唯一分解整环</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.ring-ufd-gcd.html">imp.ring-ufd-gcd</a> <span class="pf-rel"><a href="../nodes/def.ufd.html">唯一分解整环</a> <span class="op">⟹</span> <a href="../nodes/def.gcd-domain.html">gcd 整环</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.ring-bezout-gcd.html">imp.ring-bezout-gcd</a> <span class="pf-rel"><a href="../nodes/def.bezout-domain.html">Bézout 整环</a> <span class="op">⟹</span> <a href="../nodes/def.gcd-domain.html">gcd 整环</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.crt-rings.html">imp.crt-rings</a> <span class="pf-rel"><a href="../nodes/def.comaximal.html">互素理想</a> <span class="op">+</span> <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <span class="op">+</span> <a href="../nodes/def.quotient-ring.html">商环</a> <span class="op">+</span> <a href="../nodes/def.ideal.html">理想</a> <span class="op">⟹</span> <a href="../nodes/thm.crt-rings.html">中国剩余定理（环论形式）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-finite-domain-field.html">imp.mg4h1-finite-domain-field</a> <span class="pf-rel"><a href="../nodes/def.int-domain.html">整环</a> <span class="op">+</span> <a href="../nodes/def.field.html">域</a> <span class="op">⟹</span> <a href="../nodes/lem.finite-domain-field.html">有限整环是域</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-noetherian-acc.html">imp.mg4h1-noetherian-acc</a> <span class="pf-rel"><a href="../nodes/def.noetherian-ring.html">Noether 环</a> <span class="op">⟹</span> <a href="../nodes/prop.noetherian-acc.html">Noether 环的升链判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-prime-preimage.html">imp.mg4h1-prime-preimage</a> <span class="pf-rel"><a href="../nodes/def.prime-ideal.html">素理想</a> <span class="op">+</span> <a href="../nodes/def.ring-hom.html">环同态</a> <span class="op">⟹</span> <a href="../nodes/prop.prime-preimage.html">素理想的逆像</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-pid-prime-maximal.html">imp.mg4h1-pid-prime-maximal</a> <span class="pf-rel"><a href="../nodes/def.pid.html">主理想整环</a> <span class="op">+</span> <a href="../nodes/def.prime-ideal.html">素理想</a> <span class="op">+</span> <a href="../nodes/def.int-domain.html">整环</a> <span class="op">⟹</span> <a href="../nodes/prop.pid-prime-maximal.html">PID 的非零素理想是极大理想</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.galois.html">← Galois 理论</a><a href="./">目录 Atlas</a><a href="number.functions.html">数论函数与素数分布 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

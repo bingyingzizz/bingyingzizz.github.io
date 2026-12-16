@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>预层与米田（Presheaves and Yoneda）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="预层与米田 / Presheaves and Yoneda：17 个概念。造出「表示」这套语言：预层范畴是落点，米田引理说自然变换集与 F(X) 一一对应，稠密性定理说每个预层都是可表示预层的余极限。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cat.yoneda.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#category">范畴论</a><span class="sep">›</span><span aria-current="page">预层与米田</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#B03A5B">
+  <p class="eyebrow">范畴论 · Category Theory · 星团 cluster</p>
+  <h1>预层与米田 <span lang="en">Presheaves and Yoneda</span></h1>
+  <p class="lede">造出「表示」这套语言：预层范畴是落点，米田引理说自然变换集与 <span class="mx">$F(X)$</span> 一一对应，稠密性定理说每个预层都是可表示预层的余极限。</p>
+  <p class="at-meta"><code>cat.yoneda</code> · 17 个概念 concepts · 10 个证明页 proof pages ·
+    <a href="../#c=cat.yoneda">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.presheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.presheaf.html">预层</a><span class="an-en" lang="en">Presheaf</span><code>def.presheaf</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 上的<strong>（集合值）预层</strong>是函子</p><div class="mx mx-d">$$T : \mathcal{C}^{\mathrm{op}} \longrightarrow \mathbf{Set}$$</div><p>预层之间的<strong>态射</strong>就是它们之间的自然变换。记法：对态射 <span class="mx">$f : Y \to X$</span> 记 <span class="mx">$f^{-1} = T(f) : T(X) \to T(Y)$</span>；对 <span class="mx">$s \in T(X)$</span> 记 <span class="mx">$s|_Y = f^{-1}(s)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a> · <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="def.presheaf-cat">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.presheaf-cat.html">预层范畴</a><span class="an-en" lang="en">Presheaf category</span><code>def.presheaf-cat</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathcal{C}$</span> 上全体预层以自然变换为态射，组成范畴</p><div class="mx mx-d">$$\widehat{\mathcal{C}} := \operatorname{Hom}(\mathcal{C}^{\mathrm{op}}, \mathbf{Set})$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a> · <a href="../nodes/def.functor.html">函子</a></p>
+</li>
+<li class="an" id="thm.presheaf-limits-colimits">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a><span class="an-en" lang="en">Limits and colimits in presheaf categories</span><code>thm.presheaf-limits-colimits</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>预层范畴 <span class="mx">$\widehat{\mathcal{C}}$</span> 里<strong>所有小极限与小余极限都存在</strong>，而且都是<strong>逐点</strong>算的：对每个 <span class="mx">$X \in \mathcal{C}$</span>，</p><div class="mx mx-d">$$\Bigl(\varinjlim_{i} T_{i}\Bigr)(X) \;\cong\; \varinjlim_{i} T_{i}(X), \qquad \Bigl(\varprojlim_{i} T_{i}\Bigr)(X) \;\cong\; \varprojlim_{i} T_{i}(X).$$</div><p>等价的说法：对每个 <span class="mx">$X$</span>，<strong>求值函子</strong> <span class="mx">$\widehat{\mathcal{C}} \to \mathbf{Set}$</span>，<span class="mx">$T \mapsto T(X)$</span>，<strong>既保所有极限也保所有余极限</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> <a class="pf" href="../proofs/imp.ac-presheaf-limits.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.presheaf-cat.html">预层范畴</a> · <a href="../nodes/def.presheaf.html">预层</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="def.representable">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.representable.html">表示函子</a><span class="an-en" lang="en">Representable functor</span><code>def.representable</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 是函子。</p><p><strong>（一）万有元素。</strong> 对象 <span class="mx">$X \in \mathcal{C}$</span> 连同一个元素 <span class="mx">$s \in F(X)$</span> 叫对 <span class="mx">$F$</span> <strong>万有</strong>，如果</p><div class="mx mx-d">$$\forall Y \in \mathcal{C},\ \forall t \in F(Y),\ \exists! \, f : X \to Y,\qquad F(f)(s) = t$$</div><p>这时也说 <span class="mx">$F$</span> 被 <span class="mx">$(X, s)$</span> <strong>表示</strong>。</p><p><strong>（二）可表示。</strong> 若 <span class="mx">$F \cong \operatorname{Hom}_{\mathcal{C}}(X, -)$</span>，就说 <span class="mx">$F$</span> 被 <span class="mx">$X$</span> <strong>表示</strong>，<span class="mx">$X$</span> 叫 <span class="mx">$F$</span> 的<strong>表示对象</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a> · <a href="../nodes/def.elements-category.html">元素范畴</a></p>
+</li>
+<li class="an" id="def.finitely-presented">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.finitely-presented.html">有限表现对象</a><span class="an-en" lang="en">Finitely presented object</span><code>def.finitely-presented</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>对象 <span class="mx">$X \in \mathcal{C}$</span> 叫<strong>有限表现的</strong>（也叫<strong>紧的</strong>，compact），如果可表函子</p><div class="mx mx-d">$$h^{X} = \operatorname{Hom}_{\mathcal{C}}(X, -)$$</div><p><strong>保滤过余极限</strong>：对每个滤过图 <span class="mx">$D$</span>，<span class="mx">$\operatorname{Hom}(X, \varinjlim D) \cong \varinjlim \operatorname{Hom}(X, D(-))$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.filtered-category.html">滤过范畴</a> · <a href="../nodes/def.representable.html">表示函子</a></p>
+</li>
+<li class="an" id="def.slice-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.slice-category.html">切片范畴</a><span class="an-en" lang="en">Slice category</span><code>def.slice-category</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是范畴，<span class="mx">$T$</span> 是 <span class="mx">$\mathcal{C}$</span> 上的预层。<strong>切片范畴</strong> <span class="mx">$\mathcal{C}/T$</span>（也记 <span class="mx">$\mathcal{C}_{T}$</span>）定义如下：</p><ol><li value="1">对象是「<span class="mx">$\mathcal{C}$</span> 的对象 <span class="mx">$X$</span> 加上一个截面 <span class="mx">$s \in T(X)$</span>」组成的对 <span class="mx">$(X, s)$</span>；</li><li value="2">从 <span class="mx">$(X, s)$</span> 到 <span class="mx">$(X', s')$</span> 的态射是使 <span class="mx">$T(f)(s') = s$</span> 的 <span class="mx">$f : X \to X'$</span>。</li></ol><p>它带一个明显的<strong>遗忘函子</strong> <span class="mx">$j_{T} : \mathcal{C}/T \to \mathcal{C}$</span>。用逗号范畴的说法：</p><div class="mx mx-d">$$\mathcal{C}/T \;\cong\; \bigl(\mathcal{C} \hookrightarrow \widehat{\mathcal{C}}\bigr) \Big\downarrow \bigl(\mathbf{1} \xrightarrow{\ T\ } \widehat{\mathcal{C}}\bigr)$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.comma-category.html">逗号范畴</a> · <a href="../nodes/def.elements-category.html">元素范畴</a> · <a href="../nodes/def.presheaf.html">预层</a></p>
+</li>
+<li class="an" id="lem.yoneda">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.yoneda.html">米田引理</a><span class="an-en" lang="en">Yoneda lemma</span><code>lem.yoneda</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 是函子，<span class="mx">$X \in \mathcal{C}$</span>，并记</p><div class="mx mx-d">$$h^{X} = \operatorname{Hom}_{\mathcal{C}}(X, -) : \mathcal{C} \to \mathbf{Set}$$</div><p>则存在自然双射</p><div class="mx mx-d">$$\operatorname{Hom}(h^{X}, F) \;\cong\; F(X), \qquad \alpha \mapsto \alpha_{X}(1_{X})$$</div><p>即「全体自然变换」与「<span class="mx">$F(X)$</span> 的元素」一一对应。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.functor.html">函子</a> + <a href="../nodes/def.natural-transformation.html">自然变换</a> + <a href="../nodes/def.representable.html">表示函子</a> <a class="pf" href="../proofs/imp.yoneda.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.representable.html">表示函子</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a> · <a href="../nodes/def.functor.html">函子</a></p>
+</li>
+<li class="an" id="prop.forgetful-representable">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.forgetful-representable.html">遗忘函子可表示</a><span class="an-en" lang="en">Forgetful functors are representable</span><code>prop.forgetful-representable</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>以 <span class="mx">$\mathbf{Set}$</span> 为值的常见遗忘函子都是<strong>可表示的</strong>，表示对象就是相应的<strong>自由对象</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.forgetful-functor.html">遗忘函子</a> · <a href="../nodes/def.representable.html">表示函子</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="prop.representable-preserves-limits">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.representable-preserves-limits.html">可表函子保所有极限</a><span class="an-en" lang="en">Representable functors preserve limits</span><code>prop.representable-preserves-limits</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> <strong>可表</strong>，即 <span class="mx">$F \cong \operatorname{Hom}_{\mathcal{C}}(X, -)$</span>，则 <span class="mx">$F$</span> <strong>保所有极限</strong>：对任何图 <span class="mx">$D : I \to \mathcal{C}$</span>（只要 <span class="mx">$\lim D$</span> 存在），</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}\bigl(X,\ \lim D\bigr) \;\cong\; \lim \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ D(-)\bigr).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.representable.html">表示函子</a> + <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.presheaf-cat.html">预层范畴</a> + <a href="../nodes/def.category-of-sets.html">集合范畴</a> <a class="pf" href="../proofs/imp.representable-preserves-limits.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.representable.html">表示函子</a> · <a href="../nodes/def.presheaf-cat.html">预层范畴</a></p>
+</li>
+<li class="an" id="prop.solution-functor-representable">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.solution-functor-representable.html">解集函子可表示</a><span class="an-en" lang="en">The solution set functor is representable</span><code>prop.solution-functor-representable</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f_{1}, \ldots, f_{r} \in k[t_{1}, \ldots, t_{n}]$</span>。</p><p>把交换 <span class="mx">$k$</span>-代数 <span class="mx">$A$</span> 送到<strong>解集</strong> <span class="mx">$S(A) = \{(a_{1}, \ldots, a_{n}) \in A^{n} : f_{1}(a) = \cdots = f_{r}(a) = 0\}$</span> 的函子<strong>可表示</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.representable.html">表示函子</a></p>
+</li>
+<li class="an" id="lem.presheaf-mono-pointwise">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.presheaf-mono-pointwise.html">预层态射的单满按点检验</a><span class="an-en" lang="en">Monomorphisms of presheaves are pointwise</span><code>lem.presheaf-mono-pointwise</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>预层态射 <span class="mx">$\varphi : T \implies T'$</span> 在 <span class="mx">$\widehat{\mathcal{C}}$</span> 中是单态射（满态射）<span class="mx">$\iff$</span> 对每个 <span class="mx">$X \in \mathcal{C}$</span>，<span class="mx">$\varphi_{X} : T(X) \to T'(X)$</span> 是单射（满射）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.yoneda.html">米田引理</a> <a class="pf" href="../proofs/imp.presheaf-mono.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> · <a href="../nodes/def.presheaf.html">预层</a></p>
+</li>
+<li class="an" id="prop.ind-representable-iff-left-exact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ind-representable-iff-left-exact.html">ind-可表示即左正合</a><span class="an-en" lang="en">Ind-representable iff left exact</span><code>prop.ind-representable-iff-left-exact</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设小范畴 <span class="mx">$\mathcal{C}$</span> 有有限余极限。预层 <span class="mx">$T \in \widehat{\mathcal{C}}$</span> 的三条说法等价：</p><ol><li value="1"><span class="mx">$T$</span> 是 <strong>ind-可表示</strong>的（可表示为滤过的可表示预层余极限）；</li><li value="2">切片范畴 <span class="mx">$\mathcal{C}/T$</span> 是<strong>滤过</strong>的；</li><li value="3"><span class="mx">$T$</span> <strong>左正合</strong>（保有限极限）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ind-object.html">Ind-对象</a> + <a href="../nodes/def.exact-functor.html">正合函子</a> + <a href="../nodes/lem.yoneda.html">米田引理</a> <a class="pf" href="../proofs/imp.ind-representable-iff-left-exact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ind-object.html">Ind-对象</a> · <a href="../nodes/def.exact-functor.html">正合函子</a></p>
+</li>
+<li class="an" id="prop.slice-cartesian">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.slice-cartesian.html">切片范畴是拉回</a><span class="an-en" lang="en">Slice categories are pullbacks</span><code>prop.slice-cartesian</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>对任取的一个预层，下面这个方块</p><div class="mx mx-d">$$\begin{array}{ccc} \mathcal{C}/T &amp; \hookrightarrow &amp; \widehat{\mathcal{C}}/T \\ \big\downarrow{\scriptstyle{j_{T}}} &amp; &amp; \big\downarrow \\ \mathcal{C} &amp; \xrightarrow{\ h\ } &amp; \widehat{\mathcal{C}} \end{array}$$</div><p>是<strong>笛卡尔的</strong>。上面是<strong>切片范畴到预层范畴的嵌入</strong>，下面是<strong>范畴 <span class="mx">$\mathcal{C}$</span> 到预层范畴的 Yoneda 嵌入</strong> <span class="mx">$h$</span>（<span class="mx">$h(X) = h_{X} = \operatorname{Hom}(-, X)$</span>），两条竖边是两个遗忘函子。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.slice-category.html">切片范畴</a> + <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> + <a href="../nodes/lem.yoneda.html">米田引理</a> + <a href="../nodes/def.presheaf-cat.html">预层范畴</a> <a class="pf" href="../proofs/imp.slice-cartesian.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.slice-category.html">切片范畴</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a></p>
+</li>
+<li class="an" id="prop.universal-unique-iso">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.universal-unique-iso.html">万有元素唯一到唯一同构</a><span class="an-en" lang="en">A universal element is unique up to unique isomorphism</span><code>prop.universal-unique-iso</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$(X, s)$</span> 与 <span class="mx">$(X', s')$</span> 都是函子 <span class="mx">$F$</span> 的<strong>万有元素</strong>，则存在<strong>唯一的同构</strong> <span class="mx">$f : X \to X'$</span> 使 <span class="mx">$F(f)(s) = s'$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.yoneda.html">米田引理</a> <a class="pf" href="../proofs/def-link.univuniq-yoneda.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.yoneda-embedding">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.yoneda-embedding.html">米田嵌入</a><span class="an-en" lang="en">Yoneda embedding</span><code>prop.yoneda-embedding</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>对应</p><div class="mx mx-d">$$\delta : \mathcal{C} \longrightarrow \widehat{\mathcal{C}}, \qquad X \mapsto h_{X} = \operatorname{Hom}_{\mathcal{C}}(-, X)$$</div><p>是一个<strong>全忠实</strong>函子，并且<strong>保持所有极限</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.yoneda.html">米田引理</a> <a class="pf" href="../proofs/imp.yoneda-embedding.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a></p>
+</li>
+<li class="an" id="thm.density">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.density.html">稠密性定理</a><span class="an-en" lang="en">Density theorem</span><code>thm.density</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p><span class="mx">$\widehat{\mathcal{C}}$</span> 中的每个预层 <span class="mx">$T$</span> 都是<strong>可表示预层的余极限</strong>：</p><div class="mx mx-d">$$T \;\cong\; \varinjlim_{(X, s) \in \mathcal{C}_{T}} h_{X}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.yoneda.html">米田引理</a> + <a href="../nodes/def.slice-category.html">切片范畴</a> <a class="pf" href="../proofs/imp.density.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.slice-category.html">切片范畴</a></p>
+</li>
+<li class="an" id="thm.represented-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.represented-criterion.html">表示的两个定义等价</a><span class="an-en" lang="en">Representable iff hom</span><code>thm.represented-criterion</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 被 <span class="mx">$X \in \mathcal{C}$</span> 表示 <span class="mx">$\iff$</span> <span class="mx">$h^{X} \cong F$</span>。</p><p>也就是说，「存在万有元素 <span class="mx">$(X, s)$</span>」与「<span class="mx">$F$</span> 同构于 <span class="mx">$\operatorname{Hom}_{\mathcal{C}}(X, -)$</span>」是同一件事。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.yoneda.html">米田引理</a> <a class="pf" href="../proofs/imp.yoneda-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.representable.html">表示函子</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">10</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.yoneda-criterion.html">imp.yoneda-criterion</a> <span class="pf-rel"><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/thm.represented-criterion.html">表示的两个定义等价</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.yoneda-embedding.html">imp.yoneda-embedding</a> <span class="pf-rel"><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/prop.yoneda-embedding.html">米田嵌入</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.density.html">imp.density</a> <span class="pf-rel"><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">+</span> <a href="../nodes/def.slice-category.html">切片范畴</a> <span class="op">⟹</span> <a href="../nodes/thm.density.html">稠密性定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.presheaf-mono.html">imp.presheaf-mono</a> <span class="pf-rel"><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/lem.presheaf-mono-pointwise.html">预层态射的单满按点检验</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/def-link.univuniq-yoneda.html">def-link.univuniq-yoneda</a> <span class="pf-rel"><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/prop.universal-unique-iso.html">万有元素唯一到唯一同构</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ac-presheaf-limits.html">imp.ac-presheaf-limits</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟹</span> <a href="../nodes/thm.presheaf-limits-colimits.html">预层范畴的极限与余极限</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.yoneda.html">imp.yoneda</a> <span class="pf-rel"><a href="../nodes/def.functor.html">函子</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">+</span> <a href="../nodes/def.representable.html">表示函子</a> <span class="op">⟹</span> <a href="../nodes/lem.yoneda.html">米田引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ind-representable-iff-left-exact.html">imp.ind-representable-iff-left-exact</a> <span class="pf-rel"><a href="../nodes/def.ind-object.html">Ind-对象</a> <span class="op">+</span> <a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/prop.ind-representable-iff-left-exact.html">ind-可表示即左正合</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.representable-preserves-limits.html">imp.representable-preserves-limits</a> <span class="pf-rel"><a href="../nodes/def.representable.html">表示函子</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.presheaf-cat.html">预层范畴</a> <span class="op">+</span> <a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.representable-preserves-limits.html">可表函子保所有极限</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.slice-cartesian.html">imp.slice-cartesian</a> <span class="pf-rel"><a href="../nodes/def.slice-category.html">切片范畴</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">+</span> <a href="../nodes/def.presheaf-cat.html">预层范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.slice-cartesian.html">切片范畴是拉回</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cat.algebra.html">← 范畴里的代数结构</a><a href="./">目录 Atlas</a><a href="cat.adjoint.html">伴随与反射 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>左不变性 括号自然性 左不变向量场构成 Lie 代数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lie 群 + Lie 括号 ⟹ 左不变向量场。(1) 赋值是同构。 设 X 左不变。 由 Xgh = d(Lg)h(Xh) 取 h = e 得 Xg = d(Lg)e(Xe) —— 于是 X 完全由 Xe 决定， X ↦ Xe 单射。 反之给定 v ∈ g := TeG ，令 X…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-left-invariant.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.lieg.html#proofs">Lie 群</a><span class="sep">›</span><span aria-current="page">imp.mf-left-invariant</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf-left-invariant</code></p>
+  <h1>左不变性 <span class="mx">$+$</span> 括号自然性 <span class="mx">$\implies$</span> 左不变向量场构成 Lie 代数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.lie-group.html">Lie 群</a> <span class="op">+</span> <a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="op">⟹</span> <a href="../nodes/prop.left-invariant-fields.html">左不变向量场</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-group.html">Lie 群</a> <span class="an-en" lang="en">Lie Group</span> <code>def.lie-group</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：既是群又是光滑流形，而且两种结构互相尊重 —— 乘法与取逆都光滑。于是「群运算」可以用微积分研究。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="an-en" lang="en">Lie Bracket</span> <code>def.lie-bracket</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：两个向量场各自都不能与另一个「合成」出新的向量场，但它们的交换子可以 —— 两次方向导数相减，二阶项自动抵消，剩下的仍是向量场。这个差值就是 Lie 括号。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.left-invariant-fields.html">左不变向量场</a> <span class="an-en" lang="en">Left-Invariant Vector Fields</span> <code>prop.left-invariant-fields</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 Lie 群「在单位元处求导」—— 左平移让单位元处的每个切向量长成一个整体向量场，而这些向量场恰好构成一个 Lie 代数。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(1) 赋值是同构。</strong> 设 <span class="mx">$X$</span> 左不变。</p><p>由 <span class="mx">$X_{gh} = \mathrm{d}(L_{g})_{h}(X_{h})$</span> 取 <span class="mx">$h = e$</span> 得 <span class="mx">$X_{g} = \mathrm{d}(L_{g})_{e}(X_{e})$</span> —— 于是 <span class="mx">$X$</span> 完全由 <span class="mx">$X_{e}$</span> 决定，<span class="mx">$X \mapsto X_{e}$</span> 单射。</p><p>反之给定 <span class="mx">$v \in \mathfrak{g} := T_{e}G$</span>，令 <span class="mx">$X_{g} := \mathrm{d}(L_{g})_{e}(v)$</span>，则</p><div class="mx mx-d">$$X_{gh} = \mathrm{d}(L_{gh})_{e}(v) = \mathrm{d}\bigl(L_{g} \circ L_{h}\bigr)_{e}(v) = \mathrm{d}(L_{g})_{h}\bigl(\mathrm{d}(L_{h})_{e}(v)\bigr) = \mathrm{d}(L_{g})_{h}(X_{h}),$$</div><p>故 <span class="mx">$X$</span> 左不变，<span class="mx">$X \mapsto X_{e}$</span> 满射。线性显然，故是同构，左不变向量场的空间维数为 <span class="mx">$\dim G$</span>。光滑性：局部用卡写开，<span class="mx">$g \mapsto \mathrm{d}(L_{g})_{e}(v)$</span> 是 <span class="mx">$g$</span> 的光滑函数（<span class="mx">$L_{g}$</span> 的局部表示对 <span class="mx">$g$</span> 光滑）。</p><p><strong>(2) 括号封闭。</strong> 用 Lie 括号的自然性：对微分同胚 <span class="mx">$F$</span> 与向量场 <span class="mx">$X, Y$</span>，</p><div class="mx mx-d">$$\mathrm{d}F\bigl([X,Y]_{p}\bigr) = \bigl[\mathrm{d}F(X), \mathrm{d}F(Y)\bigr]_{F(p)} .$$</div><p>取 <span class="mx">$F = L_{g}$</span>：由 <span class="mx">$X, Y$</span> 左不变得 <span class="mx">$\mathrm{d}(L_{g})X = X$</span>、<span class="mx">$\mathrm{d}(L_{g})Y = Y$</span>，于是</p><div class="mx mx-d">$$\mathrm{d}(L_{g})_{h}\bigl([X,Y]_{h}\bigr) = \bigl[\mathrm{d}(L_{g})X,\ \mathrm{d}(L_{g})Y\bigr]_{gh} = [X,Y]_{gh},$$</div><p>即 <span class="mx">$[X,Y]$</span> 左不变。</p><p><strong>(3) <span class="mx">$\mathfrak{g}$</span> 是 Lie 代数。</strong> 由 (1)(2)，<span class="mx">$\mathfrak{g} = T_{e}G$</span> 上定义 <span class="mx">$[v,w] := [\tilde v,\tilde w]_{e}$</span>（<span class="mx">$\tilde v$</span> 是 <span class="mx">$v$</span> 对应的左不变向量场）是有意义的。</p><p>反称与 Jacobi 由 <span class="mx">$\mathfrak{X}(G)$</span> 上那条括号继承（<code>imp.mf-bracket-liealgebra</code>）；</p><p>双线性由 <span class="mx">$v \mapsto \tilde v$</span> 线性与括号双线性得到。</p><p>故 <span class="mx">$(\mathfrak{g},[\cdot,\cdot])$</span> 是 Lie 代数。</p><p>∎</p><p><strong>自然性怎么来的</strong>（一行）：在卡里 <span class="mx">$[X,Y]f = X(Yf) - Y(Xf)$</span>，把 <span class="mx">$f$</span> 换成 <span class="mx">$f \circ F$</span>、用链式法则即得 — 因为 <span class="mx">$\mathrm{d}F$</span> 把 <span class="mx">$X$</span> 的积分曲线推成 <span class="mx">$\mathrm{d}F(X)$</span> 的积分曲线。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-left-invariant">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.left-invariant-fields.html#e-imp.mf-left-invariant">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.lieg.html#proofs">Lie 群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-left-invariant.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

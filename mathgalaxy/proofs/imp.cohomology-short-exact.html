@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cohomology-short-exact · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：同调 + 阿贝尔范畴 ⟹ 同调的两条正合列。证明。 d^k∘ d^k-1 = 0 说明 d^k 诱导出一个映射 D : coker(d^k-1) = K^k/B^k ⟶ Z^k+1, （良定义： B^k ⊆ Z^…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cohomology-short-exact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.cohomology-short-exact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.cohomology-short-exact</code></p>
+  <h1><a href="../nodes/def.cohomology.html">同调</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-short-exact.html">同调的两条正合列</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.cohomology.html">同调</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-short-exact.html">同调的两条正合列</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cohomology.html">同调</a> <span class="an-en" lang="en">Cohomology</span> <code>def.cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$K$</span> 是 <span class="mx">$\mathcal{A}$</span> 中的上链复形。<span class="mx">$K$</span> 的<strong>第 <span class="mx">$n$</span> 阶同调</strong>是</p><div class="mx mx-d">$$H^{n}(K) \;:=\; Z^{n}(K) \big/ B^{n}(K) \;=\; \ker d^{n} \big/ \operatorname{im} d^{n-1}$$</div><p>其中 <span class="mx">$Z^{n}(K) := \ker d^{n}$</span> 是<strong>上闭链</strong>群、<span class="mx">$B^{n}(K) := \operatorname{im} d^{n-1}$</span> 是<strong>上边缘</strong>群（见 <a class="pn-xlink" data-xlink="def.cycle" href="#" title="def.cycle">闭链</a>、<a class="pn-xlink" data-xlink="def.boundary" href="#" title="def.boundary">边缘</a>）；由 <span class="mx">$d^{2} = 0$</span> 得 <span class="mx">$B^{n} \subseteq Z^{n}$</span>，商才有意义。</p><p>链复形 <span class="mx">$K_{n}$</span> 的第 <span class="mx">$n$</span> 阶同调取它在 <span class="mx">$\mathcal{A}^{\mathrm{op}}$</span> 中的 <span class="mx">$(1-n)$</span> 阶上同调。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="an-en" lang="en">Abelian category</span> <code>def.abelian-category</code>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cohomology-short-exact.html">同调的两条正合列</a> <span class="an-en" lang="en">Short Exact Sequences Computing Cohomology</span> <code>prop.cohomology-short-exact</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$K^{\bullet}$</span> 是 <span class="mx">$\mathcal{A}$</span> 中的上链复形。</p><p>记 <span class="mx">$Z^{k} := \ker d^{k}$</span>（<strong>闭链</strong>）、<span class="mx">$B^{k} := \operatorname{im} d^{k-1}$</span>（<strong>上边缘</strong>），于是 <span class="mx">$H^{k} = Z^{k}/B^{k}$</span>。</p><p>则对每个 <span class="mx">$k$</span> 有处处正合的列</p><div class="mx mx-d">$$0 \longrightarrow H^{k} \longrightarrow \operatorname{coker}\bigl(d^{k-1}\bigr) \longrightarrow Z^{k+1} \longrightarrow H^{k+1} \longrightarrow 0.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <span class="mx">$d^{k}\circ d^{k-1} = 0$</span> 说明 <span class="mx">$d^{k}$</span> 诱导出一个映射</p><div class="mx mx-d">$$D : \operatorname{coker}(d^{k-1}) = K^{k}/B^{k} \longrightarrow Z^{k+1},$$</div><p>（良定义：<span class="mx">$B^{k} \subseteq Z^{k}$</span>，因为 <span class="mx">$d^{k}$</span> 把 <span class="mx">$B^{k}$</span> 杀死 ✓）。逐段读这条列：</p><ul><li><strong><span class="mx">$H^{k} = \ker D$</span></strong>：<span class="mx">$D$</span> 的核是 <span class="mx">$Z^{k}/B^{k}$</span>，正是 <span class="mx">$H^{k}$</span> ✓，这就是左端的正合性；</li><li><strong><span class="mx">$\operatorname{im}D = B^{k+1}$</span></strong>：<span class="mx">$D$</span> 的像就是 <span class="mx">$d^{k}(K^{k}) = B^{k+1}$</span> ✓，这就是中间的正合性；</li><li><strong><span class="mx">$\operatorname{coker}D = Z^{k+1}/B^{k+1} = H^{k+1}$</span></strong> ✓，即右端的正合性。</li></ul><p>三段合起来就是整条列处处正合 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cohomology-short-exact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cohomology-short-exact.html#e-imp.cohomology-short-exact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cohomology-short-exact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

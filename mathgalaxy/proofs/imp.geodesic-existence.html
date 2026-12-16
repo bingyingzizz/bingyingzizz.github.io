@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.geodesic-existence · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：测地线 + 克里斯托费尔记号 ⟹ 测地线的局部存在唯一性。一阶化。 测地线方程是二阶组 ddot x^k = -Γ^kij(x)dot x^idot x^j 。令 u^k = dot x^k ，把它写成一阶组 dot x^k = u^k, dot u^k = -Γ^kij(x)u^…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.geodesic-existence.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.geodesic-existence</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.geodesic-existence</code></p>
+  <h1><a href="../nodes/def.geodesic.html">测地线</a> <span class="op">+</span> <a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <span class="op">⟹</span> <a href="../nodes/prop.geodesic-existence.html">测地线的局部存在唯一性</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.geodesic.html">测地线</a> <span class="op">+</span> <a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <span class="op">⟹</span> <a href="../nodes/prop.geodesic-existence.html">测地线的局部存在唯一性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.geodesic.html">测地线</a> <span class="an-en" lang="en">Geodesic</span> <code>def.geodesic</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma : I\to S$</span> 是曲面 <span class="mx">$S$</span> 上按弧长参数化的曲线（<span class="mx">$\langle \dot\gamma,\dot\gamma\rangle = 1$</span>）。<span class="mx">$\gamma$</span> 叫<strong>测地线</strong>，如果它的切向量沿自身平行：</p><div class="mx mx-d">$$\nabla_{\dot\gamma(s)}\dot\gamma(s) = 0,\qquad s \in I.$$</div><p>展开成坐标就是<strong>测地线方程</strong>：</p><div class="mx mx-d">$$\frac{\mathrm{d}^{2}x^{k}}{\mathrm{d}s^{2}}+\Gamma^{k}_{ij}(\gamma(s))\frac{\mathrm{d}x^{i}}{\mathrm{d}s}\frac{\mathrm{d}x^{j}}{\mathrm{d}s} = 0,\qquad k = 1,2.$$</div><p>等价的第三张面孔：<span class="mx">$\gamma$</span> 上任意足够短的一段弧，是连接其两端点的<strong>最短</strong>曲线。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <span class="an-en" lang="en">Christoffel Symbols</span> <code>def.christoffel-symbol</code>
+  <div class="an-stm"><p>白话：在曲面上「把向量沿曲线搬家」要一个规则，这个规则叫<strong>联络</strong>；一旦选了局部坐标，联络就退化成 <span class="mx">$2^{3}$</span> 个函数 <span class="mx">$\Gamma^{k}_{ij}$</span>，它们说「<span class="mx">$\partial_{j}$</span> 沿 <span class="mx">$\partial_{i}$</span> 方向搬一点，会多出多少 <span class="mx">$\partial_{k}$</span> 分量」。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.geodesic-existence.html">测地线的局部存在唯一性</a> <span class="an-en" lang="en">Local Existence and Uniqueness of Geodesics</span> <code>prop.geodesic-existence</code>
+  <div class="an-stm"><p>白话：<strong>从任意一点、朝任意方向，都能画出唯一一条「笔直走」的曲线（测地线）</strong> —— 至少在一小段上。这是解二阶常微分方程的存在唯一性，没有任何几何玄机；它的用途是把「方向」变成「位置」（下一站的指数映射）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>一阶化。</strong> 测地线方程是二阶组 <span class="mx">$\ddot x^{k} = -\Gamma^{k}_{ij}(x)\dot x^{i}\dot x^{j}$</span>。令 <span class="mx">$u^{k} = \dot x^{k}$</span>，把它写成一阶组</p><div class="mx mx-d">$$\dot x^{k} = u^{k},\qquad \dot u^{k} = -\Gamma^{k}_{ij}(x)u^{i}u^{j}.$$</div><p>右端关于 <span class="mx">$(x,u)$</span> 光滑（<span class="mx">$\Gamma$</span> 由光滑的 <span class="mx">$g_{ij}$</span> 与 <span class="mx">$g^{ij}$</span> 表出，因而光滑），于是 Picard–Lindelöf 定理给出：对每个初值 <span class="mx">$(p,v)$</span> 存在 <span class="mx">$\varepsilon &gt; 0$</span> 与唯一的解 <span class="mx">$(x,u):(-\varepsilon,\varepsilon)\to \mathbb{R}^{4}$</span>。</p><p>同一套定理的「对参数的光滑依赖」部分给出解对 <span class="mx">$(p,v)$</span> 的光滑依赖。 <strong>齐次性。</strong> 设 <span class="mx">$\gamma_{v}$</span> 是初值为 <span class="mx">$(p,v)$</span> 的解。</p><p>定义 <span class="mx">$\sigma(t) = \gamma_{v}(ct)$</span>：由链式法则 <span class="mx">$\dot\sigma(t) = c\dot\gamma_{v}(ct)$</span>、<span class="mx">$\ddot\sigma(t) = c^{2}\ddot\gamma_{v}(ct)$</span>，代入方程得</p><div class="mx mx-d">$$\ddot\sigma^{k}+\Gamma^{k}_{ij}(\sigma)\dot\sigma^{i}\dot\sigma^{j} = c^{2}\left(\ddot\gamma_{v}^{k}+\Gamma^{k}_{ij}(\gamma_{v})\dot\gamma_{v}^{i}\dot\gamma_{v}^{j}\right) = 0,$$</div><p>且 <span class="mx">$\sigma(0) = p$</span>、<span class="mx">$\dot\sigma(0) = cv$</span>。由唯一性 <span class="mx">$\sigma = \gamma_{cv}$</span>，即 <span class="mx">$\gamma_{cv}(t) = \gamma_{v}(ct)$</span>。 <strong>是测地线且按弧长参数化。</strong> 解出来的曲线满足 <span class="mx">$\nabla_{\dot\gamma}\dot\gamma = 0$</span>，正是测地线；又 <span class="mx">$\frac{\mathrm{d}}{\mathrm{d}s}\langle \dot\gamma,\dot\gamma\rangle = 2\langle \nabla_{\dot\gamma}\dot\gamma,\dot\gamma\rangle = 0$</span>，故速度恒定。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.geodesic-existence">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.geodesic-existence.html#e-imp.geodesic-existence">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.geodesic-existence.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

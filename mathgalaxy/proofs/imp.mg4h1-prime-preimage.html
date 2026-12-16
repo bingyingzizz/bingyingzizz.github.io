@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>素理想的逆像 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：素理想 + 环同态 ⟹ 素理想的逆像。令 P=φ^-1(mathfrak q) 。它是理想，且 φ(1)=1∉mathfrak q 故为真理想。若 ab∈ P ，则 φ(a)φ(b)∈mathfrak q ，由素性得 φ(a)∈mathfrak q 或 φ(b)∈mathfrak…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-prime-preimage.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-prime-preimage</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-prime-preimage</code></p>
+  <h1>素理想的逆像</h1>
+  <p class="pf-rel big"><a href="../nodes/def.prime-ideal.html">素理想</a> <span class="op">+</span> <a href="../nodes/def.ring-hom.html">环同态</a> <span class="op">⟹</span> <a href="../nodes/prop.prime-preimage.html">素理想的逆像</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.prime-ideal.html">素理想</a> <span class="an-en" lang="en">Prime ideal</span> <code>def.prime-ideal</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺交换环，<span class="mx">$P \subset A$</span> 是真理想。称 <span class="mx">$P$</span> 是<strong>素理想</strong>，若 <span class="mx">$a b \in P \implies a \in P \ \text{or}\ b \in P \qquad (a, b \in A).$</span> 等价地，商环 <span class="mx">$A/P$</span> 是<strong>整环</strong>（见 <a class="pn-xlink" data-xlink="def.quotient-ring" href="#" title="def.quotient-ring">商环</a>）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ring-hom.html">环同态</a> <span class="an-en" lang="en">Ring homomorphism</span> <code>def.ring-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$R, S$</span> 是含幺环。映射 <span class="mx">$f : R \to S$</span> 称为<strong>环同态</strong>，若 <span class="mx">$f(a+b) = f(a)+f(b), \qquad f(ab) = f(a)f(b), \qquad f(1_R) = 1_S$</span> 对一切 <span class="mx">$a, b \in R$</span> 成立。</p><p><strong>核</strong> <span class="mx">$\ker f := \{\, a \in R : f(a) = 0 \,\}$</span> 是 <span class="mx">$R$</span> 的<strong>理想</strong>；<strong>像</strong> <span class="mx">$\operatorname{im} f$</span> 是 <span class="mx">$S$</span> 的子环。<span class="mx">$f$</span> 单当且仅当 <span class="mx">$\ker f = 0$</span>；双射的环同态叫<strong>同构</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.prime-preimage.html">素理想的逆像</a> <span class="an-en" lang="en">Inverse images of prime ideals</span> <code>prop.prime-preimage</code>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi:R\to S$</span> 为含单位交换环之间的保单位同态。若 <span class="mx">$\mathfrak q\subset S$</span> 为素理想，则 <span class="mx">$\varphi^{-1}(\mathfrak q)$</span> 为 <span class="mx">$R$</span> 的素理想。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>令 <span class="mx">$P=\varphi^{-1}(\mathfrak q)$</span>。它是理想，且 <span class="mx">$\varphi(1)=1\notin\mathfrak q$</span> 故为真理想。若 <span class="mx">$ab\in P$</span>，则 <span class="mx">$\varphi(a)\varphi(b)\in\mathfrak q$</span>，由素性得 <span class="mx">$\varphi(a)\in\mathfrak q$</span> 或 <span class="mx">$\varphi(b)\in\mathfrak q$</span>，即 <span class="mx">$a\in P$</span> 或 <span class="mx">$b\in P$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-prime-preimage">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.prime-preimage.html#e-imp.mg4h1-prime-preimage">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-prime-preimage.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

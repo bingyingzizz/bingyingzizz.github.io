@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谱定理 Courant–Fischer（Rayleigh 商 + 维数计数） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：谱定理（实对称） ⟹ Courant–Fischer 极小极大原理。① Rayleigh 商是加权平均。谱定理给标准正交特征基 u1, …, un ， Aui = λiui ， λ1 ≥ ⋯ ≥ λn ；对 x = ∑ ciui ≠ 0 有 RA(x) = ∑ λi|ci|^2 /…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.spectral-courant-fischer.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.spectral-courant-fischer</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.spectral-courant-fischer</code></p>
+  <h1>谱定理 <span class="mx">$\Longrightarrow$</span> Courant–Fischer（Rayleigh 商 + 维数计数）</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="op">⟹</span> <a href="../nodes/thm.courant-fischer.html">Courant–Fischer 极小极大原理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="an-en" lang="en">Spectral theorem for real symmetric operators</span> <code>thm.spectral-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维<strong>实</strong>内积空间，<span class="mx">$T : V \to V$</span> <strong>自伴</strong>（即实对称）。则存在 <span class="mx">$V$</span> 的<strong>标准正交基</strong>，使 <span class="mx">$T$</span> 在其中是对角阵：</p><div class="mx mx-d">$$V = E_{\lambda_1} \oplus \cdots \oplus E_{\lambda_m}$$</div><p>（这些特征子空间<strong>两两正交</strong>。）</p><p>并且所有特征值 <span class="mx">$\lambda_i$</span> <strong>都是实数</strong>。矩阵形式：实对称矩阵 <span class="mx">$A$</span> 存在正交矩阵 <span class="mx">$Q$</span> 使 <span class="mx">$Q^{\mathsf{T}} A Q = \operatorname{diag}(\lambda_1, \ldots, \lambda_n)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.courant-fischer.html">Courant–Fischer 极小极大原理</a> <span class="an-en" lang="en">Courant–Fischer Minimax Principle</span> <code>thm.courant-fischer</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：Rayleigh 商只能抓<strong>最大</strong>与<strong>最小</strong>特征值。要抓「第 <span class="mx">$k$</span> 个」，就得让子空间参与竞争 —— 这就是极小极大。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① Rayleigh 商是加权平均</strong>。谱定理给标准正交特征基 <span class="mx">$u_{1}, \ldots, u_{n}$</span>，<span class="mx">$Au_{i} = \lambda_{i}u_{i}$</span>，<span class="mx">$\lambda_{1} \ge \cdots \ge \lambda_{n}$</span>；对 <span class="mx">$x = \sum c_{i}u_{i} \ne 0$</span> 有 <span class="mx">$R_{A}(x) = \sum \lambda_{i}|c_{i}|^{2} \big/\ \sum |c_{i}|^{2}$</span>，即以 <span class="mx">$|c_{i}|^{2}$</span> 为权的加权平均。</p><p><strong>② 上界</strong>。任取 <span class="mx">$\dim S = k$</span>：<span class="mx">$S$</span> 与 <span class="mx">$\operatorname{span}(u_{k}, \ldots, u_{n})$</span> 的维数之和 <span class="mx">$k + (n - k + 1) &gt; n$</span>，故有交，交中非零向量满足 <span class="mx">$c_{1} = \cdots = c_{k-1} = 0$</span>，于是 <span class="mx">$R_{A} \le \lambda_{k}$</span>；所以 <span class="mx">$\min_{S} R_{A} \le \lambda_{k}$</span> 对一切 <span class="mx">$\dim S = k$</span> 的 <span class="mx">$S$</span> 成立。</p><p><strong>③ 下界与取等</strong>。取 <span class="mx">$S_{0} = \operatorname{span}(u_{1}, \ldots, u_{k})$</span>：其上 <span class="mx">$c_{k+1} = \cdots = c_{n} = 0$</span>，故 <span class="mx">$R_{A} \ge \lambda_{k}$</span>，且 <span class="mx">$x = u_{k}$</span> 取到等号。两边合起来得 <span class="mx">$\max_{\dim S = k} \min_{S} R_{A} = \lambda_{k}$</span>；把 <span class="mx">$S$</span> 与维数 <span class="mx">$n - k + 1$</span> 的 <span class="mx">$T$</span> 对调（同样靠维数计数）、取 <span class="mx">$T_{0} = \operatorname{span}(u_{k}, \ldots, u_{n})$</span> 验证取等，即得第二等式。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.spectral-courant-fischer">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.courant-fischer.html#e-imp.spectral-courant-fischer">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.spectral-courant-fischer.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

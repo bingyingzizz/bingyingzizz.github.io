@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>提升给出单射 ，纤维就是陪集 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：提升定理 ⟹ 覆叠的指数。单射：设 [α] ∈ π1(E, e0) 且 p[α] = 1 。即存在道路同伦 F : p ∘ α ≃p eb0 。 由同伦提升（thm.lifting (2)）得唯一提升 F ，它以 α 为一端、以 e0 处常值道路为另一端，故 [α] = 1 。 映…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e61.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">e61.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e61.implication</code></p>
+  <h1>提升给出单射 <span class="mx">$\pi_{1}(E) \hookrightarrow \pi_{1}(B)$</span>，纤维就是陪集</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.lifting.html">提升定理</a> <span class="op">⟹</span> <a href="../nodes/prop.covering-index.html">覆叠的指数</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lifting.html">提升定理</a> <span class="an-en" lang="en">Lifting theorem</span> <code>thm.lifting</code>
+  <div class="an-stm"><p>设 <span class="mx">$p : E \to B$</span> 是覆叠映射，<span class="mx">$p(e_{0}) = b_{0}$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.covering-index.html">覆叠的指数</a> <span class="an-en" lang="en">Index of a covering</span> <code>prop.covering-index</code>
+  <div class="an-stm"><p>设 <span class="mx">$p : (E, e_{0}) \to (B, b_{0})$</span> 是覆叠映射，<span class="mx">$E, B$</span> 道路连通且局部道路连通。则</p><ol><li value="1"><strong>单射</strong>：<span class="mx">$p_{*} : \pi_{1}(E, e_{0}) \to \pi_{1}(B, b_{0})$</span> 是单射；</li><li value="2"><strong>纤维 = 陪集</strong>：存在双射</li></ol><div class="mx mx-d">$$p^{-1}(b_{0}) \;\longleftrightarrow\; \pi_{1}(B, b_{0}) \big/ p_{*}\pi_{1}(E, e_{0}),$$</div><p>把 <span class="mx">$e \in p^{-1}(b_{0})$</span> 送到「从 <span class="mx">$e_{0}$</span> 走到 <span class="mx">$e$</span> 的那条道路的投影」所在的右陪集。</p><p>因此层数 <span class="mx">$\#p^{-1}(b_{0})$</span> 等于指数 <span class="mx">$[\pi_{1}(B) : p_{*}\pi_{1}(E)]$</span>（两者都有限时）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>单射</strong>：设 <span class="mx">$[\tilde{\alpha}] \in \pi_{1}(E, e_{0})$</span> 且 <span class="mx">$p_{*}[\tilde{\alpha}] = 1$</span>。即存在道路同伦 <span class="mx">$F : p \circ \tilde{\alpha} \simeq_{p} e_{b_{0}}$</span>。</p><p>由<strong>同伦提升</strong>（<a class="pn-xlink" data-xlink="thm.lifting" href="#" title="thm.lifting">提升定理</a> (2)）得唯一提升 <span class="mx">$\tilde{F}$</span>，它以 <span class="mx">$\tilde{\alpha}$</span> 为一端、以 <span class="mx">$e_{0}$</span> 处常值道路为另一端，故 <span class="mx">$[\tilde{\alpha}] = 1$</span>。</p><p><strong>映射 <span class="mx">$\Psi$</span></strong>：对 <span class="mx">$e \in p^{-1}(b_{0})$</span>，取 <span class="mx">$E$</span> 中从 <span class="mx">$e_{0}$</span> 到 <span class="mx">$e$</span> 的道路 <span class="mx">$\tilde{\sigma}$</span>（<span class="mx">$E$</span> 道路连通），记 <span class="mx">$\sigma := p \circ \tilde{\sigma}$</span>，它是 <span class="mx">$b_{0}$</span> 处的闭道路。令 <span class="mx">$\Psi(e) := [\sigma] \cdot p_{*}\pi_{1}(E, e_{0})$</span>（右陪集）。</p><p><strong>良定义</strong>：换一条 <span class="mx">$\tilde{\sigma}'$</span>，则 <span class="mx">$\tilde{\sigma}' * \bar{\tilde{\sigma}}$</span> 是 <span class="mx">$e_{0}$</span> 处的闭道路，其类属于 <span class="mx">$\pi_{1}(E, e_{0})$</span>，投影后正好给出两个陪集相同。</p><p><strong>双射</strong>：满射——任给陪集 <span class="mx">$[\alpha]\,p_{*}\pi_{1}(E)$</span>，把 <span class="mx">$\alpha$</span> 从 <span class="mx">$e_{0}$</span> 提升得 <span class="mx">$\tilde{\alpha}$</span>，<span class="mx">$\Psi(\tilde{\alpha}(1)) = $</span> 该陪集。</p><p>单射——若 <span class="mx">$\Psi(e) = \Psi(e')$</span>，取相应的 <span class="mx">$\tilde{\sigma}, \tilde{\sigma}'$</span>，则 <span class="mx">$[\sigma' * \bar{\sigma}] \in p_{*}\pi_{1}(E)$</span>，即存在 <span class="mx">$E$</span> 中的闭道路 <span class="mx">$\tilde{\tau}$</span> 同伦于 <span class="mx">$\sigma' * \bar{\sigma}$</span> 的提升；</p><p>由<strong>提升的唯一性</strong>，该提升的终点必同时是 <span class="mx">$e'$</span> 与 <span class="mx">$e$</span>，故 <span class="mx">$e = e'$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠️ 得到的只是<strong>集合</strong>双射。想吃掉「同构」两个字必须另外证明度数同态。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e61.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.covering-index.html#e-e61.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e61.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

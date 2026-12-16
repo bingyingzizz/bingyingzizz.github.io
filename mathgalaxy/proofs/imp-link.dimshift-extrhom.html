@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ext 就是 RHom + 长正合列 + 投射没有高次 Ext 维数转移 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Ext 就是导出 Hom + 长正合列 + 投射对象没有高次 Ext ⟹ 维数转移。取 N 的内射消解 N → I^bullet 。 I^k 内射，故 Hom(-, I^k) 正合，把 0 → K → P → M → 0 逐项作用后得到复形的短正合列 0 → Hom(M, I^bu…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.dimshift-extrhom.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.resolution.html#proofs">消解与维数</a><span class="sep">›</span><span aria-current="page">imp-link.dimshift-extrhom</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.dimshift-extrhom</code></p>
+  <h1>Ext 就是 RHom + 长正合列 + 投射没有高次 Ext <span class="mx">$\implies$</span> 维数转移</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.ext-is-rhom.html">Ext 就是导出 Hom</a> <span class="op">+</span> <a href="../nodes/thm.long-exact.html">长正合列</a> <span class="op">+</span> <a href="../nodes/prop.ext-projective-vanishes.html">投射对象没有高次 Ext</a> <span class="op">⟹</span> <a href="../nodes/prop.dimension-shift.html">维数转移</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ext-is-rhom.html">Ext 就是导出 Hom</a> <span class="an-en" lang="en">Ext Is Derived Hom</span> <code>prop.ext-is-rhom</code>
+  <div class="an-stm"><p>若 <span class="mx">$M \in \mathcal{A}$</span>、<span class="mx">$K^{\bullet} \in C^{+}(\mathcal{A})$</span>，则 <span class="mx">$R^{n}\operatorname{Hom}(M, K^{\bullet}) = \operatorname{Ext}^{n}(M, K^{\bullet})$</span>（对偶地 <span class="mx">$R^{n}\operatorname{Hom}(-, N)$</span> 给出另一边的 <span class="mx">$\operatorname{Ext}$</span>）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.long-exact.html">长正合列</a> <span class="an-en" lang="en">Long exact sequence</span> <code>thm.long-exact</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$0 \to K \to L \to M \to 0$</span> 是复形的短正合列。则存在<strong>长正合列</strong></p><div class="mx mx-d">$$\cdots \to H^{n}(K) \to H^{n}(L) \to H^{n}(M) \xrightarrow{\ \delta\ } H^{n+1}(K) \to \cdots$$</div><p>其中 <span class="mx">$\delta$</span> 叫<strong>连接同态</strong>。</p><p>推论：<span class="mx">$H^{n} : \mathbf{K}(\mathcal{A}) \to \mathcal{A}$</span> 是<strong>上同调函子</strong>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ext-projective-vanishes.html">投射对象没有高次 Ext</a> <span class="an-en" lang="en">Ext Vanishes on Projectives</span> <code>prop.ext-projective-vanishes</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$P \in \mathcal{A}$</span> 是<strong>投射</strong>对象，<span class="mx">$M \in \mathcal{A}$</span> 任意。则</p><div class="mx mx-d">$$\operatorname{Ext}^{n}_{\mathcal{A}}(P,\ M) = 0 \qquad (n &gt; 0), \qquad \operatorname{Ext}^{0}_{\mathcal{A}}(P,\ M) = \operatorname{Hom}_{\mathcal{A}}(P,\ M).$$</div><p>注意：这句话<strong>不需要</strong> <span class="mx">$\mathcal{A}$</span> 有足够多投射对象 —— <span class="mx">$P$</span> 投射本身就给出 <span class="mx">$P$</span> 的一条长度 <span class="mx">$0$</span> 的投射消解。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.dimension-shift.html">维数转移</a> <span class="an-en" lang="en">Dimension Shift</span> <code>prop.dimension-shift</code>
+  <div class="an-stm"><p>设 <span class="mx">$0 \to K \to P \xrightarrow{\ \pi\ } M \to 0$</span> 是 <span class="mx">$R$</span>-模的短正合列，且 <span class="mx">$P$</span> <strong>投射</strong>（等价地：<span class="mx">$K$</span> 是 <span class="mx">$M$</span> 的一个合冲）。则对一切 <span class="mx">$n \ge 1$</span> 与任意 <span class="mx">$R$</span>-模 <span class="mx">$N$</span>：</p><div class="mx mx-d">$$\operatorname{Ext}^{n+1}_{R}(M, N) \;\cong\; \operatorname{Ext}^{n}_{R}(K, N), \qquad \operatorname{Tor}_{n+1}^{R}(M, N) \;\cong\; \operatorname{Tor}_{n}^{R}(K, N).$$</div><p>反复使用即得：对 <span class="mx">$k \ge 0$</span>，<span class="mx">$\operatorname{Ext}^{n+k}_{R}(M, N) \cong \operatorname{Ext}^{n}_{R}(\Omega^{k}M, N)$</span>（<span class="mx">$n \ge 1$</span>）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$N$</span> 的内射消解 <span class="mx">$N \to I^{\bullet}$</span>。<span class="mx">$I^{k}$</span> 内射，故 <span class="mx">$\operatorname{Hom}(-, I^{k})$</span> 正合，把 <span class="mx">$0 \to K \to P \to M \to 0$</span> 逐项作用后得到<strong>复形的短正合列</strong></p><div class="mx mx-d">$$0 \to \operatorname{Hom}(M, I^{\bullet}) \to \operatorname{Hom}(P, I^{\bullet}) \to \operatorname{Hom}(K, I^{\bullet}) \to 0 .$$</div><p>由「短正合列给出长正合列」取上同调，得</p><div class="mx mx-d">$$\cdots \to \operatorname{Ext}^{n}(M, N) \to \operatorname{Ext}^{n}(P, N) \to \operatorname{Ext}^{n}(K, N) \xrightarrow{\ \delta\ } \operatorname{Ext}^{n+1}(M, N) \to \operatorname{Ext}^{n+1}(P, N) \to \cdots$$</div><p>（<span class="mx">$\operatorname{Ext}^{n}(-, N) = R^{n}\operatorname{Hom}(-, N)$</span> 由「Ext 就是 RHom」给出 ✓。） <span class="mx">$P$</span> 投射使 <span class="mx">$\operatorname{Ext}^{k}(P, N) = 0$</span>（<span class="mx">$k \ge 1$</span>），故 <span class="mx">$\delta$</span> 两端都是零群，<span class="mx">$\delta$</span> 是双射：<span class="mx">$\operatorname{Ext}^{n+1}(M, N) \cong \operatorname{Ext}^{n}(K, N)$</span> ✓。 Tor 一侧照抄：张量 <span class="mx">$N$</span> 取长正合列，<span class="mx">$P$</span> 投射 <span class="mx">$\implies$</span> 平坦 <span class="mx">$\implies$</span> <span class="mx">$\operatorname{Tor}_{k}(P, N) = 0$</span>（<span class="mx">$k \ge 1$</span>），于是 <span class="mx">$\operatorname{Tor}_{n+1}(M, N) \cong \operatorname{Tor}_{n}(K, N)$</span> ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.dimshift-extrhom">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.dimension-shift.html#e-imp-link.dimshift-extrhom">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.resolution.html#proofs">消解与维数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.dimshift-extrhom.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

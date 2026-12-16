@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>外测度 + 可切集 σ-代数与完备测度 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：外测度 + μ*-可测集 ⟹ Carathéodory 定理。设 μ^ 是外测度， M = { A : ∀ E, μ^(E) = μ^(E∩ A) + μ^(E∩ A^c) } 。 ① M 是代数。 条件关于 A 与 A^c 对称，故 A ∈ M ⟹ A^c ∈ M ； ∅ 与 X…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.outer-carath.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.outer-carath</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.outer-carath</code></p>
+  <h1>外测度 + 可切集 <span class="mx">$\implies$</span> σ-代数与完备测度</h1>
+  <p class="pf-rel big"><a href="../nodes/def.outer-measure.html">外测度</a> <span class="op">+</span> <a href="../nodes/def.caratheodory-measurable.html">μ*-可测集</a> <span class="op">⟹</span> <a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.outer-measure.html">外测度</a> <span class="an-en" lang="en">Outer measure</span> <code>def.outer-measure</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是集合（不要求非空：空集时幂集只有空集，三条公理照样成立）。函数 <span class="mx">$\mu^* : \mathcal{P}(X) \to [0, +\infty]$</span> 是一个<strong>外测度</strong>，当且仅当</p><ul><li><span class="mx">$\mu^*(\emptyset) = 0$</span></li><li><strong>单调</strong>：<span class="mx">$A \subseteq B \implies \mu^*(A) \le \mu^*(B)$</span></li><li><strong>可数次可加</strong>：<span class="mx">$\mu^*( \bigcup_{j=1}^{\infty} A_j ) \le \sum_{j=1}^{\infty} \mu^*(A_j)$</span></li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.caratheodory-measurable.html">μ*-可测集</a> <span class="an-en" lang="en">Carathéodory measurable set</span> <code>def.caratheodory-measurable</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的外测度。<span class="mx">$A \subseteq X$</span> 称为 <strong><span class="mx">$\mu^{*}$</span>-可测的</strong>，当且仅当 <span class="mx">$A$</span> 把每个集合都「干净地切成两块」：</p><div class="mx mx-d">$$\mu^*(E) = \mu^*(E \cap A) + \mu^*(E \cap A^c)\quad  \forall E \subseteq X$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="an-en" lang="en">Carathéodory's extension theorem</span> <code>thm.caratheodory</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的外测度，<span class="mx">$\mathcal{M}$</span> 是全体 <span class="mx">$\mu^{*}$</span>-可测集。则</p><ol><li value="1"><strong><span class="mx">$\mathcal{M}$</span> 是一个 <span class="mx">$\sigma$</span>代数</strong>；</li><li value="2"><strong><span class="mx">$\mu^*|_\mathcal{M}$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的一个测度</strong>（即 <span class="mx">$\mu^{*}$</span> 在 <span class="mx">$\mathcal{M}$</span> 上真的可加）；</li><li value="3">这个测度是<strong>完备</strong>的。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\mu^{*}$</span> 是外测度，<span class="mx">$\mathcal{M} = \{ A : \forall E, \mu^{*}(E) = \mu^{*}(E\cap A) + \mu^{*}(E\cap A^{c}) \}$</span>。</p><p><strong>① <span class="mx">$\mathcal{M}$</span> 是代数。</strong> 条件关于 <span class="mx">$A$</span> 与 <span class="mx">$A^{c}$</span> 对称，故 <span class="mx">$A \in \mathcal{M} \implies A^{c} \in \mathcal{M}$</span>；</p><p><span class="mx">$\emptyset$</span> 与 <span class="mx">$X$</span> 显然在 <span class="mx">$\mathcal{M}$</span> 中。</p><p>若 <span class="mx">$A, B \in \mathcal{M}$</span>，要证 <span class="mx">$A \cup B \in \mathcal{M}$</span>：对任意 <span class="mx">$E$</span>，把 <span class="mx">$E$</span> 依 <span class="mx">$A$</span> 切开、再依 <span class="mx">$B$</span> 切开，</p><div class="mx mx-d">$$\mu^*(E) = \mu^*(E\cap A) + \mu^*(E\cap A^c) = \mu^*(E\cap A\cap B) + \mu^*(E\cap A\cap B^c) + \mu^*(E\cap A^c\cap B) + \mu^*(E\cap A^c\cap B^c)$$</div><p>而右边前三项合起来 <span class="mx">$\ge \mu^{*}(E\cap (A\cup B))$</span>（次可加），最后一项 <span class="mx">$= \mu^{*}(E\cap (A\cup B)^{c})$</span>。反向不等式由次可加自动成立，故 <span class="mx">$A \cup B \in \mathcal{M}$</span>。</p><p><strong>② <span class="mx">$\mathcal{M}$</span> 是 <span class="mx">$\sigma$</span>代数。</strong> 设 <span class="mx">$A_{j} \in \mathcal{M}$</span> 两两不交，<span class="mx">$A = \bigcup A_{j}$</span>。对任意 <span class="mx">$E$</span> 归纳得到</p><div class="mx mx-d">$$\mu^*(E \cap \bigcup_{j\le n} A_j) = \sum_{j\le n} \mu^*(E \cap A_j)$$</div><p>（每一步用 <span class="mx">$A_{n}$</span> 把 <span class="mx">$E$</span> 切开，丢掉的那块弃掉即可。）令 <span class="mx">$n \to \infty$</span>，用次可加性与单调性，</p><div class="mx mx-d">$$\mu^*(E) = \mu^*(E\cap A) + \mu^*(E\cap A^c)$$</div><p>故 <span class="mx">$A \in \mathcal{M}$</span>。结合 ①，<span class="mx">$\mathcal{M}$</span> 是可数并封闭的代数，即 <span class="mx">$\sigma$</span>代数（可数不交并由 ②，一般可数并再换成不交并）。</p><p><strong>③ <span class="mx">$\mu^{*}|_\mathcal{M}$</span> 可加。</strong> 在 ② 里取 <span class="mx">$E = X$</span>、<span class="mx">$A$</span> 换成两两不交的 <span class="mx">$A_{j}$</span>，得 <span class="mx">$\mu^{*}(\bigcup A_{j}) = \sum \mu^{*}(A_{j})$</span>，这正是可数可加；<span class="mx">$\mu^{*}(\emptyset ) = 0$</span> 由外测度定义给出。</p><p><strong>④ 完备。</strong> 设 <span class="mx">$\mu^{*}(A) = 0$</span>，<span class="mx">$B \subseteq A$</span>。对任意 <span class="mx">$E$</span>，由单调性与次可加，</p><div class="mx mx-d">$$\mu^*(E) \ge \mu^*(E \cap B^c) \ge \mu^*(E) - \mu^*(E \cap B) \ge \mu^*(E) - \mu^*(A) = \mu^*(E)$$</div><p>故 <span class="mx">$\mu^{*}(E) = \mu^{*}(E\cap B) + \mu^{*}(E\cap B^{c})$</span>（注意 <span class="mx">$\mu^{*}(E\cap B) \le \mu^{*}(A) = 0$</span>），即 <span class="mx">$B \in \mathcal{M}$</span>。故 <span class="mx">$\mu^{*}|_\mathcal{M}$</span> 完备。∎</p><p><span class="mx">$&gt;$</span> 这一条是纯验证，但要验的东西不少，上面把要点写全了。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.outer-carath">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.caratheodory.html#e-imp.outer-carath">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.outer-carath.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

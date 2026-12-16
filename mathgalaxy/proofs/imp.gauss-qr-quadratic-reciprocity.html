@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gauss 引理 二次互反律（数矩形里的整点） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Gauss 引理（二次剩余） ⟹ 二次互反律。① Eisenstein 形式。Gauss 引理（lem.gauss-qr）给 (q/p) = (-1)^μ ， μ 是 q, 2q, …, (p-1)/(2)q 的最小正剩余里 p/2 的个数。把它换成更好数的形式：由「大于 p/2…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.gauss-qr-quadratic-reciprocity.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.quadratic.html#proofs">二次剩余与原根</a><span class="sep">›</span><span aria-current="page">imp.gauss-qr-quadratic-reciprocity</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.gauss-qr-quadratic-reciprocity</code></p>
+  <h1>Gauss 引理 <span class="mx">$\Longrightarrow$</span> 二次互反律（数矩形里的整点）</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.gauss-qr.html">Gauss 引理（二次剩余）</a> <span class="op">⟹</span> <a href="../nodes/thm.quadratic-reciprocity.html">二次互反律</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.gauss-qr.html">Gauss 引理（二次剩余）</a> <span class="an-en" lang="en">Gauss lemma on quadratic residues</span> <code>lem.gauss-qr</code>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是奇素数，<span class="mx">$p \nmid a$</span>。考虑 <span class="mx">$a, 2a, \cdots, \frac{p-1}{2}a$</span>，把它们各自换成模 <span class="mx">$p$</span> 的最小正剩余（落在 <span class="mx">$1, \cdots, p-1$</span>），设其中有 <span class="mx">$\mu$</span> 个大于 <span class="mx">$\frac{p}{2}$</span>。则</p><div class="mx mx-d">$$\left(\frac{a}{p}\right) = (-1)^{\mu} .$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.quadratic-reciprocity.html">二次互反律</a> <span class="an-en" lang="en">Law of quadratic reciprocity</span> <code>thm.quadratic-reciprocity</code>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 是两个不同的奇素数。则</p><div class="mx mx-d">$$\left(\frac{p}{q}\right)\left(\frac{q}{p}\right) = (-1)^{\frac{p-1}{2}\cdot\frac{q-1}{2}} .$$</div><p>等价说法：<span class="mx">$p, q$</span> 中至少有一个 <span class="mx">$\equiv 1 \pmod 4$</span> 时 <span class="mx">$\left(\frac{p}{q}\right) = \left(\frac{q}{p}\right)$</span>；两个都 <span class="mx">$\equiv 3 \pmod 4$</span> 时两者相反。补充公式：</p><div class="mx mx-d">$$\left(\frac{-1}{p}\right) = (-1)^{\frac{p-1}{2}}, \qquad \left(\frac{2}{p}\right) = (-1)^{\frac{p^{2}-1}{8}} .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① Eisenstein 形式</strong>。Gauss 引理（<a class="pn-xlink" data-xlink="lem.gauss-qr" href="#" title="lem.gauss-qr">Gauss 引理（二次剩余）</a>）给 <span class="mx">$(q/p) = (-1)^{\mu}$</span>，<span class="mx">$\mu$</span> 是 <span class="mx">$q, 2q, \ldots, \frac{p-1}{2}q$</span> 的最小正剩余里 <span class="mx">$&gt; p/2$</span> 的个数。把它换成更好数的形式：由「大于 <span class="mx">$p/2$</span> 的剩余 <span class="mx">$r$</span> 换成 <span class="mx">$p - r$</span> 后得到 <span class="mx">$1, \ldots, \frac{p-1}{2}$</span> 的一个排列」比较两边之和，得 <span class="mx">$\mu \equiv \sum_{i=1}^{(p-1)/2} \lfloor iq/p \rfloor$</span>（模 <span class="mx">$2$</span>：比较两边之和得 <span class="mx">$\mu \equiv (1-q)\frac{p^{2}-1}{8} + S$</span>，其中 <span class="mx">$S = \sum_{i}\lfloor iq/p \rfloor$</span>、<span class="mx">$\frac{p^{2}-1}{8}$</span> 是整数、<span class="mx">$q-1$</span> 是偶数，故第一项为偶，<span class="mx">$\mu \equiv S$</span>）。</p><p><strong>② 两个和数的是什么</strong>。固定 <span class="mx">$i \le \frac{p-1}{2}$</span>，矩形里满足 <span class="mx">$j p &lt; i q$</span> 的 <span class="mx">$j \ge 1$</span> 恰有 <span class="mx">$\lfloor iq/p \rfloor$</span> 个（因为 <span class="mx">$iq/p &lt; q/2$</span>，它们自动 <span class="mx">$\le \frac{q-1}{2}$</span>）。所以 <span class="mx">$\sum_{i} \lfloor iq/p \rfloor$</span> 数的是直线 <span class="mx">$p y = q x$</span> <strong>下方</strong>的整点数，<span class="mx">$\sum_{j} \lfloor jp/q \rfloor$</span> 数<strong>上方</strong>的整点数。</p><p><strong>③ 相加</strong>。矩形 <span class="mx">$\{1 \le i \le \frac{p-1}{2}\} \times \{1 \le j \le \frac{q-1}{2}\}$</span> 共有 <span class="mx">$\frac{p-1}{2} \cdot \frac{q-1}{2}$</span> 个整点，且没有点落在直线上（<span class="mx">$iq = jp$</span>、<span class="mx">$p \ne q$</span> 为素数、<span class="mx">$i &lt; p$</span>，矛盾），故两和相加恰是这个数。代回 ①：<span class="mx">$\left(\frac{q}{p}\right)\left(\frac{p}{q}\right) = (-1)^{\frac{p-1}{2}\cdot\frac{q-1}{2}}$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.gauss-qr-quadratic-reciprocity">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.quadratic-reciprocity.html#e-imp.gauss-qr-quadratic-reciprocity">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.quadratic.html#proofs">二次剩余与原根 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.gauss-qr-quadratic-reciprocity.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

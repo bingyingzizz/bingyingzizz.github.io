@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>介值定理 + 单调有界 反函数连续 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：介值定理 + 单调有界定理 ⟹ 反函数连续。设 f 在区间 I 上严格递增且连续。 f(I) 是区间：取 y1 &lt; y2 属于 f(I) ，即 yi = f(xi) 。 由严格递增 x1 &lt; x2 。 任取 y ∈ (y1, y2) ，则 f(x1) &lt; y &lt; f(x2) ，由介…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.monotone-inverse.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.continuity.html#proofs">连续与紧性</a><span class="sep">›</span><span aria-current="page">imp.monotone-inverse</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.monotone-inverse</code></p>
+  <h1>介值定理 + 单调有界 <span class="mx">$\implies$</span> 反函数连续</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.ivt.html">介值定理</a> <span class="op">+</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">⟹</span> <a href="../nodes/thm.monotone-inverse.html">反函数连续</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ivt.html">介值定理</a> <span class="an-en" lang="en">Intermediate value theorem</span> <code>thm.ivt</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，<span class="mx">$c$</span> 是介于 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> 之间的<strong>任意</strong>实数。则存在 <span class="mx">$\xi \in [a, b]$</span> 使</p><div class="mx mx-d">$$f(\xi) = c$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="an-en" lang="en">Monotone bounded convergence theorem</span> <code>thm.monotone-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span>。</p><ul><li>若 <span class="mx">$x_n$</span> 递增（<span class="mx">$x_1 \le x_2 \le \cdots$</span>）且有上界，则 <span class="mx">$\{x_n\}$</span> 收敛，且</li></ul><div class="mx mx-d">$$\lim_{n \to \infty} x_n = \sup_{n} x_n$$</div><ul><li>若 <span class="mx">$x_n$</span> 递减且有下界，则 <span class="mx">$\{x_n\}$</span> 收敛，且 <span class="mx">$\lim_{n \to \infty} x_n = \inf_{n} x_n$</span>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.monotone-inverse.html">反函数连续</a> <span class="an-en" lang="en">Continuity of the inverse of a strictly monotone function</span> <code>thm.monotone-inverse</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区间 <span class="mx">$I$</span> 上<strong>严格单调</strong>且连续。则</p><ul><li><span class="mx">$f(I)$</span> 是一个区间（<span class="mx">$f$</span> 把区间映成区间）；</li><li><span class="mx">$f : I \to f(I)$</span> 是双射，其反函数 <span class="mx">$f^{-1} : f(I) \to I$</span> 也连续，而且<strong>同向</strong>单调（<span class="mx">$f$</span> 增则 <span class="mx">$f^{-1}$</span> 增）。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f$</span> 在区间 <span class="mx">$I$</span> 上严格递增且连续。</p><ol><li value="1"><strong><span class="mx">$f(I)$</span> 是区间</strong>：取 <span class="mx">$y_1 &lt; y_2$</span> 属于 <span class="mx">$f(I)$</span>，即 <span class="mx">$y_i = f(x_i)$</span>。</li></ol><p>由严格递增 <span class="mx">$x_1 &lt; x_2$</span>。</p><p>任取 <span class="mx">$y \in (y_1, y_2)$</span>，则 <span class="mx">$f(x_1) &lt; y &lt; f(x_2)$</span>，由介值定理在 <span class="mx">$[x_1, x_2]$</span> 上存在 <span class="mx">$x$</span> 使 <span class="mx">$f(x) = y$</span>，故 <span class="mx">$y \in f(I)$</span>。</p><ol><li value="2"><strong><span class="mx">$f$</span> 是双射</strong>：严格递增给出单射，<span class="mx">$f(I)$</span> 的定义给出满射。</li><li value="3"><strong><span class="mx">$f^{-1}$</span> 递增</strong>：若 <span class="mx">$y_1 &lt; y_2$</span> 而 <span class="mx">$f^{-1}(y_1) \ge f^{-1}(y_2)$</span>，由 <span class="mx">$f$</span> 递增就有 <span class="mx">$y_1 \ge y_2$</span>，矛盾。</li><li value="4"><strong><span class="mx">$f^{-1}$</span> 连续</strong>：设 <span class="mx">$y_0 = f(x_0)$</span>，给定 <span class="mx">$\varepsilon &gt; 0$</span>。</li></ol><p>由 <span class="mx">$x_0$</span> 在 <span class="mx">$I$</span> 内部的情形（端点同理）取 <span class="mx">$x_0 - \varepsilon &lt; x_0 &lt; x_0 + \varepsilon$</span> 都落在 <span class="mx">$I$</span> 内。</p><p>令 <span class="mx">$y_{-} := f(x_0 - \varepsilon)$</span>、<span class="mx">$y_{+} := f(x_0 + \varepsilon)$</span>，取 <span class="mx">$\delta := \min\{y_0 - y_{-},\ y_{+} - y_0\} &gt; 0$</span>。</p><p>则 <span class="mx">$|y - y_0| &lt; \delta$</span> 时 <span class="mx">$y_{-} &lt; y &lt; y_{+}$</span>，由第 3 步的单调性得 <span class="mx">$x_0 - \varepsilon &lt; f^{-1}(y) &lt; x_0 + \varepsilon$</span>，即 <span class="mx">$|f^{-1}(y) - x_0| &lt; \varepsilon$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明里只用到了「严格单调 + 介值」，<strong>没有</strong>用到一致连续 —— 反函数连续是比「<span class="mx">$f$</span> 一致连续」更弱的条件就能得到的结论。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.monotone-inverse">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.monotone-inverse.html#e-imp.monotone-inverse">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.continuity.html#proofs">连续与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.monotone-inverse.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

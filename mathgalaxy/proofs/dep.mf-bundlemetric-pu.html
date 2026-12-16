@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光滑单位分解把局部内积拼成整体内积 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：光滑单位分解 ⟹ 纤维度量。取 E 的局部平凡化覆盖 {Uα} ，在每个 Uα 上借平凡化取标准内积 ⟨·,·⟩α 。 由 thm.smooth-partition-unity（流形仿紧，故存在从属于 {Uα} 的光滑单位分解 {ρα} ）令 ⟨ s,t⟩ := ∑αρα⟨ s,t…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.mf-bundlemetric-pu.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">dep.mf-bundlemetric-pu</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.mf-bundlemetric-pu</code></p>
+  <h1>光滑单位分解把局部内积拼成整体内积</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="op">⟹</span> <a href="../nodes/prop.bundle-metric.html">纤维度量</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="an-en" lang="en">Smooth Partition of Unity</span> <code>thm.smooth-partition-unity</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「局部造出来的东西」粘成整体的通用工具：每块地皮上各造一份，乘上权重函数加起来，权重由光滑单位分解提供。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.bundle-metric.html">纤维度量</a> <span class="an-en" lang="en">Fiber Metric on a Vector Bundle</span> <code>prop.bundle-metric</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「每根纤维上装一个内积」整体地做出来 —— 局部总有，用单位分解粘成整体。这是「每个流形都能配黎曼度量」的一般版本。</p><p>设 <span class="mx">$\pi : E \to M$</span> 是秩 <span class="mx">$k$</span> 的光滑向量丛。<strong>纤维度量</strong>是每根纤维 <span class="mx">$E_{p}$</span> 上的内积 <span class="mx">$\langle\cdot,\cdot\rangle_{p}$</span>，使对任意两个光滑截面 <span class="mx">$s, t \in \Gamma(E)$</span>，函数</p><div class="mx mx-d">$$p \longmapsto \langle s(p), t(p)\rangle_{p}$$</div><p>光滑。则<strong>每个光滑向量丛都存在纤维度量</strong>。</p><p>特例：<span class="mx">$E = TM$</span> 时纤维度量就是黎曼度量（<a class="pn-xlink" data-xlink="def.riemannian-metric" href="#" title="def.riemannian-metric">Riemann 度量</a>）；<span class="mx">$E$</span> 为线丛时它就是「处处正定的对称双线性型」。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$E$</span> 的局部平凡化覆盖 <span class="mx">$\{U_{\alpha}\}$</span>，在每个 <span class="mx">$U_{\alpha}$</span> 上借平凡化取标准内积 <span class="mx">$\langle\cdot,\cdot\rangle_{\alpha}$</span>。 由 <a class="pn-xlink" data-xlink="thm.smooth-partition-unity" href="#" title="thm.smooth-partition-unity">光滑单位分解</a>（流形仿紧，故存在从属于 <span class="mx">$\{U_{\alpha}\}$</span> 的光滑单位分解 <span class="mx">$\{\rho_{\alpha}\}$</span>）令 <span class="mx">$\langle s,t\rangle := \sum_{\alpha}\rho_{\alpha}\langle s,t\rangle_{\alpha}$</span>。 每一项 <span class="mx">$\rho_{\alpha}\langle\cdot,\cdot\rangle_{\alpha}$</span> 在 <span class="mx">$U_{\alpha}$</span> 外为 <span class="mx">$0$</span>，故和局部有限、光滑、双线性、对称；正定性：<span class="mx">$\langle s,s\rangle = \sum\rho_{\alpha}\langle s,s\rangle_{\alpha} \ge 0$</span>，且若 <span class="mx">$s(x) \ne 0$</span> 则某 <span class="mx">$\alpha$</span> 有 <span class="mx">$\rho_{\alpha}(x) &gt; 0$</span>、<span class="mx">$\langle s(x),s(x)\rangle_{\alpha} &gt; 0$</span>，故和 <span class="mx">$&gt; 0$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>局部内积做凸组合，权重就是这个光滑单位分解；正定性靠「权重非负且和为 <span class="mx">$1$</span>」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.mf-bundlemetric-pu">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.bundle-metric.html#e-dep.mf-bundlemetric-pu">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.mf-bundlemetric-pu.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

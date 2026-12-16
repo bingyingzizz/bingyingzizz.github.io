@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>压缩 + 完备 唯一不动点（含误差估计） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：压缩映射 + 完备 ⟹ 压缩映射原理。第一步：迭代列是 Cauchy 列。 任取 x0 ，令 xk+1 := Txk 。由压缩性 d(xk+1, xk+2) ≤ q d(xk, xk+1) ≤ ⋯ ≤ q^k+1 d(x0, x1) 于是对 m k ，用三角不等式与几何级数 d(x…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.banach-fixed-point.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.banach-fixed-point</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.banach-fixed-point</code></p>
+  <h1>压缩 + 完备 <span class="mx">$\implies$</span> 唯一不动点（含误差估计）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.contraction.html">压缩映射</a> <span class="op">+</span> <a href="../nodes/def.complete.html">完备</a> <span class="op">⟹</span> <a href="../nodes/thm.banach-fixed-point.html">压缩映射原理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.contraction.html">压缩映射</a> <span class="an-en" lang="en">Contraction Mapping</span> <code>def.contraction</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, d)$</span> 是度量空间，<span class="mx">$T : X \to X$</span>。<span class="mx">$T$</span> 叫<strong>压缩映射</strong>，当且仅当存在常数 <span class="mx">$q \in [0, 1)$</span> 使</p><div class="mx mx-d">$$d(Tx, Ty) \le q\, d(x, y) \qquad (x, y \in X)$$</div><p>最小的这样的 <span class="mx">$q$</span> 叫 <span class="mx">$T$</span> 的<strong>压缩系数</strong>。（<span class="mx">$q = 1$</span> 时叫非扩张映射，那时结论会变。）</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complete.html">完备</a> <span class="an-en" lang="en">Complete</span> <code>def.complete</code>
+  <div class="an-stm"><p>序列 <span class="mx">$\{x_{n}\}$</span> 是 <strong>Cauchy 列</strong>，当且仅当</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0, \exists N : m, n \ge N \implies d(x_m, x_n) &lt; \varepsilon$$</div><p>距离空间 <span class="mx">$(X, d)$</span> <strong>完备</strong>，当且仅当 <span class="mx">$X$</span> 中每个 Cauchy 列都在 <span class="mx">$X$</span> 中收敛：</p><div class="mx mx-d">$$\{x_n\}\ \text{Cauchy} \implies \exists x \in X : x_n \to x$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.banach-fixed-point.html">压缩映射原理</a> <span class="an-en" lang="en">Banach Fixed Point Theorem</span> <code>thm.banach-fixed-point</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, d)$</span> 是<strong>非空</strong>的<strong>完备</strong>度量空间（<a class="pn-xlink" data-xlink="def.complete" href="#" title="def.complete">完备</a>），<span class="mx">$T : X \to X$</span> 是以 <span class="mx">$q &lt; 1$</span> 为系数的压缩映射。则</p><ul><li><span class="mx">$T$</span> 有<strong>唯一</strong>不动点 <span class="mx">$x^{\ast} \in X$</span>（即 <span class="mx">$Tx^{\ast} = x^{\ast}$</span>）；</li><li>对<strong>任意</strong>初值 <span class="mx">$x_0 \in X$</span>，迭代列 <span class="mx">$x_{k+1} := T x_k$</span> 收敛到 <span class="mx">$x^{\ast}$</span>；</li><li>并有先验误差估计与后验误差估计</li></ul><div class="mx mx-d">$$d(x_k, x^{\ast}) \le \frac{q^{k}}{1 - q}\, d(x_0, x_1), \qquad d(x_k, x^{\ast}) \le \frac{q}{1 - q}\, d(x_k, x_{k-1})$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：迭代列是 Cauchy 列。</strong> 任取 <span class="mx">$x_0$</span>，令 <span class="mx">$x_{k+1} := Tx_k$</span>。由压缩性</p><div class="mx mx-d">$$d(x_{k+1}, x_{k+2}) \le q\, d(x_k, x_{k+1}) \le \cdots \le q^{k+1} d(x_0, x_1)$$</div><p>于是对 <span class="mx">$m &gt; k$</span>，用三角不等式与几何级数</p><div class="mx mx-d">$$d(x_k, x_m) \le \sum_{j=k}^{m-1} d(x_j, x_{j+1}) \le \sum_{j=k}^{\infty} q^{j}\, d(x_0, x_1) = \frac{q^{k}}{1 - q}\, d(x_0, x_1)$$</div><p>右端与 <span class="mx">$m$</span> 无关且 <span class="mx">$\to 0$</span>（<span class="mx">$k \to \infty$</span>，因 <span class="mx">$q &lt; 1$</span>），故 <span class="mx">$(x_k)$</span> 是 Cauchy 列。</p><p><strong>第二步：收敛（用完备性）。</strong> <span class="mx">$X$</span> 完备 <span class="mx">$\implies$</span> 存在 <span class="mx">$x^{\ast}$</span> 使 <span class="mx">$x_k \to x^{\ast}$</span>。</p><p><strong>第三步：<span class="mx">$x^{\ast}$</span> 是不动点。</strong> <span class="mx">$T$</span> 是压缩故连续（Lipschitz），于是</p><div class="mx mx-d">$$T x^{\ast} = T\bigl(\lim_k x_k\bigr) = \lim_k T x_k = \lim_k x_{k+1} = x^{\ast}$$</div><p><strong>第四步：唯一。</strong> 若 <span class="mx">$Tx = x$</span>、<span class="mx">$Ty = y$</span>，则 <span class="mx">$d(x, y) = d(Tx, Ty) \le q\, d(x, y)$</span>，故 <span class="mx">$(1 - q) d(x, y) \le 0$</span>，因 <span class="mx">$1 - q &gt; 0$</span> 得 <span class="mx">$d(x, y) = 0$</span>，即 <span class="mx">$x = y$</span>。</p><p><strong>第五步：误差估计。</strong> 在第一步的不等式中令 <span class="mx">$m \to \infty$</span>（<span class="mx">$d$</span> 连续）得先验估计；后验估计由 <span class="mx">$d(x_k, x^{\ast}) \le d(x_k, x_{k+1}) + d(x_{k+1}, x^{\ast}) \le q\, d(x_{k-1}, x_k) + q\, d(x_k, x^{\ast})$</span> 整理即得。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 证明结构值得背下来：<strong>先造 Cauchy 列 <span class="mx">$\to$</span> 用完备性取极限 <span class="mx">$\to$</span> 用连续性验证不动点 <span class="mx">$\to$</span> 用 <span class="mx">$1 - q &gt; 0$</span> 得唯一</strong>。四处用到的性质恰好是四个假设，一个都不多。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.banach-fixed-point">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.banach-fixed-point.html#e-imp.banach-fixed-point">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.banach-fixed-point.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

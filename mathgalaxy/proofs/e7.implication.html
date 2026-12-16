@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同伦 绕数不变（连续性 + 整数值） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：绕数的积分表示 + 复围道积分 ⟹ 绕数的同伦不变性。⛔ 本条为骨架（待重写）：陈述只要求连续同伦 H ，但围道积分只对分段 C^1 的曲线有定义，而下面那句「 γs 及其导数关于 s 连续（ H 光滑）」把 H 悄悄提升成了光滑。补法（本图未展开）：连续同伦可用分段线性的多边形同…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e7.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">e7.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e7.implication</code></p>
+  <h1>同伦 <span class="mx">$\implies$</span> 绕数不变（连续性 + 整数值）</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> <span class="op">+</span> <a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">⟹</span> <a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> <span class="an-en" lang="en">Integral formula for the winding number</span> <code>prop.winding-integral</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma : [0,1] \to \mathbb{C}$</span> 是分段 <span class="mx">$C^{1}$</span> 的闭曲线，<span class="mx">$a \notin \gamma([0,1])$</span>。则</p><div class="mx mx-d">$$n(\gamma, a) = \frac{1}{2\pi i} \oint_{\gamma} \frac{\mathrm{d}z}{z - a},$$</div><p>特别地右端<strong>总是整数</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="an-en" lang="en">Contour Integral</span> <code>def.contour-integral</code>
+  <div class="an-stm"><p><strong>白话</strong>：把路径切成很多小段，每段用 <span class="mx">$f$</span> 在该点的值乘上这一小段对应的<strong>复位移</strong>，加起来取极限 —— 就是沿这条路径的积分。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="an-en" lang="en">Homotopy invariance of the winding number</span> <code>thm.winding-homotopy</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma_{0}, \gamma_{1}$</span> 是 <span class="mx">$\mathbb{C} \setminus \{a\}$</span> 中同伦的闭曲线（同伦 <span class="mx">$H : [0,1]^{2} \to \mathbb{C}\setminus\{a\}$</span> 两端分别给出 <span class="mx">$\gamma_{0}, \gamma_{1}$</span>，且对每个 <span class="mx">$s \in [0,1]$</span>，<span class="mx">$H(\cdot, s)$</span> 是闭曲线，即 <span class="mx">$H(0, s) = H(1, s)$</span>）。则</p><div class="mx mx-d">$$n(\gamma_{0}, a) = n(\gamma_{1}, a).$$</div><p>推论（Cauchy 定理的同伦形式）：<span class="mx">$f$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯，<span class="mx">$\gamma_{0}, \gamma_{1}$</span> 在 <span class="mx">$\Omega$</span> 内同伦，则 <span class="mx">$\displaystyle\oint_{\gamma_{0}} f\,\mathrm{d}z = \oint_{\gamma_{1}} f\,\mathrm{d}z$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>⛔ <strong>本条为骨架（待重写）</strong>：陈述只要求<strong>连续</strong>同伦 <span class="mx">$H$</span>，但围道积分只对<strong>分段 <span class="mx">$C^{1}$</span></strong> 的曲线有定义，而下面那句「<span class="mx">$\gamma_{s}$</span> 及其导数关于 <span class="mx">$s$</span> 连续（<span class="mx">$H$</span> 光滑）」把 <span class="mx">$H$</span> 悄悄提升成了光滑。补法（本图未展开）：连续同伦可用分段线性的多边形同伦逼近，于是只需在多边形上积分。</p><p>设 <span class="mx">$H : [0,1]^{2} \to \mathbb{C}\setminus\{a\}$</span> 给出同伦，<span class="mx">$\gamma_{s} := H(s, \cdot)$</span>。</p><p>由 <a class="pn-xlink" data-xlink="prop.winding-integral" href="#" title="prop.winding-integral">绕数的积分表示</a>，<span class="mx">$N(s) := n(\gamma_{s}, a) = \frac{1}{2\pi i}\oint_{\gamma_{s}}\frac{\mathrm{d}z}{z-a}$</span>。被积函数在 <span class="mx">$\mathbb{C}\setminus\{a\}$</span> 上全纯、有界（<span class="mx">$H$</span> 的像紧且不碰 <span class="mx">$a$</span>），而 <span class="mx">$\gamma_{s}$</span> 及其导数关于 <span class="mx">$s$</span> 连续（<span class="mx">$H$</span> 光滑），故 <span class="mx">$N$</span> 连续。</p><p><span class="mx">$N$</span> 取整数值而 <span class="mx">$[0,1]$</span> 连通，连续整值函数必为常数，于是 <span class="mx">$N(0) = N(1)$</span>。把「<span class="mx">$\oint f\,\mathrm{d}z$</span> 沿同伦不变」也照此办：对 <span class="mx">$s$</span> 求导得零。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>复分析与拓扑之间的第一根铰链：围道积分只看同伦类。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e7.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.winding-homotopy.html#e-e7.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e7.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

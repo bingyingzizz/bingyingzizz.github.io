@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一元微积分基本定理 Stokes 定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：形式的积分 + 外微分（欧氏开集） ⟹ Stokes 定理。化到半空间。 用单位分解把 ω 拆成有限个支在保向卡里的形式，每块化到 ℍ^n = {x^n≤ 0} 中的方块 Q 上，于是只需证 ∫Qdω = ∫∂ Qω 。 写出分量。 记 widehatdx^i 为「略去该因子」，则…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-stokes.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.tu-stokes</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-stokes</code></p>
+  <h1>一元微积分基本定理 <span class="mx">$\implies$</span> Stokes 定理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.integral-form.html">形式的积分</a> <span class="op">+</span> <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="op">⟹</span> <a href="../nodes/thm.stokes.html">Stokes 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.integral-form.html">形式的积分</a> <span class="an-en" lang="en">Integral of a Differential Form</span> <code>def.integral-form</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「<span class="mx">$n$</span>-形式在一个定向区域上积起来」说清楚 —— 它是唯一能自然积分的东西，因为换元时只有最高次外形式的变换因子恰好是行列式（不带绝对值）。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="an-en" lang="en">Exterior Derivative: Coordinate Formula on Euclidean Open Sets</span> <code>def.exterior-derivative</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给形式配一个导数，把 <span class="mx">$k$</span>-形式送到 <span class="mx">$(k+1)$</span>-形式，并满足 <span class="mx">$\mathrm{d}^{2} = 0$</span> —— 这一步把微积分写成不依赖坐标的样子。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.stokes.html">Stokes 定理</a> <span class="an-en" lang="en">Stokes' Theorem</span> <code>thm.stokes</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把微积分基本定理升到任意维 —— 边界上的积分等于内部外微分的积分，一个公式吃掉 Green、Gauss–Ostrogradsky 与 Kelvin–Stokes。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>化到半空间。</strong> 用单位分解把 <span class="mx">$\omega$</span> 拆成有限个支在保向卡里的形式，每块化到 <span class="mx">$\mathbb{H}^{n} = \{x^{n}\le 0\}$</span> 中的方块 <span class="mx">$Q$</span> 上，于是只需证 <span class="mx">$\int_{Q}\mathrm{d}\omega = \int_{\partial Q}\omega$</span>。</p><p><strong>写出分量。</strong> 记 <span class="mx">$\widehat{\mathrm{d}x^{i}}$</span> 为「略去该因子」，则任意 <span class="mx">$(n-1)$</span>-形式可唯一写成</p><div class="mx mx-d">$$\omega = \sum_{i=1}^{n}(-1)^{i-1}f_{i}\,\mathrm{d}x^{1}\wedge\cdots\widehat{\mathrm{d}x^{i}}\wedge\cdots\wedge\mathrm{d}x^{n},$$</div><p>于是 <span class="mx">$\mathrm{d}\omega = \sum_{i}\partial_{i}f_{i}\,\mathrm{d}x^{1}\wedge\cdots\wedge\mathrm{d}x^{n}$</span>。</p><p><strong>逐项积分。</strong> 对 <span class="mx">$i&lt;n$</span>，<span class="mx">$f_{i}$</span> 在 <span class="mx">$x^{i}$</span> 方向有紧支，由 Fubini 定理与一元微积分基本定理</p><div class="mx mx-d">$$\int_{Q}\partial_{i}f_{i}\,\mathrm{d}x^{1}\cdots\mathrm{d}x^{n} = 0 .$$</div><p>只剩 <span class="mx">$i = n$</span>：<span class="mx">$\int_{Q}\partial_{n}f_{n}\ \mathrm{d}x^{1}\cdots\mathrm{d}x^{n} = \int f_{n}(x^{1},\ldots,x^{n-1},0)\,\mathrm{d}x^{1}\cdots\mathrm{d}x^{n-1}$</span> —— 而这正是 <span class="mx">$\omega$</span> 限制到边界 <span class="mx">$\{x^{n} = 0\}$</span> 上的积分（诱导定向使两个符号一致）。</p><p><strong>拼回去。</strong> 各块相加时，内部边界出现两次、方向相反、互相抵消，剩下恰好是 <span class="mx">$\partial M$</span> 上的积分。∎</p><p>⚠️ 符号全部来自「诱导定向 = 外法向在前」这一条约定；约定改一个字，整条公式就差一个负号。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-stokes">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.stokes.html#e-imp.tu-stokes">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-stokes.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

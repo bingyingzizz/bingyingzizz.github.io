@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有界变差与绝对连续（Bounded Variation and Absolute Continuity）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="有界变差与绝对连续 / Bounded Variation and Absolute Continuity：16 个概念。造出「测度 ↔ 函数」的字典：全变差 → BV 的 Jordan 分解 → NBV 与 Borel 测度一一对应 → 微积分基本定理。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.bv.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis-measure">实变函数</a><span class="sep">›</span><span aria-current="page">有界变差与绝对连续</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1C86B0">
+  <p class="eyebrow">实变函数 · Functions of a Real Variable · 星团 cluster</p>
+  <h1>有界变差与绝对连续 <span lang="en">Bounded Variation and Absolute Continuity</span></h1>
+  <p class="lede">造出「测度 ↔ 函数」的字典：全变差 → BV 的 Jordan 分解 → NBV 与 Borel 测度一一对应 → 微积分基本定理。</p>
+  <p class="at-meta"><code>analysis.bv</code> · 16 个概念 concepts · 7 个证明页 proof pages ·
+    <a href="../#c=analysis.bv">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.ac-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ac-function.html">绝对连续函数</a><span class="an-en" lang="en">Absolutely continuous function</span><code>def.ac-function</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>函数 <span class="mx">$F : [a, b] \to \mathbb{C}$</span> 是<strong>绝对连续的</strong>，当且仅当：对每个 <span class="mx">$\varepsilon &gt; 0$</span> 都有 <span class="mx">$\delta &gt; 0$</span>，使得对<strong>任意有限个两两不交的区间</strong> <span class="mx">$(a_j, b_j) \subseteq [a, b]$</span>，</p><p><span class="mx">$\sum (b_j - a_j) &lt; \delta \implies \sum |F(b_j) - F(a_j)| &lt; \varepsilon$</span></p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.interval.html">区间</a></p>
+</li>
+<li class="an" id="def.bounded-variation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bounded-variation.html">有界变差函数</a><span class="an-en" lang="en">Bounded variation</span><code>def.bounded-variation</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathbb{R} \to \mathbb{C}$</span>。定义它的<strong>全变差函数</strong></p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.derivative.html">导数</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="thm.monotone-differentiable">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.monotone-differentiable.html">单调函数几乎处处可导</a><span class="an-en" lang="en">A monotone function is differentiable almost everywhere</span><code>thm.monotone-differentiable</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span> 递增，<span class="mx">$G(x) := F(x+)$</span>（右极限）。则</p><p><strong>(a)</strong> <span class="mx">$F$</span> 的不连续点至多可数；</p><p><strong>(b)</strong> <span class="mx">$F$</span> 与 <span class="mx">$G$</span> 都 <strong>a.e. 可导</strong>，且</p><div class="mx mx-d">$$F' = G'\quad  \text{a.e.}$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.derivative.html">导数</a> · <a href="../nodes/def.ae.html">几乎处处</a></p>
+</li>
+<li class="an" id="def.nbv">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.nbv.html">规范有界变差函数</a><span class="an-en" lang="en">Normalised function of bounded variation</span><code>def.nbv</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>规范有界变差函数</strong>指右连续、且在 <span class="mx">$-\infty$</span> 处取零的 <span class="mx">$BV$</span> 函数：</p><p><span class="mx">$NBV := \{ F \in BV : F$</span> <strong>右连续</strong>，且 <span class="mx">$F(-\infty) = 0 \}$</span></p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-variation.html">有界变差函数</a> · <a href="../nodes/def.borel.html">Borel σ-代数</a></p>
+</li>
+<li class="an" id="lem.ac-subset-bv">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.ac-subset-bv.html">绝对连续蕴含有界变差</a><span class="an-en" lang="en">Absolutely continuous implies bounded variation</span><code>lem.ac-subset-bv</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><div class="mx mx-d">$$AC([a, b]) \subseteq BV([a, b])$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ac-function.html">绝对连续函数</a> · <a href="../nodes/def.bounded-variation.html">有界变差函数</a></p>
+</li>
+<li class="an" id="lem.variation-monotone">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.variation-monotone.html">T_F ± F 递增</a><span class="an-en" lang="en">Total variation plus and minus the function is increasing</span><code>lem.variation-monotone</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是<strong>实值</strong>有界变差函数。则 <span class="mx">$T_F + F$</span> 与 <span class="mx">$T_F - F$</span> 都是<strong>递增</strong>函数，即</p><div class="mx mx-d">$$x &lt; y \implies T_F(y)+F(y) \ge T_F(x)+F(x),\qquad T_F(y)-F(y) \ge T_F(x)-F(x) .$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-variation.html">有界变差函数</a></p>
+</li>
+<li class="an" id="prop.bv-examples">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.bv-examples.html">有界变差函数的例子与基本性质</a><span class="an-en" lang="en">Examples and basic properties of bounded variation</span><code>prop.bv-examples</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><ol><li value="1">若 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span> <strong>有界递增</strong>，则 <span class="mx">$F \in BV$</span>（此时 <span class="mx">$T_F = F - F(-\infty)$</span>）。</li><li value="2"><span class="mx">$BV$</span> 是 <span class="mx">$\mathbb{C}$</span>向量空间。</li><li value="3">若 <span class="mx">$F$</span> 实可微且 <span class="mx">$F'$</span> 有界，则对一切 <span class="mx">$-\infty &lt; a &lt; b &lt; \infty$</span> 有 <span class="mx">$F \in BV([a,b])$</span>。</li><li value="4"><span class="mx">$F(x) = \sin x$</span>：对任何紧区间 <span class="mx">$[a,b]$</span>，<span class="mx">$F \in BV([a,b])$</span>。</li><li value="5"><span class="mx">$F(x) = \lvert x\rvert^{3/2}\sin(1/x)$</span>（<span class="mx">$x \ne 0$</span>），<span class="mx">$F(0) = 0$</span>：若 <span class="mx">$0 \in [a,b]$</span>，则 <span class="mx">$F \in BV([a,b])$</span>。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-variation.html">有界变差函数</a></p>
+</li>
+<li class="an" id="lem.nbv-variation">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.nbv-variation.html">全变差的规范有界变差性质</a><span class="an-en" lang="en">Properties of the total variation function</span><code>lem.nbv-variation</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \in BV$</span>。则</p><ul><li><span class="mx">$T_F(-\infty) = 0$</span>；</li><li>若 <span class="mx">$F$</span> <strong>右连续</strong>，则 <span class="mx">$T_F$</span> 也右连续。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.nbv.html">规范有界变差函数</a></p>
+</li>
+<li class="an" id="thm.bv-jordan">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bv-jordan.html">有界变差函数的 Jordan 分解</a><span class="an-en" lang="en">Jordan decomposition of a function of bounded variation</span><code>thm.bv-jordan</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>(a)</strong> 若 <span class="mx">$F$</span> 的实部与虚部都是 <span class="mx">$BV$</span>，则 <span class="mx">$F \in BV$</span>；反之亦然：</p><p><span class="mx">$F \in BV \iff \operatorname{Re} F \in BV$</span> <strong>且</strong> <span class="mx">$\operatorname{Im} F \in BV$</span>。</p><p><strong>(b)</strong> 设 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span>。则 <span class="mx">$F \in BV$</span> 当且仅当它可以写成两个有界递增函数之差：</p><p><span class="mx">$F \in BV \iff F = G - H$</span>，其中 <span class="mx">$G, H$</span> <strong>都是有界递增函数</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.variation-monotone.html">T_F ± F 递增</a> <a class="pf" href="../proofs/imp.bv-jordan.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-variation.html">有界变差函数</a></p>
+</li>
+<li class="an" id="prop.bv-regularity">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.bv-regularity.html">有界变差函数的正则性</a><span class="an-en" lang="en">Regularity of functions of bounded variation</span><code>prop.bv-regularity</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \in BV$</span>。则</p><p><strong>(c)</strong> 对每个 <span class="mx">$x \in \mathbb{R}$</span>，<span class="mx">$F(x+)$</span> 与 <span class="mx">$F(x-)$</span> 都存在；<span class="mx">$F(\pm \infty)$</span> 也存在；</p><p><strong>(d)</strong> <span class="mx">$F$</span> 的不连续点至多可数；</p><p><strong>(e)</strong> 令 <span class="mx">$G(x) = F(x+)$</span>，则 <span class="mx">$F'$</span> 与 <span class="mx">$G'$</span> <strong>几乎处处</strong>存在且相等。⚠️ 不能写「处处」：<span class="mx">$F \in BV$</span> 只保证 <span class="mx">$F^{\prime}$</span> a.e. 存在（同一条 (d) 就是这么说）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.bv-jordan.html">有界变差函数的 Jordan 分解</a> + <a href="../nodes/thm.monotone-differentiable.html">单调函数几乎处处可导</a> <a class="pf" href="../proofs/imp.bv-regularity.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-variation.html">有界变差函数</a></p>
+</li>
+<li class="an" id="thm.borel-measure-nbv">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.borel-measure-nbv.html">测度与规范有界变差函数的一一对应</a><span class="an-en" lang="en">Borel measures and normalised functions of bounded variation</span><code>thm.borel-measure-nbv</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>(1)</strong> 若 <span class="mx">$\mu$</span> 是 <span class="mx">$\mathbb{R}$</span> 上的复 Borel 测度，<span class="mx">$F(x) := \mu((-\infty, x])$</span>，则 <span class="mx">$F \in NBV$</span>。</p><p><strong>(2)</strong> 反之，若 <span class="mx">$F \in NBV$</span>，则存在<strong>唯一</strong>的复 Borel 测度 <span class="mx">$\mu_F$</span> 使</p><div class="mx mx-d">$$F(x) = \mu_F((-\infty, x])$$</div><p>而且</p><div class="mx mx-d">$$|\mu_F| = \mu_{T_F}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.nbv-variation.html">全变差的规范有界变差性质</a> + <a href="../nodes/thm.bv-jordan.html">有界变差函数的 Jordan 分解</a> <a class="pf" href="../proofs/imp.borel-nbv.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-variation.html">有界变差函数</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="cor.integral-is-ac-nbv">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.integral-is-ac-nbv.html">积分得到的函数绝对连续且规范有界变差</a><span class="an-en" lang="en">The integral of a function is absolutely continuous and of bounded variation</span><code>cor.integral-is-ac-nbv</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p><strong>(1)</strong> 若 <span class="mx">$f \in L^1(m)$</span>，则</p><div class="mx mx-d">$$F(x) := \int_{-\infty}^{x} f(t) dt$$</div><p>属于 <span class="mx">$AC \cap NBV$</span>。</p><p><strong>(2)</strong> 反之，若 <span class="mx">$F \in NBV$</span> 且绝对连续，则 <span class="mx">$F' \in L^1(m)$</span> 且</p><div class="mx mx-d">$$F(x) = \int_{-\infty}^{x} F'(t) dt$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.nbv.html">规范有界变差函数</a> + <a href="../nodes/def.integrable.html">可积 / L¹</a> <a class="pf" href="../proofs/imp.integral-is-ac-nbv.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.nbv.html">规范有界变差函数</a> · <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="prop.nbv-derivative">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a><span class="an-en" lang="en">Derivative of an NBV function and its measure</span><code>prop.nbv-derivative</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \in NBV$</span>。则 <span class="mx">$F' \in L^1(m)$</span>，并且</p><div class="mx mx-d">$$\mu_F \perp  m \iff F' = 0\quad  \text{a.e.}$$</div><div class="mx mx-d">$$\mu_F \ll  m \iff F(x) = \int_{-\infty}^{x} F'(t) dt$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.nbv.html">规范有界变差函数</a> · <a href="../nodes/def.mutually-singular.html">相互奇异</a> · <a href="../nodes/def.absolute-continuity.html">绝对连续</a> · <a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> · <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="prop.ac-iff-measure-ac">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a><span class="an-en" lang="en">Absolute continuity of functions and of measures</span><code>prop.ac-iff-measure-ac</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \in NBV$</span>。则 <span class="mx">$F$</span> <strong>绝对连续</strong>当且仅当它对应的测度 <span class="mx">$\mu_F$</span> 关于 Lebesgue 测度绝对连续：</p><p><span class="mx">$F$</span> <strong>绝对连续</strong> <span class="mx">$\iff \mu_F \ll  m$</span></p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a> + <a href="../nodes/thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a> <a class="pf" href="../proofs/imp.ac-measure.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ac-function.html">绝对连续函数</a> · <a href="../nodes/def.absolute-continuity.html">绝对连续</a></p>
+</li>
+<li class="an" id="thm.ftc-lebesgue">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ftc-lebesgue.html">微积分基本定理（Lebesgue 版）</a><span class="an-en" lang="en">Fundamental theorem of calculus</span><code>thm.ftc-lebesgue</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : [a, b] \to \mathbb{C}$</span>，区间紧。则下列三条<strong>彼此等价</strong>：</p><p><strong>(a)</strong> <span class="mx">$F$</span> 在 <span class="mx">$[a, b]$</span> 上<strong>绝对连续</strong>；</p><p><strong>(b)</strong> 存在 <span class="mx">$f \in L^1([a, b])$</span> 使</p><div class="mx mx-d">$$F(x) - F(a) = \int_a^x f(t) dt\quad  \forall x \in [a, b]$$</div><p><strong>(c)</strong> <span class="mx">$F$</span> <strong>a.e. 可导</strong>、<span class="mx">$F' \in L^1([a, b])$</span>，且</p><div class="mx mx-d">$$F(x) - F(a) = \int_a^x F'(t) dt$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.ac-subset-bv.html">绝对连续蕴含有界变差</a> + <a href="../nodes/prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a> + <a href="../nodes/prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a> <a class="pf" href="../proofs/imp.ftc.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ac-function.html">绝对连续函数</a> · <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="prop.monotone-integral-derivative">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.monotone-integral-derivative.html">递增函数的导数积分不等式</a><span class="an-en" lang="en">Integral inequality for the derivative of an increasing function</span><code>prop.monotone-integral-derivative</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \nearrow $</span> 递增，<span class="mx">$G(x) = F(x+)$</span>（右连续递增）。则</p><div class="mx mx-d">$$\int_a^b F' \le F(b) - F(a)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> + <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <a class="pf" href="../proofs/imp.monotone-integral-derivative.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integral-nonneg.html">非负函数的积分</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">7</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bv-jordan.html">imp.bv-jordan</a> <span class="pf-rel"><a href="../nodes/lem.variation-monotone.html">T_F ± F 递增</a> <span class="op">⟹</span> <a href="../nodes/thm.bv-jordan.html">有界变差函数的 Jordan 分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bv-regularity.html">imp.bv-regularity</a> <span class="pf-rel"><a href="../nodes/thm.bv-jordan.html">有界变差函数的 Jordan 分解</a> <span class="op">+</span> <a href="../nodes/thm.monotone-differentiable.html">单调函数几乎处处可导</a> <span class="op">⟹</span> <a href="../nodes/prop.bv-regularity.html">有界变差函数的正则性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.borel-nbv.html">imp.borel-nbv</a> <span class="pf-rel"><a href="../nodes/lem.nbv-variation.html">全变差的规范有界变差性质</a> <span class="op">+</span> <a href="../nodes/thm.bv-jordan.html">有界变差函数的 Jordan 分解</a> <span class="op">⟹</span> <a href="../nodes/thm.borel-measure-nbv.html">测度与规范有界变差函数的一一对应</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ac-measure.html">imp.ac-measure</a> <span class="pf-rel"><a href="../nodes/prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a> <span class="op">+</span> <a href="../nodes/thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a> <span class="op">⟹</span> <a href="../nodes/prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ftc.html">imp.ftc</a> <span class="pf-rel"><a href="../nodes/lem.ac-subset-bv.html">绝对连续蕴含有界变差</a> <span class="op">+</span> <a href="../nodes/prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a> <span class="op">+</span> <a href="../nodes/prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a> <span class="op">⟹</span> <a href="../nodes/thm.ftc-lebesgue.html">微积分基本定理（Lebesgue 版）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integral-is-ac-nbv.html">imp.integral-is-ac-nbv</a> <span class="pf-rel"><a href="../nodes/def.nbv.html">规范有界变差函数</a> <span class="op">+</span> <a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">⟹</span> <a href="../nodes/cor.integral-is-ac-nbv.html">积分得到的函数绝对连续且规范有界变差</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.monotone-integral-derivative.html">imp.monotone-integral-derivative</a> <span class="pf-rel"><a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.monotone-integral-derivative.html">递增函数的导数积分不等式</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.differentiation.html">← 微分定理</a><a href="./">目录 Atlas</a><a href="analysis.lp.html">L^p 空间 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伴随 右伴随保极限 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：伴随函子 + 极限 ⟹ 右伴随保极限。设 F ⊣ G ， D : I → D 有极限。对任意 X ∈ C ，把伴随的同构一路用下去： HomC(X, G(lim D)) ≅ HomD(F(X), lim D) 再用 lim D 的泛性质（锥与射入极限的态射一一对应）： HomD(F…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.right-adjoint-limits.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp.right-adjoint-limits</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.right-adjoint-limits</code></p>
+  <h1>伴随 <span class="mx">$\implies$</span> 右伴随保极限</h1>
+  <p class="pf-rel big"><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">⟹</span> <a href="../nodes/thm.right-adjoint-preserves-limits.html">右伴随保极限</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="an-en" lang="en">Adjoint Functors</span> <code>def.adjoint</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>、<span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 是一对函子。<span class="mx">$(F, G)$</span> 叫一对<strong>伴随函子</strong>，如果存在自然同构</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}\bigl(F(X),\ Y\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ G(Y)\bigr) \qquad (X \in \mathcal{C},\ Y \in \mathcal{D})$$</div><p>这时记 <span class="mx">$F \dashv G$</span>：<span class="mx">$F$</span> 叫 <span class="mx">$G$</span> 的<strong>左伴随</strong>，<span class="mx">$G$</span> 叫 <span class="mx">$F$</span> 的<strong>右伴随</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.limit.html">极限</a> <span class="an-en" lang="en">Limit and colimit</span> <code>def.limit</code>
+  <div class="an-stm"><p>图 <span class="mx">$D : I \to \mathcal{C}$</span> 的<strong>极限</strong>是对 <span class="mx">$D$</span> 上的锥具有泛性质的那一个：锥 <span class="mx">$(\lim D,\ p_i)$</span> 使得对任意锥 <span class="mx">$(Y,\ g_i)$</span>，存在<strong>唯一</strong>的态射 <span class="mx">$g : Y \to \lim D$</span> 使</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.right-adjoint-preserves-limits.html">右伴随保极限</a> <span class="an-en" lang="en">Right Adjoints Preserve Limits</span> <code>thm.right-adjoint-preserves-limits</code>
+  <div class="an-stm"><p>设 <span class="mx">$F \dashv G$</span>。则 <span class="mx">$G$</span> <strong>保持所有（在 <span class="mx">$\mathcal{D}$</span> 中存在的）极限</strong>：对每个图 <span class="mx">$D : I \to \mathcal{D}$</span>，</p><div class="mx mx-d">$$G\bigl(\lim D\bigr) \;\cong\; \lim\, (G \circ D)$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$F \dashv G$</span>，<span class="mx">$D : I \to \mathcal{D}$</span> 有极限。对任意 <span class="mx">$X \in \mathcal{C}$</span>，把伴随的同构一路用下去：</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}\bigl(X,\ G(\lim D)\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{D}}\bigl(F(X),\ \lim D\bigr)$$</div><p>再用 <span class="mx">$\lim D$</span> 的泛性质（锥与射入极限的态射一一对应）：</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}\bigl(F(X),\ \lim D\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{D}^{I}}\bigl(\Delta F(X),\ D\bigr) \;\cong\; \varprojlim_{i} \operatorname{Hom}_{\mathcal{D}}\bigl(F(X),\ D(i)\bigr)$$</div><p>把最后一个同构的每一项再用一次伴随：</p><div class="mx mx-d">$$\varprojlim_{i} \operatorname{Hom}_{\mathcal{D}}(F(X), D(i)) \;\cong\; \varprojlim_{i} \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ G D(i)\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ \lim (G \circ D)\bigr)$$</div><p>于是 <span class="mx">$\operatorname{Hom}_{\mathcal{C}}(-, G(\lim D))$</span> 与 <span class="mx">$\operatorname{Hom}_{\mathcal{C}}(-, \lim (G \circ D))$</span> 是同一个函子的两个表示；由米田引理（表示对象在同构意义下唯一），</p><div class="mx mx-d">$$G(\lim D) \;\cong\; \lim (G \circ D)$$</div><p>∎。对偶地左伴随保余极限。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整个证明只用了两样东西：<strong>伴随的同构</strong>与<strong>极限的泛性质</strong>。这就是为什么这条定理几乎不需要任何额外假设。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.right-adjoint-limits">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.right-adjoint-preserves-limits.html#e-imp.right-adjoint-limits">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.right-adjoint-limits.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

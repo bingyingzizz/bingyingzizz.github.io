@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>均值性质 调和函数的最大值原理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：调和函数的均值性质 ⟹ 调和函数的最大值原理。第一步：设出最大值点。 设 u 在 Ω 上调和，且在某点取到最大值 M 。令 E := { z ∈ Ω : u(z) = M } ≠ ∅. 第二步： E 是闭的。 u 连续， E 是闭集 {M} 在 Ω 中的原像。 第三步： E 是开的…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.harmonic-maximum.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.harmonic.html#proofs">调和函数</a><span class="sep">›</span><span aria-current="page">imp.harmonic-maximum</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.harmonic-maximum</code></p>
+  <h1>均值性质 <span class="mx">$\implies$</span> 调和函数的最大值原理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <span class="op">⟹</span> <a href="../nodes/thm.harmonic-maximum.html">调和函数的最大值原理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <span class="an-en" lang="en">Mean value property of harmonic functions</span> <code>thm.harmonic-mean-value</code>
+  <div class="an-stm"><p><strong>白话</strong>：调和函数在一点的值，等于它在以该点为心、任意半径的圆周上的平均值；也等于圆盘上的面积平均值。</p><p>设 <span class="mx">$u$</span> 在 <span class="mx">$B(a, R)$</span> 上调和，<span class="mx">$0 &lt; r &lt; R$</span>。则</p><div class="mx mx-d">$$u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta,$$</div><p>并且（面积平均）</p><div class="mx mx-d">$$u(a) = \frac{1}{\pi r^2}\iint_{B(a, r)} u(x, y)\,\mathrm{d}x\,\mathrm{d}y.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.harmonic-maximum.html">调和函数的最大值原理</a> <span class="an-en" lang="en">Maximum principle for harmonic functions</span> <code>thm.harmonic-maximum</code>
+  <div class="an-stm"><p><strong>白话</strong>：非常数的调和函数在区域内部既取不到最大值，也取不到最小值 —— 要取极值只能跑到边界上去。</p><p>设 <span class="mx">$u$</span> 在区域 <span class="mx">$\Omega$</span> 上调和且<strong>不是</strong>常数。则 <span class="mx">$u$</span> 在 <span class="mx">$\Omega$</span> 内既取不到最大值，也取不到最小值。</p><p>等价说法：若 <span class="mx">$u$</span> 在 <span class="mx">$\Omega$</span> 内部某点达到最大值（或最小值），则 <span class="mx">$u$</span> 是常数。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：设出最大值点。</strong> 设 <span class="mx">$u$</span> 在 <span class="mx">$\Omega$</span> 上调和，且在某点取到最大值 <span class="mx">$M$</span>。令</p><div class="mx mx-d">$$E := \{\, z \in \Omega : u(z) = M \,\} \ne \emptyset.$$</div><p><strong>第二步：<span class="mx">$E$</span> 是闭的。</strong> <span class="mx">$u$</span> 连续，<span class="mx">$E$</span> 是闭集 <span class="mx">$\{M\}$</span> 在 <span class="mx">$\Omega$</span> 中的原像。</p><p><strong>第三步：<span class="mx">$E$</span> 是开的。</strong> 取 <span class="mx">$a \in E$</span>，取 <span class="mx">$r &gt; 0$</span> 使 <span class="mx">$\overline{B(a, r)} \subset \Omega$</span>。由均值性质</p><div class="mx mx-d">$$M = u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta.$$</div><p>被积函数逐点 <span class="mx">$\le M$</span>，而它们的平均恰好是 <span class="mx">$M$</span> <span class="mx">$\implies$</span> 被积函数在<strong>整个圆周</strong>上恒等于 <span class="mx">$M$</span>；否则若某一段严格小于 <span class="mx">$M$</span>，由连续性就有一段正长度的区间严格小于 <span class="mx">$M$</span>，积分随之严格小于 <span class="mx">$M$</span>。</p><p>所以圆周落在 <span class="mx">$E$</span> 里；</p><p>对每个 <span class="mx">$0 &lt; \rho \le r$</span> 同理，于是 <span class="mx">$B(a, r) \subset E$</span>。</p><p><strong>第四步：连通性。</strong> <span class="mx">$\Omega$</span> 连通而 <span class="mx">$E$</span> 非空、既开又闭，故 <span class="mx">$E = \Omega$</span>，即 <span class="mx">$u \equiv M$</span>。取逆否命题：<span class="mx">$u$</span> 非常数 <span class="mx">$\implies$</span> 内部取不到最大值。</p><p><strong>第五步：最小值。</strong> <span class="mx">$-u$</span> 仍调和，对它用前四步即得最小值那一半。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.harmonic-maximum">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.harmonic-maximum.html#e-imp.harmonic-maximum">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.harmonic.html#proofs">调和函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.harmonic-maximum.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

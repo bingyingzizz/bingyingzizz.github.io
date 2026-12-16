@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>闭覆盖有内点 + 完备 开映射定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：闭覆盖的内点 + Banach 空间 ⟹ 开映射定理（Banach 版）。① 取内点。 E = ⋃k u(kBE) （满射 + 每个 x 缩放后落在某个 kBE 里）。 由「闭覆盖有内点」与 Baire，某个 u(kBE) 含内点； 由线性（ u(kBE) = k u(BE) ）可…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-openmap.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">imp.fa-openmap</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-openmap</code></p>
+  <h1>闭覆盖有内点 + 完备 <span class="mx">$\implies$</span> 开映射定理</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">⟹</span> <a href="../nodes/thm.open-mapping-banach.html">开映射定理（Banach 版）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="an-en" lang="en">A countable closed cover has dense interior union</span> <code>lem.countable-closed-cover</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是 Baire 空间，<span class="mx">$F_n \subseteq X$</span> 闭，且 <span class="mx">$X = \bigcup_n F_n$</span>。则 <span class="mx">$\bigcup_n \operatorname{int} F_n$</span> 在 <span class="mx">$X$</span> 中<strong>稠密</strong>。特别地，若 <span class="mx">$X \ne \emptyset$</span>，则至少有一个 <span class="mx">$F_n$</span> 有非空内部（空空间满足 Baire 前提，但每个 <span class="mx">$F_n$</span> 的内部都是空的）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="an-en" lang="en">Banach Space</span> <code>def.banach-space</code>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$V$</span> 叫<strong>完备</strong>的，当且仅当它按度量 <span class="mx">$d(v, w) = \|v - w\|$</span> 完备，即每个 Cauchy 列都收敛。完备的赋范空间叫 <strong>Banach 空间</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.open-mapping-banach.html">开映射定理（Banach 版）</a> <span class="an-en" lang="en">Open mapping theorem for Banach spaces</span> <code>thm.open-mapping-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是 Banach 空间，<span class="mx">$u \in B(E, F)$</span> <strong>满射</strong>。则 <span class="mx">$u$</span> 是开映射：开集的像是开集。 由 <span class="mx">$u$</span> 线性，这等价于「<span class="mx">$0$</span> 的某邻域的像是 <span class="mx">$0$</span> 的邻域」，即存在 <span class="mx">$r &gt; 0$</span> 使</p><div class="mx mx-d">$$u(B_E) \supseteq r\, B_F ,$$</div><p>其中 <span class="mx">$B_E, B_F$</span> 是闭单位球。更弱的假设也够：<span class="mx">$u(E)$</span> 在 <span class="mx">$F$</span> 中第二纲即可（<span class="mx">$F$</span> 完备时满射自动满足，故通常只写满射）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 取内点。</strong> <span class="mx">$E = \bigcup_k \overline{u(kB_E)}$</span>（满射 + 每个 <span class="mx">$x$</span> 缩放后落在某个 <span class="mx">$kB_E$</span> 里）。</p><p>由「闭覆盖有内点」与 Baire，某个 <span class="mx">$\overline{u(kB_E)}$</span> 含内点；</p><p>由线性（<span class="mx">$u(kB_E) = k\,u(B_E)$</span>）可把内点搬回 <span class="mx">$0$</span>，得 <span class="mx">$r &gt; 0$</span> 使 <span class="mx">$\overline{u(B_E)} \supseteq rB_F$</span>。 <strong>② 去掉闭包。</strong> 归一化后等价于：<span class="mx">$u(B_E)$</span> 在 <span class="mx">$B_F$</span> 里稠密。</p><p>给定 <span class="mx">$y \in B_F$</span>，递归构造：取 <span class="mx">$x_n$</span> 使 <span class="mx">$\|y_n - u(x_n)\| &lt; \varepsilon/2^n$</span>、<span class="mx">$\|x_n\| \le \varepsilon/2^{n-1}$</span>，令 <span class="mx">$y_{n+1} := y_n - u(x_n)$</span>。</p><p><span class="mx">$E$</span> 完备使 <span class="mx">$x := \sum x_n$</span> 收敛且 <span class="mx">$\|x\| \le 2\varepsilon$</span>；</p><p><span class="mx">$u$</span> 连续给 <span class="mx">$u(x) = \sum u(x_n) = y$</span>（望远镜求和）。 <strong>③ 结论。</strong> 于是 <span class="mx">$u$</span> 把单位球映满 <span class="mx">$B_F$</span> 的一个固定倍数；平移即得任意点的邻域被映满一个球，故 <span class="mx">$u$</span> 把开集映成开集。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠️ 第 ② 步是最容易被跳过去的地方（很多笔记只写「由 Baire 得稠密，剩下是标准论证」）。这里的骨架也没把常数的对齐逐字写出 —— 那是 Rudin 2.11 的做法。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-openmap">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.open-mapping-banach.html#e-imp.fa-openmap">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-openmap.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

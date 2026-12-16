@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6-函子 + Serre 对偶 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：光滑映射的对偶复形 + 6-函子形式 + 仿射相干对偶 ⟹ 固态 Serre 对偶。设 f : X → Spec R 是相对维数 d 的光滑映射， ω := f^! R 。 ① f^! R 是可逆复形。 先设 X = A^1R 。 此时 Ω^1X/R ≅ OX ，由 thm.smo…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.poincare-solid.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analytic.dual.html#proofs">相干对偶</a><span class="sep">›</span><span aria-current="page">imp.poincare-solid</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.poincare-solid</code></p>
+  <h1>6-函子 + <span class="mx">$f^!R=\omega[d]$</span> <span class="mx">$\implies$</span> Serre 对偶</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.smooth-duality.html">光滑映射的对偶复形</a> <span class="op">+</span> <a href="../nodes/def.six-functors.html">6-函子形式</a> <span class="op">+</span> <a href="../nodes/thm.coherent-duality.html">仿射相干对偶</a> <span class="op">⟹</span> <a href="../nodes/thm.poincare-solid.html">固态 Serre 对偶</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.smooth-duality.html">光滑映射的对偶复形</a> <span class="an-en" lang="en">Dualizing complex of a smooth map</span> <code>thm.smooth-duality</code>
+  <div class="an-stm"><p>白话：<strong>光滑映射情形下 <span class="mx">$f^!R$</span> 是一条「扭过来的线丛」，由微分形式的行列式给出</strong>。这就是经典几何里的<strong>对偶丛</strong> <span class="mx">$\omega_{X/Y}$</span>（典范丛）。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.six-functors.html">6-函子形式</a> <span class="an-en" lang="en">Six functor formalism</span> <code>def.six-functors</code>
+  <div class="an-stm"><p>白话：<strong>6-函子形式 = 给每个空间配「换底、推前、对偶」六个操作，并且要求它们像经典的 Poincaré / Serre 对偶那样相容</strong>。目的只有一个：把「上同调」变成「内积」，于是能把上同调类互相点乘、并算出结果。经典几何（层、<span class="mx">$\ell$</span>-进上同调）和固态几何都各自有一套这样的六个函子。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.coherent-duality.html">仿射相干对偶</a> <span class="an-en" lang="en">Affine coherent duality</span> <code>thm.coherent-duality</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是有限生成 <span class="mx">$\mathbb{Z}$</span>-代数，<span class="mx">$f : \operatorname{Spec} A \to \operatorname{Spec} \mathbb{Z}$</span> 是结构映射（把系数环的谱投下来）。定义</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.poincare-solid.html">固态 Serre 对偶</a> <span class="an-en" lang="en">Solid Serre duality</span> <code>thm.poincare-solid</code>
+  <div class="an-stm"><p>白话：<strong>这就是固态版的 Serre 对偶 / Poincaré 对偶 —— 一句话：「上同调上的内积非退化」</strong>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f : X \to \operatorname{Spec} R$</span> 是相对维数 <span class="mx">$d$</span> 的光滑映射，<span class="mx">$\omega := f^! R$</span>。</p><p><strong>① <span class="mx">$f^! R$</span> 是可逆复形。</strong> 先设 <span class="mx">$X = \mathbb{A}^1_R$</span>。</p><p>此时 <span class="mx">$\Omega^1_{X/R} \cong \mathcal{O}_X$</span>，由 <a class="pn-xlink" data-xlink="thm.smooth-duality" href="#" title="thm.smooth-duality">光滑映射的对偶复形</a> 的 Koszul 计算，<span class="mx">$f^! R \cong \mathcal{O}_X[d]$</span>，即在局部化后同构于 <span class="mx">$\mathcal{O}_X$</span> 平移 <span class="mx">$d$</span>；</p><p>一般光滑 <span class="mx">$f$</span> 局部上分解为 <span class="mx">$d$</span> 个 <span class="mx">$\mathbb{A}^1$</span> 的复合，<span class="mx">$f^!$</span> 对复合是乘性的，故</p><div class="mx mx-d">$$\omega = f^! R \cong \det\big(\Omega^1_{X/R}\big)^{\vee}[-d]$$</div><p>（可逆层，集中在一个度上）。这正是 Thm 11.6 的内容。</p><p><strong>② 迹映射。</strong> 由伴随 <span class="mx">$f_! \dashv f^!$</span>，余单位给出 <span class="mx">$f_! f^! R \to R$</span>，即</p><div class="mx mx-d">$$\operatorname{tr} : f_!\, \omega[d] \longrightarrow R.$$</div><p>由 ① 与投影公式（<a class="pn-xlink" data-xlink="thm.coherent-duality" href="#" title="thm.coherent-duality">仿射相干对偶</a> ②），<span class="mx">$f_! \omega[d] \cong \omega \otimes^L_R f_! \mathcal{O}_X[d]$</span> 是可逆 <span class="mx">$R$</span>-模，故 <span class="mx">$\operatorname{tr}$</span> 是 <span class="mx">$R$</span>-模的满射，其核是有限生成投射。</p><p><strong>③ Verdier 对偶。</strong> 对 <span class="mx">$C \in D(\mathcal{O}_X)$</span>、<span class="mx">$M \in D(R)$</span>，由伴随性</p><div class="mx mx-d">$$f_\ast \operatorname{RHom}_{\mathcal{O}_X}(C, f^! M) \cong \operatorname{RHom}_R(f_! C, M).$$</div><p>取 <span class="mx">$M = R$</span>、<span class="mx">$f^! R = \omega[d]$</span>、<span class="mx">$f_\ast = R\Gamma(X,-)$</span>，得</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathcal{O}_X}(C, \omega)[d] \cong \operatorname{RHom}_R(f_! C, R)$$</div><p>（同调意义下），即 <span class="mx">$f_!$</span> 的左伴随与 <span class="mx">$f^!$</span> 在紧对象上互为转置（Verdier 对偶）。</p><p><strong>④ <span class="mx">$f_!$</span> 保紧对象。</strong> 归约到 <span class="mx">$X = \mathbb{A}^1_R$</span>：<span class="mx">$f$</span> 局部是 <span class="mx">$\mathbb{A}^1$</span> 的复合，<span class="mx">$f_!$</span> 对复合也是乘性的，故只需 <span class="mx">$\mathbb{A}^1$</span> 情形。</p><p>在 <span class="mx">$\mathbb{A}^1$</span> 上，<span class="mx">$f_!$</span> 由 <a class="pn-xlink" data-xlink="def.f-shriek" href="#" title="def.f-shriek">紧支撑推前 f_!</a> 的 <span class="mx">$j_!$</span> 显式给出（<span class="mx">$\mathbb{A}^1$</span> 的紧化 + 补集的 <span class="mx">$A_\infty/A$</span> 形式），逐项代入即可看出它把有限生成投射复形送到有限生成投射复形。</p><p>一般 <span class="mx">$R$</span> 上再用 Noether 归一化把 <span class="mx">$R$</span> 写成 <span class="mx">$\mathbb{Z}[X_1,\ldots,X_n]$</span> 的有限模，逐因子做。</p><p><span class="mx">$\blacksquare$</span></p><p><strong>⑤ 由 ①–④ 得定理。</strong> ① 给 <span class="mx">$\omega$</span> 可逆、② 给迹映射、③ 给对偶同构、④ 给 <span class="mx">$f_!$</span> 保紧；四者合起来就是 <a class="pn-xlink" data-xlink="thm.smooth-duality" href="#" title="thm.smooth-duality">光滑映射的对偶复形</a> 中陈述的「光滑情形的 Poincaré 对偶」。<span class="mx">$\blacksquare$</span></p><p>⚠ 第 ④ 步的「归约到 <span class="mx">$\mathbb{A}^1$</span> 再逐项算」在原文里只作为 Remark 11.7 给出，<span class="mx">$\mathbb{A}^1$</span> 情形的逐项展开没有写成完整证明；本图给出的是这条归约本身。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.poincare-solid">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.poincare-solid.html#e-imp.poincare-solid">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analytic.dual.html#proofs">相干对偶 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.poincare-solid.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

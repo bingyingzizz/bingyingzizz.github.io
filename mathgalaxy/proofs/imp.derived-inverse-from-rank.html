@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>秩定理取 就是逆映射定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：常秩定理 ⟹ 逆映射定理。常秩定理：若 f : U → ℝ^m 的 Jacobi 矩阵秩在 U 上恒为 r ，则局部存在光滑坐标变换 φ, ψ 使 ψ ∘ f ∘ φ^-1(x1, …, xn) = (x1, ……">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-inverse-from-rank.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.derived-inverse-from-rank</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-inverse-from-rank</code></p>
+  <h1>秩定理取 <span class="mx">$r = n = m$</span> 就是逆映射定理</h1>
+  <p class="pf-rel big"><a href="../nodes/cor.rank-theorem.html">常秩定理</a> <span class="op">⟹</span> <a href="../nodes/thm.inverse-function.html">逆映射定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.rank-theorem.html">常秩定理</a> <span class="an-en" lang="en">Constant Rank Theorem</span> <code>cor.rank-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，且 Jacobi 矩阵的秩在 <span class="mx">$U$</span> 上<strong>恒等于</strong> <span class="mx">$r$</span>（即 <span class="mx">$\operatorname{rank} Df(x) = r$</span> 对一切 <span class="mx">$x \in U$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="an-en" lang="en">Inverse Function Theorem</span> <code>thm.inverse-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{n}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$a \in U$</span> 且 <span class="mx">$Df(a)$</span> <strong>可逆</strong>。</p><p>则存在 <span class="mx">$a$</span> 的开邻域 <span class="mx">$V \subseteq U$</span> 与 <span class="mx">$f(a)$</span> 的开邻域 <span class="mx">$W$</span>，使限制 <span class="mx">$f\bigl|_{V}$</span> 是 <span class="mx">$V \to W$</span> 的<strong>双射</strong>，</p><div class="mx mx-d">$$f\bigl|_{V} : V \to W \quad \text{bijective},$$</div><p>且其逆 <span class="mx">$g := (f\bigl|_{V})^{-1} : W \to V$</span> 也是 <span class="mx">$C^{1}$</span>，并且对一切 <span class="mx">$y \in W$</span></p><div class="mx mx-d">$$Dg(y) = \bigl( Df(g(y)) \bigr)^{-1}$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>常秩定理：若 <span class="mx">$f : U \to \mathbb{R}^{m}$</span> 的 Jacobi 矩阵秩在 <span class="mx">$U$</span> 上恒为 <span class="mx">$r$</span>，则局部存在光滑坐标变换 <span class="mx">$\varphi, \psi$</span> 使</p><div class="mx mx-d">$$\psi \circ f \circ \varphi^{-1}(x_{1}, \ldots, x_{n}) = (x_{1}, \ldots, x_{r}, 0, \ldots, 0).$$</div><p><strong>① 把「一点满秩」变成「邻域恒满秩」。</strong> 逆映射定理只知道 <span class="mx">$Df(a)$</span> 可逆。</p><p>但 <span class="mx">$x \mapsto \det Df(x)$</span> 连续且 <span class="mx">$\det Df(a) \ne 0$</span>，所以存在 <span class="mx">$a$</span> 的邻域 <span class="mx">$U' \subseteq U$</span> 使 <span class="mx">$\det Df(x) \ne 0$</span> 对一切 <span class="mx">$x \in U'$</span> 成立 —— 即 <span class="mx">$\operatorname{rank} Df \equiv n$</span> 在 <span class="mx">$U'$</span> 上。</p><p>这里 <span class="mx">$n = m$</span>，故 <span class="mx">$r = n = m$</span>，常秩定理的前提成立。</p><p><strong>② 代入 <span class="mx">$r = n = m$</span>。</strong> 标准形里没有零尾巴，于是</p><div class="mx mx-d">$$\psi \circ f \circ \varphi^{-1} = \mathrm{id} \qquad \Longrightarrow \qquad f = \psi^{-1} \circ \varphi \quad (\text{在 } a \text{ 的邻域上}) .$$</div><p>两个坐标变换都是微分同胚，所以 <span class="mx">$f$</span> 局部是微分同胚：存在开邻域 <span class="mx">$V \ni a$</span> 与 <span class="mx">$W \ni f(a)$</span> 使 <span class="mx">$f|_{V} : V \to W$</span> 是双射，且 <span class="mx">$g := (f|_{V})^{-1} = \varphi^{-1} \circ \psi$</span> 也光滑。</p><p><strong>③ 导数。</strong> 由 <span class="mx">$g \circ f = \mathrm{id}$</span> 与链式法则，<span class="mx">$Dg(f(x)) \circ Df(x) = I$</span>，取 <span class="mx">$x = g(y)$</span> 即</p><div class="mx mx-d">$$Dg(y) = \bigl( Df(g(y)) \bigr)^{-1}. \qquad \blacksquare$$</div></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>黑边 <code>imp.rank-theorem</code> 走的是反方向（逆映射定理 <span class="mx">$+$</span> 隐函数定理 <span class="mx">$\implies$</span> 秩定理）—— 两条都在，正好把「秩定理是全家桶、逆映射定理是 <span class="mx">$r=n=m$</span> 那一格」这件事画出来。粉边不进分层，不构成环。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-inverse-from-rank">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.inverse-function.html#e-imp.derived-inverse-from-rank">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-inverse-from-rank.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

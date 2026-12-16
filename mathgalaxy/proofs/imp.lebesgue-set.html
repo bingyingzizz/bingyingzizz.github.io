@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>微分定理 + 可数稠密子集 Lebesgue 集几乎处处 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lebesgue 微分定理 ⟹ Lebesgue 集几乎处处。① 对每个复数 c 用一次微分定理。 固定 c ∈ ℂ ，把微分定理用在函数 h(x) = |f(x) - c| 上（它是 L^1loc 的）：存在零集 Ec ，使对 x ∉ Ec ， limr→0 (1)/(m(B(x…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lebesgue-set.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.differentiation.html#proofs">微分定理</a><span class="sep">›</span><span aria-current="page">imp.lebesgue-set</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lebesgue-set</code></p>
+  <h1>微分定理 + 可数稠密子集 <span class="mx">$\implies$</span> Lebesgue 集几乎处处</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <span class="an-en" lang="en">Differentiation theorem</span> <code>thm.lebesgue-differentiation</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>。则</p><div class="mx mx-d">$$\lim_{r\to0} A_r f(x) = f(x)\quad \text{for a.e. } x \in \mathbb{R}^n$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a> <span class="an-en" lang="en">The Lebesgue set has full measure</span> <code>thm.lebesgue-set-full</code>
+  <div class="an-stm"><p>若 <span class="mx">$f \in L^1_{loc}$</span>，则</p><div class="mx mx-d">$$m(L_f^c) = 0$$</div><p>即：<strong>几乎每个点都是 Lebesgue 点</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 对每个复数 <span class="mx">$c$</span> 用一次微分定理。</strong> 固定 <span class="mx">$c \in \mathbb{C}$</span>，把微分定理用在函数 <span class="mx">$h(x) = |f(x) - c|$</span> 上（它是 <span class="mx">$L^{1}_{loc}$</span> 的）：存在零集 <span class="mx">$E_c$</span>，使对 <span class="mx">$x \notin E_c$</span>，</p><div class="mx mx-d">$$\lim_{r\to0} \frac{1}{m(B(x, r))} \int_{B(x, r)} |f(y) - c| dy = |f(x) - c|$$</div><p><strong>② 只取可数多个 <span class="mx">$c$</span>。</strong> 取 <span class="mx">$\mathbb{C}$</span> 的一个<strong>可数稠密子集</strong> <span class="mx">$D$</span>（比如 <span class="mx">$\mathbb{Q} + i\mathbb{Q}$</span>），令</p><div class="mx mx-d">$$E = \bigcup_{c \in D} E_c$$</div><p>可数多个零集之并仍是零集，故 <span class="mx">$m(E) = 0$</span>。</p><p><strong>③ 在 <span class="mx">$E$</span> 外验证</strong>。设 <span class="mx">$x \notin E$</span>，任给 <span class="mx">$\varepsilon &gt; 0$</span>，取 <span class="mx">$c \in D$</span> 使 <span class="mx">$|f(x) - c| &lt; \varepsilon$</span>。则</p><div class="mx mx-d">$$\frac{1}{m(B(x, r))} \int_{B(x, r)} |f(y) - f(x)| dy \le \frac{1}{m(B(x, r))} \int_{B(x, r)} |f(y) - c| dy + |f(x) - c|$$</div><p>右边第一项由 ①（<span class="mx">$x \notin E_c$</span>）在 <span class="mx">$r \to 0$</span> 时趋于 <span class="mx">$|f(x) - c|$</span>，于是整个右端的极限 <span class="mx">$\le$</span> <span class="mx">$|f(x) - c| + \varepsilon &lt; 2\varepsilon$</span>。令 <span class="mx">$\varepsilon \to 0$</span> 得极限为 0，即 <span class="mx">$x \in L_f$</span>。</p><p>故 <span class="mx">$L_f^c \subseteq E$</span>，从而 <span class="mx">$m(L_f^c) = 0$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 「把不可数条件化归成可数」这一步是可数性论证的典型手笔，和 Borel–Cantelli 是同一种精神。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lebesgue-set">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lebesgue-set-full.html#e-imp.lebesgue-set">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.differentiation.html#proofs">微分定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lebesgue-set.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

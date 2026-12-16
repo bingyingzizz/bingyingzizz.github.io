@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.pcp-paracompact-hausdorff-normal · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：仿紧空间 + Hausdorff 空间 ⟹ 仿紧 Hausdorff 空间正规。先证正则。 设 x ∉ F 、 F 闭。 对每个 y ∈ F 取不交开集 O1 ni y 、 O2 ni x 并令 Gy := O1 ：由 O1 ⊆ X ∖ O2 得 overlineGy ∩ O2 =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pcp-paracompact-hausdorff-normal.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解</a><span class="sep">›</span><span aria-current="page">imp.pcp-paracompact-hausdorff-normal</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pcp-paracompact-hausdorff-normal</code></p>
+  <h1><a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="an-en" lang="en">Paracompact Space</span> <code>def.paracompact</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>仿紧的</strong>，如果它的<strong>每个开覆盖都有局部有限的开加细</strong>：对每个开覆盖 <span class="mx">$\mathcal{U}$</span>，都存在开覆盖 <span class="mx">$\mathcal{V}$</span>，使</p><div class="mx mx-d">$$\mathcal{V}\ \text{refines}\ \mathcal{U}\quad\text{and}\quad \mathcal{V}\ \text{is locally finite}.$$</div><p>⚠️ <strong>约定</strong>：本图<strong>不</strong>把 Hausdorff 并进「仿紧」的定义（有些书并进去）。需要分离性时一律显式写「仿紧 Hausdorff」。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="an-en" lang="en">Hausdorff</span> <code>def.hausdorff</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong>Hausdorff 空间</strong>（或 <strong><span class="mx">$T_{2}$</span> 空间</strong>），如果任意两个不同点都<strong>可以被开集分开</strong>：</p><div class="mx mx-d">$$\forall x \ne y \in X,\ \exists U \ni x,\ V \ni y\ \text{open}:\quad U \cap V = \emptyset$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.paracompact-hausdorff-normal.html">仿紧 Hausdorff 空间正规</a> <span class="an-en" lang="en">Paracompact Hausdorff Spaces Are Normal</span> <code>thm.paracompact-hausdorff-normal</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>仿紧</strong>的 <strong>Hausdorff</strong> 空间。则 <span class="mx">$X$</span> 是<strong>正规</strong>的；证明会先得到更强的中间结论：<span class="mx">$X$</span> 已经是<strong>正则</strong>的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>先证正则。</strong> 设 <span class="mx">$x \notin F$</span>、<span class="mx">$F$</span> 闭。</p><p>对每个 <span class="mx">$y \in F$</span> 取不交开集 <span class="mx">$O_{1} \ni y$</span>、<span class="mx">$O_{2} \ni x$</span> 并令 <span class="mx">$G_{y} := O_{1}$</span>：由 <span class="mx">$O_{1} \subseteq X \setminus O_{2}$</span> 得 <span class="mx">$\overline{G_{y}} \cap O_{2} = \emptyset$</span>，故 <span class="mx">$x \notin \overline{G_{y}}$</span>。</p><p>开覆盖 <span class="mx">$\{\, X \setminus F \,\} \cup \{\, G_{y} \,\}$</span> 由仿紧性有局部有限开加细 <span class="mx">$\mathcal{C}$</span>；</p><p>令 <span class="mx">$W := \bigcup \{\, C \in \mathcal{C} : C \cap F \ne \emptyset \,\}$</span>。</p><ul><li><span class="mx">$F \subseteq W$</span>：<span class="mx">$y \in F$</span> 落在某个 <span class="mx">$C$</span> 里，而 <span class="mx">$C \subseteq X \setminus F$</span> 不可能，故 <span class="mx">$C \subseteq G_{y}$</span>，于是 <span class="mx">$C$</span> 计入 <span class="mx">$W$</span>；</li><li><span class="mx">$x \notin \overline{W}$</span>：计入的每个 <span class="mx">$C$</span> 都含于某个 <span class="mx">$G_{y}$</span>，故 <span class="mx">$x \notin \overline{C}$</span>；由局部有限族的并的闭包等于闭包之并，<span class="mx">$\overline{W}$</span> 是这些 <span class="mx">$\overline{C}$</span> 的并，不含 <span class="mx">$x$</span>。</li></ul><p>所以 <span class="mx">$W \ni F$</span> 与 <span class="mx">$X \setminus \overline{W} \ni x$</span> 是不交开集：正则 ✓。 <strong>再证正规。</strong> 设 <span class="mx">$A, B$</span> 不交闭。</p><p>对 <span class="mx">$x \in A$</span> 用正则性取开集 <span class="mx">$O_{x} \ni x$</span> 使 <span class="mx">$\overline{O_{x}} \cap B = \emptyset$</span>。</p><p>开覆盖 <span class="mx">$\{\, X \setminus A \,\} \cup \{\, O_{x} \,\}$</span> 有局部有限开加细 <span class="mx">$\mathcal{D}$</span>；</p><p>令 <span class="mx">$U := \bigcup \{\, D \in \mathcal{D} : D \cap A \ne \emptyset \,\}$</span>。</p><p>同上 <span class="mx">$A \subseteq U$</span>，且每个计入的 <span class="mx">$D \subseteq O_{x}$</span> 给出 <span class="mx">$\overline{D} \cap B = \emptyset$</span>，由局部有限性得 <span class="mx">$\overline{U} \cap B = \emptyset$</span>。</p><p>于是 <span class="mx">$U$</span> 与 <span class="mx">$X \setminus \overline{U}$</span> 分开 <span class="mx">$A, B$</span> ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pcp-paracompact-hausdorff-normal">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.paracompact-hausdorff-normal.html#e-imp.pcp-paracompact-hausdorff-normal">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pcp-paracompact-hausdorff-normal.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

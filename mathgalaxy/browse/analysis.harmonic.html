@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>调和函数（Harmonic Functions）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="调和函数 / Harmonic Functions：5 个概念。全纯函数的实部与虚部那一半：调和函数 → 共轭调和函数 → 均值性质 → Poisson 积分公式 → 最大值原理。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.harmonic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#complex">复变函数</a><span class="sep">›</span><span aria-current="page">调和函数</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3E7FB8">
+  <p class="eyebrow">复变函数 · Complex Analysis · 星团 cluster</p>
+  <h1>调和函数 <span lang="en">Harmonic Functions</span></h1>
+  <p class="lede">全纯函数的实部与虚部那一半：调和函数 → 共轭调和函数 → 均值性质 → Poisson 积分公式 → 最大值原理。</p>
+  <p class="at-meta"><code>analysis.harmonic</code> · 5 个概念 concepts · 5 个证明页 proof pages ·
+    <a href="../#c=analysis.harmonic">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.harmonic">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.harmonic.html">调和函数</a><span class="an-en" lang="en">Harmonic function</span><code>def.harmonic</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：二阶偏导连续、并且满足 Laplace 方程 <span class="mx">$\Delta u = 0$</span> 的实值函数。通俗说就是「处处不会比周围更凸也不会更凹」的函数。</p><p>设 <span class="mx">$\Omega \subset \mathbb{R}^2 \cong \mathbb{C}$</span> 是区域，<span class="mx">$u: \Omega \to \mathbb{R}$</span> 属于 <span class="mx">$C^2$</span>。若</p><div class="mx mx-d">$$\Delta u := \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0$$</div><p>在 <span class="mx">$\Omega$</span> 上处处成立，称 <span class="mx">$u$</span> 是 <span class="mx">$\Omega$</span> 上的<strong>调和函数</strong>。</p><p>等价的刻画（局部）：<span class="mx">$u$</span> 是某个全纯函数的实部（圆盘上总可以，单连通区域上也可以，见「调和函数的共轭」那条）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.partial-derivative.html">偏导数</a> · <a href="../nodes/def.holomorphic.html">全纯函数</a></p>
+</li>
+<li class="an" id="thm.harmonic-conjugate">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.harmonic-conjugate.html">调和函数的共轭</a><span class="an-en" lang="en">Harmonic conjugate</span><code>thm.harmonic-conjugate</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：在单连通区域上，每个调和函数都是某个全纯函数的实部 —— 那个虚部叫它的「共轭调和函数」，只差一个常数。</p><p>设 <span class="mx">$\Omega$</span> 是<strong>单连通</strong>区域，<span class="mx">$u$</span> 在 <span class="mx">$\Omega$</span> 上调和。则存在 <span class="mx">$\Omega$</span> 上的全纯函数 <span class="mx">$f$</span>，使</p><div class="mx mx-d">$$\operatorname{Re} f = u.$$</div><p>并且 <span class="mx">$v$</span>（<strong>共轭调和函数</strong>，满足 <span class="mx">$v_x = -u_y$</span>、<span class="mx">$v_y = u_x$</span>）在相差一个<strong>实</strong>常数的意义下唯一 —— 等价地，<span class="mx">$f = u + iv$</span> 在相差一个<strong>纯虚</strong>常数的意义下唯一。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.harmonic.html">调和函数</a> + <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <a class="pf" href="../proofs/imp.harmonic-conjugate.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.harmonic.html">调和函数</a></p>
+</li>
+<li class="an" id="thm.harmonic-mean-value">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a><span class="an-en" lang="en">Mean value property of harmonic functions</span><code>thm.harmonic-mean-value</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：调和函数在一点的值，等于它在以该点为心、任意半径的圆周上的平均值；也等于圆盘上的面积平均值。</p><p>设 <span class="mx">$u$</span> 在 <span class="mx">$B(a, R)$</span> 上调和，<span class="mx">$0 &lt; r &lt; R$</span>。则</p><div class="mx mx-d">$$u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta,$$</div><p>并且（面积平均）</p><div class="mx mx-d">$$u(a) = \frac{1}{\pi r^2}\iint_{B(a, r)} u(x, y)\,\mathrm{d}x\,\mathrm{d}y.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> + <a href="../nodes/def.harmonic.html">调和函数</a> <a class="pf" href="../proofs/imp.harmonic-mean-value.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.poisson-formula.html">Poisson 积分公式</a> + <a href="../nodes/thm.harmonic-conjugate.html">调和函数的共轭</a> <a class="pf" href="../proofs/imp.derived-mean-value-poisson.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.harmonic.html">调和函数</a></p>
+</li>
+<li class="an" id="thm.poisson-formula">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.poisson-formula.html">Poisson 积分公式</a><span class="an-en" lang="en">Poisson integral formula</span><code>thm.poisson-formula</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：圆内的取值由边界上的取值<strong>唯一决定</strong>，而且是有明确公式的加权平均 —— 权重就是 Poisson 核，它在边界附近会「尖起来」。</p><p>设 <span class="mx">$f$</span> 在 <span class="mx">$B(0, R)$</span> 的邻域上全纯，<span class="mx">$u = \operatorname{Re} f$</span>。则对 <span class="mx">$0 &lt; r &lt; R$</span> 与 <span class="mx">$|z| &lt; r$</span>，</p><div class="mx mx-d">$$u(z) = \frac{1}{2\pi}\int_0^{2\pi} \frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}\, u(r e^{i\theta})\,\mathrm{d}\theta.$$</div><p>权函数</p><div class="mx mx-d">$$P_r(z, \theta) := \frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}$$</div><p>称为 <strong>Poisson 核</strong>。它对固定的 <span class="mx">$z$</span> 满足 <span class="mx">$P_r \ge 0$</span>、且 <span class="mx">$\frac{1}{2\pi}\int_0^{2\pi} P_r\,\mathrm{d}\theta = 1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> + <a href="../nodes/def.harmonic.html">调和函数</a> <a class="pf" href="../proofs/imp.poisson-formula.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.harmonic.html">调和函数</a></p>
+</li>
+<li class="an" id="thm.harmonic-maximum">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.harmonic-maximum.html">调和函数的最大值原理</a><span class="an-en" lang="en">Maximum principle for harmonic functions</span><code>thm.harmonic-maximum</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：非常数的调和函数在区域内部既取不到最大值，也取不到最小值 —— 要取极值只能跑到边界上去。</p><p>设 <span class="mx">$u$</span> 在区域 <span class="mx">$\Omega$</span> 上调和且<strong>不是</strong>常数。则 <span class="mx">$u$</span> 在 <span class="mx">$\Omega$</span> 内既取不到最大值，也取不到最小值。</p><p>等价说法：若 <span class="mx">$u$</span> 在 <span class="mx">$\Omega$</span> 内部某点达到最大值（或最小值），则 <span class="mx">$u$</span> 是常数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <a class="pf" href="../proofs/imp.harmonic-maximum.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.harmonic.html">调和函数</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">5</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.harmonic-mean-value.html">imp.harmonic-mean-value</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">+</span> <a href="../nodes/def.harmonic.html">调和函数</a> <span class="op">⟹</span> <a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.poisson-formula.html">imp.poisson-formula</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">+</span> <a href="../nodes/def.harmonic.html">调和函数</a> <span class="op">⟹</span> <a href="../nodes/thm.poisson-formula.html">Poisson 积分公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.harmonic-conjugate.html">imp.harmonic-conjugate</a> <span class="pf-rel"><a href="../nodes/def.harmonic.html">调和函数</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="op">⟹</span> <a href="../nodes/thm.harmonic-conjugate.html">调和函数的共轭</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.harmonic-maximum.html">imp.harmonic-maximum</a> <span class="pf-rel"><a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <span class="op">⟹</span> <a href="../nodes/thm.harmonic-maximum.html">调和函数的最大值原理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-mean-value-poisson.html">imp.derived-mean-value-poisson</a> <span class="pf-rel"><a href="../nodes/thm.poisson-formula.html">Poisson 积分公式</a> <span class="op">+</span> <a href="../nodes/thm.harmonic-conjugate.html">调和函数的共轭</a> <span class="op">⟹</span> <a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.mapping.html">← 共形映射与正规族</a><a href="./">目录 Atlas</a><a href="analysis.entire.html">解析延拓与整函数 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

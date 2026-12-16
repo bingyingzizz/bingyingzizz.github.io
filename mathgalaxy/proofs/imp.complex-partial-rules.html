@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复偏导数的定义 运算法则 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：复偏导数 ⟹ 复偏导数的运算法则。五条全部由「实偏导的对应法则 + 线性组合」直接得到，没有新的分析内容。举两条容易看错的。 (1) 坐标。 z = x + iy 给出 zx = 1 、 zy = i ，故 ∂ z/∂ z = (1)/(2)(1 - i · i) = (1)/(2…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.complex-partial-rules.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">imp.complex-partial-rules</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.complex-partial-rules</code></p>
+  <h1>复偏导数的定义 <span class="mx">$\implies$</span> 运算法则</h1>
+  <p class="pf-rel big"><a href="../nodes/def.complex-partial.html">复偏导数</a> <span class="op">⟹</span> <a href="../nodes/prop.complex-partial-rules.html">复偏导数的运算法则</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complex-partial.html">复偏导数</a> <span class="an-en" lang="en">Complex Partial Derivatives</span> <code>def.complex-partial</code>
+  <div class="an-stm"><p><strong>白话</strong>：把实意义下的两个偏导数 <span class="mx">$\partial f/\partial x$</span>、<span class="mx">$\partial f/\partial y$</span> 重新线性组合，得到「沿 <span class="mx">$z$</span> 方向」和「沿 <span class="mx">$\bar z$</span> 方向」的两个复数方向导数。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complex-partial-rules.html">复偏导数的运算法则</a> <span class="an-en" lang="en">Rules for Complex Partial Derivatives</span> <code>prop.complex-partial-rules</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$\partial/\partial z$</span> 与 <span class="mx">$\partial/\partial \bar z$</span> 和普通偏导数一样服从线性法则、乘积法则、链式法则，而且两者互为共轭。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>五条全部由「实偏导的对应法则 + 线性组合」直接得到，没有新的分析内容。举两条容易看错的。</p><p><strong>(1) 坐标。</strong> <span class="mx">$z = x + iy$</span> 给出 <span class="mx">$z_x = 1$</span>、<span class="mx">$z_y = i$</span>，故 <span class="mx">$\partial z/\partial z = \frac{1}{2}(1 - i \cdot i) = \frac{1}{2}(1 + 1) = 1$</span>，<span class="mx">$\partial z/\partial \bar z = \frac{1}{2}(1 + i \cdot i) = 0$</span>；</p><p><span class="mx">$\bar z = x - iy$</span> 给出 <span class="mx">$\bar z_x = 1$</span>、<span class="mx">$\bar z_y = -i$</span>，同样算得 <span class="mx">$\partial \bar z/\partial \bar z = 1$</span>、<span class="mx">$\partial \bar z/\partial z = 0$</span>。</p><p><strong>(5) 复合。</strong> 这一步真要算。设 <span class="mx">$w = f(z)$</span>，由 <span class="mx">$g$</span> 的实可微性</p><div class="mx mx-d">$$g(w_0 + \Delta w) - g(w_0) = \frac{\partial g}{\partial w}\,\Delta w + \frac{\partial g}{\partial \bar w}\,\overline{\Delta w} + o(\Delta w).$$</div><p>又 <span class="mx">$\Delta w = f_z \Delta z + f_{\bar z}\overline{\Delta z} + o(\Delta z)$</span>，取共轭得 <span class="mx">$\overline{\Delta w} = \overline{f_z}\,\overline{\Delta z} + \overline{f_{\bar z}}\,\Delta z + o(\Delta z)$</span>。</p><p>代回去，按 <span class="mx">$\Delta z$</span> 与 <span class="mx">$\overline{\Delta z}$</span> 归并：</p><div class="mx mx-d">$$\Delta (g \circ f) = \left( g_w f_z + g_{\bar w}\overline{f_{\bar z}} \right)\Delta z + \left( g_w f_{\bar z} + g_{\bar w}\overline{f_z} \right)\overline{\Delta z} + o(\Delta z).$$</div><p>按「系数唯一」（取 <span class="mx">$\Delta z = t$</span> 与 <span class="mx">$\Delta z = it$</span> 两次）读出 <span class="mx">$\Delta z$</span> 的系数，即得 (5)。注意共轭把 <span class="mx">$f_z$</span> 与 <span class="mx">$f_{\bar z}$</span> <strong>互换</strong>了位置 —— 这就是第二项长得「别扭」的原因。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.complex-partial-rules">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.complex-partial-rules.html#e-imp.complex-partial-rules">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.complex-partial-rules.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

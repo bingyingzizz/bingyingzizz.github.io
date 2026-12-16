@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生成元 + 自由固态群是大乘积 紧投射对象 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：固态群构成阿贝尔子范畴 + 自由固态群是大乘积 ⟹ 固态的紧投射对象。(i) thm.solid-abelian 给出一族紧投射生成元 Z[S]^■ （ S extremally disconnected），由 cor.free-solid-product 它们都是 ∏I ℤ 。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.solid-compact-generators.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.solid.html#proofs">固态阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.solid-compact-generators</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.solid-compact-generators</code></p>
+  <h1>生成元 + 自由固态群是大乘积 <span class="mx">$\implies$</span> 紧投射对象</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> <span class="op">+</span> <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <span class="op">⟹</span> <a href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> <span class="an-en" lang="en">Solid abelian groups form an abelian subcategory</span> <code>thm.solid-abelian</code>
+  <div class="an-stm"><p>白话：<strong>固态子范畴 <span class="mx">$\mathbf{Solid}$</span> 是一个「像模范畴一样好用」的地方</strong> —— 它有足够多的紧投射对象（<span class="mx">$\prod_I \mathbb{Z}$</span>），所以能造张量积、Ext、导出范畴而不出怪事。这是整套理论的引擎。</p><p class="more">…</p></div></li><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <span class="an-en" lang="en">Free solid group as a large product</span> <code>cor.free-solid-product</code>
+  <div class="an-stm"><p>对任意 profinite 集 <span class="mx">$S$</span>，存在集合 <span class="mx">$I$</span>（<span class="mx">$\#I \le 2^{\#S}$</span>）与凝聚态阿贝尔群的同构</p><div class="mx mx-d">$$Z[S]^{\blacksquare} \cong \prod_{I} \mathbb{Z}.$$</div><p>其下垫阿贝尔群就是测度群 <span class="mx">$M(S,\mathbb{Z})$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a> <span class="an-en" lang="en">Compact projective objects in solid modules</span> <code>cor.solid-compact-generators</code>
+  <div class="an-stm"><p>白话：固态范畴里「最好用」的对象（紧对象兼投射对象）不多不少，正好是那些大乘积 <span class="mx">$\prod_I \mathbb{Z}$</span> —— 有限自由模的无穷版。而且 <span class="mx">$D(\mathbf{Solid})$</span> 整个由它们生成，所以对它做同调代数就像对 <span class="mx">$D^b(\mathbb{Z})$</span> 做一样。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(i)</strong> <a class="pn-xlink" data-xlink="thm.solid-abelian" href="#" title="thm.solid-abelian">固态群构成阿贝尔子范畴</a> 给出一族紧投射生成元 <span class="mx">$Z[S]^{\blacksquare}$</span>（<span class="mx">$S$</span> extremally disconnected），由 <a class="pn-xlink" data-xlink="cor.free-solid-product" href="#" title="cor.free-solid-product">自由固态群是大乘积</a> 它们都是 <span class="mx">$\prod_I \mathbb{Z}$</span>。</p><p>任意 <span class="mx">$\prod_I \mathbb{Z}$</span> 可写成某个更大的 <span class="mx">$Z[S]^{\blacksquare}$</span> 的收缩，而紧投射对象的收缩仍紧投射。</p><p>反之，紧投射 <span class="mx">$P$</span> 是某个 <span class="mx">$\prod_I \mathbb{Z}$</span> 的收缩；</p><p>自由阿贝尔群的收缩仍自由，逐项取对偶即知 <span class="mx">$P$</span> 仍是 <span class="mx">$\prod_J \mathbb{Z}$</span> 形。</p><p><strong>(ii)</strong> 第一句由 (i) 形式推出。</p><p><span class="mx">$D^b(\mathbb{Z})^{\mathrm{op}} \to D(\mathbf{Solid})^\omega$</span> 把有界复形送到紧对象；</p><p>反向 <span class="mx">$C \mapsto \operatorname{RHom}(C,\mathbb{Z})$</span> 取有界复形（用自由消解）。</p><p>两者互逆。</p><p><strong>(iii)</strong> 要证 <span class="mx">$\operatorname{RHom}(\mathbb{R}, C) = 0$</span> 对一切固态 <span class="mx">$C$</span>。</p><p>可设 <span class="mx">$C$</span> 右有界且集中在 <span class="mx">$\ge 0$</span>，用投射消解化成「各项是 <span class="mx">$\prod_I \mathbb{Z}$</span> 的直和」的复形，再用上一条证明里的 <span class="mx">$R\Gamma$</span> 计算得 <span class="mx">$0$</span>。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.solid-compact-generators">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.solid-compact-generators.html#e-imp.solid-compact-generators">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.solid.html#proofs">固态阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.solid-compact-generators.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

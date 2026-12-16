@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>导出偶的递推 谱序列及其微分规律 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正合偶 ⟹ 正合偶给出谱序列。第一步：递推有定义。 由正合偶的定义那一条已验证：导出偶 (D^′, E^′, i^′, j^′, k^′) 又是正合偶。于是归纳地得到一列正合偶 (Dr, Er, ir, jr, kr)r ≥ 1, Er+1 = H(Er, dr), dr = jr…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.exact-couple-spectral.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.spectral.html#proofs">过滤与谱序列</a><span class="sep">›</span><span aria-current="page">imp.exact-couple-spectral</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.exact-couple-spectral</code></p>
+  <h1>导出偶的递推 <span class="mx">$\implies$</span> 谱序列及其微分规律</h1>
+  <p class="pf-rel big"><a href="../nodes/def.exact-couple.html">正合偶</a> <span class="op">⟹</span> <a href="../nodes/thm.exact-couple-spectral.html">正合偶给出谱序列</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exact-couple.html">正合偶</a> <span class="an-en" lang="en">Exact couple</span> <code>def.exact-couple</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$D = \bigoplus D^{p,q}$</span>、<span class="mx">$E = \bigoplus E^{p,q}$</span> 是双分次对象。一个<strong>正合偶</strong>是三元组 <span class="mx">$(D, E, i, j, k)$</span>，由下面的「三角形」组成：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.exact-couple-spectral.html">正合偶给出谱序列</a> <span class="an-en" lang="en">Exact couples give spectral sequences</span> <code>thm.exact-couple-spectral</code>
+  <div class="an-stm"><p>设 <span class="mx">$(D, E, i, j, k)$</span> 是双分次正合偶，<span class="mx">$i, j, k$</span> 的双次数分别是 <span class="mx">$(-1, 1)$</span>、<span class="mx">$(0, 0)$</span>、<span class="mx">$(1, 0)$</span>。令 <span class="mx">$E_{1} := E$</span>，并递推地取导出偶：<span class="mx">$E_{r+1} := H(E_{r}, d_{r})$</span>、<span class="mx">$d_{r} := j_{r} k_{r}$</span>。则：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：递推有定义。</strong> 由正合偶的定义那一条已验证：导出偶 <span class="mx">$(D^{\prime}, E^{\prime}, i^{\prime}, j^{\prime}, k^{\prime})$</span> 又是正合偶。于是归纳地得到一列正合偶</p><div class="mx mx-d">$$(D_{r}, E_{r}, i_{r}, j_{r}, k_{r})_{r \ge 1}, \qquad E_{r+1} = H(E_{r}, d_{r}), \quad d_{r} = j_{r}k_{r} .$$</div><p>这就是谱序列定义里「每页是上一页的同调」那一条。</p><p><strong>第二步：<span class="mx">$i_{r}$</span>、<span class="mx">$k_{r}$</span> 的双次数不随 <span class="mx">$r$</span> 变。</strong> 因为 <span class="mx">$i^{\prime} = i|_{D^{\prime}}$</span> 与 <span class="mx">$k^{\prime}([e]) = k(e)$</span> 都直接沿用原来的映射，双次数原样保留：<span class="mx">$i_{r}$</span> 恒为 <span class="mx">$(-1, 1)$</span>、<span class="mx">$k_{r}$</span> 恒为 <span class="mx">$(1, 0)$</span>。</p><p><strong>第三步：<span class="mx">$j_{r}$</span> 每步多一个 <span class="mx">$(1,-1)$</span>。</strong> 归纳：设 <span class="mx">$j_{r}$</span> 的双次数是 <span class="mx">$(a_{r}, b_{r})$</span>。</p><p>导出时 <span class="mx">$j_{r+1}(i_{r}(x)) = [j_{r}(x)]$</span> —— 输入是 <span class="mx">$i_{r}(x)$</span>（比 <span class="mx">$x$</span> 多一个 <span class="mx">$(-1,1)$</span>），输出却是 <span class="mx">$j_{r}(x)$</span>（没有那一步），所以 <span class="mx">$j_{r+1}$</span> 的双次数是 <span class="mx">$j_{r}$</span> 的加上 <span class="mx">$(1,-1)$</span>。</p><p>由 <span class="mx">$j_{1} = j$</span> 的双次数 <span class="mx">$(0,0)$</span> 起算，得 <span class="mx">$j_{r}$</span> 的双次数是 <span class="mx">$(r-1,\ 1-r)$</span>。</p><p><strong>第四步：乘出 <span class="mx">$d_{r}$</span>。</strong> <span class="mx">$d_{r} = j_{r}k_{r}$</span> 的双次数是 <span class="mx">$(r-1, 1-r) + (1, 0) = (r,\ 1-r)$</span>，逐分量写出就是</p><div class="mx mx-d">$$d_{r} : E_{r}^{p,q} \longrightarrow E_{r}^{p+r,\ q-(r-1)} .$$</div><p>这正是谱序列定义里 <span class="mx">$d_{r} : E^{p,q}_{r} \to E^{p+r,\, q-r+1}_{r}$</span> 的那条规律（<span class="mx">$q-(r-1) = q-r+1$</span>）。</p><p><strong>第五步：极限项。</strong> <span class="mx">$D_{r+1} = i_{r}(D_{r}) \subseteq D_{r}$</span> 递降，故 <span class="mx">$D_{\infty} := \bigcap_{r} D_{r}$</span> 有定义。</p><p>稳定条件下，<span class="mx">$E_{r}$</span> 在每格上稳定于某个 <span class="mx">$E_{\infty}$</span>，而「<span class="mx">$i$</span> 的像取尽、<span class="mx">$k$</span> 的像除掉之后剩下的正是 <span class="mx">$j$</span> 那一步的商」逐格核对给出 <span class="mx">$E_{\infty}^{p,q} = D_{\infty}^{p,q}/D_{\infty}^{p+1,q-1}$</span>。</p><p>∎</p><p><strong>为什么这算「收敛」</strong>：<span class="mx">$D_{\infty}$</span> 就是那个被过滤的极限对象，<span class="mx">$D^{p,q}_{\infty}$</span> 是它的第 <span class="mx">$p$</span> 层，相邻两层之商就是 <span class="mx">$E_{\infty}^{p,q}$</span> —— 与谱序列定义里「<span class="mx">$\operatorname{Gr}^{p}H^{p+q} \cong E^{p,q}_{r}$</span>（<span class="mx">$r$</span> 充分大）」逐字对应。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>谱序列的全部机制只有两句：导出偶还是正合偶（所以能递推）、<span class="mx">$j$</span> 每导出一次双次数多 <span class="mx">$(1,-1)$</span>（所以微分落点一格一格往外挪）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.exact-couple-spectral">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.exact-couple-spectral.html#e-imp.exact-couple-spectral">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.spectral.html#proofs">过滤与谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.exact-couple-spectral.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

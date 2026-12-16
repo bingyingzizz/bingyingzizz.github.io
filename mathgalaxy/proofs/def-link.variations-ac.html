@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jordan 分解 绝对连续性对变差与正负部逐块判定 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Jordan 分解定理 ⟹ 绝对连续与变差。命题的第一组等价要把 ν 拆成 ν = ν^+ - ν^- 、把 lvertνrvert = ν^+ + ν^- —— 这两条等式正是 Jordan 分解定理给出的（连同 ν^pm 的构造）。有了它们，对任意可测 E ： lvertνrv…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/def-link.variations-ac.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.signed.html#proofs">符号测度与分解</a><span class="sep">›</span><span aria-current="page">def-link.variations-ac</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>def-link.variations-ac</code></p>
+  <h1>Jordan 分解 <span class="mx">$\implies$</span> 绝对连续性对变差与正负部逐块判定</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.jordan-decomposition.html">Jordan 分解定理</a> <span class="op">⟹</span> <a href="../nodes/prop.ac-and-variations.html">绝对连续与变差</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.jordan-decomposition.html">Jordan 分解定理</a> <span class="an-en" lang="en">Jordan decomposition</span> <code>thm.jordan-decomposition</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是符号测度。则存在<strong>测度</strong> <span class="mx">$\mu_1, \mu_2$</span> 使</p><div class="mx mx-d">$$\nu = \mu_1 - \mu_2, \quad  \mu_1 \perp  \mu_2, $$</div><p>且其中<strong>至少一个是有限的</strong>。这样的分解是唯一的。</p><p>具体地，取 <span class="mx">$\nu$</span> 的一个 Hahn 分解 <span class="mx">$X = P \sqcup  N$</span>，令</p><div class="mx mx-d">$$\nu^+ := \nu(\cdot \cap P), \quad  \nu^- := -\nu(\cdot \cap N)$$</div><p>则 <span class="mx">$\nu = \nu^+ - \nu^-$</span> 且 <span class="mx">$\nu^+ \perp  \nu^-$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ac-and-variations.html">绝对连续与变差</a> <span class="an-en" lang="en">Absolute continuity and variation</span> <code>prop.ac-and-variations</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu$</span> 是测度，<span class="mx">$\nu$</span> 是符号测度。则</p><div class="mx mx-d">$$\nu \ll  \mu \iff |\nu| \ll  \mu \iff \nu^+ \ll  \mu\ \wedge \ \nu^- \ll  \mu$$</div><p>并且：若同时有 <span class="mx">$\nu \perp  \mu$</span> 与 <span class="mx">$\nu \ll  \mu$</span>，则 <span class="mx">$\nu = 0$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>命题的第一组等价要把 <span class="mx">$\nu$</span> 拆成 <span class="mx">$\nu = \nu^{+} - \nu^{-}$</span>、把 <span class="mx">$\lvert\nu\rvert = \nu^{+} + \nu^{-}$</span> —— 这两条等式正是 <strong>Jordan 分解定理</strong>给出的（连同 <span class="mx">$\nu^{\pm}$</span> 的构造）。有了它们，对任意可测 <span class="mx">$E$</span>：<span class="mx">$\lvert\nu\rvert(E) = \nu^{+}(E) + \nu^{-}(E)$</span>、<span class="mx">$\nu(E) = \nu^{+}(E) - \nu^{-}(E)$</span>，于是「<span class="mx">$\mu(E)=0 \implies \lvert\nu\rvert(E)=0$</span>」与「<span class="mx">$\mu(E)=0 \implies \nu^{\pm}(E)=0$</span>」互相推出（<span class="mx">$\nu^{\pm}\le \lvert\nu\rvert$</span> 且 <span class="mx">$\nu^{\pm}$</span> 非负），即 <span class="mx">$\nu\ll\mu \iff \lvert\nu\rvert\ll\mu \iff \nu^{\pm}\ll\mu$</span>。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>AUD-061 A 类。原记 definition；改 imp：命题的陈述与证明都建立在 Jordan 分解给出的 <span class="mx">$\nu^{\pm}$</span>、<span class="mx">$\lvert\nu\rvert$</span> 之上。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=def-link.variations-ac">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ac-and-variations.html#e-def-link.variations-ac">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.signed.html#proofs">符号测度与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="def-link.variations-ac.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

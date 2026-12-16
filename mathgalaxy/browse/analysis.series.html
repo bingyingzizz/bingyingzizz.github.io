@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数项级数的敛散性（Convergence Tests for Series）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="数项级数的敛散性 / Convergence Tests for Series：34 个概念。造出「无限多项相加靠不靠谱」这套判据：Cauchy 准则 → 比较判别法 → Kummer 判别法（d'Alembert / Raabe / Bertrand / Gauss 全是它的特例）→ 根值 / 积分 / 凝聚判…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.series.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">数项级数的敛散性</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>数项级数的敛散性 <span lang="en">Convergence Tests for Series</span></h1>
+  <p class="lede">造出「无限多项相加靠不靠谱」这套判据：Cauchy 准则 → 比较判别法 → **Kummer 判别法**（d&#39;Alembert / Raabe / Bertrand / Gauss 全是它的特例）→ 根值 / 积分 / 凝聚判别法 → Abel–Dirichlet 判别法。分水岭是**绝对收敛**：绝对收敛的级数可以随便重排、相乘，条件收敛的不行。</p>
+  <p class="at-meta"><code>analysis.series</code> · 34 个概念 concepts · 30 个证明页 proof pages ·
+    <a href="../#c=analysis.series">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="thm.geometric-series">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.geometric-series.html">几何级数</a><span class="an-en" lang="en">Geometric series</span><code>thm.geometric-series</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$q \in \mathbb{R}$</span>。则级数 <span class="mx">$\sum_{n=0}^{\infty} q^{n}$</span> 收敛<strong>当且仅当</strong> <span class="mx">$|q| &lt; 1$</span>；此时</p><div class="mx mx-d">$$\sum_{n=0}^{\infty} q^{n} = \frac{1}{1 - q}.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.series.html">级数收敛</a> + <a href="../nodes/thm.bernoulli.html">Bernoulli 不等式</a> + <a href="../nodes/cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a> + <a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <a class="pf" href="../proofs/imp.geometric-series.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.power.html">整数幂</a></p>
+</li>
+<li class="an" id="def.infinite-product">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.infinite-product.html">无穷乘积的收敛</a><span class="an-en" lang="en">Convergence of infinite products</span><code>def.infinite-product</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>对实数列 <span class="mx">$(u_n)_{n\ge1}$</span>，令 <span class="mx">$P_n=\prod_{k=1}^n u_k$</span>。称无穷乘积 <span class="mx">$\prod_{n\ge1}u_n$</span> 收敛，当且仅当 <span class="mx">$P_n$</span> 收敛到非零实数。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.sequence-limit.html">数列极限</a></p>
+</li>
+<li class="an" id="thm.product-necessary">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.product-necessary.html">无穷乘积收敛的必要条件</a><span class="an-en" lang="en">Necessary conditions for convergence of infinite products</span><code>thm.product-necessary</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>若实无穷乘积 <span class="mx">$\prod_{n\ge1}u_n$</span> 收敛，则所有 <span class="mx">$u_n\ne0$</span>，<span class="mx">$u_n\to1$</span>，且 <span class="mx">$\lim_{k\to\infty}\prod_{n=k}^\infty u_n=1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <a class="pf" href="../proofs/imp.mg4h1-product-necessary.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.infinite-product.html">无穷乘积的收敛</a> · <a href="../nodes/def.sequence-limit.html">数列极限</a></p>
+</li>
+<li class="an" id="def.absolute-convergence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.absolute-convergence.html">绝对收敛</a><span class="an-en" lang="en">Absolute convergence</span><code>def.absolute-convergence</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{a_n\} \subseteq \mathbb{R}$</span>（或 <span class="mx">$\mathbb{C}$</span>）。称级数 <span class="mx">$\sum a_n$</span> <strong>绝对收敛</strong>，当且仅当非负项级数</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} |a_n|$$</div><p>收敛。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.series-positive-negative-part">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.series-positive-negative-part.html">级数的正部与负部</a><span class="an-en" lang="en">Positive and negative parts of a series</span><code>def.series-positive-negative-part</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(u_n)$</span> 为实数列，定义正部 <span class="mx">$u_n^+=\max\{u_n,0\}$</span> 与负部 <span class="mx">$u_n^-=\max\{-u_n,0\}$</span>。级数 <span class="mx">$\sum u_n^+$</span> 与 <span class="mx">$\sum u_n^-$</span> 分别称为 <span class="mx">$\sum u_n$</span> 的正部级数与负部级数。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.series.html">级数收敛</a></p>
+</li>
+<li class="an" id="thm.comparison-test">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.comparison-test.html">比较判别法</a><span class="an-en" lang="en">Comparison test</span><code>thm.comparison-test</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$0 \le a_n \le b_n$</span> 对充分大的 <span class="mx">$n$</span> 成立。则</p><ul><li><span class="mx">$\sum b_n$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$\sum a_n$</span> 收敛；</li><li><span class="mx">$\sum a_n$</span> 发散 <span class="mx">$\implies$</span> <span class="mx">$\sum b_n$</span> 发散。</li></ul><p><strong>极限形式</strong>：若 <span class="mx">$a_n, b_n &gt; 0$</span> 且 <span class="mx">$\dfrac{a_n}{b_n} \to L$</span>，则 <span class="mx">$L \in (0, +\infty)$</span> 时两者<strong>同敛散</strong>；<span class="mx">$L = 0$</span> 时由 <span class="mx">$\sum b_n$</span> 收敛推出 <span class="mx">$\sum a_n$</span> 收敛。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.series.html">级数收敛</a> + <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <a class="pf" href="../proofs/imp.comparison-test.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.series-grouping">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.series-grouping.html">收敛级数的加括号定理</a><span class="an-en" lang="en">Grouping a convergent series</span><code>thm.series-grouping</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>若实级数 <span class="mx">$\sum_{j\ge1}u_j$</span> 收敛，取整数 <span class="mx">$0=n_0&lt;n_1&lt;\cdots$</span>，令 <span class="mx">$U_k=\sum_{j=n_k+1}^{n_{k+1}}u_j$</span>，则 <span class="mx">$\sum_{k\ge0}U_k$</span> 收敛且与原级数同和。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.sequence-limit.html">数列极限</a> <a class="pf" href="../proofs/imp.mg4h1-series-grouping.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.series.html">级数收敛</a></p>
+</li>
+<li class="an" id="thm.series-linearity">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a><span class="an-en" lang="en">Linearity of convergent series</span><code>thm.series-linearity</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\sum a_n$</span> 与 <span class="mx">$\sum b_n$</span> 是收敛的实级数，<span class="mx">$\lambda,\mu\in\mathbb{R}$</span>。则 <span class="mx">$\sum(\lambda a_n+\mu b_n)$</span> 收敛，且</p><div class="mx mx-d">$$\sum_{n=1}^{\infty}(\lambda a_n+\mu b_n)=\lambda\sum_{n=1}^{\infty}a_n+\mu\sum_{n=1}^{\infty}b_n.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <a class="pf" href="../proofs/imp.series-linearity.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.series.html">级数收敛</a></p>
+</li>
+<li class="an" id="thm.series-term-zero">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a><span class="an-en" lang="en">Terms of a convergent series tend to zero</span><code>thm.series-term-zero</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>若实级数 <span class="mx">$\sum_{n\ge1}u_n$</span> 收敛，则 <span class="mx">$u_n\to0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <a class="pf" href="../proofs/imp.mg4h1-series-term-zero.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.series.html">级数收敛</a></p>
+</li>
+<li class="an" id="def.conditional-convergence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.conditional-convergence.html">条件收敛</a><span class="an-en" lang="en">Conditional convergence</span><code>def.conditional-convergence</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>称实（或复）级数 <span class="mx">$\sum a_n$</span> <strong>条件收敛</strong>，当且仅当它收敛，但 <span class="mx">$\sum |a_n|$</span> <strong>发散</strong>。</p><p>典型例子是交错调和级数：</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} \frac{(-1)^{n-1}}{n} = \ln 2$$</div><p>它收敛，而取绝对值之后就是发散的调和级数。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.absolute-convergence.html">绝对收敛</a></p>
+</li>
+<li class="an" id="thm.absolute-convergence-positive-negative-parts">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a><span class="an-en" lang="en">Absolute convergence via positive and negative parts</span><code>thm.absolute-convergence-positive-negative-parts</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>实级数 <span class="mx">$\sum u_n$</span> 绝对收敛当且仅当其正部级数 <span class="mx">$\sum u_n^+$</span> 与负部级数 <span class="mx">$\sum u_n^-$</span> 均收敛。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.comparison-test.html">比较判别法</a> + <a href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a> <a class="pf" href="../proofs/imp.absolute-convergence-positive-negative-parts.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.series-positive-negative-part.html">级数的正部与负部</a> · <a href="../nodes/def.absolute-convergence.html">绝对收敛</a></p>
+</li>
+<li class="an" id="thm.cauchy-condensation">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-condensation.html">Cauchy 凝聚判别法</a><span class="an-en" lang="en">Cauchy condensation test</span><code>thm.cauchy-condensation</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a_n \ge 0$</span> 且<strong>递减</strong>。则原级数与「按 <span class="mx">$2^{k}$</span> 抽出来的那一个」同敛散，即</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_n &lt; +\infty \iff \sum_{k=0}^{\infty} 2^{k}\, a_{2^{k}} &lt; +\infty$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.comparison-test.html">比较判别法</a> <a class="pf" href="../proofs/imp.cauchy-condensation.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.cauchy-criterion-series">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a><span class="an-en" lang="en">Cauchy criterion for series</span><code>thm.cauchy-criterion-series</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{a_n\} \subseteq \mathbb{R}$</span>，<span class="mx">$s_N := \sum_{n=1}^{N} a_n$</span>。则 <span class="mx">$\sum a_n$</span> 收敛，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall n &gt; m \ge N :\ \Bigl| \sum_{k=m+1}^{n} a_k \Bigr| &lt; \varepsilon$$</div><p><strong>必要条件</strong>：<span class="mx">$\sum a_n$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$a_n \to 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> + <a href="../nodes/def.series.html">级数收敛</a> <a class="pf" href="../proofs/imp.series-cauchy.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.integral-test">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.integral-test.html">积分判别法</a><span class="an-en" lang="en">Integral test</span><code>thm.integral-test</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : [1, +\infty) \to [0, +\infty)$</span> <strong>非负且递减</strong>。则级数 <span class="mx">$\sum f(n)$</span> 与反常积分 <span class="mx">$\int_1^{+\infty} f$</span> 同敛散，即</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} f(n) &lt; +\infty \iff \int_1^{+\infty} f(x)\,dx &lt; +\infty$$</div><p>更精确地，对每个 <span class="mx">$N$</span> 有不等式</p><div class="mx mx-d">$$\int_1^{N+1} f \le \sum_{n=1}^{N} f(n) \le f(1) + \int_1^{N} f$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.comparison-test.html">比较判别法</a> + <a href="../nodes/def.improper-integral.html">反常积分</a> <a class="pf" href="../proofs/imp.integral-test.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.kummer">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.kummer.html">Kummer 判别法</a><span class="an-en" lang="en">Kummer's test</span><code>thm.kummer</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\sum a_n$</span> 是<strong>正项</strong>级数（<span class="mx">$a_n &gt; 0$</span>），<span class="mx">$\{c_n\}$</span> 是一列正数。令</p><div class="mx mx-d">$$K_n := c_n \cdot \frac{a_n}{a_{n+1}} - c_{n+1}$$</div><p>则：</p><ul><li><strong>收敛</strong>：若 <span class="mx">$\liminf_{n \to \infty} K_n &gt; 0$</span>，则 <span class="mx">$\sum a_n$</span> 收敛；</li><li><strong>发散</strong>：若 <span class="mx">$\sum \frac{1}{c_n}$</span> 发散，且 <span class="mx">$K_n \le 0$</span> 对充分大的 <span class="mx">$n$</span> 成立，则 <span class="mx">$\sum a_n$</span> 发散。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.comparison-test.html">比较判别法</a> <a class="pf" href="../proofs/imp.kummer.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.root-test">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.root-test.html">根值判别法</a><span class="an-en" lang="en">Root test</span><code>thm.root-test</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a_n \ge 0$</span>，记</p><div class="mx mx-d">$$\alpha := \limsup_{n \to \infty} \sqrt[n]{a_n}$$</div><p>则：<span class="mx">$\alpha &lt; 1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；<span class="mx">$\alpha &gt; 1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；<span class="mx">$\alpha = 1$</span> 时<strong>无结论</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.comparison-test.html">比较判别法</a> <a class="pf" href="../proofs/imp.root-test.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.nth-root.html">n 次方根</a> <a class="pf" href="../proofs/def-link.nthroot-root-test.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power.html">整数幂</a></p>
+</li>
+<li class="an" id="def.bernoulli-number">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bernoulli-number.html">伯努利数</a><span class="an-en" lang="en">Bernoulli number</span><code>def.bernoulli-number</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>Bernoulli 数</strong> <span class="mx">$B_n$</span> 由 <span class="mx">$B_0=1$</span> 与递推</p><div class="mx mx-d">$$\sum_{k=0}^{n}\binom{n+1}{k}B_k=0\qquad(n\ge1)$$</div><p>确定。等价地，作为形式幂级数（<a class="pn-xlink" data-xlink="def.formal-power-series" href="#" title="def.formal-power-series">形式幂级数</a>）</p><div class="mx mx-d">$$\frac{t}{e^t-1}=\sum_{n\ge0}B_n\frac{t^n}{n!}.$$</div><p>前几项：<span class="mx">$B_0=1$</span>，<span class="mx">$B_1=-\tfrac12$</span>，<span class="mx">$B_2=\tfrac16$</span>，<span class="mx">$B_3=0$</span>，<span class="mx">$B_4=-\tfrac1{30}$</span>，<span class="mx">$B_6=\tfrac1{42}$</span>；且 <span class="mx">$B_{2k+1}=0$</span> 对 <span class="mx">$k\ge1$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power-series.html">幂级数</a> · <a href="../nodes/def.exp-function.html">指数函数</a></p>
+</li>
+<li class="an" id="lem.abel-summation">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.abel-summation.html">阿贝尔求和（分部求和）</a><span class="an-en" lang="en">Abel summation</span><code>lem.abel-summation</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(a_n),(b_n)$</span> 为数列，<span class="mx">$A_n=\sum_{k=1}^{n}a_k$</span>（<span class="mx">$A_0=0$</span>）。则对 <span class="mx">$n\ge1$</span>，</p><div class="mx mx-d">$$\sum_{k=1}^{n}a_kb_k=A_nb_n-\sum_{k=1}^{n-1}A_k(b_{k+1}-b_k).$$</div><p><strong>推论（Dirichlet 判别法）</strong>：若 <span class="mx">$A_n$</span> 有界、<span class="mx">$b_n$</span> 单调递减且 <span class="mx">$b_n\to0$</span>，则 <span class="mx">$\sum a_nb_n$</span> 收敛。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.series.html">级数收敛</a> + <a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <a class="pf" href="../proofs/imp.abel-summation.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.abel-dirichlet-series">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a><span class="an-en" lang="en">Abel–Dirichlet test</span><code>thm.abel-dirichlet-series</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>(Dirichlet)</strong> 设 <span class="mx">$\{b_n\}$</span> 单调且 <span class="mx">$b_n \to 0$</span>，而 <span class="mx">$\sum a_n$</span> 的<strong>部分和有界</strong>（存在 <span class="mx">$M$</span> 使 <span class="mx">$\bigl| \sum_{n \le N} a_n \bigr| \le M$</span> 对一切 <span class="mx">$N$</span> 成立）。则 <span class="mx">$\sum a_n b_n$</span> 收敛。</p><p><strong>(Abel)</strong> 设 <span class="mx">$\{b_n\}$</span> 单调<strong>有界</strong>，而 <span class="mx">$\sum a_n$</span> 收敛。则 <span class="mx">$\sum a_n b_n$</span> 收敛。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <a class="pf" href="../proofs/imp.abel-dirichlet.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.absolute-implies-convergent">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a><span class="an-en" lang="en">Absolute convergence implies convergence</span><code>thm.absolute-implies-convergent</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(a_n)$</span> 为实数列或复数列。若 <span class="mx">$\sum |a_n|$</span> 收敛，则 <span class="mx">$\sum a_n$</span> 收敛，且</p><div class="mx mx-d">$$\Bigl| \sum_{n=1}^{\infty} a_n \Bigr| \le \sum_{n=1}^{\infty} |a_n|$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> + <a href="../nodes/thm.triangle.html">三角不等式</a> + <a href="../nodes/thm.comparison-test.html">比较判别法</a> + <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> + <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <a class="pf" href="../proofs/imp.absolute-implies.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="thm.conditional-convergence-positive-negative-parts-diverge">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a><span class="an-en" lang="en">Divergence of both parts under conditional convergence</span><code>thm.conditional-convergence-positive-negative-parts-diverge</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>若实级数 <span class="mx">$\sum u_n$</span> 条件收敛，则其正部级数 <span class="mx">$\sum u_n^+$</span> 与负部级数 <span class="mx">$\sum u_n^-$</span> 的部分和均趋于 <span class="mx">$+\infty$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a> + <a href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a> + <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <a class="pf" href="../proofs/imp.conditional-convergence-positive-negative-parts-diverge.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.series-positive-negative-part.html">级数的正部与负部</a> · <a href="../nodes/def.conditional-convergence.html">条件收敛</a></p>
+</li>
+<li class="an" id="thm.p-series">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.p-series.html">p-级数</a><span class="an-en" lang="en">P-series</span><code>thm.p-series</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p \in \mathbb{R}$</span>。则级数</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} \frac{1}{n^{p}}$$</div><p>收敛<strong>当且仅当</strong> <span class="mx">$p &gt; 1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-condensation.html">Cauchy 凝聚判别法</a> + <a href="../nodes/thm.geometric-series.html">几何级数</a> <a class="pf" href="../proofs/imp.p-series.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.raabe-test">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.raabe-test.html">拉阿伯判别法（Raabe）</a><span class="an-en" lang="en">Raabe's test</span><code>thm.raabe-test</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a_n&gt;0$</span>，<span class="mx">$R=\lim_{n\to\infty} n\Bigl(\frac{a_n}{a_{n+1}}-1\Bigr)$</span>。则</p><ol><li value="1"><span class="mx">$R&gt;1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；</li><li value="2"><span class="mx">$R&lt;1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；</li><li value="3"><span class="mx">$R=1$</span> 时判别法失效。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.kummer.html">Kummer 判别法</a> <a class="pf" href="../proofs/imp.kummer-raabe.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.ratio-test">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ratio-test.html">比值判别法（d&#39;Alembert）</a><span class="an-en" lang="en">Ratio test</span><code>thm.ratio-test</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a_n&gt;0$</span>，<span class="mx">$q=\lim_{n\to\infty}\frac{a_{n+1}}{a_n}$</span>（极限可以为 <span class="mx">$+\infty$</span>）。则</p><ol><li value="1"><span class="mx">$q&lt;1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；</li><li value="2"><span class="mx">$q&gt;1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；</li><li value="3"><span class="mx">$q=1$</span> 时判别法失效（收敛、发散都可能）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.kummer.html">Kummer 判别法</a> <a class="pf" href="../proofs/imp.kummer-ratio.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.series.html">级数收敛</a></p>
+</li>
+<li class="an" id="thm.bertrand-test">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bertrand-test.html">贝特朗判别法（Bertrand）</a><span class="an-en" lang="en">Bertrand's test</span><code>thm.bertrand-test</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a_n&gt;0$</span>，且存在 <span class="mx">$\beta\in\mathbb{R}$</span>，使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac1n+\frac{\beta}{n\log n}+o\Bigl(\frac{1}{n\log n}\Bigr)\qquad(n\to\infty).$$</div><p>则 <span class="mx">$\beta&gt;1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；<span class="mx">$\beta&lt;1$</span> 时 <span class="mx">$\sum a_n$</span> 发散；<span class="mx">$\beta=1$</span> 时判别法失效。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.kummer.html">Kummer 判别法</a> + <a href="../nodes/thm.integral-test.html">积分判别法</a> + <a href="../nodes/def.log-function.html">对数函数与 e</a> <a class="pf" href="../proofs/imp.kummer-bertrand.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.gauss-test">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.gauss-test.html">高斯判别法（Gauss）</a><span class="an-en" lang="en">Gauss's test</span><code>thm.gauss-test</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a_n&gt;0$</span>，且存在 <span class="mx">$\mu\in\mathbb{R}$</span> 与 <span class="mx">$\delta&gt;0$</span>，使</p><div class="mx mx-d">$$\frac{a_n}{a_{n+1}}=1+\frac{\mu}{n}+O\Bigl(\frac{1}{n^{1+\delta}}\Bigr)\qquad(n\to\infty).$$</div><p>则 <span class="mx">$\mu&gt;1$</span> 时 <span class="mx">$\sum a_n$</span> 收敛；<span class="mx">$\mu\le1$</span> 时 <span class="mx">$\sum a_n$</span> 发散。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.raabe-test.html">拉阿伯判别法（Raabe）</a> + <a href="../nodes/thm.p-series.html">p-级数</a> <a class="pf" href="../proofs/imp.kummer-gauss.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.product-log">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.product-log.html">正项无穷乘积的对数判据</a><span class="an-en" lang="en">Logarithm test for positive infinite products</span><code>thm.product-log</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$u_n&gt;0$</span>。无穷乘积 <span class="mx">$\prod_{n\ge1}u_n$</span> 收敛当且仅当实级数 <span class="mx">$\sum_{n\ge1}\log u_n$</span> 收敛。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.log-function.html">对数函数与 e</a> + <a href="../nodes/def.exp-function.html">指数函数</a> + <a href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> + <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <a class="pf" href="../proofs/imp.mg4h1-product-log.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.log-function.html">对数函数与 e</a> · <a href="../nodes/def.infinite-product.html">无穷乘积的收敛</a> · <a href="../nodes/def.series.html">级数收敛</a></p>
+</li>
+<li class="an" id="thm.rearrangement">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.rearrangement.html">重排不变性</a><span class="an-en" lang="en">Rearrangement of absolutely convergent series</span><code>thm.rearrangement</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(a_n)$</span> 为实数列或复数列，<span class="mx">$\sum a_n$</span> <strong>绝对收敛</strong>，<span class="mx">$\sigma : \mathbb{N} \to \mathbb{N}$</span> 为任意双射。则 <span class="mx">$\sum a_{\sigma(n)}$</span> 也绝对收敛，且</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_{\sigma(n)} = \sum_{n=1}^{\infty} a_n$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.absolute-convergence.html">绝对收敛</a> + <a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> + <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <a class="pf" href="../proofs/imp.rearrangement.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> · <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.absolute-convergence.html">绝对收敛</a></p>
+</li>
+<li class="an" id="thm.riemann-rearrangement">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riemann-rearrangement.html">Riemann 重排定理</a><span class="an-en" lang="en">Riemann rearrangement theorem</span><code>thm.riemann-rearrangement</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设实级数 <span class="mx">$\sum a_n$</span> <strong>条件收敛</strong>（收敛但不绝对收敛）。则对任意 <span class="mx">$s\in\overline{\mathbb{R}}$</span>（实数或 <span class="mx">$\pm\infty$</span>），都存在双射 <span class="mx">$\sigma:\mathbb{N}\to\mathbb{N}$</span> 使</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_{\sigma(n)}=s$$</div><p>并且存在重排使部分和不存在扩展实极限。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a> + <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> <a class="pf" href="../proofs/imp.riemann-rearrangement.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.extended-real.html">扩充实数 [−∞,+∞]</a> · <a href="../nodes/def.bijection.html">单射 / 满射 / 双射</a> · <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.conditional-convergence.html">条件收敛</a></p>
+</li>
+<li class="an" id="thm.series-product">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.series-product.html">Cauchy 乘积</a><span class="an-en" lang="en">Cauchy product of series</span><code>thm.series-product</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(a_n)_{n\ge0}$</span> 与 <span class="mx">$(b_n)_{n\ge0}$</span> 同为实数列或同为复数列，且 <span class="mx">$\sum a_n$</span> 与 <span class="mx">$\sum b_n$</span> 都<strong>绝对收敛</strong>。令</p><div class="mx mx-d">$$c_n := \sum_{k=0}^{n} a_k b_{n-k}$$</div><p>为 Cauchy 乘积的系数。则 <span class="mx">$\sum c_n$</span> 绝对收敛，且</p><div class="mx mx-d">$$\sum_{n=0}^{\infty} c_n = \Bigl( \sum_{n=0}^{\infty} a_n \Bigr)\Bigl( \sum_{n=0}^{\infty} b_n \Bigr)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> + <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> + <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> + <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <a class="pf" href="../proofs/imp.series-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.absolute-convergence.html">绝对收敛</a></p>
+</li>
+<li class="an" id="thm.positive-product">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.positive-product.html">非负增量无穷乘积判据</a><span class="an-en" lang="en">Infinite products with nonnegative increments</span><code>thm.positive-product</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\alpha_n\ge0$</span>。则 <span class="mx">$\prod_{n\ge1}(1+\alpha_n)$</span> 收敛当且仅当 <span class="mx">$\sum_{n\ge1}\alpha_n$</span> 收敛。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.product-log.html">正项无穷乘积的对数判据</a> + <a href="../nodes/thm.product-necessary.html">无穷乘积收敛的必要条件</a> + <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> + <a href="../nodes/thm.comparison-test.html">比较判别法</a> + <a href="../nodes/def.log-function.html">对数函数与 e</a> <a class="pf" href="../proofs/imp.mg4h1-positive-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.infinite-product.html">无穷乘积的收敛</a> · <a href="../nodes/def.series.html">级数收敛</a></p>
+</li>
+<li class="an" id="thm.euler-maclaurin">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.euler-maclaurin.html">欧拉–麦克劳林公式</a><span class="an-en" lang="en">Euler–Maclaurin formula</span><code>thm.euler-maclaurin</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f\in C^{2m}[a,b]$</span>，<span class="mx">$a&lt;b$</span> 为整数。记 <span class="mx">$B_n(\{x\})$</span> 为周期 Bernoulli 多项式（<span class="mx">$B_1(\{x\})=\{x\}-\tfrac12$</span>）。则</p><div class="mx mx-d">$$\sum_{k=a}^{b}f(k)=\int_a^b f(x)\,dx+\frac{f(a)+f(b)}{2}+\sum_{r=1}^{m}\frac{B_{2r}}{(2r)!}\bigl(f^{(2r-1)}(b)-f^{(2r-1)}(a)\bigr)+R_m,$$</div><p>其中余项</p><div class="mx mx-d">$$R_m=-\int_a^b\frac{B_{2m}(\{x\})}{(2m)!}\,f^{(2m)}(x)\,dx .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bernoulli-number.html">伯努利数</a> + <a href="../nodes/prop.integration-by-parts.html">分部积分</a> + <a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <a class="pf" href="../proofs/imp.euler-maclaurin.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bernoulli-number.html">伯努利数</a> · <a href="../nodes/def.derivative.html">导数</a></p>
+</li>
+<li class="an" id="thm.series-square-and-product-equiconvergence">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.series-square-and-product-equiconvergence.html">平方项级数与无穷乘积同敛散</a><span class="an-en" lang="en">Square-series criterion for infinite products</span><code>thm.series-square-and-product-equiconvergence</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(\alpha_n)$</span> 为实数列，<span class="mx">$\sum\alpha_n$</span> 收敛，且对所有 <span class="mx">$n$</span> 有 <span class="mx">$1+\alpha_n\ne0$</span>。则 <span class="mx">$\sum\alpha_n^2$</span> 收敛当且仅当无穷乘积 <span class="mx">$\prod_{n=1}^{\infty}(1+\alpha_n)$</span> 收敛于非零极限。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> + <a href="../nodes/thm.product-log.html">正项无穷乘积的对数判据</a> + <a href="../nodes/def.log-function.html">对数函数与 e</a> + <a href="../nodes/thm.derivative-rules.html">求导法则</a> + <a href="../nodes/thm.taylor.html">Taylor 公式</a> + <a href="../nodes/thm.comparison-test.html">比较判别法</a> + <a href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a> + <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <a class="pf" href="../proofs/imp.series-square-and-product-equiconvergence.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.infinite-product.html">无穷乘积的收敛</a></p>
+</li>
+<li class="an" id="thm.infinite-product-absolute-convergence">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.infinite-product-absolute-convergence.html">无穷乘积的绝对收敛充分判据</a><span class="an-en" lang="en">Sufficient absolute-convergence criterion for infinite products</span><code>thm.infinite-product-absolute-convergence</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(\alpha_n)$</span> 为实数列，且对所有 <span class="mx">$n$</span> 有 <span class="mx">$1+\alpha_n\ne0$</span>。若无穷乘积 <span class="mx">$\prod_{n=1}^{\infty}(1+|\alpha_n|)$</span> 收敛，则 <span class="mx">$\prod_{n=1}^{\infty}(1+\alpha_n)$</span> 收敛于非零极限。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.positive-product.html">非负增量无穷乘积判据</a> + <a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> + <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> + <a href="../nodes/thm.comparison-test.html">比较判别法</a> + <a href="../nodes/thm.series-square-and-product-equiconvergence.html">平方项级数与无穷乘积同敛散</a> <a class="pf" href="../proofs/imp.infinite-product-absolute-convergence.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.infinite-product.html">无穷乘积的收敛</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">30</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.series-linearity.html">imp.series-linearity</a> <span class="pf-rel"><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.absolute-convergence-positive-negative-parts.html">imp.absolute-convergence-positive-negative-parts</a> <span class="pf-rel"><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">+</span> <a href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a> <span class="op">⟹</span> <a href="../nodes/thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.conditional-convergence-positive-negative-parts-diverge.html">imp.conditional-convergence-positive-negative-parts-diverge</a> <span class="pf-rel"><a href="../nodes/thm.absolute-convergence-positive-negative-parts.html">绝对收敛的正负部刻画</a> <span class="op">+</span> <a href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a> <span class="op">+</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">⟹</span> <a href="../nodes/thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.series-square-and-product-equiconvergence.html">imp.series-square-and-product-equiconvergence</a> <span class="pf-rel"><a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> <span class="op">+</span> <a href="../nodes/thm.product-log.html">正项无穷乘积的对数判据</a> <span class="op">+</span> <a href="../nodes/def.log-function.html">对数函数与 e</a> <span class="op">+</span> <a href="../nodes/thm.derivative-rules.html">求导法则</a> <span class="op">+</span> <a href="../nodes/thm.taylor.html">Taylor 公式</a> <span class="op">+</span> <a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">+</span> <a href="../nodes/thm.series-linearity.html">收敛级数的线性组合</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/thm.series-square-and-product-equiconvergence.html">平方项级数与无穷乘积同敛散</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.infinite-product-absolute-convergence.html">imp.infinite-product-absolute-convergence</a> <span class="pf-rel"><a href="../nodes/thm.positive-product.html">非负增量无穷乘积判据</a> <span class="op">+</span> <a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="op">+</span> <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> <span class="op">+</span> <a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">+</span> <a href="../nodes/thm.series-square-and-product-equiconvergence.html">平方项级数与无穷乘积同敛散</a> <span class="op">⟹</span> <a href="../nodes/thm.infinite-product-absolute-convergence.html">无穷乘积的绝对收敛充分判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.series-cauchy.html">imp.series-cauchy</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="op">+</span> <a href="../nodes/def.series.html">级数收敛</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.comparison-test.html">imp.comparison-test</a> <span class="pf-rel"><a href="../nodes/def.series.html">级数收敛</a> <span class="op">+</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">⟹</span> <a href="../nodes/thm.comparison-test.html">比较判别法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.kummer.html">imp.kummer</a> <span class="pf-rel"><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">⟹</span> <a href="../nodes/thm.kummer.html">Kummer 判别法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.root-test.html">imp.root-test</a> <span class="pf-rel"><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">⟹</span> <a href="../nodes/thm.root-test.html">根值判别法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integral-test.html">imp.integral-test</a> <span class="pf-rel"><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">+</span> <a href="../nodes/def.improper-integral.html">反常积分</a> <span class="op">⟹</span> <a href="../nodes/thm.integral-test.html">积分判别法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cauchy-condensation.html">imp.cauchy-condensation</a> <span class="pf-rel"><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-condensation.html">Cauchy 凝聚判别法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.abel-dirichlet.html">imp.abel-dirichlet</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <span class="op">⟹</span> <a href="../nodes/thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.absolute-implies.html">imp.absolute-implies</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <span class="op">+</span> <a href="../nodes/thm.triangle.html">三角不等式</a> <span class="op">+</span> <a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">+</span> <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rearrangement.html">imp.rearrangement</a> <span class="pf-rel"><a href="../nodes/def.absolute-convergence.html">绝对收敛</a> <span class="op">+</span> <a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="op">+</span> <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.rearrangement.html">重排不变性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.riemann-rearrangement.html">imp.riemann-rearrangement</a> <span class="pf-rel"><a href="../nodes/thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a> <span class="op">+</span> <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-rearrangement.html">Riemann 重排定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.series-product.html">imp.series-product</a> <span class="pf-rel"><a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">+</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">+</span> <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.series-product.html">Cauchy 乘积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.kummer-ratio.html">imp.kummer-ratio</a> <span class="pf-rel"><a href="../nodes/thm.kummer.html">Kummer 判别法</a> <span class="op">⟹</span> <a href="../nodes/thm.ratio-test.html">比值判别法（d&#39;Alembert）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.kummer-raabe.html">imp.kummer-raabe</a> <span class="pf-rel"><a href="../nodes/thm.kummer.html">Kummer 判别法</a> <span class="op">⟹</span> <a href="../nodes/thm.raabe-test.html">拉阿伯判别法（Raabe）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.kummer-gauss.html">imp.kummer-gauss</a> <span class="pf-rel"><a href="../nodes/thm.raabe-test.html">拉阿伯判别法（Raabe）</a> <span class="op">+</span> <a href="../nodes/thm.p-series.html">p-级数</a> <span class="op">⟹</span> <a href="../nodes/thm.gauss-test.html">高斯判别法（Gauss）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.kummer-bertrand.html">imp.kummer-bertrand</a> <span class="pf-rel"><a href="../nodes/thm.kummer.html">Kummer 判别法</a> <span class="op">+</span> <a href="../nodes/thm.integral-test.html">积分判别法</a> <span class="op">+</span> <a href="../nodes/def.log-function.html">对数函数与 e</a> <span class="op">⟹</span> <a href="../nodes/thm.bertrand-test.html">贝特朗判别法（Bertrand）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.euler-maclaurin.html">imp.euler-maclaurin</a> <span class="pf-rel"><a href="../nodes/def.bernoulli-number.html">伯努利数</a> <span class="op">+</span> <a href="../nodes/prop.integration-by-parts.html">分部积分</a> <span class="op">+</span> <a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-maclaurin.html">欧拉–麦克劳林公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.abel-summation.html">imp.abel-summation</a> <span class="pf-rel"><a href="../nodes/def.series.html">级数收敛</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <span class="op">⟹</span> <a href="../nodes/lem.abel-summation.html">阿贝尔求和（分部求和）</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.geometric-series.html">imp.geometric-series</a> <span class="pf-rel"><a href="../nodes/def.series.html">级数收敛</a> <span class="op">+</span> <a href="../nodes/thm.bernoulli.html">Bernoulli 不等式</a> <span class="op">+</span> <a href="../nodes/cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <span class="op">⟹</span> <a href="../nodes/thm.geometric-series.html">几何级数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.p-series.html">imp.p-series</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-condensation.html">Cauchy 凝聚判别法</a> <span class="op">+</span> <a href="../nodes/thm.geometric-series.html">几何级数</a> <span class="op">⟹</span> <a href="../nodes/thm.p-series.html">p-级数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/def-link.nthroot-root-test.html">def-link.nthroot-root-test</a> <span class="pf-rel"><a href="../nodes/thm.nth-root.html">n 次方根</a> <span class="op">⟹</span> <a href="../nodes/thm.root-test.html">根值判别法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-positive-product.html">imp.mg4h1-positive-product</a> <span class="pf-rel"><a href="../nodes/thm.product-log.html">正项无穷乘积的对数判据</a> <span class="op">+</span> <a href="../nodes/thm.product-necessary.html">无穷乘积收敛的必要条件</a> <span class="op">+</span> <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> <span class="op">+</span> <a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">+</span> <a href="../nodes/def.log-function.html">对数函数与 e</a> <span class="op">⟹</span> <a href="../nodes/thm.positive-product.html">非负增量无穷乘积判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-series-term-zero.html">imp.mg4h1-series-term-zero</a> <span class="pf-rel"><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-series-grouping.html">imp.mg4h1-series-grouping</a> <span class="pf-rel"><a href="../nodes/def.sequence-limit.html">数列极限</a> <span class="op">⟹</span> <a href="../nodes/thm.series-grouping.html">收敛级数的加括号定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-product-necessary.html">imp.mg4h1-product-necessary</a> <span class="pf-rel"><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/thm.product-necessary.html">无穷乘积收敛的必要条件</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-product-log.html">imp.mg4h1-product-log</a> <span class="pf-rel"><a href="../nodes/def.log-function.html">对数函数与 e</a> <span class="op">+</span> <a href="../nodes/def.exp-function.html">指数函数</a> <span class="op">+</span> <a href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/thm.product-log.html">正项无穷乘积的对数判据</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.riemann.html">← Riemann 积分</a><a href="./">目录 Atlas</a><a href="analysis.uniform.html">函数列、幂级数与初等函数 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

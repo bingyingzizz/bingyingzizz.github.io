@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Young 不等式 Hölder 不等式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Young 不等式 ⟹ Hölder 不等式。① 先设 |f|p = |g|q = 1 。 在 Young 不等式里取 a = |f(x)|^p, b = |g(x)|^q, λ = (1)/(p), 1 - λ = (1)/(q) 得逐点不等式 |f(x)g(x)| ≤ (|f(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.holder.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.lp.html#proofs">L^p 空间</a><span class="sep">›</span><span aria-current="page">imp.holder</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.holder</code></p>
+  <h1>Young 不等式 <span class="mx">$\implies$</span> Hölder 不等式</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.young-inequality.html">Young 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.holder.html">Hölder 不等式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.young-inequality.html">Young 不等式</a> <span class="an-en" lang="en">Young</span> <code>lem.young-inequality</code>
+  <div class="an-stm"><p>设 <span class="mx">$a \ge 0$</span>，<span class="mx">$b \ge 0$</span>，<span class="mx">$0 &lt; \lambda &lt; 1$</span>。则</p><div class="mx mx-d">$$a^{\lambda} b^{1-\lambda} \le \lambda a + (1-\lambda) b$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="an-en" lang="en">Hölder</span> <code>thm.holder</code>
+  <div class="an-stm"><p>设 <span class="mx">$1 &lt; p &lt; \infty$</span>，<span class="mx">$q$</span> 是 <span class="mx">$p$</span> 的<strong>共轭指数</strong>：<span class="mx">$\dfrac{1}{p} + \dfrac{1}{q} = 1$</span>。则对可测 <span class="mx">$f, g$</span>：</p><div class="mx mx-d">$$\|fg\|_1 \le \|f\|_p \, \|g\|_q$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 先设 <span class="mx">$\|f\|_p = \|g\|_q = 1$</span>。</strong> 在 Young 不等式里取</p><div class="mx mx-d">$$a = |f(x)|^p, \qquad b = |g(x)|^q, \qquad \lambda = \frac{1}{p}, \qquad 1 - \lambda = \frac{1}{q}$$</div><p>得逐点不等式</p><div class="mx mx-d">$$|f(x)g(x)| \le \frac{|f(x)|^p}{p} + \frac{|g(x)|^q}{q}$$</div><p><strong>② 积分。</strong></p><div class="mx mx-d">$$\int |fg| \le \frac{1}{p} \int |f|^p + \frac{1}{q} \int |g|^q = \frac{1}{p} + \frac{1}{q} = 1$$</div><p><strong>③ 一般情形。</strong> 若 <span class="mx">$\|f\|_p$</span>、<span class="mx">$\|g\|_q$</span> 都非零，把 <span class="mx">$f / \|f\|_p$</span> 与 <span class="mx">$g / \|g\|_q$</span> 代进去再用齐次性。若有一个为零，则 <span class="mx">$fg = 0$</span> a.e.，两边都是 0。∎</p><p><strong>④ 取等条件。</strong> 回看 ②：等号成立要求 ① 里每一步都取等，即 <span class="mx">$a = b$</span> a.e.（Young 不等式的取等条件），也就是</p><div class="mx mx-d">$$|f|^p = |g|^q \quad \text{a.e.}$$</div><p>在归一化之后；还原到一般情形就是「<span class="mx">$|f|^p$</span> 与 <span class="mx">$|g|^q$</span> 成比例 a.e.」。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.holder">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.holder.html#e-imp.holder">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.lp.html#proofs">L^p 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.holder.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

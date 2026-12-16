@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>阿贝尔层（Abelian Sheaves）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="阿贝尔层 / Abelian Sheaves：13 个概念。造出「拓扑斯里的阿贝尔群」：取值一般的层 → 阿贝尔层 → 拓扑斯上的阿贝尔群是 Grothendieck 范畴 → 内 Hom → 张量积 → 平坦性。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.sheaf.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">阿贝尔层</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>阿贝尔层 <span lang="en">Abelian Sheaves</span></h1>
+  <p class="lede">造出「拓扑斯里的阿贝尔群」：取值一般的层 → 阿贝尔层 → 拓扑斯上的阿贝尔群是 Grothendieck 范畴 → 内 Hom → 张量积 → 平坦性。</p>
+  <p class="at-meta"><code>hom.sheaf</code> · 13 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=hom.sheaf">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.presheaf-valued">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.presheaf-valued.html">取值一般的预层与层</a><span class="an-en" lang="en">Sheaf with values in a category</span><code>def.presheaf-valued</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span>、<span class="mx">$\mathcal{D}$</span> 是范畴。</p><ol><li value="1">取值在 <span class="mx">$\mathcal{D}$</span> 的<strong>预层</strong>是反变函子 <span class="mx">$T : \mathcal{C}^{\mathrm{op}} \to \mathcal{D}$</span>；预层之间的<strong>态射</strong>是自然变换。</li><li value="2"><span class="mx">$\mathcal{C}$</span> 是景时，<strong>层</strong> <span class="mx">$F : \mathcal{C}^{\mathrm{op}} \to \mathcal{D}$</span> 是这样的预层：对每个 <span class="mx">$Y \in \mathcal{D}$</span>，集合值预层</li></ol><div class="mx mx-d">$$X \longmapsto \operatorname{Hom}_{\mathcal{D}}\bigl(Y,\ F(X)\bigr)$$</div><p>都是层。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.natural-transformation.html">自然变换</a></p>
+</li>
+<li class="an" id="def.abelian-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.abelian-sheaf.html">阿贝尔层</a><span class="an-en" lang="en">Abelian sheaf</span><code>def.abelian-sheaf</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>固定景 <span class="mx">$\mathcal{C}$</span>。记</p><div class="mx mx-d">$$\widehat{\mathcal{C}}(\mathbf{Ab}) := \operatorname{Hom}(\mathcal{C}^{\mathrm{op}}, \mathbf{Ab})$$</div><p>为<strong>阿贝尔群预层</strong>的范畴，<span class="mx">$\widetilde{\mathcal{C}}(\mathbf{Ab})$</span> 为它里面<strong>层</strong>的满子范畴。后者叫 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔层</strong>，也叫 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔群</strong>。</p><p>记号：<span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(M, N) := \operatorname{Hom}_{\widehat{\mathcal{C}}(\mathbf{Ab})}(M, N) = \operatorname{Hom}_{\widetilde{\mathcal{C}}(\mathbf{Ab})}(M, N)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.presheaf-valued.html">取值一般的预层与层</a> · <a href="../nodes/def.presheaf.html">预层</a> · <a href="../nodes/def.sheaf.html">层</a> · <a href="../nodes/def.presheaf-cat.html">预层范畴</a></p>
+</li>
+<li class="an" id="def.free-abelian-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a><span class="an-en" lang="en">Free Abelian Sheaf</span><code>def.free-abelian-sheaf</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯。遗忘函子</p><div class="mx mx-d">$$\mathcal{T}(\mathbf{Ab}) \longrightarrow \mathcal{T}$$</div><p>（把阿贝尔层忘成底集合层）有<strong>左伴随</strong>，记作</p><div class="mx mx-d">$$\mathbb{Z}\cdot(-) : \mathcal{T} \longrightarrow \mathcal{T}(\mathbf{Ab}), \qquad X \longmapsto \mathbb{Z}\cdot X,$$</div><p>后者也记作 <span class="mx">$\mathbb{Z}[X]$</span>。</p><p>它由<strong>万有性质</strong>刻画：对 <span class="mx">$X \in \mathcal{T}$</span> 与 <span class="mx">$M \in \mathcal{T}(\mathbf{Ab})$</span>，</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot X,\ M\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{T}}(X,\ M) = M(X).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> · <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.topos.html">拓扑斯</a></p>
+</li>
+<li class="an" id="def.internal-hom">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.internal-hom.html">内 Hom</a><span class="an-en" lang="en">Internal hom</span><code>def.internal-hom</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$X \in \mathcal{T}$</span>、<span class="mx">$M \in \mathcal{T}(\mathbf{Ab})$</span>。则</p><div class="mx mx-d">$$\operatorname{Hom}(X, M) : Y \longmapsto \operatorname{Hom}(X \times Y,\ M) \;\cong\; \operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot(X \times Y),\ M\bigr)$$</div><p>是 <span class="mx">$\mathcal{T}$</span> 上的一个阿贝尔层，叫 <span class="mx">$M$</span> 在 <span class="mx">$X$</span> 处的<strong>内 Hom</strong>。</p><p>又对 <span class="mx">$M, N \in \mathcal{T}(\mathbf{Ab})$</span>，预层 <span class="mx">$X \mapsto \operatorname{Hom}_{\mathbb{Z}}\bigl(M,\ \operatorname{Hom}(X, N)\bigr)$</span> 是<strong>可表示的</strong>；</p><p>表示对象记 <span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(M, N) \in \mathcal{T}(\mathbf{Ab})$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hom-functor.html">Hom 函子</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> · <a href="../nodes/def.topos.html">拓扑斯</a></p>
+</li>
+<li class="an" id="prop.generators-abelian-sheaves">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.generators-abelian-sheaves.html">生成元给出阿贝尔层的生成元</a><span class="an-en" lang="en">Generators of Abelian Sheaves</span><code>prop.generators-abelian-sheaves</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$S$</span> 是它的一组<strong>生成元</strong>。则</p><div class="mx mx-d">$$\bigl\{\ \mathbb{Z}\cdot X \ :\ X \in S\ \bigr\}$$</div><p>是 <span class="mx">$\mathcal{T}(\mathbf{Ab})$</span> 的一组生成元。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.generator.html">生成元集</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.topos.html">拓扑斯</a></p>
+</li>
+<li class="an" id="prop.presheaf-free-projective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.presheaf-free-projective.html">自由的预层是投射的</a><span class="an-en" lang="en">Free Presheaves Are Projective</span><code>prop.presheaf-free-projective</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是范畴、<span class="mx">$X \in \mathcal{C}$</span>。则 <span class="mx">$\mathbb{Z}\cdot h_{X}$</span> 是预层范畴 <span class="mx">$\widehat{\mathcal{C}}(\mathbf{Ab})$</span> 里的<strong>投射对象</strong>；更一般地，<span class="mx">$\mathbb{Z}\cdot T$</span>（<span class="mx">$T$</span> 是任意预层）也投射。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a> · <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="def.tensor-abelian-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a><span class="an-en" lang="en">Tensor Product of Abelian Sheaves</span><code>def.tensor-abelian-sheaf</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$M, N \in \mathcal{T}(\mathbf{Ab})$</span>。函子</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.internal-hom.html">内 Hom</a> · <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> · <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+<li class="an" id="thm.topos-abelian-grothendieck">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.topos-abelian-grothendieck.html">拓扑斯上的阿贝尔群是 Grothendieck 范畴</a><span class="an-en" lang="en">Abelian groups in a topos form a Grothendieck category</span><code>thm.topos-abelian-grothendieck</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，则 <span class="mx">$\mathcal{T}$</span> 上的阿贝尔层所成范畴 <span class="mx">$\mathcal{T}(\mathbf{Ab})$</span> 是 <strong>Grothendieck 范畴</strong>：它有小的生成元集、有所有余极限、且滤过余极限正合。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.topos.html">拓扑斯</a> + <a href="../nodes/def.grothendieck-category.html">Grothendieck 范畴</a> + <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> + <a href="../nodes/def.generator.html">生成元集</a> <a class="pf" href="../proofs/imp.topos-abelian-grothendieck.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.topos.html">拓扑斯</a> · <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> · <a href="../nodes/def.grothendieck-category.html">Grothendieck 范畴</a> · <a href="../nodes/def.generator.html">生成元集</a> · <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a></p>
+</li>
+<li class="an" id="def.flat-abelian-sheaf">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.flat-abelian-sheaf.html">平坦阿贝尔层</a><span class="an-en" lang="en">Flat</span><code>def.flat-abelian-sheaf</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>拓扑斯 <span class="mx">$\mathcal{T}$</span> 中的阿贝尔群 <span class="mx">$P$</span> 叫<strong>平坦的</strong>，如果函子</p><div class="mx mx-d">$$M \longmapsto P \otimes_{\mathbb{Z}} M$$</div><p>是<strong>正合</strong>的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a></p>
+</li>
+<li class="an" id="prop.free-sheaf-tensor">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.free-sheaf-tensor.html">自由对象的张量积</a><span class="an-en" lang="en">Tensor Product of Free Sheaves</span><code>prop.free-sheaf-tensor</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$X, Y \in \mathcal{T}$</span>。则</p><div class="mx mx-d">$$\mathbb{Z}\cdot X \;\otimes_{\mathbb{Z}}\; \mathbb{Z}\cdot Y \;\cong\; \mathbb{Z}\cdot (X \times Y).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> + <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a> <a class="pf" href="../proofs/imp.free-sheaf-tensor.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> · <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a></p>
+</li>
+<li class="an" id="prop.tensor-rhom-natural-map">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.tensor-rhom-natural-map.html">张量与导出 Hom 的配对</a><span class="an-en" lang="en">Pairing of Tensor with Derived Hom</span><code>prop.tensor-rhom-natural-map</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$M, N, P$</span> 是 <span class="mx">$\mathcal{T}$</span> 中的阿贝尔群。则存在自然映射</p><div class="mx mx-d">$$M \otimes^{\mathbf{L}}_{\mathbb{Z}} \operatorname{RHom}_{\mathbb{Z}}(P,\ N) \longrightarrow \operatorname{RHom}_{\mathbb{Z}}\bigl(\operatorname{RHom}_{\mathbb{Z}}(M,\ P),\ N\bigr).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.internal-hom.html">内 Hom</a> + <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <a class="pf" href="../proofs/imp.tensor-rhom-natural-map.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.internal-hom.html">内 Hom</a> · <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a></p>
+</li>
+<li class="an" id="prop.flat-tensor-acyclic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.flat-tensor-acyclic.html">平坦张量保持零调</a><span class="an-en" lang="en">Flat Tensors Preserve Acyclicity</span><code>prop.flat-tensor-acyclic</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$P$</span> 是拓扑斯里的<strong>平坦</strong>阿贝尔群，<span class="mx">$M$</span> 是幂（下有界、在 <span class="mx">$n \ne 0$</span> 处同调为零）的<strong>零调</strong>复形。则 <span class="mx">$P \otimes_{\mathbb{Z}} M$</span> 也零调。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flat-abelian-sheaf.html">平坦阿贝尔层</a> · <a href="../nodes/def.quasi-iso.html">拟同构</a></p>
+</li>
+<li class="an" id="thm.abelian-sheaf-equiv">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.abelian-sheaf-equiv.html">阿贝尔层即拓扑斯里的阿贝尔群</a><span class="an-en" lang="en">Abelian Sheaves Are Abelian Groups in a Topos</span><code>thm.abelian-sheaf-equiv</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是景。则「景上的<strong>阿贝尔层</strong>」与「拓扑斯 <span class="mx">$\widetilde{\mathcal{C}}$</span> 里的<strong>阿贝尔群对象</strong>」是同一个范畴：</p><div class="mx mx-d">$$\widetilde{\mathcal{C}}(\mathbf{Ab}) \;\simeq\; \mathbf{Ab}\bigl(\widetilde{\mathcal{C}}\bigr).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.condab-section.html">截面函子保极限余极限</a> <a class="pf" href="../proofs/imp-link.section-absheafequiv.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.section-absheafequiv.html">imp-link.section-absheafequiv</a> <span class="pf-rel"><a href="../nodes/prop.condab-section.html">截面函子保极限余极限</a> <span class="op">⟹</span> <a href="../nodes/thm.abelian-sheaf-equiv.html">阿贝尔层即拓扑斯里的阿贝尔群</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.free-sheaf-tensor.html">imp.free-sheaf-tensor</a> <span class="pf-rel"><a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="op">+</span> <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a> <span class="op">⟹</span> <a href="../nodes/prop.free-sheaf-tensor.html">自由对象的张量积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tensor-rhom-natural-map.html">imp.tensor-rhom-natural-map</a> <span class="pf-rel"><a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-rhom-natural-map.html">张量与导出 Hom 的配对</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.topos-abelian-grothendieck.html">imp.topos-abelian-grothendieck</a> <span class="pf-rel"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.grothendieck-category.html">Grothendieck 范畴</a> <span class="op">+</span> <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> <span class="op">+</span> <a href="../nodes/def.generator.html">生成元集</a> <span class="op">⟹</span> <a href="../nodes/thm.topos-abelian-grothendieck.html">拓扑斯上的阿贝尔群是 Grothendieck 范畴</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="hom.sheafcoh.html">← 层上同调</a><a href="./">目录 Atlas</a><a href="cond.set.html">凝聚态集 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

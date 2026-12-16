@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>左不变向量场给出 上的括号 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：左不变向量场 ⟹ Lie 第三定理。prop.left-invariant-fields 给出： X↦ X(e) 是左不变向量场空间到 TeG 的线性同构，且 [X,Y] 仍左不变。于是把 Lie(G) 定义为 TeG 并配 [v,w]:=[Xv,Xw](e) 是良定义的 —— 这…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.mf2-leftinv-liethird.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.lieg.html#proofs">Lie 群</a><span class="sep">›</span><span aria-current="page">dep.mf2-leftinv-liethird</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.mf2-leftinv-liethird</code></p>
+  <h1>左不变向量场给出 <span class="mx">$\mathfrak{g}$</span> 上的括号</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.left-invariant-fields.html">左不变向量场</a> <span class="op">⟹</span> <a href="../nodes/thm.lie-third.html">Lie 第三定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.left-invariant-fields.html">左不变向量场</a> <span class="an-en" lang="en">Left-Invariant Vector Fields</span> <code>prop.left-invariant-fields</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 Lie 群「在单位元处求导」—— 左平移让单位元处的每个切向量长成一个整体向量场，而这些向量场恰好构成一个 Lie 代数。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lie-third.html">Lie 第三定理</a> <span class="an-en" lang="en">Lie's third theorem</span> <code>thm.lie-third</code>
+  <div class="an-stm"><p><strong>白话</strong>：反过来也成立 —— 随便给一个有限维 Lie 代数，总能找到一个 Lie 群以它为 Lie 代数。这条保证了「Lie 代数」不是凭空造出来的对象。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="prop.left-invariant-fields" href="#" title="prop.left-invariant-fields">左不变向量场</a> 给出：<span class="mx">$X\mapsto X(e)$</span> 是左不变向量场空间到 <span class="mx">$T_{e}G$</span> 的线性同构，且 <span class="mx">$[X,Y]$</span> 仍左不变。于是把 <span class="mx">$\operatorname{Lie}(G)$</span> 定义为 <span class="mx">$T_{e}G$</span> 并配 <span class="mx">$[v,w]:=[X_{v},X_{w}](e)$</span> 是良定义的 —— 这就是第三定理里出现的括号。第三定理断言 <span class="mx">$G\mapsto\mathfrak{g}$</span> 是函子且连通单连通时 <span class="mx">$\operatorname{Hom}(G,H)\cong\operatorname{Hom}(\mathfrak{g},\mathfrak{h})$</span>；陈述里的 <span class="mx">$\mathfrak{g}$</span>、<span class="mx">$\mathfrak{h}$</span> 及其括号全部经由上述同构定义，缺了这条命题连「<span class="mx">$\operatorname{Lie}(G)\cong\mathfrak{g}$</span>」都无从写起。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><span class="mx">$\operatorname{Lie}(G) \cong \mathfrak{g}$</span> 这句话里的 <span class="mx">$\operatorname{Lie}(G)$</span> 就是「<span class="mx">$T_{e}G$</span> 配上左不变向量场的括号」，出处是那条命题。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.mf2-leftinv-liethird">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lie-third.html#e-dep.mf2-leftinv-liethird">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.lieg.html#proofs">Lie 群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.mf2-leftinv-liethird.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

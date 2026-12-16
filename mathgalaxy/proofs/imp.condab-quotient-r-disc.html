@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.condab-quotient-r-disc · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：凝聚态阿贝尔群 + 拓扑阿贝尔群 ⟹ R/R_disc 在 Stone 上的截面。证明。 凝聚态阿贝尔群里的短正合列 0 ⟶ ℝ^disc ⟶ ℝ ⟶ Q ⟶ 0 给出长正合列 0 → Γ(S, ℝ^disc)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.condab-quotient-r-disc.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算</a><span class="sep">›</span><span aria-current="page">imp.condab-quotient-r-disc</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.condab-quotient-r-disc</code></p>
+  <h1><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.condab-quotient-r-disc.html">R/R_disc 在 Stone 上的截面</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.condab-quotient-r-disc.html">R/R_disc 在 Stone 上的截面</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="an-en" lang="en">Condensed abelian group</span> <code>def.condensed-abelian-group</code>
+  <div class="an-stm"><p><strong>凝聚态阿贝尔群</strong>就是 <span class="mx">$\mathrm{Cond}$</span> 上的<strong>阿贝尔层</strong>。四种说法给出同一个范畴：</p><div class="mx mx-d">$$\mathrm{Ab}(\mathrm{Cond}) \;\simeq\; \mathrm{Cond}(\mathrm{Ab}) \;\simeq\; \widehat{\mathbf{CHaus}}(\mathrm{Ab}) \;\simeq\; \widehat{\mathbf{FCHaus}}(\mathrm{Ab})$$</div><p>记作 <span class="mx">$\mathrm{CondAb}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="an-en" lang="en">Topological abelian group</span> <code>def.topo-ab-group</code>
+  <div class="an-stm"><p><strong>拓扑阿贝尔群</strong> <span class="mx">$(M, +, \tau)$</span> 是一个<strong>阿贝尔群</strong> <span class="mx">$M$</span> 连带一个拓扑 <span class="mx">$\tau$</span>，使运算连续：</p><div class="mx mx-d">$$+ : M \times M \longrightarrow M, \qquad - : M \longrightarrow M.$$</div><p>两个拓扑阿贝尔群之间的<strong>连续同态</strong>记作</p><div class="mx mx-d">$$C_{\mathbb{Z}}(M, N) \;\subseteq\; C(M, N),$$</div><p>右边带<strong>紧开拓扑</strong>，左边取<strong>子空间拓扑</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.condab-quotient-r-disc.html">R/R_disc 在 Stone 上的截面</a> <span class="an-en" lang="en">Sections of the Quotient of R by Its Discrete Subgroup</span> <code>prop.condab-quotient-r-disc</code>
+  <div class="an-stm"><p>记 <span class="mx">$Q := \mathbb{R}/\mathbb{R}^{\mathrm{disc}}$</span>（把 <span class="mx">$\mathbb{R}^{\mathrm{disc}}$</span> 看成离散拓扑的加法群，<span class="mx">$\mathbb{R}$</span> 取通常拓扑，商在凝聚态阿贝尔群里取）。设 <span class="mx">$S$</span> 是 <strong>Stone</strong> 空间。则</p><div class="mx mx-d">$$Q(S) \;=\; C(S, \mathbb{R})\,\big/\,C(S, \mathbb{R}^{\mathrm{disc}}),$$</div><p>即：到 <span class="mx">$\mathbb{R}$</span> 的连续函数，模去<strong>局部常值</strong>函数。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 凝聚态阿贝尔群里的短正合列</p><div class="mx mx-d">$$0 \longrightarrow \mathbb{R}^{\mathrm{disc}} \longrightarrow \mathbb{R} \longrightarrow Q \longrightarrow 0$$</div><p>给出长正合列</p><div class="mx mx-d">$$0 \to \Gamma(S, \mathbb{R}^{\mathrm{disc}}) \to \Gamma(S, \mathbb{R}) \to \Gamma(S, Q) \to H^{1}_{\mathrm{cond}}(S, \mathbb{R}^{\mathrm{disc}}).$$</div><p>末项为零：<span class="mx">$S$</span> 是 Stone 空间，而 <span class="mx">$\mathbb{R}^{\mathrm{disc}}$</span> 对应的凝聚态阿贝尔群就是<strong>常</strong>凝聚态群 <span class="mx">$\underline{\mathbb{R}}$</span>，由「Stone 空间上常系数零调」得 <span class="mx">$H^{1} = 0$</span> ✓。</p><p>再看前两项：<span class="mx">$\Gamma(S, \mathbb{R}) = \operatorname{Hom}_{\mathrm{Cond}}(S, \mathbb{R}) = C(S, \mathbb{R})$</span> ✓；</p><p><span class="mx">$\Gamma(S, \mathbb{R}^{\mathrm{disc}}) = C(S, \mathbb{R}^{\mathrm{disc}})$</span> —— 映入<strong>离散</strong>空间 <span class="mx">$\mathbb{R}^{\mathrm{disc}}$</span> 的连续映射正是<strong>局部常值</strong>映射 ✓（<span class="mx">$\mathbb{R}^{\mathrm{disc}}$</span> 的每个单点集都是开的，所以连续函数在每个点上局部常值）。</p><p>于是 <span class="mx">$\Gamma(S, Q) = C(S,\mathbb{R})/C(S,\mathbb{R}^{\mathrm{disc}})$</span> ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.condab-quotient-r-disc">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.condab-quotient-r-disc.html#e-imp.condab-quotient-r-disc">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.condab-quotient-r-disc.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

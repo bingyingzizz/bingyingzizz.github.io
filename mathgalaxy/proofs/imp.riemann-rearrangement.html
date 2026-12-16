@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>条件收敛 重排可以任意指定和 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：条件收敛的正负部均发散 + 级数收敛的必要条件 ⟹ Riemann 重排定理。由条件收敛的正负部发散定理，严格正项总和为 +∞ ，严格负项的相反数总和也为 +∞ 。这两个下标池各有无穷多个下标。由级数收敛知 an→0 。把严格正项、严格负项、零项的下标分别按原顺序列出。每次从所在池…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.riemann-rearrangement.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.riemann-rearrangement</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.riemann-rearrangement</code></p>
+  <h1>条件收敛 <span class="mx">$\implies$</span> 重排可以任意指定和</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a> <span class="op">+</span> <a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-rearrangement.html">Riemann 重排定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.conditional-convergence-positive-negative-parts-diverge.html">条件收敛的正负部均发散</a> <span class="an-en" lang="en">Divergence of both parts under conditional convergence</span> <code>thm.conditional-convergence-positive-negative-parts-diverge</code>
+  <div class="an-stm"><p>若实级数 <span class="mx">$\sum u_n$</span> 条件收敛，则其正部级数 <span class="mx">$\sum u_n^+$</span> 与负部级数 <span class="mx">$\sum u_n^-$</span> 的部分和均趋于 <span class="mx">$+\infty$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.series-term-zero.html">级数收敛的必要条件</a> <span class="an-en" lang="en">Terms of a convergent series tend to zero</span> <code>thm.series-term-zero</code>
+  <div class="an-stm"><p>若实级数 <span class="mx">$\sum_{n\ge1}u_n$</span> 收敛，则 <span class="mx">$u_n\to0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.riemann-rearrangement.html">Riemann 重排定理</a> <span class="an-en" lang="en">Riemann rearrangement theorem</span> <code>thm.riemann-rearrangement</code>
+  <div class="an-stm"><p>设实级数 <span class="mx">$\sum a_n$</span> <strong>条件收敛</strong>（收敛但不绝对收敛）。则对任意 <span class="mx">$s\in\overline{\mathbb{R}}$</span>（实数或 <span class="mx">$\pm\infty$</span>），都存在双射 <span class="mx">$\sigma:\mathbb{N}\to\mathbb{N}$</span> 使</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} a_{\sigma(n)}=s$$</div><p>并且存在重排使部分和不存在扩展实极限。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由条件收敛的正负部发散定理，严格正项总和为 <span class="mx">$+\infty$</span>，严格负项的相反数总和也为 <span class="mx">$+\infty$</span>。这两个下标池各有无穷多个下标。由级数收敛知 <span class="mx">$a_n\to0$</span>。把严格正项、严格负项、零项的下标分别按原顺序列出。每次从所在池取最早未使用的下标，每轮末尾若还有零项就取一个。去掉任一有限前缀后，两个严格符号池仍可分别把和抬升或降低任意多。</p><p><strong>有限目标。</strong> 给定 <span class="mx">$s\in\mathbb{R}$</span>，每轮先取正项直至部分和严格大于 <span class="mx">$s$</span>，再取负项直至部分和严格小于 <span class="mx">$s$</span>。各段有限。从第二轮起，各段至少取一项，因此两个符号池以及零项池的每个下标都恰被取一次。每次真正越界时与 <span class="mx">$s$</span> 的距离不超过越界项的绝对值。越界下标互异且 <span class="mx">$a_n\to0$</span>，故这些误差趋于零。相邻停点之间部分和单调，插零时不变，因此全部部分和趋于 <span class="mx">$s$</span>。</p><p><strong>目标 <span class="mx">$+\infty$</span>。</strong> 第 <span class="mx">$k$</span> 轮先至少取一个正项，再取正项直至和严格大于 <span class="mx">$k$</span>，随后恰取一个负项 <span class="mx">$a_{j_k}$</span>。轮末和大于 <span class="mx">$k-|a_{j_k}|$</span>，此下界趋于 <span class="mx">$+\infty$</span>。每轮正项阶段的部分和不低于上轮轮末和，取负项后及插零时不低于本轮轮末和，故全部部分和趋于 <span class="mx">$+\infty$</span>。两池每轮各取至少一项，插零规则亦耗尽零项，所以得到双射。对 <span class="mx">$-a_n$</span> 作此构造得到原级数趋于 <span class="mx">$-\infty$</span> 的重排。</p><p><strong>无扩展实极限。</strong> 第 <span class="mx">$k$</span> 轮取正项使和严格大于 <span class="mx">$k$</span>，再取负项使和严格小于 <span class="mx">$-k$</span>。两段有限且各至少取一项（初始和为零），插零规则不变，因此仍是双射。正负停点分别趋于 <span class="mx">$+\infty$</span> 和 <span class="mx">$-\infty$</span>，故部分和不存在扩展实极限。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两个符号池提供越界所需的项，通项趋零控制有限目标的误差。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.riemann-rearrangement">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.riemann-rearrangement.html#e-imp.riemann-rearrangement">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.riemann-rearrangement.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

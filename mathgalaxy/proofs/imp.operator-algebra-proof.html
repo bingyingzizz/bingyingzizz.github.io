@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>是赋范代数：复合的次乘性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有界线性算子 + 范数 ⟹ 算子乘法的范数不等式。对 x∈ E ， lVert v(ux)rVert≤lVert vrVert lVert uxrVert≤lVert vrVert lVert urVert lVert xrVert , 故 vu 有界且 lVert vurVert…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.operator-algebra-proof.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.operator-algebra-proof</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.operator-algebra-proof</code></p>
+  <h1><span class="mx">$B(E,F)$</span> 是赋范代数：复合的次乘性</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bounded-operator.html">有界线性算子</a> <span class="op">+</span> <a href="../nodes/def.norm.html">范数</a> <span class="op">⟹</span> <a href="../nodes/prop.operator-algebra.html">算子乘法的范数不等式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bounded-operator.html">有界线性算子</a> <span class="an-en" lang="en">Bounded operator and operator norm</span> <code>def.bounded-operator</code>
+  <div class="an-stm"><p>设 <span class="mx">$u : E \to F$</span> 线性。称 <span class="mx">$u$</span> <strong>有界</strong>，若存在 <span class="mx">$C$</span> 使 <span class="mx">$\|u(x)\| \le C\|x\|$</span> 对一切 <span class="mx">$x$</span> 成立。全体记 <span class="mx">$B(E, F)$</span>，并记 <span class="mx">$B(E) := B(E, E)$</span>。定义</p><div class="mx mx-d">$$\|u\| := \sup_{\|x\| \le 1} \|u(x)\| = \sup_{\|x\| = 1} \|u(x)\| = \sup_{x \ne 0} \frac{\|u(x)\|}{\|x\|} ,$$</div><p>它使 <span class="mx">$B(E, F)$</span> 成为赋范空间（<span class="mx">$E = 0$</span> 时约定 <span class="mx">$\|u\| = 0$</span>）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.norm.html">范数</a> <span class="an-en" lang="en">Norm and normed space</span> <code>def.norm</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是 <span class="mx">$\mathbb{K}$</span>（<span class="mx">$\mathbb{K} = \mathbb{R}$</span> 或 <span class="mx">$\mathbb{C}$</span>）上的向量空间。函数 <span class="mx">$\|\cdot\| : E \to [0, +\infty)$</span> 叫<strong>范数</strong>，若</p><ol><li value="1"><span class="mx">$\|x\| = 0 \iff x = 0$</span>；</li><li value="2"><span class="mx">$\|\lambda x\| = |\lambda|\,\|x\|$</span>；</li><li value="3"><span class="mx">$\|x + y\| \le \|x\| + \|y\|$</span>。</li></ol><p>带范数的空间叫<strong>赋范空间</strong>。只满足 2、3（允许非零元素有零范数）叫<strong>半范数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.operator-algebra.html">算子乘法的范数不等式</a> <span class="an-en" lang="en">Submultiplicativity of the operator norm</span> <code>prop.operator-algebra</code>
+  <div class="an-stm"><p>设 <span class="mx">$u \in B(E, F)$</span>，<span class="mx">$v \in B(F, G)$</span>。则 <span class="mx">$v \circ u \in B(E, G)$</span> 且</p><div class="mx mx-d">$$\|v \circ u\| \le \|v\| \, \|u\| .$$</div><p>特别地 <span class="mx">$B(E)$</span> 是<strong>赋范代数</strong>（乘法连续）；<span class="mx">$E \ne \{0\}$</span> 时 <span class="mx">$\|\mathrm{id}\| = 1$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对 <span class="mx">$x\in E$</span>，</p><div class="mx mx-d">$$\lVert v(ux)\rVert\le\lVert v\rVert\,\lVert ux\rVert\le\lVert v\rVert\,\lVert u\rVert\,\lVert x\rVert ,$$</div><p>故 <span class="mx">$vu$</span> 有界且 <span class="mx">$\lVert vu\rVert\le\lVert v\rVert\lVert u\rVert$</span>（右边是 <span class="mx">$\lVert vu\rVert$</span> 的定义下确界的一个上界）。</p><p>乘法连续性：</p><div class="mx mx-d">$$\lVert v_1u_1-v_2u_2\rVert\le\lVert v_1\rVert\lVert u_1-u_2\rVert+\lVert v_1-v_2\rVert\lVert u_2\rVert ,$$</div><p>故 <span class="mx">$(u,v)\mapsto vu$</span> 连续。</p><p><span class="mx">$B(E)$</span> 含单位 <span class="mx">$\mathrm{id}$</span>，<span class="mx">$E\ne\{0\}$</span> 时 <span class="mx">$\lVert\mathrm{id}\rVert=1$</span>，故是赋范代数。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>完整证明见本条边；节点注只保留动机与缺口。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.operator-algebra-proof">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.operator-algebra.html#e-imp.operator-algebra-proof">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.operator-algebra-proof.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

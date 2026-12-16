@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cartesian-set-product · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：笛卡尔积存在 ⟹ 笛卡尔积是集合范畴的积。由 thm.product， X× Y 存在且带投影 π1,π2 。给定 f:Z→ X 、 g:Z→ Y ，令 h(z)=(f(z),g(z)) ，则 π1∘ h=f 、 π2∘ h=g 。若 h' 也满足，则对每个 z ， h'(z) 的…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cartesian-set-product.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.limit.html#proofs">图与极限</a><span class="sep">›</span><span aria-current="page">imp.cartesian-set-product</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cartesian-set-product</code></p>
+  <h1><a href="../nodes/thm.product.html">笛卡尔积存在</a> <span class="op">⟹</span> <a href="../nodes/prop.cartesian-product-is-set-product.html">笛卡尔积是集合范畴的积</a></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.product.html">笛卡尔积存在</a> <span class="op">⟹</span> <a href="../nodes/prop.cartesian-product-is-set-product.html">笛卡尔积是集合范畴的积</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.product.html">笛卡尔积存在</a> <span class="an-en" lang="en">Cartesian product</span> <code>thm.product</code>
+  <div class="an-stm"><p>任给两个集合，全体有序对构成一个集合：</p><div class="mx mx-d">$$\forall A \forall B \exists C \forall z [ z \in C \leftrightarrow  \exists a \in A, \exists b \in B, z = (a, b) ]$$</div><p>记作 <span class="mx">$A \times B = \{ (a, b) : a \in A, b \in B \}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cartesian-product-is-set-product.html">笛卡尔积是集合范畴的积</a> <span class="an-en" lang="en">Cartesian product is the product in Set</span> <code>prop.cartesian-product-is-set-product</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbf{Set}$</span> 中，<strong>范畴论积就是笛卡尔积</strong>：积对象是 <span class="mx">$X\times Y$</span>，两条投影 <span class="mx">$\pi_1,\pi_2$</span> 是两个分量映射。 对任意集合 <span class="mx">$Z$</span> 与函数 <span class="mx">$f:Z\to X$</span>、<span class="mx">$g:Z\to Y$</span>，配对映射 <span class="mx">$\langle f,g\rangle:Z\to X\times Y$</span>（<span class="mx">$z\mapsto(f(z),g(z))$</span>）是唯一使 <span class="mx">$\pi_1\circ\langle f,g\rangle=f$</span>、<span class="mx">$\pi_2\circ\langle f,g\rangle=g$</span> 的映射。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="thm.product" href="#" title="thm.product">笛卡尔积存在</a>，<span class="mx">$X\times Y$</span> 存在且带投影 <span class="mx">$\pi_1,\pi_2$</span>。给定 <span class="mx">$f:Z\to X$</span>、<span class="mx">$g:Z\to Y$</span>，令 <span class="mx">$h(z)=(f(z),g(z))$</span>，则 <span class="mx">$\pi_1\circ h=f$</span>、<span class="mx">$\pi_2\circ h=g$</span>。若 <span class="mx">$h'$</span> 也满足，则对每个 <span class="mx">$z$</span>，<span class="mx">$h'(z)$</span> 的两个分量分别为 <span class="mx">$f(z),g(z)$</span>，故 <span class="mx">$h'=h$</span>。这正是积的泛性质，故 <span class="mx">$\mathbf{Set}$</span> 中的积就是笛卡尔积。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cartesian-set-product">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cartesian-product-is-set-product.html#e-imp.cartesian-set-product">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.limit.html#proofs">图与极限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cartesian-set-product.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

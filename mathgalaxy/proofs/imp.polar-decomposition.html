@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谱定理 极分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：谱定理（矩阵版） ⟹ 极分解。① 构造 P 。 A^A 是半正定 Hermite 矩阵，故正规；由谱定理（矩阵版）存在酉 V 与实对角 μ = diag(μ1, …, μn) 使 A^A = Vμ V^ ，且 μi ≥ 0 （半正定性： ⟨ A^Ax, x⟩ = |Ax|^2 ≥…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.polar-decomposition.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.polar-decomposition</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.polar-decomposition</code></p>
+  <h1>谱定理 <span class="mx">$\Longrightarrow$</span> 极分解</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.spectral-matrix.html">谱定理（矩阵版）</a> <span class="op">⟹</span> <a href="../nodes/thm.polar-decomposition.html">极分解</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.spectral-matrix.html">谱定理（矩阵版）</a> <span class="an-en" lang="en">Spectral Theorem (Matrices)</span> <code>thm.spectral-matrix</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把两条已有的算子版谱定理（<a class="pn-xlink" data-xlink="thm.spectral-theorem" href="#" title="thm.spectral-theorem">谱定理（实对称）</a> 实对称、<a class="pn-xlink" data-xlink="cor.spectral-normal" href="#" title="cor.spectral-normal">谱定理（复正规）</a> 复正规）落到<strong>矩阵</strong>上，并给出精确的充要条件。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.polar-decomposition.html">极分解</a> <span class="an-en" lang="en">Polar Decomposition</span> <code>thm.polar-decomposition</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：复数可以写成 <span class="mx">$z = e^{i\theta}\lvert z\rvert$</span>（方向 <span class="mx">$\times$</span> 长度）。矩阵也有同款分解：<strong>酉（方向）<span class="mx">$\times$</span> 半正定（长度）</strong>。</p><p>设 <span class="mx">$A \in M_{n}(\mathbb{C})$</span>。则存在酉矩阵 <span class="mx">$U$</span> 与<strong>半正定</strong> Hermite 矩阵 <span class="mx">$P$</span> 使</p><div class="mx mx-d">$$A = UP ,$$</div><p>且 <span class="mx">$P$</span> 由 <span class="mx">$A$</span> 唯一确定（<span class="mx">$P = \sqrt{A^{*}A}$</span>）；若 <span class="mx">$A$</span> 可逆，则 <span class="mx">$U$</span> 也唯一，且 <span class="mx">$P$</span> 正定。</p><p><strong>另一种次序</strong>：同样有 <span class="mx">$A = P'U'$</span>，其中 <span class="mx">$P' = \sqrt{AA^{*}}$</span> 半正定、<span class="mx">$U'$</span> 酉。</p><p><strong>与 SVD 的关系</strong>：把 <span class="mx">$P$</span> 对角化（<span class="mx">$P = V\Sigma V^{*}$</span>）即得 <span class="mx">$A = (UV)\Sigma V^{*}$</span> —— 这正是奇异值分解；<span class="mx">$\Sigma$</span> 的对角元就是<strong>奇异值</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 构造 <span class="mx">$P$</span></strong>。<span class="mx">$A^{*}A$</span> 是半正定 Hermite 矩阵，故正规；由谱定理（矩阵版）存在酉 <span class="mx">$V$</span> 与实对角 <span class="mx">$\mu = \operatorname{diag}(\mu_{1}, \ldots, \mu_{n})$</span> 使 <span class="mx">$A^{*}A = V\mu V^{*}$</span>，且 <span class="mx">$\mu_{i} \ge 0$</span>（半正定性：<span class="mx">$\langle A^{*}Ax, x\rangle = \|Ax\|^{2} \ge 0$</span>）。令 <span class="mx">$P := V\operatorname{diag}(\sqrt{\mu_{1}}, \ldots, \sqrt{\mu_{n}})V^{*}$</span>，则 <span class="mx">$P$</span> 半正定 Hermite 且 <span class="mx">$P^{2} = A^{*}A$</span>。</p><p><strong>② 唯一性</strong>。若 <span class="mx">$Q$</span> 半正定 Hermite 且 <span class="mx">$Q^{2} = A^{*}A$</span>，把 <span class="mx">$Q$</span> 谱分解为 <span class="mx">$Q = W\operatorname{diag}(\nu_{i})W^{*}$</span>（<span class="mx">$\nu_{i} \ge 0$</span>），则 <span class="mx">$Q^{2} = W\operatorname{diag}(\nu_{i}^{2})W^{*} = A^{*}A$</span>。谱分解的谱值唯一，故 <span class="mx">$\nu_{i}^{2} = \mu_{i}$</span>、<span class="mx">$\nu_{i} = \sqrt{\mu_{i}}$</span>；在重特征值上 <span class="mx">$Q$</span> 与 <span class="mx">$A^{*}A$</span> 可同时对角化，于是 <span class="mx">$Q = P$</span>。</p><p><strong>③ <span class="mx">$A$</span> 可逆时</strong>。令 <span class="mx">$U := AP^{-1}$</span>。则 <span class="mx">$U^{*}U = P^{-1}A^{*}AP^{-1} = P^{-1}P^{2}P^{-1} = I$</span>，故 <span class="mx">$U$</span> 酉，且 <span class="mx">$A = UP$</span>；<span class="mx">$P$</span> 正定（<span class="mx">$A$</span> 可逆时 <span class="mx">$A^{*}A$</span> 正定，<span class="mx">$\mu_{i} &gt; 0$</span>）。</p><p><strong>④ <span class="mx">$A$</span> 奇异时</strong>。由 <span class="mx">$\|Px\|^{2} = \langle A^{*}Ax, x\rangle = \|Ax\|^{2}$</span> 得 <span class="mx">$\ker P = \ker A$</span>。在 <span class="mx">$\operatorname{im}P$</span> 上定义 <span class="mx">$U(Px) := Ax$</span>：若 <span class="mx">$Px = 0$</span> 则 <span class="mx">$Ax = 0$</span>，故良定义；且 <span class="mx">$\|U(Px)\| = \|Ax\| = \|Px\|$</span>，故 <span class="mx">$U$</span> 是 <span class="mx">$\operatorname{im}P \to \operatorname{im}A$</span> 的等距。把 <span class="mx">$U$</span> 延拓为酉映射：取 <span class="mx">$\operatorname{im}P$</span> 的标准正交基并延拓到全空间，令 <span class="mx">$U$</span> 把 <span class="mx">$(\operatorname{im}P)^{\perp} = \ker P$</span> 等距地送到 <span class="mx">$(\operatorname{im}A)^{\perp}$</span>（两边维数都等于 <span class="mx">$n - \operatorname{rank}A$</span>）。于是 <span class="mx">$U$</span> 酉且 <span class="mx">$A = UP$</span>；<span class="mx">$P$</span> 仍唯一，<span class="mx">$U$</span> 在 <span class="mx">$\ker A$</span> 上不唯一。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.polar-decomposition">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.polar-decomposition.html#e-imp.polar-decomposition">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.polar-decomposition.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

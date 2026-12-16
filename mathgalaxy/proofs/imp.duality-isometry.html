@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.duality-isometry · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：对偶配对 φ_g + 共轭指数 ⟹ 对偶等距：范数相等。证明的要点是构造一个把 φg 的范数顶满的 f 。 q &lt; ∞ 时：由 Hölder 已有 |φg| ≤ |g|q ；反向取 f := frac|g|^q-…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.duality-isometry.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.lp.html#proofs">L^p 空间</a><span class="sep">›</span><span aria-current="page">imp.duality-isometry</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.duality-isometry</code></p>
+  <h1><a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> <span class="op">+</span> <a href="../nodes/def.conjugate-exponents.html">共轭指数</a> <span class="op">⟹</span> <a href="../nodes/prop.duality-isometry.html">对偶等距：范数相等</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> <span class="op">+</span> <a href="../nodes/def.conjugate-exponents.html">共轭指数</a> <span class="op">⟹</span> <a href="../nodes/prop.duality-isometry.html">对偶等距：范数相等</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> <span class="an-en" lang="en">Dual pairing</span> <code>def.duality-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 共轭，<span class="mx">$g \in L^q$</span>。定义 <span class="mx">$L^p$</span> 上的线性泛函</p><div class="mx mx-d">$$\varphi_g(f) := \int f g \, d\mu$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.conjugate-exponents.html">共轭指数</a> <span class="an-en" lang="en">Conjugate exponents</span> <code>def.conjugate-exponents</code>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p \le \infty$</span>。称 <span class="mx">$q$</span> 是 <span class="mx">$p$</span> 的<strong>共轭指数</strong>，当且仅当</p><div class="mx mx-d">$$\frac{1}{p} + \frac{1}{q} = 1$$</div><p>（约定 <span class="mx">$1/\infty = 0$</span>，于是 <span class="mx">$p = 1$</span> 对应 <span class="mx">$q = \infty$</span>，<span class="mx">$p = \infty$</span> 对应 <span class="mx">$q = 1$</span>。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.duality-isometry.html">对偶等距：范数相等</a> <span class="an-en" lang="en">Isometry</span> <code>prop.duality-isometry</code>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 共轭。则</p><ul><li>若 <span class="mx">$1 \le q &lt; \infty$</span>，<span class="mx">$g \in L^q$</span>，就有 <span class="mx">$\|\varphi_g\| = \|g\|_q$</span>；</li><li>若 <span class="mx">$\mu$</span> 是<strong>半有限</strong>的，<span class="mx">$q = \infty$</span> 时同样成立。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>证明的要点是<strong>构造一个把 <span class="mx">$\varphi_g$</span> 的范数顶满的 <span class="mx">$f$</span></strong>。</p><p><strong><span class="mx">$q &lt; \infty$</span> 时</strong>：由 Hölder 已有 <span class="mx">$\|\varphi_g\| \le \|g\|_q$</span>；反向取</p><div class="mx mx-d">$$f := \frac{|g|^{q-1} \operatorname{sgn} g}{\|g\|_q^{\,q-1}}$$</div><p>直接算得 <span class="mx">$\|f\|_p^p = \dfrac{\int |g|^q}{\int |g|^q} = 1$</span>，于是</p><div class="mx mx-d">$$\|\varphi_g\| \ge \int fg = \|g\|_q$$</div><p><strong><span class="mx">$q = 1$</span> 时</strong>取 <span class="mx">$f = \operatorname{sgn} g$</span>（范数 1），得 <span class="mx">$\int fg = \|g\|_1$</span>。</p><p><strong><span class="mx">$q = \infty$</span> 时</strong>要用到半有限性：对任意 <span class="mx">$\varepsilon &gt; 0$</span>，集合 <span class="mx">$A = \{|g(x)| &gt; \|g\|_\infty - \varepsilon\}$</span> 有正测度；由半有限性取 <span class="mx">$B \subseteq A$</span> 使 <span class="mx">$0 &lt; \mu(B) &lt; \infty$</span>，令</p><div class="mx mx-d">$$f := \mu(B)^{-1} \chi_B \operatorname{sgn} g$$</div><p>则 <span class="mx">$\|f\|_1 = 1$</span> 而 <span class="mx">$\|\varphi_g\| \ge \int fg = \dfrac{1}{\mu(B)} \int_B |g| \ge \|g\|_\infty - \varepsilon$</span>。由 <span class="mx">$\varepsilon$</span> 任意即得。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.duality-isometry">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.duality-isometry.html#e-imp.duality-isometry">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.lp.html#proofs">L^p 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.duality-isometry.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

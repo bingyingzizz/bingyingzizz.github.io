@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可积的定义 保序与绝对值不等式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Riemann 可积 ⟹ 积分的保序与估计。保序：设 f ≤ g 处处成立。 对每个分割 P 与每个标记 ξ 都有 S(f, P, ξ) ≤ S(g, P, ξ) ，令 |P| → 0 得 ∫ f ≤ ∫ g 。 特别地 f ≥ 0 ⟹ ∫ f ≥ 0 。 绝对值：由 |f| =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.integral-order.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.riemann.html#proofs">Riemann 积分</a><span class="sep">›</span><span aria-current="page">imp.integral-order</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.integral-order</code></p>
+  <h1>可积的定义 <span class="mx">$\implies$</span> 保序与绝对值不等式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="op">⟹</span> <a href="../nodes/prop.integral-order.html">积分的保序与估计</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="an-en" lang="en">Riemann Integrable Function</span> <code>def.riemann-integrable</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。称 <span class="mx">$f$</span> <strong>Riemann 可积</strong>，当且仅当存在实数 <span class="mx">$I$</span> 使</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists \delta &gt; 0 :\ \|P\| &lt; \delta \implies \bigl| S(f, P, \xi) - I \bigr| &lt; \varepsilon$$</div><p>对<strong>任意</strong>分割 <span class="mx">$P$</span> 与<strong>任意</strong>标记 <span class="mx">$\xi$</span> 成立。此时 <span class="mx">$I$</span> 唯一，记作</p><div class="mx mx-d">$$I = \int_a^b f = \int_a^b f(x)\,dx$$</div><p>约定 <span class="mx">$\int_b^a f := -\int_a^b f$</span>，<span class="mx">$\int_a^a f := 0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integral-order.html">积分的保序与估计</a> <span class="an-en" lang="en">Monotonicity and Estimates for Integrals</span> <code>prop.integral-order</code>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在 <span class="mx">$[a, b]$</span> 上可积。</p><ul><li><strong>保序</strong>：若 <span class="mx">$f(x) \le g(x)$</span> 处处成立，则 <span class="mx">$\int_a^b f \le \int_a^b g$</span>；特别地 <span class="mx">$f \ge 0 \implies \int_a^b f \ge 0$</span>。</li><li><strong>绝对值</strong>：<span class="mx">$|f|$</span> 可积，且</li></ul><div class="mx mx-d">$$\Bigl| \int_a^b f \Bigr| \le \int_a^b |f|$$</div><ul><li><strong>基本估计</strong>：若 <span class="mx">$|f(x)| \le M$</span> 处处成立，则 <span class="mx">$\bigl| \int_a^b f \bigr| \le M\,(b - a)$</span>。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>保序</strong>：设 <span class="mx">$f \le g$</span> 处处成立。</p><p>对每个分割 <span class="mx">$P$</span> 与每个标记 <span class="mx">$\xi$</span> 都有 <span class="mx">$S(f, P, \xi) \le S(g, P, \xi)$</span>，令 <span class="mx">$\|P\| \to 0$</span> 得 <span class="mx">$\int f \le \int g$</span>。</p><p>特别地 <span class="mx">$f \ge 0 \implies \int f \ge 0$</span>。</p><p><strong>绝对值</strong>：由 <span class="mx">$|f| = f^{+} + f^{-}$</span>，其中 <span class="mx">$f^{+} := \max(f, 0)$</span>、<span class="mx">$f^{-} := \max(-f, 0)$</span> 都是「连续函数与 <span class="mx">$f$</span> 的复合」，可积（用振幅判据：<span class="mx">$\omega(|f|) \le \omega(f)$</span> 逐段成立）。</p><p>又 <span class="mx">$-|f| \le f \le |f|$</span>，由保序性得</p><div class="mx mx-d">$$-\int |f| \le \int f \le \int |f| \quad\Longrightarrow\quad \Bigl| \int_a^b f \Bigr| \le \int_a^b |f|$$</div><p><strong>基本估计</strong>：<span class="mx">$|f| \le M$</span> 时由保序性 <span class="mx">$\int |f| \le \int M = M(b - a)$</span>，配合上一条即得。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><span class="mx">$\omega(|f|) \le \omega(f)$</span> 是逐段证明的：<span class="mx">$\sup |f| - \inf |f| \le \sup f - \inf f$</span>（反向三角不等式）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.integral-order">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.integral-order.html#e-imp.integral-order">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.riemann.html#proofs">Riemann 积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.integral-order.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

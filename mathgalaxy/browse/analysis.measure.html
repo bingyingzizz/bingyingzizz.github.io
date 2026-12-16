@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>测度的构造（Constructing Measures）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="测度的构造 / Constructing Measures：20 个概念。造出「测度」这个对象本身：预测度 → 外测度 → Carathéodory 扩张 → 完备化与唯一性 → Lebesgue–Stieltjes 测度。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.measure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis-measure">实变函数</a><span class="sep">›</span><span aria-current="page">测度的构造</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1C86B0">
+  <p class="eyebrow">实变函数 · Functions of a Real Variable · 星团 cluster</p>
+  <h1>测度的构造 <span lang="en">Constructing Measures</span></h1>
+  <p class="lede">造出「测度」这个对象本身：预测度 → 外测度 → Carathéodory 扩张 → 完备化与唯一性 → Lebesgue–Stieltjes 测度。</p>
+  <p class="at-meta"><code>analysis.measure</code> · 20 个概念 concepts · 9 个证明页 proof pages ·
+    <a href="../#c=analysis.measure">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.measure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.measure.html">测度</a><span class="an-en" lang="en">Measure</span><code>def.measure</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{M}$</span> 是 <span class="mx">$X$</span> 上的 <span class="mx">$\sigma$</span>代数。函数 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> 是一个<strong>测度</strong>，当且仅当</p><ul><li><strong>(i)</strong>　<span class="mx">$\mu(\emptyset) = 0$</span></li><li><strong>(ii) 可数可加</strong>：若 <span class="mx">$\{E_{j}\}$</span> 是 <span class="mx">$\mathcal{M}$</span> 中两两不交的集合列，则</li></ul><div class="mx mx-d">$$\mu( \bigcup_{j=1}^{\infty} E_j ) = \sum_{j=1}^{\infty} \mu(E_j)$$</div><p><span class="mx">$(X, \mathcal{M}, \mu )$</span> 称为<strong>测度空间</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> · <a href="../nodes/def.extended-real.html">扩充实数 [−∞,+∞]</a></p>
+</li>
+<li class="an" id="def.outer-measure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.outer-measure.html">外测度</a><span class="an-en" lang="en">Outer measure</span><code>def.outer-measure</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是集合（不要求非空：空集时幂集只有空集，三条公理照样成立）。函数 <span class="mx">$\mu^* : \mathcal{P}(X) \to [0, +\infty]$</span> 是一个<strong>外测度</strong>，当且仅当</p><ul><li><span class="mx">$\mu^*(\emptyset) = 0$</span></li><li><strong>单调</strong>：<span class="mx">$A \subseteq B \implies \mu^*(A) \le \mu^*(B)$</span></li><li><strong>可数次可加</strong>：<span class="mx">$\mu^*( \bigcup_{j=1}^{\infty} A_j ) \le \sum_{j=1}^{\infty} \mu^*(A_j)$</span></li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power-set.html">幂集 𝒫(X)</a> · <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/def.extended-real.html">扩充实数 [−∞,+∞]</a></p>
+</li>
+<li class="an" id="def.caratheodory-measurable">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.caratheodory-measurable.html">μ*-可测集</a><span class="an-en" lang="en">Carathéodory measurable set</span><code>def.caratheodory-measurable</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的外测度。<span class="mx">$A \subseteq X$</span> 称为 <strong><span class="mx">$\mu^{*}$</span>-可测的</strong>，当且仅当 <span class="mx">$A$</span> 把每个集合都「干净地切成两块」：</p><div class="mx mx-d">$$\mu^*(E) = \mu^*(E \cap A) + \mu^*(E \cap A^c)\quad  \forall E \subseteq X$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.outer-measure.html">外测度</a></p>
+</li>
+<li class="an" id="def.finitely-additive">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.finitely-additive.html">有限可加测度</a><span class="an-en" lang="en">Finitely additive</span><code>def.finitely-additive</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mu$</span> 只满足 (i) 与<strong>有限</strong>可加性：</p><div class="mx mx-d">$$A, B \in \mathcal{M},\ A \cap B = \emptyset \implies \mu(A \cup B) = \mu(A) + \mu(B)$$</div><p>（由归纳，可推到任意有限多个不交集合），</p><p>则 <span class="mx">$\mu$</span> 称为<strong>有限可加测度</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.lebesgue-stieltjes">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lebesgue-stieltjes.html">Lebesgue–Stieltjes 测度</a><span class="an-en" lang="en">Lebesgue–Stieltjes</span><code>def.lebesgue-stieltjes</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>由递增右连续函数 <span class="mx">$F$</span> 按上一条定理得到的 Borel 测度 <span class="mx">$\mu_F$</span> 称为 <strong><span class="mx">$F$</span> 的 Lebesgue–Stieltjes 测度</strong>。</p><p>特别地，取 <span class="mx">$F(x) = x$</span>，得到的 <span class="mx">$\mu _F$</span> 就是 <span class="mx">$\mathbb{R}$</span> 上的 <strong>Lebesgue 测度</strong> <span class="mx">$m$</span>：</p><div class="mx mx-d">$$m( (a, b] ) = b - a$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.borel.html">Borel σ-代数</a></p>
+</li>
+<li class="an" id="def.measure-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a><span class="an-en" lang="en">Sigma-finite</span><code>def.measure-space</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间。</p><ul><li><strong>有限</strong>：<span class="mx">$\mu(X) &lt; \infty$</span></li><li><strong><span class="mx">$\sigma$</span>有限</strong>：<span class="mx">$X$</span> 能写成可数个测度有限的集合之并：<span class="mx">$X = \bigcup_{j=1}^{\infty} E_j, \quad  \mu(E_j) &lt; \infty$</span></li><li><strong>半有限</strong>：每个无穷测度的集合里都藏着正有限测度的子集：</li></ul><div class="mx mx-d">$$\forall E \in \mathcal{M}, \mu(E) = \infty \implies \exists F \subseteq E, F \in \mathcal{M}, 0 &lt; \mu(F) &lt; \infty$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.null-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.null-set.html">零集与完备</a><span class="an-en" lang="en">Null set</span><code>def.null-set</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间，<span class="mx">$E \in \mathcal{M}$</span>。</p><p>若 <span class="mx">$\mu(E) = 0$</span>，则称 <span class="mx">$E$</span> 是 <strong><span class="mx">$\mu$</span>零集</strong>（<span class="mx">$\mu -null set$</span>）。</p><p>若<strong>零集的每个子集都可测</strong>：</p><div class="mx mx-d">$$\forall E \in \mathcal{M}, \forall F \subseteq E : \mu(E) = 0 \implies F \in \mathcal{M}$$</div><p>则称 <span class="mx">$\mu$</span>（或这个测度空间）<strong>完备</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.premeasure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.premeasure.html">预测度</a><span class="an-en" lang="en">Premeasure</span><code>def.premeasure</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{M}$</span> 只是一个<strong>环</strong>（不必是 <span class="mx">$\sigma$</span>代数），而 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> 仍满足测度的两条：</p><div class="mx mx-d">$$\mu(\emptyset) = 0, \quad E_j \cap E_k = \emptyset\ (j \ne k),\ \bigcup_j E_j \in \mathcal{M} \implies \mu\Bigl(\bigcup_j E_j\Bigr) = \sum_j \mu(E_j)$$</div><p>则称 <span class="mx">$\mu$</span> 是 <span class="mx">$\mathcal{M}$</span> 上的<strong>预测度</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.set-ring.html">环与代数</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.radon-measure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.radon-measure.html">Radon 测度</a><span class="an-en" lang="en">Radon measure</span><code>def.radon-measure</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是局部紧 Hausdorff 空间。<span class="mx">$X$</span> 上的 <strong>Radon 测度</strong> 是 Borel 测度 <span class="mx">$\mu$</span>，满足：</p><ol><li value="1"><strong>局部有限</strong>：每个 <span class="mx">$x \in X$</span> 有开邻域 <span class="mx">$U$</span> 使 <span class="mx">$\mu(U) &lt; \infty$</span>（局部紧 Hausdorff 上等价于紧集上有限）。</li><li value="2"><strong>外正则</strong>：对每个 Borel 集 <span class="mx">$E$</span>，<span class="mx">$\mu(E) = \inf\{\mu(U) : E \subseteq U,\ U\ \text{开}\}$</span>。</li><li value="3"><strong>开集上内正则</strong>：对每个开集 <span class="mx">$U$</span>，<span class="mx">$\mu(U) = \sup\{\mu(K) : K \subseteq U,\ K\ \text{紧}\}$</span>。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="prop.measure-basic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.measure-basic.html">测度的基本性质</a><span class="an-en" lang="en">Basic properties of measures</span><code>prop.measure-basic</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间，以下集合都取自 <span class="mx">$\mathcal{M}$</span>。</p><ul><li><strong>(a) 单调</strong>：<span class="mx">$E \subseteq F \implies \mu(E) \le \mu(F)$</span></li><li><strong>(b) 次可加</strong>：<span class="mx">$\mu( \bigcup_j E_j ) \le \sum_j \mu(E_j)$</span>（不要求不交）</li><li><strong>(c) 下连续</strong>：<span class="mx">$E_1 \subseteq E_2 \subseteq \cdots \implies \mu( \bigcup_j E_j ) = \lim_{j\to\infty} \mu(E_j)$</span></li><li><strong>(d) 上连续</strong>：<span class="mx">$\mu(E_1) &lt; \infty, \quad  E_1 \supseteq E_2 \supseteq \cdots \implies \mu( \bigcap_j E_j ) = \lim_{j\to\infty} \mu(E_j)$</span></li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.measure.html">测度</a> <a class="pf" href="../proofs/imp.measure-props.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.ae">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ae.html">几乎处处</a><span class="an-en" lang="en">Almost everywhere</span><code>def.ae</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu)$</span> 是测度空间。称一个关于点 <span class="mx">$x$</span> 的命题 <span class="mx">$P(x)$</span> <strong>几乎处处成立</strong>（记 a.e.），当且仅当</p><div class="mx mx-d">$$\exists E \in \mathcal{M}:\ \mu(E) = 0\ \wedge \ \forall x \in X \setminus E,\ P(x) .$$</div><p>即：<strong>失败点集包含在某个可测零集中</strong>（它本身未必可测 —— 非完备空间里 Cantor 集的非 Borel 子集就是反例；完备化之后两者才等价）。</p><p>常见的用法：<span class="mx">$f = g$</span> a.e.（<span class="mx">$\{f \ne g\}$</span> 是零集）、<span class="mx">$f_n \to f$</span> a.e.（不收敛的点是零集）、<span class="mx">$F' = 0$</span> a.e.。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.null-set.html">零集与完备</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.semifinite-part">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.semifinite-part.html">半有限部分</a><span class="an-en" lang="en">The semifinite part of a measure</span><code>def.semifinite-part</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间。定义</p><div class="mx mx-d">$$\mu_0(E) := \sup \{ \mu(F) : F \subseteq E, F \in \mathcal{M}, \mu(F) &lt; \infty \}$$</div><p>则 <span class="mx">$\mu _{0}$</span> 称为 <span class="mx">$\mu$</span> 的<strong>半有限部分</strong>，它是一个半有限测度，且 <span class="mx">$\mu _{0} \le \mu$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a></p>
+</li>
+<li class="an" id="prop.ls-premeasure">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ls-premeasure.html">F 给出的预测度</a><span class="an-en" lang="en">The premeasure given by a monotone function</span><code>prop.ls-premeasure</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span> 是<strong>递增</strong>且<strong>右连续</strong>的函数。在半开区间的全体上定义</p><div class="mx mx-d">$$\mu_0( (a, b] ) = F(b) - F(a)$$</div><p>（并规定 <span class="mx">$\mu _{0}(\emptyset ) = 0$</span>，扩充到由这些区间做有限不交并得到的<strong>环</strong> <span class="mx">$\mathfrak{A}$</span> 上（它不含 <span class="mx">$\mathbb{R}$</span>、对补集不封闭 —— 是环不是代数）。）则 <span class="mx">$\mu _{0}$</span> 是 <span class="mx">$\mathfrak{A}$</span> 上的一个<strong>预测度</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.premeasure.html">预测度</a> + <a href="../nodes/def.fundamental-class.html">基本类</a> <a class="pf" href="../proofs/imp.ls-premeasure.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.premeasure.html">预测度</a> · <a href="../nodes/def.fundamental-class.html">基本类</a></p>
+</li>
+<li class="an" id="prop.outer-measure-induced">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.outer-measure-induced.html">由预测度诱导外测度</a><span class="an-en" lang="en">Outer measure induced by a premeasure</span><code>prop.outer-measure-induced</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{E} \subseteq \mathcal{P}(X)$</span>，<span class="mx">$\emptyset \in \mathcal{E}$</span>，<span class="mx">$X \in \mathcal{E}$</span>，<span class="mx">$\rho : \mathcal{E} \to [0, +\infty ]$</span> 满足 <span class="mx">$\rho (\emptyset ) = 0$</span>。</p><p>对 <span class="mx">$A \subseteq X$</span> 定义</p><div class="mx mx-d">$$\mu^*(A) := \inf \{ \sum_{j=1}^{\infty} \rho(E_j) : E_j \in \mathcal{E}, A \subseteq \bigcup_{j=1}^{\infty} E_j \}$$</div><p>（用 <span class="mx">$\mathcal{E}$</span> 中可数个集合覆盖 <span class="mx">$A$</span>，取下确界。）则 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的一个<strong>外测度</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.premeasure.html">预测度</a> <a class="pf" href="../proofs/imp.premeasure-to-outer.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.premeasure.html">预测度</a></p>
+</li>
+<li class="an" id="thm.caratheodory">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.caratheodory.html">Carathéodory 定理</a><span class="an-en" lang="en">Carathéodory's extension theorem</span><code>thm.caratheodory</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的外测度，<span class="mx">$\mathcal{M}$</span> 是全体 <span class="mx">$\mu^{*}$</span>-可测集。则</p><ol><li value="1"><strong><span class="mx">$\mathcal{M}$</span> 是一个 <span class="mx">$\sigma$</span>代数</strong>；</li><li value="2"><strong><span class="mx">$\mu^*|_\mathcal{M}$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的一个测度</strong>（即 <span class="mx">$\mu^{*}$</span> 在 <span class="mx">$\mathcal{M}$</span> 上真的可加）；</li><li value="3">这个测度是<strong>完备</strong>的。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.outer-measure.html">外测度</a> + <a href="../nodes/def.caratheodory-measurable.html">μ*-可测集</a> <a class="pf" href="../proofs/imp.outer-carath.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.outer-measure.html">外测度</a> · <a href="../nodes/def.caratheodory-measurable.html">μ*-可测集</a></p>
+</li>
+<li class="an" id="thm.completion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.completion.html">完备化定理</a><span class="an-en" lang="en">Completion</span><code>thm.completion</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间。令</p><div class="mx mx-d">$$\mathcal{N} = \{ N \in \mathcal{M} : \mu(N) = 0 \}$$</div><div class="mx mx-d">$$\bar{\mathcal{M}} = \{ E \cup F : E \in \mathcal{M},\ F \subseteq N,\ N \in \mathcal{N} \}$$</div><p>则</p><ol><li value="1"><span class="mx">$\bar{\mathcal{M}}$</span> 是一个 <span class="mx">$\sigma$</span>代数，且 <span class="mx">$\mathcal{M} \subseteq \bar{\mathcal{M}}$</span>；</li><li value="2">令 <span class="mx">$\bar{\mu}(E \cup F) := \mu(E)$</span>，它是 <span class="mx">$\bar{\mathcal{M}}$</span> 上良定义的测度；</li><li value="3"><span class="mx">$(X, \bar{\mathcal{M}}, \bar{\mu})$</span> 是<strong>完备</strong>测度空间，称为 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 的<strong>完备化</strong>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.null-set.html">零集与完备</a> <a class="pf" href="../proofs/imp.completion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.null-set.html">零集与完备</a></p>
+</li>
+<li class="an" id="prop.caratheodory-extension">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.caratheodory-extension.html">预测度还原</a><span class="an-en" lang="en">The Carathéodory extension agrees with the premeasure</span><code>prop.caratheodory-extension</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span> 是<strong>代数</strong>，<span class="mx">$\mu _{0}$</span> 是 <span class="mx">$\mathfrak{A}$</span> 上的<strong>预测度</strong>，<span class="mx">$\mu^{*}$</span> 是由 <span class="mx">$\mu _{0}$</span> 诱导的外测度（按上一条命题，取 <span class="mx">$\mathcal{E} = \mathfrak{A}$</span>、<span class="mx">$\rho = \mu _{0}$</span>）。</p><p>则</p><ol><li value="1"><span class="mx">$\mu^*|_\mathfrak{A} = \mu_0$</span></li><li value="2"><strong><span class="mx">$\mathfrak{A}$</span> 中每个集合都是 <span class="mx">$\mu^{*}$</span>-可测的</strong>，因此</li></ol><div class="mx mx-d">$$\mathfrak{A} \subseteq \mathcal{M}(\mathfrak{A}) \subseteq \mathcal{M}$$</div><p>（<span class="mx">$\mathcal{M}$</span> 是全体 <span class="mx">$\mu^{*}$</span>-可测集），于是 <span class="mx">$\mu^{*}|_\mathcal{M}$</span> 是 <span class="mx">$\mu _{0}$</span> 在 <span class="mx">$\sigma$</span>代数 <span class="mx">$\mathcal{M}(\mathfrak{A})$</span> 上的扩张。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> + <a href="../nodes/prop.outer-measure-induced.html">由预测度诱导外测度</a> <a class="pf" href="../proofs/imp.carath-extension.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.caratheodory-uniqueness">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.caratheodory-uniqueness.html">扩张的唯一性</a><span class="an-en" lang="en">Uniqueness of the Carathéodory extension</span><code>thm.caratheodory-uniqueness</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mu _{0}$</span> 是<strong>环</strong> <span class="mx">$\mathfrak{A}$</span> 上的预测度（Carathéodory 唯一性对环已成立；<span class="mx">$\mathfrak{A}$</span> 是代数时是特例），<span class="mx">$\mu := \mu^{*}|_\mathcal{M}$</span> 是它经 Carathéodory 得到的扩张。若 <span class="mx">$\nu$</span> 是 <span class="mx">$\mathcal{M}(\mathfrak{A})$</span> 上<strong>另一个</strong>扩张 <span class="mx">$\mu _{0}$</span> 的测度，则</p><div class="mx mx-d">$$\nu(E) \le \mu(E)\quad  \forall E \in \mathcal{M}(\mathfrak{A})$$</div><p>且当 <span class="mx">$\mu(E) &lt; \infty$</span> 时等号成立；进而，若 <span class="mx">$\mu$</span> 是 <span class="mx">$\sigma$</span>有限的，则 <span class="mx">$\nu = \mu$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.caratheodory-extension.html">预测度还原</a> <a class="pf" href="../proofs/imp.carath-unique.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.riesz-markov">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riesz-markov.html">Riesz–Markov 表示</a><span class="an-en" lang="en">Riesz–Markov representation theorem</span><code>thm.riesz-markov</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是局部紧 Hausdorff 空间，<span class="mx">$C_{c}(X)$</span> 配 sup 范数（连续、紧支的实值函数）。则每个<strong>正</strong>线性泛函 <span class="mx">$\Lambda : C_{c}(X) \to \mathbb{R}$</span> 都唯一地写成</p><div class="mx mx-d">$$\Lambda(f) = \int_{X} f \,\mathrm{d}\mu,$$</div><p>其中 <span class="mx">$\mu$</span> 是 <span class="mx">$X$</span> 上的一个<strong>Radon 测度</strong>（定义见 def.radon-measure），且 <span class="mx">$\lVert\Lambda\rVert = \mu(X)$</span>（<span class="mx">$X$</span> 紧时就是 <span class="mx">$\mu(X)$</span>；<span class="mx">$X$</span> 不紧时两端都可以是 <span class="mx">$+\infty$</span>）。一般（不必正）的泛函要<strong>先假设有界</strong>（对 <span class="mx">$\sup$</span> 范数连续）才对应对符号测度之差；无界泛函（如在 <span class="mx">$[0,1]$</span> 上取 <span class="mx">$\Lambda(x^{n}) = n$</span> 再作基延拓）不能由有限符号测度表示。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> + <a href="../nodes/lem.urysohn.html">Урысон 引理</a> + <a href="../nodes/def.one-point-compactification.html">一点紧化</a> <a class="pf" href="../proofs/imp.riesz-markov-inputs.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.outer-measure.html">外测度</a> · <a href="../nodes/def.radon-measure.html">Radon 测度</a> · <a href="../nodes/def.partition-of-unity.html">单位分解</a></p>
+</li>
+<li class="an" id="thm.ls-exists">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ls-exists.html">F ↔ Borel 测度</a><span class="an-en" lang="en">Lebesgue–Stieltjes measures and Borel measures</span><code>thm.ls-exists</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>对每个递增右连续的 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span>，存在 <span class="mx">$\mathbb{R}$</span> 上的一个 Borel 测度 <span class="mx">$\mu _F$</span> 使</p><div class="mx mx-d">$$\mu_F( (a, b] ) = F(b) - F(a)\quad  \forall a &lt; b$$</div><p>且这样的 <span class="mx">$\mu _F$</span> 与 <span class="mx">$F$</span> 的对应在<strong>相差一个常数</strong>的意义下是一一的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.ls-premeasure.html">F 给出的预测度</a> + <a href="../nodes/thm.caratheodory-uniqueness.html">扩张的唯一性</a> <a class="pf" href="../proofs/imp.ls-premeasure-to-measure.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.borel.html">Borel σ-代数</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">9</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.measure-props.html">imp.measure-props</a> <span class="pf-rel"><a href="../nodes/def.measure.html">测度</a> <span class="op">⟹</span> <a href="../nodes/prop.measure-basic.html">测度的基本性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.premeasure-to-outer.html">imp.premeasure-to-outer</a> <span class="pf-rel"><a href="../nodes/def.premeasure.html">预测度</a> <span class="op">⟹</span> <a href="../nodes/prop.outer-measure-induced.html">由预测度诱导外测度</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.outer-carath.html">imp.outer-carath</a> <span class="pf-rel"><a href="../nodes/def.outer-measure.html">外测度</a> <span class="op">+</span> <a href="../nodes/def.caratheodory-measurable.html">μ*-可测集</a> <span class="op">⟹</span> <a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.carath-extension.html">imp.carath-extension</a> <span class="pf-rel"><a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="op">+</span> <a href="../nodes/prop.outer-measure-induced.html">由预测度诱导外测度</a> <span class="op">⟹</span> <a href="../nodes/prop.caratheodory-extension.html">预测度还原</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.carath-unique.html">imp.carath-unique</a> <span class="pf-rel"><a href="../nodes/prop.caratheodory-extension.html">预测度还原</a> <span class="op">⟹</span> <a href="../nodes/thm.caratheodory-uniqueness.html">扩张的唯一性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ls-premeasure-to-measure.html">imp.ls-premeasure-to-measure</a> <span class="pf-rel"><a href="../nodes/prop.ls-premeasure.html">F 给出的预测度</a> <span class="op">+</span> <a href="../nodes/thm.caratheodory-uniqueness.html">扩张的唯一性</a> <span class="op">⟹</span> <a href="../nodes/thm.ls-exists.html">F ↔ Borel 测度</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.completion.html">imp.completion</a> <span class="pf-rel"><a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">⟹</span> <a href="../nodes/thm.completion.html">完备化定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.riesz-markov-inputs.html">imp.riesz-markov-inputs</a> <span class="pf-rel"><a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="op">+</span> <a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="op">+</span> <a href="../nodes/def.one-point-compactification.html">一点紧化</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-markov.html">Riesz–Markov 表示</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ls-premeasure.html">imp.ls-premeasure</a> <span class="pf-rel"><a href="../nodes/def.premeasure.html">预测度</a> <span class="op">+</span> <a href="../nodes/def.fundamental-class.html">基本类</a> <span class="op">⟹</span> <a href="../nodes/prop.ls-premeasure.html">F 给出的预测度</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.setclass.html">← 集合族与 σ-代数</a><a href="./">目录 Atlas</a><a href="analysis.measurable.html">可测函数与收敛 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

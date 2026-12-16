@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baire 连续点集是稠密 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Baire 纲定理 + 闭覆盖的内点 ⟹ 连续点集是稠密 G_δ。对每个 k ，令 Fn,k := {x : |fi(x) - fj(x)| ≤ 1/k, ∀ i, j ≥ n} ，是闭集（连续函数集的交）。由「 fn(x) 收敛 ⟹ Cauchy」得 X = ⋃n Fn,k 。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-baire-pointwise.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">imp.fa-baire-pointwise</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-baire-pointwise</code></p>
+  <h1>Baire <span class="mx">$\implies$</span> 连续点集是稠密 <span class="mx">$G_\delta$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="op">+</span> <a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="op">⟹</span> <a href="../nodes/thm.pointwise-limit-continuity.html">连续点集是稠密 G_δ</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="an-en" lang="en">Baire category theorem</span> <code>thm.baire</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是完备度量空间（或局部紧 Hausdorff 空间）。则可数个稠密开集之交仍<strong>稠密</strong>。等价地：</p><ol><li value="1">可数个无处稠密闭集之并的内部为空；</li><li value="2">每个非空开集都是<strong>第二纲</strong>的。</li></ol></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="an-en" lang="en">A countable closed cover has dense interior union</span> <code>lem.countable-closed-cover</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是 Baire 空间，<span class="mx">$F_n \subseteq X$</span> 闭，且 <span class="mx">$X = \bigcup_n F_n$</span>。则 <span class="mx">$\bigcup_n \operatorname{int} F_n$</span> 在 <span class="mx">$X$</span> 中<strong>稠密</strong>。特别地，若 <span class="mx">$X \ne \emptyset$</span>，则至少有一个 <span class="mx">$F_n$</span> 有非空内部（空空间满足 Baire 前提，但每个 <span class="mx">$F_n$</span> 的内部都是空的）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pointwise-limit-continuity.html">连续点集是稠密 G_δ</a> <span class="an-en" lang="en">Points of continuity of a pointwise limit</span> <code>thm.pointwise-limit-continuity</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是 Baire 空间，<span class="mx">$f_n : X \to E$</span> 连续（<span class="mx">$E$</span> 度量），且 <span class="mx">$f_n \to f$</span> <strong>逐点</strong>。则</p><div class="mx mx-d">$$\operatorname{cont}(f) := \{x : f \text{ 在 } x \text{ 连续}\}$$</div><p>是<strong>稠密 <span class="mx">$G_\delta$</span></strong>。特别地 <span class="mx">$f$</span> 至少在一个稠密 <span class="mx">$G_\delta$</span> 上连续。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对每个 <span class="mx">$k$</span>，令 <span class="mx">$F_{n,k} := \{x : \|f_i(x) - f_j(x)\| \le 1/k,\ \forall i, j \ge n\}$</span>，是闭集（连续函数集的交）。由「<span class="mx">$f_n(x)$</span> 收敛 <span class="mx">$\implies$</span> Cauchy」得 <span class="mx">$X = \bigcup_n F_{n,k}$</span>。 由 Baire（闭覆盖有内点），<span class="mx">$O_k := \bigcup_n \operatorname{int}F_{n,k}$</span> 是稠密开集；<span class="mx">$O := \bigcap_k O_k$</span> 是稠密 <span class="mx">$G_\delta$</span>。 在 <span class="mx">$x \in O$</span>：给 <span class="mx">$\varepsilon$</span>，取 <span class="mx">$k$</span> 使 <span class="mx">$1/k &lt; \varepsilon/3$</span>；<span class="mx">$x \in \operatorname{int}F_{n,k}$</span> 对某个 <span class="mx">$n$</span>，取邻域 <span class="mx">$U$</span> 在其内；</p><p>再取 <span class="mx">$m \ge n$</span> 使 <span class="mx">$\|f_m(x) - f(x)\| &lt; \varepsilon/3$</span>、取小邻域 <span class="mx">$V \subseteq U$</span> 使 <span class="mx">$f_m$</span> 在 <span class="mx">$V$</span> 上变化 <span class="mx">$&lt; \varepsilon/3$</span>。</p><p>则 <span class="mx">$y \in V$</span> 时</p><div class="mx mx-d">$$\|f(y) - f(x)\| \le \|f(y) - f_m(y)\| + \|f_m(y) - f_m(x)\| + \|f_m(x) - f(x)\| &lt; \varepsilon . \blacksquare$$</div></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>三个 <span class="mx">$\varepsilon/3$</span> 分别来自：<span class="mx">$F_{n,k}$</span> 里的一致接近、<span class="mx">$f_m$</span> 的连续、<span class="mx">$f_m \to f$</span> 的逐点收敛。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-baire-pointwise">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.pointwise-limit-continuity.html#e-imp.fa-baire-pointwise">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-baire-pointwise.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可微的定义 链式法则（线性映射的复合） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可微与全微分 + Jacobi 矩阵 ⟹ 多元链式法则。记 L := Df(a) 、 M := Dg(b) （ b = f(a) ）。由可微的定义存在函数 ε, η 使 f(a + h) = f(a) + L(h) + ε(h) |h|, |ε(h)| → 0; g(b + k)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.chain-rule-multi.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.chain-rule-multi</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.chain-rule-multi</code></p>
+  <h1>可微的定义 <span class="mx">$\implies$</span> 链式法则（线性映射的复合）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.total-differential.html">可微与全微分</a> <span class="op">+</span> <a href="../nodes/def.jacobian.html">Jacobi 矩阵</a> <span class="op">⟹</span> <a href="../nodes/thm.chain-rule-multi.html">多元链式法则</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.total-differential.html">可微与全微分</a> <span class="an-en" lang="en">Differentiability and the Total Differential</span> <code>def.total-differential</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span>，<span class="mx">$a \in U$</span>。称 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> <strong>可微</strong>，当且仅当存在<strong>线性映射</strong> <span class="mx">$L : \mathbb{R}^{n} \to \mathbb{R}^{m}$</span> 使</p><div class="mx mx-d">$$f(a + h) = f(a) + L(h) + o(\|h\|) \qquad (\|h\| \to 0)$$</div><p>这样的 <span class="mx">$L$</span> 若存在则<strong>唯一</strong>，记 <span class="mx">$Df(a)$</span>，叫 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 的<strong>导数</strong>（也叫<strong>全微分</strong>）。</p><p>由偏导定义的线性映射「<span class="mx">$h \mapsto \bigl(\sum_j \partial_j f_i(a)\, h_j\bigr)_i$</span>」在偏导连续时就是 <span class="mx">$Df(a)$</span>；<span class="mx">$f$</span> 在 <span class="mx">$U$</span> 上各偏导存在且连续时记 <span class="mx">$f \in C^{1}(U)$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.jacobian.html">Jacobi 矩阵</a> <span class="an-en" lang="en">Jacobian Matrix</span> <code>def.jacobian</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f = (f_1, \ldots, f_m) : U \to \mathbb{R}^{m}$</span> 在 <span class="mx">$a$</span> 处各偏导都存在。<span class="mx">$f$</span> 在 <span class="mx">$a$</span> 的 <strong>Jacobi 矩阵</strong>是</p><div class="mx mx-d">$$J_f(a) := \Bigl( \frac{\partial f_i}{\partial x_j}(a) \Bigr)_{\substack{1 \le i \le m \\ 1 \le j \le n}} \in M_{m \times n}(\mathbb{R})$$</div><p>若 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 可微，则 <span class="mx">$J_f(a)$</span> 正是线性映射 <span class="mx">$Df(a)$</span> 在标准基下的矩阵。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.chain-rule-multi.html">多元链式法则</a> <span class="an-en" lang="en">Chain Rule in Several Variables</span> <code>thm.chain-rule-multi</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span>、<span class="mx">$V \subseteq \mathbb{R}^{m}$</span> 开，<span class="mx">$f : U \to V$</span> 在 <span class="mx">$a \in U$</span> 可微，<span class="mx">$g : V \to \mathbb{R}^{p}$</span> 在 <span class="mx">$b = f(a)$</span> 可微。则复合 <span class="mx">$g \circ f$</span> 在 <span class="mx">$a$</span> 可微，且</p><div class="mx mx-d">$$D(g \circ f)(a) = Dg\bigl(f(a)\bigr) \circ Df(a)$$</div><p>写成矩阵就是</p><div class="mx mx-d">$$J_{g \circ f}(a) = J_g\bigl(f(a)\bigr)\, J_f(a)$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$L := Df(a)$</span>、<span class="mx">$M := Dg(b)$</span>（<span class="mx">$b = f(a)$</span>）。由可微的定义存在函数 <span class="mx">$\varepsilon, \eta$</span> 使</p><div class="mx mx-d">$$f(a + h) = f(a) + L(h) + \varepsilon(h)\,\|h\|, \qquad \|\varepsilon(h)\| \to 0;$$</div><div class="mx mx-d">$$g(b + k) = g(b) + M(k) + \eta(k)\,\|k\|, \qquad \|\eta(k)\| \to 0.$$</div><p><strong>第一步：估计 <span class="mx">$k := f(a+h) - f(a)$</span> 的大小。</strong> 由第一式</p><div class="mx mx-d">$$\|k\| \le \bigl( \|L\| + \|\varepsilon(h)\| \bigr)\|h\| \le (\|L\| + 1)\,\|h\|$$</div><p>对充分小的 <span class="mx">$h$</span> 成立；特别地 <span class="mx">$k \to 0$</span>（<span class="mx">$h \to 0$</span>）。</p><p><strong>第二步：代入。</strong></p><div class="mx mx-d">$$(g \circ f)(a + h) = g\bigl( b + k \bigr) = g(b) + M(k) + \eta(k)\,\|k\| = (g \circ f)(a) + (M \circ L)(h) + \underbrace{M\bigl(\varepsilon(h)\|h\|\bigr) + \eta(k)\,\|k\|}_{=: R(h)}$$</div><p><strong>第三步：证明 <span class="mx">$R(h) = o(\|h\|)$</span>。</strong> 第一项：<span class="mx">$\|M(\varepsilon(h)\|h\|)\| \le \|M\|\,\|\varepsilon(h)\|\,\|h\| = o(\|h\|)$</span>。</p><p>第二项：由第一步 <span class="mx">$\|k\| \le (\|L\|+1)\|h\|$</span>，又 <span class="mx">$k \to 0$</span> 故 <span class="mx">$\|\eta(k)\| \to 0$</span>，于是 <span class="mx">$\|\eta(k)\|\,\|k\| \le \|\eta(k)\||(\|L\|+1)\|h\| = o(\|h\|)$</span>。</p><p>两式相加得 <span class="mx">$R(h) = o(\|h\|)$</span>。于是 <span class="mx">$g \circ f$</span> 在 <span class="mx">$a$</span> 可微，且导数正是线性映射 <span class="mx">$M \circ L = Dg(f(a)) \circ Df(a)$</span>（由全微分的唯一性）。取标准基写成矩阵即得 <span class="mx">$J_{g \circ f}(a) = J_g(f(a))J_f(a)$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第三步是全部的技术内容：<strong>必须</strong>显式地把 <span class="mx">$o(\|k\|)$</span> 换成 <span class="mx">$o(\|h\|)$</span>。直接写 <span class="mx">$Dg(f(a)+h)$</span> 是错的，因为可微性是在「<span class="mx">$f$</span> 的像点附近」给的，不是在「<span class="mx">$a$</span> 附近」给的。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.chain-rule-multi">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.chain-rule-multi.html#e-imp.chain-rule-multi">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.chain-rule-multi.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

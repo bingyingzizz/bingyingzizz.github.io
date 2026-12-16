@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把同心圆映成共焦椭圆 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：分式线性变换 ⟹ Joukowski 映射。由 def.mobius 的眼光看， w = tfrac12(z + 1/z) 是 z 与 1/z 的对称组合：它在 z ↦ 1/z （一个反演，见 反演（对称点））下不变。 参数计算：令 z = r e^iθ ，则 u = tfrac1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e104.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e104.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e104.implication</code></p>
+  <h1><span class="mx">$z + 1/z$</span> 把同心圆映成共焦椭圆</h1>
+  <p class="pf-rel big"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/prop.joukowski.html">Joukowski 映射</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="an-en" lang="en">Möbius Transformation</span> <code>def.mobius</code>
+  <div class="an-stm"><p><strong>白话</strong>：分式线性变换是复球面上最「刚性」的一类全纯双射 —— 它把圆（含直线）送到圆，并且保持交比不变。</p><p>形如</p><div class="mx mx-d">$$f(z) = \frac{az + b}{cz + d}, \qquad a, b, c, d \in \mathbb{C},\ ad - bc \ne 0$$</div><p>的映射称为<strong>分式线性变换</strong>（Möbius 变换）。</p><p>它延拓成 Riemann 球面 <span class="mx">$\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$</span> 到自身的双射：<span class="mx">$c \ne 0$</span> 时 <span class="mx">$f(-d/c) = \infty$</span>、<span class="mx">$f(\infty) = a/c$</span>；</p><p><span class="mx">$c = 0$</span> 时 <span class="mx">$f(\infty) = \infty$</span>。</p><p>逆映射仍是分式线性变换：</p><div class="mx mx-d">$$f^{-1}(w) = \frac{dw - b}{-cw + a}.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.joukowski.html">Joukowski 映射</a> <span class="an-en" lang="en">The Joukowski map</span> <code>prop.joukowski</code>
+  <div class="an-stm"><p><strong>Joukowski 映射</strong> <span class="mx">$w = \dfrac{1}{2}\left(z + \dfrac{1}{z}\right)$</span> 把</p><ol><li value="1">单位圆 <span class="mx">$|z| = 1$</span> 映成线段 <span class="mx">$[-1, 1]$</span>（二重覆盖）；</li><li value="2"><span class="mx">$|z| = r &gt; 1$</span> 映成以 <span class="mx">$\pm 1$</span> 为焦点的椭圆；</li><li value="3"><span class="mx">$\mathbb{D}$</span> 的外部映成 <span class="mx">$\mathbb{C} \setminus [-1, 1]$</span>；</li><li value="4">过 <span class="mx">$z = 1$</span> 的圆（圆心稍偏）映成<strong>机翼剖面</strong>（Joukowski 翼型）。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.mobius" href="#" title="def.mobius">分式线性变换</a> 的眼光看，<span class="mx">$w = \tfrac12(z + 1/z)$</span> 是 <span class="mx">$z$</span> 与 <span class="mx">$1/z$</span> 的对称组合：它在 <span class="mx">$z \mapsto 1/z$</span>（一个反演，见 反演（对称点））下不变。</p><p><strong>参数计算</strong>：令 <span class="mx">$z = r e^{i\theta}$</span>，则</p><div class="mx mx-d">$$u = \tfrac12\left(r + \tfrac1r\right)\cos\theta,\quad v = \tfrac12\left(r - \tfrac1r\right)\sin\theta,$$</div><p>即 <span class="mx">$u^{2}/a^{2} + v^{2}/b^{2} = 1$</span>，其中 <span class="mx">$a = \tfrac12(r + 1/r)$</span>、<span class="mx">$b = \tfrac12|r - 1/r|$</span>，且 <span class="mx">$a^{2} - b^{2} = 1$</span> —— 共焦椭圆，焦点 <span class="mx">$\pm 1$</span>。<span class="mx">$r \to 1$</span> 时 <span class="mx">$b \to 0$</span>，退化成线段。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>机翼剖面 = 一个过 <span class="mx">$z=1$</span> 的圆在 Joukowski 映射下的像。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e104.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.joukowski.html#e-e104.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e104.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

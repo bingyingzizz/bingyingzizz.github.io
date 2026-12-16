@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.stone-cech-1-bounded · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Čech 复形 + 凝聚态集 + 紧 Hausdorff 空间范畴 ⟹ Stone 满射的 Čech 复形 1-有界零调。证明。 三步归约。 归约到 M 离散：Stone 空间写 S0 = varprojlimk S0,k （ S0,k 有限）， Sk 为它在 S 里的像，则 va…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.stone-cech-1-bounded.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.ss.html#proofs">Breen–Deligne 谱序列</a><span class="sep">›</span><span aria-current="page">imp.stone-cech-1-bounded</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.stone-cech-1-bounded</code></p>
+  <h1><a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="an-en" lang="en">Čech complex</span> <code>def.cech-complex</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是<strong>有纤维积</strong>的景，<span class="mx">$\mathfrak{X}=(X_{i}\to X)_{i\in I}$</span> 是 <span class="mx">$X\in\mathcal{C}$</span> 上的覆盖，<span class="mx">$M$</span> 是阿贝尔预层。<span class="mx">$\mathfrak{X}$</span> 的 <strong>Čech 复形</strong> <span class="mx">$\check{C}^{\bullet}(\mathfrak{X},M)$</span> 是上链复形</p><div class="mx mx-d">$$\check{C}^{n}(\mathfrak{X},M)=\prod_{i_{0}&lt;\cdots&lt;i_{n}}\Gamma\bigl(X_{i_{0}}\times_{X}\cdots\times_{X}X_{i_{n}},\,M\bigr),$$</div><p>微分 <span class="mx">$d^{n}=\sum_{k=0}^{n+1}(-1)^{k}(\text{第 }k\text{ 个面拉回})$</span>，且 <span class="mx">$d^{n+1}d^{n}=0$</span>。对预层复形 <span class="mx">$M^{\bullet}$</span>，取相应双复形的总复形。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="an-en" lang="en">Condensed set</span> <code>def.condensed-set</code>
+  <div class="an-stm"><p><strong>凝聚态集</strong>是 <span class="mx">$\mathbf{CHaus}$</span> 上的（集合值）<strong>层</strong>。其范畴记</p><div class="mx mx-d">$$\mathrm{Cond} \;:=\; \widehat{\mathbf{CHaus}}$$</div><p>这里 <span class="mx">$\mathbf{CHaus}$</span> 配的是它的<strong>预标准拓扑</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="an-en" lang="en">Compact Hausdorff</span> <code>def.chaus</code>
+  <div class="an-stm"><p><strong>紧 Hausdorff 空间</strong>是既紧又 Hausdorff 的拓扑空间。以它们为对象、连续映射为态射，得到范畴 <span class="mx">$\mathbf{CHaus}$</span>。含入函子记 <span class="mx">$\mathbf{CHaus} \hookrightarrow \mathbf{Top}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a> <span class="an-en" lang="en">The Augmented Čech Complex of a Stone Surjection Is 1-Bounded Acyclic</span> <code>lem.stone-cech-1-bounded</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是半范数阿贝尔群，<span class="mx">$S_{0} \twoheadrightarrow S$</span> 是 <strong>Stone 空间之间的满射</strong>。则增广 Čech 复形</p><div class="mx mx-d">$$\check{C}^{\bullet}\bigl((S_{0} \to S)^{+},\ M\bigr)$$</div><p>是 <strong><span class="mx">$1$</span>-有界零调</strong>的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 三步归约。</p><ul><li><strong>归约到 <span class="mx">$M$</span> 离散</strong>：Stone 空间写 <span class="mx">$S_{0} = \varprojlim_{k} S_{0,k}$</span>（<span class="mx">$S_{0,k}$</span> 有限），<span class="mx">$S_{k}$</span> 为它在 <span class="mx">$S$</span> 里的像，则</li></ul><div class="mx mx-d">$$\varinjlim_{k} \check{C}^{\bullet}\bigl((S_{0,k}\to S_{k})^{+}, M\bigr) = \check{C}^{\bullet}\bigl((S_{0}\to S)^{+}, M^{\mathrm{disc}}\bigr) \hookrightarrow \check{C}^{\bullet}\bigl((S_{0}\to S)^{+}, M\bigr),$$</div><p>左端的直极限拓扑就是<strong>上确界范数</strong>拓扑；而 <span class="mx">$C(S, M^{\mathrm{disc}})$</span> 在 <span class="mx">$C(S, M)$</span> 里<strong>稠密</strong>（极不连通性给出有限不交闭开细化，在每块上取常值逼近）。配上「<span class="mx">$K$</span>-有界正合在完备化下不变」与「滤过余极限保持 <span class="mx">$K$</span>-有界」，只需证<strong>离散那一个</strong>复形 <span class="mx">$1$</span>-有界零调（对它自己的拓扑）。</p><ul><li><strong>归约到 <span class="mx">$S, S_{0}$</span> 有限</strong>：同一个余极限再把离散情形化归到有限。</li><li><strong>有限情形</strong>：由「有截面的态射给出零调」，<span class="mx">$\check{C}^{\bullet}\bigl((S_{0}\to S)^{+}, M\bigr)$</span> 是<strong>零伦</strong>的，且零伦有形式 <span class="mx">$h^{n} : f \mapsto f \circ k_{n}$</span>（逐纤维取一个截面点），于是 <span class="mx">$\|h^{n}\| \le 1$</span>。</li></ul><p>由 <span class="mx">$\mathrm{id} = h\circ d + d\circ h$</span>，对任意 <span class="mx">$s$</span>：</p><div class="mx mx-d">$$\|s - d(hs)\| = \|h(ds)\| \le \|ds\| ,$$</div><p>这正是 <span class="mx">$K = 1$</span> 的 <span class="mx">$K$</span>-有界正合。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.stone-cech-1-bounded">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.stone-cech-1-bounded.html#e-imp.stone-cech-1-bounded">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.ss.html#proofs">Breen–Deligne 谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.stone-cech-1-bounded.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

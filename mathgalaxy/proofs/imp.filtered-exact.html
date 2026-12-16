@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.filtered-exact · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：集合范畴 + 极限 + 图与交换图 ⟹ 滤过余极限正合。证明。 滤过范畴就是「任意有限图都有余锥」的小范畴。 先看有限积：给滤过图 Xi, Yi ，比较映射 varinjlimi(Xi× Yi) ⟶ (varin…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.filtered-exact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp.filtered-exact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.filtered-exact</code></p>
+  <h1><a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.commutative-diagram.html">图与交换图</a> <span class="op">⟹</span> <a href="../nodes/prop.filtered-exact.html">滤过余极限正合</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.commutative-diagram.html">图与交换图</a> <span class="op">⟹</span> <a href="../nodes/prop.filtered-exact.html">滤过余极限正合</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="an-en" lang="en">Category of sets</span> <code>def.category-of-sets</code>
+  <div class="an-stm"><p><strong>集合范畴</strong> <span class="mx">$\mathbf{Set}$</span>：对象是集合，态射是函数，复合是映射复合，单位是恒等映射。 <span class="mx">$\mathbf{Set}$</span> 中积是笛卡尔积 <span class="mx">$X\times Y$</span>（投影为坐标映射），终对象是单点集，等化子是 <span class="mx">$\{x:f(x)=g(x)\}$</span>，拉回是纤维积 <span class="mx">$X\times_Z Y$</span>；余积是不交并 <span class="mx">$X\sqcup Y$</span>，始对象是空集，余等化子是商 <span class="mx">$Y/\sim$</span>（由 <span class="mx">$f(x)\sim g(x)$</span> 生成），推出是粘合。它是遗忘函子的标准靶。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.limit.html">极限</a> <span class="an-en" lang="en">Limit and colimit</span> <code>def.limit</code>
+  <div class="an-stm"><p>图 <span class="mx">$D : I \to \mathcal{C}$</span> 的<strong>极限</strong>是对 <span class="mx">$D$</span> 上的锥具有泛性质的那一个：锥 <span class="mx">$(\lim D,\ p_i)$</span> 使得对任意锥 <span class="mx">$(Y,\ g_i)$</span>，存在<strong>唯一</strong>的态射 <span class="mx">$g : Y \to \lim D$</span> 使</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.commutative-diagram.html">图与交换图</a> <span class="an-en" lang="en">Diagram and commutative diagram</span> <code>def.commutative-diagram</code>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 是一个<strong>小范畴</strong>（只有一个小集合那么多对象与态射）。<span class="mx">$\mathcal{C}$</span> 中<strong>以 <span class="mx">$I$</span> 为索引范畴的图</strong>就是一个函子</p><div class="mx mx-d">$$D : I \longrightarrow \mathcal{C}$$</div><p>所有这样的图以自然变换为态射，组成范畴</p><div class="mx mx-d">$$\mathcal{C}^{I} := \operatorname{Hom}(I, \mathcal{C})$$</div><p>若 <span class="mx">$I$</span> 里任意两个对象之间<strong>至多一个态射</strong>（这样的 <span class="mx">$I$</span> 叫<strong>预序</strong>），则称 <span class="mx">$D$</span> 为 <span class="mx">$I$</span> 上的<strong>交换图</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.filtered-exact.html">滤过余极限正合</a> <span class="an-en" lang="en">Filtered colimits are exact</span> <code>prop.filtered-exact</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbf{Set}$</span> 中，<strong>滤过余极限正合</strong>：<span class="mx">$I$</span> 是滤过范畴时，余极限函子</p><div class="mx mx-d">$$\varinjlim : \mathbf{Set}^{I} \longrightarrow \mathbf{Set}$$</div><p>保持所有有限极限。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 滤过范畴就是「任意有限图都有余锥」的小范畴。</p><ul><li><strong>先看有限积</strong>：给滤过图 <span class="mx">$X_{i}, Y_{i}$</span>，比较映射</li></ul><div class="mx mx-d">$$\varinjlim_{i}(X_{i}\times Y_{i}) \longrightarrow \bigl(\varinjlim_{i}X_{i}\bigr)\times\bigl(\varinjlim_{i}Y_{i}\bigr)$$</div><p><strong>满</strong>：取右边一对 <span class="mx">$([x],[y])$</span>，<span class="mx">$x \in X_{i}$</span>、<span class="mx">$y \in Y_{j}$</span>；由滤过性存在 <span class="mx">$k$</span> 与 <span class="mx">$i\to k$</span>、<span class="mx">$j\to k$</span>，于是 <span class="mx">$(x_{k}, y_{k})$</span> 的代表落到 <span class="mx">$X_{k}\times Y_{k}$</span> ✓。 <strong>单</strong>：若 <span class="mx">$(x_{i},y_{i})$</span> 与 <span class="mx">$(x'_{i'},y'_{i'})$</span> 在右边相等，则各坐标在某个更后的指标处相等；由滤过性取公共的 <span class="mx">$k$</span>，在 <span class="mx">$X_{k}\times Y_{k}$</span> 里它们已经相等 ✓。</p><ul><li><strong>一般有限极限</strong>由有限积与等化子生成：等化子 <span class="mx">$\{(x,y) : f(x) = g(y)\}$</span> 的两边取代表元后，滤过性同样给出公共指标使等式在那个指标处成立（<span class="mx">$\mathbf{Set}$</span> 里元素都是「某个指标处的元素」）✓。</li><li>于是 <span class="mx">$\varinjlim$</span> 与一切有限极限交换，即<strong>正合</strong> ✓。</li></ul><p>⚠️ 这里的「正合」是集合层面的断言；一般范畴里「滤过余极限正合」需要更强的假设（AB5 型），不能照搬。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.filtered-exact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.filtered-exact.html#e-imp.filtered-exact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.filtered-exact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

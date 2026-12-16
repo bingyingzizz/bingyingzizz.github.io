@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>比较判别法 Kummer 判别法 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：比较判别法 ⟹ Kummer 判别法。记 Kn := cn fracanan+1 - cn+1 。 收敛支：设 n ≥ N0 时 Kn ≥ δ 0 。把它写成 cn an - cn+1 an+1 ≥ δ an+1 对 n = N0, …, M-1 求和，左端裂项： cN0 aN0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.kummer.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.kummer</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.kummer</code></p>
+  <h1>比较判别法 <span class="mx">$\implies$</span> Kummer 判别法</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">⟹</span> <a href="../nodes/thm.kummer.html">Kummer 判别法</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="an-en" lang="en">Comparison test</span> <code>thm.comparison-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$0 \le a_n \le b_n$</span> 对充分大的 <span class="mx">$n$</span> 成立。则</p><ul><li><span class="mx">$\sum b_n$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$\sum a_n$</span> 收敛；</li><li><span class="mx">$\sum a_n$</span> 发散 <span class="mx">$\implies$</span> <span class="mx">$\sum b_n$</span> 发散。</li></ul><p><strong>极限形式</strong>：若 <span class="mx">$a_n, b_n &gt; 0$</span> 且 <span class="mx">$\dfrac{a_n}{b_n} \to L$</span>，则 <span class="mx">$L \in (0, +\infty)$</span> 时两者<strong>同敛散</strong>；<span class="mx">$L = 0$</span> 时由 <span class="mx">$\sum b_n$</span> 收敛推出 <span class="mx">$\sum a_n$</span> 收敛。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.kummer.html">Kummer 判别法</a> <span class="an-en" lang="en">Kummer's test</span> <code>thm.kummer</code>
+  <div class="an-stm"><p>设 <span class="mx">$\sum a_n$</span> 是<strong>正项</strong>级数（<span class="mx">$a_n &gt; 0$</span>），<span class="mx">$\{c_n\}$</span> 是一列正数。令</p><div class="mx mx-d">$$K_n := c_n \cdot \frac{a_n}{a_{n+1}} - c_{n+1}$$</div><p>则：</p><ul><li><strong>收敛</strong>：若 <span class="mx">$\liminf_{n \to \infty} K_n &gt; 0$</span>，则 <span class="mx">$\sum a_n$</span> 收敛；</li><li><strong>发散</strong>：若 <span class="mx">$\sum \frac{1}{c_n}$</span> 发散，且 <span class="mx">$K_n \le 0$</span> 对充分大的 <span class="mx">$n$</span> 成立，则 <span class="mx">$\sum a_n$</span> 发散。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$K_n := c_n \frac{a_n}{a_{n+1}} - c_{n+1}$</span>。</p><p><strong>收敛支</strong>：设 <span class="mx">$n \ge N_0$</span> 时 <span class="mx">$K_n \ge \delta &gt; 0$</span>。把它写成</p><div class="mx mx-d">$$c_n a_n - c_{n+1} a_{n+1} \ge \delta\, a_{n+1}$$</div><p>对 <span class="mx">$n = N_0, \ldots, M-1$</span> 求和，左端<strong>裂项</strong>：<span class="mx">$c_{N_0} a_{N_0} - c_M a_M \ge \delta \sum_{n = N_0}^{M-1} a_{n+1}$</span>。左端 <span class="mx">$\le c_{N_0} a_{N_0}$</span>（因为 <span class="mx">$c_M a_M &gt; 0$</span>），故</p><div class="mx mx-d">$$\sum_{n = N_0}^{M-1} a_{n+1} \le \frac{c_{N_0} a_{N_0}}{\delta}$$</div><p>对一切 <span class="mx">$M$</span> 成立 —— 部分和有界，由比较判别法（或直接由单调有界）收敛。</p><p><strong>发散支</strong>：设 <span class="mx">$\sum 1/c_n$</span> 发散且 <span class="mx">$n \ge N_0$</span> 时 <span class="mx">$K_n \le 0$</span>，即 <span class="mx">$c_n a_n \le c_{n+1} a_{n+1}$</span>。于是 <span class="mx">$\{c_n a_n\}$</span> 递增，特别地 <span class="mx">$c_n a_n \ge c_{N_0} a_{N_0} =: \gamma &gt; 0$</span>，从而</p><div class="mx mx-d">$$a_n \ge \frac{\gamma}{c_n}$$</div><p>由 <span class="mx">$\sum 1/c_n$</span> 发散与比较判别法，<span class="mx">$\sum a_n$</span> 发散。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><strong>裂项</strong>是这一族判别法的共同机制：<span class="mx">$K_n$</span> 的设计就是要让 <span class="mx">$c_n a_n - c_{n+1}a_{n+1}$</span> 塌缩成一个望远镜和。（把 <span class="mx">$c_n$</span> 取成 <span class="mx">$1, n, n\ln n$</span> 就分别得到 d&#39;Alembert、Raabe、Bertrand。）</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.kummer">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.kummer.html#e-imp.kummer">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.kummer.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

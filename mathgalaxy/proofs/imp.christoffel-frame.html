@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.christoffel-frame · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：克里斯托费尔记号 ⟹ 标架下的联络系数。① Koszul 公式在正交标架上退化。 对单位正交标架 e1,e2 ，Koszul 公式里的三个度量导数项 ei⟨ ej,ek⟩ 全为零，剩下 2⟨ ∇eiej,ek⟩ = ⟨ [ei,ej],ek⟩-⟨ [ej,ek],ei⟩+⟨ [ek…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.christoffel-frame.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.christoffel-frame</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.christoffel-frame</code></p>
+  <h1><a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <span class="op">⟹</span> <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <span class="op">⟹</span> <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <span class="an-en" lang="en">Christoffel Symbols</span> <code>def.christoffel-symbol</code>
+  <div class="an-stm"><p>白话：在曲面上「把向量沿曲线搬家」要一个规则，这个规则叫<strong>联络</strong>；一旦选了局部坐标，联络就退化成 <span class="mx">$2^{3}$</span> 个函数 <span class="mx">$\Gamma^{k}_{ij}$</span>，它们说「<span class="mx">$\partial_{j}$</span> 沿 <span class="mx">$\partial_{i}$</span> 方向搬一点，会多出多少 <span class="mx">$\partial_{k}$</span> 分量」。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <span class="an-en" lang="en">Connection Coefficients in an Orthonormal Frame</span> <code>prop.christoffel-frame</code>
+  <div class="an-stm"><p>设 <span class="mx">$e_{1},e_{2}$</span> 是曲面上的局部单位正交标架，联络形式由 <span class="mx">$\nabla_{X}e_{j} = \omega^{k}_{j}(X)e_{k}$</span> 定义（于是 <span class="mx">$\omega^{k}_{j} = -\omega^{j}_{k}$</span>）。则</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① Koszul 公式在正交标架上退化。</strong> 对单位正交标架 <span class="mx">$e_{1},e_{2}$</span>，Koszul 公式里的三个度量导数项 <span class="mx">$e_{i}\langle e_{j},e_{k}\rangle$</span> 全为零，剩下</p><div class="mx mx-d">$$2\langle \nabla_{e_{i}}e_{j},e_{k}\rangle = \langle [e_{i},e_{j}],e_{k}\rangle-\langle [e_{j},e_{k}],e_{i}\rangle+\langle [e_{k},e_{i}],e_{j}\rangle .$$</div><p>而正交标架下 <span class="mx">$\omega^{k}_{j}(e_{i}) = \langle \nabla_{e_{i}}e_{j},e_{k}\rangle$</span>，两边除以 <span class="mx">$2$</span> 即得 ①。 <strong>② 算正交参数网的单位化标架。</strong> <span class="mx">$e_{1} = \partial_{u}/\sqrt E$</span>、<span class="mx">$e_{2} = \partial_{v}/\sqrt G$</span>，于是对任意 <span class="mx">$X$</span></p><div class="mx mx-d">$$\omega^{1}_{2}(X) = \langle \nabla_{X}e_{2},e_{1}\rangle = \frac{1}{\sqrt{EG}}\langle \nabla_{X}\partial_{v},\partial_{u}\rangle ,$$</div><p>因为 <span class="mx">$X$</span> 作用在系数 <span class="mx">$1/\sqrt G$</span> 上那一项与 <span class="mx">$\partial_{u}$</span> 正交。再用 <span class="mx">$F = 0$</span> 得两条：</p><ul><li><span class="mx">$\partial_{v}\langle \partial_{u},\partial_{u}\rangle = 2\langle \nabla_{\partial_{v}}\partial_{u},\partial_{u}\rangle = 2\langle \nabla_{\partial_{u}}\partial_{v},\partial_{u}\rangle$</span>（用无挠 <span class="mx">$[\partial_{u},\partial_{v}] = 0$</span>），故 <span class="mx">$\langle \nabla_{\partial_{u}}\partial_{v},\partial_{u}\rangle = \frac{E_{v}}{2}$</span>；</li></ul><ul><li><span class="mx">$\partial_{v}\langle \partial_{v},\partial_{u}\rangle = 0$</span> 给出 <span class="mx">$\langle \nabla_{\partial_{v}}\partial_{v},\partial_{u}\rangle = -\frac{1}{2}\partial_{u}\langle \partial_{v},\partial_{v}\rangle = -\frac{G_{u}}{2}$</span>。</li></ul><p>把 <span class="mx">$X$</span> 按 <span class="mx">$\mathrm{d}u,\mathrm{d}v$</span> 展开即得</p><div class="mx mx-d">$$\omega^{1}_{2} = \frac{1}{\sqrt{EG}}\left(\frac{E_{v}}{2}\,\mathrm{d}u-\frac{G_{u}}{2}\,\mathrm{d}v\right),$$</div><p>再代入 <span class="mx">$\omega^{1} = \sqrt E\,\mathrm{d}u$</span>、<span class="mx">$\omega^{2} = \sqrt G\,\mathrm{d}v$</span>，得</p><div class="mx mx-d">$$\omega^{1}_{2} = \frac{(\ln E)_{v}}{2\sqrt G}\,\omega^{1}-\frac{(\ln G)_{u}}{2\sqrt E}\,\omega^{2}. \quad\blacksquare$$</div><p><strong>与 <span class="mx">$\Gamma$</span> 的对照</strong>：若坐标标架本身就单位正交（<span class="mx">$E = G = 1$</span>，<span class="mx">$F = 0$</span>，即度量已被坐标拉直），则 <span class="mx">$\omega^{1}_{2} = 0$</span>，与「平坦坐标下 <span class="mx">$\Gamma\equiv0$</span>」一致。</p><p>一般情形下差别来自 <span class="mx">$[e_{1},e_{2}]\ne0$</span>：<span class="mx">$e_{i}$</span> 不再完整，联络系数就多出括号项。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.christoffel-frame">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.christoffel-frame.html#e-imp.christoffel-frame">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.christoffel-frame.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

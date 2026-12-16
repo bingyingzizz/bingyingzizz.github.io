@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.exact-at-points · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：一般正合列 + 核与余核 ⟹ 正合就是逐点正合。证明。 三句话逐条对照定义即可：「在 M' 处正合」读作 ker i = 0 （即 i 单）；「在 M 处正合」读作 im i = ker p ； 「在 M'' 处…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.exact-at-points.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴</a><span class="sep">›</span><span aria-current="page">imp.exact-at-points</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.exact-at-points</code></p>
+  <h1><a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">+</span> <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="op">⟹</span> <a href="../nodes/prop.exact-at-points.html">正合就是逐点正合</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">+</span> <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="op">⟹</span> <a href="../nodes/prop.exact-at-points.html">正合就是逐点正合</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="an-en" lang="en">Exact sequence</span> <code>def.exact-sequence</code>
+  <div class="an-stm"><p>设</p><div class="mx mx-d">$$\cdots \longrightarrow M^{n-1} \xrightarrow{\ d^{n-1}\ } M^{n} \xrightarrow{\ d^{n}\ } M^{n+1} \longrightarrow \cdots$$</div><p>是阿贝尔范畴中的复形（<span class="mx">$d^{n} \circ d^{n-1} = 0$</span>）。称它在 <span class="mx">$M^{n}$</span> 处<strong>正合</strong>，如果</p><div class="mx mx-d">$$\operatorname{im}(d^{n-1}) = \ker(d^{n}).$$</div><p>处处正合的复形叫<strong>正合列</strong>。特别地，<strong>短正合列</strong></p><div class="mx mx-d">$$0 \longrightarrow M' \xrightarrow{\ f\ } M \xrightarrow{\ g\ } M'' \longrightarrow 0$$</div><p>意思是：<span class="mx">$f$</span> 是单态射、<span class="mx">$g$</span> 是满态射，且 <span class="mx">$\operatorname{im}(f) = \ker(g)$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="an-en" lang="en">Kernel and Cokernel</span> <code>def.kernel-cokernel</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是（预）加法范畴，<span class="mx">$f : M \to N$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.exact-at-points.html">正合就是逐点正合</a> <span class="an-en" lang="en">Exactness Is Pointwise Exactness</span> <code>prop.exact-at-points</code>
+  <div class="an-stm"><p>设 <span class="mx">$0 \to M' \xrightarrow{\ i\ } M \xrightarrow{\ p\ } M'' \to 0$</span> 是阿贝尔范畴里的列。则</p><ul><li><strong>短正合</strong> <span class="mx">$\iff$</span> 在 <span class="mx">$M'$</span>、<span class="mx">$M$</span>、<span class="mx">$M''$</span> <strong>三处都正合</strong>；</li><li><strong>左正合</strong> <span class="mx">$\iff$</span> 在 <span class="mx">$M'$</span>、<span class="mx">$M$</span> 处正合；</li><li><strong>右正合</strong> <span class="mx">$\iff$</span> 在 <span class="mx">$M$</span>、<span class="mx">$M''$</span> 处正合。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 三句话逐条对照定义即可：「在 <span class="mx">$M'$</span> 处正合」读作 <span class="mx">$\ker i = 0$</span>（即 <span class="mx">$i$</span> 单）；「在 <span class="mx">$M$</span> 处正合」读作 <span class="mx">$\operatorname{im} i = \ker p$</span>；</p><p>「在 <span class="mx">$M''$</span> 处正合」读作 <span class="mx">$\operatorname{coker} p = 0$</span>（即 <span class="mx">$p$</span> 满）✓。</p><p>把这几条组合起来正是左/右/短正合的定义 ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.exact-at-points">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.exact-at-points.html#e-imp.exact-at-points">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.exact-at-points.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

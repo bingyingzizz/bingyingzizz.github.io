@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>反称性 截面曲率与基的选取无关 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Riemann 曲率张量 + Riemann 度量 ⟹ 截面曲率。无关性。 设 X' = aX+bY 、 Y' = cX+dY ， Δ := ad-bc≠0 。 由 R 的多重线性与对前两变元的反称性， R(X',Y') = Δ R(X,Y) ； 再用 ⟨ R(X,Y)X,X⟩ =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-sectional.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.tu-sectional</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-sectional</code></p>
+  <h1>反称性 <span class="mx">$\implies$</span> 截面曲率与基的选取无关</h1>
+  <p class="pf-rel big"><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/def.riemannian-metric.html">Riemann 度量</a> <span class="op">⟹</span> <a href="../nodes/def.sectional-curvature.html">截面曲率</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="an-en" lang="en">Riemann Curvature Tensor</span> <code>def.curvature-tensor</code>
+  <div class="an-stm"><p>白话：<strong>曲率张量量的是「沿两个方向搬来搬去，顺序换一下，结果差多少」</strong>。在平坦的平面里怎么换都对，差为零；在球面上换顺序就会差一点，那一点就是曲率。它是内蕴的：公式里只出现 <span class="mx">$g$</span> 与它的导数，没有法向、没有第二基本形式。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.riemannian-metric.html">Riemann 度量</a> <span class="an-en" lang="en">Riemannian Metric</span> <code>def.riemannian-metric</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：在每点的切空间上放一个内积，并要求它随点光滑变化 —— 有了它，流形上才有长度、角度、体积，也才有测地线与曲率。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sectional-curvature.html">截面曲率</a> <span class="an-en" lang="en">Sectional Curvature</span> <code>def.sectional-curvature</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把曲率张量压成一个数，让「弯曲」可以比较、可以讲成故事 —— 一个二维截面上的弯曲程度。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>无关性。</strong> 设 <span class="mx">$X' = aX+bY$</span>、<span class="mx">$Y' = cX+dY$</span>，<span class="mx">$\Delta := ad-bc\ne0$</span>。</p><p>由 <span class="mx">$R$</span> 的多重线性与对前两变元的反称性，<span class="mx">$R(X',Y') = \Delta\,R(X,Y)$</span>；</p><p>再用 <span class="mx">$\langle R(X,Y)X,X\rangle = \langle R(X,Y)Y,Y\rangle = 0$</span>（对后两变元反称）得</p><div class="mx mx-d">$$\langle R(X',Y')Y',X'\rangle = \Delta^{2}\langle R(X,Y)Y,X\rangle .$$</div><p>分母是 Gram 行列式 <span class="mx">$\langle X',X'\rangle\langle Y',Y'\rangle-\langle X',Y'\rangle^{2}$</span>，它同样乘 <span class="mx">$\Delta^{2}$</span>。故比值不变。</p><p><strong>二维即高斯曲率。</strong> <span class="mx">$\dim M = 2$</span> 时只有 <span class="mx">$\sigma = T_{p}M$</span> 一个截面。取 <span class="mx">$g$</span>-单位正交基 <span class="mx">$e_{1},e_{2}$</span>，分母为 <span class="mx">$1$</span>，故</p><div class="mx mx-d">$$K = \langle R(e_{1},e_{2})e_{2},e_{1}\rangle = R_{1221} ,$$</div><p>与 <a class="pn-xlink" data-xlink="def.gauss-curvature" href="#" title="def.gauss-curvature">Gauss 曲率</a> 的 <span class="mx">$K = R_{1221}/\det(g_{ij})$</span> 在正交基下相同。</p><p><strong>常曲率情形。</strong> 若所有截面曲率都是 <span class="mx">$K$</span>，则 <span class="mx">$R(X,Y)Z = K\bigl(\langle Y,Z\rangle X-\langle X,Z\rangle Y\bigr)$</span>：两边都是对 <span class="mx">$(X,Y)$</span> 反称、对 <span class="mx">$(Z,W)$</span> 反称的「曲率型」张量，且给出相同的截面曲率；</p><p>两个曲率型张量若截面曲率处处相同则相等（极化：把 <span class="mx">$X$</span> 换成 <span class="mx">$X+Z$</span> 之类，靠双线性分离交叉项）。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-sectional">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.sectional-curvature.html#e-imp.tu-sectional">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-sectional.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

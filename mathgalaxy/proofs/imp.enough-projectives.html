@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>自由模覆盖 足够多投射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：足够多投射对象 ⟹ 足够多投射对象。取生成集 (mi)i ∈ I （最省事的取法是 I = M 、 mi = i ），定义 φ : R^(I) → M, φ((ri)i) := ∑i ri mi （有限和）。由自由模的万有性质， φ 是唯一确定的模同态； φ(ei) = mi 说明…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.enough-projectives.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.injective.html#proofs">内射模与可除群</a><span class="sep">›</span><span aria-current="page">imp.enough-projectives</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.enough-projectives</code></p>
+  <h1>自由模覆盖 <span class="mx">$\implies$</span> 足够多投射</h1>
+  <p class="pf-rel big"><a href="../nodes/def.enough-projectives.html">足够多投射对象</a> <span class="op">⟹</span> <a href="../nodes/thm.mod-enough-projectives.html">足够多投射对象</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.enough-projectives.html">足够多投射对象</a> <span class="an-en" lang="en">Enough projectives</span> <code>def.enough-projectives</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> <strong>有足够多的投射对象</strong>，如果对每个 <span class="mx">$X \in \mathcal{C}$</span>，都存在投射对象 <span class="mx">$P$</span> 与<strong>满态射</strong></p><div class="mx mx-d">$$P \twoheadrightarrow X.$$</div><p>对偶地：<strong>有足够多的内射对象</strong>，如果每个 <span class="mx">$X$</span> 都能<strong>单射</strong>进某个内射对象 <span class="mx">$X \hookrightarrow I$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mod-enough-projectives.html">足够多投射对象</a> <span class="an-en" lang="en">Modules Have Enough Projectives</span> <code>thm.mod-enough-projectives</code>
+  <div class="an-stm"><p><span class="mx">$R\text{-}\mathbf{Mod}$</span> <strong>有足够多的投射对象</strong>：每个左 <span class="mx">$R$</span>-模都是某个自由模的商。取一组生成元 <span class="mx">$(m_{i})_{i \in I}$</span>（例如 <span class="mx">$I = M$</span>、<span class="mx">$m_{i} = i$</span>），则</p><div class="mx mx-d">$$R^{(I)} \twoheadrightarrow M, \qquad (r_{i})_{i} \longmapsto \sum_{i} r_{i} m_{i}$$</div><p>是满的 <span class="mx">$R$</span>-模同态，而自由模是投射的。于是每个模都有<strong>投射消解</strong></p><div class="mx mx-d">$$\cdots \longrightarrow P_{2} \longrightarrow P_{1} \longrightarrow P_{0} \longrightarrow M \longrightarrow 0 .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取生成集 <span class="mx">$(m_{i})_{i \in I}$</span>（最省事的取法是 <span class="mx">$I = M$</span>、<span class="mx">$m_{i} = i$</span>），定义</p><div class="mx mx-d">$$\varphi : R^{(I)} \to M, \qquad \varphi\bigl((r_{i})_{i}\bigr) := \sum_{i} r_{i} m_{i}$$</div><p>（有限和）。由自由模的万有性质，<span class="mx">$\varphi$</span> 是唯一确定的模同态；<span class="mx">$\varphi(e_{i}) = m_{i}$</span> 说明它满 ✓。</p><p><strong>自由模投射</strong>：<span class="mx">$R \to B$</span> 由 <span class="mx">$1$</span> 的像决定，对满射 <span class="mx">$A \twoheadrightarrow B$</span> 任取一个原像即可提升 <span class="mx">$R \to A$</span> ✓；直和保持投射性 ✓，故 <span class="mx">$R^{(I)}$</span> 投射。</p><p>于是每个 <span class="mx">$M$</span> 都有投射对象满射到它 —— 按 <a class="pn-xlink" data-xlink="def.enough-projectives" href="#" title="def.enough-projectives">足够多投射对象</a> 的定义即「有足够多投射对象」；把核再这样盖住，递归得到投射消解 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>与 <a class="pn-xlink" data-xlink="thm.mod-enough-injectives" href="#" title="thm.mod-enough-injectives">足够多内射对象</a> 对照：投射这一侧是<strong>显式</strong>的（自由模写得出），内射那一侧是<strong>存在性</strong>的。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.enough-projectives">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.mod-enough-projectives.html#e-imp.enough-projectives">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.injective.html#proofs">内射模与可除群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.enough-projectives.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

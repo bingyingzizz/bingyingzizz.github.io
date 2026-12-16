@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正交余标架 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：活动标架 + 适配标架 ⟹ 第一基本形式。直接把 dr = ∑iω^iei 代进定义，用 ⟨ ei, ej⟩ = δij ： I(v,w) = ⟨ ∑iω^i(v)ei, ∑jω^j(w)ej⟩ = ∑i,jω^i(v)ω^j(w)δij = ∑iω^i(v)ω^i(w), 即 I…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.dg-I.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.surface.html#proofs">曲面论</a><span class="sep">›</span><span aria-current="page">imp.dg-I</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dg-I</code></p>
+  <h1>正交余标架 <span class="mx">$+$</span> <span class="mx">$\omega^{3}=0$</span> <span class="mx">$\implies$</span> <span class="mx">$I = (\omega^{1})^{2}+(\omega^{2})^{2}$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/def.moving-frame.html">活动标架</a> <span class="op">+</span> <a href="../nodes/lem.adapted-frame.html">适配标架</a> <span class="op">⟹</span> <a href="../nodes/def.first-fundamental-form.html">第一基本形式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.moving-frame.html">活动标架</a> <span class="an-en" lang="en">Moving Frame</span> <code>def.moving-frame</code>
+  <div class="an-stm"><p>设 <span class="mx">$U_{0} \subseteq S$</span> 是曲面上的开集。<strong>活动标架</strong>是三个 <span class="mx">$C^{1}$</span> 向量场 <span class="mx">$e_{1}, e_{2}, e_{3}$</span>，使每点的 <span class="mx">$(e_{1}, e_{2}, e_{3})$</span> 都是 <span class="mx">$\mathbb{R}^{3}$</span> 的标准正交基（随点移动而变，故名「活动」）。<strong>对偶余标架</strong>是</p><p class="more">…</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.adapted-frame.html">适配标架</a> <span class="an-en" lang="en">Adapted Frame</span> <code>lem.adapted-frame</code>
+  <div class="an-stm"><p>设标架取成适配于曲面的：<span class="mx">$e_{3} = n$</span>（法向）。则沿曲面</p><div class="mx mx-d">$$\omega^{3} = 0,\qquad \omega^{i}_{\ 3} = \sum_{j=1}^{2}c_{ij}\,\omega^{j}\quad (i = 1,2),$$</div><p>即外蕴联络形式全部落在 <span class="mx">$\{\omega^{1}, \omega^{2}\}$</span> 张成的空间里，由三个函数 <span class="mx">$c_{11}, c_{12}, c_{22}$</span> 决定（<span class="mx">$c_{12} = c_{21}$</span> 见 <a class="pn-xlink" data-xlink="lem.second-form-symmetric" href="#" title="lem.second-form-symmetric">第二基本形式对称</a>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.first-fundamental-form.html">第一基本形式</a> <span class="an-en" lang="en">First Fundamental Form</span> <code>def.first-fundamental-form</code>
+  <div class="an-stm"><p>曲面的<strong>第一基本形式</strong>是 <span class="mx">$T_{p}U$</span> 上的对称双线性形式</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>直接把 <span class="mx">$\mathrm{d}r = \sum_{i}\omega^{i}e_{i}$</span> 代进定义，用 <span class="mx">$\langle e_{i}, e_{j}\rangle = \delta_{ij}$</span>：</p><div class="mx mx-d">$$I(v,w) = \Bigl\langle \sum_{i}\omega^{i}(v)e_{i},\ \sum_{j}\omega^{j}(w)e_{j}\Bigr\rangle = \sum_{i,j}\omega^{i}(v)\omega^{j}(w)\delta_{ij} = \sum_{i}\omega^{i}(v)\omega^{i}(w),$$</div><p>即 <span class="mx">$I = \sum_{i}(\omega^{i})^{2}$</span>；沿曲面 <span class="mx">$\omega^{3} = 0$</span>，只剩两项。</p><p>再把 <span class="mx">$e_{1}, e_{2}$</span> 用 <span class="mx">$r_{u}, r_{v}$</span> 展开，就得到 <span class="mx">$I = E\,\mathrm{d}u^{2}+2F\,\mathrm{d}u\,\mathrm{d}v+G\,\mathrm{d}v^{2}$</span> —— 两组分量是同一个张量在不同基下的矩阵。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dg-I">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.first-fundamental-form.html#e-imp.dg-I">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.surface.html#proofs">曲面论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dg-I.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

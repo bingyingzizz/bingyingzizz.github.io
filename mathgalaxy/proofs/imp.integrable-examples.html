@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>振幅判据 + 一致连续 可积性三例 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可积的振幅判据 + 紧集上连续 ⟹ 一致连续 + 最值定理 ⟹ 哪些函数可积。① 连续 ⟹ 可积。 设 f 在 [a, b] 上连续，令 M := sup |f| 。 由 Cantor 定理， f 在 [a, b] 上一致连续：对 ε 0 取 δ 0 ，使 |x - y| &lt; δ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.integrable-examples.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.riemann.html#proofs">Riemann 积分</a><span class="sep">›</span><span aria-current="page">imp.integrable-examples</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.integrable-examples</code></p>
+  <h1>振幅判据 + 一致连续 <span class="mx">$\implies$</span> 可积性三例</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> <span class="op">+</span> <a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> <span class="op">+</span> <a href="../nodes/thm.evt.html">最值定理</a> <span class="op">⟹</span> <a href="../nodes/prop.integrable-examples.html">哪些函数可积</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> <span class="an-en" lang="en">Riemann Criterion for Integrability</span> <code>thm.riemann-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。则 <span class="mx">$f$</span> 可积，当且仅当对每个 <span class="mx">$\varepsilon &gt; 0$</span> 都存在分割 <span class="mx">$P$</span> 使</p><div class="mx mx-d">$$U(f, P) - L(f, P) = \sum_{i} \omega_i\,\Delta x_i &lt; \varepsilon$$</div><p>（<span class="mx">$\omega_i$</span> 是 <span class="mx">$f$</span> 在第 <span class="mx">$i$</span> 段上的振幅。）并且此时两种定义（标记和极限 / Darboux 确界）给出的积分值相同。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> <span class="an-en" lang="en">Continuous on a compact set implies uniformly continuous</span> <code>thm.uniform-continuity-compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧度量空间，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上<strong>一致连续</strong>。</p><p>特别地：闭区间 <span class="mx">$[a, b]$</span> 上的连续函数一致连续。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.evt.html">最值定理</a> <span class="an-en" lang="en">Extreme value theorem</span> <code>thm.evt</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>非空</strong>的紧度量空间，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> <strong>取到</strong>最大值与最小值：存在 <span class="mx">$x_{\min}, x_{\max} \in X$</span>，使对一切 <span class="mx">$x \in X$</span> 有</p><div class="mx mx-d">$$f(x_{\min}) \le f(x) \le f(x_{\max})$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integrable-examples.html">哪些函数可积</a> <span class="an-en" lang="en">Examples of Integrable Functions</span> <code>prop.integrable-examples</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。</p><ul><li><span class="mx">$f$</span> <strong>连续</strong> <span class="mx">$\implies$</span> <span class="mx">$f$</span> 可积；</li><li><span class="mx">$f$</span> <strong>单调</strong> <span class="mx">$\implies$</span> <span class="mx">$f$</span> 可积；</li><li><span class="mx">$f$</span> 有界且只有<strong>有限个</strong>不连续点 <span class="mx">$\implies$</span> <span class="mx">$f$</span> 可积。</li></ul><p>反之不成立。<strong>Dirichlet 函数</strong>（<span class="mx">$x$</span> 有理时取 <span class="mx">$1$</span>、无理时取 <span class="mx">$0$</span>）有界但不可积。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 连续 <span class="mx">$\implies$</span> 可积。</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，令 <span class="mx">$M := \sup |f|$</span>。</p><p>由 Cantor 定理，<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上<strong>一致连续</strong>：对 <span class="mx">$\varepsilon &gt; 0$</span> 取 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$|x - y| &lt; \delta$</span> 时 <span class="mx">$|f(x) - f(y)| &lt; \dfrac{\varepsilon}{b - a}$</span>。</p><p>取分割 <span class="mx">$P$</span> 使 <span class="mx">$\|P\| &lt; \delta$</span>，则每段上 <span class="mx">$\omega_i \le \dfrac{\varepsilon}{b - a}$</span>，于是</p><div class="mx mx-d">$$U(f, P) - L(f, P) = \sum_i \omega_i \Delta x_i \le \frac{\varepsilon}{b - a} \sum_i \Delta x_i = \varepsilon$$</div><p>由振幅判据可积。</p><p><strong>② 单调 <span class="mx">$\implies$</span> 可积。</strong> 设 <span class="mx">$f$</span> 递增。取等距分割 <span class="mx">$x_i = a + i\,(b - a)/n$</span>，则第 <span class="mx">$i$</span> 段上 <span class="mx">$M_i = f(x_i)$</span>、<span class="mx">$m_i = f(x_{i-1})$</span>，振幅和</p><div class="mx mx-d">$$U - L = \sum_{i=1}^{n} \bigl( f(x_i) - f(x_{i-1}) \bigr)\frac{b - a}{n} = \bigl( f(b) - f(a) \bigr)\frac{b - a}{n} \xrightarrow{\;n \to \infty\;} 0$$</div><p>（这是<strong>裂项</strong>：中间的 <span class="mx">$f(x_i)$</span> 全部抵消。）</p><p><strong>③ 有限个不连续点 <span class="mx">$\implies$</span> 可积。</strong> 把 <span class="mx">$[a, b]$</span> 分成有限段，每段内部连续、端点处或为不连续点；对每一段用 ①，再把分割在端点处接起来即可。</p><p><strong>④ Dirichlet 函数不可积。</strong> 任取分割 <span class="mx">$P$</span>：每个小区间同时含有理数与无理数（稠密性），故 <span class="mx">$M_i = 1$</span>、<span class="mx">$m_i = 0$</span>，振幅和 <span class="mx">$U - L = \sum \Delta x_i = b - a$</span> 与 <span class="mx">$P$</span> 无关，永远不小于 <span class="mx">$\varepsilon = b - a$</span>。由振幅判据不可积。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>① 里用的正是「紧集上连续 <span class="mx">$\implies$</span> 一致连续」—— 这是 ② 之外唯一需要紧性的地方，而 ② 靠的是<strong>单调</strong>（振幅自动沿分割点裂项）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.integrable-examples">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.integrable-examples.html#e-imp.integrable-examples">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.riemann.html#proofs">Riemann 积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.integrable-examples.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

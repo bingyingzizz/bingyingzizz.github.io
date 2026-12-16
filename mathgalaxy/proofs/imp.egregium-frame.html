@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.egregium-frame · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Gauss 曲率 + Riemann 曲率张量 + 标架下的联络系数 ⟹ 绝妙定理。思路： K 的两条表达式，一条只含 I ，一条是 det(hij) ，两边必相等。 ① 联络形式由 I 唯一确定。 取局部单位正交余标架 ω^1,ω^2 （由 I 定出， g = (ω^1)^2+(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.egregium-frame.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.egregium-frame</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.egregium-frame</code></p>
+  <h1><a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="op">+</span> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <span class="op">⟹</span> <a href="../nodes/thm.theorema-egregium.html">绝妙定理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="op">+</span> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <span class="op">⟹</span> <a href="../nodes/thm.theorema-egregium.html">绝妙定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="an-en" lang="en">Gaussian Curvature</span> <code>def.gauss-curvature</code>
+  <div class="an-stm"><p>白话：二维曲面上「曲率」其实只有<strong>一个数</strong>，这个数就是高斯曲率 <span class="mx">$K$</span>。这里用曲率张量的一个分量算出它，下一节点（绝妙定理）再说明它和 <span class="mx">$k_{1}k_{2}$</span> 是同一个数。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="an-en" lang="en">Riemann Curvature Tensor</span> <code>def.curvature-tensor</code>
+  <div class="an-stm"><p>白话：<strong>曲率张量量的是「沿两个方向搬来搬去，顺序换一下，结果差多少」</strong>。在平坦的平面里怎么换都对，差为零；在球面上换顺序就会差一点，那一点就是曲率。它是内蕴的：公式里只出现 <span class="mx">$g$</span> 与它的导数，没有法向、没有第二基本形式。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <span class="an-en" lang="en">Connection Coefficients in an Orthonormal Frame</span> <code>prop.christoffel-frame</code>
+  <div class="an-stm"><p>设 <span class="mx">$e_{1},e_{2}$</span> 是曲面上的局部单位正交标架，联络形式由 <span class="mx">$\nabla_{X}e_{j} = \omega^{k}_{j}(X)e_{k}$</span> 定义（于是 <span class="mx">$\omega^{k}_{j} = -\omega^{j}_{k}$</span>）。则</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.theorema-egregium.html">绝妙定理</a> <span class="an-en" lang="en">Theorema Egregium</span> <code>thm.theorema-egregium</code>
+  <div class="an-stm"><p>高斯曲率 <span class="mx">$K$</span> 只依赖第一基本形式 <span class="mx">$I$</span>。准确地说：若 <span class="mx">$\varphi : S_{1}\to S_{2}$</span> 是局部等距，则</p><div class="mx mx-d">$$K_{1}(p) = K_{2}(\varphi(p))\qquad (p \in S_{1}).$$</div><p>等价地，<span class="mx">$K$</span> 可以只用 <span class="mx">$g_{ij}$</span> 及其一、二阶导数写成一条公式。</p><p>而 <span class="mx">$K$</span> 的原始定义 <span class="mx">$k_{1}k_{2}$</span> 用到第二基本形式（外在量）—— 所以这不是定义的推论，而是定理。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>思路：<span class="mx">$K$</span> 的两条表达式，一条只含 <span class="mx">$I$</span>，一条是 <span class="mx">$\det(h_{ij})$</span>，两边必相等。</strong> <strong>① 联络形式由 <span class="mx">$I$</span> 唯一确定。</strong> 取局部单位正交余标架 <span class="mx">$\omega^{1},\omega^{2}$</span>（由 <span class="mx">$I$</span> 定出，<span class="mx">$g = (\omega^{1})^{2}+(\omega^{2})^{2}$</span>）。</p><p>第一结构方程要求 <span class="mx">$\mathrm{d}\omega^{1} = \omega^{2}\wedge\omega^{1}_{2}$</span>、<span class="mx">$\mathrm{d}\omega^{2} = \omega^{1}\wedge\omega^{2}_{1}$</span>，加上 <span class="mx">$\omega^{1}_{2} = -\omega^{2}_{1}$</span>。</p><p>写 <span class="mx">$\omega^{1}_{2} = a\,\omega^{1}+b\,\omega^{2}$</span>：第一式定出 <span class="mx">$a$</span>，第二式定出 <span class="mx">$b$</span>（两式分别给出 <span class="mx">$a$</span> 与 <span class="mx">$b$</span> 的一个方程）。</p><p>所以 <span class="mx">$\omega^{1}_{2}$</span> 完全由 <span class="mx">$\mathrm{d}\omega^{1},\mathrm{d}\omega^{2}$</span> 决定，也就是完全由 <span class="mx">$I$</span> 决定 —— 这正是 Levi-Civita 联络的唯一性。 <strong>② <span class="mx">$\mathrm{d}\omega^{1}_{2}$</span> 是内蕴可算的。</strong> 由上一步，<span class="mx">$\mathrm{d}\omega^{1}_{2}$</span> 只含 <span class="mx">$I$</span> 的一、二阶导数。 <strong>③ 外在那一侧。</strong> 在 <span class="mx">$\mathbb{R}^{3}$</span> 的活动标架 <span class="mx">$\{e_{1},e_{2},e_{3}\}$</span>（<span class="mx">$e_{3} = n$</span>）里，第二结构方程给出 <span class="mx">$\mathrm{d}\omega^{1}_{2} = \omega^{3}_{2}\wedge\omega^{1}_{3}$</span>。</p><p>写 <span class="mx">$\omega^{i}_{3} = \sum_{j}h_{ij}\omega^{j}$</span>（<span class="mx">$h_{ij}$</span> 对称），把 <span class="mx">$\omega^{3}_{2}\wedge\omega^{1}_{3} = -\omega^{2}_{3}\wedge\omega^{1}_{3}$</span> 展开：两个交叉项相消，对角项留下 <span class="mx">$h_{11}h_{22}-h_{12}^{2}$</span>，所以</p><div class="mx mx-d">$$\mathrm{d}\omega^{1}_{2} = \omega^{3}_{2}\wedge\omega^{1}_{3} = \det(h_{ij})\,\omega^{1}\wedge\omega^{2}.$$</div><p>而 <span class="mx">$n$</span> 反号会让整个 <span class="mx">$h_{ij}$</span> 反号、<span class="mx">$\det$</span> 不变，所以 <span class="mx">$\det(h_{ij}) = k_{1}k_{2}$</span> 是法向无关的外在量，正是高斯曲率：<span class="mx">$\det(h_{ij}) = K$</span>。于是</p><div class="mx mx-d">$$K\,\omega^{1}\wedge\omega^{2} = \mathrm{d}\omega^{1}_{2},$$</div><p>右端只依赖 <span class="mx">$I$</span>（第②步），所以 <span class="mx">$K$</span> 只依赖 <span class="mx">$I$</span>。 <strong>④ 收尾。</strong> 若 <span class="mx">$\varphi$</span> 是局部等距，则 <span class="mx">$I_{1} = \varphi^{*}I_{2}$</span>，故两侧的 <span class="mx">$\omega$</span> 都被拉回、<span class="mx">$\mathrm{d}\omega^{1}_{2}$</span> 逐点相等，于是 <span class="mx">$K_{1} = K_{2}\circ\varphi$</span>。<span class="mx">$\blacksquare$</span> ⚠️ 符号与约定：本包取 <span class="mx">$\omega^{i}_{j} = \langle\nabla e_{j},e_{i}\rangle$</span>。</p><p>这时单位球面可以直接验算：取测地极坐标，<span class="mx">$\omega^{1} = \mathrm{d}\rho$</span>、<span class="mx">$\omega^{2} = \sin\rho\,\mathrm{d}\theta$</span>、<span class="mx">$\omega^{1}_{2} = -\cos\rho\,\mathrm{d}\theta$</span>，于是 <span class="mx">$\mathrm{d}\omega^{1}_{2} = \sin\rho\,\mathrm{d}\rho\wedge\mathrm{d}\theta = +\omega^{1}\wedge\omega^{2}$</span>，即 <span class="mx">$K = 1$</span>；</p><p>同时 <span class="mx">$\omega^{1}_{3} = \omega^{1}$</span>、<span class="mx">$\omega^{2}_{3} = \omega^{2}$</span>，<span class="mx">$h_{ij} = \delta_{ij}$</span>、<span class="mx">$\det = 1$</span> ✓。</p><p>换另一支约定（<span class="mx">$\omega^{i}_{j}$</span> 整体反号）时，证明里所有 <span class="mx">$\omega^{i}_{j}$</span> 一起反号、<span class="mx">$K$</span> 的符号随之统一反号，「<span class="mx">$K$</span> 内蕴」这个结论不变。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.egregium-frame">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.theorema-egregium.html#e-imp.egregium-frame">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.egregium-frame.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

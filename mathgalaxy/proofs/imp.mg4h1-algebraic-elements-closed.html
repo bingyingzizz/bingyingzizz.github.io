@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>代数元对四则运算封闭 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单生成代数扩张的次数公式 + 有限复合域的次数上界 + 有限扩张的刻画 ⟹ 代数元对四则运算封闭。由 α,β 代数， F(α),F(β) 均为有限扩张。复合域次数上界给出 [F(α,β):F]&lt;∞ 。有限扩张为代数扩张，而所列四则运算结果均属于该域（除法需 β≠0 ）。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-algebraic-elements-closed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.galois.html#proofs">Galois 理论</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-algebraic-elements-closed</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-algebraic-elements-closed</code></p>
+  <h1>代数元对四则运算封闭</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="op">+</span> <a href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a> <span class="op">+</span> <a href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a> <span class="op">⟹</span> <a href="../nodes/cor.algebraic-elements-closed.html">代数元对四则运算封闭</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="an-en" lang="en">Degree of a simple algebraic extension</span> <code>thm.simple-algebraic-degree</code>
+  <div class="an-stm"><p>若 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上代数，<span class="mx">$m=m_{\alpha,F}$</span> 为首一极小多项式，则 <span class="mx">$[F(\alpha):F]=\deg m$</span>。</p></div></li><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a> <span class="an-en" lang="en">Degree bound for composita</span> <code>cor.compositum-degree</code>
+  <div class="an-stm"><p>设 <span class="mx">$K_1,K_2$</span> 为共同扩张 <span class="mx">$K/F$</span> 的有限中间扩张，则 <span class="mx">$[K_1K_2:F]\le[K_1:F][K_2:F]$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a> <span class="an-en" lang="en">Characterization of finite field extensions</span> <code>thm.finite-extension-characterization</code>
+  <div class="an-stm"><p>域扩张 <span class="mx">$K/F$</span> 有限当且仅当其为有限生成的代数扩张。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.algebraic-elements-closed.html">代数元对四则运算封闭</a> <span class="an-en" lang="en">Algebraic elements are closed under field operations</span> <code>cor.algebraic-elements-closed</code>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 为域扩张，<span class="mx">$\alpha,\beta\in K$</span> 在 <span class="mx">$F$</span> 上代数。则 <span class="mx">$\alpha\pm\beta,\alpha\beta$</span> 在 <span class="mx">$F$</span> 上代数；若 <span class="mx">$\beta\ne0$</span>，则 <span class="mx">$\alpha/\beta$</span> 亦在 <span class="mx">$F$</span> 上代数。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <span class="mx">$\alpha,\beta$</span> 代数，<span class="mx">$F(\alpha),F(\beta)$</span> 均为有限扩张。复合域次数上界给出 <span class="mx">$[F(\alpha,\beta):F]&lt;\infty$</span>。有限扩张为代数扩张，而所列四则运算结果均属于该域（除法需 <span class="mx">$\beta\ne0$</span>）。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-algebraic-elements-closed">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.algebraic-elements-closed.html#e-imp.mg4h1-algebraic-elements-closed">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.galois.html#proofs">Galois 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-algebraic-elements-closed.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

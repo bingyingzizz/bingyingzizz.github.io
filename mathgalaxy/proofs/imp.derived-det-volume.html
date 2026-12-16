@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>流形上的换元公式给出 的体积含义 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：流形上的换元公式 ⟹ 行列式。取 M = U ⊆ ℝ^n 有界、 N = A(U) ，其中 A 是可逆线性映射（把它看成 ℝ^n 到自身的微分同胚）， ω = dx^1∧⋯∧dx^n 。 第一步： A^astω…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-det-volume.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.matrix.html#proofs">矩阵与行列式</a><span class="sep">›</span><span aria-current="page">imp.derived-det-volume</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-det-volume</code></p>
+  <h1>流形上的换元公式给出 <span class="mx">$|\det A|$</span> 的体积含义</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.change-of-variables-manifold.html">流形上的换元公式</a> <span class="op">⟹</span> <a href="../nodes/def.determinant.html">行列式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.change-of-variables-manifold.html">流形上的换元公式</a> <span class="an-en" lang="en">Change of Variables on Manifolds</span> <code>thm.change-of-variables-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：换元公式在流形上的样子 —— 沿微分同胚把形式搬过去，积分不变；搬的方向反了就变号。它其实是「<span class="mx">$n$</span>-形式是唯一能自然积分的东西」的另一种说法。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.determinant.html">行列式</a> <span class="an-en" lang="en">Determinant</span> <code>def.determinant</code>
+  <div class="an-stm"><p>对 <span class="mx">$A = (a_{ij}) \in M_n(K)$</span>，定义<strong>行列式</strong></p><div class="mx mx-d">$$\det A := \sum_{\sigma \in S_n} \operatorname{sgn}(\sigma)\ \prod_{i=1}^{n} a_{i,\sigma(i)}$$</div><p>（<span class="mx">$S_n$</span> 是 <span class="mx">$n$</span> 次对称群、<span class="mx">$\operatorname{sgn}$</span> 是置换的符号；共 <span class="mx">$n!$</span> 项。）</p><p>把 <span class="mx">$A$</span> 的列看成 <span class="mx">$V = K^{n}$</span> 中的向量，则 <span class="mx">$\det$</span> 就是「行列式的存在唯一性」里那个唯一的 <span class="mx">$D$</span>。</p><p>基本性质：<span class="mx">$\det I_n = 1$</span>；交换两列变号；有两列相同则为 <span class="mx">$0$</span>；<span class="mx">$\det A^{\mathsf{T}} = \det A$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$M = U \subseteq \mathbb{R}^{n}$</span> 有界、<span class="mx">$N = A(U)$</span>，其中 <span class="mx">$A$</span> 是可逆线性映射（把它看成 <span class="mx">$\mathbb{R}^{n}$</span> 到自身的微分同胚），<span class="mx">$\omega = \mathrm{d}x^{1}\wedge\cdots\wedge\mathrm{d}x^{n}$</span>。</p><p><strong>第一步：<span class="mx">$A^{\ast}\omega = \det(A)\,\omega$</span>。</strong> 左边按定义是 <span class="mx">$\omega(Au_1,\ldots,Au_n)$</span> 给出的 <span class="mx">$n$</span> 重交错 <span class="mx">$n$</span> 线性型；</p><p><span class="mx">$n$</span> 维空间上这样的型全体是一维的，而 <span class="mx">$\omega(e_1,\ldots,e_n) = 1$</span>，于是由行列式的「交错、多重线性、取单位阵为 <span class="mx">$1$</span>」这三条刻画，</p><div class="mx mx-d">$$\omega(Au_1,\ldots,Au_n) = \det(A)\,\omega(u_1,\ldots,u_n).$$</div><p><strong>第二步：套换元公式。</strong> <span class="mx">$A$</span> 保向时 <span class="mx">$\int_{A(U)}\omega = \int_{U} A^{\ast}\omega = \det(A)\int_{U}\omega$</span>；</p><p>反向时按公式多一个负号。</p><p>两种情形合起来是 <span class="mx">$\int_{A(U)}\omega = |\det A|\int_{U}\omega$</span>，而左边就是 <span class="mx">$A(U)$</span> 的体积：</p><div class="mx mx-d">$$\operatorname{vol}\bigl(A(U)\bigr) = |\det A| \cdot \operatorname{vol}(U).$$</div><p>取 <span class="mx">$U$</span> 是单位立方体，即得「<span class="mx">$\det$</span> 的绝对值是把单位立方体拉成的平行体的体积」，符号则记录 <span class="mx">$A$</span> 是否保向。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条把「行列式的几何读法」从直接的体积公理换成了积分：<span class="mx">$|\det|$</span> 之所以是体积缩放因子，是因为 <span class="mx">$n$</span>-形式是唯一能自然积分的东西。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-det-volume">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.determinant.html#e-imp.derived-det-volume">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.matrix.html#proofs">矩阵与行列式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-det-volume.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

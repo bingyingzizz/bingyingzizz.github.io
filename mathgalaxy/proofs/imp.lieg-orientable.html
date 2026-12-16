@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>左不变顶次形式处处非零 Lie 群可定向 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lie 群 + 左不变形式 + 体积与定向 ⟹ Lie 群可定向。设 dim G = n ，取 g^ast = Te^astG 中任一非零元素 α ，并令 ω 为它的左平移： ωg := Lg^-1^astα （def.left-invariant-form 的构造；左不变性即 L…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lieg-orientable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.lieg.html#proofs">Lie 群</a><span class="sep">›</span><span aria-current="page">imp.lieg-orientable</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lieg-orientable</code></p>
+  <h1>左不变顶次形式处处非零 <span class="mx">$\implies$</span> Lie 群可定向</h1>
+  <p class="pf-rel big"><a href="../nodes/def.lie-group.html">Lie 群</a> <span class="op">+</span> <a href="../nodes/def.left-invariant-form.html">左不变形式</a> <span class="op">+</span> <a href="../nodes/prop.volume-form-orientation.html">体积与定向</a> <span class="op">⟹</span> <a href="../nodes/prop.lie-group-orientable.html">Lie 群可定向</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-group.html">Lie 群</a> <span class="an-en" lang="en">Lie Group</span> <code>def.lie-group</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：既是群又是光滑流形，而且两种结构互相尊重 —— 乘法与取逆都光滑。于是「群运算」可以用微积分研究。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.left-invariant-form.html">左不变形式</a> <span class="an-en" lang="en">Left-invariant form</span> <code>def.left-invariant-form</code>
+  <div class="an-stm"><p><strong>白话</strong>：Lie 群上的微分形式如果对左平移「纹丝不动」，它就被单位元处的一个多重线性型完全决定 —— 于是 <span class="mx">$G$</span> 上的左不变 <span class="mx">$k$</span>-形式与 <span class="mx">$\bigwedge^{k}\mathfrak{g}^{\ast}$</span> 是同一个东西。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.volume-form-orientation.html">体积与定向</a> <span class="an-en" lang="en">Orientation and Volume Forms</span> <code>prop.volume-form-orientation</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给「可定向」一个不需要图册的判据 —— 只要能在整张流形上写出一个处处不为零的 <span class="mx">$n$</span>-形式。</p><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维光滑流形。则 <span class="mx">$M$</span> 可定向，当且仅当存在处处非零的 <span class="mx">$n$</span>-形式</p><div class="mx mx-d">$$\omega \in \Omega^{n}(M),\qquad \omega_{p} \ne 0\ \ \bigl(\forall p \in M\bigr).$$</div><p>更精确地：两个处处非零的 <span class="mx">$n$</span>-形式 <span class="mx">$\omega, \omega_{1}$</span> 必满足 <span class="mx">$\omega_{1} = f\,\omega$</span>，其中 <span class="mx">$f$</span> 是处处非零的光滑函数；它们给出<strong>同一个定向</strong>当且仅当 <span class="mx">$f &gt; 0$</span> 处处成立。</p><p>于是在连通流形上，「处处非零的 <span class="mx">$n$</span>-形式模掉正光滑函数」恰好就是「定向」，与 <a class="pn-xlink" data-xlink="def.orientable-manifold" href="#" title="def.orientable-manifold">可定向流形</a> 的极大定向图册一一对应。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.lie-group-orientable.html">Lie 群可定向</a> <span class="an-en" lang="en">Lie groups are orientable</span> <code>prop.lie-group-orientable</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是 <span class="mx">$n$</span> 维 Lie 群（<span class="mx">$n \ge 1$</span>）。则 <span class="mx">$G$</span> <strong>可定向</strong>，而且定向可选成左不变的：取 <span class="mx">$\mathfrak{g}^{\ast}$</span> 中任一非零的 <span class="mx">$n$</span>-形式 <span class="mx">$\alpha$</span>，左平移到 <span class="mx">$G$</span> 上得 <span class="mx">$\omega$</span>（<a class="pn-xlink" data-xlink="def.left-invariant-form" href="#" title="def.left-invariant-form">左不变形式</a>），则 <span class="mx">$\omega$</span> 处处非零，故给出一个定向。</p><p>也就是说，在 Lie 群上「可定向」是<strong>免费</strong>的：不管它紧不紧、单不单连通，都自带一个定向。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\dim G = n$</span>，取 <span class="mx">$\mathfrak{g}^{\ast} = T_{e}^{\ast}G$</span> 中任一非零元素 <span class="mx">$\alpha$</span>，并令 <span class="mx">$\omega$</span> 为它的左平移：<span class="mx">$\omega_{g} := L_{g^{-1}}^{\ast}\alpha$</span>（<a class="pn-xlink" data-xlink="def.left-invariant-form" href="#" title="def.left-invariant-form">左不变形式</a> 的构造；左不变性即 <span class="mx">$L_{h}^{\ast}\omega = \omega$</span>）。</p><p><strong>处处非零</strong>：<span class="mx">$L_{g^{-1}}$</span> 是微分同胚，<span class="mx">$L_{g^{-1}}^{\ast}$</span> 是 <span class="mx">$n$</span> 维空间 <span class="mx">$\Lambda^{n}T_{g}^{\ast}G$</span> 上的线性同构，故把非零元送到非零元：<span class="mx">$\omega_{g} \ne 0$</span> 对一切 <span class="mx">$g \in G$</span>。</p><p><strong>给出定向</strong>：处处非零的 <span class="mx">$n$</span>-形式正是一个定向（<a class="pn-xlink" data-xlink="prop.volume-form-orientation" href="#" title="prop.volume-form-orientation">体积与定向</a>）。于是 <span class="mx">$G$</span> 可定向，且该定向在左平移下不变。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>三段分别是「取非零顶次形式 <span class="mx">$\to$</span> 证处处非零 <span class="mx">$\to$</span> 用可定向判据」，全程不用紧性、连通性或任何度量结构 —— 这就是「Lie 群可定向是免费的」的确切含义。131 的 <a class="pn-xlink" data-xlink="def.volume-form" href="#" title="def.volume-form">体积形式</a> 是黎曼体积（要度量），与这里的左不变形式是两条不同的路子。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lieg-orientable">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.lie-group-orientable.html#e-imp.lieg-orientable">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.lieg.html#proofs">Lie 群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lieg-orientable.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

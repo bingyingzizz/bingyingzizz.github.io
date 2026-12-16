@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hölder 不等式 Minkowski 不等式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Hölder 不等式 ⟹ Minkowski 不等式。① 拆开。 对 p 1 ， |f+g|^p = |f+g| · |f+g|^p-1 ≤ ( |f| + |g| ) |f+g|^p-1 ② 两次 Hölder。 对 |f| · |f+g|^p-1 与 |g| · |f+g|^p…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.minkowski.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.lp.html#proofs">L^p 空间</a><span class="sep">›</span><span aria-current="page">imp.minkowski</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.minkowski</code></p>
+  <h1>Hölder 不等式 <span class="mx">$\implies$</span> Minkowski 不等式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.minkowski.html">Minkowski 不等式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="an-en" lang="en">Hölder</span> <code>thm.holder</code>
+  <div class="an-stm"><p>设 <span class="mx">$1 &lt; p &lt; \infty$</span>，<span class="mx">$q$</span> 是 <span class="mx">$p$</span> 的<strong>共轭指数</strong>：<span class="mx">$\dfrac{1}{p} + \dfrac{1}{q} = 1$</span>。则对可测 <span class="mx">$f, g$</span>：</p><div class="mx mx-d">$$\|fg\|_1 \le \|f\|_p \, \|g\|_q$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.minkowski.html">Minkowski 不等式</a> <span class="an-en" lang="en">Minkowski</span> <code>thm.minkowski</code>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p &lt; \infty$</span>。则对 <span class="mx">$f, g \in L^p$</span>：</p><div class="mx mx-d">$$\|f + g\|_p \le \|f\|_p + \|g\|_p$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 拆开。</strong> 对 <span class="mx">$p &gt; 1$</span>，</p><div class="mx mx-d">$$|f+g|^p = |f+g| \cdot |f+g|^{p-1} \le \left( |f| + |g| \right) |f+g|^{p-1}$$</div><p><strong>② 两次 Hölder。</strong> 对 <span class="mx">$|f| \cdot |f+g|^{p-1}$</span> 与 <span class="mx">$|g| \cdot |f+g|^{p-1}$</span> 分别用 Hölder（指数 <span class="mx">$p$</span> 与 <span class="mx">$q$</span>，其中 <span class="mx">$1/p + 1/q = 1$</span>）：</p><div class="mx mx-d">$$\int |f+g|^p \le \left( \|f\|_p + \|g\|_p \right) \left( \int |f+g|^{(p-1)q} \right)^{1/q}$$</div><p><strong>③ 认出右边的积分。</strong> 因为 <span class="mx">$(p-1)q = p$</span>，右边那个因子就是 <span class="mx">$\|f+g\|_p^{\,p/q}$</span>。于是</p><div class="mx mx-d">$$\|f+g\|_p^p \le \left( \|f\|_p + \|g\|_p \right) \|f+g\|_p^{\,p/q}$$</div><p><strong>④ 约掉。</strong> 若 <span class="mx">$\|f+g\|_p = 0$</span> 结论平凡；否则两边除以 <span class="mx">$\|f+g\|_p^{p/q}$</span>，注意 <span class="mx">$p - p/q = 1$</span>，即得</p><div class="mx mx-d">$$\|f+g\|_p \le \|f\|_p + \|g\|_p$$</div><p><span class="mx">$p = 1$</span> 时直接由逐点不等式 <span class="mx">$|f+g| \le |f| + |g|$</span> 积分得到。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 注意「约掉」那一步：正是 <span class="mx">$1/p + 1/q = 1$</span> 保证 <span class="mx">$p - p/q = 1$</span>，否则会留下一个顽固的指数。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.minkowski">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.minkowski.html#e-imp.minkowski">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.lp.html#proofs">L^p 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.minkowski.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

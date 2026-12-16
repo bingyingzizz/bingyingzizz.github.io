@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>平坦坐标 积分流形 对合，且叶片粘成叶状结构 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：积分流形 + Lie 括号 + 图卡 ⟹ Frobenius 定理。证 (2) ⟹ (3)、 (3) ⟹ (1)、 (2) ⟹ (4)。 (2) ⟹ (3)。 在平坦坐标里 D 由 ∂1,…,∂k 生成。取 p = (0,…,0) ，令 N := {x^k+1 = 0, …, x^…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf2-frobenius-integral.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">imp.mf2-frobenius-integral</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf2-frobenius-integral</code></p>
+  <h1>平坦坐标 <span class="mx">$\implies$</span> 积分流形 <span class="mx">$\implies$</span> 对合，且叶片粘成叶状结构</h1>
+  <p class="pf-rel big"><a href="../nodes/def.integral-manifold.html">积分流形</a> <span class="op">+</span> <a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="op">+</span> <a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">⟹</span> <a href="../nodes/thm.frobenius.html">Frobenius 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.integral-manifold.html">积分流形</a> <span class="an-en" lang="en">Integral manifold</span> <code>def.integral-manifold</code>
+  <div class="an-stm"><p><strong>白话</strong>：一块 <span class="mx">$k$</span> 维薄片，如果它在每点的切空间正好是分布给的那个子空间，它就是这分布的<strong>积分流形</strong> —— 「积分」就是把一堆方向积成一整块地。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="an-en" lang="en">Lie Bracket</span> <code>def.lie-bracket</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：两个向量场各自都不能与另一个「合成」出新的向量场，但它们的交换子可以 —— 两次方向导数相减，二阶项自动抵消，剩下的仍是向量场。这个差值就是 Lie 括号。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="an-en" lang="en">Chart and Transition Maps</span> <code>def.manifold-chart</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：流形没有天生的坐标，所以「坐标」必须一张张地发 —— 一张卡就是「一块地皮 + 一块坐标牌」，换牌子时必须换得光滑。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.frobenius.html">Frobenius 定理</a> <span class="an-en" lang="en">Frobenius theorem</span> <code>thm.frobenius</code>
+  <div class="an-stm"><p><strong>白话</strong>：一族光滑方向能被拼成薄片，当且仅当这族方向对合 —— 没有别的障碍。这是一阶偏微分方程组可解的几何版本，也是叶状结构的出生证。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>证 (2)<span class="mx">$\implies$</span>(3)、 (3)<span class="mx">$\implies$</span>(1)、 (2)<span class="mx">$\implies$</span>(4)。</p><p><strong>(2)<span class="mx">$\implies$</span>(3)。</strong> 在平坦坐标里 <span class="mx">$\mathcal{D}$</span> 由 <span class="mx">$\partial_{1},\ldots,\partial_{k}$</span> 生成。取 <span class="mx">$p = (0,\ldots,0)$</span>，令</p><div class="mx mx-d">$$N := \{x^{k+1} = 0,\ \ldots,\ x^{n} = 0\}\cap U,$$</div><p>它是 <span class="mx">$k$</span> 维嵌入子流形，且 <span class="mx">$T_{q}N = \operatorname{span}\{\partial_{1},\ldots,\partial_{k}\} = \mathcal{D}_{q}$</span> 对 <span class="mx">$q \in N$</span> 成立。</p><p>包含映射 <span class="mx">$i$</span> 是单浸入，<span class="mx">$\mathrm{d}i(TN) = \mathcal{D}$</span> —— 故 <span class="mx">$N$</span> 是过 <span class="mx">$p$</span> 的积分流形。</p><p><strong>(3)<span class="mx">$\implies$</span>(1)。</strong> 设 <span class="mx">$X, Y \in \Gamma(\mathcal{D}|_{U})$</span>，<span class="mx">$q \in U$</span> 落在积分流形 <span class="mx">$i : N \to M$</span> 里。</p><p>因 <span class="mx">$\mathrm{d}i : TN \to \mathcal{D}$</span> 是逐纤维同构，<span class="mx">$X, Y$</span> 在 <span class="mx">$i^{-1}(U)$</span> 上分别是 <span class="mx">$\mathrm{d}i(X_{N})$</span>、<span class="mx">$\mathrm{d}i(Y_{N})$</span> 的形式（<span class="mx">$X_{N}, Y_{N}$</span> 是 <span class="mx">$N$</span> 上的向量场）。</p><p>在卡里逐项验算即得括号的自然性</p><div class="mx mx-d">$$\mathrm{d}i\bigl([X_{N},Y_{N}]_{p}\bigr) = \bigl[\mathrm{d}i(X_{N}),\ \mathrm{d}i(Y_{N})\bigr]_{i(p)} = [X,Y]_{i(p)},$$</div><p>故 <span class="mx">$[X,Y]$</span> 落在 <span class="mx">$\mathrm{d}i(TN) = \mathcal{D}$</span> 里 —— 对合成立。</p><p><strong>(2)<span class="mx">$\implies$</span>(4)。</strong> 把平坦坐标里所有形如 <span class="mx">$\{x^{k+1} = c^{k+1},\ldots,x^{n} = c^{n}\}$</span> 的切片按「过同一点则重合」粘起来：由 <a class="pn-xlink" data-xlink="def.integral-manifold" href="#" title="def.integral-manifold">积分流形</a> 的 notes 里的局部唯一性，粘出来的是一族互不相交的极大连通积分流形，覆盖 <span class="mx">$M$</span>（每点在自己的卡里落在一片切片上）。</p><p>严格写出来：在 <span class="mx">$M$</span> 上定义关系 <span class="mx">$p\sim q$</span> 当且仅当存在分段光滑曲线 <span class="mx">$\gamma:[0,1]\to M$</span> 使 <span class="mx">$\gamma(0)=p$</span>、<span class="mx">$\gamma(1)=q$</span> 且 <span class="mx">$\gamma'(t)\in\mathcal{D}_{\gamma(t)}$</span>（称<strong><span class="mx">$\mathcal{D}$</span>-曲线</strong>）。这是等价关系（曲线首尾拼接）。</p><p>对 <span class="mx">$p\in M$</span>，取过 <span class="mx">$p$</span> 的平坦坐标卡 <span class="mx">$(U,\varphi)$</span> 与切片 <span class="mx">$S=\{x^{k+1}=\cdots=x^{n}=0\}$</span>：<span class="mx">$S$</span> 上每点都可由 <span class="mx">$p$</span> 出发的 <span class="mx">$\mathcal{D}$</span>-曲线到达，故 <span class="mx">$S$</span> 含于 <span class="mx">$p$</span> 的等价类 <span class="mx">$L$</span>。所有这样的切片给出 <span class="mx">$L$</span> 的一个图册（转移映射是平坦坐标之间光滑映射的限制），于是 <span class="mx">$L$</span> 是连通浸入子流形、<span class="mx">$TL=\mathcal{D}|_{L}$</span>。由定义 <span class="mx">$L$</span> 极大：任何含 <span class="mx">$p$</span> 的积分流形 <span class="mx">$N$</span> 中的曲线都是 <span class="mx">$\mathcal{D}$</span>-曲线，故 <span class="mx">$N\subset L$</span>。这些 <span class="mx">$L$</span> 互不相交、覆盖 <span class="mx">$M$</span>，即得叶状结构。（<span class="mx">$M$</span> 第二可数，故每个 <span class="mx">$L$</span> 的图册可取可数子族，<span class="mx">$L$</span> 是第二可数流形；它是 <span class="mx">$M$</span> 的浸入子流形。）</p><p><strong>为什么 (1) 是本定理的核心</strong>：(2)、(3)、(4) 都是「存在某个几何对象」，而 (1) 只是「有限个括号的封闭性」。定理真正说的是：<strong>一条纯代数的条件等价于一条纯几何的结论</strong> —— 前者有限步可验，后者要解偏微分方程组。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf2-frobenius-integral">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.frobenius.html#e-imp.mf2-frobenius-integral">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf2-frobenius-integral.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

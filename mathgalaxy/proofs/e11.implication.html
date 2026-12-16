@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morera 判极限全纯；Cauchy 公式判导数收敛 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Morera 定理 + Cauchy–Goursat 积分定理 ⟹ Weierstrass 收敛性定理。全纯性：设 T ⊂ Ω 是闭三角形。每个 fk 全纯，故 oint∂ T fk dz = 0 （thm.ca…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e11.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论</a><span class="sep">›</span><span aria-current="page">e11.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>e11.implication</code></p>
+  <h1>Morera 判极限全纯；Cauchy 公式判导数收敛</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.morera.html">Morera 定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="op">⟹</span> <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.morera.html">Morera 定理</a> <span class="an-en" lang="en">Morera's theorem</span> <code>thm.morera</code>
+  <div class="an-stm"><p><strong>白话</strong>：一个连续函数，只要沿每个闭三角形（等价地每个小矩形）的积分都是零，它就是全纯的 —— 这是 Cauchy 定理的逆命题。</p><p>设 <span class="mx">$\Omega \subset \mathbb{C}$</span> 是<strong>开集</strong>（不需要连通 —— 全纯性逐点检验，在每点的小圆盘上做 Morera 即可），<span class="mx">$f: \Omega \to \mathbb{C}$</span> <strong>连续</strong>。若对每个闭三角形 <span class="mx">$T \subset \Omega$</span> 都有</p><div class="mx mx-d">$$\oint_{\partial T} f(\zeta)\,\mathrm{d}\zeta = 0,$$</div><p>则 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯；并且 <span class="mx">$f'$</span> 也全纯，<span class="mx">$f$</span> 在每点都有 Taylor 展开。</p><p>把「闭三角形」换成「边平行于坐标轴的闭矩形」，结论不变（矩形沿一条对角线分成两个三角形）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="an-en" lang="en">Cauchy–Goursat Theorem</span> <code>thm.cauchy-goursat</code>
+  <div class="an-stm"><p><strong>白话</strong>：单连通区域上全纯的函数，沿任何闭曲线的积分都是 <span class="mx">$0$</span> —— 这是整个复分析的引擎。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="an-en" lang="en">Weierstrass convergence theorem</span> <code>thm.weierstrass-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_{k}$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯，且在每个紧集 <span class="mx">$K \subset \Omega$</span> 上一致收敛于 <span class="mx">$f$</span>。则</p><ol><li value="1"><span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯；</li><li value="2">对每个 <span class="mx">$m \ge 1$</span>，<span class="mx">$f_{k}^{(m)} \to f^{(m)}$</span> 在每个紧集上一致收敛。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>全纯性</strong>：设 <span class="mx">$T \subset \Omega$</span> 是闭三角形。每个 <span class="mx">$f_{k}$</span> 全纯，故 <span class="mx">$\oint_{\partial T} f_{k}\,\mathrm{d}z = 0$</span>（<a class="pn-xlink" data-xlink="thm.cauchy-goursat" href="#" title="thm.cauchy-goursat">Cauchy–Goursat 积分定理</a>）。<span class="mx">$\partial T$</span> 紧、<span class="mx">$f_{k} \to f$</span> 在其上一致，故</p><div class="mx mx-d">$$\oint_{\partial T} f\,\mathrm{d}z = \lim_{k \to \infty}\oint_{\partial T} f_{k}\,\mathrm{d}z = 0.$$</div><p>由 <a class="pn-xlink" data-xlink="thm.morera" href="#" title="thm.morera">Morera 定理</a>，<span class="mx">$f$</span> 全纯。</p><p><strong>导数</strong>：取 <span class="mx">$z \in K$</span> 与 <span class="mx">$r = \operatorname{dist}(K, \partial\Omega)/2$</span>，用 Cauchy 公式对 <span class="mx">$f_{k}^{(m)} - f^{(m)}$</span> 积分，得上界 <span class="mx">$\frac{m!}{r^{m}}\sup_{|\zeta - z| \le r}|f_{k} - f|$</span>，与 <span class="mx">$z$</span> 无关，故一致收敛。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「全纯在一致收敛下封闭」—— 正规族理论的地基。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e11.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.weierstrass-convergence.html#e-e11.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e11.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

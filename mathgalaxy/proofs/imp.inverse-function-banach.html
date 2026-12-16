@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一套证明换到 Banach 空间（多一步 Neumann 级数） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：逆映射定理 + Banach 空间 + 多元中值定理 ⟹ 逆映射定理（Banach 版）。证明与有限维版本（imp.inverse-function）逐步对应，只有两处需要替换： （i）化归到 Df(a) = I 时要能取逆。 有限维里用「矩阵可逆即有逆矩阵」；这里 Df(a)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.inverse-function-banach.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.inverse-function-banach</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.inverse-function-banach</code></p>
+  <h1>同一套证明换到 Banach 空间（多一步 Neumann 级数）</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.inverse-function-banach.html">逆映射定理（Banach 版）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="an-en" lang="en">Inverse Function Theorem</span> <code>thm.inverse-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{n}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$a \in U$</span> 且 <span class="mx">$Df(a)$</span> <strong>可逆</strong>。</p><p>则存在 <span class="mx">$a$</span> 的开邻域 <span class="mx">$V \subseteq U$</span> 与 <span class="mx">$f(a)$</span> 的开邻域 <span class="mx">$W$</span>，使限制 <span class="mx">$f\bigl|_{V}$</span> 是 <span class="mx">$V \to W$</span> 的<strong>双射</strong>，</p><div class="mx mx-d">$$f\bigl|_{V} : V \to W \quad \text{bijective},$$</div><p>且其逆 <span class="mx">$g := (f\bigl|_{V})^{-1} : W \to V$</span> 也是 <span class="mx">$C^{1}$</span>，并且对一切 <span class="mx">$y \in W$</span></p><div class="mx mx-d">$$Dg(y) = \bigl( Df(g(y)) \bigr)^{-1}$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="an-en" lang="en">Banach Space</span> <code>def.banach-space</code>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$V$</span> 叫<strong>完备</strong>的，当且仅当它按度量 <span class="mx">$d(v, w) = \|v - w\|$</span> 完备，即每个 Cauchy 列都收敛。完备的赋范空间叫 <strong>Banach 空间</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> <span class="an-en" lang="en">Mean Value Theorem in Several Variables</span> <code>thm.mean-value-multi</code>
+  <div class="an-stm"><p><strong>中值定理</strong>：设 <span class="mx">$f : U \to \mathbb{R}$</span> 在开集 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 上可微，<span class="mx">$a, a + h \in U$</span> 且线段 <span class="mx">$[a, a+h] \subset U$</span>。则存在 <span class="mx">$\theta \in (0, 1)$</span> 使</p><div class="mx mx-d">$$f(a + h) - f(a) = Df(a + \theta h)(h)$$</div><p><strong>中值不等式</strong>：若 <span class="mx">$f : U \to \mathbb{R}^{m}$</span> 可微，则</p><div class="mx mx-d">$$\|f(a + h) - f(a)\| \le \Bigl( \sup_{[a, a+h]} \|Df\| \Bigr) \|h\|$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.inverse-function-banach.html">逆映射定理（Banach 版）</a> <span class="an-en" lang="en">Inverse Function Theorem in Banach Spaces</span> <code>thm.inverse-function-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是 <strong>Banach 空间</strong>，<span class="mx">$U \subseteq E$</span> 开，<span class="mx">$f : U \to F$</span> 是 <span class="mx">$C^{1}$</span>（Fréchet 意义：全微分 <span class="mx">$Df(x) \in \mathcal{L}(E, F)$</span> 存在且连续），<span class="mx">$a \in U$</span> 且 <span class="mx">$Df(a)$</span> <strong>是拓扑线性同构</strong>（有界且逆有界）：</p><div class="mx mx-d">$$Df(a) : E \to F \quad \text{topological linear isomorphism}$$</div><p>则存在 <span class="mx">$a$</span> 的邻域 <span class="mx">$V$</span> 与 <span class="mx">$f(a)$</span> 的邻域 <span class="mx">$W$</span>，使 <span class="mx">$f|_{V} : V \to W$</span> 是同胚，逆映射 <span class="mx">$g$</span> 是 <span class="mx">$C^{1}$</span>，且 <span class="mx">$Dg(y) = (Df(g(y)))^{-1}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>证明与有限维版本（<code>imp.inverse-function</code>）<strong>逐步对应</strong>，只有两处需要替换：</p><p><strong>（i）化归到 <span class="mx">$Df(a) = I$</span> 时要能取逆。</strong> 有限维里用「矩阵可逆即有逆矩阵」；这里 <span class="mx">$Df(a) : E \to F$</span> 是拓扑线性同构，其逆 <span class="mx">$A^{-1} \in \mathcal{L}(F, E)$</span> 有界，故</p><div class="mx mx-d">$$\widetilde f(x) := A^{-1}\bigl( f(a + x) - f(a) \bigr)$$</div><p>仍然合法（<span class="mx">$A^{-1}$</span> 有界 <span class="mx">$\implies$</span> 连续 <span class="mx">$\implies$</span> 保持 <span class="mx">$C^{1}$</span> 性与可微性）。</p><p><strong>（ii）第二步之后不需要新东西。</strong> <span class="mx">$\Phi := \mathrm{id} - \widetilde f$</span> 满足 <span class="mx">$D\Phi(0) = 0$</span>，由 <span class="mx">$x \mapsto D\Phi(x)$</span> 连续，存在 <span class="mx">$r &gt; 0$</span> 使 <span class="mx">$\|x\| \le r$</span> 时 <span class="mx">$\|D\Phi(x)\| \le \frac{1}{2}$</span>；</p><p>由中值不等式（在 Banach 空间里逐字成立，<a class="pn-xlink" data-xlink="thm.mean-value-multi" href="#" title="thm.mean-value-multi">多元中值定理</a>）得 <span class="mx">$\Phi$</span> 在闭球上系数 <span class="mx">$\frac{1}{2}$</span> 压缩。</p><p>闭球在 <span class="mx">$E$</span> 中完备（<span class="mx">$E$</span> Banach），于是压缩映射原理给出唯一不动点，与有限维完全一样。</p><p><strong>（iii）「Neumann 级数」用在哪里。</strong> 上面第 (i) 步只用到「<span class="mx">$A^{-1}$</span> 有界」。Neumann 级数出现在<strong>更一般的版本</strong>里：当只假设 <span class="mx">$Df(a)$</span> 可逆（而没假设逆有界）时，可以先用</p><div class="mx mx-d">$$(I - S)^{-1} = \sum_{k=0}^{\infty} S^{k} \qquad (\|S\| &lt; 1)$$</div><p>证明「距恒等足够近的算子是拓扑同构」—— 级数的收敛性来自算子空间 <span class="mx">$\mathcal{L}(F)$</span> 的完备性，这是 Banach 空间独有的工具，有限维里根本不需要（有限维自动完备）。有了它，就能把「<span class="mx">$Df$</span> 在 <span class="mx">$a$</span> 附近接近 <span class="mx">$Df(a)$</span>」升级成「<span class="mx">$Df$</span> 在 <span class="mx">$a$</span> 附近处处是拓扑同构」，从而<strong>在整个邻域上</strong>取逆。</p><p>其余各步（局部单射、逆的 Lipschitz 性、<span class="mx">$Dg = (Df\circ g)^{-1}$</span>、<span class="mx">$C^{1}$</span> 性）与有限维逐字相同。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 有限维与无限维的差别浓缩成一句话：<strong>有限维里「可逆」与「拓扑可逆」是同一件事，无限维里不是</strong>。这条依赖边存在的意义就是把这句话钉在图上。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.inverse-function-banach">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.inverse-function-banach.html#e-imp.inverse-function-banach">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.inverse-function-banach.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

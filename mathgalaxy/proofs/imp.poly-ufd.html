@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>带余除法 唯一分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：带余除法 ⟹ K[x] 是唯一分解整环。记 R := K[x] ，它是整环（ deg(fg) = deg f + deg g ）。 第一步：辗转相除与 Bézout 等式。 对 f, g ≠ 0 反复用带余除法（ f = qg + r ， deg r &lt; deg g ），次数严格下…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.poly-ufd.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解</a><span class="sep">›</span><span aria-current="page">imp.poly-ufd</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.poly-ufd</code></p>
+  <h1>带余除法 <span class="mx">$\implies$</span> 唯一分解</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.poly-ufd.html">K[x] 是唯一分解整环</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="an-en" lang="en">Division with remainder</span> <code>thm.division-algorithm</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$f, g \in K[x]$</span>，<span class="mx">$g \ne 0$</span>。则存在<strong>唯一</strong>的 <span class="mx">$q, r \in K[x]$</span> 使</p><div class="mx mx-d">$$f = q\,g + r, \qquad \deg r &lt; \deg g$$</div><p>（<span class="mx">$r$</span> 叫<strong>余式</strong>，<span class="mx">$q$</span> 叫<strong>商</strong>；允许 <span class="mx">$r = 0$</span>。）</p><p>于是 <span class="mx">$K[x]$</span> 是<strong>欧几里得整环</strong>：存在「次数」这个满足 <span class="mx">$\deg r &lt; \deg g$</span> 的欧几里得函数。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.poly-ufd.html">K[x] 是唯一分解整环</a> <span class="an-en" lang="en">K[x] is a unique factorisation domain</span> <code>thm.poly-ufd</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域。则每个非零、非单位的多项式 <span class="mx">$f \in K[x]$</span> 都可以写成有限多个不可约多项式的乘积</p><div class="mx mx-d">$$f = c\, p_1 p_2 \cdots p_r, \qquad c \in K^{\times},\ p_i \text{ monic irreducible}$$</div><p>而且分解<strong>唯一</strong>到顺序与常数因子：若 <span class="mx">$f = c' q_1 \cdots q_s$</span> 是另一种这样的分解，则 <span class="mx">$r = s$</span> 且存在置换 <span class="mx">$\sigma$</span> 使 <span class="mx">$p_i = q_{\sigma(i)}$</span>（当然 <span class="mx">$c = c'$</span>）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$R := K[x]$</span>，它是整环（<span class="mx">$\deg(fg) = \deg f + \deg g$</span>）。</p><p><strong>第一步：辗转相除与 Bézout 等式。</strong> 对 <span class="mx">$f, g \ne 0$</span> 反复用带余除法（<span class="mx">$f = qg + r$</span>，<span class="mx">$\deg r &lt; \deg g$</span>），次数严格下降故必停：最后非零余式 <span class="mx">$d$</span> 满足 <span class="mx">$d \mid f$</span>、<span class="mx">$d \mid g$</span>，且存在 <span class="mx">$a, b \in R$</span> 使</p><div class="mx mx-d">$$a f + b g = d$$</div><p>（把除法的每一步回代即得。）<span class="mx">$d$</span> 就是 <span class="mx">$\gcd(f, g)$</span>（首一化之后唯一）。</p><p><strong>第二步：不可约 <span class="mx">$\implies$</span> 素。</strong> 设 <span class="mx">$p$</span> 不可约、<span class="mx">$p \mid fg$</span>。</p><p>若 <span class="mx">$p \nmid f$</span>，则 <span class="mx">$\gcd(p, f) = 1$</span>，由 Bézout 有 <span class="mx">$ap + bf = 1$</span>；</p><p>两边乘 <span class="mx">$g$</span>：<span class="mx">$apg + bfg = g$</span>。</p><p>左端两项都被 <span class="mx">$p$</span> 整除（第一项显然，第二项因为 <span class="mx">$p \mid fg$</span>），故 <span class="mx">$p \mid g$</span>。</p><p><strong>第三步：存在性。</strong> 对 <span class="mx">$\deg f$</span> 归纳：若 <span class="mx">$f$</span> 不可约则已分解完；否则 <span class="mx">$f = gh$</span> 且 <span class="mx">$\deg g, \deg h &lt; \deg f$</span>，对两者归纳。</p><p><strong>第四步：唯一性。</strong> 设 <span class="mx">$p_1 \cdots p_r = q_1 \cdots q_s$</span>（都是不可约元，首一化后）。</p><p>由 <span class="mx">$p_1 \mid q_1 \cdots q_s$</span> 与第二步，存在某个 <span class="mx">$j$</span> 使 <span class="mx">$p_1 \mid q_j$</span>；</p><p>两者都不可约（从而相伴），约掉后对 <span class="mx">$r + s$</span> 归纳，得 <span class="mx">$r = s$</span> 且分解在顺序与单位之下相同。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>四步里<strong>只有第二步用了域的特殊性</strong>（本质上是带余除法给出的 Bézout 等式）；其余三步对任何整环都成立。这也是「欧几里得整环 <span class="mx">$\implies$</span> UFD」这条链的标准证明。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.poly-ufd">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.poly-ufd.html#e-imp.poly-ufd">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.poly-ufd.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实向量空间到离散群全零 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有限维 Banach 到离散群全零 ⟹ 非局部紧情形的导出 Hom。prop.rhom-banach-discrete-zero 的陈述里带着更一般的一条： V 是任意 ℝ -模、 N 离散 ⟹ RHomℤ(V,N) = 0 。取 V = ℝ^I （任意多个 ℝ 的积，仍是 ℝ -…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.banach-discrete-nonlc.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算</a><span class="sep">›</span><span aria-current="page">imp.banach-discrete-nonlc</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.banach-discrete-nonlc</code></p>
+  <h1>实向量空间到离散群全零 <span class="mx">$\implies$</span> <span class="mx">$\operatorname{RHom}(\mathbb{R}^{I},\mathbb{Z}) = 0$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/prop.rhom-banach-discrete-zero.html">有限维 Banach 到离散群全零</a> <span class="op">⟹</span> <a href="../nodes/ex.nonlc-rhom.html">非局部紧情形的导出 Hom</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.rhom-banach-discrete-zero.html">有限维 Banach 到离散群全零</a> <span class="an-en" lang="en">Derived Hom from Finite-Dimensional Banach Spaces to Discrete Groups Vanishes</span> <code>prop.rhom-banach-discrete-zero</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>有限维实 Banach 空间</strong>、<span class="mx">$N$</span> 是<strong>离散</strong>阿贝尔群。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}(M,\ N) = 0.$$</div><p>更一般地：若 <span class="mx">$V$</span> 是任意 <span class="mx">$\mathbb{R}$</span>-模、<span class="mx">$N$</span> 离散，则 <span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(V, N) = 0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.nonlc-rhom.html">非局部紧情形的导出 Hom</a> <span class="an-en" lang="en">Derived Hom in the Non-Locally-Compact Case</span> <code>ex.nonlc-rhom</code>
+  <div class="an-stm"><p>记 <span class="mx">$I$</span> 为任意指标集。则</p><ul><li><span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(\mathbb{R}^{I}, \mathbb{Z}) = 0$</span>；</li><li><span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(\mathbb{Z}^{I}, \mathbb{Z}) = \mathbb{Z} \cdot I$</span>，集中在 0 次。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="prop.rhom-banach-discrete-zero" href="#" title="prop.rhom-banach-discrete-zero">有限维 Banach 到离散群全零</a> 的陈述里带着<strong>更一般的</strong>一条：<span class="mx">$V$</span> 是任意 <span class="mx">$\mathbb{R}$</span>-模、<span class="mx">$N$</span> 离散 <span class="mx">$\implies \operatorname{RHom}_{\mathbb{Z}}(V,N) = 0$</span>。取 <span class="mx">$V = \mathbb{R}^{I}$</span>（任意多个 <span class="mx">$\mathbb{R}$</span> 的积，仍是 <span class="mx">$\mathbb{R}$</span>-模）、<span class="mx">$N = \mathbb{Z}$</span>，就是例子的第一条。</p><p>⚠ 例子的第二条（<span class="mx">$\operatorname{RHom}(\mathbb{Z}^{I},\mathbb{Z}) = \mathbb{Z}\cdot I$</span>）用的一般不是同一条：它算的是<strong>紧</strong>側的对偶（<span class="mx">$\mathbb{Z}^{I}$</span> 的对偶是 <span class="mx">$\mathbb{Z}$</span> 上的测度），这里只把第一条挂在这条边上。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.banach-discrete-nonlc">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/ex.nonlc-rhom.html#e-imp.banach-discrete-nonlc">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.banach-discrete-nonlc.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

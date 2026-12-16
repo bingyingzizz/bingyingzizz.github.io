@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.yoneda · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：函子 + 自然变换 + 表示函子 ⟹ 米田引理。证明。 定义映射 Φ : Nat(h^X, F) ⟶ F(X), Φ(α) := αX(1X). 逆映射：给 u ∈ F(X) ，对每个 Y 定义 Ψ(u)Y : HomC(X, Y) → F(Y), Ψ(u)Y(f) := F(f)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.yoneda.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.yoneda.html#proofs">预层与米田</a><span class="sep">›</span><span aria-current="page">imp.yoneda</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.yoneda</code></p>
+  <h1><a href="../nodes/def.functor.html">函子</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">+</span> <a href="../nodes/def.representable.html">表示函子</a> <span class="op">⟹</span> <a href="../nodes/lem.yoneda.html">米田引理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.functor.html">函子</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">+</span> <a href="../nodes/def.representable.html">表示函子</a> <span class="op">⟹</span> <a href="../nodes/lem.yoneda.html">米田引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.functor.html">函子</a> <span class="an-en" lang="en">Functor</span> <code>def.functor</code>
+  <div class="an-stm"><p>从范畴 <span class="mx">$\mathcal{C}$</span> 到范畴 <span class="mx">$\mathcal{D}$</span> 的<strong>函子</strong> <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 由两部分组成：</p><ul><li>对象上的映射 <span class="mx">$X \mapsto F(X)$</span>；</li><li>态射上的映射 <span class="mx">$f \mapsto F(f)$</span>，把 <span class="mx">$f : X \to Y$</span> 送到 <span class="mx">$F(f) : F(X) \to F(Y)$</span>。</li></ul><p>要求它<strong>保持单位</strong>与<strong>保持复合</strong>：</p><div class="mx mx-d">$$F(1_X) = 1_{F(X)}, \qquad F(g \circ f) = F(g) \circ F(f)$$</div><p>（只要 <span class="mx">$g \circ f$</span> 有定义）。反方向的函子 <span class="mx">$F : \mathcal{C}^{\mathrm{op}} \to \mathcal{D}$</span> 叫<strong>反变函子</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="an-en" lang="en">Natural transformation</span> <code>def.natural-transformation</code>
+  <div class="an-stm"><p>设 <span class="mx">$F, G : \mathcal{C} \to \mathcal{D}$</span> 是两个函子。从 <span class="mx">$F$</span> 到 <span class="mx">$G$</span> 的<strong>自然变换</strong> <span class="mx">$\alpha : F \implies G$</span> 是一族态射</p><div class="mx mx-d">$$\alpha_X : F(X) \to G(X) \qquad (X \in \mathcal{C})$$</div><p>使得对每条 <span class="mx">$f : X \to Y$</span>，方块交换：</p><div class="mx mx-d">$$G(f) \circ \alpha_X = \alpha_Y \circ F(f)$$</div><p>每个 <span class="mx">$\alpha_X$</span> 都是同构时，<span class="mx">$\alpha$</span> 叫<strong>自然同构</strong>，记 <span class="mx">$F \cong G$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.representable.html">表示函子</a> <span class="an-en" lang="en">Representable functor</span> <code>def.representable</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 是函子。</p><p><strong>（一）万有元素。</strong> 对象 <span class="mx">$X \in \mathcal{C}$</span> 连同一个元素 <span class="mx">$s \in F(X)$</span> 叫对 <span class="mx">$F$</span> <strong>万有</strong>，如果</p><div class="mx mx-d">$$\forall Y \in \mathcal{C},\ \forall t \in F(Y),\ \exists! \, f : X \to Y,\qquad F(f)(s) = t$$</div><p>这时也说 <span class="mx">$F$</span> 被 <span class="mx">$(X, s)$</span> <strong>表示</strong>。</p><p><strong>（二）可表示。</strong> 若 <span class="mx">$F \cong \operatorname{Hom}_{\mathcal{C}}(X, -)$</span>，就说 <span class="mx">$F$</span> 被 <span class="mx">$X$</span> <strong>表示</strong>，<span class="mx">$X$</span> 叫 <span class="mx">$F$</span> 的<strong>表示对象</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="an-en" lang="en">Yoneda lemma</span> <code>lem.yoneda</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 是函子，<span class="mx">$X \in \mathcal{C}$</span>，并记</p><div class="mx mx-d">$$h^{X} = \operatorname{Hom}_{\mathcal{C}}(X, -) : \mathcal{C} \to \mathbf{Set}$$</div><p>则存在自然双射</p><div class="mx mx-d">$$\operatorname{Hom}(h^{X}, F) \;\cong\; F(X), \qquad \alpha \mapsto \alpha_{X}(1_{X})$$</div><p>即「全体自然变换」与「<span class="mx">$F(X)$</span> 的元素」一一对应。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 定义映射</p><div class="mx mx-d">$$\Phi : \operatorname{Nat}(h^{X}, F) \longrightarrow F(X), \qquad \Phi(\alpha) := \alpha_{X}(1_{X}).$$</div><ul><li><strong>逆映射</strong>：给 <span class="mx">$u \in F(X)$</span>，对每个 <span class="mx">$Y$</span> 定义</li></ul><div class="mx mx-d">$$\Psi(u)_{Y} : \operatorname{Hom}_{\mathcal{C}}(X, Y) \to F(Y), \qquad \Psi(u)_{Y}(f) := F(f)(u).$$</div><p>它是自然的：对 <span class="mx">$g : Y \to Z$</span>，由 <span class="mx">$F$</span> 的函子性 <span class="mx">$F(g)\circ F(f) = F(g\circ f)$</span>，两边正是 <span class="mx">$F(g)\bigl(\Psi(u)_{Y}(f)\bigr)$</span> 与 <span class="mx">$\Psi(u)_{Z}(g\circ f)$</span> ✓。</p><ul><li><strong><span class="mx">$\Phi\Psi = \mathrm{id}$</span></strong>：<span class="mx">$\Psi(u)_{X}(1_{X}) = F(1_{X})(u) = u$</span> ✓。</li><li><strong><span class="mx">$\Psi\Phi = \mathrm{id}$</span></strong>：给 <span class="mx">$\alpha$</span> 与 <span class="mx">$f : X\to Y$</span>，用 <span class="mx">$\alpha$</span> 的自然性（作用在 <span class="mx">$f$</span> 上）</li></ul><div class="mx mx-d">$$\alpha_{Y}\circ h^{X}(f) = F(f)\circ \alpha_{X} \;\implies\; \alpha_{Y}(f) = F(f)\bigl(\alpha_{X}(1_{X})\bigr) = \Psi\bigl(\Phi(\alpha)\bigr)_{Y}(f) ✓$$</div><ul><li><strong>自然性</strong>：<span class="mx">$\Phi$</span> 对 <span class="mx">$F$</span> 自然（沿 <span class="mx">$\beta : F\to G$</span> 两边都变成 <span class="mx">$\beta_{X}\circ(-)$</span>）✓；对 <span class="mx">$X$</span> 也自然（沿 <span class="mx">$k : X'\to X$</span>，<span class="mx">$h^{k}$</span> 的前复合与 <span class="mx">$F(k)$</span> 对应）✓。</li></ul><p>于是 <span class="mx">$\operatorname{Hom}(h^{X}, F) \cong F(X)$</span>，双射就是 <span class="mx">$\alpha\mapsto\alpha_{X}(1_{X})$</span> ✓；对偶地（取 <span class="mx">$\mathcal{C}^{\mathrm{op}}$</span>）得预层版本 <span class="mx">$\operatorname{Hom}(h_{X}, T) \cong T(X)$</span> ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.yoneda">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.yoneda.html#e-imp.yoneda">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.yoneda.html#proofs">预层与米田 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.yoneda.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

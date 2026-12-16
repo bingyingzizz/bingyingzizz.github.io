@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.rhom-chaus-banach-zero · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：谱序列 + 紧 Hausdorff 空间范畴 + Banach 空间 + 导出范畴 ⟹ 紧 Haus 到实 Banach 全零。证法里的关键工具是分解上乘 p 的同伦：紧 Hausdorff 群上有「乘 2 」这个映射，它在 Banach 空间里可逆（除以 2 ）；利用 2 - […">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.rhom-chaus-banach-zero.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算</a><span class="sep">›</span><span aria-current="page">imp.rhom-chaus-banach-zero</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.rhom-chaus-banach-zero</code></p>
+  <h1><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/def.derived-category.html">导出范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.rhom-chaus-banach-zero.html">紧 Haus 到实 Banach 全零</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/def.derived-category.html">导出范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.rhom-chaus-banach-zero.html">紧 Haus 到实 Banach 全零</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="an-en" lang="en">Spectral sequence</span> <code>def.spectral-sequence</code>
+  <div class="an-stm"><p><strong>谱序列</strong>由两部分组成：</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="an-en" lang="en">Compact Hausdorff</span> <code>def.chaus</code>
+  <div class="an-stm"><p><strong>紧 Hausdorff 空间</strong>是既紧又 Hausdorff 的拓扑空间。以它们为对象、连续映射为态射，得到范畴 <span class="mx">$\mathbf{CHaus}$</span>。含入函子记 <span class="mx">$\mathbf{CHaus} \hookrightarrow \mathbf{Top}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="an-en" lang="en">Banach Space</span> <code>def.banach-space</code>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$V$</span> 叫<strong>完备</strong>的，当且仅当它按度量 <span class="mx">$d(v, w) = \|v - w\|$</span> 完备，即每个 Cauchy 列都收敛。完备的赋范空间叫 <strong>Banach 空间</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.derived-category.html">导出范畴</a> <span class="an-en" lang="en">Derived category</span> <code>def.derived-category</code>
+  <div class="an-stm"><p>阿贝尔范畴 <span class="mx">$\mathcal{A}$</span> 的<strong>导出范畴</strong> <span class="mx">$D(\mathcal{A})$</span> 是<strong>同伦范畴 <span class="mx">$K(\mathcal{A})$</span> 关于拟同构的局部化</strong>。</p><p>于是 <span class="mx">$D(\mathcal{A})$</span> 的对象与 <span class="mx">$K(\mathcal{A})$</span>（等价地 <span class="mx">$C(\mathcal{A})$</span>）相同，而 <span class="mx">$K^{\bullet} \to L^{\bullet}$</span> 的一个态射是一个「屋顶」：</p><div class="mx mx-d">$$K^{\bullet} \xleftarrow{\ \sim\ } K'^{\bullet} \longrightarrow L^{\bullet},$$</div><p>左边的箭头是<strong>拟同构</strong>（已变成同构）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.rhom-chaus-banach-zero.html">紧 Haus 到实 Banach 全零</a> <span class="an-en" lang="en">Derived Hom from Compact Hausdorff Spaces to Real Banach Spaces Vanishes</span> <code>prop.rhom-chaus-banach-zero</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>紧 Hausdorff 阿贝尔群</strong>、<span class="mx">$N$</span> 是<strong>实 Banach 空间</strong>。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}(M,\ N) = 0.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证法里的关键工具</strong>是分解上乘 <span class="mx">$p$</span> 的同伦：紧 Hausdorff 群上有「乘 <span class="mx">$2$</span>」这个映射，它在 Banach 空间里<strong>可逆</strong>（除以 <span class="mx">$2$</span>）；利用 <span class="mx">$2 - [2]$</span> 的同伦，可以把一个闭链写成 <span class="mx">$d$</span>(一个收敛级数)，即每个闭链都是边界。收敛用 Banach 的完备性。</p><p>⚠️ 要求 <span class="mx">$N$</span> 是<strong>实</strong> Banach 空间（带 <span class="mx">$\mathbb{R}$</span>-模结构），不是任意 Banach 阿贝尔群 —— 除以 <span class="mx">$2$</span> 那一步要用到标量结构。</p><p><strong>证明（把闭链写成收敛级数）。</strong> 仍用 Breen–Deligne 谱序列 <span class="mx">$E^{p,q}_{1} = \bigoplus_{i} H^{q}(M^{s_{p,i}}\times S, N) \implies \operatorname{Ext}^{p+q}_{\mathbb{Z}}(M,N)(S)$</span>。</p><ul><li>由 <strong>Thm（实 Banach 在紧 Hausdorff 上零调）</strong>，<span class="mx">$M^{s_{p,i}}\times S$</span> 是紧 Hausdorff（<span class="mx">$M$</span> 紧、<span class="mx">$S$</span> Stonean 紧），故 <span class="mx">$q &gt; 0$</span> 的整行是 <span class="mx">$0$</span>；</li></ul><p>只剩下 <span class="mx">$q = 0$</span> 那一行，即复形 <span class="mx">$K^{\bullet}$</span>，<span class="mx">$K^{n} := \bigoplus_{i} C\bigl(M^{s_{n,i}}\times S,\ N\bigr)$</span>（Banach 空间）。</p><p>只要证 <span class="mx">$K^{\bullet}$</span> 零调。</p><ul><li><strong>关键工具</strong>是「乘 <span class="mx">$2$</span> 与 <span class="mx">$[2]$</span> 同伦」：由 <span class="mx">$2 - [2] = dh + hd$</span>，对闭链 <span class="mx">$f \in K^{n}$</span>（<span class="mx">$df = 0$</span>）有 <span class="mx">$2f - [2]f = dh^{n+1}f$</span>，于是</li></ul><div class="mx mx-d">$$f = \tfrac{1}{2}[2]f + d\Bigl(\tfrac{1}{2}h^{n+1}f\Bigr).$$</div><ul><li>把这一式对 <span class="mx">$f$</span> 反复代入 <span class="mx">$n$</span> 次：</li></ul><div class="mx mx-d">$$f = \frac{1}{2^{n}}[2^{n}]f + d\Bigl(\sum_{k=1}^{n} \frac{1}{2^{k}} h^{n+1}\bigl([2^{k-1}]f\bigr)\Bigr).$$</div><ul><li>因为 <span class="mx">$\|[2]\| \le 1$</span>、<span class="mx">$\|h^{n+1}\| \le \|h^{n+1}\| &lt; \infty$</span> 且 <span class="mx">$N$</span> 是 Banach（<strong>完备</strong>），级数 <span class="mx">$\sum_{k} \frac{1}{2^{k}} h^{n+1}([2^{k-1}]f)$</span> <strong>收敛</strong>；</li></ul><p>又 <span class="mx">$\frac{1}{2^{n}}[2^{n}]f \to 0$</span>。</p><p>令 <span class="mx">$n\to\infty$</span>：</p><div class="mx mx-d">$$f = d\Bigl(\sum_{k=1}^{\infty} \frac{1}{2^{k}} h^{n+1}\bigl([2^{k-1}]f\bigr)\Bigr),$$</div><p>即每个闭链都是边界，<span class="mx">$K^{\bullet}$</span> 零调。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.rhom-chaus-banach-zero">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.rhom-chaus-banach-zero.html#e-imp.rhom-chaus-banach-zero">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.rhom-chaus-banach-zero.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

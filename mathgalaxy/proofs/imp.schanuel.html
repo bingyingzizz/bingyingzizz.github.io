@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.schanuel · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：投射 / 内射对象 + 模 ⟹ 合冲比较引理。证明（纤维积一次搞定）。 令 X 是 π 与 π1 的纤维积（拉回） X := { (x, x1) ∈ P ⊕ P1 : π(x) = π1(x1) }. 两个投影给出交换图，而 π1 满、 π 满分别是「 X → P 满」与「 X →…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.schanuel.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.resolution.html#proofs">消解与维数</a><span class="sep">›</span><span aria-current="page">imp.schanuel</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.schanuel</code></p>
+  <h1><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.module.html">模</a> <span class="op">⟹</span> <a href="../nodes/lem.schanuel.html">合冲比较引理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.module.html">模</a> <span class="op">⟹</span> <a href="../nodes/lem.schanuel.html">合冲比较引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="an-en" lang="en">Projective and Injective Objects</span> <code>def.projective-object</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 中对象 <span class="mx">$P$</span> 叫<strong>投射的</strong>，如果函子 <span class="mx">$h_{P} = \operatorname{Hom}_{\mathcal{C}}(P, -)$</span> <strong>保持满态射</strong>。对偶地，<span class="mx">$I$</span> 叫<strong>内射的</strong>，如果 <span class="mx">$h^{I}$</span> 把单态射送到满态射。</p><p>展开成提升条件就是：对每个满态射 <span class="mx">$A \twoheadrightarrow B$</span> 与每个 <span class="mx">$P \to B$</span>，都存在提升 <span class="mx">$P \to A$</span> 使三角形交换：</p><div class="mx mx-d">$$\begin{array}{ccc} &amp; P &amp; \\ \swarrow &amp; \downarrow &amp; \searrow \\ A &amp; \twoheadrightarrow &amp; B \end{array}$$</div><p>对偶地，<span class="mx">$I$</span> 内射说的是每个 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$A \to I$</span> 都能延拓成 <span class="mx">$B \to I$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.module.html">模</a> <span class="an-en" lang="en">Module</span> <code>def.module</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环、<span class="mx">$M$</span> 是<strong>阿贝尔群</strong>。称 <span class="mx">$M$</span> 是一个 <strong><span class="mx">$A$</span>-模</strong>，如果给定了一个映射</p><div class="mx mx-d">$$A \times M \longrightarrow M, \qquad (a, m) \longmapsto a \cdot m,$$</div><p>满足 <span class="mx">$a(bm) = (ab)m$</span>、<span class="mx">$(a + b)m = am + bm$</span>、<span class="mx">$a(m + n) = am + an$</span>、<span class="mx">$1 \cdot m = m$</span>。</p><p>保持这个作用的加法群同态叫 <strong><span class="mx">$A$</span>-模同态</strong>：<span class="mx">$f(am) = a f(m)$</span>。全体 <span class="mx">$A$</span>-模与模同态构成范畴 <span class="mx">$A\text{-}\mathbf{Mod}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.schanuel.html">合冲比较引理</a> <span class="an-en" lang="en">Schanuel's Lemma</span> <code>lem.schanuel</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模，另有两条短正合列</p><div class="mx mx-d">$$0 \to K \to P \xrightarrow{\ \pi\ } M \to 0, \qquad 0 \to K_{1} \to P_{1} \xrightarrow{\ \pi_{1}\ } M \to 0,$$</div><p>其中 <span class="mx">$P, P_{1}$</span> 都<strong>投射</strong>。则</p><div class="mx mx-d">$$P_{1} \oplus K \;\cong\; P \oplus K_{1} .$$</div><p>也就是说：两条「<span class="mx">$M$</span> 的投射预覆盖」各自的核，可以互相补偿成同一个模。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（纤维积一次搞定）。</strong> 令 <span class="mx">$X$</span> 是 <span class="mx">$\pi$</span> 与 <span class="mx">$\pi_{1}$</span> 的<strong>纤维积</strong>（拉回）</p><div class="mx mx-d">$$X := \{\, (x, x_{1}) \in P \oplus P_{1} : \pi(x) = \pi_{1}(x_{1}) \,\}.$$</div><p>两个投影给出交换图，而 <span class="mx">$\pi_{1}$</span> 满、<span class="mx">$\pi$</span> 满分别是「<span class="mx">$X \to P$</span> 满」与「<span class="mx">$X \to P_{1}$</span> 满」的原因 ✓。逐条读核：</p><ul><li><span class="mx">$\ker(X \to P_{1}) = \{\, (x, 0) : \pi(x) = 0 \,\} = K$</span> ✓；</li><li><span class="mx">$\ker(X \to P) = \{\, (0, x_{1}) : \pi_{1}(x_{1}) = 0 \,\} = K_{1}$</span> ✓。</li></ul><p>于是得到两条短正合列 <span class="mx">$0 \to K \to X \to P_{1} \to 0$</span> 与 <span class="mx">$0 \to K_{1} \to X \to P \to 0$</span>。</p><p><strong>第一条分裂</strong>：<span class="mx">$P_{1}$</span> 投射，故 <span class="mx">$X \to P_{1}$</span> 有截面，于是 <span class="mx">$X \cong P_{1}\oplus K$</span> ✓。</p><p><strong>第二条也分裂</strong>（<span class="mx">$P$</span> 投射），于是 <span class="mx">$X \cong P\oplus K_{1}$</span> ✓。</p><p>两者一比即得 <span class="mx">$P_{1}\oplus K \cong P\oplus K_{1}$</span> ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.schanuel">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.schanuel.html#e-imp.schanuel">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.resolution.html#proofs">消解与维数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.schanuel.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

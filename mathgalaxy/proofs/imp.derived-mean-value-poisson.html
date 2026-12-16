@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Poisson 积分公式在圆心处退化成均值性质 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Poisson 积分公式 + 调和函数的共轭 ⟹ 调和函数的均值性质。先取得全纯函数。 圆盘 B(a, r) 单连通，由调和函数的共轭， B(a, r) 上的调和 u 是某个全纯函数 f 的实部。 把原点搬到 a…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-mean-value-poisson.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.harmonic.html#proofs">调和函数</a><span class="sep">›</span><span aria-current="page">imp.derived-mean-value-poisson</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-mean-value-poisson</code></p>
+  <h1>Poisson 积分公式在圆心处退化成均值性质</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.poisson-formula.html">Poisson 积分公式</a> <span class="op">+</span> <a href="../nodes/thm.harmonic-conjugate.html">调和函数的共轭</a> <span class="op">⟹</span> <a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.poisson-formula.html">Poisson 积分公式</a> <span class="an-en" lang="en">Poisson integral formula</span> <code>thm.poisson-formula</code>
+  <div class="an-stm"><p><strong>白话</strong>：圆内的取值由边界上的取值<strong>唯一决定</strong>，而且是有明确公式的加权平均 —— 权重就是 Poisson 核，它在边界附近会「尖起来」。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.harmonic-conjugate.html">调和函数的共轭</a> <span class="an-en" lang="en">Harmonic conjugate</span> <code>thm.harmonic-conjugate</code>
+  <div class="an-stm"><p><strong>白话</strong>：在单连通区域上，每个调和函数都是某个全纯函数的实部 —— 那个虚部叫它的「共轭调和函数」，只差一个常数。</p><p>设 <span class="mx">$\Omega$</span> 是<strong>单连通</strong>区域，<span class="mx">$u$</span> 在 <span class="mx">$\Omega$</span> 上调和。则存在 <span class="mx">$\Omega$</span> 上的全纯函数 <span class="mx">$f$</span>，使</p><div class="mx mx-d">$$\operatorname{Re} f = u.$$</div><p>并且 <span class="mx">$v$</span>（<strong>共轭调和函数</strong>，满足 <span class="mx">$v_x = -u_y$</span>、<span class="mx">$v_y = u_x$</span>）在相差一个<strong>实</strong>常数的意义下唯一 —— 等价地，<span class="mx">$f = u + iv$</span> 在相差一个<strong>纯虚</strong>常数的意义下唯一。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <span class="an-en" lang="en">Mean value property of harmonic functions</span> <code>thm.harmonic-mean-value</code>
+  <div class="an-stm"><p><strong>白话</strong>：调和函数在一点的值，等于它在以该点为心、任意半径的圆周上的平均值；也等于圆盘上的面积平均值。</p><p>设 <span class="mx">$u$</span> 在 <span class="mx">$B(a, R)$</span> 上调和，<span class="mx">$0 &lt; r &lt; R$</span>。则</p><div class="mx mx-d">$$u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta,$$</div><p>并且（面积平均）</p><div class="mx mx-d">$$u(a) = \frac{1}{\pi r^2}\iint_{B(a, r)} u(x, y)\,\mathrm{d}x\,\mathrm{d}y.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>先取得全纯函数。</strong> 圆盘 <span class="mx">$B(a, r)$</span> 单连通，由调和函数的共轭，<span class="mx">$B(a, r)$</span> 上的调和 <span class="mx">$u$</span> 是某个全纯函数 <span class="mx">$f$</span> 的实部。</p><p><strong>把原点搬到 <span class="mx">$a$</span>。</strong> 令 <span class="mx">$v(h) := u(a+h)$</span>，则 <span class="mx">$v$</span> 在 <span class="mx">$B(0, r)$</span> 上调和，且仍是全纯函数的实部（取 <span class="mx">$f(a+h)$</span>）。</p><p><strong>Poisson 公式</strong>（对 <span class="mx">$v$</span>，<span class="mx">$0 &lt; \rho &lt; r$</span>、<span class="mx">$|z| &lt; \rho$</span>）：</p><div class="mx mx-d">$$v(z) = \frac{1}{2\pi}\int_{0}^{2\pi} \frac{\rho^{2}-|z|^{2}}{|\rho e^{i\theta}-z|^{2}}\, v(\rho e^{i\theta})\,\mathrm{d}\theta .$$</div><p><strong>取 <span class="mx">$z = 0$</span>：</strong> 核变成 <span class="mx">$\dfrac{\rho^{2}-0}{\rho^{2}} = 1$</span>，于是</p><div class="mx mx-d">$$u(a) = v(0) = \frac{1}{2\pi}\int_{0}^{2\pi} u\bigl(a + \rho e^{i\theta}\bigr)\,\mathrm{d}\theta ,$$</div><p>对每个 <span class="mx">$0 &lt; \rho &lt; r$</span> 成立 —— 这就是圆周均值性质（把 <span class="mx">$\rho$</span> 改回 <span class="mx">$r$</span> 只是换字母）。</p><p><strong>面积平均。</strong> 对 <span class="mx">$s \in (0,r)$</span> 用一圈的均值 <span class="mx">$u(a) = \frac{1}{2\pi}\int_{0}^{2\pi}u(a+se^{i\theta})\,\mathrm{d}\theta$</span>，再乘 <span class="mx">$2\pi s$</span> 对 <span class="mx">$s$</span> 积分并用极坐标：</p><div class="mx mx-d">$$\iint_{B(a, r)} u\,\mathrm{d}x\,\mathrm{d}y = \int_{0}^{r} 2\pi s\, u(a)\,\mathrm{d}s = \pi r^{2} u(a).$$</div><p>两条合起来就是均值性质。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>Poisson 公式在 <span class="mx">$z = 0$</span> 处权函数恒为 <span class="mx">$1$</span>，所以「核是一个单位分解」这件事在圆心退化成一句最朴素的平均。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-mean-value-poisson">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.harmonic-mean-value.html#e-imp.derived-mean-value-poisson">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.harmonic.html#proofs">调和函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-mean-value-poisson.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

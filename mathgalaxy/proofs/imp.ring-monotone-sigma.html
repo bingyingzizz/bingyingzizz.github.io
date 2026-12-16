@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>环 + 单调类 σ-环 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：环与代数 + 单调类 ⟹ 环 → σ-环 的判据。设 A 是环，且是单调类。要证它对可数并封闭。 ① 先换成不交并。 给定 A1, A2 … ∈ A ，令 Bn = An ∖ (A1 ∪ ⋯ ∪ An-1) 因为 A 是环（对有限并、对差封闭），每个 Bn ∈ A ；而且 Bn 两…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ring-monotone-sigma.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.setclass.html#proofs">集合族与 σ-代数</a><span class="sep">›</span><span aria-current="page">imp.ring-monotone-sigma</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ring-monotone-sigma</code></p>
+  <h1>环 + 单调类 <span class="mx">$\implies$</span> σ-环</h1>
+  <p class="pf-rel big"><a href="../nodes/def.set-ring.html">环与代数</a> <span class="op">+</span> <a href="../nodes/def.monotone-class.html">单调类</a> <span class="op">⟹</span> <a href="../nodes/thm.ring-monotone-sigma.html">环 → σ-环 的判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.set-ring.html">环与代数</a> <span class="an-en" lang="en">Ring of sets</span> <code>def.set-ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span> 是 <span class="mx">$X$</span> 的一族子集。</p><p><span class="mx">$\mathfrak{A}$</span> 是<strong>环</strong>（ring），当且仅当它对有限并封闭、且对差封闭：</p><div class="mx mx-d">$$A, B \in \mathfrak{A} \implies A \cup B \in \mathfrak{A}, \quad A \setminus B \in \mathfrak{A}$$</div><p><span class="mx">$\mathfrak{A}$</span> 是<strong>代数</strong>（algebra），当且仅当 <span class="mx">$\mathfrak{A}$</span> 是环、且含全集：</p><div class="mx mx-d">$$X \in \mathfrak{A}$$</div><p><strong>代数 <span class="mx">$=$</span> 环 <span class="mx">$X \in \mathfrak{A}$</span></strong>。「把整个 <span class="mx">$X$</span> 放进去」是唯一的差别。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.monotone-class.html">单调类</a> <span class="an-en" lang="en">Monotone class</span> <code>def.monotone-class</code>
+  <div class="an-stm"><p><span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span> 是<strong>单调类</strong>，当且仅当它对两种单调极限都封闭：</p><div class="mx mx-d">$$\{E_j\}_{j=1}^{\infty} \nearrow  \implies \bigcup_{j=1}^{\infty} E_j \in \mathfrak{A}$$</div><div class="mx mx-d">$$\{E_j\}_{j=1}^{\infty} \searrow  \implies \bigcap_{j=1}^{\infty} E_j \in \mathfrak{A}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ring-monotone-sigma.html">环 → σ-环 的判据</a> <span class="an-en" lang="en">When a ring is a sigma-ring</span> <code>thm.ring-monotone-sigma</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathfrak{A}$</span> 是一个<strong>环</strong>。则下列三条等价：</p><ol><li value="1"><span class="mx">$\mathfrak{A}$</span> 是 <span class="mx">$\sigma$</span>-环；</li><li value="2"><span class="mx">$\mathfrak{A}$</span> 是单调类；</li><li value="3"><span class="mx">$\mathfrak{A}$</span> 对可列不交并封闭。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\mathfrak{A}$</span> 是环，且是单调类。要证它对<strong>可数并</strong>封闭。</p><p><strong>① 先换成不交并。</strong> 给定 <span class="mx">$A_{1}, A_{2}$</span> … <span class="mx">$\in \mathfrak{A}$</span>，令</p><div class="mx mx-d">$$B_n = A_n \setminus (A_1 \cup \cdots \cup A_{n-1})$$</div><p>因为 <span class="mx">$\mathfrak{A}$</span> 是环（对有限并、对差封闭），每个 <span class="mx">$B_{n} \in \mathfrak{A}$</span>；而且 <span class="mx">$B_{n}$</span> 两两不交，并且 <span class="mx">$\bigcup B_{n} = \bigcup A_{n}$</span>。所以只需证 <span class="mx">$\mathfrak{A}$</span> 对<strong>可数不交并</strong>封闭。</p><p><strong>② 用单调性。</strong> 若 <span class="mx">$B_{n}$</span> 两两不交，则部分并 <span class="mx">$C_n = B_1 \cup \cdots \cup B_n$</span> 是递增列，且 <span class="mx">$C_{n} \in \mathfrak{A}$</span>（环对有限并封闭）。由 <span class="mx">$\mathfrak{A}$</span> 是单调类，</p><div class="mx mx-d">$$\bigcup_n C_n = \bigcup_n B_n = \bigcup_n A_n \in \mathfrak{A}$$</div><p>故 <span class="mx">$\mathfrak{A}$</span> 是可数并封闭的 <span class="mx">$\sigma$</span>环。反向（<span class="mx">$\sigma$</span>环 <span class="mx">$\implies$</span> 单调类）明显，因为递增并、递减交都是可数并/交的特例。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条定理把「<span class="mx">$\sigma$</span>」这件事等价地翻译成了「对两种单调极限封闭」，单调类定理正是靠它工作的。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ring-monotone-sigma">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.ring-monotone-sigma.html#e-imp.ring-monotone-sigma">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.setclass.html#proofs">集合族与 σ-代数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ring-monotone-sigma.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

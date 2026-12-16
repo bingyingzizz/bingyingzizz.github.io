@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>平衡双加性的万有性质 张量–内 Hom 伴随 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：张量积对双线性映射万有 + 张量积 ⟹ 张量与内同态的伴随。万有性质给出一半： HomR(M ⊗R N, P) 与「平衡双加性映射 M × N → P 」的全体一一对应。 curry 化给出另一半：平衡双加性映射 B : M × N → P 与「线性映射 M → HomR(N, P…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.hom-tensor-adjunction-mod.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.module.html#proofs">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">imp.hom-tensor-adjunction-mod</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.hom-tensor-adjunction-mod</code></p>
+  <h1>平衡双加性的万有性质 <span class="mx">$\implies$</span> 张量–内 Hom 伴随</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.module-tensor-universal.html">张量积对双线性映射万有</a> <span class="op">+</span> <a href="../nodes/def.tensor-module.html">张量积</a> <span class="op">⟹</span> <a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.module-tensor-universal.html">张量积对双线性映射万有</a> <span class="an-en" lang="en">Universal Property of the Tensor Product</span> <code>prop.module-tensor-universal</code>
+  <div class="an-stm"><p>张量积 <span class="mx">$M \otimes_{\mathbb{Z}} N$</span>（resp. <span class="mx">$M \otimes_{k} N$</span>）对 <span class="mx">$\mathbb{Z}$</span>-双线性（resp. <span class="mx">$k$</span>-双线性）映射<strong>万有</strong>：</p><div class="mx mx-d">$$\operatorname{Bil}_{\mathbb{Z}}(M \times N,\ P) \;\cong\; \operatorname{Hom}_{\mathbb{Z}}\bigl(M \otimes_{\mathbb{Z}} N,\ P\bigr),$$</div><p>左边的双线性映射与右边的群同态一一对应。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tensor-module.html">张量积</a> <span class="an-en" lang="en">Tensor Product of Modules</span> <code>def.tensor-module</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$M$</span> 是右 <span class="mx">$R$</span>-模、<span class="mx">$N$</span> 是左 <span class="mx">$R$</span>-模。取以 <span class="mx">$M \times N$</span> 为基的自由阿贝尔群 <span class="mx">$F := \mathbb{Z}^{(M \times N)}$</span>，令 <span class="mx">$K \subseteq F$</span> 是由形如</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <span class="an-en" lang="en">Hom-Tensor Adjunction</span> <code>thm.hom-tensor-adjunction-mod</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>交换</strong>含幺环，<span class="mx">$M, N, P$</span> 是 <span class="mx">$R$</span>-模。则存在<strong>自然同构</strong></p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>万有性质给出一半</strong>：<span class="mx">$\operatorname{Hom}_{R}(M \otimes_{R} N, P)$</span> 与「平衡双加性映射 <span class="mx">$M \times N \to P$</span>」的全体一一对应。</p><p><strong>curry 化给出另一半</strong>：平衡双加性映射 <span class="mx">$B : M \times N \to P$</span> 与「线性映射 <span class="mx">$M \to \operatorname{Hom}_{R}(N, P)$</span>」一一对应 —— 给定 <span class="mx">$B$</span>，<span class="mx">$m \mapsto B(m, -)$</span> 线性；</p><p>给定 <span class="mx">$g$</span>，<span class="mx">$(m, n) \mapsto g(m)(n)$</span> 平衡双加性。</p><p>两个方向明显互逆 ✓。</p><p>复合两个双射即得同构。<strong>自然性</strong>：同构由显式公式 <span class="mx">$f \mapsto \bigl(m \mapsto (n \mapsto f(m \otimes n))\bigr)$</span> 给出，公式里没有任何选取，故对 <span class="mx">$M$</span> 与 <span class="mx">$P$</span> 都自然 ✓。∎</p><p><strong>另一条等价的证法</strong>：取 <span class="mx">$M$</span> 的自由表现 <span class="mx">$R^{(J)} \to R^{(I)} \to M \to 0$</span>，先用 <span class="mx">$M = R$</span> 的情形（即「单位」<span class="mx">$R \otimes N \cong N$</span>）验证，再用五引理把同构推到 <span class="mx">$M$</span> 上。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两个来源缺一不可：<a class="pn-xlink" data-xlink="prop.module-tensor-universal" href="#" title="prop.module-tensor-universal">张量积对双线性映射万有</a> 给「双线性 = 线性」这半句（在 <span class="mx">$\mathbb{Z}$</span> 与域上写的），<a class="pn-xlink" data-xlink="def.tensor-module" href="#" title="def.tensor-module">张量积</a> 给一般 <span class="mx">$R$</span> 上平衡关系的形式。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.hom-tensor-adjunction-mod">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.hom-tensor-adjunction-mod.html#e-imp.hom-tensor-adjunction-mod">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.module.html#proofs">模的张量积与标量限制 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.hom-tensor-adjunction-mod.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

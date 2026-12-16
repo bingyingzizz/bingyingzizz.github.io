@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>序结构（Order Structures）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="序结构 / Order Structures：6 个概念。造出「偏序集」这套舞台：链、上界、极大元、良序、有限特征。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/order.structure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#order-theory">序理论</a><span class="sep">›</span><span aria-current="page">序结构</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#2FA96B">
+  <p class="eyebrow">序理论 · Order Theory · 星团 cluster</p>
+  <h1>序结构 <span lang="en">Order Structures</span></h1>
+  <p class="lede">造出「偏序集」这套舞台：链、上界、极大元、良序、有限特征。</p>
+  <p class="at-meta"><code>order.structure</code> · 6 个概念 concepts · 0 个证明页 proof pages ·
+    <a href="../#c=order.structure">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.poset">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.poset.html">偏序集</a><span class="an-en" lang="en">Partial order</span><code>def.poset</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\preceq$</span> 是集合 <span class="mx">$A$</span> 上的二元关系。<span class="mx">$\preceq$</span> 是 <strong><span class="mx">$A$</span> 上的偏序</strong>，当且仅当：</p><ul><li><strong>自反</strong>：<span class="mx">$\forall x \in A, x \preceq x$</span>；</li><li><strong>反对称</strong>：<span class="mx">$\forall x, y \in A ( x \preceq y \wedge y \preceq x \to x = y )$</span>；</li><li><strong>传递</strong>：<span class="mx">$\forall x, y, z \in A ( x \preceq y \wedge y \preceq z \to x \preceq z )$</span>。</li></ul><p>若还满足 <strong>可比性</strong> <span class="mx">$\forall x, y \in A ( x \preceq y \vee y \preceq x )$</span>，则 <span class="mx">$\preceq$</span> 称为 <strong><span class="mx">$A$</span> 上的全序</strong>（线性序），<span class="mx">$(A, \preceq )$</span> 称为全序集。</p><p>称 <span class="mx">$(A, \preceq )$</span> 为<strong>偏序集</strong>。由 <span class="mx">$\preceq$</span> 定义<strong>严格序</strong>：<span class="mx">$x \prec y :\iff x \preceq y \wedge  x \ne y$</span></p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rel.html">关系</a></p>
+</li>
+<li class="an" id="def.bound">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bound.html">界与确界</a><span class="an-en" lang="en">Least upper bound</span><code>def.bound</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是偏序集，<span class="mx">$S \subseteq P$</span>，<span class="mx">$u, l, m \in P$</span>。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.chain">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.chain.html">链</a><span class="an-en" lang="en">Chain</span><code>def.chain</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是偏序集，<span class="mx">$C \subseteq P$</span>。</p><p><strong><span class="mx">$C$</span> 是链</strong>（也叫全序子集），当且仅当 <span class="mx">$C$</span> 中任意两个元素都可比：</p><div class="mx mx-d">$$\forall x, y \in C ( x \preceq y \vee  y \preceq x )$$</div><p><strong><span class="mx">$C$</span> 是反链</strong>，当且仅当 <span class="mx">$C$</span> 中任意两个不同元素都不可比。</p><p>约定：<span class="mx">$\emptyset$</span> 与单点集都算链。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.order-iso">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.order-iso.html">序同构</a><span class="an-en" lang="en">Order isomorphism</span><code>def.order-iso</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(A, \preceq )$</span> 与 <span class="mx">$(B, \sqsubseteq )$</span> 是<strong>偏序集</strong>。双射 <span class="mx">$f : A \to B$</span> 称为<strong>序同构</strong>，当且仅当</p><div class="mx mx-d">$$\forall a, b \in A\; ( a \preceq b \iff f(a) \sqsubseteq f(b) )$$</div><p>即 <span class="mx">$f$</span> 与 <span class="mx">$f^{-1}$</span> <strong>都保序</strong>。此时称 <span class="mx">$A$</span> 与 <span class="mx">$B$</span> <strong>序同构</strong>，记 <span class="mx">$A \cong B$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a></p>
+</li>
+<li class="an" id="def.wellorder">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.wellorder.html">良序集</a><span class="an-en" lang="en">Well-order</span><code>def.wellorder</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>全序集 <span class="mx">$(W, \preceq )$</span> 是<strong>良序的</strong>，当且仅当 <span class="mx">$W$</span> 的每个非空子集都有最小元：</p><div class="mx mx-d">$$\forall S \subseteq W ( S \ne \emptyset \to \exists m \in S, \forall s \in S, m \preceq s )$$</div><p>等价于：不存在无穷严格递减链 <span class="mx">$w_{0} \succ w_{1} \succ w_{2} \succ \cdots$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.finchar">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.finchar.html">有限特征</a><span class="an-en" lang="en">Finite character</span><code>def.finchar</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>集合族 <span class="mx">$\mathcal{A}$</span> 具有<strong>有限特征</strong>，当且仅当对任意集合 <span class="mx">$X$</span>：</p><p>记 <span class="mx">$[X]^{&lt;\omega}$</span> 为 <span class="mx">$X$</span> 的全体<strong>有限子集</strong>，则它等价于</p><div class="mx mx-d">$$X \in \mathcal{A} \iff \forall\, Y \in [X]^{&lt;\omega},\ Y \in \mathcal{A}$$</div><p>也就是说：「局部地看起来像 <span class="mx">$\mathcal{A}$</span> 的成员」<span class="mx">$\implies$</span>「整体就是 <span class="mx">$\mathcal{A}$</span> 的成员」。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.chain.html">链</a></p>
+</li>
+</ol>
+
+<nav class="at-pn"><a href="set.ordinal.html">← 序数与超限</a><a href="./">目录 Atlas</a><a href="order.choice.html">选择原理 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

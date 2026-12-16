@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>收敛与紧性（Convergence and Compactness）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="收敛与紧性 / Convergence and Compactness：10 个概念。造出「逼近」这套工具：第一 / 第二可数 → 网与滤子（一般拓扑里的收敛）→ 局部紧 → 紧化的两种极端（一点紧化 / Stone–Čech）→ Tychonoff 乘积定理 → 紧性的基本操作与商。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topology.convergence.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">收敛与紧性</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>收敛与紧性 <span lang="en">Convergence and Compactness</span></h1>
+  <p class="lede">造出「逼近」这套工具：第一 / 第二可数 → **网**与**滤子**（一般拓扑里的收敛）→ 局部紧 → 紧化的两种极端（一点紧化 / Stone–Čech）→ Tychonoff 乘积定理 → 紧性的基本操作与商。</p>
+  <p class="at-meta"><code>topology.convergence</code> · 10 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=topology.convergence">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.first-countable">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.first-countable.html">第一可数空间</a><span class="an-en" lang="en">First countable space</span><code>def.first-countable</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p><span class="mx">$X$</span> 叫<strong>第一可数的</strong>，如果每个点都有<strong>可数局部基</strong>：存在含 <span class="mx">$x$</span> 的开集族 <span class="mx">$\{\, B_{n} \,\}_{n \ge 1}$</span>，使每个含 <span class="mx">$x$</span> 的开集 <span class="mx">$U$</span> 都包含某个 <span class="mx">$B_{n}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.second-countable.html">第二可数空间</a> <a class="pf" href="../proofs/imp.pcp-second-first.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology-base.html">基与子基</a></p>
+</li>
+<li class="an" id="def.second-countable">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.second-countable.html">第二可数空间</a><span class="an-en" lang="en">Second countable space</span><code>def.second-countable</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>第二可数的</strong>，如果它的拓扑有<strong>可数基</strong>：存在可数族 <span class="mx">$\mathcal{B} = \{\, B_{n} \,\}_{n \ge 1}$</span>，使每个开集都是 <span class="mx">$\mathcal{B}$</span> 中若干成员之并。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology-base.html">基与子基</a></p>
+</li>
+<li class="an" id="def.compactification">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.compactification.html">紧化</a><span class="an-en" lang="en">Compactification</span><code>def.compactification</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把非紧空间「补上一些点」让它变紧，同时不破坏原来的结构。这是把紧性定理搬到非紧空间上的标准手法 —— 先在紧化上做、再把补的点挖掉。</p><p>设 <span class="mx">$X$</span> 是拓扑空间。<span class="mx">$X$</span> 的<strong>紧化</strong>（compactification）是一个紧空间 <span class="mx">$Y$</span> 连同一个嵌入</p><div class="mx mx-d">$$e : X \hookrightarrow Y ,$$</div><p>使得像 <span class="mx">$e(X)$</span> 在 <span class="mx">$Y$</span> 中<strong>稠密</strong>（<a class="pn-xlink" data-xlink="def.closed-set" href="#" title="def.closed-set">闭集与闭包</a>）。通常把 <span class="mx">$X$</span> 与 <span class="mx">$e(X)$</span> 等同，直接写 <span class="mx">$X \subseteq Y$</span>、<span class="mx">$\overline{X} = Y$</span>。</p><p><strong>两个极端</strong>：</p><ul><li><strong>一点紧化</strong>：只补<strong>一个</strong>点，<span class="mx">$Y$</span> 最小；</li><li><strong>Stone–Čech 紧化</strong> <span class="mx">$\beta X$</span>：补的点最多，<span class="mx">$Y$</span> 最大，且满足泛性质（每个到紧 Hausdorff 空间的连续映射唯一地穿过它）。</li></ul><p><strong>基本事实</strong>：<span class="mx">$X$</span> 有 Hausdorff 紧化 <span class="mx">$\iff$</span> <span class="mx">$X$</span> 是完全正则的（Tychonoff）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.closed-set.html">闭集与闭包</a></p>
+</li>
+<li class="an" id="def.filter">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.filter.html">滤子</a><span class="an-en" lang="en">Filter and Ultrafilter</span><code>def.filter</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「收敛」改写成<strong>集合族</strong>的语言。滤子把「最终落进某个集合」这件事抽象出来，于是极限可以不提指标、只谈族 —­— 这是集合论与拓扑学交界处最顺手的工具。</p><p class="more">…</p></div>
+  
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/def.net.html">网</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/lem.zorn.html">Zorn 引理</a></p>
+</li>
+<li class="an" id="def.locally-compact-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.locally-compact-space.html">局部紧空间</a><span class="an-en" lang="en">Locally compact space</span><code>def.locally-compact-space</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>局部紧的</strong>，如果<strong>每个点都有紧邻域</strong>：对每个 <span class="mx">$x \in X$</span>，存在紧集 <span class="mx">$K$</span> 使</p><div class="mx mx-d">$$x \in \mathring{K}$$</div><p>这里<strong>不要求</strong> <span class="mx">$X$</span> 是 Hausdorff 的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.compact.html">紧</a> <a class="pf" href="../proofs/imp.compact-locally-compact.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.compact.html">紧</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <a class="pf" href="../proofs/imp.compact-hausdorff-locallycompact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="def.net">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.net.html">网</a><span class="an-en" lang="en">Net</span><code>def.net</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：一般拓扑里<strong>序列不够用</strong> —— 紧性、连续性都不能用序列刻画（除非空间是第一可数）。把 <span class="mx">$\mathbb{N}$</span> 换成任意<strong>有向集</strong>，就得到「网」，于是序列的所有定理都能搬过来。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.continuous-map.html">连续映射</a> · <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="prop.compact-basic-operations">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a><span class="an-en" lang="en">Basic operations on compact spaces</span><code>prop.compact-basic-operations</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><ol><li value="1">紧空间的<strong>闭子空间</strong>紧；</li><li value="2">紧空间的<strong>连续像</strong>紧；</li><li value="3"><strong>紧 Hausdorff</strong> 空间是<strong>正规</strong>的。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="thm.tykhonov">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.tykhonov.html">Tychonoff 定理</a><span class="an-en" lang="en">Tychonoff</span><code>thm.tykhonov</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>任意一族紧空间的<strong>积</strong>（带积拓扑）仍然紧 —— 任意多个，包括不可数多个。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> <a class="pf" href="../proofs/imp.ac-tykhonov.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.product-topology.html">积拓扑</a></p>
+</li>
+<li class="an" id="def.one-point-compactification">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.one-point-compactification.html">一点紧化</a><span class="an-en" lang="en">One-Point Compactification</span><code>def.one-point-compactification</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：最省的一点补法 —— 加<strong>一个</strong>点 <span class="mx">$\infty$</span>，让每个跑向无穷的序列都收敛到它。<span class="mx">$\mathbb{R}^{n}$</span> 变成 <span class="mx">$S^{n}$</span>、<span class="mx">$\mathbb{C}$</span> 变成 Riemann 球面，都是这个构造。</p><p>设 <span class="mx">$X$</span> 是拓扑空间。取 <span class="mx">$X^{*} := X \sqcup \{\infty\}$</span>，赋拓扑：开集是</p><ol><li value="1"><span class="mx">$X$</span> 中的开集；</li><li value="2">形如 <span class="mx">$U \cup \{\infty\}$</span> 的集合，其中 <span class="mx">$U \subseteq X$</span> 开且 <span class="mx">$X \setminus U$</span> 在 <span class="mx">$X$</span> 中<strong>紧</strong>。</li></ol><p>称 <span class="mx">$X^{*}$</span> 为 <span class="mx">$X$</span> 的<strong>一点紧化</strong>（one-point compactification，也叫 Alexandrov 紧化）。</p><p><strong>定理</strong>：</p><ul><li><span class="mx">$X^{*}$</span> <strong>紧</strong>（对任意 <span class="mx">$X$</span>）；</li><li><span class="mx">$X^{*}$</span> <strong>Hausdorff</strong> <span class="mx">$\iff$</span> <span class="mx">$X$</span> 是局部紧的 Hausdorff 空间。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compactification.html">紧化</a> · <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="prop.quotient-of-compact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.quotient-of-compact.html">紧空间的商紧</a><span class="an-en" lang="en">Quotients of compact spaces are compact</span><code>prop.quotient-of-compact</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是紧拓扑空间、<span class="mx">$R$</span> 是 <span class="mx">$S$</span> 上的等价关系。则商空间 <span class="mx">$S/R$</span> 也是<strong>紧</strong>的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a> <a class="pf" href="../proofs/imp-link.compactops-quotcompact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-topology.html">商拓扑</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.compactops-quotcompact.html">imp-link.compactops-quotcompact</a> <span class="pf-rel"><a href="../nodes/prop.compact-basic-operations.html">紧性的基本操作</a> <span class="op">⟹</span> <a href="../nodes/prop.quotient-of-compact.html">紧空间的商紧</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.pcp-second-first.html">imp.pcp-second-first</a> <span class="pf-rel"><a href="../nodes/def.second-countable.html">第二可数空间</a> <span class="op">⟹</span> <a href="../nodes/def.first-countable.html">第一可数空间</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ac-tykhonov.html">imp.ac-tykhonov</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟹</span> <a href="../nodes/thm.tykhonov.html">Tychonoff 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.compact-locally-compact.html">imp.compact-locally-compact</a> <span class="pf-rel"><a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.compact-hausdorff-locallycompact.html">imp.compact-hausdorff-locallycompact</a> <span class="pf-rel"><a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a></span></li>
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.net-filter.html">eq.net-filter</a> <span class="pf-rel"><a href="../nodes/def.net.html">网</a> <span class="op">⟺</span> <a href="../nodes/def.filter.html">滤子</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topology.separation.html">← 分离公理</a><a href="./">目录 Atlas</a><a href="topology.metric.html">度量空间 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

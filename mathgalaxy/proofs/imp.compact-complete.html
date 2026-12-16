@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧 完备 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧 ⟹ 完备。设 X 紧， {xn} 是 X 中的 Cauchy 列。要证它收敛。 ① 由「紧 ⟹ 列紧」（见那条箭头）， {xn} 有收敛子列 xnk → x ∈ X 。 ② Cauchy 列只要有收敛子列就整体收敛到同一个极限：给定 ε 0 ，取 N1 使 m, n ≥ N1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.compact-complete.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metric.html#proofs">度量空间</a><span class="sep">›</span><span aria-current="page">imp.compact-complete</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.compact-complete</code></p>
+  <h1>紧 <span class="mx">$\implies$</span> 完备</h1>
+  <p class="pf-rel big"><a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/def.complete.html">完备</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact.html">紧</a> <span class="an-en" lang="en">Compact</span> <code>def.compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>拓扑空间</strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong>开覆盖</strong>都有有限子覆盖：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p>子集 <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配子空间拓扑后是紧空间。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complete.html">完备</a> <span class="an-en" lang="en">Complete</span> <code>def.complete</code>
+  <div class="an-stm"><p>序列 <span class="mx">$\{x_{n}\}$</span> 是 <strong>Cauchy 列</strong>，当且仅当</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0, \exists N : m, n \ge N \implies d(x_m, x_n) &lt; \varepsilon$$</div><p>距离空间 <span class="mx">$(X, d)$</span> <strong>完备</strong>，当且仅当 <span class="mx">$X$</span> 中每个 Cauchy 列都在 <span class="mx">$X$</span> 中收敛：</p><div class="mx mx-d">$$\{x_n\}\ \text{Cauchy} \implies \exists x \in X : x_n \to x$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$X$</span> 紧，<span class="mx">$\{x_{n}\}$</span> 是 <span class="mx">$X$</span> 中的 Cauchy 列。要证它收敛。</p><p><strong>①</strong> 由「紧 <span class="mx">$\implies$</span> 列紧」（见那条箭头），<span class="mx">$\{x_{n}\}$</span> 有收敛子列 <span class="mx">$x_{n_{k}} \to x \in X$</span>。</p><p><strong>② Cauchy 列只要有收敛子列就整体收敛到同一个极限</strong>：给定 <span class="mx">$\varepsilon &gt; 0$</span>，取 <span class="mx">$N_{1}$</span> 使 <span class="mx">$m, n \ge N_{1}$</span> 时 <span class="mx">$d(x_{m}, x_{n}) &lt; \varepsilon /2$</span>；</p><p>取 <span class="mx">$K$</span> 使 <span class="mx">$n_{k} \ge N_{1}$</span> 且 <span class="mx">$d(x_{n_{k}}, x) &lt; \varepsilon /2$</span> 对 <span class="mx">$k \ge K$</span> 成立。</p><p>则对 <span class="mx">$n \ge N_{1}$</span>，取一个 <span class="mx">$k \ge K$</span> 使 <span class="mx">$n_{k} \ge N_{1}$</span>，得</p><div class="mx mx-d">$$d(x_n, x) \le d(x_n, x_{n_k}) + d(x_{n_k}, x) &lt; \varepsilon/2 + \varepsilon/2 = \varepsilon$$</div><p>故 <span class="mx">$x_{n} \to x \in X$</span>。所以 <span class="mx">$X$</span> 完备。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>关键引理：「Cauchy 列 + 有一个收敛子列 <span class="mx">$\implies$</span> 收敛」，这在任何度量空间里都对。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.compact-complete">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.complete.html#e-imp.compact-complete">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metric.html#proofs">度量空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.compact-complete.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

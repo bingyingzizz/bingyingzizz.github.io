@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>覆盖引理 极大定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：覆盖引理 + 极大函数 ⟹ 极大定理。① 把坏集换成球族。 令 Eα = {x : Hf(x) α} 。对每个 x ∈ Eα ，由 Hf 的定义（上确界）存在 rx 0 使 Arx|f|(x) α ⟺ ∫B(x, rx) |f(y)| dy α· m(B(x, rx)) 于是 {B…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.maximal-theorem.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.differentiation.html#proofs">微分定理</a><span class="sep">›</span><span aria-current="page">imp.maximal-theorem</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.maximal-theorem</code></p>
+  <h1>覆盖引理 <span class="mx">$\implies$</span> 极大定理</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.covering.html">覆盖引理</a> <span class="op">+</span> <a href="../nodes/def.maximal-function.html">极大函数</a> <span class="op">⟹</span> <a href="../nodes/thm.maximal-theorem.html">极大定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.covering.html">覆盖引理</a> <span class="an-en" lang="en">Covering lemma</span> <code>lem.covering</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{E}$</span> 是一族 <span class="mx">$\mathbb{R}^{n}$</span> 中的开球，<span class="mx">$U = \bigcup\mathcal{E}$</span>。若 <span class="mx">$c &lt; m(U)$</span>，则存在 <span class="mx">$\mathcal{E}$</span> 中<strong>两两不交</strong>的球 <span class="mx">$B_1, \ldots , B_k$</span> 使</p><div class="mx mx-d">$$\sum_{j=1}^{k} m(B_j) &gt; 3^{-n} c$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.maximal-function.html">极大函数</a> <span class="an-en" lang="en">Maximal function</span> <code>def.maximal-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>。定义</p><div class="mx mx-d">$$Hf(x) := \sup_{r &gt; 0} \frac{1}{m(B(x, r))} \int_{B(x, r)} |f(y)| dy = \sup_{r &gt; 0} A_r |f|(x)$$</div><p>称为 <span class="mx">$f$</span> 的 <strong>Hardy–Littlewood 极大函数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.maximal-theorem.html">极大定理</a> <span class="an-en" lang="en">Maximal theorem</span> <code>thm.maximal-theorem</code>
+  <div class="an-stm"><p>存在常数 <span class="mx">$C &gt; 0$</span>（只依赖维数 <span class="mx">$n$</span>），使对一切 <span class="mx">$f \in L^1$</span> 与一切 <span class="mx">$\alpha &gt; 0$</span>：</p><div class="mx mx-d">$$m(\{x : Hf(x) &gt; \alpha\}) \le (C/\alpha)\cdot\int |f(x)| dx$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 把坏集换成球族。</strong> 令 <span class="mx">$E_\alpha = \{x : Hf(x) &gt; \alpha\}$</span>。对每个 <span class="mx">$x \in E_\alpha$</span>，由 Hf 的定义（上确界）存在 <span class="mx">$r_x &gt; 0$</span> 使</p><div class="mx mx-d">$$A_{r_x}|f|(x) &gt; \alpha\quad  \iff\quad  \int_{B(x, r_x)} |f(y)| dy &gt; \alpha\cdot m(B(x, r_x))$$</div><p>于是 <span class="mx">$\{B(x, r_x)\}_{x \in E_\alpha}$</span> 是 <span class="mx">$E_\alpha$</span> 的一个开球覆盖，且每个球都满足上面那个「超额」不等式。</p><p><strong>② 用覆盖引理挑不交子族。</strong> 任取 <span class="mx">$c &lt; m(E_\alpha)$</span>（先设 <span class="mx">$m(E_\alpha ) &lt; \infty$</span>）。由<strong>覆盖引理</strong>，存在 <span class="mx">$x_1, \ldots , x_k \in E_\alpha$</span> 使 <span class="mx">$B_j = B(x_j, r_{x_j})$</span> 两两不交，且</p><div class="mx mx-d">$$\sum_j m(B_j) &gt; 3^{-n} c$$</div><p><strong>③ 把测度换成积分。</strong> 由 ① 里每个球的超额不等式，</p><div class="mx mx-d">$$c &lt; 3^n \sum_j m(B_j) &lt; (3^n/\alpha)\cdot\sum_j \int_{B_j} |f| dy \le (3^n/\alpha)\cdot\int_{\mathbb{R}^n} |f| dy$$</div><p>（最后一步用的是：<span class="mx">$B_j$</span> 两两不交，所以把积分加起来不超过整体积分。）</p><p><strong>④ 令 <span class="mx">$c \to m(E_\alpha )$</span>。</strong> 得到</p><div class="mx mx-d">$$m(E_\alpha) \le (3^n/\alpha)\cdot\int |f| dy$$</div><p>即 <span class="mx">$C = 3^n$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 整段只有一个「魔法」：覆盖引理保证挑出来的不交球虽然装不满 <span class="mx">$E_\alpha$</span>，但总测度至少是 <span class="mx">$3^{-n}$</span> 倍 —— 恰好够用。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.maximal-theorem">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.maximal-theorem.html#e-imp.maximal-theorem">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.differentiation.html#proofs">微分定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.maximal-theorem.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

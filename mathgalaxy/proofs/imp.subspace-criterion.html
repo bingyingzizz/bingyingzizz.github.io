@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>子空间的定义 两条判据与生成 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：子空间 ⟹ 子空间判据。合并版。 ( ⟹ ) 设 U 是子空间。 u, v ∈ U 、 c ∈ K 时 cu ∈ U （数乘封闭）且 cu + v ∈ U （加法封闭）。 ( ⟸ ) 设对一切 u, v, c 有 cu + v ∈ U 。取 u = v 、 c = -1 得 0 ∈…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.subspace-criterion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.vectorspace.html#proofs">向量空间与基</a><span class="sep">›</span><span aria-current="page">imp.subspace-criterion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.subspace-criterion</code></p>
+  <h1>子空间的定义 <span class="mx">$\implies$</span> 两条判据与生成</h1>
+  <p class="pf-rel big"><a href="../nodes/def.subspace.html">子空间</a> <span class="op">⟹</span> <a href="../nodes/prop.subspace-criterion.html">子空间判据</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subspace.html">子空间</a> <span class="an-en" lang="en">Subspace</span> <code>def.subspace</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是域 <span class="mx">$K$</span> 上的向量空间。<span class="mx">$U \subseteq V$</span> 叫 <span class="mx">$V$</span> 的<strong>（线性）子空间</strong>，当且仅当</p><ul><li><span class="mx">$0 \in U$</span>；</li><li><span class="mx">$U$</span> 对加法封闭：<span class="mx">$u, v \in U \implies u + v \in U$</span>；</li><li><span class="mx">$U$</span> 对标量乘法封闭：<span class="mx">$u \in U$</span>、<span class="mx">$c \in K \implies cu \in U$</span>。</li></ul><p>等价地：<span class="mx">$U$</span> 配上 <span class="mx">$V$</span> 限制过来的运算，自己就是一个 <span class="mx">$K$</span>-向量空间。</p><p>子空间之间的<strong>包含关系</strong>按集合包含定义，任意多个子空间的<strong>交</strong>仍是子空间（加法与数乘逐条验证即可）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.subspace-criterion.html">子空间判据</a> <span class="an-en" lang="en">Criterion for a subspace</span> <code>prop.subspace-criterion</code>
+  <div class="an-stm"><p><strong>(合并版)</strong> 非空子集 <span class="mx">$U \subseteq V$</span> 是子空间，当且仅当对一切 <span class="mx">$u, v \in U$</span> 与 <span class="mx">$c \in K$</span> 有 <span class="mx">$cu + v \in U$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>合并版。</strong></p><p>(<span class="mx">$\implies$</span>) 设 <span class="mx">$U$</span> 是子空间。<span class="mx">$u, v \in U$</span>、<span class="mx">$c \in K$</span> 时 <span class="mx">$cu \in U$</span>（数乘封闭）且 <span class="mx">$cu + v \in U$</span>（加法封闭）。</p><p>(<span class="mx">$\Longleftarrow$</span>) 设对一切 <span class="mx">$u, v, c$</span> 有 <span class="mx">$cu + v \in U$</span>。取 <span class="mx">$u = v$</span>、<span class="mx">$c = -1$</span> 得 <span class="mx">$0 \in U$</span>；取 <span class="mx">$c = 1$</span> 得加法封闭；取 <span class="mx">$v = 0$</span>、<span class="mx">$c$</span> 任意得数乘封闭（这里用到了 <span class="mx">$0 \in U$</span>，而它刚证过）。三条齐备，<span class="mx">$U$</span> 是子空间。</p><p><strong>阶梯版。</strong> 设 <span class="mx">$U_1 \subseteq U_2 \subseteq \cdots$</span>，令 <span class="mx">$U := \bigcup_n U_n$</span>。</p><p>非空。</p><p>取 <span class="mx">$u, v \in U$</span>、<span class="mx">$c \in K$</span>：存在 <span class="mx">$i, j$</span> 使 <span class="mx">$u \in U_i$</span>、<span class="mx">$v \in U_j$</span>。</p><p>由链的递增性，取 <span class="mx">$N := \max\{i, j\}$</span> 就有 <span class="mx">$u, v \in U_N$</span>；</p><p>由 <span class="mx">$U_N$</span> 是子空间，<span class="mx">$cu + v \in U_N \subseteq U$</span>。</p><p>由合并版，<span class="mx">$U$</span> 是子空间。</p><p><strong>生成版。</strong> 令 <span class="mx">$\mathcal{U} := \{U \subseteq V : U \supseteq S,\ U$</span> 是子空间<span class="mx">$\}$</span>，<span class="mx">$U_0 := \bigcap \mathcal{U}$</span>。</p><ol><li value="1"><span class="mx">$\mathcal{U} \ne \emptyset$</span>（<span class="mx">$V \in \mathcal{U}$</span>），且任意多个子空间之交仍是子空间（三条逐条验证），故 <span class="mx">$U_0$</span> 是子空间且 <span class="mx">$U_0 \supseteq S$</span>。</li><li value="2">若 <span class="mx">$U \supseteq S$</span> 是子空间，则 <span class="mx">$U \in \mathcal{U}$</span>，故 <span class="mx">$U_0 \subseteq U$</span> —— 所以 <span class="mx">$U_0$</span> 是<strong>最小</strong>的。</li><li value="3"><span class="mx">$U_0$</span> 含 <span class="mx">$S$</span> 中元素的<strong>有限</strong>线性组合：对每个这样的组合闭包验证一遍（对组合的长度归纳），可知全体有限线性组合构成一个含 <span class="mx">$S$</span> 的子空间 <span class="mx">$W$</span>；由最小性 <span class="mx">$U_0 \subseteq W$</span>；</li></ol><p>又每个 <span class="mx">$U \in \mathcal{U}$</span> 都含 <span class="mx">$W$</span>（子空间对有限组合封闭），故 <span class="mx">$W \subseteq U_0$</span>。</p><p>两者相等。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 3 步是「生成 = 有限组合全体」这句话的全部内容：<strong>「最小」与「有限组合」是同一件事</strong>，一个从上面（取交）说、一个从下面（构造）说。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.subspace-criterion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.subspace-criterion.html#e-imp.subspace-criterion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.vectorspace.html#proofs">向量空间与基 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.subspace-criterion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

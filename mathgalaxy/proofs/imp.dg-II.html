@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weingarten 变换 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Weingarten 变换 + 适配标架 ⟹ 第二基本形式。用 dr = ∑iω^iei 、 e3 = n 、 dn = de3 = ∑iω^i 3ei ： II(v,w) = ⟨ dr(v), -dn(w)⟩ = -∑iω^i(v) ⟨ ei, de3(w)⟩ = -∑iω^i(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.dg-II.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.surface.html#proofs">曲面论</a><span class="sep">›</span><span aria-current="page">imp.dg-II</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dg-II</code></p>
+  <h1>Weingarten 变换 <span class="mx">$+$</span> <span class="mx">$\omega^{3}=0$</span> <span class="mx">$\implies$</span> <span class="mx">$II = -\sum_{i}\omega^{i}\omega^{i}_{\ 3}$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/def.weingarten-map.html">Weingarten 变换</a> <span class="op">+</span> <a href="../nodes/lem.adapted-frame.html">适配标架</a> <span class="op">⟹</span> <a href="../nodes/def.second-fundamental-form.html">第二基本形式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.weingarten-map.html">Weingarten 变换</a> <span class="an-en" lang="en">Weingarten Map (Shape Operator)</span> <code>def.weingarten-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$e_{3} = n$</span>。<strong>Weingarten 变换</strong>定义为 Gauss 映射微分的相反数：</p><div class="mx mx-d">$$W(v) := -\mathrm{d}n(v) = -\mathrm{d}e_{3}(v),\qquad W\colon T_{p}S \to T_{p}S .$$</div><p>它确实落在切平面里（因为 <span class="mx">$\langle \mathrm{d}n(v), n\rangle = 0$</span>）。相对标架 <span class="mx">$e_{1}, e_{2}$</span>：</p><div class="mx mx-d">$$W(e_{j}) = \sum_{i=1}^{2}h_{ij}\,e_{i},\qquad h_{ij} := -c_{ij} = -\omega^{i}_{\ 3}(e_{j}),$$</div><p>并且 <span class="mx">$W$</span> 自伴：<span class="mx">$\langle W(v), w\rangle = \langle v, W(w)\rangle$</span>，即 <span class="mx">$(h_{ij})$</span> 对称。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.adapted-frame.html">适配标架</a> <span class="an-en" lang="en">Adapted Frame</span> <code>lem.adapted-frame</code>
+  <div class="an-stm"><p>设标架取成适配于曲面的：<span class="mx">$e_{3} = n$</span>（法向）。则沿曲面</p><div class="mx mx-d">$$\omega^{3} = 0,\qquad \omega^{i}_{\ 3} = \sum_{j=1}^{2}c_{ij}\,\omega^{j}\quad (i = 1,2),$$</div><p>即外蕴联络形式全部落在 <span class="mx">$\{\omega^{1}, \omega^{2}\}$</span> 张成的空间里，由三个函数 <span class="mx">$c_{11}, c_{12}, c_{22}$</span> 决定（<span class="mx">$c_{12} = c_{21}$</span> 见 <a class="pn-xlink" data-xlink="lem.second-form-symmetric" href="#" title="lem.second-form-symmetric">第二基本形式对称</a>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.second-fundamental-form.html">第二基本形式</a> <span class="an-en" lang="en">Second Fundamental Form</span> <code>def.second-fundamental-form</code>
+  <div class="an-stm"><p>曲面的<strong>第二基本形式</strong>是</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>用 <span class="mx">$\mathrm{d}r = \sum_{i}\omega^{i}e_{i}$</span>、<span class="mx">$e_{3} = n$</span>、<span class="mx">$\mathrm{d}n = \mathrm{d}e_{3} = \sum_{i}\omega^{i}_{\ 3}e_{i}$</span>：</p><div class="mx mx-d">$$II(v,w) = \langle \mathrm{d}r(v), -\mathrm{d}n(w)\rangle = -\sum_{i}\omega^{i}(v)\,\langle e_{i}, \mathrm{d}e_{3}(w)\rangle = -\sum_{i}\omega^{i}(v)\,\omega^{i}_{\ 3}(w).$$</div><p>再代入 <span class="mx">$\omega^{i}_{\ 3} = \sum_{j}c_{ij}\omega^{j}$</span> 与 <span class="mx">$h_{ij} = -c_{ij}$</span>，并用 <span class="mx">$c_{12} = c_{21}$</span>：</p><div class="mx mx-d">$$II = -\sum_{i,j}c_{ij}\,\omega^{i}\omega^{j} = \sum_{i,j}h_{ij}\,\omega^{i}\omega^{j} = h_{11}(\omega^{1})^{2}+2h_{12}\omega^{1}\omega^{2}+h_{22}(\omega^{2})^{2}.$$</div><p>换成参数 <span class="mx">$(u,v)$</span> 就是 <span class="mx">$L\,\mathrm{d}u^{2}+2M\,\mathrm{d}u\,\mathrm{d}v+N\,\mathrm{d}v^{2}$</span>：<span class="mx">$h_{ij}$</span> 与 <span class="mx">$L, M, N$</span> 指的是同一组系数在不同基下的矩阵元。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dg-II">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.second-fundamental-form.html#e-imp.dg-II">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.surface.html#proofs">曲面论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dg-II.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

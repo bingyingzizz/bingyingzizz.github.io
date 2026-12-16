@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限维：任意两个范数等价 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：范数 + 等价范数 + 紧 + 有界闭 ⟺ 紧（ℝⁿ） ⟹ 有限维范数等价。固定一组基 e1,…,en ，写 x=∑ xk ek ，令 lVert xrVert∞=maxk|xk| 。 上界： lVert xrV…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.norm-equiv-finite-dim-proof.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.norm-equiv-finite-dim-proof</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.norm-equiv-finite-dim-proof</code></p>
+  <h1>有限维：任意两个范数等价</h1>
+  <p class="pf-rel big"><a href="../nodes/def.norm.html">范数</a> <span class="op">+</span> <a href="../nodes/def.norm-equivalence.html">等价范数</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="op">⟹</span> <a href="../nodes/thm.norm-equiv-finite-dim.html">有限维范数等价</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.norm.html">范数</a> <span class="an-en" lang="en">Norm and normed space</span> <code>def.norm</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是 <span class="mx">$\mathbb{K}$</span>（<span class="mx">$\mathbb{K} = \mathbb{R}$</span> 或 <span class="mx">$\mathbb{C}$</span>）上的向量空间。函数 <span class="mx">$\|\cdot\| : E \to [0, +\infty)$</span> 叫<strong>范数</strong>，若</p><ol><li value="1"><span class="mx">$\|x\| = 0 \iff x = 0$</span>；</li><li value="2"><span class="mx">$\|\lambda x\| = |\lambda|\,\|x\|$</span>；</li><li value="3"><span class="mx">$\|x + y\| \le \|x\| + \|y\|$</span>。</li></ol><p>带范数的空间叫<strong>赋范空间</strong>。只满足 2、3（允许非零元素有零范数）叫<strong>半范数</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.norm-equivalence.html">等价范数</a> <span class="an-en" lang="en">Equivalent norms</span> <code>def.norm-equivalence</code>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 是 <span class="mx">$E$</span> 上两个范数。称 <span class="mx">$p$</span> <strong>强于</strong> <span class="mx">$q$</span>（记 <span class="mx">$q \preceq p$</span>），若存在 <span class="mx">$C &gt; 0$</span> 使</p><div class="mx mx-d">$$q(x) \le C\,p(x) \qquad \forall x \in E .$$</div><p>若互相强于，称 <span class="mx">$p$</span> 与 <span class="mx">$q$</span> <strong>等价</strong>，记 <span class="mx">$p \sim q$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact.html">紧</a> <span class="an-en" lang="en">Compact</span> <code>def.compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>拓扑空间</strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong>开覆盖</strong>都有有限子覆盖：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p>子集 <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配子空间拓扑后是紧空间。</p></div></li><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="an-en" lang="en">Closed and bounded iff compact in Rn</span> <code>cor.heine-borel</code>
+  <div class="an-stm"><p>设 <span class="mx">$K \subseteq \mathbb{R}^{n}$</span>，按 Euclidean 距离看成一个度量空间。则 <span class="mx">$K$</span> 是紧空间，当且仅当 <span class="mx">$K$</span> 有界且闭。</p><p>（「紧」取「每个开覆盖都有有限子覆盖」，或等价的「每个数列都有收敛到 <span class="mx">$K$</span> 内一点的子列」。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.norm-equiv-finite-dim.html">有限维范数等价</a> <span class="an-en" lang="en">All norms are equivalent in finite dimension</span> <code>thm.norm-equiv-finite-dim</code>
+  <div class="an-stm"><p>设 <span class="mx">$\dim E &lt; \infty$</span>。则 <span class="mx">$E$</span> 上任意两个范数等价；等价地，任取一组基 <span class="mx">$e_1, \ldots, e_n$</span>，则存在 <span class="mx">$\alpha, \beta &gt; 0$</span> 使</p><div class="mx mx-d">$$\alpha\,\|x\|_\infty \le \|x\| \le \beta\,\|x\|_\infty , \qquad \|x\|_\infty := \max_{1 \le k \le n} |x_k| .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>固定一组基 <span class="mx">$e_1,\ldots,e_n$</span>，写 <span class="mx">$x=\sum x_k e_k$</span>，令 <span class="mx">$\lVert x\rVert_\infty=\max_k|x_k|$</span>。</p><p>上界：</p><div class="mx mx-d">$$\lVert x\rVert\le\sum_k|x_k|\,\lVert e_k\rVert\le\Bigl(\sum_k\lVert e_k\rVert\Bigr)\lVert x\rVert_\infty=:\beta\lVert x\rVert_\infty .$$</div><p>下界：单位球面 <span class="mx">$S=\{x:\lVert x\rVert_\infty=1\}$</span> 是 <span class="mx">$K^{n}$</span> 中的有界闭集；把 <span class="mx">$K^{n}$</span> 看成 <span class="mx">$\mathbb{R}^{n}$</span>（<span class="mx">$K=\mathbb{R}$</span>）或 <span class="mx">$\mathbb{R}^{2n}$</span>（<span class="mx">$K=\mathbb{C}$</span>），由 Heine–Borel 它紧。范数 <span class="mx">$\lVert\cdot\rVert$</span> 连续（由上面的上界，<span class="mx">$|\lVert x\rVert-\lVert y\rVert|\le\beta\lVert x-y\rVert_\infty$</span>），且在 <span class="mx">$S$</span> 上处处 <span class="mx">$&gt;0$</span>，故 <span class="mx">$\alpha:=\min_{S}\lVert x\rVert&gt;0$</span>。对 <span class="mx">$x\ne0$</span>，<span class="mx">$x/\lVert x\rVert_\infty\in S$</span>，于是</p><div class="mx mx-d">$$\lVert x\rVert=\lVert x\rVert_\infty\Bigl\lVert\frac{x}{\lVert x\rVert_\infty}\Bigr\rVert\ge\alpha\lVert x\rVert_\infty ;$$</div><p><span class="mx">$x=0$</span> 时平凡。</p><p>因此 <span class="mx">$\alpha\lVert\cdot\rVert_\infty\le\lVert\cdot\rVert\le\beta\lVert\cdot\rVert_\infty$</span>，<span class="mx">$\lVert\cdot\rVert$</span> 与 <span class="mx">$\lVert\cdot\rVert_\infty$</span> 等价。任意两个范数都与 <span class="mx">$\lVert\cdot\rVert_\infty$</span> 等价，由等价关系的传递性它们彼此等价。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>有限维范数等价是基础结论；证明经 Heine–Borel 化归到紧性，故本边不参与分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.norm-equiv-finite-dim-proof">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.norm-equiv-finite-dim.html#e-imp.norm-equiv-finite-dim-proof">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.norm-equiv-finite-dim-proof.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

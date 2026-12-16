@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>闭子代数对 封闭 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：子代数与分离点 + 闭集与闭包 ⟹ 闭子代数是格。只需证对 f∈ A 有 |f|∈ A ，因为 max(f,g)=(f+g+|f-g|)/(2), min(f,g)=(f+g-|f-g|)/(2). 设 lVert frVert≤1 。则 f^2∈ A 、 0≤ f^2≤1 。令…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.subalgebra-lattice-proof.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.ck.html#proofs">C(K) 与 Stone–Weierstrass</a><span class="sep">›</span><span aria-current="page">imp.subalgebra-lattice-proof</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.subalgebra-lattice-proof</code></p>
+  <h1>闭子代数对 <span class="mx">$\min,\max$</span> 封闭</h1>
+  <p class="pf-rel big"><a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a> <span class="op">+</span> <a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">⟹</span> <a href="../nodes/lem.closed-subalgebra-lattice.html">闭子代数是格</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a> <span class="an-en" lang="en">Subalgebra and separating points</span> <code>def.subalgebra-separating</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$A \subseteq C(K, \mathbb{K})$</span>。</p><ul><li><span class="mx">$A$</span> 是<strong>子代数</strong>：是向量空间且对乘法封闭；</li><li><span class="mx">$A$</span> <strong>分离点</strong>：<span class="mx">$x \ne y \implies \exists f \in A$</span>，<span class="mx">$f(x) \ne f(y)$</span>；</li><li><span class="mx">$A$</span> 是<strong>格</strong>（lattice）：对 <span class="mx">$\min, \max$</span> 封闭。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="an-en" lang="en">Closed set and closure</span> <code>def.closed-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间。</p><ul><li><span class="mx">$F \subseteq X$</span> 是<strong>闭集</strong>：<span class="mx">$X \setminus F$</span> 是开集；</li><li><span class="mx">$A \subseteq X$</span> 的<strong>闭包</strong> <span class="mx">$\overline{A}$</span>：一切包含 <span class="mx">$A$</span> 的闭集之交（最小的那个闭集）；</li><li><span class="mx">$A$</span> <strong>稠密</strong>：<span class="mx">$\overline{A} = X$</span>；</li><li><span class="mx">$x$</span> 的<strong>邻域</strong>：任何含 <span class="mx">$x$</span> 的开集（的包含者）。</li></ul><p>由 De Morgan 律，开集的三条公理翻译成闭集就是：<span class="mx">$\emptyset, X$</span> 闭；<strong>任意</strong>交闭；<strong>有限</strong>并闭。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.closed-subalgebra-lattice.html">闭子代数是格</a> <span class="an-en" lang="en">A closed unital subalgebra is a lattice</span> <code>lem.closed-subalgebra-lattice</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$A \subseteq C(K, \mathbb{R})$</span> 是<strong>含单位</strong>的<strong>闭</strong>子代数。则 <span class="mx">$A$</span> 对 <span class="mx">$\min, \max$</span> 封闭。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>只需证对 <span class="mx">$f\in A$</span> 有 <span class="mx">$|f|\in A$</span>，因为</p><div class="mx mx-d">$$\max(f,g)=\frac{f+g+|f-g|}{2},\qquad \min(f,g)=\frac{f+g-|f-g|}{2}.$$</div><p>设 <span class="mx">$\lVert f\rVert\le1$</span>。则 <span class="mx">$f^{2}\in A$</span>、<span class="mx">$0\le f^{2}\le1$</span>。令 <span class="mx">$u=1-f^{2}\in A$</span>，<span class="mx">$0\le u\le1$</span>。二项级数</p><div class="mx mx-d">$$\sqrt{1-u}=1-\sum_{k\ge1}c_k u^{k},\qquad c_k=\frac{(2k-3)!!}{2^{k}k!}&gt;0,$$</div><p>且 <span class="mx">$\sum_k c_k=1$</span>（代入 <span class="mx">$u=1$</span>）。部分和 <span class="mx">$s_n=1-\sum_{k=1}^{n}c_k u^{k}\in A$</span>，在 <span class="mx">$[0,1]$</span> 上 <span class="mx">$s_n\rightrightarrows\sqrt{1-u}$</span>：余项 <span class="mx">$\sum_{k&gt;n}c_k u^{k}\le\sum_{k&gt;n}c_k\to0$</span> 与 <span class="mx">$u$</span> 无关。</p><p><span class="mx">$A$</span> 对一致收敛封闭（<span class="mx">$A$</span> 闭于 <span class="mx">$C(K,\mathbb R)$</span>），故 <span class="mx">$\sqrt{1-u}=\sqrt{f^{2}}=|f|\in A$</span>。一般 <span class="mx">$f$</span> 用 <span class="mx">$f/\max(\lVert f\rVert,1)$</span> 归约，结论相同。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>完整证明见本条边；节点注只保留动机与缺口。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.subalgebra-lattice-proof">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.closed-subalgebra-lattice.html#e-imp.subalgebra-lattice-proof">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.ck.html#proofs">C(K) 与 Stone–Weierstrass 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.subalgebra-lattice-proof.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

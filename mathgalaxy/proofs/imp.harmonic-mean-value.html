@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy 积分公式 + 调和 均值性质 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy 积分公式 + 调和函数 ⟹ 调和函数的均值性质。第一步：把 u 写成全纯函数的实部。 圆盘单连通，由「调和函数的共轭」那条定理，存在全纯 f 使 u = Re f （这一步只用圆盘，不需要 Ω 单连通）。 第二步：Cauchy 积分公式 + 圆周参数化。 取 ζ =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.harmonic-mean-value.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.harmonic.html#proofs">调和函数</a><span class="sep">›</span><span aria-current="page">imp.harmonic-mean-value</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.harmonic-mean-value</code></p>
+  <h1>Cauchy 积分公式 + 调和 <span class="mx">$\implies$</span> 均值性质</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">+</span> <a href="../nodes/def.harmonic.html">调和函数</a> <span class="op">⟹</span> <a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="an-en" lang="en">Cauchy Integral Formula</span> <code>thm.cauchy-integral-formula</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在内部一点的值，由它在边界上的值<strong>完全决定</strong> —— 内部的每一点都在「听」边界的话。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.harmonic.html">调和函数</a> <span class="an-en" lang="en">Harmonic function</span> <code>def.harmonic</code>
+  <div class="an-stm"><p><strong>白话</strong>：二阶偏导连续、并且满足 Laplace 方程 <span class="mx">$\Delta u = 0$</span> 的实值函数。通俗说就是「处处不会比周围更凸也不会更凹」的函数。</p><p>设 <span class="mx">$\Omega \subset \mathbb{R}^2 \cong \mathbb{C}$</span> 是区域，<span class="mx">$u: \Omega \to \mathbb{R}$</span> 属于 <span class="mx">$C^2$</span>。若</p><div class="mx mx-d">$$\Delta u := \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0$$</div><p>在 <span class="mx">$\Omega$</span> 上处处成立，称 <span class="mx">$u$</span> 是 <span class="mx">$\Omega$</span> 上的<strong>调和函数</strong>。</p><p>等价的刻画（局部）：<span class="mx">$u$</span> 是某个全纯函数的实部（圆盘上总可以，单连通区域上也可以，见「调和函数的共轭」那条）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <span class="an-en" lang="en">Mean value property of harmonic functions</span> <code>thm.harmonic-mean-value</code>
+  <div class="an-stm"><p><strong>白话</strong>：调和函数在一点的值，等于它在以该点为心、任意半径的圆周上的平均值；也等于圆盘上的面积平均值。</p><p>设 <span class="mx">$u$</span> 在 <span class="mx">$B(a, R)$</span> 上调和，<span class="mx">$0 &lt; r &lt; R$</span>。则</p><div class="mx mx-d">$$u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta,$$</div><p>并且（面积平均）</p><div class="mx mx-d">$$u(a) = \frac{1}{\pi r^2}\iint_{B(a, r)} u(x, y)\,\mathrm{d}x\,\mathrm{d}y.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：把 <span class="mx">$u$</span> 写成全纯函数的实部。</strong> 圆盘单连通，由「调和函数的共轭」那条定理，存在全纯 <span class="mx">$f$</span> 使 <span class="mx">$u = \operatorname{Re} f$</span>（这一步只用圆盘，不需要 <span class="mx">$\Omega$</span> 单连通）。</p><p><strong>第二步：Cauchy 积分公式 + 圆周参数化。</strong> 取 <span class="mx">$\zeta = a + r e^{i\theta}$</span>，<span class="mx">$\mathrm{d}\zeta = i r e^{i\theta}\mathrm{d}\theta$</span>，于是 <span class="mx">$\dfrac{\mathrm{d}\zeta}{\zeta - a} = i\,\mathrm{d}\theta$</span>：</p><div class="mx mx-d">$$f(a) = \frac{1}{2\pi i}\oint_{|\zeta - a| = r} \frac{f(\zeta)}{\zeta - a}\,\mathrm{d}\zeta = \frac{1}{2\pi}\int_0^{2\pi} f(a + r e^{i\theta})\,\mathrm{d}\theta.$$</div><p><strong>第三步：取实部。</strong> 左端 <span class="mx">$f(a) = u(a) + i v(a)$</span>，右端实部是 <span class="mx">$u$</span> 的平均，得</p><div class="mx mx-d">$$u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta.$$</div><p><strong>第四步：面积平均。</strong> 把上式中的 <span class="mx">$r$</span> 换成 <span class="mx">$\rho$</span> 再乘 <span class="mx">$\rho$</span>，在 <span class="mx">$0 &lt; \rho &lt; r$</span> 上积分：</p><div class="mx mx-d">$$\int_0^{r} 2\pi u(a)\,\rho\,\mathrm{d}\rho = \int_0^{r}\int_0^{2\pi} u(a + \rho e^{i\theta})\,\rho\,\mathrm{d}\theta\,\mathrm{d}\rho = \iint_{B(a, r)} u\,\mathrm{d}A.$$</div><p>左边 <span class="mx">$= \pi r^2 u(a)$</span>，两边除以 <span class="mx">$\pi r^2$</span> 即得面积形式。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.harmonic-mean-value">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.harmonic-mean-value.html#e-imp.harmonic-mean-value">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.harmonic.html#proofs">调和函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.harmonic-mean-value.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

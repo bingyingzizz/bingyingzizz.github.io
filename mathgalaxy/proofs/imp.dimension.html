@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交换引理 维数良定义 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Steinitz 交换引理 ⟹ 维数良定义。设 B 与 B' 是 V 的两组基。 由 B 是基，它线性无关；由 B' 是基，它生成 V 。于是由交换引理（取 S = B 、 T = B' ）得 #B ≤ #B' 。 交换两者的角色（ S = B' 、 T = B ）得 #B' ≤…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.dimension.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.vectorspace.html#proofs">向量空间与基</a><span class="sep">›</span><span aria-current="page">imp.dimension</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dimension</code></p>
+  <h1>交换引理 <span class="mx">$\implies$</span> 维数良定义</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.steinitz.html">Steinitz 交换引理</a> <span class="op">⟹</span> <a href="../nodes/thm.dimension.html">维数良定义</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.steinitz.html">Steinitz 交换引理</a> <span class="an-en" lang="en">Steinitz exchange lemma</span> <code>thm.steinitz</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间，<span class="mx">$S = (v_1, \ldots, v_n)$</span> 线性无关，<span class="mx">$T = (w_1, \ldots, w_m)$</span> 生成 <span class="mx">$V$</span>。则</p><ul><li><span class="mx">$n \le m$</span>；</li><li>可以从 <span class="mx">$T$</span> 中<strong>删去</strong> <span class="mx">$n$</span> 个向量、换入 <span class="mx">$S$</span> 的全部向量，得到的 <span class="mx">$m$</span> 个向量仍生成 <span class="mx">$V$</span>。特别地，<span class="mx">$V$</span> 有一组基，其元素取自 <span class="mx">$T \cup S$</span> 且含 <span class="mx">$S$</span>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.dimension.html">维数良定义</a> <span class="an-en" lang="en">Dimension is well defined</span> <code>thm.dimension</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间，<span class="mx">$\mathcal{B}$</span> 与 <span class="mx">$\mathcal{B}'$</span> 是 <span class="mx">$V$</span> 的两组基。则 <span class="mx">$\mathcal{B}$</span> 与 <span class="mx">$\mathcal{B}'$</span> <strong>等势</strong>（有双射）。</p><p>于是可以无矛盾地定义 <span class="mx">$V$</span> 的<strong>维数</strong></p><div class="mx mx-d">$$\dim_K V := \#\mathcal{B}$$</div><p>（<span class="mx">$V = \{0\}$</span> 时约定 <span class="mx">$\dim V = 0$</span>；没有有限基时称 <span class="mx">$V$</span> 是<strong>无限维</strong>的。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\mathcal{B}$</span> 与 <span class="mx">$\mathcal{B}'$</span> 是 <span class="mx">$V$</span> 的两组基。</p><ol><li value="1">由 <span class="mx">$\mathcal{B}$</span> 是基，它线性无关；由 <span class="mx">$\mathcal{B}'$</span> 是基，它生成 <span class="mx">$V$</span>。于是由交换引理（取 <span class="mx">$S = \mathcal{B}$</span>、<span class="mx">$T = \mathcal{B}'$</span>）得 <span class="mx">$\#\mathcal{B} \le \#\mathcal{B}'$</span>。</li><li value="2">交换两者的角色（<span class="mx">$S = \mathcal{B}'$</span>、<span class="mx">$T = \mathcal{B}$</span>）得 <span class="mx">$\#\mathcal{B}' \le \#\mathcal{B}$</span>。</li><li value="3">由 Bernstein 定理（或直接用两个方向的单射）得 <span class="mx">$\#\mathcal{B} = \#\mathcal{B}'$</span>。</li></ol><p>于是映射 <span class="mx">$\mathcal{B} \mapsto \#\mathcal{B}$</span> 不依赖基的选取，<span class="mx">$\dim_K V := \#\mathcal{B}$</span> 是良定义的。∎</p><p>⚠ 上面第 1、2 步用的交换引理是<strong>有限</strong>版本；无限维时要用它的无限形式（或 Zorn 引理 + 基数算术），结论相同。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条边的意义是：<strong>「维数」不是定义出来的，是证出来的</strong>。图上把它单独立一个节点，就是为了留下这个证明 —— 而不是把它塞进 <a class="pn-xlink" data-xlink="def.vs" href="#" title="def.vs">线性无关与基</a> 的 notes 里一笔带过。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dimension">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.dimension.html#e-imp.dimension">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.vectorspace.html#proofs">向量空间与基 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dimension.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

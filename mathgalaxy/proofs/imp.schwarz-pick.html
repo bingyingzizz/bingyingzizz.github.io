@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schwarz 引理 + 圆盘自同构 Schwarz–Pick 定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Schwarz 引理 + 分式线性变换 ⟹ Schwarz–Pick 定理。第一步：造圆盘的自同构。 对 |a| &lt; 1 令 φa(z) := (z - a)/(1 - a z). 分母在 |z| &lt; 1 上不为零（ |a z| &lt; 1 ）； φa(a) = 0 ；直接代入可验 φ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.schwarz-pick.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">imp.schwarz-pick</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.schwarz-pick</code></p>
+  <h1>Schwarz 引理 + 圆盘自同构 <span class="mx">$\implies$</span> Schwarz–Pick 定理</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.schwarz.html">Schwarz 引理</a> <span class="op">+</span> <a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.schwarz.html">Schwarz 引理</a> <span class="an-en" lang="en">Schwarz lemma</span> <code>lem.schwarz</code>
+  <div class="an-stm"><p><strong>白话</strong>：把单位圆盘映到自身、并且固定原点的全纯映射，一定被 <span class="mx">$z \mapsto z$</span> 压住：像点比原像更靠近圆心。</p><p>设 <span class="mx">$\mathbb{D} = \{\, z : |z| &lt; 1 \,\}$</span>，<span class="mx">$f: \mathbb{D} \to \mathbb{D}$</span> 全纯且 <span class="mx">$f(0) = 0$</span>。则</p><p>(1) <span class="mx">$|f(z)| \le |z|$</span> 对一切 <span class="mx">$z \in \mathbb{D}$</span> 成立；</p><p>(2) <span class="mx">$|f'(0)| \le 1$</span>；</p><p>(3) 若存在 <span class="mx">$z_0 \ne 0$</span> 使 <span class="mx">$|f(z_0)| = |z_0|$</span>，或者 <span class="mx">$|f'(0)| = 1$</span>，则 <span class="mx">$f$</span> 是旋转 <span class="mx">$f(z) = e^{i\theta} z$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="an-en" lang="en">Möbius Transformation</span> <code>def.mobius</code>
+  <div class="an-stm"><p><strong>白话</strong>：分式线性变换是复球面上最「刚性」的一类全纯双射 —— 它把圆（含直线）送到圆，并且保持交比不变。</p><p>形如</p><div class="mx mx-d">$$f(z) = \frac{az + b}{cz + d}, \qquad a, b, c, d \in \mathbb{C},\ ad - bc \ne 0$$</div><p>的映射称为<strong>分式线性变换</strong>（Möbius 变换）。</p><p>它延拓成 Riemann 球面 <span class="mx">$\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$</span> 到自身的双射：<span class="mx">$c \ne 0$</span> 时 <span class="mx">$f(-d/c) = \infty$</span>、<span class="mx">$f(\infty) = a/c$</span>；</p><p><span class="mx">$c = 0$</span> 时 <span class="mx">$f(\infty) = \infty$</span>。</p><p>逆映射仍是分式线性变换：</p><div class="mx mx-d">$$f^{-1}(w) = \frac{dw - b}{-cw + a}.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a> <span class="an-en" lang="en">Schwarz–Pick theorem</span> <code>thm.schwarz-pick</code>
+  <div class="an-stm"><p><strong>白话</strong>：把「圆盘到圆盘」的全纯映射用分式线性变换把两个点各自挪到原点之后，Schwarz 引理就成了一条不含原点的、对任意基准点都成立的估计。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：造圆盘的自同构。</strong> 对 <span class="mx">$|a| &lt; 1$</span> 令</p><div class="mx mx-d">$$\varphi_a(z) := \frac{z - a}{1 - \overline{a}\, z}.$$</div><p>分母在 <span class="mx">$|z| &lt; 1$</span> 上不为零（<span class="mx">$|\overline{a} z| &lt; 1$</span>）；<span class="mx">$\varphi_a(a) = 0$</span>；直接代入可验 <span class="mx">$\varphi_{-a}(\varphi_a(z)) = z$</span>，故它是 <span class="mx">$\mathbb{D}$</span> 到自身的双射。</p><p><strong>第二步：把两个点都挪到原点。</strong> 令</p><div class="mx mx-d">$$F := \varphi_{f(z_0)} \circ f \circ \varphi_{z_0}^{-1}.$$</div><p>这是 <span class="mx">$\mathbb{D} \to \mathbb{D}$</span> 的全纯映射，且 <span class="mx">$F(0) = \varphi_{f(z_0)}(f(z_0)) = 0$</span>。</p><p><strong>第三步：套 Schwarz 引理。</strong> 得 <span class="mx">$|F(w)| \le |w|$</span>，把 <span class="mx">$w = \varphi_{z_0}(z)$</span> 代回即</p><div class="mx mx-d">$$\left| \frac{f(z) - f(z_0)}{1 - \overline{f(z_0)} f(z)} \right| \le \left| \frac{z - z_0}{1 - \overline{z_0} z} \right|.$$</div><p><strong>第四步：导数形式。</strong> 链式法则在 <span class="mx">$w = 0$</span>（<span class="mx">$z = z_0$</span>）处拆开：</p><div class="mx mx-d">$$F'(0) = \varphi_{f(z_0)}'(f(z_0))\cdot f'(z_0)\cdot \frac{1}{\varphi_{z_0}'(z_0)}.$$</div><p>代入 <span class="mx">$\varphi_a'(w) = \dfrac{1 - |a|^2}{(1 - \overline{a}\, w)^2}$</span>、<span class="mx">$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$</span>，得</p><div class="mx mx-d">$$F'(0) = \frac{f'(z_0)(1 - |z_0|^2)}{1 - |f(z_0)|^2}.$$</div><p>由 <span class="mx">$|F'(0)| \le 1$</span> 即得微分形式。</p><p><strong>第五步：等号。</strong> 某处取等 <span class="mx">$\implies$</span> <span class="mx">$F$</span> 是旋转（Schwarz 引理的 (3)）<span class="mx">$\implies$</span> <span class="mx">$f = \varphi_{f(z_0)}^{-1} \circ F \circ \varphi_{z_0}$</span> 是三个分式线性变换的复合，仍是 <span class="mx">$\mathbb{D}$</span> 的自同构。</p><p>反之自同构显然处处取等。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.schwarz-pick">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.schwarz-pick.html#e-imp.schwarz-pick">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.schwarz-pick.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

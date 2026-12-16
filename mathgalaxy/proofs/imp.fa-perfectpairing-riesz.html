@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>完美配对 Riesz 表示框架（含 Hilbert 与 两个特例） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：完美配对 + 自反空间 + 闭子空间的正交投影 + Lebesgue–Radon–Nikodym 定理 ⟹ Riesz 表示的配对版。设 (X, Y, ⟨·,·⟩) 是完美配对。 (a) 令 T x = ⟨ x…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-perfectpairing-riesz.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.fa-perfectpairing-riesz</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.fa-perfectpairing-riesz</code></p>
+  <h1>完美配对 <span class="mx">$\implies$</span> Riesz 表示框架（含 Hilbert 与 <span class="mx">$L^{p}$</span> 两个特例）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.perfect-pairing.html">完美配对</a> <span class="op">+</span> <a href="../nodes/def.reflexive-space.html">自反空间</a> <span class="op">+</span> <a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-perfect-pairing.html">Riesz 表示的配对版</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.perfect-pairing.html">完美配对</a> <span class="an-en" lang="en">Perfect pairing</span> <code>def.perfect-pairing</code>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y$</span> 是 <span class="mx">$\mathbb{K}$</span> 上的赋范空间，<span class="mx">$\langle\cdot,\cdot\rangle : X \times Y \to \mathbb{K}$</span> 是双线性映射（<span class="mx">$\mathbb{K} = \mathbb{C}$</span> 时对第二变元共轭线性）。称它是<strong>完美配对</strong>，若</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.reflexive-space.html">自反空间</a> <span class="an-en" lang="en">Reflexive Banach space</span> <code>def.reflexive-space</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是 Banach 空间，<span class="mx">$J_X : X \to X^{**}$</span> 是自然嵌入 <span class="mx">$J_X(x)(\varphi) = \varphi(x)$</span>。称 <span class="mx">$X$</span> <strong>自反</strong>（reflexive），若 <span class="mx">$J_X$</span> 是满射（从而是等距同构）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a> <span class="an-en" lang="en">Orthogonal projection onto a closed subspace</span> <code>thm.projection-subspace</code>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$E \subseteq H$</span> 是<strong>闭</strong>子空间。则</p><ol><li value="1"><span class="mx">$y = P_E(x) \iff y \in E$</span> 且 <span class="mx">$x - y \in E^\perp$</span>；</li><li value="2"><span class="mx">$P_E$</span> 线性，且 <span class="mx">$\|P_E\| \le 1$</span>（<span class="mx">$E \ne 0$</span> 时为 <span class="mx">$1$</span>）；</li><li value="3">正交分解 <span class="mx">$H = E \oplus E^\perp$</span>，且 <span class="mx">$\|x\|^2 = \|x - P_E x\|^2 + \|P_E x\|^2$</span>。</li></ol></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="an-en" lang="en">Radon-Nikodym theorem</span> <code>thm.lebesgue-radon-nikodym</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>符号测度、<span class="mx">$\mu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>正测度，都在 <span class="mx">$(X, \mathcal{M})$</span> 上。则存在<strong>唯一</strong>的一对 <span class="mx">$\sigma$</span>有限符号测度 <span class="mx">$\lambda$</span>、<span class="mx">$\rho$</span> 使</p><div class="mx mx-d">$$\lambda \perp  \mu, \quad  \rho \ll  \mu, \quad  \nu = \lambda + \rho$$</div><p>且 <span class="mx">$\rho$</span> 可以写成积分：存在广义 <span class="mx">$\mu$</span>可积函数 <span class="mx">$f$</span> 使</p><div class="mx mx-d">$$d\rho = f d\mu$$</div><p>任何两个这样的 <span class="mx">$f$</span> 都在 <span class="mx">$\mu -\text{a.e.}$</span> 意义下相等。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.riesz-perfect-pairing.html">Riesz 表示的配对版</a> <span class="an-en" lang="en">Riesz representation via perfect pairings</span> <code>thm.riesz-perfect-pairing</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, Y, \langle\cdot,\cdot\rangle)$</span> 是完美配对（<a class="pn-xlink" data-xlink="def.perfect-pairing" href="#" title="def.perfect-pairing">完美配对</a>）。则</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$(X, Y, \langle\cdot,\cdot\rangle)$</span> 是完美配对。</p><p><strong>(a)</strong> 令 <span class="mx">$T x = \langle x, \cdot\rangle \in Y^*$</span>。由定义第三条，<span class="mx">$\|x\| = \sup_{\|y\| \le 1}|\langle x, y\rangle| = \|T x\|$</span>；由第一条，<span class="mx">$T x = 0 \implies x = 0$</span>。故 <span class="mx">$T$</span> 是等距嵌入。对 <span class="mx">$S y = \langle\cdot, y\rangle \in X^*$</span> 同理。</p><p><strong>(b)</strong> 若 <span class="mx">$T$</span> 满且 <span class="mx">$Y$</span> 自反：<span class="mx">$T$</span> 是等距同构 <span class="mx">$X \to Y^*$</span>，故 <span class="mx">$T^{*} : Y^{**} \to X^{*}$</span> 是等距同构；又 <span class="mx">$S = T^{*} \circ J_Y$</span>（验证：<span class="mx">$T^{*} J_Y y (x) = J_Y y(T x) = \langle x, y\rangle = S y(x)$</span>）。<span class="mx">$Y$</span> 自反即 <span class="mx">$J_Y$</span> 满射（等距同构），故 <span class="mx">$S = T^{*} \circ J_Y$</span> 满射；对称情形对偶化即可。<span class="mx">$\blacksquare$</span></p><p><strong>(c)，Hilbert 情形（投影定理）</strong>：取 <span class="mx">$\varphi \in H^{*}$</span>。若 <span class="mx">$\varphi = 0$</span> 取 <span class="mx">$y = 0$</span>；否则 <span class="mx">$E := \ker\varphi$</span> 是闭真子空间，由正交分解（<a class="pn-xlink" data-xlink="thm.projection-subspace" href="#" title="thm.projection-subspace">闭子空间的正交投影</a>）取 <span class="mx">$0 \ne z \in E^{\perp}$</span>，令 <span class="mx">$y := \overline{\varphi(z)}\, z / \|z\|^{2}$</span>。对 <span class="mx">$x = u + \lambda z$</span>（<span class="mx">$u \in E$</span>）有 <span class="mx">$\varphi(x) = \lambda\varphi(z) = \langle x, y\rangle$</span>；又 <span class="mx">$\|y\| = |\varphi(z)|/\|z\| = \sup_{\|x\| \le 1}|\langle x, y\rangle| = \|\varphi\|$</span>，故 <span class="mx">$H^{*} \cong H$</span>。</p><p><strong>(c)，<span class="mx">$L^{p}$</span> 情形（Radon–Nikodym）</strong>：设 <span class="mx">$\Phi \in (L^{p})^{*}$</span>，先设 <span class="mx">$\mu$</span> 有限（一般测度按 <span class="mx">$\sigma$</span>-有限分解）。令 <span class="mx">$\nu(E) := \Phi(\chi_{E})$</span>；则 <span class="mx">$\nu \ll \mu$</span>，由 Radon–Nikodym（<a class="pn-xlink" data-xlink="thm.lebesgue-radon-nikodym" href="#" title="thm.lebesgue-radon-nikodym">Lebesgue–Radon–Nikodym 定理</a>）存在 <span class="mx">$g \in L^{1}(\mu)$</span> 使 <span class="mx">$\nu(E) = \int_{E} g\,d\mu$</span>，从而 <span class="mx">$\Phi(f) = \int f g\,d\mu$</span>（先简单函数，再对 <span class="mx">$f \in L^{p}$</span> 逼近）。由 Hölder，<span class="mx">$|\Phi(f)| \le \|g\|_{q}\|f\|_{p}$</span>；取 <span class="mx">$f = |g|^{q-1}\overline{\operatorname{sgn} g}/\|g\|_{q}^{q-1}$</span> 得 <span class="mx">$\|g\|_{q} \le \|\Phi\|$</span>，故 <span class="mx">$g \in L^{q}$</span> 且 <span class="mx">$\|g\|_{q} = \|\Phi\|$</span>（<span class="mx">$g$</span> 在 <span class="mx">$\mu$</span>-a.e. 唯一）。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条边把框架定理的三部分一起证完：(a) 只用完美配对的三条公理；(b) 另需自反性：<span class="mx">$Y$</span> 自反时用 <span class="mx">$J_Y$</span>；对称地用 <span class="mx">$J_X$</span>；(c) 的两个特例分别用投影定理（<a class="pn-xlink" data-xlink="thm.projection-subspace" href="#" title="thm.projection-subspace">闭子空间的正交投影</a>）与 Radon–Nikodym（<a class="pn-xlink" data-xlink="thm.lebesgue-radon-nikodym" href="#" title="thm.lebesgue-radon-nikodym">Lebesgue–Radon–Nikodym 定理</a>）直接证明，不引用 <a class="pn-xlink" data-xlink="thm.riesz-hilbert" href="#" title="thm.riesz-hilbert">Riesz 表示（Hilbert）</a> 或 <a class="pn-xlink" data-xlink="thm.riesz-representation-lp" href="#" title="thm.riesz-representation-lp">Riesz 表示定理</a>。因 (c) 使用了层号高于本定理的分析结果，本边标 <code>layer:false</code>：它是推出，但不参与层号排序。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-perfectpairing-riesz">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.riesz-perfect-pairing.html#e-imp.fa-perfectpairing-riesz">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-perfectpairing-riesz.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

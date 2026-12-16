@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>离散群的凝聚态 = 常层化的抽象 导出张量那一步能落地 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：离散群的导出 Hom 是常层 ⟹ 离散对偶的导出 Hom 与导出张量。prop.rhom-dual-tensor 的证法里有一句「再用自由情形的导出张量计算」 —— 那一步要的正是把凝聚态里的 RHom / ⊗^L 换回抽象群论里能算的东西： RHom^condℤ(M,N) ≅ c…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.discrete-cond-dual-tensor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算</a><span class="sep">›</span><span aria-current="page">imp.discrete-cond-dual-tensor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.discrete-cond-dual-tensor</code></p>
+  <h1>离散群的凝聚态 <span class="mx">$\operatorname{RHom}$</span> = 常层化的抽象 <span class="mx">$\operatorname{RHom}$</span> <span class="mx">$\implies$</span> 导出张量那一步能落地</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.discrete-cond-rhom-constant.html">离散群的导出 Hom 是常层</a> <span class="op">⟹</span> <a href="../nodes/prop.rhom-dual-tensor.html">离散对偶的导出 Hom 与导出张量</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.discrete-cond-rhom-constant.html">离散群的导出 Hom 是常层</a> <span class="an-en" lang="en">Derived Hom and Tensor of Discrete Groups Are Constant</span> <code>prop.discrete-cond-rhom-constant</code>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是<strong>离散</strong>阿贝尔群，也把它们看成对应的常凝聚态阿贝尔群。则</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.rhom-dual-tensor.html">离散对偶的导出 Hom 与导出张量</a> <span class="an-en" lang="en">Derived Hom of the Discrete Dual and Derived Tensor</span> <code>prop.rhom-dual-tensor</code>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是<strong>离散</strong>阿贝尔群，<span class="mx">$T = \mathbb{R}/\mathbb{Z}$</span>。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}\bigl(\operatorname{RHom}_{\mathbb{Z}}(M, T),\ N\bigr) \cong M \otimes^{\mathbf{L}}_{\mathbb{Z}} N[-1].$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><a class="pn-xlink" data-xlink="prop.rhom-dual-tensor" href="#" title="prop.rhom-dual-tensor">离散对偶的导出 Hom 与导出张量</a> 的证法里有一句「再用<strong>自由情形</strong>的导出张量计算」 —— 那一步要的正是把凝聚态里的 <span class="mx">$\operatorname{RHom}$</span>/<span class="mx">$\otimes^{\mathbf{L}}$</span> 换回抽象群论里能算的东西：</p><div class="mx mx-d">$$\operatorname{RHom}^{\mathrm{cond}}_{\mathbb{Z}}(M,N) \cong \mathrm{c}\bigl(\operatorname{RHom}^{\mathrm{abs}}_{\mathbb{Z}}(M,N)\bigr), \qquad M \otimes^{\mathbf{L},\mathrm{cond}}_{\mathbb{Z}} N \cong \mathrm{c}\bigl(M \otimes^{\mathbf{L},\mathrm{abs}}_{\mathbb{Z}} N\bigr).$$</div><p>有了这两条，右端 <span class="mx">$M \otimes^{\mathbf{L}}_{\mathbb{Z}} N[-1]$</span> 就可以用 <span class="mx">$M$</span> 的自由消解逐项算出来。</p><p>⚠ 本图把这一步当成<strong>引理</strong>引（<a class="pn-xlink" data-xlink="prop.discrete-cond-rhom-constant" href="#" title="prop.discrete-cond-rhom-constant">离散群的导出 Hom 是常层</a>），没有展开它的证明。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.discrete-cond-dual-tensor">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.rhom-dual-tensor.html#e-imp.discrete-cond-dual-tensor">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.discrete-cond-dual-tensor.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

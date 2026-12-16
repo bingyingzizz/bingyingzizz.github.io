@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.jacobson · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Jacobson 根 + 半单表示 + 不可约表示 + 半单表示的子与商 ⟹ Jacobson 根判定半单。设 V 是不可约 A -模。取 0≠ v∈ V ，映射 a↦ av 给出 A/Ann(v)≅ V ，故…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.jacobson.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.representation.html#proofs">群与代数表示</a><span class="sep">›</span><span aria-current="page">imp.jacobson</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.jacobson</code></p>
+  <h1><a href="../nodes/def.jacobson-radical.html">Jacobson 根</a> <span class="op">+</span> <a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="op">+</span> <a href="../nodes/prop.semisimple-subquotient.html">半单表示的子与商</a> <span class="op">⟹</span> <a href="../nodes/thm.jacobson-criterion.html">Jacobson 根判定半单</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.jacobson-radical.html">Jacobson 根</a> <span class="op">+</span> <a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="op">+</span> <a href="../nodes/prop.semisimple-subquotient.html">半单表示的子与商</a> <span class="op">⟹</span> <a href="../nodes/thm.jacobson-criterion.html">Jacobson 根判定半单</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.jacobson-radical.html">Jacobson 根</a> <span class="an-en" lang="en">Jacobson Radical</span> <code>def.jacobson-radical</code>
+  <div class="an-stm"><p>环 <span class="mx">$A$</span> 的 Jacobson 根 <span class="mx">$J(A)=\bigcap_{V}\operatorname{Ann}(V)$</span>，其中 <span class="mx">$V$</span> 取遍单左模；等价地，它等于所有极大左理想的交。它是双边理想。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="an-en" lang="en">Semisimple Representation</span> <code>def.semisimple-representation</code>
+  <div class="an-stm"><p><span class="mx">$A$</span> 的表示 <span class="mx">$V$</span> 称为半单（完全可约），若它是若干不可约子表示的直和。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="an-en" lang="en">Irreducible Representation</span> <code>def.irreducible-representation</code>
+  <div class="an-stm"><p>非零表示 <span class="mx">$V$</span> 称为不可约（单）表示，若它只有 <span class="mx">$0$</span> 与 <span class="mx">$V$</span> 两个子表示。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.semisimple-subquotient.html">半单表示的子与商</a> <span class="an-en" lang="en">Subrepresentations and Quotients of Semisimple Representations</span> <code>prop.semisimple-subquotient</code>
+  <div class="an-stm"><p>半单表示的子表示与商表示都是半单的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.jacobson-criterion.html">Jacobson 根判定半单</a> <span class="an-en" lang="en">Semisimplicity via the Jacobson Radical</span> <code>thm.jacobson-criterion</code>
+  <div class="an-stm"><p>有限维 <span class="mx">$F$</span>-代数 <span class="mx">$A$</span> 半单当且仅当 <span class="mx">$J(A)=0$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$V$</span> 是不可约 <span class="mx">$A$</span>-模。取 <span class="mx">$0\ne v\in V$</span>，映射 <span class="mx">$a\mapsto av$</span> 给出 <span class="mx">$A/\operatorname{Ann}(v)\cong V$</span>，故 <span class="mx">$\operatorname{Ann}(v)$</span> 是极大左理想，<span class="mx">$J(A)\subseteq\operatorname{Ann}(v)$</span>。对所有 <span class="mx">$v$</span> 取交得 <span class="mx">$J(A)\subseteq\operatorname{Ann}(V)$</span>，即 <span class="mx">$J(A)V=0$</span>。 于是 <span class="mx">$J(A)$</span> 是双边理想：对极大左理想 <span class="mx">$\mathfrak a$</span>，<span class="mx">$A/\mathfrak a$</span> 不可约，故 <span class="mx">$J(A)(A/\mathfrak a)=0$</span>，即 <span class="mx">$J(A)A\subseteq\mathfrak a$</span>；对所有 <span class="mx">$\mathfrak a$</span> 取交得 <span class="mx">$J(A)A\subseteq J(A)$</span>，故为右理想，从而是双边理想。 <span class="mx">$(\implies)$</span> 设 <span class="mx">$A$</span> 半单，把正则模的单直和项按同构类分组：<span class="mx">$A=\bigoplus_i A_i$</span>，每个 <span class="mx">$A_i$</span> 是若干同构单左理想之和。对 <span class="mx">$a\in A$</span> 与单左理想 <span class="mx">$L$</span>，<span class="mx">$La$</span> 是 <span class="mx">$L$</span> 的商，故为 <span class="mx">$0$</span> 或与 <span class="mx">$L$</span> 同构的单左理想；于是 <span class="mx">$A_i$</span> 是双边理想，且不同类的乘积为 <span class="mx">$0$</span>。设 <span class="mx">$e_i$</span> 是 <span class="mx">$A_i$</span> 的单位元（<span class="mx">$A=\bigoplus_i A_i$</span> 给出正交幂等元）。若 <span class="mx">$0\ne r\in J(A)$</span>，则某个 <span class="mx">$r e_i\ne0$</span>；但 <span class="mx">$A_i$</span> 是不可约模的直和，<span class="mx">$J(A)A_i=0$</span>，故 <span class="mx">$r e_i=0$</span>，矛盾。 <span class="mx">$(\Leftarrow)$</span> 设 <span class="mx">$J(A)=0$</span>。有限维使下降链终止；取有限个极大左理想 <span class="mx">$\mathfrak a_1,\ldots,\mathfrak a_k$</span> 使 <span class="mx">$J(A)=\bigcap_{i=1}^k\mathfrak a_i$</span>（否则可构造维数严格下降的左理想链）。映射 <span class="mx">$A\to\prod_i A/\mathfrak a_i$</span>，<span class="mx">$a\mapsto(a+\mathfrak a_i)$</span>，核为 <span class="mx">$J(A)=0$</span>，故 <span class="mx">$A$</span> 同构于 <span class="mx">$\prod_i A/\mathfrak a_i$</span> 的子模。每个 <span class="mx">$A/\mathfrak a_i$</span> 不可约，积半单；半单模的子模半单（prop.semisimple-subquotient），故正则模 <span class="mx">$A$</span> 半单，即 <span class="mx">$A$</span> 半单。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明引用同层的「半单模的子商半单」；层号相等，故显式关闭分层检查。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.jacobson">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.jacobson-criterion.html#e-imp.jacobson">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.representation.html#proofs">群与代数表示 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.jacobson.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

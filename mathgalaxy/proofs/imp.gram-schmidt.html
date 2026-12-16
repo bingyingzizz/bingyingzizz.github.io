@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正交性的定义 Gram–Schmidt · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正交 + 正交投影 ⟹ Gram–Schmidt 正交化。对 j 归纳。 j = 1 时取 e1 := v1 / |v1| （ v1 ≠ 0 ，因为线性无关）。 归纳步：设已作出标准正交组 e1, …, ej-1 ，且它们张成 span(v1, …, vj-1) 。令 wj :=…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.gram-schmidt.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.gram-schmidt</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.gram-schmidt</code></p>
+  <h1>正交性的定义 <span class="mx">$\implies$</span> Gram–Schmidt</h1>
+  <p class="pf-rel big"><a href="../nodes/def.orthogonality.html">正交</a> <span class="op">+</span> <a href="../nodes/def.orthogonal-projection.html">正交投影</a> <span class="op">⟹</span> <a href="../nodes/thm.gram-schmidt.html">Gram–Schmidt 正交化</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.orthogonality.html">正交</a> <span class="an-en" lang="en">Orthogonality</span> <code>def.orthogonality</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是内积空间。</p><ul><li><span class="mx">$u \perp v$</span>（称 <span class="mx">$u$</span> 与 <span class="mx">$v$</span> <strong>正交</strong>）<span class="mx">$\iff \langle u, v \rangle = 0$</span>；</li><li><span class="mx">$S \perp T$</span>：<span class="mx">$S$</span> 中每个向量与 <span class="mx">$T$</span> 中每个向量正交；</li><li><span class="mx">$\{v_1, \ldots, v_k\}$</span> 叫<strong>标准正交组</strong>，当且仅当 <span class="mx">$\langle v_i, v_j \rangle = \delta_{ij}$</span>；</li><li><span class="mx">$\{v_i\}$</span> 是<strong>标准正交基</strong>，当且仅当它既是一组基又是标准正交组。</li></ul><p><strong>勾股定理</strong>：<span class="mx">$u \perp v \implies \|u + v\|^{2} = \|u\|^{2} + \|v\|^{2}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.orthogonal-projection.html">正交投影</a> <span class="an-en" lang="en">Orthogonal projection</span> <code>def.orthogonal-projection</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq V$</span> 是有限维子空间，<span class="mx">$V = U \oplus U^{\perp}$</span>。对 <span class="mx">$v \in V$</span> 唯一地写 <span class="mx">$v = u + w$</span>（<span class="mx">$u \in U$</span>、<span class="mx">$w \in U^{\perp}$</span>），定义</p><div class="mx mx-d">$$P_U(v) := u$$</div><p><span class="mx">$P_U : V \to V$</span> 叫<strong>正交投影</strong>（或正交投影算子）。它的性质：</p><ul><li><span class="mx">$P_U$</span> 线性，<span class="mx">$P_U^{2} = P_U$</span>（<strong>幂等</strong>），<span class="mx">$\ker P_U = U^{\perp}$</span>、<span class="mx">$\operatorname{im} P_U = U$</span>；</li><li><span class="mx">$P_U$</span> 是<strong>自伴</strong>的：<span class="mx">$\langle P_U u, v \rangle = \langle u, P_U v \rangle$</span>（见「伴随算子」）；</li><li><span class="mx">$v - P_U v \perp U$</span>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.gram-schmidt.html">Gram–Schmidt 正交化</a> <span class="an-en" lang="en">Gram–Schmidt orthogonalisation</span> <code>thm.gram-schmidt</code>
+  <div class="an-stm"><p>设 <span class="mx">$(v_1, \ldots, v_k)$</span> 是内积空间 <span class="mx">$V$</span> 中线性无关的向量组。则存在标准正交组 <span class="mx">$(e_1, \ldots, e_k)$</span> 与上三角的可逆系数关系，使</p><div class="mx mx-d">$$\operatorname{span}(e_1, \ldots, e_j) = \operatorname{span}(v_1, \ldots, v_j), \qquad j = 1, \ldots, k$$</div><p>特别地：<strong>每个有限维内积空间都有标准正交基</strong>（任一基都可以被正交化）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对 <span class="mx">$j$</span> 归纳。<span class="mx">$j = 1$</span> 时取 <span class="mx">$e_1 := v_1 / \|v_1\|$</span>（<span class="mx">$v_1 \ne 0$</span>，因为线性无关）。</p><p>归纳步：设已作出标准正交组 <span class="mx">$e_1, \ldots, e_{j-1}$</span>，且它们张成 <span class="mx">$\operatorname{span}(v_1, \ldots, v_{j-1})$</span>。令</p><div class="mx mx-d">$$w_j := v_j - \sum_{i=1}^{j-1} \langle e_i, v_j \rangle\, e_i, \qquad e_j := \frac{w_j}{\|w_j\|}$$</div><ol><li value="1"><strong><span class="mx">$\langle e_k, w_j\rangle = 0$</span>（<span class="mx">$k &lt; j$</span>）</strong>：由 <span class="mx">$\langle e_k, e_i\rangle = \delta_{ki}$</span> 逐个消掉。</li><li value="2"><strong><span class="mx">$w_j \ne 0$</span></strong>：否则 <span class="mx">$v_j \in \operatorname{span}(e_1, \ldots, e_{j-1}) = \operatorname{span}(v_1, \ldots, v_{j-1})$</span>，与线性无关矛盾。</li><li value="3">于是 <span class="mx">$e_j$</span> 与前面的都正交，且 <span class="mx">$\|e_j\| = 1$</span>。</li><li value="4"><strong>张成不变</strong>：<span class="mx">$v_j \in \operatorname{span}(e_1, \ldots, e_j)$</span> 与 <span class="mx">$e_j \in \operatorname{span}(v_1, \ldots, v_j)$</span> 互相给出，故两个张成相等。∎</li></ol><p>有限维时对整组基做一遍，就得到标准正交基。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 1 步「逐个消掉」正是把 <span class="mx">$v_j$</span> 减去它在每个已有方向上的分量 —— 这就是「正交化」这个词的字面意思。第 2 步用线性无关保证不会归零。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.gram-schmidt">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.gram-schmidt.html#e-imp.gram-schmidt">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.gram-schmidt.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

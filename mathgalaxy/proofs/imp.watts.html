@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.watts · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：加法函子 + 正合函子 + 模范畴 + 自然变换 + 五引理 ⟹ 张量函子的刻画。证明（自由模上验、右正合推广）。 ① F(R) 是 R -模。 R 上的左乘给出 EndR-Mod(R) ≅ R^op 的作用； F 把它送到 F(R) 的自同态，于是 F(R) 自动带上模结构 ✓（…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.watts.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.flat.html#proofs">平坦模</a><span class="sep">›</span><span aria-current="page">imp.watts</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.watts</code></p>
+  <h1><a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/def.module-category.html">模范畴</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">+</span> <a href="../nodes/thm.five-lemma.html">五引理</a> <span class="op">⟹</span> <a href="../nodes/thm.watts.html">张量函子的刻画</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/def.module-category.html">模范畴</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">+</span> <a href="../nodes/thm.five-lemma.html">五引理</a> <span class="op">⟹</span> <a href="../nodes/thm.watts.html">张量函子的刻画</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">5</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.additive-functor.html">加法函子</a> <span class="an-en" lang="en">Additive functor</span> <code>def.additive-functor</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是两个<strong>预加性范畴</strong>。函子 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 叫<strong>加法函子</strong>，如果对每对 <span class="mx">$M, N \in \mathcal{C}$</span>，映射</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(M, N) \longrightarrow \operatorname{Hom}_{\mathcal{D}}(F(M), F(N)), \qquad f \longmapsto F(f)$$</div><p>是<strong>阿贝尔群同态</strong>（即保加法、保 <span class="mx">$0$</span>）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exact-functor.html">正合函子</a> <span class="an-en" lang="en">Exact functor</span> <code>def.exact-functor</code>
+  <div class="an-stm"><p>函子 <span class="mx">$F$</span> 叫<strong>左正合的</strong>（left exact），如果它保所有<strong>有限极限</strong>；叫<strong>右正合的</strong>（right exact），如果它保所有<strong>有限余极限</strong>；两者都对时叫<strong>正合的</strong>（exact）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.module-category.html">模范畴</a> <span class="an-en" lang="en">Category of modules</span> <code>def.module-category</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环。<strong>左 <span class="mx">$A$</span>-模范畴</strong> <span class="mx">$A\text{-}\mathbf{Mod}$</span> 的对象是左 <span class="mx">$A$</span>-模，态射是 <span class="mx">$A$</span>-线性映射，复合与单位逐点定义。</p><p>右 <span class="mx">$A$</span>-模构成 <span class="mx">$\mathbf{Mod}\text{-}A$</span>；<span class="mx">$A$</span> 交换时两者等价。极限：积=直积、终对象=零模、等化子=核、拉回=纤维积；余极限：余积=直和、始对象=零模、余等化子=商模、推出=粘合。它满足 AB3/AB4/AB4*/AB5；本图不写 AB6、不写 AB3*。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="an-en" lang="en">Natural transformation</span> <code>def.natural-transformation</code>
+  <div class="an-stm"><p>设 <span class="mx">$F, G : \mathcal{C} \to \mathcal{D}$</span> 是两个函子。从 <span class="mx">$F$</span> 到 <span class="mx">$G$</span> 的<strong>自然变换</strong> <span class="mx">$\alpha : F \implies G$</span> 是一族态射</p><div class="mx mx-d">$$\alpha_X : F(X) \to G(X) \qquad (X \in \mathcal{C})$$</div><p>使得对每条 <span class="mx">$f : X \to Y$</span>，方块交换：</p><div class="mx mx-d">$$G(f) \circ \alpha_X = \alpha_Y \circ F(f)$$</div><p>每个 <span class="mx">$\alpha_X$</span> 都是同构时，<span class="mx">$\alpha$</span> 叫<strong>自然同构</strong>，记 <span class="mx">$F \cong G$</span>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/thm.five-lemma.html">五引理</a> <span class="an-en" lang="en">Five lemma</span> <code>thm.five-lemma</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，下面这张交换图的两行都正合：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.watts.html">张量函子的刻画</a> <span class="an-en" lang="en">Watts' Theorem</span> <code>thm.watts</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>交换环</strong>，<span class="mx">$F : R\text{-}\mathbf{Mod} \to R\text{-}\mathbf{Mod}$</span> 是<strong>右正合</strong>的 <strong><span class="mx">$R$</span>-线性</strong>加性函子（只有加性不够：复共轭扭曲 <span class="mx">$F(M)$</span>，标量作用取 <span class="mx">$a \cdot m = \bar a m$</span>，它加性、正合、保直和，却不 <span class="mx">$R$</span>-线性，结论也不成立），且 <span class="mx">$F$</span> 与<strong>任意直和</strong>交换（<span class="mx">$F\bigl(\bigoplus_{i} M_{i}\bigr) \cong \bigoplus_{i} F(M_{i})$</span>，自然）。</p><p>则存在自然同构</p><div class="mx mx-d">$$F(M) \;\cong\; M \otimes_{R} F(R) ,$$</div><p>而且 <span class="mx">$F(R)$</span> 上的 <span class="mx">$R$</span>-模结构由 <span class="mx">$F$</span> 自动给出（不另作假设）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（自由模上验、右正合推广）。</strong> <strong>① <span class="mx">$F(R)$</span> 是 <span class="mx">$R$</span>-模。</strong> <span class="mx">$R$</span> 上的左乘给出 <span class="mx">$\operatorname{End}_{R\text{-}\mathbf{Mod}}(R) \cong R^{\mathrm{op}}$</span> 的作用；</p><p><span class="mx">$F$</span> 把它送到 <span class="mx">$F(R)$</span> 的自同态，于是 <span class="mx">$F(R)$</span> 自动带上模结构 ✓（交换环上左右不分，可以就写 <span class="mx">$R$</span>）。 <strong>② 自由模上成立。</strong> 对 <span class="mx">$M = R^{(I)} = \bigoplus_{i \in I} R$</span>，保直和给出</p><div class="mx mx-d">$$F\bigl(R^{(I)}\bigr) \cong \bigoplus_{i} F(R) \cong R^{(I)}\otimes_{R} F(R)$$</div><p>（最后一步是「自由模张量＝按系数重排」）✓。 <strong>③ 一般模上由右正合推过去。</strong> 取自由表现 <span class="mx">$R^{(J)} \to R^{(I)} \to M \to 0$</span>。</p><p><span class="mx">$F$</span> 右正合，保这个右正合列；而 <span class="mx">$M\otimes_{R}-$</span> 也右正合，保同一个右正合列。</p><p>② 给出两端（<span class="mx">$R^{(I)}$</span> 与 <span class="mx">$R^{(J)}$</span> 处）的自然同构，于是两行比较、用「<span class="mx">$F(M) \to M\otimes F(R)$</span> 那个自然变换在两侧都是同构」以及五项（或三项）引理，中间也是同构 ✓。 说明：那个自然变换 <span class="mx">$\tau_{M} : F(M) \to M\otimes_{R} F(R)$</span> 的构造是「<span class="mx">$M$</span> 的元素沿 <span class="mx">$R \to M$</span> 送入、再作用 <span class="mx">$F$</span>」的一般化 —— 它在自由模上由 ② 给出、与生成元选取无关 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.watts">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.watts.html#e-imp.watts">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.flat.html#proofs">平坦模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.watts.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

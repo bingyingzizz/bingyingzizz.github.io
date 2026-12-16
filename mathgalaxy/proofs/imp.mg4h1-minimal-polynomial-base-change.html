@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>扩大基域后的极小多项式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单生成代数扩张的次数公式 + 代数元与极小多项式 ⟹ 扩大基域后的极小多项式。因 mα,F∈ F[X]⊆ E[X] 且在 α 处取零， α 在 E 上代数。由极小多项式整除所有消去多项式， mα,Emid mα,F 。再用单生成代数扩张的次数等于极小多项式次数，得到所述不等式。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-minimal-polynomial-base-change.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.galois.html#proofs">Galois 理论</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-minimal-polynomial-base-change</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-minimal-polynomial-base-change</code></p>
+  <h1>扩大基域后的极小多项式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="op">+</span> <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> <span class="op">⟹</span> <a href="../nodes/lem.minimal-polynomial-base-change.html">扩大基域后的极小多项式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="an-en" lang="en">Degree of a simple algebraic extension</span> <code>thm.simple-algebraic-degree</code>
+  <div class="an-stm"><p>若 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上代数，<span class="mx">$m=m_{\alpha,F}$</span> 为首一极小多项式，则 <span class="mx">$[F(\alpha):F]=\deg m$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> <span class="an-en" lang="en">Algebraic element</span> <code>def.algebraic-element</code>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 是域扩张，<span class="mx">$\alpha \in K$</span>。称 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上<strong>代数</strong>，如果存在<strong>非零</strong>多项式 <span class="mx">$f \in F[x]$</span> 使</p><div class="mx mx-d">$$f(\alpha) = 0 ;$$</div><p>否则叫<strong>超越</strong>。</p><p>若 <span class="mx">$\alpha$</span> 代数，则集合 <span class="mx">$\{\, f \in F[x] : f(\alpha) = 0 \,\}$</span> 是 <span class="mx">$F[x]$</span> 的<strong>非零理想</strong>，它由唯一一个<strong>首一</strong>多项式 <span class="mx">$m_{\alpha}$</span> 生成，叫 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上的<strong>极小多项式</strong>；<span class="mx">$\deg m_{\alpha}$</span> 叫 <span class="mx">$\alpha$</span> 的<strong>次数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.minimal-polynomial-base-change.html">扩大基域后的极小多项式</a> <span class="an-en" lang="en">Minimal polynomials under extension of the base field</span> <code>lem.minimal-polynomial-base-change</code>
+  <div class="an-stm"><p>设 <span class="mx">$F\subseteq E\subseteq K$</span> 为域，<span class="mx">$\alpha\in K$</span> 在 <span class="mx">$F$</span> 上代数，则 <span class="mx">$\alpha$</span> 在 <span class="mx">$E$</span> 上代数，且 <span class="mx">$m_{\alpha,E}\mid m_{\alpha,F}$</span> 于 <span class="mx">$E[X]$</span>，特别地 <span class="mx">$[E(\alpha):E]\le[F(\alpha):F]$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>因 <span class="mx">$m_{\alpha,F}\in F[X]\subseteq E[X]$</span> 且在 <span class="mx">$\alpha$</span> 处取零，<span class="mx">$\alpha$</span> 在 <span class="mx">$E$</span> 上代数。由极小多项式整除所有消去多项式，<span class="mx">$m_{\alpha,E}\mid m_{\alpha,F}$</span>。再用单生成代数扩张的次数等于极小多项式次数，得到所述不等式。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-minimal-polynomial-base-change">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.minimal-polynomial-base-change.html#e-imp.mg4h1-minimal-polynomial-base-change">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.galois.html#proofs">Galois 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-minimal-polynomial-base-change.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

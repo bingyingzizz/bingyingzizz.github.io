@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>左伴随保余极限 张量右正合 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：张量与内同态的伴随 ⟹ 张量函子右正合。由伴随 (-) ⊗R N ⊣ Homℤ(N, -) （值域是 Ab ，右伴随取 ℤ -线性同态），左伴随保所有余极限。 而余核是两项图的余极限： coker(f) = colim(M1 → M) 。故 (-) ⊗ N 保余核 ✓。 对一个加法…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tensor-right-exact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.flat.html#proofs">平坦模</a><span class="sep">›</span><span aria-current="page">imp.tensor-right-exact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tensor-right-exact</code></p>
+  <h1>左伴随保余极限 <span class="mx">$\implies$</span> 张量右正合</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-right-exact.html">张量函子右正合</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <span class="an-en" lang="en">Hom-Tensor Adjunction</span> <code>thm.hom-tensor-adjunction-mod</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>交换</strong>含幺环，<span class="mx">$M, N, P$</span> 是 <span class="mx">$R$</span>-模。则存在<strong>自然同构</strong></p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.tensor-right-exact.html">张量函子右正合</a> <span class="an-en" lang="en">Right Exactness of the Tensor Functor</span> <code>prop.tensor-right-exact</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$N$</span> 是左 <span class="mx">$R$</span>-模。函子 <span class="mx">$(-) \otimes_{R} N : \mathbf{Mod}\text{-}R \to \mathbf{Ab}$</span> 是<strong>右正合</strong>的：每个短正合列</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由伴随 <span class="mx">$(-) \otimes_{R} N \dashv \operatorname{Hom}_{\mathbb{Z}}(N, -)$</span>（值域是 <span class="mx">$\mathbf{Ab}$</span>，右伴随取 <span class="mx">$\mathbb{Z}$</span>-线性同态），左伴随保<strong>所有</strong>余极限。</p><p>而余核是两项图的余极限：<span class="mx">$\operatorname{coker}(f) = \mathrm{colim}\bigl(M_{1} \xrightarrow{f} M\bigr)$</span>。故 <span class="mx">$(-) \otimes N$</span> 保余核 ✓。</p><p>对一个加法函子，「保余核」与「把短正合列送成 <span class="mx">$M_{1} \otimes N \to M \otimes N \to M_{2} \otimes N \to 0$</span> 正合」是同一句话：<span class="mx">$g$</span> 满 <span class="mx">$\iff$</span> <span class="mx">$\operatorname{coker} g = 0$</span> <span class="mx">$\iff$</span> <span class="mx">$\operatorname{coker}(g \otimes 1) = 0$</span> <span class="mx">$\iff$</span> <span class="mx">$g \otimes 1$</span> 满；</p><p><span class="mx">$\operatorname{im}(f \otimes 1) = \ker(g \otimes 1)$</span> 由保余核直接给出 ✓。</p><p><strong>左端为什么没有</strong>：<span class="mx">$f \otimes 1$</span> 的单射性不能由伴随得到（左伴随保的是余极限，不是极限）。<span class="mx">$\mathbb{Z} \xrightarrow{2} \mathbb{Z}$</span> 张量 <span class="mx">$\mathbb{Z}/2$</span> 就是反例：映射变成零 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条把「右正合」与「平坦」切成两半：右正合是伴随白送的，左正合才是要研究的性质。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tensor-right-exact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.tensor-right-exact.html#e-imp.tensor-right-exact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.flat.html#proofs">平坦模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tensor-right-exact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

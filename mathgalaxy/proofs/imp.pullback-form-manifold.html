@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.pullback-form-manifold · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：微分形式 + 切映射 + 光滑映射 ⟹ 拉回。证明分四步：先说明 F^astω 确实是光滑的 k -形式，再逐条验证 (1)–(4)，最后 (2)+(3) 合起来说明它是微分分次代数同态。所有等式都是逐点验证 —— 形式逐点定义，所以「逐点相等」就是「形式相等」。 光滑性：取 M…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pullback-form-manifold.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">imp.pullback-form-manifold</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pullback-form-manifold</code></p>
+  <h1><a href="../nodes/def.form-on-manifold.html">微分形式</a> <span class="op">+</span> <a href="../nodes/def.differential-map.html">切映射</a> <span class="op">+</span> <a href="../nodes/def.smooth-map.html">光滑映射</a> <span class="op">⟹</span> <a href="../nodes/prop.pullback-form-manifold.html">拉回</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.form-on-manifold.html">微分形式</a> <span class="op">+</span> <a href="../nodes/def.differential-map.html">切映射</a> <span class="op">+</span> <a href="../nodes/def.smooth-map.html">光滑映射</a> <span class="op">⟹</span> <a href="../nodes/prop.pullback-form-manifold.html">拉回</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.form-on-manifold.html">微分形式</a> <span class="an-en" lang="en">Differential Form: Intrinsic Definition on Manifolds</span> <code>def.form-on-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「按坐标写出来的 <span class="mx">$k$</span>-形式」换成<strong>不依赖图卡</strong>的说法。做到这一点，形式才真的是流形上的对象，而不是「某张图卡里的算式」。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.differential-map.html">切映射</a> <span class="an-en" lang="en">Differential of a Smooth Map</span> <code>def.differential-map</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：光滑映射在每点给出一个线性映射，把「沿曲线的方向」送到像上的方向 —— 这就是流形上的导数；流形上没有减法，唯一能做的是「跟着曲线走」。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.smooth-map.html">光滑映射</a> <span class="an-en" lang="en">Smooth Map</span> <code>def.smooth-map</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：两个流形之间「映射光滑」只有一种可能的解释 —— 下到卡里之后是 <span class="mx">$\mathbb{R}^{n}$</span> 之间的光滑映射。而这件事只需查图册里的卡就够，不必查所有卡。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pullback-form-manifold.html">拉回</a> <span class="an-en" lang="en">Pullback Between Manifolds</span> <code>prop.pullback-form-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 <span class="mx">$k$</span>-形式沿<strong>流形之间</strong>的光滑映射搬回去。<span class="mx">$\mathbb{R}^{n}$</span> 开集那版只是它的局部样子。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明分四步</strong>：先说明 <span class="mx">$F^{\ast}\omega$</span> 确实是光滑的 <span class="mx">$k$</span>-形式，再逐条验证 (1)–(4)，最后 (2)+(3) 合起来说明它是微分分次代数同态。所有等式都是逐点验证 —— 形式逐点定义，所以「逐点相等」就是「形式相等」。</p><p><strong>光滑性</strong>：取 <span class="mx">$M$</span> 的图卡 <span class="mx">$(U,x)$</span> 与 <span class="mx">$N$</span> 的图卡 <span class="mx">$(V,y)$</span>，且 <span class="mx">$F(U)\subseteq V$</span>。在 <span class="mx">$y$</span> 坐标下 <span class="mx">$\omega = \sum_{I} a_{I}\,\mathrm{d}y^{I}$</span>，<span class="mx">$F$</span> 写成 <span class="mx">$y = F(x) = (F^{1}(x), \ldots, F^{n}(x))$</span>。则 <span class="mx">$F^{\ast}\omega = \sum_{I}(a_{I}\circ F)\,\mathrm{d}F^{i_{1}}\wedge\cdots\wedge\mathrm{d}F^{i_{k}},\qquad \mathrm{d}F^{i} = \sum_{j}\frac{\partial F^{i}}{\partial x^{j}}\,\mathrm{d}x^{j}.$</span> 右端系数是光滑函数的积与和，故 <span class="mx">$F^{\ast}\omega$</span> 在 <span class="mx">$U$</span> 上光滑；图卡 <span class="mx">$U$</span> 覆盖 <span class="mx">$M$</span>，故整体光滑。（这里 <span class="mx">$\mathrm{d}F$</span> 与 <a class="pn-xlink" data-xlink="def.differential-map" href="#" title="def.differential-map">切映射</a> 的微分是同一个东西：<span class="mx">$\mathrm{d}F_{p}$</span> 是切映。）</p><p><strong>逐条验证</strong>：(1) <span class="mx">$\mathbb{R}$</span>-线性由 <span class="mx">$\omega\mapsto\omega_{F(p)}(\mathrm{d}F_{p}\cdot)$</span> 对 <span class="mx">$\omega$</span> 线性得到；函数的拉回 <span class="mx">$(F^{\ast}f)(p) = f(F(p)) = (f\circ F)(p)$</span> 就是定义。</p><p>(2) <strong>保楔积</strong>：固定 <span class="mx">$p$</span>，记 <span class="mx">$L = \mathrm{d}F_{p} : T_{p}M\to T_{F(p)}N$</span>。对 <span class="mx">$v_{1},\ldots,v_{k+l}\in T_{p}M$</span>，用楔积的洗牌公式（对 <span class="mx">$(k,l)$</span>-洗牌 <span class="mx">$\sigma$</span> 求和）：<span class="mx">$(L^{\ast}\alpha\wedge L^{\ast}\beta)(v) = \sum_{\sigma}\operatorname{sgn}(\sigma)\,(L^{\ast}\alpha)(v_{\sigma(1)},\ldots)(L^{\ast}\beta)(v_{\sigma(k+1)},\ldots) = \sum_{\sigma}\operatorname{sgn}(\sigma)\,\alpha(Lv_{\sigma(1)},\ldots)\beta(Lv_{\sigma(k+1)},\ldots) = (\alpha\wedge\beta)(Lv_{1},\ldots,Lv_{k+l}) = L^{\ast}(\alpha\wedge\beta)(v).$</span> 取 <span class="mx">$\alpha = \omega_{F(p)}$</span>、<span class="mx">$\beta = \eta_{F(p)}$</span>，即得 (2)。</p><p>(3) <strong>与 <span class="mx">$\mathrm{d}$</span> 交换</strong>：两边都逐点定义，用图卡化到 <span class="mx">$\mathbb{R}^{n}$</span> 的开集。由线性只需验单项 <span class="mx">$\omega = a\,\mathrm{d}y^{I}$</span>。此时 <span class="mx">$F^{\ast}\omega = (a\circ F)\,\mathrm{d}F^{I}$</span>，其中 <span class="mx">$\mathrm{d}F^{I} = \mathrm{d}F^{i_{1}}\wedge\cdots\wedge\mathrm{d}F^{i_{k}}$</span>。由反导子与 <span class="mx">$\mathrm{d}^{2}F^{i} = 0$</span>（<span class="mx">$F^{i}$</span> 是函数）：<span class="mx">$\mathrm{d}(F^{\ast}\omega) = \mathrm{d}(a\circ F)\wedge\mathrm{d}F^{I} + (a\circ F)\,\mathrm{d}(\mathrm{d}F^{I}) = \mathrm{d}(a\circ F)\wedge\mathrm{d}F^{I}.$</span> 链式法则给 <span class="mx">$\mathrm{d}(a\circ F) = \sum_{j}(\partial_{j}a\circ F)\,\mathrm{d}F^{j}$</span>，代回：<span class="mx">$\mathrm{d}(F^{\ast}\omega) = \sum_{j}(\partial_{j}a\circ F)\,\mathrm{d}F^{j}\wedge\mathrm{d}F^{I} = F^{\ast}\Bigl(\sum_{j}\partial_{j}a\,\mathrm{d}y^{j}\wedge\mathrm{d}y^{I}\Bigr) = F^{\ast}(\mathrm{d}a\wedge\mathrm{d}y^{I}) = F^{\ast}(\mathrm{d}\omega),$</span> 末步用了 <span class="mx">$\mathrm{d}\omega = \mathrm{d}a\wedge\mathrm{d}y^{I} + a\,\mathrm{d}(\mathrm{d}y^{I}) = \mathrm{d}a\wedge\mathrm{d}y^{I}$</span>。</p><p>(4) <strong>保复合</strong>：链式法则给 <span class="mx">$\mathrm{d}(G\circ F)_{p} = \mathrm{d}G_{F(p)}\circ\mathrm{d}F_{p}$</span>，于是 <span class="mx">$((G\circ F)^{\ast}\omega)_{p}(v_{1},\ldots) = \omega_{G(F(p))}\bigl(\mathrm{d}G_{F(p)}\mathrm{d}F_{p}v_{1},\ldots\bigr) = (F^{\ast}(G^{\ast}\omega))_{p}(v_{1},\ldots).$</span> <span class="mx">$(\operatorname{id})^{\ast} = \operatorname{id}$</span> 显然。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pullback-form-manifold">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.pullback-form-manifold.html#e-imp.pullback-form-manifold">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pullback-form-manifold.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

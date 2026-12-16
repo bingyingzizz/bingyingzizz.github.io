@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>仿射相干对偶 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：有限生成代数的解析环 + adic 结构层是层 ⟹ 仿射相干对偶。记号。 设 f : A → A' 是解析环之间的映射， f^ad/ℤ : Spec A' → Spec A 是对应的 adic 谱映射， j…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.coherent-duality.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.analytic.html#proofs">解析环与固态模</a><span class="sep">›</span><span aria-current="page">imp.coherent-duality</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.coherent-duality</code></p>
+  <h1><span class="mx">$j_! \dashv j^* \dashv j_*$</span> <span class="mx">$\implies$</span> 仿射相干对偶</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a> <span class="op">+</span> <a href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a> <span class="op">⟹</span> <a href="../nodes/thm.coherent-duality.html">仿射相干对偶</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a> <span class="an-en" lang="en">Analytic rings from finitely generated algebras</span> <code>thm.za-analytic</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是有限生成 <span class="mx">$\mathbb{Z}$</span>-代数，<span class="mx">$A_\blacksquare$</span> 是自由模为</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a> <span class="an-en" lang="en">The adic structure sheaf is a sheaf</span> <code>thm.adic-structure-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$X = \operatorname{Spa}(A,A^+)$</span>。在有理开集上定义</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.coherent-duality.html">仿射相干对偶</a> <span class="an-en" lang="en">Affine coherent duality</span> <code>thm.coherent-duality</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是有限生成 <span class="mx">$\mathbb{Z}$</span>-代数，<span class="mx">$f : \operatorname{Spec} A \to \operatorname{Spec} \mathbb{Z}$</span> 是结构映射（把系数环的谱投下来）。定义</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>记号。</strong> 设 <span class="mx">$f : A \to A'$</span> 是解析环之间的映射，<span class="mx">$f^{\mathrm{ad}/\mathbb{Z}} : \operatorname{Spec} A' \to \operatorname{Spec} A$</span> 是对应的 adic 谱映射，<span class="mx">$j : \operatorname{Spec} A' \to \operatorname{Spec}(A',\mathbb{Z})$</span>。</p><p>按 <a class="pn-xlink" data-xlink="def.f-shriek" href="#" title="def.f-shriek">紧支撑推前 f_!</a>，<span class="mx">$f_! := f^{\mathrm{ad}/\mathbb{Z}}_\ast \circ j_!$</span>。</p><p><strong>① <span class="mx">$f_!$</span> 保直和。</strong> <span class="mx">$j_!$</span> 是左伴随，保余极限；正常推前按纤维、<span class="mx">$\operatorname{Spec}(A',\mathbb{Z})$</span> 的基变换只在有限个连通块上发生（<a class="pn-xlink" data-xlink="thm.adic-structure-sheaf" href="#" title="thm.adic-structure-sheaf">adic 结构层是层</a> 的结构层是恒定层），故保直和。合起来 <span class="mx">$f_!$</span> 保直和。</p><p><strong>② 投影公式。</strong> 由 <span class="mx">$j_!$</span> 的张量表达式，对 <span class="mx">$M \in D(\mathbb{Z}^{\blacksquare})$</span>、<span class="mx">$N \in D(A^{\blacksquare})$</span>，</p><div class="mx mx-d">$$f_!\big((M \otimes^L A^{\blacksquare}) \otimes^L_{A^{\blacksquare}} N\big) \cong M \otimes^L_{\mathbb{Z}^{\blacksquare}} f_! N.$$</div><p>逐项验证：<span class="mx">$j_!$</span> 与张量结合律、<span class="mx">$A'$</span> 上 <span class="mx">$\mathbb{Z}$</span>-线性结构相容。</p><p><strong>③ 右伴随与显式公式。</strong> 由 ②，<span class="mx">$f_!$</span> 保余极限，故由伴随函子定理它有右伴随 <span class="mx">$f^!$</span>；并可用余单位 <span class="mx">$f_! f^! \to \mathrm{id}$</span> 把它写成</p><div class="mx mx-d">$$f^! M \cong (M \otimes^L_{\mathbb{Z}^{\blacksquare}} A^{\blacksquare}) \otimes^L_{A^{\blacksquare}} f^! \mathbb{Z}.$$</div><p>这就是材料里「先基变换到 <span class="mx">$A$</span>、再乘相对对偶」的分步。</p><p><strong>④ <span class="mx">$f^! \mathbb{Z}$</span> 的形状。</strong> 由 Appendix 8.13(iv)（即本定理的一般 <span class="mx">$A$</span> 情形）：<span class="mx">$f^! \mathbb{Z}$</span> 是有界、左有界、各项有限生成的<strong>离散</strong> <span class="mx">$A$</span>-复形。</p><p>当 <span class="mx">$f$</span> 是完全交时（映射的余切复形是完美复形），由 Koszul 复形算出 <span class="mx">$f^! \mathbb{Z}$</span> 可逆，即 <span class="mx">$f^!$</span> 可由「乘一个可逆复形」实现。</p><p><strong>⑤ <span class="mx">$f_!$</span> 保紧。</strong> 见 Remark 11.7：局部化到 <span class="mx">$\mathbb{A}^1$</span> 后用 Lecture VIII 的显式计算；一般情形由 Noether 归一化 + 粘合回到有限个 <span class="mx">$\mathbb{A}^1$</span> 因子。<span class="mx">$\blacksquare$</span></p><p>⚠ 第 ⑤ 步同上：保紧性的完整展开是 Remark 11.7 的归约 + <span class="mx">$\mathbb{A}^1$</span> 的情形，本图只写到归约。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠ 本边证明条件于 <a class="pn-xlink" data-xlink="prop.open-immersion-shriek" href="#" title="prop.open-immersion-shriek">开浸入的 j_!</a>（<a class="pn-xlink" data-xlink="prop.open-immersion-shriek" href="#" title="prop.open-immersion-shriek">开浸入的 j_!</a> 仍 skeleton）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.coherent-duality">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.coherent-duality.html#e-imp.coherent-duality">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.analytic.html#proofs">解析环与固态模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.coherent-duality.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

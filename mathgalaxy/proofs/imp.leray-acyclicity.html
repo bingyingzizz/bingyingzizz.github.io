@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.leray-acyclicity · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：F-零调对象 + 右导出函子 + 五引理 ⟹ Leray 零调性。证明（截断 + 递推）。 不妨设 K^n = 0 （ n &lt; 0 ）。先设 K^bullet 有界，记它的「丢掉第 0 项」的截断为 K'^bullet := (K^1 → K^2 → ⋯) ，有复形的短正合列 0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.leray-acyclicity.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.leray-acyclicity</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.leray-acyclicity</code></p>
+  <h1><a href="../nodes/def.f-acyclic.html">F-零调对象</a> <span class="op">+</span> <a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="op">+</span> <a href="../nodes/thm.five-lemma.html">五引理</a> <span class="op">⟹</span> <a href="../nodes/prop.leray-acyclicity.html">Leray 零调性</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.f-acyclic.html">F-零调对象</a> <span class="op">+</span> <a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="op">+</span> <a href="../nodes/thm.five-lemma.html">五引理</a> <span class="op">⟹</span> <a href="../nodes/prop.leray-acyclicity.html">Leray 零调性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.f-acyclic.html">F-零调对象</a> <span class="an-en" lang="en">Acyclic</span> <code>def.f-acyclic</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是<strong>左正合</strong>加法函子、有足够多内射。对象 <span class="mx">$M \in \mathcal{A}$</span> 叫（右）<strong><span class="mx">$F$</span>-零调的</strong>，如果</p><div class="mx mx-d">$$FM = RFM,$$</div><p>即 <span class="mx">$FM = R^{0}FM$</span> 且 <span class="mx">$R^{n}FM = 0$</span>（<span class="mx">$n \ne 0$</span>）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="an-en" lang="en">Right derived functor</span> <code>def.right-derived-functor</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{A} \to \mathcal{A}'$</span> 是<strong>加法函子</strong>、<span class="mx">$\mathcal{A}$</span> 有足够多内射对象。<span class="mx">$F$</span> 的<strong>右导出函子</strong> <span class="mx">$RF$</span> 是（在同构意义下唯一的）使下图交换的函子</p><div class="mx mx-d">$$\begin{array}{ccc} K^{+}(\mathcal{A}) &amp; \xrightarrow{\;F\;} &amp; K^{+}(\mathcal{A}') \\[2pt] \big\downarrow &amp; &amp; \\[2pt] K^{+}(\mathcal{I}) &amp; \xrightarrow[\;RF\;]{} &amp; \end{array}$$</div><p>其中竖直箭头表示把对象<strong>换成内射复形</strong>（取内射消解）。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/thm.five-lemma.html">五引理</a> <span class="an-en" lang="en">Five lemma</span> <code>thm.five-lemma</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，下面这张交换图的两行都正合：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.leray-acyclicity.html">Leray 零调性</a> <span class="an-en" lang="en">Leray's Acyclicity Criterion</span> <code>prop.leray-acyclicity</code>
+  <div class="an-stm"><p>若 <span class="mx">$K^{\bullet} \in C^{+}(\mathcal{A})$</span> 且每个 <span class="mx">$K^{n}$</span> 都是 <strong><span class="mx">$F$</span>-零调</strong>的，则 <span class="mx">$RFK^{\bullet} = FK^{\bullet}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（截断 + 递推）。</strong> 不妨设 <span class="mx">$K^{n} = 0$</span>（<span class="mx">$n &lt; 0$</span>）。先设 <span class="mx">$K^{\bullet}$</span> <strong>有界</strong>，记它的「丢掉第 <span class="mx">$0$</span> 项」的截断为 <span class="mx">$K'^{\bullet} := (K^{1} \to K^{2} \to \cdots)$</span>，有复形的短正合列</p><div class="mx mx-d">$$0 \to K'^{\bullet} \to K^{\bullet} \to [K^{0}] \to 0 .$$</div><p>由「短正合列给出导出三角」，它在 <span class="mx">$D(\mathcal{A})$</span> 里给出三角；把它与 <span class="mx">$RF$</span> 作用后的三角摆在一起（右边用 <span class="mx">$R^{n}F$</span> 的长正合列比较），两列竖直箭头构成三角之间的态射：</p><div class="mx mx-d">$$\begin{array}{ccccccc} FK'^{\bullet} &amp; \to &amp; FK^{\bullet} &amp; \to &amp; FK^{0} &amp; \to &amp; FK'^{\bullet}[1] \\ \downarrow{\scriptstyle \sim} &amp; &amp; \downarrow &amp; &amp; \downarrow{\scriptstyle \sim} &amp; &amp; \downarrow{\scriptstyle \sim} \\ RFK'^{\bullet} &amp; \to &amp; RFK^{\bullet} &amp; \to &amp; RFK^{0} &amp; \to &amp; RFK'^{\bullet}[1]. \end{array}$$</div><ul><li>第三列左右相等，因为 <span class="mx">$K^{0}$</span> 零调：<span class="mx">$RFK^{0} = FK^{0}$</span>；</li><li>第一列由归纳假设（<span class="mx">$K'^{\bullet}$</span> 更短，且每一项仍零调）是同构；</li><li>于是由三角的四条「五引理」（两端是同构则中间也是），中间那列也是同构，即 <span class="mx">$RFK^{\bullet} = FK^{\bullet}$</span>。</li></ul><p><strong>无界情形</strong>：把 <span class="mx">$K^{\bullet}$</span> 按 <span class="mx">$K''^{\bullet} := (K^{0} \to \cdots \to K^{n+1})$</span> 截出有界尾段，对 <span class="mx">$0 \to K'^{\bullet} \to K^{\bullet} \to K''^{\bullet} \to 0$</span> 取两条长正合列逐项比较（<span class="mx">$\varinjlim$</span> 让 <span class="mx">$n \to \infty$</span>），即得上一条。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.leray-acyclicity">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.leray-acyclicity.html#e-imp.leray-acyclicity">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.leray-acyclicity.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

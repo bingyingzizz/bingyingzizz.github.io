@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lagrange 反演公式的证明（形式留数） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：形式幂级数 ⟹ Lagrange 反演公式。设 w=xφ(w) ， φ0≠0 。先证唯一性：把 w=∑n≥1wnx^n 代入，比较 x^n 系数，右端 xφ(w) 只含 w 的一次及以上的项，因此 wn 由 w1=φ0 与 w1,…,wn-1 唯一决定。 对系数用形式留数（即 [x…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lagrange-inversion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">imp.lagrange-inversion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lagrange-inversion</code></p>
+  <h1>Lagrange 反演公式的证明（形式留数）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.formal-power-series.html">形式幂级数</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange-inversion.html">Lagrange 反演公式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.formal-power-series.html">形式幂级数</a> <span class="an-en" lang="en">Formal power series</span> <code>def.formal-power-series</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是交换环。一个 <span class="mx">$R$</span> 上的<strong>形式幂级数</strong>是一列系数 <span class="mx">$(a_n)_{n \ge 0}$</span>（<span class="mx">$a_n \in R$</span>），形式地写成</p><div class="mx mx-d">$$\sum_{n \ge 0} a_n x^n .$$</div><p>它在 <span class="mx">$R[[x]]$</span> 中：加法逐项相加，乘法用 Cauchy 乘积</p><div class="mx mx-d">$$\Bigl(\sum a_n x^n\Bigr)\Bigl(\sum b_n x^n\Bigr) := \sum_{n \ge 0}\Bigl(\sum_{k=0}^{n} a_k b_{n-k}\Bigr)x^n .$$</div><p><span class="mx">$x$</span> 只是一个<strong>形式变量</strong>；<span class="mx">$x$</span> 不代入任何数值，也不问级数是否收敛。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lagrange-inversion.html">Lagrange 反演公式</a> <span class="an-en" lang="en">Lagrange inversion</span> <code>thm.lagrange-inversion</code>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi(t) = \sum_{n \ge 0} \varphi_n t^n$</span> 是形式幂级数，<span class="mx">$\varphi_0 \ne 0$</span>。则方程</p><div class="mx mx-d">$$w = x\,\varphi(w)$$</div><p>有唯一形式解 <span class="mx">$w(x) = \sum_{n \ge 1} w_n x^n$</span>，且对每个 <span class="mx">$n \ge 1$</span>，</p><div class="mx mx-d">$$[x^n]\,w(x) = \frac{1}{n}\,[t^{n-1}]\,\varphi(t)^n .$$</div><p>更一般地，对任意形式幂级数 <span class="mx">$H$</span>，</p><div class="mx mx-d">$$[x^n]\,H(w(x)) = \frac{1}{n}\,[t^{n-1}]\,H'(t)\,\varphi(t)^n .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$w=x\varphi(w)$</span>，<span class="mx">$\varphi_0\ne0$</span>。先证唯一性：把 <span class="mx">$w=\sum_{n\ge1}w_nx^n$</span> 代入，比较 <span class="mx">$x^n$</span> 系数，右端 <span class="mx">$x\varphi(w)$</span> 只含 <span class="mx">$w$</span> 的一次及以上的项，因此 <span class="mx">$w_n$</span> 由 <span class="mx">$w_1=\varphi_0$</span> 与 <span class="mx">$w_1,\ldots,w_{n-1}$</span> 唯一决定。 对系数用形式留数（即 <span class="mx">$[x^n]F(x)=\operatorname{Res}F(x)\,dx/x^{n+1}$</span>）：</p><div class="mx mx-d">$$[x^n]H(w(x))=\operatorname{Res}\frac{H(w(x))}{x^{n+1}}\,dx.$$</div><p>作变量替换 <span class="mx">$t=w(x)$</span>。由 <span class="mx">$x=t/\varphi(t)$</span> 得 <span class="mx">$dx=\frac{\varphi(t)-t\varphi'(t)}{\varphi(t)^2}\,dt$</span>，<span class="mx">$x^{-n-1}=t^{-n-1}\varphi(t)^{n+1}$</span>，于是</p><div class="mx mx-d">$$[x^n]H(w)=\operatorname{Res}\frac{H(t)\,\varphi(t)^{n-1}\bigl(\varphi(t)-t\varphi'(t)\bigr)}{t^{n+1}}\,dt,$$</div><p>即 <span class="mx">$[x^n]H(w)=[t^n]\bigl(H\varphi^{n-1}(\varphi-t\varphi')\bigr)$</span>。 下面把它化成 <span class="mx">$\frac1n[t^{n-1}]H'\varphi^n$</span>。令 <span class="mx">$F=H\varphi^n$</span>，则 <span class="mx">$F'=H'\varphi^n+nH\varphi^{n-1}\varphi'$</span>，故 由 <span class="mx">$H\varphi^{n-1}\varphi'=\frac1n\bigl(F'-H'\varphi^n\bigr)$</span> 得</p><div class="mx mx-d">$$H\varphi^{n-1}(\varphi-t\varphi')=H\varphi^n-\frac tn\bigl(F'-H'\varphi^n\bigr)=F-\frac tnF'+\frac tnH'\varphi^n .$$</div><p>取 <span class="mx">$t^n$</span> 系数：<span class="mx">$[t^n]F-\frac1n[t^n]tF'+\frac1n[t^{n-1}]H'\varphi^n$</span>。因 <span class="mx">$[t^n]tF'=n[t^n]F$</span>，前两项相消，得</p><div class="mx mx-d">$$[x^n]H(w)=\frac1n[t^{n-1}]\,H'(t)\,\varphi(t)^n .$$</div><p>取 <span class="mx">$H(t)=t$</span> 即得 <span class="mx">$[x^n]w=\frac1n[t^{n-1}]\varphi^n$</span>。<span class="mx">$\blacksquare$</span> ⚠ 以上是形式幂级数层面的推导，不涉及收敛半径；解析情形（反函数定理）是同一公式在收敛域内的解释。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lagrange-inversion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lagrange-inversion.html#e-imp.lagrange-inversion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lagrange-inversion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

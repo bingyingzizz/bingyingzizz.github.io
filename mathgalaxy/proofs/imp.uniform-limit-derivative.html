@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中值定理 + 一致收敛 导数与极限可交换 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：一致收敛 + Lagrange 中值定理 + 一致收敛保连续 ⟹ 导数与极限交换。设 fn' rightarrows g 且 fn(x0) 收敛。 {fn} 一致收敛：对 x ∈ [a, b] ，由中值定理存在 ξ 介于 x 与 x0 之间使 fn(x) - fn(x0) = fn…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.uniform-limit-derivative.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">imp.uniform-limit-derivative</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.uniform-limit-derivative</code></p>
+  <h1>中值定理 + 一致收敛 <span class="mx">$\implies$</span> 导数与极限可交换</h1>
+  <p class="pf-rel big"><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">+</span> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">+</span> <a href="../nodes/thm.uniform-limit-continuous.html">一致收敛保连续</a> <span class="op">⟹</span> <a href="../nodes/thm.uniform-limit-derivative.html">导数与极限交换</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="an-en" lang="en">Uniform convergence</span> <code>def.uniform-convergence</code>
+  <div class="an-stm"><p>沿用上面的记号。称 <span class="mx">$\{f_n\}$</span> <strong>一致收敛</strong>到 <span class="mx">$f$</span>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall n \ge N,\ \forall x \in X :\ |f_n(x) - f(x)| &lt; \varepsilon$$</div><p>记 <span class="mx">$f_n \rightrightarrows f$</span>。等价说法（用上确界）：</p><div class="mx mx-d">$$\sup_{x \in X} |f_n(x) - f(x)| \xrightarrow{\;n \to \infty\;} 0$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="an-en" lang="en">Mean value theorem</span> <code>thm.mvt</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续、在 <span class="mx">$(a, b)$</span> 内可导。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f(b) - f(a) = f'(\xi)\,(b - a)$$</div><p>等价地 <span class="mx">$f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$</span>：<strong>平均变化率必在某点被瞬时变化率取到</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.uniform-limit-continuous.html">一致收敛保连续</a> <span class="an-en" lang="en">A uniform limit of continuous functions is continuous</span> <code>thm.uniform-limit-continuous</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_n : X \to \mathbb{R}$</span> 都连续，且 <span class="mx">$f_n \rightrightarrows f$</span>。则 <span class="mx">$f$</span> 连续。</p><p>特别地：<strong>一致收敛把 <span class="mx">$C^{0}(X)$</span> 变成封闭的</strong>（在这个意义下 <span class="mx">$(C^{0}, \|\cdot\|_{\infty})$</span> 是完备的）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.uniform-limit-derivative.html">导数与极限交换</a> <span class="an-en" lang="en">Interchange of derivative and uniform limit</span> <code>thm.uniform-limit-derivative</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_n$</span> 在 <span class="mx">$[a, b]$</span> 上可导、<span class="mx">$f_n'$</span> 都连续，且</p><ul><li><span class="mx">$f_n' \rightrightarrows g$</span>（<strong>导数</strong>一致收敛），</li><li>至少有一个点 <span class="mx">$x_0$</span> 处 <span class="mx">$f_n(x_0)$</span> 收敛。</li></ul><p>则 <span class="mx">$f_n$</span> 一致收敛到某 <span class="mx">$f$</span>，<span class="mx">$f$</span> 可导，且</p><div class="mx mx-d">$$f' = g$$</div><p>也就是求导与取极限可以交换：<span class="mx">$\bigl( \lim_n f_n \bigr)' = \lim_n f_n'$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f_n' \rightrightarrows g$</span> 且 <span class="mx">$f_n(x_0)$</span> 收敛。</p><ol><li value="1"><strong><span class="mx">$\{f_n\}$</span> 一致收敛</strong>：对 <span class="mx">$x \in [a, b]$</span>，由中值定理存在 <span class="mx">$\xi$</span> 介于 <span class="mx">$x$</span> 与 <span class="mx">$x_0$</span> 之间使 <span class="mx">$f_n(x) - f_n(x_0) = f_n'(\xi)(x - x_0)$</span>，于是</li></ol><div class="mx mx-d">$$|f_m(x) - f_n(x)| \le |f_m(x_0) - f_n(x_0)| + |x - x_0| \cdot \sup_{t}|f_m'(t) - f_n'(t)| \le |f_m(x_0) - f_n(x_0)| + (b - a)\|f_m' - f_n'\|_{\infty}$$</div><p>右端与 <span class="mx">$x$</span> 无关且（由 <span class="mx">$f_n(x_0)$</span> 收敛与 <span class="mx">$f_n'$</span> 一致 Cauchy）可以任意小，故 <span class="mx">$\{f_n\}$</span> 一致 Cauchy，因而一致收敛到某个 <span class="mx">$f$</span>；再由上一条 <span class="mx">$f$</span> 连续。</p><ol><li value="2"><strong>求导</strong>：固定 <span class="mx">$x$</span>，对 <span class="mx">$h \ne 0$</span> 定义 <span class="mx">$\varphi_n(h) := \frac{f_n(x + h) - f_n(x)}{h}$</span>。</li></ol><p>由中值定理 <span class="mx">$\varphi_n(h) = f_n'(\xi_n)$</span> 对某个 <span class="mx">$\xi_n$</span>；</p><p>又对 <span class="mx">$n \to \infty$</span>，<span class="mx">$\varphi_n(h) \to \frac{f(x+h) - f(x)}{h} =: \varphi(h)$</span>。</p><ol><li value="3">在 <span class="mx">$n \to \infty$</span> <strong>之后</strong>再令 <span class="mx">$h \to 0$</span>：<span class="mx">$\varphi(h) = \lim_n \varphi_n(h) = \lim_n f_n'(\xi_n(h))$</span>，而 <span class="mx">$f_n' \rightrightarrows g$</span> 给出 <span class="mx">$\varphi(h) \to g(x)$</span>。</li></ol><p>两个极限交换的合法性来自 <span class="mx">$f_n'$</span> 的一致收敛（同第 1 步的估计）。</p><p>故 <span class="mx">$f'(x) = g(x)$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 1 步是关键的准备：<strong>假设 <span class="mx">$f_n'$</span> 一致收敛，就能白送 <span class="mx">$f_n$</span> 的一致收敛</strong>。这也说明了为什么这条定理比积分那条「贵」—— 需要额外的一个收敛点 <span class="mx">$x_0$</span> 来定住那个自由常数。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.uniform-limit-derivative">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.uniform-limit-derivative.html#e-imp.uniform-limit-derivative">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.uniform-limit-derivative.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

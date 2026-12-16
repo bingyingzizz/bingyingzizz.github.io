@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>配对公理 + 并集公理 二元并存在 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：配对公理 + 并集公理 ⟹ 二元并存在。任给 a 、 b 。 由配对公理，{ a, b } 是集合。 由并集公理， ⋃ { a, b } 是集合，且 x ∈ ⋃{ a, b } ⟺ ∃ Y ( Y ∈ { a, b } ∧ x ∈ Y ) ⟺ ( x ∈ a ∨ x ∈ b ) 取…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.binunion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.construct.html#proofs">集合的构造</a><span class="sep">›</span><span aria-current="page">imp.binunion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.binunion</code></p>
+  <h1>配对公理 + 并集公理 <span class="mx">$\implies$</span> 二元并存在</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.pair.html">配对公理</a> <span class="op">+</span> <a href="../nodes/ax.union.html">并集公理</a> <span class="op">⟹</span> <a href="../nodes/thm.binunion.html">二元并存在</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.pair.html">配对公理</a> <span class="an-en" lang="en">Axiom of pairing</span> <code>ax.pair</code>
+  <div class="an-stm"><p>任给两个集合，可以打包成「只含这两个元素的集合」：</p><div class="mx mx-d">$$\forall a \forall b \exists A \forall x [ x \in A \leftrightarrow  ( x = a \vee  x = b ) ]$$</div><p>由外延公理 <span class="mx">$A$</span> 唯一，记作 { a, b }（无序对）。取 <span class="mx">$a = b$</span> 即得单点集 { a }。</p></div></li><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.union.html">并集公理</a> <span class="an-en" lang="en">Union</span> <code>ax.union</code>
+  <div class="an-stm"><p>一个集合族的所有成员的元素，仍然构成一个集合：</p><div class="mx mx-d">$$\forall F \exists A \forall x [ x \in A \leftrightarrow  \exists Y ( Y \in F \wedge  x \in Y ) ]$$</div><p>记作 <span class="mx">$\bigcup F$</span>。配合配对公理可得二元并 <span class="mx">$a \cup b = \bigcup \{ a, b \}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.binunion.html">二元并存在</a> <span class="an-en" lang="en">Binary unions exist</span> <code>thm.binunion</code>
+  <div class="an-stm"><p>任给两个集合，它们的并仍是集合：</p><div class="mx mx-d">$$\forall a \forall b \exists A \forall x [ x \in A \leftrightarrow  ( x \in a \vee  x \in b ) ]$$</div><p>记作 <span class="mx">$a \cup b$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>任给 <span class="mx">$a$</span>、<span class="mx">$b$</span>。</p><ol><li value="1">由配对公理，{ a, b } 是集合。</li><li value="2">由并集公理，<span class="mx">$\bigcup \{ a, b \}$</span> 是集合，且</li></ol><div class="mx mx-d">$$x \in \bigcup\{ a, b \} \iff \exists Y ( Y \in \{ a, b \} \wedge  x \in Y ) \iff ( x \in a \vee  x \in b )$$</div><p>取 <span class="mx">$A = \bigcup \{ a, b \}$</span> 即为所求。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.binunion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.binunion.html#e-imp.binunion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.construct.html#proofs">集合的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.binunion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

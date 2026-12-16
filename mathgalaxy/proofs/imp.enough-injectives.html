@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内射 + 一个伴随 足够多内射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：内射等价于可除 + 内射的理想判据 ⟹ 足够多内射对象。（一） ℚ/ℤ 是内射 ℤ -模且是余生成元。 内射性由 thm.pid-injective-divisible（可除即内射）给出。 余生成元：给定 0 ≠ a ∈ A ， ⟨ a ⟩ 是循环群（ ≅ ℤ/m 或 ≅ ℤ ）…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.enough-injectives.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.injective.html#proofs">内射模与可除群</a><span class="sep">›</span><span aria-current="page">imp.enough-injectives</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.enough-injectives</code></p>
+  <h1><span class="mx">$\mathbb{Q}/\mathbb{Z}$</span> 内射 + 一个伴随 <span class="mx">$\implies$</span> 足够多内射</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a> <span class="op">+</span> <a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> <span class="op">⟹</span> <a href="../nodes/thm.mod-enough-injectives.html">足够多内射对象</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a> <span class="an-en" lang="en">Injective and Divisible Modules over a PID</span> <code>thm.pid-injective-divisible</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>主理想整环</strong>（例如 <span class="mx">$\mathbb{Z}$</span> 或 <span class="mx">$k[x]$</span>），<span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模。则 <span class="mx">$M$</span> 内射，当且仅当 <span class="mx">$M$</span> <strong>可除</strong>，即</p><div class="mx mx-d">$$\forall a \ne 0,\ \forall y \in M,\ \exists x \in M, \qquad a x = y .$$</div><p>特别地：<span class="mx">$\mathbb{Z}$</span>-模内射当且仅当它是可除群。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> <span class="an-en" lang="en">Baer's Criterion</span> <code>thm.baer-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模。则 <span class="mx">$I$</span> <strong>内射</strong>当且仅当：对每个<strong>左理想</strong> <span class="mx">$J \subseteq R$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$f : J \to I$</span>，都存在 <span class="mx">$x \in I$</span> 使</p><div class="mx mx-d">$$f(a) = a x \qquad (\forall a \in J),$$</div><p>即 <span class="mx">$f$</span> 总能延拓成 <span class="mx">$R \to I$</span>、<span class="mx">$1 \mapsto x$</span>。</p><p>也就是说：检验内射性时，「<span class="mx">$A \rightarrowtail B$</span>」可以只取「理想含入 <span class="mx">$J \rightarrowtail R$</span>」。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mod-enough-injectives.html">足够多内射对象</a> <span class="an-en" lang="en">Modules Have Enough Injectives</span> <code>thm.mod-enough-injectives</code>
+  <div class="an-stm"><p><span class="mx">$R\text{-}\mathbf{Mod}$</span> <strong>有足够多的内射对象</strong>：每个左 <span class="mx">$R$</span>-模都能嵌入某个内射左 <span class="mx">$R$</span>-模。构造分三步：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（一）<span class="mx">$\mathbb{Q}/\mathbb{Z}$</span> 是内射 <span class="mx">$\mathbb{Z}$</span>-模且是余生成元。</strong> 内射性由 <a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="#" title="thm.pid-injective-divisible">内射等价于可除</a>（可除即内射）给出。</p><p>余生成元：给定 <span class="mx">$0 \ne a \in A$</span>，<span class="mx">$\langle a \rangle$</span> 是循环群（<span class="mx">$\cong \mathbb{Z}/m$</span> 或 <span class="mx">$\cong \mathbb{Z}$</span>），它上面存在非零特征标 <span class="mx">$\langle a \rangle \to \mathbb{Q}/\mathbb{Z}$</span>，再用内射性延拓到 <span class="mx">$A$</span> ✓。</p><p>故求值映射 <span class="mx">$A \to A^{\vee\vee}$</span> 单。</p><p><strong>（二）嵌入内射 <span class="mx">$R$</span>-模。</strong> <span class="mx">$m \mapsto (r \mapsto r m)$</span> 给出单射 <span class="mx">$M \hookrightarrow \operatorname{Hom}_{\mathbb{Z}}(R, M)$</span>（取 <span class="mx">$r = 1$</span> 复原 <span class="mx">$m$</span>）。</p><p>由（一）取内射 <span class="mx">$\mathbb{Z}$</span>-模 <span class="mx">$E \supseteq M$</span>，则 <span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(R, -)$</span> 作用后仍单（它保单射：作为右伴随它保极限，而核是极限），得到 <span class="mx">$R$</span>-模单射</p><div class="mx mx-d">$$M \hookrightarrow \operatorname{Hom}_{\mathbb{Z}}(R, M) \hookrightarrow \operatorname{Hom}_{\mathbb{Z}}(R, E).$$</div><p><strong>（三）<span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(R, E)$</span> 内射。</strong> 它等于遗忘函子 <span class="mx">$U$</span> 的右伴随作用在内射对象上：</p><div class="mx mx-d">$$\operatorname{Hom}_{R}\bigl(N, \operatorname{Hom}_{\mathbb{Z}}(R, E)\bigr) \;\cong\; \operatorname{Hom}_{\mathbb{Z}}(UN,\ E).$$</div><p>一般事实：伴随 <span class="mx">$F \dashv G$</span> 中若 <span class="mx">$F$</span> 正合，则 <span class="mx">$G$</span> 把内射对象送到内射对象（把 <span class="mx">$\operatorname{Hom}(-, GI)$</span> 换成 <span class="mx">$\operatorname{Hom}(F -, I)$</span> 即知）；<span class="mx">$U$</span> 显然正合 ✓。</p><p>于是每个模都嵌进内射模，递归造出内射消解 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>三步各用一件现成工具：<span class="mx">$\mathbb{Q}/\mathbb{Z}$</span> 内射（来自主理想整环那一条）、余生成元性质、遗忘–余自由伴随。比 Grothendieck 范畴的超限迭代短得多，代价是只对模范畴有效。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.enough-injectives">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.mod-enough-injectives.html#e-imp.enough-injectives">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.injective.html#proofs">内射模与可除群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.enough-injectives.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

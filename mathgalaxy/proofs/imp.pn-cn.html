@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.pn-cn · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：完美正规空间 + Урысон 引理 ⟹ 完全正规空间。设 X 完美正规（正规，且每个闭集都是 Gδ ）， H ⊆ X 任意。要证 H 正规。 第一步：每个闭集都是零点集。 设 F ⊆ X 闭，写成 F = ⋂n…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pn-cn.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.separation.html#proofs">分离公理</a><span class="sep">›</span><span aria-current="page">imp.pn-cn</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.pn-cn</code></p>
+  <h1><a href="../nodes/def.perfectly-normal-space.html">完美正规空间</a> <span class="op">+</span> <a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="op">⟹</span> <a href="../nodes/def.completely-normal-space.html">完全正规空间</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.perfectly-normal-space.html">完美正规空间</a> <span class="op">+</span> <a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="op">⟹</span> <a href="../nodes/def.completely-normal-space.html">完全正规空间</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.perfectly-normal-space.html">完美正规空间</a> <span class="an-en" lang="en">Perfectly Normal Space</span> <code>def.perfectly-normal-space</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：链顶端的最后一格。它用「可数」这一条把正规性再拧紧一格 —— 每个闭集都是一列开集之交。</p><p>先记两个记号：集合 <span class="mx">$A$</span> 叫 <strong><span class="mx">$G_{\delta}$</span> 集</strong>，若它是<strong>可数</strong>多个开集之交；叫 <strong><span class="mx">$F_{\sigma}$</span> 集</strong>，若它是可数多个闭集之并。</p><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>完美正规</strong>（perfectly normal），若</p><ol><li value="1"><span class="mx">$X$</span> 正规（<a class="pn-xlink" data-xlink="def.normal-space" href="#" title="def.normal-space">正规空间</a>）；</li><li value="2">每个闭集都是 <span class="mx">$G_{\delta}$</span> 集。</li></ol><p>（等价地：每个开集都是 <span class="mx">$F_{\sigma}$</span> 集，取补即得。）</p><p><strong>链的位置</strong>：<span class="mx">$T_{6} \implies T_{5} \implies T_{4}$</span>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="an-en" lang="en">Urysohn</span> <code>lem.urysohn</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。则 <span class="mx">$X$</span> <strong>正规</strong> <span class="mx">$\iff$</span> 对任意两个不交闭集 <span class="mx">$A, B \subseteq X$</span>，存在连续函数</p><div class="mx mx-d">$$f : X \longrightarrow [0, 1], \qquad f|_{A} \equiv 0, \qquad f|_{B} \equiv 1.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.completely-normal-space.html">完全正规空间</a> <span class="an-en" lang="en">Completely Normal Space</span> <code>def.completely-normal-space</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：正规性是「闭集 vs 闭集」。它<strong>不遗传</strong>给子空间 —— 所以要求「所有子空间都正规」是一条真加强，这就是 <span class="mx">$T_{5}$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$X$</span> 完美正规（正规，且每个闭集都是 <span class="mx">$G_{\delta}$</span>），<span class="mx">$H \subseteq X$</span> 任意。要证 <span class="mx">$H$</span> 正规。</p><p><strong>第一步：每个闭集都是零点集。</strong> 设 <span class="mx">$F \subseteq X$</span> 闭，写成 <span class="mx">$F = \bigcap_{n \ge 1} U_{n}$</span>，<span class="mx">$U_{n}$</span> 开；把 <span class="mx">$U_{n}$</span> 换成 <span class="mx">$U_{1} \cap \cdots \cap U_{n}$</span> 可设 <span class="mx">$\{U_{n}\}$</span> 递减，<span class="mx">$F$</span> 不变。对每个 <span class="mx">$n$</span>，<span class="mx">$F$</span> 与 <span class="mx">$X \setminus U_{n}$</span> 是不交闭集，由 <span class="mx">$X$</span> 正规与 <strong><a class="pn-xlink" data-xlink="lem.urysohn" href="#" title="lem.urysohn">Урысон 引理</a></strong> 存在连续 <span class="mx">$f_{n} : X \to [0, 1]$</span> 使 <span class="mx">$f_{n}|_{F} = 0$</span>、<span class="mx">$f_{n}|_{X \setminus U_{n}} = 1$</span>。令</p><div class="mx mx-d">$$f := \sum_{n \ge 1} 2^{-n} f_{n} .$$</div><p>级数被 <span class="mx">$\sum 2^{-n} = 1$</span> 一致控制，故 <span class="mx">$f$</span> 连续且 <span class="mx">$0 \le f \le 1$</span>。由于每一项非负，<span class="mx">$f(x) = 0 \iff f_{n}(x) = 0$</span> 对一切 <span class="mx">$n$</span> 成立 <span class="mx">$\iff x \in \bigcap_{n} U_{n} = F$</span>。所以 <span class="mx">$F = f^{-1}(0)$</span> 是零点集 ✓。</p><p><strong>第二步：子空间中的不交闭集。</strong> 设 <span class="mx">$A, B$</span> 是 <span class="mx">$H$</span> 的不交闭集。由子空间拓扑，存在 <span class="mx">$X$</span> 中的闭集 <span class="mx">$F, G$</span> 使 <span class="mx">$A = F \cap H$</span>、<span class="mx">$B = G \cap H$</span>。由第一步，<span class="mx">$F = f^{-1}(0)$</span>、<span class="mx">$G = g^{-1}(0)$</span>，其中 <span class="mx">$f, g : X \to [0, 1]$</span> 连续。</p><p><strong>第三步：在 <span class="mx">$H$</span> 上分离。</strong> 在 <span class="mx">$H$</span> 上 <span class="mx">$f + g &gt; 0$</span>：若 <span class="mx">$f(x) = g(x) = 0$</span>，则 <span class="mx">$x \in F \cap G \cap H = A \cap B = \emptyset$</span>，矛盾。令</p><div class="mx mx-d">$$h := \frac{f}{f + g}\Big|_{H} : H \to [0, 1] .$$</div><p><span class="mx">$h$</span> 连续；<span class="mx">$x \in A$</span> 时 <span class="mx">$f(x) = 0$</span>，故 <span class="mx">$h(x) = 0$</span>；<span class="mx">$x \in B$</span> 时 <span class="mx">$g(x) = 0$</span>，而 <span class="mx">$f(x) &gt; 0$</span>（否则 <span class="mx">$x \in F \cap G \cap H = A \cap B$</span>），故 <span class="mx">$h(x) = 1$</span>。取</p><div class="mx mx-d">$$U := h^{-1}\bigl([0, 1/3)\bigr), \qquad V := h^{-1}\bigl((2/3, 1]\bigr) ,$$</div><p>则 <span class="mx">$U, V$</span> 是 <span class="mx">$H$</span> 中不交开集，<span class="mx">$A \subseteq U$</span>、<span class="mx">$B \subseteq V$</span>。由 <span class="mx">$A, B$</span> 任意，<span class="mx">$H$</span> 正规 ✓（这一步只用「两个不交闭集可被连续函数分离 <span class="mx">$\implies$</span> 正规」的初等方向）。</p><p><strong>第四步：<span class="mx">$H$</span> 任意。</strong> 完全正规要求每个子空间都正规；<span class="mx">$H \subseteq X$</span> 是任取的，故 <span class="mx">$X$</span> 完全正规 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>源头是特例或更强的条件、目标是独立的一般定义，这条只作逻辑包含、不分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pn-cn">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.completely-normal-space.html#e-imp.pn-cn">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.separation.html#proofs">分离公理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pn-cn.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

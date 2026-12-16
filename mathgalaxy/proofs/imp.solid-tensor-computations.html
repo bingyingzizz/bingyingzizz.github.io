@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>乘积公式 + 具体计算 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：大乘积的固态张量积 + 固态的紧投射对象 ⟹ 固态张量积的计算。第一条： ℤp ⊗^L■ ℝ = ℤp ⊗^L■ ℝ^L■ = (ℤp ⊗ ℝ)^L■ = 0 ，因为 ℝ^L■ = 0 （cor.solid-compact-generators (iii)）。 最后一条： ℤ[[U…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.solid-tensor-computations.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.solid.html#proofs">固态阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.solid-tensor-computations</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.solid-tensor-computations</code></p>
+  <h1>乘积公式 + <span class="mx">$\mathbb{R}^{L\blacksquare}=0$</span> <span class="mx">$\implies$</span> 具体计算</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.solid-product-tensor.html">大乘积的固态张量积</a> <span class="op">+</span> <a href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a> <span class="op">⟹</span> <a href="../nodes/ex.solid-tensor-computations.html">固态张量积的计算</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.solid-product-tensor.html">大乘积的固态张量积</a> <span class="an-en" lang="en">Solid tensor product and large products</span> <code>prop.solid-product-tensor</code>
+  <div class="an-stm"><p>设 <span class="mx">$M = \prod_I \mathbb{Z}$</span>、<span class="mx">$N = \prod_J \mathbb{Z}$</span>。则</p><div class="mx mx-d">$$M \otimes^{L\blacksquare} N \cong \prod_{I \times J} \mathbb{Z},$$</div><p>特别地 <span class="mx">$M \otimes^{L\blacksquare} N$</span> 集中在同调次数 <span class="mx">$0$</span>。</p></div></li><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.solid-compact-generators.html">固态的紧投射对象</a> <span class="an-en" lang="en">Compact projective objects in solid modules</span> <code>cor.solid-compact-generators</code>
+  <div class="an-stm"><p>白话：固态范畴里「最好用」的对象（紧对象兼投射对象）不多不少，正好是那些大乘积 <span class="mx">$\prod_I \mathbb{Z}$</span> —— 有限自由模的无穷版。而且 <span class="mx">$D(\mathbf{Solid})$</span> 整个由它们生成，所以对它做同调代数就像对 <span class="mx">$D^b(\mathbb{Z})$</span> 做一样。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.solid-tensor-computations.html">固态张量积的计算</a> <span class="an-en" lang="en">Computations with solid tensor products</span> <code>ex.solid-tensor-computations</code>
+  <div class="an-stm"><p>设 <span class="mx">$p \ne \ell$</span> 是两个素数。则</p><div class="mx mx-d">$$\mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{R} = 0, \qquad \mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{Z}_\ell = 0, \qquad \mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{Z}_p = \mathbb{Z}_p,$$</div><div class="mx mx-d">$$\mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{Z}[[T]] = \mathbb{Z}_p[[T]], \qquad \mathbb{Z}[[U]] \otimes^{L\blacksquare} \mathbb{Z}[[T]] = \mathbb{Z}[[U,T]].$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>第一条：<span class="mx">$\mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{R} = \mathbb{Z}_p \otimes^{L\blacksquare} \mathbb{R}^{L\blacksquare} = (\mathbb{Z}_p \otimes \mathbb{R})^{L\blacksquare} = 0$</span>，因为 <span class="mx">$\mathbb{R}^{L\blacksquare} = 0$</span>（<a class="pn-xlink" data-xlink="cor.solid-compact-generators" href="#" title="cor.solid-compact-generators">固态的紧投射对象</a> (iii)）。</p><p>最后一条：<span class="mx">$\mathbb{Z}[[U]] = \prod_{\mathbb{N}} \mathbb{Z}$</span>、<span class="mx">$\mathbb{Z}[[T]] = \prod_{\mathbb{N}} \mathbb{Z}$</span>，由 <a class="pn-xlink" data-xlink="prop.solid-product-tensor" href="#" title="prop.solid-product-tensor">大乘积的固态张量积</a> 得 <span class="mx">$\prod_{\mathbb{N}\times\mathbb{N}} \mathbb{Z} = \mathbb{Z}[[U,T]]$</span>。</p><p>中间几条：对 <span class="mx">$U - p$</span>、<span class="mx">$T - \ell$</span>、<span class="mx">$T - p$</span> 取商（固态张量积保余极限），分别得到 <span class="mx">$\mathbb{Z}_p[[T]]$</span>、<span class="mx">$\mathbb{Z}_\ell$</span>、<span class="mx">$\mathbb{Z}_p$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.solid-tensor-computations">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/ex.solid-tensor-computations.html#e-imp.solid-tensor-computations">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.solid.html#proofs">固态阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.solid-tensor-computations.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

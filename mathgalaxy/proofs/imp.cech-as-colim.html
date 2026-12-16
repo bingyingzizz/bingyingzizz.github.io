@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cech-as-colim · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Grothendieck 拓扑 + Čech 上同调 + Grothendieck 的 AB 公理 ⟹ Čech 上同调是沿覆盖筛的余极限。证明。 两层意思：(a) 换覆盖不改变 Čech 复形（在筛的意义下）。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cech-as-colim.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.cech-as-colim</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.cech-as-colim</code></p>
+  <h1><a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-as-colim.html">Čech 上同调是沿覆盖筛的余极限</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-as-colim.html">Čech 上同调是沿覆盖筛的余极限</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="an-en" lang="en">Grothendieck Topology</span> <code>def.grothendieck-topology</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 上的 <strong>Grothendieck 拓扑</strong>是对每个 <span class="mx">$X$</span> 指定一族<strong>覆盖筛</strong> <span class="mx">$J(X)$</span>，满足：</p><ol><li value="1"><span class="mx">$h_{X} \in J(X)$</span>；</li><li value="2"><strong>拉回稳定</strong>：<span class="mx">$R \in J(X)$</span>、<span class="mx">$f : Y \to X$</span> <span class="mx">$\implies$</span> <span class="mx">$f^{*}(R) := R \times_{h_{X}} h_{Y} \in J(Y)$</span>；</li><li value="3"><strong>传递</strong>：<span class="mx">$R, R' \subseteq h_{X}$</span>，若 <span class="mx">$R' \in J(X)$</span> 且对每个 <span class="mx">$f \in R'(Y)$</span> 有 <span class="mx">$f^{*}(R) \in J(Y)$</span>，则 <span class="mx">$R \in J(X)$</span>。</li></ol><p>带 Grothendieck 拓扑的范畴叫 <strong>景</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="an-en" lang="en">Čech Cohomology</span> <code>def.cech-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔预层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它的第 <span class="mx">$n$</span> 个 <strong>Čech 上同调群</strong>是</p><div class="mx mx-d">$$\check{H}^{n}(X, M^{\bullet}) := \Gamma\bigl(X,\ \check{H}^{n}(M^{\bullet})\bigr).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a> <span class="an-en" lang="en">Grothendieck's AB Axioms</span> <code>def.ab-axioms</code>
+  <div class="an-stm"><p>采用本库的 AB 公理编号：AB1 为预阿贝尔，AB2 为阿贝尔；AB3 为 AB2 且有所有小余极限；AB4 为 AB3 且任意小余积正合；AB5 为 AB4 且滤过余极限正合。带星号者取相应对偶。</p><p>AB6 为 AB5 且有小积，并要求：对每个小指标集 <span class="mx">$J$</span>、各自的小滤过范畴 <span class="mx">$I_j$</span> 及函子 <span class="mx">$M_j:I_j\to\mathcal C$</span>，自然映射</p><div class="mx mx-d">$$\varinjlim_{(i_j)_j\in\prod_j I_j}\prod_{j\in J}M_j(i_j)\longrightarrow\prod_{j\in J}\varinjlim_{i_j\in I_j}M_j(i_j)$$</div><p>是同构。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cech-as-colim.html">Čech 上同调是沿覆盖筛的余极限</a> <span class="an-en" lang="en">Čech Cohomology as a Colimit</span> <code>prop.cech-as-colim</code>
+  <div class="an-stm"><p>若 <span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$M$</span> 是阿贝尔预层，则 <span class="mx">$\check{H}^{n}(X, M) = \varinjlim_{R \in J(X)} H^{n}(R, M)$</span>（沿 <span class="mx">$X$</span> 上所有覆盖筛 <span class="mx">$R$</span> 取滤过余极限）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 两层意思：<strong>(a) 换覆盖不改变 Čech 复形（在筛的意义下）。</strong> 每个覆盖族 <span class="mx">$\mathfrak{X}$</span> 生成一个筛 <span class="mx">$R_{\mathfrak{X}}$</span>，而 <span class="mx">$\check{C}^{\bullet}(\mathfrak{X}, M) \to \check{C}^{\bullet}(R_{\mathfrak{X}}, M)$</span> 是同构 —— 筛版的 Čech 复形本来就是「把 <span class="mx">$\mathfrak{X}$</span> 的交叠一字排开」，细化只是把重复的项并掉。</p><p>于是「沿覆盖取余极限」与「沿筛取余极限」是同一个余极限（覆盖在筛里是共尾的）。 <strong>(b) 余极限与取同调交换。</strong> <span class="mx">$J(X)$</span> 这个偏序集是<strong>滤过</strong>的：任意两个筛 <span class="mx">$R, R'$</span> 都有上界（取它们生成的筛，或直接取交），任意两个 <span class="mx">$R \subseteq R'\subseteq R$</span> 之间的态射被夹成同一个。</p><p>而 <span class="mx">$\varinjlim$</span> 在 <span class="mx">$\mathrm{Ab}$</span> 里<strong>正合</strong>（AB5），所以</p><div class="mx mx-d">$$\varinjlim_{R \in J(X)} H^{n}(R, M) = H^{n}\Bigl(\varinjlim_{R \in J(X)} \check{C}^{\bullet}(R, M)\Bigr),$$</div><p>而右边括号里那个余极限复形与按覆盖定义的 <span class="mx">$\check{C}^{\bullet}(X, M)$</span> 逐项一致（(a) 说的就是「每个覆盖都已经被某个筛表示」）。两边一比即得。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>补 AB 公理节点（层 20，等于目标 20）；滤过余极限正合来自 AB5，不参与分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cech-as-colim">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cech-as-colim.html#e-imp.cech-as-colim">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cech-as-colim.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

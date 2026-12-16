@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>若有收缩， 会穿过平凡群 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：圆周的基本群 + 诱导同态 ⟹ 圆盘不收缩。设存在连续 r : D^2 → S^1 且 r|S^1 = id ，记 i : S^1 ↪ D^2 为包含映射。则由 r ∘ i = idS^1 与函子性（prop.induced-homomorphism (3)）： r ∘ i = (…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e63.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">e63.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e63.implication</code></p>
+  <h1>若有收缩，<span class="mx">$\operatorname{id}_{\mathbb{Z}}$</span> 会穿过平凡群</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.pi1-circle.html">圆周的基本群</a> <span class="op">+</span> <a href="../nodes/prop.induced-homomorphism.html">诱导同态</a> <span class="op">⟹</span> <a href="../nodes/thm.no-retraction-disk.html">圆盘不收缩</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pi1-circle.html">圆周的基本群</a> <span class="an-en" lang="en">The fundamental group of the circle</span> <code>thm.pi1-circle</code>
+  <div class="an-stm"><p>令 <span class="mx">$p : \mathbb{R} \to S^{1}$</span>，<span class="mx">$p(t) = e^{2\pi i t}$</span>（这是覆叠映射）。对以 <span class="mx">$1 \in S^{1}$</span> 为基点的闭道路 <span class="mx">$\alpha$</span>，取唯一提升 <span class="mx">$\tilde{\alpha}$</span> 且 <span class="mx">$\tilde{\alpha}(0) = 0$</span>，定义</p><div class="mx mx-d">$$\deg[\alpha] := \tilde{\alpha}(1) \in \mathbb{Z}$$</div><p>（<strong>绕数</strong>，也叫<strong>度数</strong>）。则 <span class="mx">$\deg$</span> 是良定义的群同构</p><div class="mx mx-d">$$\deg : \pi_{1}(S^{1}, 1) \xrightarrow{\ \cong\ } \mathbb{Z}.$$</div><p>具体地，<span class="mx">$\deg[\alpha] = n$</span> 的生成元类是 <span class="mx">$\alpha_{n}(t) = e^{2\pi i n t}$</span>，<span class="mx">$n &gt; 0$</span> 表示「逆时针绕了 <span class="mx">$n$</span> 圈」，<span class="mx">$n &lt; 0$</span> 表示「顺时针绕了 <span class="mx">$|n|$</span> 圈」。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.induced-homomorphism.html">诱导同态</a> <span class="an-en" lang="en">Induced homomorphism</span> <code>prop.induced-homomorphism</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 连续，<span class="mx">$f(x_{0}) = y_{0}$</span>。定义</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.no-retraction-disk.html">圆盘不收缩</a> <span class="an-en" lang="en">The disk does not retract onto the circle</span> <code>thm.no-retraction-disk</code>
+  <div class="an-stm"><p>令 <span class="mx">$D^{2} := \{\, z \in \mathbb{C} : |z| \le 1 \,\}$</span>，<span class="mx">$S^{1} = \partial D^{2}$</span>。则<strong>不存在</strong>连续映射</p><div class="mx mx-d">$$r : D^{2} \longrightarrow S^{1}$$</div><p>满足 <span class="mx">$r(z) = z$</span> 对一切 <span class="mx">$z \in S^{1}$</span> 成立。</p><p>这样的 <span class="mx">$r$</span> 若存在就叫 <span class="mx">$S^{1}$</span> 在 <span class="mx">$D^{2}$</span> 中的<strong>收缩</strong>，<span class="mx">$S^{1}$</span> 就叫 <span class="mx">$D^{2}$</span> 的<strong>收缩核</strong>。 等价地：包含映射 <span class="mx">$i : S^{1} \hookrightarrow D^{2}$</span> 没有左逆。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设存在连续 <span class="mx">$r : D^{2} \to S^{1}$</span> 且 <span class="mx">$r|_{S^{1}} = \operatorname{id}$</span>，记 <span class="mx">$i : S^{1} \hookrightarrow D^{2}$</span> 为包含映射。则由 <span class="mx">$r \circ i = \operatorname{id}_{S^{1}}$</span> 与<strong>函子性</strong>（<a class="pn-xlink" data-xlink="prop.induced-homomorphism" href="#" title="prop.induced-homomorphism">诱导同态</a> (3)）：</p><div class="mx mx-d">$$r_{*} \circ i_{*} = (r \circ i)_{*} = (\operatorname{id}_{S^{1}})_{*} = \operatorname{id}_{\mathbb{Z}}.$$</div><p>另一方面 <span class="mx">$D^{2}$</span> 凸，故可缩：任意闭道路 <span class="mx">$\sigma$</span> 由 <span class="mx">$F(t, s) := (1 - s)\,\sigma(t)$</span> 缩成 <span class="mx">$0$</span>，所以 <span class="mx">$\pi_{1}(D^{2}, 1) = 1$</span>。于是 <span class="mx">$i_{*} : \mathbb{Z} \to 1$</span> 只能是零同态，<span class="mx">$r_{*} \circ i_{*} = 0$</span>，与 <span class="mx">$\operatorname{id}_{\mathbb{Z}} \ne 0$</span> 矛盾。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>一行群论的「不能」，背后是 <span class="mx">$\pi_{1}(S^{1}) \ne 1$</span> 这个唯一的输入。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e63.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.no-retraction-disk.html#e-e63.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e63.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

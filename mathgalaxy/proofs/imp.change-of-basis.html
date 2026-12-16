@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>矩阵表示 + 乘法对应复合 相似 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：线性映射 ⟷ 矩阵 ⟹ 基变换与相似。记 P := [id]B'^B 。由矩阵表示对复合的乘性， [T]B' = [id ∘ T ∘ id]B'^B' = [id]B^B' [T]B^B [id]B'^B = P^-1 [T]B P 其中 [id]B^B' = P^-1 是因为两个…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.change-of-basis.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.matrix.html#proofs">矩阵与行列式</a><span class="sep">›</span><span aria-current="page">imp.change-of-basis</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.change-of-basis</code></p>
+  <h1>矩阵表示 + 乘法对应复合 <span class="mx">$\implies$</span> 相似</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="op">⟹</span> <a href="../nodes/thm.change-of-basis.html">基变换与相似</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="an-en" lang="en">Linear maps and matrices</span> <code>thm.matrix-linear-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 有有序基 <span class="mx">$\mathcal{B} = (v_1, \ldots, v_n)$</span>、<span class="mx">$W$</span> 有有序基 <span class="mx">$\mathcal{C} = (w_1, \ldots, w_m)$</span>，都是有限维 <span class="mx">$K$</span>-向量空间。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.change-of-basis.html">基变换与相似</a> <span class="an-en" lang="en">Change of basis and similarity</span> <code>thm.change-of-basis</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 线性，<span class="mx">$\mathcal{B}, \mathcal{B}'$</span> 是 <span class="mx">$V$</span> 的两组有序基。</p><p>记 <span class="mx">$P := [\mathrm{id}]_{\mathcal{B}'}^{\mathcal{B}}$</span>（<strong>过渡矩阵</strong>，第 <span class="mx">$j$</span> 列是 <span class="mx">$\mathcal{B}'$</span> 的第 <span class="mx">$j$</span> 个向量在 <span class="mx">$\mathcal{B}$</span> 下的坐标）。</p><p>则 <span class="mx">$P$</span> 可逆，且</p><div class="mx mx-d">$$[T]_{\mathcal{B}'} = P^{-1}\,[T]_{\mathcal{B}}\,P$$</div><p>此时称两个矩阵<strong>相似</strong>（记 <span class="mx">$A \sim B$</span>）。相似是一个等价关系。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$P := [\mathrm{id}]_{\mathcal{B}'}^{\mathcal{B}}$</span>。由矩阵表示对复合的乘性，</p><div class="mx mx-d">$$[T]_{\mathcal{B}'} = [\mathrm{id} \circ T \circ \mathrm{id}]_{\mathcal{B}'}^{\mathcal{B}'} = [\mathrm{id}]_{\mathcal{B}}^{\mathcal{B}'}\ [T]_{\mathcal{B}}^{\mathcal{B}}\ [\mathrm{id}]_{\mathcal{B}'}^{\mathcal{B}} = P^{-1}\,[T]_{\mathcal{B}}\,P$$</div><p>其中 <span class="mx">$[\mathrm{id}]_{\mathcal{B}}^{\mathcal{B}'} = P^{-1}$</span> 是因为两个过渡矩阵互为逆（<span class="mx">$(P^{-1}P)$</span> 是恒等映射在两同一组基下的矩阵，即 <span class="mx">$I_n$</span>）。</p><p>由「可逆 <span class="mx">$\iff$</span> 双射」一栏的等价，<span class="mx">$P$</span> 可逆。</p><p><strong>相似是等价关系</strong>：自反（<span class="mx">$P = I$</span>）、对称（<span class="mx">$A \sim B \implies B = P^{-1}AP \implies A = (P^{-1})^{-1} B P^{-1}$</span>）、传递（<span class="mx">$P^{-1}AP = B$</span>、<span class="mx">$Q^{-1}BQ = C \implies (PQ)^{-1}A(PQ) = C$</span>）。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整条证明里<strong>没有做任何计算</strong>，只是把「换基」写成三个映射的复合再用矩阵表示的乘性 —— 这是把矩阵论建立在线性映射语言上的最大红利。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.change-of-basis">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.change-of-basis.html#e-imp.change-of-basis">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.matrix.html#proofs">矩阵与行列式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.change-of-basis.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

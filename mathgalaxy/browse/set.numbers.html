@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数系的构造（Constructing the Number Systems）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="数系的构造 / Constructing the Number Systems：13 个概念。造出数本身：ℕ → ℤ → ℚ → ℝ → ℂ。每一步都是同一招 —— 把已有对象按等价关系粘成等价类；ℝ 那一跳是把 ℚ 按 Cauchy 列完备化。⚠️ ℝ 是造出来的，三组性质（域、序、确界原理）是定理，不是定义。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/set.numbers.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#set-theory">集合论</a><span class="sep">›</span><span aria-current="page">数系的构造</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#4F7CF5">
+  <p class="eyebrow">集合论 · Set Theory · 星团 cluster</p>
+  <h1>数系的构造 <span lang="en">Constructing the Number Systems</span></h1>
+  <p class="lede">造出数本身：ℕ → ℤ → ℚ → ℝ → ℂ。每一步都是同一招 —— 把已有对象按等价关系粘成等价类；ℝ 那一跳是把 ℚ 按 Cauchy 列**完备化**。⚠️ ℝ 是造出来的，三组性质（域、序、确界原理）是**定理**，不是定义。</p>
+  <p class="at-meta"><code>set.numbers</code> · 13 个概念 concepts · 9 个证明页 proof pages ·
+    <a href="../#c=set.numbers">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="thm.omega">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.omega.html">自然数集存在</a><span class="an-en" lang="en">Natural numbers</span><code>thm.omega</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>存在<strong>最小归纳集</strong> <span class="mx">$\omega$</span>：它含有 <span class="mx">$\emptyset$</span>，对 <span class="mx">$x \mapsto x \cup \{x\}$</span> 封闭，且含于一切归纳集之中：</p><div class="mx mx-d">$$\omega = \{ \emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}, \{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}\}, \ldots  \}$$</div><p>把 <span class="mx">$\in$</span> 读作 <span class="mx">$&lt;$</span>，<span class="mx">$\langle \omega , \in \rangle$</span> 就是自然数系 <span class="mx">$\langle \mathbb{N}, &lt;\rangle$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.inf.html">无穷公理</a> + <a href="../nodes/ax.sep.html">分离公理模式</a> <a class="pf" href="../proofs/imp.inf-to-omega.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.induction">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.induction.html">归纳原理与递推定义</a><span class="an-en" lang="en">Induction and recursion</span><code>thm.induction</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\omega$</span> 是最小归纳集（即 <span class="mx">$\mathbb{N}$</span>）。</p><p><strong>(i) 归纳原理</strong>：若 <span class="mx">$S \subseteq \omega$</span> 满足</p><div class="mx mx-d">$$\emptyset \in S, \qquad x \in S \implies x \cup \{x\} \in S$$</div><p>则 <span class="mx">$S = \omega$</span>。</p><p><strong>(ii) 递推定义</strong>：给定集合 <span class="mx">$A$</span>、元素 <span class="mx">$a_0 \in A$</span> 与函数 <span class="mx">$F : A \to A$</span>，存在<strong>唯一</strong>的函数 <span class="mx">$g : \omega \to A$</span> 使</p><div class="mx mx-d">$$g(\emptyset) = a_0, \qquad g(x \cup \{x\}) = F(g(x)) \quad \forall x \in \omega$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.omega.html">自然数集存在</a> <a class="pf" href="../proofs/dep.omega-induction.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.nat-arith">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.nat-arith.html">自然数的加法与乘法</a><span class="an-en" lang="en">Addition and multiplication of natural numbers</span><code>def.nat-arith</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\omega = \mathbb{N}$</span>，<span class="mx">$S(n) := n \cup \{n\}$</span>，<span class="mx">$0 := \emptyset$</span>。用<strong>递推定义</strong>在 <span class="mx">$\omega$</span> 上定义两个运算。</p><p><strong>加法</strong>：对每个固定的 <span class="mx">$m$</span>，<span class="mx">$n \mapsto m + n$</span> 是满足下式的唯一 <span class="mx">$g : \omega \to \omega$</span>：</p><div class="mx mx-d">$$m + 0 := m, \qquad m + S(n) := S(m + n)$$</div><p><strong>乘法</strong>：同样地，</p><div class="mx mx-d">$$m \cdot 0 := 0, \qquad m \cdot S(n) := m \cdot n + m$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a></p>
+</li>
+<li class="an" id="def.int">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.int.html">整数 ℤ</a><span class="an-en" lang="en">Integers</span><code>def.int</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{N} \times \mathbb{N}$</span> 上定义</p><div class="mx mx-d">$$(a, b) \sim (c, d) :\iff a + d = b + c$$</div><p>（直观：<span class="mx">$(a, b)$</span> 代表 <span class="mx">$a - b$</span>；这条等价关系说的正是「差相同」。）它确实是一个等价关系。令</p><div class="mx mx-d">$$\mathbb{Z} := (\mathbb{N} \times \mathbb{N}) / \sim$$</div><p>元素记作 <span class="mx">$[a, b]$</span>（即 <span class="mx">$a - b$</span>）。<span class="mx">$\mathbb{Z}$</span> 上的<strong>运算与序</strong>（都要先验证与代表元无关）：</p><div class="mx mx-d">$$[a, b] + [c, d] := [a + c,\ b + d]$$</div><div class="mx mx-d">$$[a, b] \cdot [c, d] := [ac + bd,\ ad + bc]$$</div><div class="mx mx-d">$$[a, b] \le [c, d] :\iff a + d \le b + c$$</div><p>其中加法与序来自 <span class="mx">$\mathbb{N}$</span> 的加法与序，乘法的写法是照着 <span class="mx">$(a - b)(c - d) = ac + bd - (ad + bc)$</span> 抄的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.nat-arith.html">自然数的加法与乘法</a> · <a href="../nodes/thm.omega.html">自然数集存在</a> · <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/thm.induction.html">归纳原理与递推定义</a></p>
+</li>
+<li class="an" id="thm.nat-arith-laws">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a><span class="an-en" lang="en">Arithmetic laws for the natural numbers</span><code>thm.nat-arith-laws</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{N} = \omega$</span> 上取 <a class="pn-xlink" data-xlink="def.nat-arith" href="#" title="def.nat-arith">自然数的加法与乘法</a> 定义的加法与乘法。则对一切 <span class="mx">$m, n, k \in \mathbb{N}$</span>：</p><div class="mx mx-d">$$0 + n = n, \qquad S(m) + n = S(m + n),$$</div><div class="mx mx-d">$$m + n = n + m, \qquad (m + n) + k = m + (n + k),$$</div><div class="mx mx-d">$$m \cdot 0 = 0, \qquad m \cdot n = n \cdot m, \qquad (m n) k = m (n k), \qquad m(n + k) = m n + m k,$$</div><p>以及<strong>消去律</strong></p><div class="mx mx-d">$$m + k = n + k \implies m = n.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.nat-arith.html">自然数的加法与乘法</a> + <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <a class="pf" href="../proofs/imp.nat-arith-laws.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.int-ring">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.int-ring.html">ℤ 是交换整环</a><span class="an-en" lang="en">Z is a commutative integral domain</span><code>thm.int-ring</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{Z} = (\mathbb{N} \times \mathbb{N})/{\sim}$</span> 上取 <a class="pn-xlink" data-xlink="def.int" href="#" title="def.int">整数 ℤ</a> 定义的运算与序。则：</p><p><strong>(i)</strong> 两个运算<strong>良定义</strong>（与代表元的选取无关）；</p><p><strong>(ii)</strong> <span class="mx">$(\mathbb{Z}, +, \cdot)$</span> 是<strong>含幺交换环</strong>；</p><p><strong>(iii)</strong> <span class="mx">$\mathbb{Z}$</span> <strong>无零因子</strong>（是整环）：<span class="mx">$xy = 0 \implies x = 0$</span> 或 <span class="mx">$y = 0$</span>；</p><p><strong>(iv)</strong> <span class="mx">$\le$</span> 是全序，且与运算相容：<span class="mx">$x \le y \implies x + z \le y + z$</span>，<span class="mx">$x \le y,\ 0 \le z \implies xz \le yz$</span>；</p><p><strong>(v)</strong> <span class="mx">$n \mapsto [n, 0]$</span> 是 <span class="mx">$\mathbb{N}$</span> 到 <span class="mx">$\mathbb{Z}$</span> 的<strong>单射</strong>，保持加法、乘法与序。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.int.html">整数 ℤ</a> + <a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a> <a class="pf" href="../proofs/imp.int-ring.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="def.rat">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.rat.html">有理数 ℚ</a><span class="an-en" lang="en">Rationals</span><code>def.rat</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{Z} \times (\mathbb{Z} \setminus \{0\})$</span> 上定义</p><div class="mx mx-d">$$(a, b) \sim (c, d) :\iff ad = bc$$</div><p>（直观：<span class="mx">$(a, b)$</span> 代表 <span class="mx">$a/b$</span>；这条等价关系说的正是「分数值相同」。）令</p><div class="mx mx-d">$$\mathbb{Q} := (\mathbb{Z} \times (\mathbb{Z} \setminus \{0\})) / \sim$$</div><p>元素记作 <span class="mx">$a/b$</span>。运算与序：</p><div class="mx mx-d">$$\frac{a}{b} + \frac{c}{d} := \frac{ad + bc}{bd}, \qquad \frac{a}{b} \cdot \frac{c}{d} := \frac{ac}{bd}, \qquad \frac{a}{b} \le \frac{c}{d} :\iff ad \le bc \quad (b, d &gt; 0)$$</div><p>于是 <span class="mx">$\mathbb{Q}$</span> 是一个<strong>有序域</strong>：四则运算齐全，且与序相容。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.int.html">整数 ℤ</a> · <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.ordered-field.html">有序域</a></p>
+</li>
+<li class="an" id="thm.rat-ordered-field">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.rat-ordered-field.html">ℚ 是有序域</a><span class="an-en" lang="en">Q is an ordered field</span><code>thm.rat-ordered-field</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{Q} = (\mathbb{Z} \times (\mathbb{Z}\setminus\{0\}))/{\sim}$</span> 上取 <a class="pn-xlink" data-xlink="def.rat" href="#" title="def.rat">有理数 ℚ</a> 定义的运算与序。则 <span class="mx">$(\mathbb{Q}, +, \cdot, \le)$</span> 是<strong>有序域</strong>：</p><ul><li><span class="mx">$(\mathbb{Q}, +, \cdot)$</span> 是域（每个非零元有乘法逆元）；</li></ul><ul><li><span class="mx">$\le$</span> 是全序，且 <span class="mx">$a \le b \implies a + c \le b + c$</span>、<span class="mx">$a \le b,\ 0 \le c \implies ac \le bc$</span>；</li></ul><ul><li><span class="mx">$n \mapsto n/1$</span> 把 <span class="mx">$\mathbb{Z}$</span> 嵌入 <span class="mx">$\mathbb{Q}$</span>，保持运算与序。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.rat.html">有理数 ℚ</a> + <a href="../nodes/thm.int-ring.html">ℤ 是交换整环</a> <a class="pf" href="../proofs/imp.rat-ordered-field.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.cauchy-null">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cauchy-null.html">Cauchy 列与零列</a><span class="an-en" lang="en">Cauchy sequences and null sequences</span><code>def.cauchy-null</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(x_n)$</span> 是<strong>有理数列</strong>（即函数 <span class="mx">$\omega \to \mathbb{Q}$</span>），<span class="mx">$|x|$</span> 是 <span class="mx">$\mathbb{Q}$</span> 上的绝对值，<span class="mx">$\varepsilon$</span> 一律取<strong>正有理数</strong>（此时还不需要实数）。</p><p><span class="mx">$(x_n)$</span> 是 <strong>Cauchy 列</strong>：</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall m, n \ge N : |x_m - x_n| &lt; \varepsilon$$</div><p><span class="mx">$(x_n)$</span> 是<strong>零列</strong>：</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall n \ge N : |x_n| &lt; \varepsilon$$</div><p>两个 Cauchy 列<strong>等价</strong>（记作 <span class="mx">$(x_n) \sim (y_n)$</span>）当且仅当 <span class="mx">$(x_n - y_n)$</span> 是零列。</p><p>（<span class="mx">$\sim$</span> 是等价关系：自反、对称显然，传递由三角不等式。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.triangle.html">三角不等式</a> <a class="pf" href="../proofs/imp.triangle-cauchy.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rat.html">有理数 ℚ</a> · <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="def.real">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.real.html">实数系 ℝ</a><span class="an-en" lang="en">Real numbers</span><code>def.real</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>记 <span class="mx">$\mathcal{C}$</span> 为全体<strong>有理 Cauchy 列</strong>，<span class="mx">$\sim$</span> 是「差为<strong>零列</strong>」这个等价关系（见「Cauchy 列与零列」）。令</p><div class="mx mx-d">$$\mathbb{R} := \mathcal{C} / \sim$$</div><p>元素是等价类 <span class="mx">$[x_n]$</span>。运算<strong>逐项</strong>定义，序用代表元定义：</p><div class="mx mx-d">$$[x_n] + [y_n] := [x_n + y_n], \qquad [x_n] \cdot [y_n] := [x_n y_n]$$</div><div class="mx mx-d">$${}[x_n] &gt; 0 :\iff \exists q \in \mathbb{Q},\ q &gt; 0,\ \exists N,\ \forall n \ge N : x_n \ge q$$</div><p>（一般的序由 <span class="mx">$[y_n] \ge [x_n] :\iff [y_n - x_n] \ge 0$</span> 给出。）零与一取常数列：</p><div class="mx mx-d">$$0 := [(0,0,0,\ldots)], \qquad 1 := [(1,1,1,\ldots)]$$</div><p>最后，<span class="mx">$\mathbb{Q}$</span> 通过<strong>常数列</strong>嵌入 <span class="mx">$\mathbb{R}$</span>：</p><div class="mx mx-d">$$q \mapsto [(q, q, q, \ldots)]$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cauchy-null.html">Cauchy 列与零列</a> · <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.poset.html">偏序集</a></p>
+</li>
+<li class="an" id="thm.real-uncountable">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.real-uncountable.html">ℝ 不可数</a><span class="an-en" lang="en">Uncountability of the reals</span><code>thm.real-uncountable</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><strong>实数集 <span class="mx">$\mathbb{R}$</span> 不可数</strong>：不存在从 <span class="mx">$\mathbb{N}$</span> 到 <span class="mx">$\mathbb{R}$</span> 的满射，即 <span class="mx">$\mathbb{R}$</span> 不能排成一个序列。</p><p>更强的结论：</p><div class="mx mx-d">$$\#\mathbb{R} = \#\mathcal{P}(\mathbb{N}) = 2^{\aleph_0} &gt; \aleph_0$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cantor.html">Cantor 定理</a> <a class="pf" href="../proofs/dep.cantor-uncountable.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <a class="pf" href="../proofs/imp.real-uncountable.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.countable.html">可数与不可数</a> · <a href="../nodes/def.cardinal.html">基数</a></p>
+</li>
+<li class="an" id="def.complex">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.complex.html">复数 ℂ</a><span class="an-en" lang="en">Complex numbers</span><code>def.complex</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><strong>复数系</strong> <span class="mx">$\mathbb{C} := \mathbb{R}^2$</span>，配以下运算：</p><div class="mx mx-d">$$(a, b) + (c, d) := (a + c, b + d), \qquad (a, b)(c, d) := (ac - bd, ad + bc)$$</div><p>记 <span class="mx">$i := (0, 1)$</span>，则每个复数唯一地写成 <span class="mx">$z = a + bi$</span>（<span class="mx">$a, b \in \mathbb{R}$</span>）。</p><p><span class="mx">$\bar{z} := a - bi$</span> 是<strong>共轭</strong>，<span class="mx">$|z| := \sqrt{a^2 + b^2}$</span> 是<strong>模</strong>；并且</p><div class="mx mx-d">$$|zw| = |z|\,|w|, \qquad z \bar{z} = |z|^2$$</div><p>于是每个 <span class="mx">$z \ne 0$</span> 都有逆 <span class="mx">$z^{-1} = \bar{z}/|z|^2$</span>：<span class="mx">$\mathbb{C}$</span> 是一个域。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/thm.nth-root.html">n 次方根</a></p>
+</li>
+<li class="an" id="thm.real-unique">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.real-unique.html">完备有序域的唯一性</a><span class="an-en" lang="en">Uniqueness of the complete ordered field</span><code>thm.real-unique</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<strong>完备有序域</strong>。则存在<strong>唯一</strong>的双射 <span class="mx">$f : \mathbb{R} \to K$</span>，它同时保持加法、乘法与序：</p><div class="mx mx-d">$$f(x + y) = f(x) + f(y), \qquad f(xy) = f(x)\,f(y), \qquad x \le y \iff f(x) \le f(y)$$</div><p>也就是说：<span class="mx">$\mathbb{R}$</span> 之外没有别的完备有序域 —— 任何一个都与它同构。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.archimedean.html">Archimedes 性质</a> + <a href="../nodes/def.real.html">实数系 ℝ</a> <a class="pf" href="../proofs/imp.real-unique.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ordered-field.html">有序域</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">9</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.inf-to-omega.html">imp.inf-to-omega</a> <span class="pf-rel"><a href="../nodes/ax.inf.html">无穷公理</a> <span class="op">+</span> <a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">⟹</span> <a href="../nodes/thm.omega.html">自然数集存在</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.omega-induction.html">dep.omega-induction</a> <span class="pf-rel"><a href="../nodes/thm.omega.html">自然数集存在</a> <span class="op">⟹</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.cantor-uncountable.html">dep.cantor-uncountable</a> <span class="pf-rel"><a href="../nodes/thm.cantor.html">Cantor 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.real-uncountable.html">ℝ 不可数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.triangle-cauchy.html">imp.triangle-cauchy</a> <span class="pf-rel"><a href="../nodes/thm.triangle.html">三角不等式</a> <span class="op">⟹</span> <a href="../nodes/def.cauchy-null.html">Cauchy 列与零列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.real-unique.html">imp.real-unique</a> <span class="pf-rel"><a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="op">+</span> <a href="../nodes/def.real.html">实数系 ℝ</a> <span class="op">⟹</span> <a href="../nodes/thm.real-unique.html">完备有序域的唯一性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.real-uncountable.html">imp.real-uncountable</a> <span class="pf-rel"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">⟹</span> <a href="../nodes/thm.real-uncountable.html">ℝ 不可数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nat-arith-laws.html">imp.nat-arith-laws</a> <span class="pf-rel"><a href="../nodes/def.nat-arith.html">自然数的加法与乘法</a> <span class="op">+</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">⟹</span> <a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.int-ring.html">imp.int-ring</a> <span class="pf-rel"><a href="../nodes/def.int.html">整数 ℤ</a> <span class="op">+</span> <a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a> <span class="op">⟹</span> <a href="../nodes/thm.int-ring.html">ℤ 是交换整环</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rat-ordered-field.html">imp.rat-ordered-field</a> <span class="pf-rel"><a href="../nodes/def.rat.html">有理数 ℚ</a> <span class="op">+</span> <a href="../nodes/thm.int-ring.html">ℤ 是交换整环</a> <span class="op">⟹</span> <a href="../nodes/thm.rat-ordered-field.html">ℚ 是有序域</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="set.cardinal.html">← 基数与等势</a><a href="./">目录 Atlas</a><a href="set.ordinal.html">序数与超限 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

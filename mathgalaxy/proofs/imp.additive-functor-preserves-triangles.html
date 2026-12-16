@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.additive-functor-preserves-triangles · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：加法函子 + 导出三角 ⟹ 加法函子保导出三角。证明。 导出三角的定义是「同构于某个映射锥三角」。逐条检查： F 保映射锥： M(f)^n = K^n+1 ⊕ L^n 而微分是分块矩阵 beginpmatrix -d^n+1 &amp; 0 f^n &amp; d^n endpmatrix 。 F…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.additive-functor-preserves-triangles.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.additive-functor-preserves-triangles</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.additive-functor-preserves-triangles</code></p>
+  <h1><a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.distinguished-triangle.html">导出三角</a> <span class="op">⟹</span> <a href="../nodes/prop.additive-functor-preserves-triangles.html">加法函子保导出三角</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.distinguished-triangle.html">导出三角</a> <span class="op">⟹</span> <a href="../nodes/prop.additive-functor-preserves-triangles.html">加法函子保导出三角</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.additive-functor.html">加法函子</a> <span class="an-en" lang="en">Additive functor</span> <code>def.additive-functor</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是两个<strong>预加性范畴</strong>。函子 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 叫<strong>加法函子</strong>，如果对每对 <span class="mx">$M, N \in \mathcal{C}$</span>，映射</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(M, N) \longrightarrow \operatorname{Hom}_{\mathcal{D}}(F(M), F(N)), \qquad f \longmapsto F(f)$$</div><p>是<strong>阿贝尔群同态</strong>（即保加法、保 <span class="mx">$0$</span>）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.distinguished-triangle.html">导出三角</a> <span class="an-en" lang="en">Distinguished Triangle</span> <code>def.distinguished-triangle</code>
+  <div class="an-stm"><p><span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中的<strong>导出三角</strong>是形状为</p><div class="mx mx-d">$$K \longrightarrow L \longrightarrow M \longrightarrow K[1]$$</div><p>的图。它叫<strong>导出的</strong>，如果它在 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中同构于某个映射锥三角</p><div class="mx mx-d">$$K \xrightarrow{\ f\ } L \longrightarrow M(f) \longrightarrow K[1]$$</div><p>三角之间的<strong>态射</strong>是一族映射 <span class="mx">$(u, v, w, u[1])$</span>，使所有方块交换。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.additive-functor-preserves-triangles.html">加法函子保导出三角</a> <span class="an-en" lang="en">Additive Functors Preserve Distinguished Triangles</span> <code>prop.additive-functor-preserves-triangles</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 是加法范畴之间的<strong>加法函子</strong>。若</p><div class="mx mx-d">$$K^{\bullet} \longrightarrow L^{\bullet} \longrightarrow M^{\bullet} \longrightarrow K^{\bullet}[1]$$</div><p>是 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中的<strong>导出三角</strong>，则</p><div class="mx mx-d">$$FK^{\bullet} \longrightarrow FL^{\bullet} \longrightarrow FM^{\bullet} \longrightarrow FK^{\bullet}[1]$$</div><p>是 <span class="mx">$\mathbf{K}(\mathcal{C}')$</span> 中的导出三角。（<span class="mx">$F$</span> 逐项作用在复形上。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 导出三角的定义是「同构于某个映射锥三角」。逐条检查：</p><ul><li><strong><span class="mx">$F$</span> 保映射锥</strong>：<span class="mx">$M(f)^{n} = K^{n+1} \oplus L^{n}$</span> 而微分是分块矩阵 <span class="mx">$\begin{pmatrix} -d^{n+1} &amp; 0 \\ f^{n} &amp; d^{n} \end{pmatrix}$</span>。</li></ul><p><span class="mx">$F$</span> 加法，故保有限双积（<span class="mx">$F(K^{n+1}\oplus L^{n}) = FK^{n+1}\oplus FL^{n}$</span>）✓，而分块矩阵的两个条件（与微分交换、左上取 <span class="mx">$-d$</span>）都是等式，逐项被 <span class="mx">$F$</span> 保持 ✓。</p><p>于是 <span class="mx">$F(M(f)) \cong M(Ff)$</span> ✓。</p><ul><li><strong><span class="mx">$F$</span> 保平移</strong>：<span class="mx">$F(K[1]) = F(K)[1]$</span>（逐项作用与指标无关）✓。</li><li><strong><span class="mx">$F$</span> 保同构与同伦类</strong>：<span class="mx">$F$</span> 是函子，把同构送到同构、把 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 的态射送到 <span class="mx">$\mathbf{K}(\mathcal{C}')$</span> 的态射 ✓。</li></ul><p>于是任何导出三角（<span class="mx">$\cong$</span> 某个映射锥三角）被 <span class="mx">$F$</span> 送到 <span class="mx">$\cong$</span> <span class="mx">$F$</span> 的映射锥三角，仍是导出三角 ✓。 ⚠️ 这里<strong>必须</strong>用加法性：非加法函子不保双积，<span class="mx">$F(K^{n+1}\oplus L^{n}) \ne FK^{n+1}\oplus FL^{n}$</span>，论证立刻断掉。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.additive-functor-preserves-triangles">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.additive-functor-preserves-triangles.html#e-imp.additive-functor-preserves-triangles">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.additive-functor-preserves-triangles.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

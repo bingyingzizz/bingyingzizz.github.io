@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两侧有界过滤复形给出谱序列 双复形给出谱序列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：过滤复形给出谱序列 ⟹ 双复形给出谱序列。在全复形 K^n = ⨁p+q=n K^p,q 上取逐列过滤 F^pK^n := ⨁i+j=n, i ≥ p K^i,j （ p 越大剩下的越少，所以这是递降过滤）✓。 两侧有界： p 小于两个方向的下界时 F^pK^n = K^n 、大于…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.filt-bicss.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.spectral.html#proofs">过滤与谱序列</a><span class="sep">›</span><span aria-current="page">imp-link.filt-bicss</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.filt-bicss</code></p>
+  <h1>两侧有界过滤复形给出谱序列 <span class="mx">$\implies$</span> 双复形给出谱序列</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.filtered-complex-spectral.html">过滤复形给出谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.bicomplex-spectral.html">双复形给出谱序列</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.filtered-complex-spectral.html">过滤复形给出谱序列</a> <span class="an-en" lang="en">A filtered complex gives a spectral sequence</span> <code>thm.filtered-complex-spectral</code>
+  <div class="an-stm"><p>设 <span class="mx">$K^{\bullet}$</span> 是<strong>带过滤</strong>的复形（递降过滤 <span class="mx">$F^{p}K^{\bullet}$</span>），且<strong>两侧有界</strong>（对每个 <span class="mx">$n$</span>：<span class="mx">$p \ll 0$</span> 时 <span class="mx">$F^{p}K^{n} = K^{n}$</span>，且 <span class="mx">$p \gg 0$</span> 时 <span class="mx">$F^{p}K^{n} = 0$</span> —— 只有前者不够，<span class="mx">$Z^{p,q}_{r}$</span> 的稳定靠后者）。则存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{0} = \operatorname{Gr}^{p}K^{p+q} \;\Longrightarrow\; H^{p+q}(K^{\bullet}).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.bicomplex-spectral.html">双复形给出谱序列</a> <span class="an-en" lang="en">A bicomplex gives a spectral sequence</span> <code>prop.bicomplex-spectral</code>
+  <div class="an-stm"><p>设 <span class="mx">$K^{\bullet,\bullet}$</span> 是双复形，且在<strong>两个方向上都下有界</strong>。则存在谱序列</p><div class="mx mx-d">$$E^{0}_{p,q} \;=\; K^{p,q} \;\Longrightarrow\; H^{p+q}(K^{\bullet}),$$</div><p>其中 <span class="mx">$K^{\bullet}$</span> 是<strong>全复形</strong> <span class="mx">$K^{n} := \bigoplus_{p+q=n} K^{p,q}$</span>，微分为 <span class="mx">$d + d'$</span>（带符号）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>在全复形 <span class="mx">$K^{n} = \bigoplus_{p+q=n} K^{p,q}$</span> 上取<strong>逐列过滤</strong></p><div class="mx mx-d">$$F^{p}K^{n} \;:=\; \bigoplus_{i+j=n,\ i \ge p} K^{i,j}$$</div><p>（<span class="mx">$p$</span> 越大剩下的越少，所以这是<strong>递降</strong>过滤）✓。 <strong>两侧有界</strong>：<span class="mx">$p$</span> 小于两个方向的下界时 <span class="mx">$F^{p}K^{n} = K^{n}$</span>、大于上界时 <span class="mx">$F^{p}K^{n} = 0$</span> ✓，于是这个过滤两侧有界，可以套「两侧有界过滤复形给出谱序列」✓。 <strong>识别第 <span class="mx">$0$</span> 页</strong>：<span class="mx">$\operatorname{Gr}^{p}K^{p+q} = F^{p}K^{p+q}/F^{p+1}K^{p+q} = K^{p,q}$</span> ✓，所以 <span class="mx">$E^{0}_{p,q} = K^{p,q}$</span> ✓。 <strong>收敛</strong>：那条定理直接给出 <span class="mx">$E^{0}_{p,q} \implies H^{p+q}(K^{\bullet})$</span> ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.filt-bicss">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.bicomplex-spectral.html#e-imp-link.filt-bicss">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.spectral.html#proofs">过滤与谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.filt-bicss.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lebesgue 集 + 可缩条件 一般族的微分定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lebesgue 集几乎处处 + 可缩族 ⟹ 可缩族的微分定理。设 x ∈ Lf ， {Er} 可缩地趋于 x ，即 Er ⊆ B(x, r) 且 m(Er) α· m(B(x, r)) 。 ① 关键估计（一行）。 因为 Er ⊆ B(x, r) ，把积分域放大到球上只会变大；再用…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.differentiation-general.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.differentiation.html#proofs">微分定理</a><span class="sep">›</span><span aria-current="page">imp.differentiation-general</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.differentiation-general</code></p>
+  <h1>Lebesgue 集 + 可缩条件 <span class="mx">$\implies$</span> 一般族的微分定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a> <span class="op">+</span> <a href="../nodes/def.shrinks-nicely.html">可缩族</a> <span class="op">⟹</span> <a href="../nodes/thm.differentiation-general.html">可缩族的微分定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a> <span class="an-en" lang="en">The Lebesgue set has full measure</span> <code>thm.lebesgue-set-full</code>
+  <div class="an-stm"><p>若 <span class="mx">$f \in L^1_{loc}$</span>，则</p><div class="mx mx-d">$$m(L_f^c) = 0$$</div><p>即：<strong>几乎每个点都是 Lebesgue 点</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.shrinks-nicely.html">可缩族</a> <span class="an-en" lang="en">Shrinking</span> <code>def.shrinks-nicely</code>
+  <div class="an-stm"><p><span class="mx">$\mathbb{R}^n$</span> 的一族 Borel 子集 <span class="mx">$\{E_r\}_{r &gt; 0}$</span> 叫<strong>可缩地趋于 <span class="mx">$x$</span></strong>，当且仅当</p><p><span class="mx">$\cdot$</span> <span class="mx">$E_r \subseteq B(x, r)$</span> 对每个 <span class="mx">$r$</span> 成立； <span class="mx">$\cdot$</span> 存在 <span class="mx">$\alpha &gt; 0$</span>，使 <span class="mx">$m(E_r) &gt; \alpha\cdot m(B(x, r))$</span> 对一切 <span class="mx">$r$</span> 成立。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.differentiation-general.html">可缩族的微分定理</a> <span class="an-en" lang="en">Lebesgue differentiation theorem for contractible families</span> <code>thm.differentiation-general</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>，<span class="mx">$x \in L_f$</span>。则对<strong>每一个</strong>可缩地趋于 <span class="mx">$x$</span> 的族 <span class="mx">$\{E_r\}_{r&gt;0}$</span>：</p><div class="mx mx-d">$$\lim_{r\to0} \frac{1}{m(E_r)} \int_{E_r} |f(y) - f(x)| dy = 0, $$</div><div class="mx mx-d">$$\lim_{r\to0} \frac{1}{m(E_r)} \int_{E_r} f(y) dy = f(x)$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$x \in L_f$</span>，<span class="mx">$\{E_r\}$</span> 可缩地趋于 <span class="mx">$x$</span>，即 <span class="mx">$E_r \subseteq B(x, r)$</span> 且 <span class="mx">$m(E_r) &gt; \alpha\cdot m(B(x, r))$</span>。</p><p><strong>① 关键估计（一行）。</strong> 因为 <span class="mx">$E_r \subseteq B(x, r)$</span>，把积分域放大到球上只会变大；再用 <span class="mx">$m(E_r) &gt; \alpha m(B(x, r))$</span> 把分母换小：</p><div class="mx mx-d">$$\frac{1}{m(E_r)} \int_{E_r} |f(y) - f(x)| dy \le \frac{1}{m(E_r)} \int_{B(x, r)} |f(y) - f(x)| dy \le (1/\alpha)\cdot m(B(x, r)) \int_{B(x, r)} |f(y) - f(x)| dy$$</div><p><strong>② 收尾。</strong> 由 <span class="mx">$x \in L_f$</span> 的定义，最右边当 <span class="mx">$r \to 0$</span> 时趋于 0。故第一个极限为 0。</p><p><strong>③ 第二个极限。</strong> 由</p><div class="mx mx-d">$$| \frac{1}{m(E_r)} \int_{E_r} f - f(x) | \le \frac{1}{m(E_r)} \int_{E_r} |f(y) - f(x)| dy \to 0$$</div><p>即得 <span class="mx">$\frac{1}{m(E_r)} \int_{E_r} f dy \to f(x)$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>全部难度都被「把 L_f 的定义写成 <span class="mx">$\int|f(y) - f(x)|$</span>」吸收掉了 —— 这也解释了为什么定义要那么写。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.differentiation-general">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.differentiation-general.html#e-imp.differentiation-general">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.differentiation.html#proofs">微分定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.differentiation-general.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

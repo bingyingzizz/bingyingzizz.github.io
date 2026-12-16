@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>构造双射 轨道–稳定子 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：群作用 + Lagrange 定理 ⟹ 轨道–稳定子定理。第一步： Gx 是子群。 e ∈ Gx ；若 g, h ∈ Gx ，则 (gh)· x = g·(h· x) = g · x = x ，故 gh ∈ Gx ； 又 g · x = x 两边作用 g^-1 得 x = g^-1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.orbit-stabilizer.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.group-action.html#proofs">群作用与置换</a><span class="sep">›</span><span aria-current="page">imp.orbit-stabilizer</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.orbit-stabilizer</code></p>
+  <h1>构造双射 <span class="mx">$G/G_x \to Gx$</span> <span class="mx">$\implies$</span> 轨道–稳定子</h1>
+  <p class="pf-rel big"><a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-action.html">群作用</a> <span class="an-en" lang="en">Group action</span> <code>def.group-action</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群、<span class="mx">$X$</span> 是集合。<span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<strong>（左）作用</strong>是一个映射</p><div class="mx mx-d">$$\alpha : G \times X \to X, \qquad (g, x) \mapsto g \cdot x$$</div><p>满足两条：</p><ul><li><span class="mx">$e \cdot x = x$</span> 对一切 <span class="mx">$x \in X$</span>；</li><li><span class="mx">$(gh) \cdot x = g \cdot (h \cdot x)$</span> 对一切 <span class="mx">$g, h \in G$</span>、<span class="mx">$x \in X$</span>。</li></ul><p>轨道与稳定子分别单独成节点，见 <a class="pn-xlink" data-xlink="def.orbit" href="#" title="def.orbit">轨道</a> 与 <a class="pn-xlink" data-xlink="def.stabilizer" href="#" title="def.stabilizer">稳定子</a>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="an-en" lang="en">Lagrange's theorem</span> <code>thm.lagrange</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群、<span class="mx">$H \le G$</span>。对 <span class="mx">$g \in G$</span> 记<strong>左陪集</strong> <span class="mx">$gH := \{\, gh : h \in H \,\}$</span>。则左陪集构成 <span class="mx">$G$</span> 的一个划分，每个左陪集与 <span class="mx">$H$</span> 等势，于是</p><div class="mx mx-d">$$|G| = [G : H] \cdot |H|, \qquad |H| \mid |G|$$</div><p>其中 <span class="mx">$[G : H] := |G|/|H|$</span> 叫 <span class="mx">$H$</span> 在 <span class="mx">$G$</span> 中的<strong>指数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> <span class="an-en" lang="en">Orbit-stabiliser theorem</span> <code>thm.orbit-stabilizer</code>
+  <div class="an-stm"><p>设有限群 <span class="mx">$G$</span> 作用在集合 <span class="mx">$X$</span> 上，<span class="mx">$x \in X$</span>。则 <span class="mx">$\operatorname{Stab}(x) \le G$</span> 且</p><div class="mx mx-d">$$\bigl| \operatorname{Orb}(x) \bigr| = [G : \operatorname{Stab}(x)] = \frac{|G|}{|\operatorname{Stab}(x)|}$$</div><p>特别地 <span class="mx">$|\operatorname{Orb}(x)|$</span> 整除 <span class="mx">$|G|$</span>，且</p><div class="mx mx-d">$$|G| = \bigl| \operatorname{Orb}(x) \bigr| \cdot \bigl| \operatorname{Stab}(x) \bigr|$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：<span class="mx">$G_x$</span> 是子群。</strong> <span class="mx">$e \in G_x$</span>；若 <span class="mx">$g, h \in G_x$</span>，则 <span class="mx">$(gh)\cdot x = g\cdot(h\cdot x) = g \cdot x = x$</span>，故 <span class="mx">$gh \in G_x$</span>；</p><p>又 <span class="mx">$g \cdot x = x$</span> 两边作用 <span class="mx">$g^{-1}$</span> 得 <span class="mx">$x = g^{-1}\cdot x$</span>，故 <span class="mx">$g^{-1} \in G_x$</span>。</p><p><strong>第二步：映射 <span class="mx">$\varphi : G/G_x \to Gx$</span>，<span class="mx">$g G_x \mapsto g \cdot x$</span> 良定义。</strong> 若 <span class="mx">$g' \in gG_x$</span>，写 <span class="mx">$g' = g h$</span>（<span class="mx">$h \in G_x$</span>），则 <span class="mx">$g'\cdot x = g\cdot(h\cdot x) = g \cdot x$</span> —— 与代表元无关。</p><p><strong>第三步：<span class="mx">$\varphi$</span> 是双射。</strong> 满：<span class="mx">$Gx$</span> 的元素按定义就是 <span class="mx">$g\cdot x$</span>。</p><p>单：若 <span class="mx">$g\cdot x = g'\cdot x$</span>，则 <span class="mx">$(g^{-1}g')\cdot x = g^{-1}\cdot(g'\cdot x) = g^{-1}\cdot(g\cdot x) = x$</span>，故 <span class="mx">$g^{-1}g' \in G_x$</span>，即 <span class="mx">$g' \in gG_x$</span>，两个陪集相同。</p><p><strong>第四步：取基数。</strong> 由第三步与 Lagrange（<a class="pn-xlink" data-xlink="thm.lagrange" href="#" title="thm.lagrange">Lagrange 定理</a>），</p><div class="mx mx-d">$$|\operatorname{Orb}(x)| = |G/G_x| = [G : G_x] = \frac{|G|}{|G_x|}$$</div><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 这个双射值得单独记住：<strong>「轨道里的点」与「稳定子的陪集」是一回事</strong>。它把几何（点集）翻译成了代数（陪集），后面所有轨道计数都是这一句的算术化。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.orbit-stabilizer">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.orbit-stabilizer.html#e-imp.orbit-stabilizer">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.group-action.html#proofs">群作用与置换 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.orbit-stabilizer.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

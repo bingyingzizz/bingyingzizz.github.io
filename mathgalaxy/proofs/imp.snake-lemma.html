@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.snake-lemma · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：阿贝尔范畴 + 等化子 / 余等化子 + 像 / 余像 ⟹ 蛇引理。δ 怎么造（只用泛性质）。 设 k : K →tail C 是 c 的核，把 g 沿 k 拉回得 P := B ×C K 与投影 p : P → B 、 q : P → K ： g f = 0 经拉回性质给出唯一的…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.snake-lemma.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴</a><span class="sep">›</span><span aria-current="page">imp.snake-lemma</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.snake-lemma</code> · <span class="sk">skeleton</span></p>
+  <h1><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> <span class="op">+</span> <a href="../nodes/def.image.html">像 / 余像</a> <span class="op">⟹</span> <a href="../nodes/thm.snake-lemma.html">蛇引理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> <span class="op">+</span> <a href="../nodes/def.image.html">像 / 余像</a> <span class="op">⟹</span> <a href="../nodes/thm.snake-lemma.html">蛇引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="an-en" lang="en">Abelian category</span> <code>def.abelian-category</code>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> <span class="an-en" lang="en">Equalizer and coequalizer</span> <code>def.equalizer</code>
+  <div class="an-stm"><p>平行对 <span class="mx">$f, g : X \rightrightarrows Y$</span> 的极限叫<strong>等化子</strong>，记 <span class="mx">$\operatorname{eq}(f,g) = \ker(f,g)$</span>；余极限叫<strong>余等化子</strong>，记 <span class="mx">$\operatorname{coker}(f,g)$</span>。它们接成</p><div class="mx mx-d">$$\ker(f,g) \longrightarrow X \overset{f}{\underset{g}{\rightrightarrows}} Y \longrightarrow \operatorname{coker}(f,g)$$</div><p>且中间的 <span class="mx">$\ker(f,g) \to X$</span> 是单态射、右端的 <span class="mx">$Y \to \operatorname{coker}(f,g)$</span> 是满态射。这一段叫<strong>左正合</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.image.html">像 / 余像</a> <span class="an-en" lang="en">Image and coimage</span> <code>def.image</code>
+  <div class="an-stm"><p>态射 <span class="mx">$f : X \to Y$</span> 的<strong>像</strong> <span class="mx">$\operatorname{im} f$</span> 是 <span class="mx">$Y$</span> 的一个子对象，它在一切分解 <span class="mx">$f : X \to I \rightarrowtail Y$</span> 组成的范畴中是<strong>始对象</strong>（即：任何别的分解都唯一地穿过它）。</p><p>对偶地，<span class="mx">$\operatorname{coim} f$</span> 是分解 <span class="mx">$X \twoheadrightarrow I \to Y$</span> 的余泛对象。</p><p>总有一个态射</p><div class="mx mx-d">$$\operatorname{coim} f \longrightarrow \operatorname{im} f$$</div><p>它是同构时，称 <span class="mx">$f$</span> 是<strong>严格的</strong>（strict）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/thm.snake-lemma.html">蛇引理</a> <span class="an-en" lang="en">Snake lemma</span> <code>thm.snake-lemma</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，下面这张交换图的两行都正合：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><span class="mx">$\delta$</span> 怎么造（只用泛性质）。</strong> 设 <span class="mx">$k : K \rightarrowtail C$</span> 是 <span class="mx">$c$</span> 的核，把 <span class="mx">$g$</span> 沿 <span class="mx">$k$</span> 拉回得 <span class="mx">$P := B \times_{C} K$</span> 与投影 <span class="mx">$p : P \to B$</span>、<span class="mx">$q : P \to K$</span>：</p><ol><li value="1"><span class="mx">$g f = 0$</span> 经拉回性质给出唯一的 <span class="mx">$u : A \to P$</span>；由 <span class="mx">$f = \ker g$</span> 单、<span class="mx">$g$</span> 满，得短正合列 <span class="mx">$0 \to A \xrightarrow{\;u\;} P \xrightarrow{\;q\;} K \to 0$</span>。</li><li value="2"><span class="mx">$g' b p = c\, g p = c\, k\, q = 0$</span>，故 <span class="mx">$b p$</span> 穿过 <span class="mx">$f' = \ker g'$</span>：存在唯一 <span class="mx">$\beta : P \to A'$</span> 使 <span class="mx">$f' \beta = b p$</span>。</li><li value="3"><span class="mx">$f' \beta u = b p u = b f = f' a$</span>，而 <span class="mx">$f'$</span> 单，故 <span class="mx">$\beta u = a$</span> —— 于是 <span class="mx">$\beta$</span> 与 <span class="mx">$A' \to \operatorname{coker} a$</span> 的复合把 <span class="mx">$u$</span> 杀掉，由 <span class="mx">$q = \operatorname{coker} u$</span> 的泛性质，存在唯一</li></ol><div class="mx mx-d">$$\delta : K \longrightarrow \operatorname{coker} a, \qquad \delta \circ q = (A' \to \operatorname{coker} a) \circ \beta.$$</div><p><strong>正合性</strong>同样逐步用核 / 余核的泛性质验证（关键一步是 <span class="mx">$\operatorname{im} u = \ker q$</span>），没有一步需要元素。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>骨架：<span class="mx">$\delta$</span> 的构造（拉回 + 泛性质）已给出；六处正合性（<span class="mx">$\ker c$</span> 到 <span class="mx">$\ker b$</span> 到 <span class="mx">$\ker a$</span>，再到 <span class="mx">$\operatorname{coker} a$</span>、<span class="mx">$\operatorname{coker} b$</span>、<span class="mx">$\operatorname{coker} c$</span>）的逐步验证尚未展开。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.snake-lemma">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.snake-lemma.html#e-imp.snake-lemma">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.snake-lemma.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

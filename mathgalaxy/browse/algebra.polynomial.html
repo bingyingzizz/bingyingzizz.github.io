@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多项式与因式分解（Polynomials and Factorization）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="多项式与因式分解 / Polynomials and Factorization：8 个概念。造出 K[x] 这套装置：多项式 → 带余除法（ K[x] 是欧几里得整环）→ 因式定理 → 代数基本定理（ ℂ 代数闭）→ 不可约多项式与唯一分解。它是特征多项式、有理标准型与 Galois 理论的共同地基。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.polynomial.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">多项式与因式分解</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>多项式与因式分解 <span lang="en">Polynomials and Factorization</span></h1>
+  <p class="lede">造出 <span class="mx">$K[x]$</span> 这套装置：多项式 → 带余除法（<span class="mx">$K[x]$</span> 是欧几里得整环）→ 因式定理 → **代数基本定理**（<span class="mx">$\mathbb{C}$</span> 代数闭）→ 不可约多项式与唯一分解。它是特征多项式、有理标准型与 Galois 理论的共同地基。</p>
+  <p class="at-meta"><code>algebra.polynomial</code> · 8 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=algebra.polynomial">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.polynomial">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.polynomial.html">一元多项式</a><span class="an-en" lang="en">Polynomials in one variable</span><code>def.polynomial</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域。<span class="mx">$K$</span> 上的一个<strong>一元多项式</strong>是形式表达式</p><div class="mx mx-d">$$f = a_0 + a_1 x + a_2 x^{2} + \cdots + a_n x^{n}, \qquad a_i \in K$$</div><p>（只有有限多项系数非零）；<span class="mx">$x$</span> 叫<strong>未定元</strong>，<span class="mx">$a_i$</span> 叫<strong>系数</strong>。</p><p>若最高次非零系数是 <span class="mx">$a_n \ne 0$</span>，称 <span class="mx">$f$</span> 的<strong>次数</strong>为 <span class="mx">$n$</span>，记 <span class="mx">$\deg f := n$</span>。零多项式不规定次数，非零常数多项式的次数为 <span class="mx">$0$</span>。<span class="mx">$a_n$</span> 叫<strong>首项系数</strong>；<span class="mx">$a_n = 1$</span> 时称 <span class="mx">$f$</span> 是<strong>首一</strong>的。</p><p>两个多项式<strong>相等</strong>当且仅当各次系数全相等 —— 「多项式」与「多项式函数」是两件事（见注释）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field.html">域</a></p>
+</li>
+<li class="an" id="def.polynomial-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.polynomial-ring.html">多项式环</a><span class="an-en" lang="en">Polynomial ring</span><code>def.polynomial-ring</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$K$</span> 上全体一元多项式构成的集合 <span class="mx">$K[x]$</span> 上定义</p><div class="mx mx-d">$$(f + g)_i := a_i + b_i, \qquad (fg)_i := \sum_{j=0}^{i} a_j\, b_{i-j}$$</div><p>（加法逐项、乘法是<strong>卷积</strong>）。则 <span class="mx">$K[x]$</span> 是交换含幺环，叫 <span class="mx">$K$</span> 上的<strong>多项式环</strong>，而且</p><div class="mx mx-d">$$\deg(fg) = \deg f + \deg g \qquad (f, g \ne 0)$$</div><p>由此 <span class="mx">$K[x]$</span> 是<strong>整环</strong>（无零因子）：<span class="mx">$fg = 0 \implies f = 0$</span> 或 <span class="mx">$g = 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.polynomial.html">一元多项式</a></p>
+</li>
+<li class="an" id="thm.division-algorithm">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.division-algorithm.html">带余除法</a><span class="an-en" lang="en">Division with remainder</span><code>thm.division-algorithm</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$f, g \in K[x]$</span>，<span class="mx">$g \ne 0$</span>。则存在<strong>唯一</strong>的 <span class="mx">$q, r \in K[x]$</span> 使</p><div class="mx mx-d">$$f = q\,g + r, \qquad \deg r &lt; \deg g$$</div><p>（<span class="mx">$r$</span> 叫<strong>余式</strong>，<span class="mx">$q$</span> 叫<strong>商</strong>；允许 <span class="mx">$r = 0$</span>。）</p><p>于是 <span class="mx">$K[x]$</span> 是<strong>欧几里得整环</strong>：存在「次数」这个满足 <span class="mx">$\deg r &lt; \deg g$</span> 的欧几里得函数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.polynomial.html">一元多项式</a> + <a href="../nodes/def.field.html">域</a> <a class="pf" href="../proofs/imp.division-algorithm.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.polynomial-ring.html">多项式环</a> · <a href="../nodes/def.euclidean-domain.html">Euclid 整环</a></p>
+</li>
+<li class="an" id="thm.factor-theorem">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.factor-theorem.html">因式定理与根</a><span class="an-en" lang="en">Factor theorem and roots</span><code>thm.factor-theorem</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in K[x]$</span>、<span class="mx">$a \in K$</span>。则</p><div class="mx mx-d">$$f(a) = 0 \iff (x - a) \text{ divides } f \ \text{ in } K[x]$$</div><p>即：存在 <span class="mx">$h \in K[x]$</span> 使 <span class="mx">$f = (x - a)\,h$</span>。此时称 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>根</strong>（零点）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.division-algorithm.html">带余除法</a> <a class="pf" href="../proofs/imp.factor-theorem.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.irreducible-poly">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.irreducible-poly.html">不可约多项式</a><span class="an-en" lang="en">Irreducible polynomial</span><code>def.irreducible-poly</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in K[x]$</span> 是非零、非单位（即 <span class="mx">$\deg f \ge 1$</span>）。称 <span class="mx">$f$</span> <strong>可约</strong>，当且仅当存在 <span class="mx">$g, h \in K[x]$</span> 满足</p><div class="mx mx-d">$$f = g\,h, \qquad \deg g \ge 1, \ \deg h \ge 1$$</div><p>否则称 <span class="mx">$f$</span> <strong>不可约</strong>（irreducible）。</p><p>等价说法：<span class="mx">$f$</span> 不可约 <span class="mx">$\iff$</span> <span class="mx">$f$</span> 在环 <span class="mx">$K[x]$</span> 里不能写成两个次数更小的非单位之积 <span class="mx">$\iff$</span> 主理想 <span class="mx">$(f)$</span> 是 <span class="mx">$K[x]$</span> 的<strong>极大理想</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.polynomial-ring.html">多项式环</a> · <a href="../nodes/def.maximal-ideal.html">极大理想</a> · <a href="../nodes/def.principal-ideal.html">主理想</a></p>
+</li>
+<li class="an" id="prop.root-bound">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.root-bound.html">根的个数不超过次数</a><span class="an-en" lang="en">A polynomial has at most as many roots as its degree</span><code>prop.root-bound</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in K[x]$</span> 是非零多项式，<span class="mx">$\deg f = n$</span>。则 <span class="mx">$f$</span> 在 <span class="mx">$K$</span> 中至多有 <span class="mx">$n$</span> 个根（互不相同的根）。</p><p>更精确地（用<strong>重数</strong>）：存在 <span class="mx">$a_1, \ldots, a_m \in K$</span>（互异）与正整数 <span class="mx">$e_1, \ldots, e_m$</span> 使</p><div class="mx mx-d">$$f = (x - a_1)^{e_1} \cdots (x - a_m)^{e_m}\, h, \qquad h(a_i) \ne 0 \ \text{for all } i$$</div><p>此时 <span class="mx">$e_1 + \cdots + e_m \le n$</span>（<span class="mx">$e_i$</span> 叫根 <span class="mx">$a_i$</span> 的<strong>重数</strong>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <a class="pf" href="../proofs/imp.root-bound.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.poly-ufd">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.poly-ufd.html">K[x] 是唯一分解整环</a><span class="an-en" lang="en">K[x] is a unique factorisation domain</span><code>thm.poly-ufd</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域。则每个非零、非单位的多项式 <span class="mx">$f \in K[x]$</span> 都可以写成有限多个不可约多项式的乘积</p><div class="mx mx-d">$$f = c\, p_1 p_2 \cdots p_r, \qquad c \in K^{\times},\ p_i \text{ monic irreducible}$$</div><p>而且分解<strong>唯一</strong>到顺序与常数因子：若 <span class="mx">$f = c' q_1 \cdots q_s$</span> 是另一种这样的分解，则 <span class="mx">$r = s$</span> 且存在置换 <span class="mx">$\sigma$</span> 使 <span class="mx">$p_i = q_{\sigma(i)}$</span>（当然 <span class="mx">$c = c'$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.division-algorithm.html">带余除法</a> <a class="pf" href="../proofs/imp.poly-ufd.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> · <a href="../nodes/def.ufd.html">唯一分解整环</a></p>
+</li>
+<li class="an" id="thm.fundamental-algebra">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.fundamental-algebra.html">代数基本定理</a><span class="an-en" lang="en">Fundamental theorem of algebra</span><code>thm.fundamental-algebra</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>每个次数 <span class="mx">$\ge 1$</span> 的复系数多项式 <span class="mx">$p \in \mathbb{C}[z]$</span> 都有复根。等价地：</p><ul><li><span class="mx">$\mathbb{C}$</span> 是<strong>代数闭域</strong>：<span class="mx">$\mathbb{C}[z]$</span> 中不可约多项式恰好是那些一次多项式；</li><li>每个 <span class="mx">$p \ne 0$</span> 都可以唯一地写成</li></ul><div class="mx mx-d">$$p(z) = c\,(z - z_1)^{e_1} \cdots (z - z_m)^{e_m}, \qquad c \in \mathbb{C}^{\times}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.evt.html">最值定理</a> + <a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <a class="pf" href="../proofs/imp.fundamental-algebra.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.liouville.html">Liouville 定理</a> <a class="pf" href="../proofs/imp.liouville-fa.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.division-algorithm.html">imp.division-algorithm</a> <span class="pf-rel"><a href="../nodes/def.polynomial.html">一元多项式</a> <span class="op">+</span> <a href="../nodes/def.field.html">域</a> <span class="op">⟹</span> <a href="../nodes/thm.division-algorithm.html">带余除法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.factor-theorem.html">imp.factor-theorem</a> <span class="pf-rel"><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.factor-theorem.html">因式定理与根</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.root-bound.html">imp.root-bound</a> <span class="pf-rel"><a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <span class="op">⟹</span> <a href="../nodes/prop.root-bound.html">根的个数不超过次数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fundamental-algebra.html">imp.fundamental-algebra</a> <span class="pf-rel"><a href="../nodes/thm.evt.html">最值定理</a> <span class="op">+</span> <a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <span class="op">⟹</span> <a href="../nodes/thm.fundamental-algebra.html">代数基本定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.poly-ufd.html">imp.poly-ufd</a> <span class="pf-rel"><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.poly-ufd.html">K[x] 是唯一分解整环</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.liouville-fa.html">imp.liouville-fa</a> <span class="pf-rel"><a href="../nodes/thm.liouville.html">Liouville 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.fundamental-algebra.html">代数基本定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.matrix.html">← 矩阵与行列式</a><a href="./">目录 Atlas</a><a href="algebra.linmap.html">线性映射与秩 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

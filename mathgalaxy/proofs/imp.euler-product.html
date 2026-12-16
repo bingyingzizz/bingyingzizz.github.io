@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.euler-product · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：黎曼 ζ 函数 + 素数 + 几何级数 + 绝对收敛 ⟹ Euler 乘积。证明（这是本图少见的完整短证明）：对单个素数，几何级数在 |p^-s| = p^-σ &lt; 1 时收敛，给出 frac11 - p^-s = ∑k ≥ 0 p^-ks. 把前 N 个素数的这些级数相乘（绝对收…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.euler-product.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.euler-product</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.euler-product</code></p>
+  <h1><a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> <span class="op">+</span> <a href="../nodes/def.prime.html">素数</a> <span class="op">+</span> <a href="../nodes/thm.geometric-series.html">几何级数</a> <span class="op">+</span> <a href="../nodes/def.absolute-convergence.html">绝对收敛</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-product.html">Euler 乘积</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> <span class="op">+</span> <a href="../nodes/def.prime.html">素数</a> <span class="op">+</span> <a href="../nodes/thm.geometric-series.html">几何级数</a> <span class="op">+</span> <a href="../nodes/def.absolute-convergence.html">绝对收敛</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-product.html">Euler 乘积</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> <span class="an-en" lang="en">Riemann zeta function</span> <code>def.riemann-zeta</code>
+  <div class="an-stm"><p>对 <span class="mx">$\operatorname{Re} s &gt; 1$</span> 定义</p><div class="mx mx-d">$$\zeta(s) := \sum_{n=1}^{\infty} \frac{1}{n^{s}} = \sum_{n=1}^{\infty} e^{-s\log n}.$$</div><p>这个级数在该半平面上<strong>绝对收敛且内闭一致收敛</strong>，所以 <span class="mx">$\zeta$</span> 在 <span class="mx">$\{\operatorname{Re} s &gt; 1\}$</span> 上全纯。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.prime.html">素数</a> <span class="an-en" lang="en">Prime number</span> <code>def.prime</code>
+  <div class="an-stm"><p>大于 <span class="mx">$1$</span> 的整数 <span class="mx">$p$</span> 叫<strong>素数</strong>，若它的正因数只有 <span class="mx">$1$</span> 与 <span class="mx">$p$</span> 本身。大于 <span class="mx">$1$</span> 且不是素数的整数叫<strong>合数</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.geometric-series.html">几何级数</a> <span class="an-en" lang="en">Geometric series</span> <code>thm.geometric-series</code>
+  <div class="an-stm"><p>设 <span class="mx">$q \in \mathbb{R}$</span>。则级数 <span class="mx">$\sum_{n=0}^{\infty} q^{n}$</span> 收敛<strong>当且仅当</strong> <span class="mx">$|q| &lt; 1$</span>；此时</p><div class="mx mx-d">$$\sum_{n=0}^{\infty} q^{n} = \frac{1}{1 - q}.$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.absolute-convergence.html">绝对收敛</a> <span class="an-en" lang="en">Absolute convergence</span> <code>def.absolute-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{a_n\} \subseteq \mathbb{R}$</span>（或 <span class="mx">$\mathbb{C}$</span>）。称级数 <span class="mx">$\sum a_n$</span> <strong>绝对收敛</strong>，当且仅当非负项级数</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} |a_n|$$</div><p>收敛。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.euler-product.html">Euler 乘积</a> <span class="an-en" lang="en">Euler product</span> <code>thm.euler-product</code>
+  <div class="an-stm"><p>对 <span class="mx">$\operatorname{Re} s &gt; 1$</span>，</p><div class="mx mx-d">$$\zeta(s) \;=\; \prod_{p\ \text{素数}} \frac{1}{1 - p^{-s}},$$</div><p>右端的无穷乘积绝对收敛。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（这是本图少见的完整短证明）</strong>：对单个素数，几何级数在 <span class="mx">$|p^{-s}| = p^{-\sigma} &lt; 1$</span> 时收敛，给出</p><div class="mx mx-d">$$\frac{1}{1 - p^{-s}} = \sum_{k \ge 0} p^{-ks}.$$</div><p>把<strong>前 <span class="mx">$N$</span> 个素数</strong>的这些级数相乘（绝对收敛，可以任意重排）得</p><div class="mx mx-d">$$\prod_{p \le N} \frac{1}{1 - p^{-s}} = \sum_{n \in S_{N}} n^{-s},$$</div><p>其中 <span class="mx">$S_{N}$</span> 是「素因子全 <span class="mx">$\le N$</span>」的正整数全体。令 <span class="mx">$N \to \infty$</span>：<span class="mx">$\sum_{n \notin S_{N}} |n^{-s}| \le \sum_{n &gt; N} n^{-\sigma} \to 0$</span>，于是左边趋于 <span class="mx">$\zeta(s)$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.euler-product">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.euler-product.html#e-imp.euler-product">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.euler-product.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

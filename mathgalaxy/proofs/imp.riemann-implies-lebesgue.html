@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lebesgue 判据 Riemann 积分是 Lebesgue 积分的特例 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可积 ⟺ 不连续点零测 + 可积 / L¹ ⟹ Riemann 可积蕴含 Lebesgue 可积。设 f 在 [a, b] 上有界且 Riemann 可积。 可测性：Riemann 可积给出上、下简单函数序列 φn := ∑i mi χIi, ψn := ∑i Mi χIi （对一…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.riemann-implies-lebesgue.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.riemann.html#proofs">Riemann 积分</a><span class="sep">›</span><span aria-current="page">imp.riemann-implies-lebesgue</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.riemann-implies-lebesgue</code></p>
+  <h1>Lebesgue 判据 <span class="mx">$\implies$</span> Riemann 积分是 Lebesgue 积分的特例</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a> <span class="op">+</span> <a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">⟹</span> <a href="../nodes/prop.riemann-implies-lebesgue.html">Riemann 可积蕴含 Lebesgue 可积</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a> <span class="an-en" lang="en">Lebesgue Criterion for Riemann Integrability</span> <code>thm.riemann-lebesgue-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : [a, b] \to \mathbb{R}$</span> 有界，记 <span class="mx">$D$</span> 为 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上的<strong>不连续点</strong>全体。则 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上 Riemann 可积，当且仅当 <span class="mx">$D$</span> 是 Lebesgue 零测集，即</p><div class="mx mx-d">$$m(D) = 0$$</div><p>（<span class="mx">$m$</span> 是 <span class="mx">$\mathbb{R}$</span> 上的 Lebesgue 测度；零测集 = 可以被可数多个区间覆盖、且这些区间长度之和任意小。）</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="an-en" lang="en">Integrable</span> <code>def.integrable</code>
+  <div class="an-stm"><p>实值可测 <span class="mx">$f$</span> <strong>可积</strong>，当且仅当 <span class="mx">$\int f^+ &lt; \infty$</span> 且 <span class="mx">$\int f^- &lt; \infty$</span>。等价地，<span class="mx">$f$</span> 可积当且仅当 <span class="mx">$|f|$</span> 的积分有限：</p><p><span class="mx">$f$</span> <strong>可积</strong> <span class="mx">$\iff \int |f| d\mu &lt; \infty$</span></p><p>复值可测 <span class="mx">$f$</span> 可积，当且仅当 <span class="mx">$\int |f| d\mu &lt; \infty$</span>。可积函数全体记作 <span class="mx">$L^1$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.riemann-implies-lebesgue.html">Riemann 可积蕴含 Lebesgue 可积</a> <span class="an-en" lang="en">Riemann Integrability Implies Lebesgue Integrability</span> <code>prop.riemann-implies-lebesgue</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : [a, b] \to \mathbb{R}$</span> 有界且 Riemann 可积。则 <span class="mx">$f$</span> 关于 Lebesgue 测度可测，且 Lebesgue 可积，并且两个积分相等：</p><div class="mx mx-d">$$\int_{[a, b]} f\,dm = \int_a^b f$$</div><p>反过来不成立：存在 Lebesgue 可积而 Riemann 不可积的函数（例如 Dirichlet 函数）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界且 Riemann 可积。</p><ol><li value="1"><strong>可测性</strong>：Riemann 可积给出上、下简单函数序列</li></ol><div class="mx mx-d">$$\varphi_n := \sum_i m_i \chi_{I_i}, \qquad \psi_n := \sum_i M_i \chi_{I_i}$$</div><p>（对一列模趋于零的分割），满足 <span class="mx">$\varphi_n \le f \le \psi_n$</span> 且 <span class="mx">$\int (\psi_n - \varphi_n) = U(f, P_n) - L(f, P_n) \to 0$</span>（这里 <span class="mx">$\int$</span> 是 Lebesgue 积分，对简单函数与 Riemann 积分一致）。</p><p>于是 <span class="mx">$f$</span> 是简单函数的上确界，因而可测。</p><ol><li value="2"><strong>两个积分相等</strong>：<span class="mx">$\int \varphi_n \to \int_a^b f$</span>（Riemann 侧，由下和的性质），而 <span class="mx">$\varphi_n \uparrow \bar{f} \le f$</span> 点态单调上升，由单调收敛定理 <span class="mx">$\int \varphi_n \to \int \bar{f}$</span>，其中 <span class="mx">$\bar{f} := \sup_n \varphi_n$</span>。</li></ol><p>两式比较得 <span class="mx">$\int \bar{f} = \int_a^b f$</span>。</p><ol><li value="3">同理对上简单函数 <span class="mx">$\psi_n$</span> 用控制收敛（或单调下降）得 <span class="mx">$\int \underline{f} = \int_a^b f$</span>，其中 <span class="mx">$\underline{f} := \inf_n \psi_n$</span>。</li><li value="4">由 <span class="mx">$\underline{f} \le f \le \bar{f}$</span> 与两者积分相等，得 <span class="mx">$f = \bar{f}$</span> a.e.，于是 <span class="mx">$f$</span> Lebesgue 可积且 <span class="mx">$\int_{[a, b]} f\,dm = \int_a^b f$</span>。</li></ol><p>反之：Dirichlet 函数 Lebesgue 可积（积分为 <span class="mx">$0$</span>）而 Riemann 不可积（见「哪些函数可积」），故不反向成立。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 1 步里「两个积分对简单函数一致」是可以直接验算的：简单函数的 Lebesgue 积分就是 <span class="mx">$\sum c_j m(E_j)$</span>，而 <span class="mx">$E_j$</span> 是有限个区间之并、<span class="mx">$m(E_j)$</span> 就是长度之和 —— 与 Riemann 侧逐段求和相同。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.riemann-implies-lebesgue">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.riemann-implies-lebesgue.html#e-imp.riemann-implies-lebesgue">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.riemann.html#proofs">Riemann 积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.riemann-implies-lebesgue.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拓扑阿贝尔群（Topological Abelian Groups）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="拓扑阿贝尔群 / Topological Abelian Groups：13 个概念。造出「拓扑阿贝尔群 → 凝聚态阿贝尔群」这条通道：关联凝聚态群（保所有极限）→ 连续同态即内部 Hom → 正合列的搬运 → Pontryagin 对偶 → 局部紧阿贝尔群不是阿贝尔范畴。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cond.topo.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#condensed">凝聚态数学</a><span class="sep">›</span><span aria-current="page">拓扑阿贝尔群</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1F8A70">
+  <p class="eyebrow">凝聚态数学 · Condensed Mathematics · 星团 cluster</p>
+  <h1>拓扑阿贝尔群 <span lang="en">Topological Abelian Groups</span></h1>
+  <p class="lede">造出「拓扑阿贝尔群 → 凝聚态阿贝尔群」这条通道：关联凝聚态群（保所有极限）→ 连续同态即内部 Hom → 正合列的搬运 → Pontryagin 对偶 → 局部紧阿贝尔群不是阿贝尔范畴。</p>
+  <p class="at-meta"><code>cond.topo</code> · 13 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=cond.topo">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.topo-ab-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a><span class="an-en" lang="en">Topological abelian group</span><code>def.topo-ab-group</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><strong>拓扑阿贝尔群</strong> <span class="mx">$(M, +, \tau)$</span> 是一个<strong>阿贝尔群</strong> <span class="mx">$M$</span> 连带一个拓扑 <span class="mx">$\tau$</span>，使运算连续：</p><div class="mx mx-d">$$+ : M \times M \longrightarrow M, \qquad - : M \longrightarrow M.$$</div><p>两个拓扑阿贝尔群之间的<strong>连续同态</strong>记作</p><div class="mx mx-d">$$C_{\mathbb{Z}}(M, N) \;\subseteq\; C(M, N),$$</div><p>右边带<strong>紧开拓扑</strong>，左边取<strong>子空间拓扑</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.compact-open-topology.html">紧开拓扑</a></p>
+</li>
+<li class="an" id="thm.lc-structure">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lc-structure.html">局部紧阿贝尔群结构定理</a><span class="an-en" lang="en">Structure theorem for locally compact abelian groups</span><code>thm.lc-structure</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>局部紧 Hausdorff 阿贝尔群</strong>。则 <span class="mx">$M$</span> 含有一个<strong>开</strong>子群，它同构于</p><div class="mx mx-d">$$V \oplus K,$$</div><p>其中 <span class="mx">$V$</span> 是<strong>有限维实向量空间</strong>（看作加法群）、<span class="mx">$K$</span> 是<strong>紧 Hausdorff 阿贝尔群</strong>。</p><p>等价地说：存在正合列</p><div class="mx mx-d">$$0 \longrightarrow V \oplus K \longrightarrow M \longrightarrow D \longrightarrow 0,$$</div><p>其中 <span class="mx">$D$</span> 是<strong>离散</strong>阿贝尔群。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> + <a href="../nodes/def.compact.html">紧</a> <a class="pf" href="../proofs/imp.lc-structure.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a></p>
+</li>
+<li class="an" id="def.pontryagin-dual">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pontryagin-dual.html">Pontryagin 对偶</a><span class="an-en" lang="en">Pontryagin dual</span><code>def.pontryagin-dual</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>记<strong>圆群</strong></p><div class="mx mx-d">$$\mathbb{T} := \{\, z \in \mathbb{C} : |z| = 1 \,\}.$$</div><p>拓扑阿贝尔群 <span class="mx">$M$</span> 的 <strong>Pontryagin 对偶</strong>是</p><div class="mx mx-d">$$\widehat{M} := C_{\mathbb{Z}}(M, \mathbb{T}),$$</div><p>即从 <span class="mx">$M$</span> 到 <span class="mx">$\mathbb{T}$</span> 的连续群同态全体，带紧开拓扑。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a></p>
+</li>
+<li class="an" id="prop.abhaus-strict-exact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a><span class="an-en" lang="en">Kernels and cokernels in Hausdorff topological abelian groups</span><code>prop.abhaus-strict-exact</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathbf{AbHaus}$</span> 是 <strong>Hausdorff 拓扑阿贝尔群</strong>（态射取连续同态）的范畴。则</p><ol><li value="1">对连续同态 <span class="mx">$f : M \to N$</span>：<span class="mx">$\ker f = f^{-1}(0)$</span>（带子空间拓扑），<span class="mx">$\operatorname{coker} f = N/\overline{f(M)}$</span>（带商拓扑）；</li><li value="2">连续同态是核 <span class="mx">$\iff$</span> 它是<strong>到闭子群上的同胚嵌入</strong>；是余核 <span class="mx">$\iff$</span> 它是<strong>开满射</strong>；</li><li value="3">列 <span class="mx">$0 \to M' \xrightarrow{\varphi} M \xrightarrow{\psi} M'' \to 0$</span> <strong>严格正合</strong> <span class="mx">$\iff$</span> 它作为抽象阿贝尔群正合、且 <span class="mx">$\varphi$</span> 是闭嵌入、<span class="mx">$\psi$</span> 是开满射。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> + <a href="../nodes/def.kernel-cokernel.html">核与余核</a> + <a href="../nodes/def.exact-sequence.html">一般正合列</a> <a class="pf" href="../proofs/imp.abhaus-strict-exact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> · <a href="../nodes/def.kernel-cokernel.html">核与余核</a> · <a href="../nodes/def.exact-sequence.html">一般正合列</a></p>
+</li>
+<li class="an" id="prop.lc-ab-preabelian">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.lc-ab-preabelian.html">局部紧阿贝尔群不是阿贝尔范畴</a><span class="an-en" lang="en">Pre-abelian</span><code>prop.lc-ab-preabelian</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>局部紧 Hausdorff 阿贝尔群构成的范畴是<strong>预阿贝尔</strong>的，但<strong>不是阿贝尔</strong>范畴。</p><p>具体地：核 = 通常的核带子空间拓扑；余核 = 商群 <span class="mx">$N/\overline{f(M)}$</span> 带商拓扑（须商掉<strong>闭包</strong>，否则商拓扑不是 Hausdorff）；但态射<strong>不必是严格的</strong> ——</p><div class="mx mx-d">$$\mathrm{id} : \mathbb{R}^{\mathrm{disc}} \longrightarrow \mathbb{R}$$</div><p>（同一个群，一个取离散拓扑、一个取通常拓扑）就不是严格的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> + <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> + <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> + <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> <a class="pf" href="../proofs/imp.lc-ab-preabelian.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.compactly-generated.html">紧生成空间</a></p>
+</li>
+<li class="an" id="prop.abtop-to-abcond">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.abtop-to-abcond.html">拓扑阿贝尔群嵌入凝聚态</a><span class="an-en" lang="en">Topological abelian groups embed into condensed ones</span><code>prop.abtop-to-abcond</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>存在<strong>保所有极限</strong>的<strong>忠实</strong>函子</p><div class="mx mx-d">$$\mathbf{AbTop} \longrightarrow \mathrm{AbCond}, \qquad M \longmapsto \underline{M}.$$</div><p>它在<strong>紧生成</strong>阿贝尔群这一部分上是<strong>全忠实</strong>的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> · <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> · <a href="../nodes/def.compactly-generated.html">紧生成空间</a></p>
+</li>
+<li class="an" id="prop.continuous-hom-condensed">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.continuous-hom-condensed.html">连续同态与内部 Hom</a><span class="an-en" lang="en">Continuous homomorphisms and the internal hom</span><code>prop.continuous-hom-condensed</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$M, N$</span> 是两个拓扑阿贝尔群、且 <span class="mx">$M$</span> <strong>紧生成</strong>，则存在凝聚态阿贝尔群的自然同构 <span class="mx">$C_{\mathbb{Z}}(M, N) \cong \operatorname{Hom}_{\mathbb{Z}}(M, N)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> + <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> + <a href="../nodes/def.internal-hom.html">内 Hom</a> + <a href="../nodes/prop.abtop-to-abcond.html">拓扑阿贝尔群嵌入凝聚态</a> <a class="pf" href="../proofs/imp.continuous-hom-condensed.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> · <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> · <a href="../nodes/def.internal-hom.html">内 Hom</a></p>
+</li>
+<li class="an" id="prop.pontryagin-discrete-compact-duality">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.pontryagin-discrete-compact-duality.html">离散 与 紧 Hausdorff</a><span class="an-en" lang="en">Duality between discrete and compact Hausdorff groups</span><code>prop.pontryagin-discrete-compact-duality</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是局部紧 Hausdorff 阿贝尔群，<span class="mx">$\widehat{M} = C_{\mathbb{Z}}(M, \mathbb{T})$</span> 是它的 Pontryagin 对偶。则</p><ul><li><span class="mx">$M$</span> <strong>离散</strong> <span class="mx">$\iff$</span> <span class="mx">$\widehat{M}$</span> <strong>紧 Hausdorff</strong>；</li><li><span class="mx">$M$</span> <strong>紧 Hausdorff</strong> <span class="mx">$\iff$</span> <span class="mx">$\widehat{M}$</span> <strong>离散</strong>。</li></ul><p>于是对偶函子把「离散阿贝尔群」与「紧 Hausdorff 阿贝尔群」这两个范畴<strong>互相换过来</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pontryagin-dual.html">Pontryagin 对偶</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a></p>
+</li>
+<li class="an" id="prop.pontryagin-torsion-stone">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.pontryagin-torsion-stone.html">挠 与 Stonean，无挠 与 连通</a><span class="an-en" lang="en">Torsion Stonean</span><code>prop.pontryagin-torsion-stone</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>离散</strong>阿贝尔群，<span class="mx">$\widehat{M} = C_{\mathbb{Z}}(M, \mathbb{T})$</span> 是它的 Pontryagin 对偶（由另一条对偶定理，<span class="mx">$\widehat{M}$</span> 紧 Hausdorff）。则</p><ul><li><span class="mx">$M$</span> <strong>挠</strong>（每个元素都有有限阶）<span class="mx">$\iff$</span> <span class="mx">$\widehat{M}$</span> 是 <strong>Stonean</strong> 空间（极不连通的紧 Hausdorff 空间）；</li><li><span class="mx">$M$</span> <strong>无挠</strong> <span class="mx">$\iff$</span> <span class="mx">$\widehat{M}$</span> <strong>连通</strong>。</li></ul><p>更一般地：<span class="mx">$M$</span> 的挠子群 <span class="mx">$M_{\mathrm{tors}}$</span> 对应对偶的连通分支，而 <span class="mx">$M/M_{\mathrm{tors}}$</span> 对应 <span class="mx">$\widehat{M}$</span> 的 Stonean 部分。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pontryagin-dual.html">Pontryagin 对偶</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+<li class="an" id="thm.pontryagin-van-kampen">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a><span class="an-en" lang="en">Pontryagin-van Kampen</span><code>thm.pontryagin-van-kampen</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>函子</p><div class="mx mx-d">$$M \longmapsto \widehat{M} := C_{\mathbb{Z}}(M, \mathbb{T}),$$</div><p>是<strong>局部紧 Hausdorff 阿贝尔群</strong>范畴上的<strong>自等价</strong>（而且是自伴随的等价）。</p><p>特别地，<span class="mx">$\widehat{M}$</span> 仍局部紧 Hausdorff，并且<strong>双重对偶回到自己</strong>：<span class="mx">$\widehat{\widehat{M}} = M$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> · <a href="../nodes/def.pontryagin-dual.html">Pontryagin 对偶</a> · <a href="../nodes/def.cat-equivalence.html">范畴等价</a></p>
+</li>
+<li class="an" id="prop.chaus-two-term-resolution">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.chaus-two-term-resolution.html">紧阿贝尔群的两项消解</a><span class="an-en" lang="en">A two-term resolution of a compact abelian group</span><code>prop.chaus-two-term-resolution</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>紧 Hausdorff 阿贝尔群</strong>。则存在短正合列（一个「两项消解」）</p><div class="mx mx-d">$$0 \longrightarrow M \longrightarrow M_{0} \longrightarrow M_{1} \longrightarrow 0$$</div><p>其中 <span class="mx">$M_{0}$</span>、<span class="mx">$M_{1}$</span> 都是<strong>连通的</strong>紧 Hausdorff 阿贝尔群。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a> <a class="pf" href="../proofs/def-link.ttr-lc.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pontryagin-dual.html">Pontryagin 对偶</a></p>
+</li>
+<li class="an" id="prop.exact-sequence-topo-ab">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.exact-sequence-topo-ab.html">拓扑阿贝尔群正合列的搬运</a><span class="an-en" lang="en">Transfer of exact sequences of topological abelian groups</span><code>prop.exact-sequence-topo-ab</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设</p><div class="mx mx-d">$$0 \longrightarrow M' \xrightarrow{\;u\;} M \xrightarrow{\;v\;} M'' \longrightarrow 0$$</div><p>是拓扑阿贝尔群的<strong>正合列</strong>，<span class="mx">$M''$</span> <strong>弱 Hausdorff</strong>，并且满足：</p><p><strong>（紧提升条件）</strong> 对每个紧 Hausdorff <span class="mx">$K'' \subseteq M''$</span>，存在紧 Hausdorff <span class="mx">$K \subseteq M$</span> 使 <span class="mx">$K'' \subseteq v(K)$</span>。</p><p>则凝聚态阿贝尔群的正合列</p><div class="mx mx-d">$$0 \longrightarrow \underline{M'} \xrightarrow{\;\underline{u}\;} \underline{M} \xrightarrow{\;\underline{v}\;} \underline{M''} \longrightarrow 0$$</div><p>也正合。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.abtop-to-abcond.html">拓扑阿贝尔群嵌入凝聚态</a> <a class="pf" href="../proofs/def-dep.exacttopo-abtopabcond.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a></p>
+</li>
+<li class="an" id="prop.pontryagin-finite-dim-banach">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.pontryagin-finite-dim-banach.html">有限维 Banach 空间的对偶是向量空间对偶</a><span class="an-en" lang="en">The dual of a finite-dimensional Banach space</span><code>prop.pontryagin-finite-dim-banach</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是<strong>有限维</strong>实 Banach 空间。则 Pontryagin 对偶就是通常的向量空间对偶：</p><div class="mx mx-d">$$\widehat{V} \;\cong\; V^{\ast} = \operatorname{Hom}_{\mathbb{R}}(V,\ \mathbb{R}).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pontryagin-dual.html">Pontryagin 对偶</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/def-link.ttr-lc.html">def-link.ttr-lc</a> <span class="pf-rel"><a href="../nodes/thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a> <span class="op">⟹</span> <a href="../nodes/prop.chaus-two-term-resolution.html">紧阿贝尔群的两项消解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.abhaus-strict-exact.html">imp.abhaus-strict-exact</a> <span class="pf-rel"><a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="op">+</span> <a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">⟹</span> <a href="../nodes/prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.continuous-hom-condensed.html">imp.continuous-hom-condensed</a> <span class="pf-rel"><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">+</span> <a href="../nodes/prop.abtop-to-abcond.html">拓扑阿贝尔群嵌入凝聚态</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-hom-condensed.html">连续同态与内部 Hom</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lc-ab-preabelian.html">imp.lc-ab-preabelian</a> <span class="pf-rel"><a href="../nodes/def.locally-compact-space.html">局部紧空间</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> <span class="op">⟹</span> <a href="../nodes/prop.lc-ab-preabelian.html">局部紧阿贝尔群不是阿贝尔范畴</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lc-structure.html">imp.lc-structure</a> <span class="pf-rel"><a href="../nodes/def.locally-compact-space.html">局部紧空间</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/thm.lc-structure.html">局部紧阿贝尔群结构定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/def-dep.exacttopo-abtopabcond.html">def-dep.exacttopo-abtopabcond</a> <span class="pf-rel"><a href="../nodes/prop.abtop-to-abcond.html">拓扑阿贝尔群嵌入凝聚态</a> <span class="op">⟹</span> <a href="../nodes/prop.exact-sequence-topo-ab.html">拓扑阿贝尔群正合列的搬运</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cond.ab.html">← 凝聚态阿贝尔群</a><a href="./">目录 Atlas</a><a href="cond.cohomology.html">凝聚态导出函子 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

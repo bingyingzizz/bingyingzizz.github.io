@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>稠密 完备有序域与 同构 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Archimedes 性质 + 实数系 ℝ ⟹ 完备有序域的唯一性。设 K 是完备有序域，取 K' := ℝ （上面构造出来的那个）。分三步造出唯一的同构 f : K → ℝ 。 ① ℚ 的部分被唯一确定。 任何保 1 的域同态都把 ℤ 送到 ℤ' ： n ↦ n' （加法与乘法都…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.real-unique.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.numbers.html#proofs">数系的构造</a><span class="sep">›</span><span aria-current="page">imp.real-unique</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.real-unique</code></p>
+  <h1><span class="mx">$\mathbb{Q}$</span> 稠密 <span class="mx">$\implies$</span> 完备有序域与 <span class="mx">$\mathbb{R}$</span> 同构</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="op">+</span> <a href="../nodes/def.real.html">实数系 ℝ</a> <span class="op">⟹</span> <a href="../nodes/thm.real-unique.html">完备有序域的唯一性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="an-en" lang="en">Archimedean</span> <code>lem.archimedean</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是一个<strong>完备有序域</strong>（比如 <span class="mx">$\mathbb{R}$</span>）。则：</p><p><strong>(i) 阿基米德性质</strong>：自然数在 <span class="mx">$K$</span> 中没有上界 ——</p><div class="mx mx-d">$$\forall x \in K,\ \exists n \in \mathbb{N} : n &gt; x$$</div><p><strong>(ii) <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中稠密</strong>：任意两个元素之间都夹着一个有理数 ——</p><div class="mx mx-d">$$\forall x, y \in K,\ x &lt; y \implies \exists q \in \mathbb{Q} : x &lt; q &lt; y$$</div><p>（这里的 <span class="mx">$\mathbb{Q}$</span> 指 <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中的嵌入像：<span class="mx">$1$</span> 在 <span class="mx">$K$</span> 中生成 <span class="mx">$\mathbb{Z}$</span>，再取分式得到 <span class="mx">$\mathbb{Q}$</span>。）</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.real.html">实数系 ℝ</a> <span class="an-en" lang="en">Real numbers</span> <code>def.real</code>
+  <div class="an-stm"><p>记 <span class="mx">$\mathcal{C}$</span> 为全体<strong>有理 Cauchy 列</strong>，<span class="mx">$\sim$</span> 是「差为<strong>零列</strong>」这个等价关系（见「Cauchy 列与零列」）。令</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.real-unique.html">完备有序域的唯一性</a> <span class="an-en" lang="en">Uniqueness of the complete ordered field</span> <code>thm.real-unique</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<strong>完备有序域</strong>。则存在<strong>唯一</strong>的双射 <span class="mx">$f : \mathbb{R} \to K$</span>，它同时保持加法、乘法与序：</p><div class="mx mx-d">$$f(x + y) = f(x) + f(y), \qquad f(xy) = f(x)\,f(y), \qquad x \le y \iff f(x) \le f(y)$$</div><p>也就是说：<span class="mx">$\mathbb{R}$</span> 之外没有别的完备有序域 —— 任何一个都与它同构。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$K$</span> 是完备有序域，取 <span class="mx">$K' := \mathbb{R}$</span>（上面构造出来的那个）。分三步造出唯一的同构 <span class="mx">$f : K \to \mathbb{R}$</span>。</p><p><strong>① <span class="mx">$\mathbb{Q}$</span> 的部分被唯一确定。</strong> 任何保 <span class="mx">$1$</span> 的域同态都把 <span class="mx">$\mathbb{Z}$</span> 送到 <span class="mx">$\mathbb{Z}'$</span>：<span class="mx">$n \mapsto n'$</span>（加法与乘法都由 <span class="mx">$1$</span> 递推地定出来），再取分式得 <span class="mx">$\mathbb{Q} \to \mathbb{Q}'$</span>，记作 <span class="mx">$q \mapsto q'$</span>。</p><p>它保序（<span class="mx">$q &lt; r \implies r - q &gt; 0 \implies (r-q)' &gt; 0 \implies q' &lt; r'$</span>）。</p><p>这一步没有选择的余地。</p><p><strong>② 用上确界把 <span class="mx">$f$</span> 推广出去。</strong> 对 <span class="mx">$x \in K$</span> 定义</p><div class="mx mx-d">$$f(x) := \sup\{\, q' : q \in \mathbb{Q},\ q &lt; x \,\} \in K'$$</div><p>这个上确界存在：集合非空（(i) 阿基米德性给出一个 <span class="mx">$q &lt; x$</span>）且有上界（取 <span class="mx">$r &gt; x$</span>，则所有 <span class="mx">$q &lt; x &lt; r$</span> 满足 <span class="mx">$q' &lt; r'$</span>）。于是 <span class="mx">$f$</span> 是<strong>保序</strong>的：</p><ul><li><span class="mx">$x \le y \implies f(x) \le f(y)$</span>：<span class="mx">$\{q : q&lt;x\} \subseteq \{q : q&lt;y\}$</span>；</li><li><span class="mx">$x &lt; y \implies f(x) &lt; f(y)$</span>：由 <span class="mx">$\mathbb{Q}$</span> 稠密取 <span class="mx">$q, r$</span> 使 <span class="mx">$x &lt; q &lt; r &lt; y$</span>，则 <span class="mx">$f(x) \le q' &lt; r' \le f(y)$</span>。</li></ul><p><strong>保运算</strong>：以加法为例，若 <span class="mx">$p &lt; x$</span>、<span class="mx">$q &lt; y$</span>，则 <span class="mx">$p + q &lt; x + y$</span>，故 <span class="mx">$f(x) + f(y) \le f(x+y)$</span>；反向用稠密性：任取 <span class="mx">$s &lt; x + y$</span>，取有理数 <span class="mx">$u &lt; x$</span> 使 <span class="mx">$s - u &lt; y$</span>，则 <span class="mx">$s &lt; u + (s - u) &lt; x + y$</span> 且 <span class="mx">$s' \le f(x) + f(y)$</span>，对一切 <span class="mx">$s &lt; x+y$</span> 取上确界得 <span class="mx">$f(x+y) \le f(x) + f(y)$</span>。</p><p>两边相等。</p><p>乘法同理（先把正元夹在有理数之间，再用符号规则）。</p><p><strong>满射</strong>：给定 <span class="mx">$y' \in K'$</span>，令 <span class="mx">$x := \sup\{q \in \mathbb{Q} : q' &lt; y'\}$</span>（同样由阿基米德性与完备性存在）。</p><p>任取有理数 <span class="mx">$p &lt; x &lt; r$</span>，则 <span class="mx">$p' \le y' \le r'$</span>；</p><p>由 <span class="mx">$\mathbb{Q}$</span> 稠密取 <span class="mx">$p \nearrow x$</span>、<span class="mx">$r \searrow x$</span> 代入，得 <span class="mx">$f(x) = y'$</span>。</p><p><strong>③ 唯一性。</strong> 设 <span class="mx">$g : K \to K'$</span> 也是这样的同构。</p><p>由 ① 的「没有选择余地」，<span class="mx">$g$</span> 与 <span class="mx">$f$</span> 在 <span class="mx">$\mathbb{Q}$</span> 上一致。</p><p>任取 <span class="mx">$x \in K$</span>，由 <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中<strong>稠密</strong>，<span class="mx">$x = \sup\{ q \in \mathbb{Q} : q &lt; x \}$</span>；</p><p>又 <span class="mx">$g$</span> 保序且把上确界送到上确界（保序双射 + 稠密性），故</p><div class="mx mx-d">$$g(x) = g\big(\sup\{q : q &lt; x\}\big) = \sup\{g(q) : q &lt; x\} = \sup\{q' : q &lt; x\} = f(x)$$</div><p>所以 <span class="mx">$f = g$</span>：<strong>同构存在且唯一</strong>。<span class="mx">$\blacksquare$</span></p><blockquote>⭐ 三步里每一步都在用前面的准备：① 只用到「<span class="mx">$1$</span> 生成 <span class="mx">$\mathbb{Q}$</span>」；② 才真正用<strong>完备性</strong>（两次取上确界）；③ 用的是<strong><span class="mx">$\mathbb{Q}$</span> 稠密</strong>。少任何一条，唯一性就不成立。</blockquote></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.real-unique">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.real-unique.html#e-imp.real-unique">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.numbers.html#proofs">数系的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.real-unique.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

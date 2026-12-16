@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>带余除法 因式定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：带余除法 ⟹ 因式定理与根。设 a ∈ K 。把 f 除以 x - a （首一，故带余除法适用）： f = q (x - a) + r, deg r &lt; 1 即 r ∈ K 是常数。把 x = a 代入两边： f(a) = q(a) · 0 + r = r 。 于是 f(a) =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.factor-theorem.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解</a><span class="sep">›</span><span aria-current="page">imp.factor-theorem</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.factor-theorem</code></p>
+  <h1>带余除法 <span class="mx">$\implies$</span> 因式定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.factor-theorem.html">因式定理与根</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="an-en" lang="en">Division with remainder</span> <code>thm.division-algorithm</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$f, g \in K[x]$</span>，<span class="mx">$g \ne 0$</span>。则存在<strong>唯一</strong>的 <span class="mx">$q, r \in K[x]$</span> 使</p><div class="mx mx-d">$$f = q\,g + r, \qquad \deg r &lt; \deg g$$</div><p>（<span class="mx">$r$</span> 叫<strong>余式</strong>，<span class="mx">$q$</span> 叫<strong>商</strong>；允许 <span class="mx">$r = 0$</span>。）</p><p>于是 <span class="mx">$K[x]$</span> 是<strong>欧几里得整环</strong>：存在「次数」这个满足 <span class="mx">$\deg r &lt; \deg g$</span> 的欧几里得函数。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <span class="an-en" lang="en">Factor theorem and roots</span> <code>thm.factor-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in K[x]$</span>、<span class="mx">$a \in K$</span>。则</p><div class="mx mx-d">$$f(a) = 0 \iff (x - a) \text{ divides } f \ \text{ in } K[x]$$</div><p>即：存在 <span class="mx">$h \in K[x]$</span> 使 <span class="mx">$f = (x - a)\,h$</span>。此时称 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>根</strong>（零点）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$a \in K$</span>。把 <span class="mx">$f$</span> 除以 <span class="mx">$x - a$</span>（首一，故带余除法适用）：</p><div class="mx mx-d">$$f = q\,(x - a) + r, \qquad \deg r &lt; 1$$</div><p>即 <span class="mx">$r \in K$</span> 是常数。把 <span class="mx">$x = a$</span> 代入两边：<span class="mx">$f(a) = q(a) \cdot 0 + r = r$</span>。</p><p>于是 <span class="mx">$f(a) = 0 \iff r = 0 \iff (x - a) \mid f$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条证明只有一行实质内容，但它给出了一个额外收获：<strong>余式就是函数值</strong> —— 这也是多项式作为「函数」与作为「形式对象」之间的桥。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.factor-theorem">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.factor-theorem.html#e-imp.factor-theorem">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.factor-theorem.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

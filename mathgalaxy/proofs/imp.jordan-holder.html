@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zassenhaus（蝴蝶）引理 + Schreier 加细 Jordan–Hölder · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：合成列 + 第一同构定理（Noether） ⟹ Jordan–Hölder 定理。引理 1（Zassenhaus / 蝴蝶引理）：设 A ⊴ A^ast 、 B ⊴ B^ast 都是群 G 的子群。则 A(A^ast∩ B^ast) ⊴ A(A^ast ∩ B), B(A^ast∩…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.jordan-holder.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.solvable.html#proofs">合成列与可解群</a><span class="sep">›</span><span aria-current="page">imp.jordan-holder</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.jordan-holder</code></p>
+  <h1>Zassenhaus（蝴蝶）引理 + Schreier 加细 <span class="mx">$\implies$</span> Jordan–Hölder</h1>
+  <p class="pf-rel big"><a href="../nodes/def.composition-series.html">合成列</a> <span class="op">+</span> <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <span class="op">⟹</span> <a href="../nodes/thm.jordan-holder.html">Jordan–Hölder 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.composition-series.html">合成列</a> <span class="an-en" lang="en">Composition series</span> <code>def.composition-series</code>
+  <div class="an-stm"><p>群 <span class="mx">$G$</span> 的一条<strong>正规链</strong>是一串子群</p><div class="mx mx-d">$$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G$$</div><p>（每步只要求 <span class="mx">$G_{i} \trianglelefteq G_{i+1}$</span>，<strong>不</strong>要求 <span class="mx">$G_i \trianglelefteq G$</span>）。</p><p>若每个商 <span class="mx">$G_i / G_{i-1}$</span> 都是<strong>单群</strong>（<span class="mx">$i = 1, \ldots, n$</span>），这条链叫<strong>合成列</strong>。</p><p>这些单群叫 <span class="mx">$G$</span> 的<strong>合成因子</strong>，<span class="mx">$n$</span> 叫链的<strong>长度</strong>。</p><p>有限群必有合成列：对 <span class="mx">$|G|$</span> 归纳 —— 若 <span class="mx">$G$</span> 不单，取非平凡正规子群 <span class="mx">$N$</span>，对 <span class="mx">$N$</span> 与 <span class="mx">$G/N$</span> 各取合成列再拼起来。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <span class="an-en" lang="en">First isomorphism theorem</span> <code>thm.first-iso</code>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi : G \to G'$</span> 是<strong>群同态</strong>。则 <span class="mx">$\varphi$</span> 诱导出同构</p><div class="mx mx-d">$$G \big/ \ker\varphi \;\cong\; \operatorname{im}\varphi, \qquad g \ker\varphi \;\longmapsto\; \varphi(g).$$</div><p>特别地：<strong>满同态的像就是商群</strong>（<span class="mx">$\varphi$</span> 满时 <span class="mx">$G/\ker\varphi \cong G'$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.jordan-holder.html">Jordan–Hölder 定理</a> <span class="an-en" lang="en">Jordan–Hölder theorem</span> <code>thm.jordan-holder</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 有两条合成列</p><div class="mx mx-d">$$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_r = G, \qquad
+\{e\} = H_0 \trianglelefteq H_1 \trianglelefteq \cdots \trianglelefteq H_s = G
+$$</div><p>则 <span class="mx">$r = s$</span>，且存在置换 <span class="mx">$\sigma \in S_r$</span> 使对每个 <span class="mx">$i$</span></p><div class="mx mx-d">$$G_i / G_{i-1} \;\cong\; H_{\sigma(i)} / H_{\sigma(i)-1}$$</div><p>即：<strong>合成因子的多重集（同构意义下）与合成列的选取无关</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>引理 1（Zassenhaus / 蝴蝶引理）</strong>：设 <span class="mx">$A \trianglelefteq A^{\ast}$</span>、<span class="mx">$B \trianglelefteq B^{\ast}$</span> 都是群 <span class="mx">$G$</span> 的子群。则</p><div class="mx mx-d">$$A(A^{\ast}\cap B^{\ast}) \trianglelefteq A(A^{\ast} \cap B), \qquad B(A^{\ast}\cap B^{\ast}) \trianglelefteq B(A^{\ast}\cap B),$$</div><p>且两个商同构：</p><div class="mx mx-d">$$\frac{A(A^{\ast}\cap B)}{A(A^{\ast}\cap B^{\ast})} \;\cong\; \frac{B(A^{\ast}\cap B)}{B(A^{\ast}\cap B^{\ast})}.$$</div><p><em>证明</em>：考虑映射 <span class="mx">$\varphi : A(A^{\ast}\cap B) \to \dfrac{B(A^{\ast}\cap B)}{B(A^{\ast}\cap B^{\ast})}$</span>。</p><p>由 <span class="mx">$A \trianglelefteq A^{\ast}$</span>、<span class="mx">$B \trianglelefteq B^{\ast}$</span> 可逐项验证 <span class="mx">$\varphi$</span> 是同态，其核恰为 <span class="mx">$A(A^{\ast}\cap B^{\ast})$</span>、其像恰为整个商（任取 <span class="mx">$b \in B$</span>，<span class="mx">$b$</span> 的像由 <span class="mx">$A$</span> 部分承担）。</p><p>于是由第一同构定理（<a class="pn-xlink" data-xlink="thm.first-iso" href="#" title="thm.first-iso">第一同构定理（Noether）</a>）得同构。</p><p>对称地做另一边即得引理。</p><p>∎</p><p><strong>引理 2（Schreier）</strong>：任意两条正规链都有<strong>等价</strong>的加细（两条加细的因子多重集相同）。</p><p><em>证明</em>：只需证一条链与任一链能通过反复插入中间项互相加细到等价。设链为 <span class="mx">$\cdots \trianglelefteq G_i \trianglelefteq G_{i+1} \trianglelefteq \cdots$</span>，插入 <span class="mx">$H_j$</span> 时在区间 <span class="mx">$[G_i, G_{i+1}]$</span> 上插入</p><div class="mx mx-d">$$G_i(H_j \cap G_{i+1}) \ \text{与}\ G_i(H_{j+1}\cap G_{i+1})$$</div><p>由引理 1，这两步的商在「对 <span class="mx">$i$</span> 加细」与「对 <span class="mx">$j$</span> 加细」两种看法下同构 —— 于是把双边所有小区间用蝴蝶引理配成对，得到两条等价加细。∎</p><p><strong>回到定理</strong>：设两条<strong>合成</strong>列为 <span class="mx">$\mathcal{C}_1, \mathcal{C}_2$</span>。</p><p>由引理 2 存在等价加细 <span class="mx">$\mathcal{C}_1^{\prime}, \mathcal{C}_2^{\prime}$</span>。</p><p>但合成列已无法再加细：其每步商是单群，而单群没有非平凡正规子群，插不进任何中间项。</p><p>故 <span class="mx">$\mathcal{C}_1^{\prime} = \mathcal{C}_1$</span>、<span class="mx">$\mathcal{C}_2^{\prime} = \mathcal{C}_2$</span>，于是两条合成列本身等价：长度相同、因子多重集相同。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠ 引理 1 的验证（同态性、核、像）是纯机械的逐项检查，这里略去了细节；它的几何形象是「蝴蝶」——四个子群围成的平行四边形两组对边等长。⭐ 结构上这条定理是「<strong>加细 + 最细即唯一</strong>」，与整数分解里「不断除以素因子直到商为 1」是同一个逻辑。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.jordan-holder">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.jordan-holder.html#e-imp.jordan-holder">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.solvable.html#proofs">合成列与可解群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.jordan-holder.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

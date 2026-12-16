@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>关系与函数（Relations and Mappings）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="关系与函数 / Relations and Mappings：6 个概念。造出函数：关系加上单值性。顺带造出等价关系与商集 —— 后面 ℤ / ℚ / ℝ 全靠这一招粘出来。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/set.rel.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#set-theory">集合论</a><span class="sep">›</span><span aria-current="page">关系与函数</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#4F7CF5">
+  <p class="eyebrow">集合论 · Set Theory · 星团 cluster</p>
+  <h1>关系与函数 <span lang="en">Relations and Mappings</span></h1>
+  <p class="lede">造出函数：关系加上单值性。顺带造出等价关系与商集 —— 后面 ℤ / ℚ / ℝ 全靠这一招粘出来。</p>
+  <p class="at-meta"><code>set.rel</code> · 6 个概念 concepts · 0 个证明页 proof pages ·
+    <a href="../#c=set.rel">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.rel">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.rel.html">关系</a><span class="an-en" lang="en">Binary relation</span><code>def.rel</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span>、<span class="mx">$B$</span> 是集合。</p><p><strong>关系</strong> <span class="mx">$R$</span> 由有序对组成；<span class="mx">$R \subseteq A \times B$</span> 表示 <span class="mx">$R$</span> 是 <span class="mx">$A$</span> 到 <span class="mx">$B$</span> 的关系。</p><ul><li><strong>定义域</strong> <span class="mx">$\operatorname{dom} R = \{ a : \exists b (a, b) \in R \}$</span>；</li><li><strong>值域</strong> <span class="mx">$\operatorname{ran} R = \{ b : \exists a (a, b) \in R \}$</span>；</li><li><strong>逆</strong> <span class="mx">$R^{-1} = \{ (b, a) : (a, b) \in R \}$</span>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.product.html">笛卡尔积存在</a> · <a href="../nodes/def.pair.html">有序对</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.function.html">映射</a><span class="an-en" lang="en">Mapping</span><code>def.function</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 是 <span class="mx">$A$</span> 到 <span class="mx">$B$</span> 的关系。<span class="mx">$f$</span> 是一个<strong>映射</strong>（记 <span class="mx">$f : A \to B$</span>），当且仅当对每个输入恰有一个输出：</p><div class="mx mx-d">$$\forall a \in A, \exists! b \in B, (a, b) \in f$$</div><p>唯一性使 <span class="mx">$f(a) = b$</span> 这个记号不会歧义；此时 <span class="mx">$\operatorname{dom} f = A$</span>，<span class="mx">$f$</span> 的<strong>像</strong>是 <span class="mx">$f(A) = \{ f(a) : a \in A \}$</span>。</p><p>单射 / 满射 / 双射见另一条节点；取值落在数集里的映射另有一个名字，叫<strong>函数</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rel.html">关系</a></p>
+</li>
+<li class="an" id="def.quotient-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quotient-set.html">商集与等价类</a><span class="an-en" lang="en">Quotient set and equivalence class</span><code>def.quotient-set</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\sim$</span> 是集合 <span class="mx">$A$</span> 上的一个<strong>等价关系</strong>。对 <span class="mx">$a \in A$</span>，称</p><div class="mx mx-d">$$[a] := \{ b \in A : b \sim a \}$$</div><p>为 <span class="mx">$a$</span> 的<strong>等价类</strong>；称</p><div class="mx mx-d">$$A / \sim\ := \{ [a] : a \in A \}$$</div><p>为 <span class="mx">$A$</span> 关于 <span class="mx">$\sim$</span> 的<strong>商集</strong>。三条基本事实：</p><ul><li><span class="mx">$a \in [a]$</span>；</li><li><span class="mx">$[a] = [b] \iff a \sim b$</span>；</li><li>不同的等价类<strong>两两不交</strong>，且全体之并恰为 <span class="mx">$A$</span> —— 也就是说，等价关系把 <span class="mx">$A$</span> <strong>划分</strong>成一块块。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rel.html">关系</a></p>
+</li>
+<li class="an" id="def.bijection">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bijection.html">单射 / 满射 / 双射</a><span class="an-en" lang="en">Injective, surjective, bijective</span><code>def.bijection</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : A \to B$</span>。</p><ul><li><span class="mx">$f$</span> <strong>单射</strong>（injective）：<span class="mx">$f(a) = f(a') \implies a = a'$</span>，即不同输入给不同输出；</li><li><span class="mx">$f$</span> <strong>满射</strong>（surjective）：<span class="mx">$\forall b \in B, \exists a \in A : f(a) = b$</span>，即 <span class="mx">$f(A) = B$</span>；</li><li><span class="mx">$f$</span> <strong>双射</strong>（bijective）：既单又满。</li></ul><p>双射 <span class="mx">$f : A \to B$</span> 的<strong>逆</strong> <span class="mx">$f^{-1} : B \to A$</span> 也是双射（把 <span class="mx">$f$</span> 看作关系时，逆关系就是 <span class="mx">$f^{-1}$</span>）。</p><p>于是「存在双射 <span class="mx">$A \to B$</span>」是集合之间的一种等价关系，用来定义<strong>等势</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.pair.html">有序对</a></p>
+</li>
+<li class="an" id="def.preimage">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.preimage.html">像与原像</a><span class="an-en" lang="en">Image and preimage</span><code>def.preimage</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 是映射。</p><ul><li>对 <span class="mx">$A \subseteq X$</span>，<span class="mx">$A$</span> 的<strong>像</strong>是 <span class="mx">$f(A) := \{\, f(x) : x \in A \,\} \subseteq Y$</span>；</li><li>对 <span class="mx">$B \subseteq Y$</span>，<span class="mx">$B$</span> 的<strong>原像</strong>是 <span class="mx">$f^{-1}(B) := \{\, x \in X : f(x) \in B \,\} \subseteq X$</span>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.number-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.number-function.html">函数</a><span class="an-en" lang="en">Function</span><code>def.number-function</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 是<strong>映射</strong>。若它的取值落在<strong>数集</strong>里 —— 即 <span class="mx">$Y \subseteq \mathbb{R}$</span> 或 <span class="mx">$Y \subseteq \mathbb{C}$</span> —— 就叫 <span class="mx">$f$</span> 是一个<strong>函数</strong>。</p><p>按中学课本的说法是「数集到数集的映射」；本图把<strong>定义域</strong>那一边放宽：<span class="mx">$X$</span> 可以是任意集合（测度空间、拓扑空间、甚至另一个函数空间）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.real.html">实数系 ℝ</a></p>
+</li>
+</ol>
+
+<nav class="at-pn"><a href="set.construct.html">← 集合的构造</a><a href="./">目录 Atlas</a><a href="set.cardinal.html">基数与等势 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

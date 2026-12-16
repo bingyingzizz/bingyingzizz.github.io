@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>二阶 Taylor + 正定二次型的估计 极值判别 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：多元 Taylor 公式 + 谱定理（实对称） ⟹ 极值判别（Hessian 判据）。由 ∇ f(a) = 0 与 k = 2 的 Taylor 公式（thm.taylor-multi）： f(a + h) = f(a) + (1)/(2) h^mathsfT Hf(a) h +…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.second-derivative-test.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.second-derivative-test</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.second-derivative-test</code></p>
+  <h1>二阶 Taylor + 正定二次型的估计 <span class="mx">$\implies$</span> 极值判别</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> <span class="op">+</span> <a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="op">⟹</span> <a href="../nodes/thm.second-derivative-test.html">极值判别（Hessian 判据）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> <span class="an-en" lang="en">Taylor Formula in Several Variables</span> <code>thm.taylor-multi</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 是 <span class="mx">$C^{k+1}$</span>，<span class="mx">$a \in U$</span>。则对 <span class="mx">$h$</span> 充分小，</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="an-en" lang="en">Spectral theorem for real symmetric operators</span> <code>thm.spectral-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维<strong>实</strong>内积空间，<span class="mx">$T : V \to V$</span> <strong>自伴</strong>（即实对称）。则存在 <span class="mx">$V$</span> 的<strong>标准正交基</strong>，使 <span class="mx">$T$</span> 在其中是对角阵：</p><div class="mx mx-d">$$V = E_{\lambda_1} \oplus \cdots \oplus E_{\lambda_m}$$</div><p>（这些特征子空间<strong>两两正交</strong>。）</p><p>并且所有特征值 <span class="mx">$\lambda_i$</span> <strong>都是实数</strong>。矩阵形式：实对称矩阵 <span class="mx">$A$</span> 存在正交矩阵 <span class="mx">$Q$</span> 使 <span class="mx">$Q^{\mathsf{T}} A Q = \operatorname{diag}(\lambda_1, \ldots, \lambda_n)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.second-derivative-test.html">极值判别（Hessian 判据）</a> <span class="an-en" lang="en">Second Derivative Test</span> <code>thm.second-derivative-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 是 <span class="mx">$C^{2}$</span>，<span class="mx">$a \in U$</span> 是<strong>临界点</strong>（<span class="mx">$\nabla f(a) = 0$</span>）。则</p><ul><li><span class="mx">$H_f(a)$</span> <strong>正定</strong> <span class="mx">$\implies$</span> <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的局部严格极小点；</li><li><span class="mx">$H_f(a)$</span> <strong>负定</strong> <span class="mx">$\implies$</span> <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的局部严格极大点；</li><li><span class="mx">$H_f(a)$</span> <strong>不定</strong>（同时有正、负特征值）<span class="mx">$\implies$</span> <span class="mx">$a$</span> 既非局部极小也非局部极大（<strong>鞍点</strong>）；</li><li><span class="mx">$H_f(a)$</span> 半定或退化（有零特征值）<span class="mx">$\implies$</span> <strong>本判据失效</strong>，需要更高阶的信息。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <span class="mx">$\nabla f(a) = 0$</span> 与 <span class="mx">$k = 2$</span> 的 Taylor 公式（<a class="pn-xlink" data-xlink="thm.taylor-multi" href="#" title="thm.taylor-multi">多元 Taylor 公式</a>）：</p><div class="mx mx-d">$$f(a + h) = f(a) + \frac{1}{2} h^{\mathsf{T}} H_f(a)\, h + o\bigl(\|h\|^{2}\bigr)$$</div><p>记 <span class="mx">$H := H_f(a)$</span>。由 <a class="pn-xlink" data-xlink="thm.spectral-theorem" href="#" title="thm.spectral-theorem">谱定理（实对称）</a>，<span class="mx">$H$</span> 有正交标准特征基，特征值 <span class="mx">$\lambda_1 \le \cdots \le \lambda_n$</span>，于是对一切 <span class="mx">$h$</span></p><div class="mx mx-d">$$\lambda_1 \|h\|^{2} \le h^{\mathsf{T}} H h \le \lambda_n \|h\|^{2}$$</div><p><strong>正定情形</strong>（<span class="mx">$\lambda_1 &gt; 0$</span>）：余项 <span class="mx">$o(\|h\|^{2})$</span> 满足「存在 <span class="mx">$\rho &gt; 0$</span>，<span class="mx">$\|h\| &lt; \rho$</span> 时 <span class="mx">$|o(\|h\|^{2})| \le \frac{\lambda_1}{4}\|h\|^{2}$</span>」。于是</p><div class="mx mx-d">$$f(a+h) - f(a) \ge \frac{\lambda_1}{2}\|h\|^{2} - \frac{\lambda_1}{4}\|h\|^{2} = \frac{\lambda_1}{4}\|h\|^{2} &gt; 0 \quad (0 &lt; \|h\| &lt; \rho)$$</div><p>即 <span class="mx">$a$</span> 是局部严格极小点。</p><p><strong>负定情形</strong>：把 <span class="mx">$f$</span> 换成 <span class="mx">$-f$</span>（注意 <span class="mx">$\nabla(-f) = -\nabla f = 0$</span>、<span class="mx">$H_{-f} = -H_f$</span> 正定）即得局部严格极大点。</p><p><strong>不定情形</strong>（有 <span class="mx">$\lambda &gt; 0$</span> 与 <span class="mx">$\mu &lt; 0$</span>）：取 <span class="mx">$v_{+}$</span>、<span class="mx">$v_{-}$</span> 为对应的特征向量并单位化。</p><p>沿 <span class="mx">$h = tv_{+}$</span>（<span class="mx">$t \ne 0$</span> 小）有 <span class="mx">$h^{\mathsf{T}}Hh = \lambda t^{2} &gt; 0$</span>，故 <span class="mx">$f(a+tv_{+}) &gt; f(a)$</span>；</p><p>沿 <span class="mx">$h = tv_{-}$</span> 有 <span class="mx">$h^{\mathsf{T}}Hh = \mu t^{2} &lt; 0$</span>，故 <span class="mx">$f(a+tv_{-}) &lt; f(a)$</span>。</p><p><strong>任意</strong>小的邻域里两种情况都出现，所以 <span class="mx">$a$</span> 既非局部极小也非局部极大。</p><p>∎</p><p><strong>半定 / 退化</strong>：不做判断 —— 结论需要 <span class="mx">$k &gt; 2$</span> 的信息（反例见节点说明：<span class="mx">$x^{4}+y^{4}$</span> 与 <span class="mx">$x^{4}-y^{4}$</span> 在原点同为 <span class="mx">$H = 0$</span>，结论相反）。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 整条证明只用了两个外部事实：<strong>二次型的特征值估计</strong>（谱定理）与 <strong><span class="mx">$o$</span> 记号的显式控制</strong>。前者是线性代数，后者是微积分 —— 这条定理正是两者接口的样板。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.second-derivative-test">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.second-derivative-test.html#e-imp.second-derivative-test">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.second-derivative-test.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

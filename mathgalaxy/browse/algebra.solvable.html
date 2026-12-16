@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>合成列与可解群（Composition Series and Solvable Groups）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="合成列与可解群 / Composition Series and Solvable Groups：6 个概念。造出「把群拆成不可再分的零件」这套语言：单群 → 合成列 → Jordan–Hölder（合成因子与重数唯一）→ 可解群（阿贝尔商链 / 导出列终止）→ 可解性对子群、商群与正规扩张的封闭性 → Sn 可…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.solvable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">合成列与可解群</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>合成列与可解群 <span lang="en">Composition Series and Solvable Groups</span></h1>
+  <p class="lede">造出「把群拆成不可再分的零件」这套语言：单群 → 合成列 → **Jordan–Hölder**（合成因子与重数唯一）→ 可解群（阿贝尔商链 / 导出列终止）→ 可解性对子群、商群与正规扩张的封闭性 → **<span class="mx">$S_n$</span> 可解 <span class="mx">$\iff n \le 4$</span>**。最后一个命题是 Abel–Ruffini 的群论一半：分界线落在 <span class="mx">$A_4$</span> 与 <span class="mx">$A_5$</span> 之间。</p>
+  <p class="at-meta"><code>algebra.solvable</code> · 6 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=algebra.solvable">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.simple-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simple-group.html">单群</a><span class="an-en" lang="en">Simple group</span><code>def.simple-group</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>群 <span class="mx">$G \ne \{e\}$</span> 叫<strong>单群</strong>，当且仅当它只有两个正规子群：<span class="mx">$\{e\}$</span> 与 <span class="mx">$G$</span> 自身（即它没有非平凡的<strong>真</strong>正规子群）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-subgroup.html">正规子群</a></p>
+</li>
+<li class="an" id="def.composition-series">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.composition-series.html">合成列</a><span class="an-en" lang="en">Composition series</span><code>def.composition-series</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>群 <span class="mx">$G$</span> 的一条<strong>正规链</strong>是一串子群</p><div class="mx mx-d">$$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G$$</div><p>（每步只要求 <span class="mx">$G_{i} \trianglelefteq G_{i+1}$</span>，<strong>不</strong>要求 <span class="mx">$G_i \trianglelefteq G$</span>）。</p><p>若每个商 <span class="mx">$G_i / G_{i-1}$</span> 都是<strong>单群</strong>（<span class="mx">$i = 1, \ldots, n$</span>），这条链叫<strong>合成列</strong>。</p><p>这些单群叫 <span class="mx">$G$</span> 的<strong>合成因子</strong>，<span class="mx">$n$</span> 叫链的<strong>长度</strong>。</p><p>有限群必有合成列：对 <span class="mx">$|G|$</span> 归纳 —— 若 <span class="mx">$G$</span> 不单，取非平凡正规子群 <span class="mx">$N$</span>，对 <span class="mx">$N$</span> 与 <span class="mx">$G/N$</span> 各取合成列再拼起来。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-subgroup.html">正规子群</a> · <a href="../nodes/def.quotient-group.html">商群</a> · <a href="../nodes/def.simple-group.html">单群</a></p>
+</li>
+<li class="an" id="def.solvable-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.solvable-group.html">可解群</a><span class="an-en" lang="en">Solvable group</span><code>def.solvable-group</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>群 <span class="mx">$G$</span> 叫<strong>可解</strong>的，当且仅当存在正规链</p><div class="mx mx-d">$$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G
+$$</div><p>使每个商 <span class="mx">$G_i / G_{i-1}$</span> 都是<strong>阿贝尔群</strong>。</p><p><strong>等价刻画</strong>：令 <span class="mx">$G^{(0)} := G$</span>、<span class="mx">$G^{(k+1)} := [G^{(k)}, G^{(k)}]$</span>（换位子子群），得<strong>导出列</strong></p><div class="mx mx-d">$$G = G^{(0)} \trianglerighteq G^{(1)} \trianglerighteq G^{(2)} \trianglerighteq \cdots$$</div><p>则 <span class="mx">$G$</span> 可解 <span class="mx">$\iff$</span> 存在 <span class="mx">$n$</span> 使 <span class="mx">$G^{(n)} = \{e\}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.nilpotent-group.html">幂零群</a> <a class="pf" href="../proofs/imp.nilpotent-solvable.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.commutator-subgroup.html">换位子群</a> · <a href="../nodes/def.subgroup.html">子群</a> · <a href="../nodes/def.quotient-group.html">商群</a></p>
+</li>
+<li class="an" id="thm.jordan-holder">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.jordan-holder.html">Jordan–Hölder 定理</a><span class="an-en" lang="en">Jordan–Hölder theorem</span><code>thm.jordan-holder</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 有两条合成列</p><div class="mx mx-d">$$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_r = G, \qquad
+\{e\} = H_0 \trianglelefteq H_1 \trianglelefteq \cdots \trianglelefteq H_s = G
+$$</div><p>则 <span class="mx">$r = s$</span>，且存在置换 <span class="mx">$\sigma \in S_r$</span> 使对每个 <span class="mx">$i$</span></p><div class="mx mx-d">$$G_i / G_{i-1} \;\cong\; H_{\sigma(i)} / H_{\sigma(i)-1}$$</div><p>即：<strong>合成因子的多重集（同构意义下）与合成列的选取无关</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.composition-series.html">合成列</a> + <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <a class="pf" href="../proofs/imp.jordan-holder.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.composition-series.html">合成列</a></p>
+</li>
+<li class="an" id="thm.solvable-quotients">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a><span class="an-en" lang="en">Solvability passes to subgroups and quotients</span><code>thm.solvable-quotients</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群。</p><p><strong>（a）子群</strong>：若 <span class="mx">$G$</span> 可解、<span class="mx">$H \le G$</span>，则 <span class="mx">$H$</span> 可解。</p><p><strong>（b）商群</strong>：若 <span class="mx">$G$</span> 可解、<span class="mx">$N \trianglelefteq G$</span>，则 <span class="mx">$G/N$</span> 可解。</p><p><strong>（c）扩张</strong>：若 <span class="mx">$N \trianglelefteq G$</span>，<span class="mx">$N$</span> 可解且 <span class="mx">$G/N$</span> 可解，则 <span class="mx">$G$</span> 可解。</p><p>（(a)(b) 说的是「可解性向下传」，(c) 说的是「可解性沿正规扩张向上传」。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.solvable-group.html">可解群</a> + <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <a class="pf" href="../proofs/imp.solvable-quotients.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-subgroup.html">正规子群</a></p>
+</li>
+<li class="an" id="prop.sn-solvable">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.sn-solvable.html">对称群的可解性</a><span class="an-en" lang="en">Solvability of symmetric groups</span><code>prop.sn-solvable</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>对称群 <span class="mx">$S_n$</span> 可解（<a class="pn-xlink" data-xlink="def.solvable-group" href="#" title="def.solvable-group">可解群</a>），当且仅当 <span class="mx">$n \le 4$</span>。</p><p>等价地：<span class="mx">$S_5$</span> 与它的一切 <span class="mx">$S_n$</span>（<span class="mx">$n \ge 5$</span>）都<strong>不</strong>可解，而 <span class="mx">$S_1, S_2, S_3, S_4$</span> 都可解。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.solvable-group.html">可解群</a> + <a href="../nodes/def.alternating-group.html">符号与交错群</a> + <a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> + <a href="../nodes/def.simple-group.html">单群</a> <a class="pf" href="../proofs/imp.sn-solvable.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nilpotent-solvable.html">imp.nilpotent-solvable</a> <span class="pf-rel"><a href="../nodes/def.nilpotent-group.html">幂零群</a> <span class="op">⟹</span> <a href="../nodes/def.solvable-group.html">可解群</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.jordan-holder.html">imp.jordan-holder</a> <span class="pf-rel"><a href="../nodes/def.composition-series.html">合成列</a> <span class="op">+</span> <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <span class="op">⟹</span> <a href="../nodes/thm.jordan-holder.html">Jordan–Hölder 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.solvable-quotients.html">imp.solvable-quotients</a> <span class="pf-rel"><a href="../nodes/def.solvable-group.html">可解群</a> <span class="op">+</span> <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <span class="op">⟹</span> <a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.sn-solvable.html">imp.sn-solvable</a> <span class="pf-rel"><a href="../nodes/def.solvable-group.html">可解群</a> <span class="op">+</span> <a href="../nodes/def.alternating-group.html">符号与交错群</a> <span class="op">+</span> <a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> <span class="op">+</span> <a href="../nodes/def.simple-group.html">单群</a> <span class="op">⟹</span> <a href="../nodes/prop.sn-solvable.html">对称群的可解性</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.group-action.html">← 群作用与置换</a><a href="./">目录 Atlas</a><a href="algebra.matrix.html">矩阵与行列式 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

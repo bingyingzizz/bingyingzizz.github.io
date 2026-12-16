@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图卡相容 切向量与卡无关，并给出坐标基 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：光滑流形 + 偏导数 ⟹ 切空间。(a) 良定义。 设 γ1,γ2 在卡 (U,φ) 里速度相同。对另一张卡 (V,ψ) ，链式法则给出 (ψ∘γi)'(0) = d(ψ∘φ^-1)φ(p)((φ∘γi)'(0)), 同一个线性映射作用在同一个向量上，故两者仍相同。于是「相切」与卡…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-tangent-space.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.tu-tangent-space</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-tangent-space</code></p>
+  <h1>图卡相容 <span class="mx">$\implies$</span> 切向量与卡无关，并给出坐标基</h1>
+  <p class="pf-rel big"><a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="op">+</span> <a href="../nodes/def.partial-derivative.html">偏导数</a> <span class="op">⟹</span> <a href="../nodes/def.tangent-space-manifold.html">切空间</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="an-en" lang="en">Smooth Manifold</span> <code>def.smooth-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 <span class="mx">$\mathbb{R}^{n}$</span> 上的微积分搬到「局部看起来像 <span class="mx">$\mathbb{R}^{n}$</span>」的空间上 —— 造一叠坐标卡，规定换卡时必须是光滑的，此后「光滑函数」才有意义。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.partial-derivative.html">偏导数</a> <span class="an-en" lang="en">Partial Derivative</span> <code>def.partial-derivative</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 是开集，<span class="mx">$f : U \to \mathbb{R}^{m}$</span>，<span class="mx">$a \in U$</span>。<span class="mx">$f$</span> 在 <span class="mx">$a$</span> 处关于第 <span class="mx">$j$</span> 个变元的<strong>偏导数</strong>是（若该极限存在）</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tangent-space-manifold.html">切空间</a> <span class="an-en" lang="en">Tangent Space</span> <code>def.tangent-space-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：在流形上定义「某点的所有方向」。没有外围空间可用，于是改用「过该点的曲线」来抓方向：两条曲线只要在某张卡里速度相同，就规定它们同向。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(a) 良定义。</strong> 设 <span class="mx">$\gamma_{1},\gamma_{2}$</span> 在卡 <span class="mx">$(U,\varphi)$</span> 里速度相同。对另一张卡 <span class="mx">$(V,\psi)$</span>，链式法则给出</p><div class="mx mx-d">$$(\psi\circ\gamma_{i})'(0) = \mathrm{d}(\psi\circ\varphi^{-1})_{\varphi(p)}\bigl((\varphi\circ\gamma_{i})'(0)\bigr),$$</div><p>同一个线性映射作用在同一个向量上，故两者仍相同。于是「相切」与卡无关，<span class="mx">$T_{p}M$</span> <strong>作为集合</strong>有定义。</p><p>⚠️ 到这里只有<strong>集合</strong>，向量空间结构要另外定义：取任一卡 <span class="mx">$(U,\varphi)$</span>，令 <span class="mx">$[\gamma_{1}]+[\gamma_{2}]$</span> 为曲线 <span class="mx">$t\mapsto\varphi^{-1}\bigl(\varphi(p)+t\,(\dot{(\varphi\circ\gamma_{1})}(0)+\dot{(\varphi\circ\gamma_{2})}(0))\bigr)$</span> 的类，<span class="mx">$c\,[\gamma]$</span> 同理；<strong>良定义</strong>由上面同一个论证给（换卡是同一个线性映射作用），公理逐条搬到 <span class="mx">$\mathbb{R}^{n}$</span> 里验。后面所有「<span class="mx">$T_{p}M$</span> 上的线性运算」都从这里来。</p><p><strong>(b) 坐标基。</strong> 取 <span class="mx">$\gamma_{i}(t) := \varphi^{-1}\bigl(\varphi(p)+t\,e_{i}\bigr)$</span>，则 <span class="mx">$(\varphi\circ\gamma_{i})'(0) = e_{i}$</span>，故 <span class="mx">$\partial_{i}(p)$</span> 是 <span class="mx">$n$</span> 个互不相同的切向量。</p><p>在卡里「相切」等价于「<span class="mx">$\mathbb{R}^{n}$</span> 中速度相同」，而 <span class="mx">$e_{1},\ldots,e_{n}$</span> 线性无关，故 <span class="mx">$\{\partial_{i}(p)\}$</span> 线性无关，<span class="mx">$\dim T_{p}M = n$</span>。</p><p><strong>(c) 曲线类与导子一一对应。</strong> 给定 <span class="mx">$v = [\gamma]$</span>，令 <span class="mx">$D_{v}f := (f\circ\gamma)'(0)$</span>；Leibniz 律来自乘积求导。反之设 <span class="mx">$D$</span> 是 <span class="mx">$C^{\infty}(M)$</span> 上在 <span class="mx">$p$</span> 处的导子。</p><p>⚠️ <strong>先要局部性</strong>（不然下面的 Taylor 展开用不了）：若 <span class="mx">$f$</span> 在 <span class="mx">$p$</span> 的某开邻域上 <span class="mx">$=0$</span>，取 <span class="mx">$h\in C^{\infty}(M)$</span> 使 <span class="mx">$h\equiv1$</span> 于该邻域、<span class="mx">$h\equiv0$</span> 于 <span class="mx">$\operatorname{supp}f$</span> 之外，则 <span class="mx">$hf\equiv0$</span> <span class="mx">$\implies$</span> <span class="mx">$D(hf)=0$</span>；而 Leibniz 律给 <span class="mx">$D(hf)=D(h)\,f(p)+h(p)\,D(f)=D(f)$</span>，故 <span class="mx">$D(f)=0$</span>。</p><p>有了局部性，在卡里把 <span class="mx">$f$</span> 写成</p><div class="mx mx-d">$$f = f(p)+\sum_{i}\bigl(x^{i}-x^{i}(p)\bigr)h_{i},\qquad h_{i}(p) = \partial_{i}f(p),$$</div><p>由 Leibniz 律 <span class="mx">$D\bigl((x^{i}-x^{i}(p))h_{i}\bigr) = D(x^{i})\,h_{i}(p)+0\cdot D(h_{i})$</span>，故 <span class="mx">$Df = \sum_{i}D(x^{i})\,\partial_{i}f(p)$</span> —— 即 <span class="mx">$D$</span> 就是坐标速度为 <span class="mx">$\bigl(D(x^{1}),\ldots,D(x^{n})\bigr)$</span> 的那条曲线的方向导数。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-tangent-space">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.tangent-space-manifold.html#e-imp.tu-tangent-space">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-tangent-space.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

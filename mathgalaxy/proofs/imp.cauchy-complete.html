@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy 准则 完备 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy 收敛准则 ⟹ ℝ 是完备度量空间。把 Cauchy 准则的结论逐字翻译成距离空间的语言： ℝ 中的 Cauchy 列（即 ∀ ε 0, ∃ N, ∀ m, n ≥ N : d(xm, xn) &lt; ε ）都收敛，这恰恰就是「 (ℝ, d) 完备」的定义。 故不需要新的论…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cauchy-complete.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画</a><span class="sep">›</span><span aria-current="page">imp.cauchy-complete</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cauchy-complete</code></p>
+  <h1>Cauchy 准则 <span class="mx">$\implies$</span> <span class="mx">$\mathbb{R}$</span> 完备</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="op">⟹</span> <a href="../nodes/thm.real-complete-metric.html">ℝ 是完备度量空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="an-en" lang="en">Cauchy criterion</span> <code>thm.cauchy-criterion</code>
+  <div class="an-stm"><p>实数列 <span class="mx">$\{x_n\}$</span> 收敛（到某个实数），当且仅当它是 Cauchy 列。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.real-complete-metric.html">ℝ 是完备度量空间</a> <span class="an-en" lang="en">R is a complete metric space</span> <code>thm.real-complete-metric</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{R}$</span> 上取距离 <span class="mx">$d(x, y) := |x - y|$</span>。则 <span class="mx">$(\mathbb{R}, d)$</span> 是<strong>完备</strong>度量空间：其中每个 Cauchy 列都收敛。</p><p>这正是 Cauchy 收敛准则用距离空间的语言重写一遍 —— 一句话：<span class="mx">$\mathbb{R}$</span> 是完备的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>把 Cauchy 准则的结论<strong>逐字</strong>翻译成距离空间的语言：<span class="mx">$\mathbb{R}$</span> 中的 Cauchy 列（即 <span class="mx">$\forall \varepsilon &gt; 0, \exists N, \forall m, n \ge N : d(x_m, x_n) &lt; \varepsilon$</span>）都收敛，这恰恰就是「<span class="mx">$(\mathbb{R}, d)$</span> 完备」的定义。</p><p>故不需要新的论证。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条边的作用是把两套语言对上：<strong>序</strong>那一侧的「确界原理」与<strong>度量</strong>那一侧的「完备」在 <span class="mx">$\mathbb{R}$</span> 上说的是同一件事。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cauchy-complete">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.real-complete-metric.html#e-imp.cauchy-complete">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cauchy-complete.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

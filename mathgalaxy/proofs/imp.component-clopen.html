@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧 Hausdorff 中连通分量是闭开邻域之交 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：连通与连通分量 + 闭开集 + 紧 Hausdorff 空间范畴 ⟹ 连通分量是闭开邻域之交。记 C := ⋂ {K : K 闭开, x ∈ K} 。 C(x) ⊆ C 。 每个含 x 的闭开集 K 都是既不空又不全的开集，所以 x 的连通分量只能整个落在 K 里或整个落在 K 外…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.component-clopen.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.stone.html#proofs">Stone 与 Stonean</a><span class="sep">›</span><span aria-current="page">imp.component-clopen</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.component-clopen</code></p>
+  <h1>紧 Hausdorff 中连通分量是闭开邻域之交</h1>
+  <p class="pf-rel big"><a href="../nodes/def.connected.html">连通与连通分量</a> <span class="op">+</span> <a href="../nodes/def.clopen.html">闭开集</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.component-clopen.html">连通分量是闭开邻域之交</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.connected.html">连通与连通分量</a> <span class="an-en" lang="en">Connected</span> <code>def.connected</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>不连通的</strong>，如果它可以写成两个不交非空开集之并 <span class="mx">$X = U \sqcup V$</span>；否则叫<strong>连通的</strong>。</p><p>固定 <span class="mx">$x \in X$</span>，包含 <span class="mx">$x$</span> 的<strong>连通分量</strong> <span class="mx">$C(x)$</span> 是所有含 <span class="mx">$x$</span> 的连通子集的并 —— 它本身连通，且是极大的。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.clopen.html">闭开集</a> <span class="an-en" lang="en">Clopen</span> <code>def.clopen</code>
+  <div class="an-stm"><p><span class="mx">$X$</span> 的子集 <span class="mx">$K$</span> 叫<strong>闭开集</strong>，如果它同时是开集与闭集。等价地：<span class="mx">$K$</span> 与它的补 <span class="mx">$K^{c}$</span> 都是开集，即 <span class="mx">$X = K \sqcup K^{c}$</span> 是一个不交非空开集之并（<span class="mx">$K$</span> 非平凡时）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="an-en" lang="en">Compact Hausdorff</span> <code>def.chaus</code>
+  <div class="an-stm"><p><strong>紧 Hausdorff 空间</strong>是既紧又 Hausdorff 的拓扑空间。以它们为对象、连续映射为态射，得到范畴 <span class="mx">$\mathbf{CHaus}$</span>。含入函子记 <span class="mx">$\mathbf{CHaus} \hookrightarrow \mathbf{Top}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.component-clopen.html">连通分量是闭开邻域之交</a> <span class="an-en" lang="en">Components are intersections of clopen neighbourhoods</span> <code>prop.component-clopen</code>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是紧 Hausdorff 空间，<span class="mx">$x \in S$</span>。则 <span class="mx">$x$</span> 的连通分量等于一切包含 <span class="mx">$x$</span> 的闭开集之交：</p><p><span class="mx">$C(x)$</span> 是<strong>所有包含 <span class="mx">$x$</span> 的闭开子集之交</strong>：</p><div class="mx mx-d">$$C(x) \;=\; \bigcap \{\, K \subseteq S : x \in K,\ K \text{ 闭开}\,\}$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$C := \bigcap \{K : K \text{ 闭开},\ x \in K\}$</span>。</p><p><strong><span class="mx">$C(x) \subseteq C$</span>。</strong> 每个含 <span class="mx">$x$</span> 的闭开集 <span class="mx">$K$</span> 都是既不空又不全的开集，所以 <span class="mx">$x$</span> 的连通分量只能整个落在 <span class="mx">$K$</span> 里或整个落在 <span class="mx">$K$</span> 外；既然 <span class="mx">$x \in K$</span>，就有 <span class="mx">$C(x) \subseteq K$</span>。对一切这样的 <span class="mx">$K$</span> 取交即得。</p><p><strong><span class="mx">$C$</span> 连通。</strong> 反设 <span class="mx">$C = F \sqcup G$</span>，其中 <span class="mx">$F, G$</span> 在 <span class="mx">$C$</span> 中闭、不交、非空，并设 <span class="mx">$x \in F$</span>。</p><p><span class="mx">$C$</span> 是闭集之交因而闭，于是 <span class="mx">$F, G$</span> 在 <span class="mx">$S$</span> 中闭。</p><p>紧 Hausdorff 空间正规，取不交开集 <span class="mx">$U \supseteq F$</span>、<span class="mx">$V \supseteq G$</span>。</p><p>令 <span class="mx">$K := (U \cup V)^{c}$</span>，它闭且 <span class="mx">$K \cap C = \emptyset$</span>。</p><p>由 <span class="mx">$C$</span> 的定义与 <span class="mx">$K \cap C = \emptyset$</span>，存在含 <span class="mx">$x$</span> 的闭开集 <span class="mx">$H$</span> 使 <span class="mx">$H \cap K = \emptyset$</span>，即 <span class="mx">$H \subseteq U \cup V$</span>。</p><p>于是 <span class="mx">$H \cap U$</span> 与 <span class="mx">$H \cap V$</span> 都是 <span class="mx">$H$</span> 中的闭开集（<span class="mx">$U, V$</span> 不交故各自的补在 <span class="mx">$H$</span> 中开），进而在 <span class="mx">$S$</span> 中闭开（<span class="mx">$H$</span> 闭开）。</p><p>其中 <span class="mx">$H \cap U \ni x$</span>，所以由 <span class="mx">$C$</span> 的定义 <span class="mx">$C \subseteq H \cap U \subseteq U$</span>，从而 <span class="mx">$C \cap V = \emptyset$</span>，与 <span class="mx">$G \subseteq C \cap V$</span> 非空矛盾。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这一步是后面 Stone 对偶与 <span class="mx">$\mathrm{Cond}$</span> 里「连通分量可控」的来源：在 <span class="mx">$\mathbf{CHaus}$</span> 里，连通分量由<strong>闭开集</strong>这个可以自由摆弄的族描述出来。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.component-clopen">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.component-clopen.html#e-imp.component-clopen">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.stone.html#proofs">Stone 与 Stonean 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.component-clopen.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

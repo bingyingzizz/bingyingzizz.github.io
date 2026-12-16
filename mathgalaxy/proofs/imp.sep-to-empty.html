@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分离公理模式 空集存在 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：分离公理模式 ⟹ 空集存在。取任意集合 a （一阶逻辑的论域非空，故这样的 a 存在；在 ZF 中也可由无穷公理提供）。 取公式 φ (x) :≡ ( x ≠ x ) ，它是矛盾式。分离公理模式给出集合 B = { x ∈ a : x ≠ x } 对任意 x ， x ∈ B rig…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.sep-to-empty.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.construct.html#proofs">集合的构造</a><span class="sep">›</span><span aria-current="page">imp.sep-to-empty</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sep-to-empty</code></p>
+  <h1>分离公理模式 <span class="mx">$\implies$</span> 空集存在</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">⟹</span> <a href="../nodes/thm.empty.html">空集存在</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.sep.html">分离公理模式</a> <span class="an-en" lang="en">Separation schema</span> <code>ax.sep</code>
+  <div class="an-stm"><p>对每个公式 <span class="mx">$\varphi (x, p)$</span>（其中 <span class="mx">$B$</span> 不出现），下面是一条公理：</p><div class="mx mx-d">$$\forall p \forall A \exists B \forall x [ x \in B \leftrightarrow  ( x \in A \wedge  \varphi(x, p) ) ]$$</div><p>由外延公理，这样的 <span class="mx">$B$</span> 唯一，记作 <span class="mx">$B = \{ x \in A : \varphi (x, p) \}$</span>。俗称「子集公理」。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.empty.html">空集存在</a> <span class="an-en" lang="en">The empty set exists</span> <code>thm.empty</code>
+  <div class="an-stm"><p>存在一个不含任何元素的集合：</p><div class="mx mx-d">$$\exists B \forall x ( x \notin B )$$</div><p>由外延公理，这样的 <span class="mx">$B$</span> 唯一，记作 <span class="mx">$\emptyset$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取任意集合 <span class="mx">$a$</span>（一阶逻辑的论域非空，故这样的 <span class="mx">$a$</span> 存在；在 ZF 中也可由无穷公理提供）。</p><p>取公式 <span class="mx">$\varphi (x) :\equiv ( x \ne x )$</span>，它是矛盾式。分离公理模式给出集合</p><div class="mx mx-d">$$B = \{ x \in a : x \ne x \}$$</div><p>对任意 <span class="mx">$x$</span>，<span class="mx">$x \in B \leftrightarrow ( x \in a \wedge x \ne x )$</span> 恒为假，故 <span class="mx">$B$</span> 不含任何元素。 由外延公理，这样的 <span class="mx">$B$</span> 唯一，记作 <span class="mx">$\emptyset$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>严格地说，「论域非空」是一阶逻辑的约定，不属于 ZF 公理。若不喜欢这个约定，也可以先由无穷公理取出一个集合再分离。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sep-to-empty">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.empty.html#e-imp.sep-to-empty">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.construct.html#proofs">集合的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sep-to-empty.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可测函数与收敛（Measurable Functions and Convergence）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="可测函数与收敛 / Measurable Functions and Convergence：17 个概念。造出「可测」这套语言：可测函数 → 简单函数逼近 → 五种收敛 → Egorov / Lusin。有了它才能谈积分。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.measurable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis-measure">实变函数</a><span class="sep">›</span><span aria-current="page">可测函数与收敛</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1C86B0">
+  <p class="eyebrow">实变函数 · Functions of a Real Variable · 星团 cluster</p>
+  <h1>可测函数与收敛 <span lang="en">Measurable Functions and Convergence</span></h1>
+  <p class="lede">造出「可测」这套语言：可测函数 → 简单函数逼近 → 五种收敛 → Egorov / Lusin。有了它才能谈积分。</p>
+  <p class="at-meta"><code>analysis.measurable</code> · 17 个概念 concepts · 11 个证明页 proof pages ·
+    <a href="../#c=analysis.measurable">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.measurable-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.measurable-function.html">可测函数</a><span class="an-en" lang="en">Measurable function</span><code>def.measurable-function</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M})$</span> 与 <span class="mx">$(Y, \mathcal{N})$</span> 是可测空间。函数 <span class="mx">$f : X \to Y$</span> 是 <strong><span class="mx">$(\mathcal{M}, \mathcal{N})$</span>可测的</strong>，当且仅当每个可测集的原像可测：</p><div class="mx mx-d">$$f^{-1}(E) \in \mathcal{M}\quad  \forall E \in \mathcal{N}$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="prop.measurable-criterion">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.measurable-criterion.html">可测性的两条判定准则</a><span class="an-en" lang="en">Two criteria for measurability</span><code>prop.measurable-criterion</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p><strong>(1) 复合</strong>：若 <span class="mx">$f : X \to Y$</span> 是 <span class="mx">$(\mathcal{M}, \mathcal{N})$</span>-可测、<span class="mx">$g : Y \to Z$</span> 是 <span class="mx">$(\mathcal{N}, \mathcal{O})$</span>-可测，则 <span class="mx">$g \circ  f$</span> 是 <span class="mx">$(\mathcal{M}, \mathcal{O})$</span>-可测。</p><p><strong>(2) 只需验证生成元</strong>：若 <span class="mx">$\mathcal{N} = \mathcal{M}(\mathcal{E})$</span>，则 <span class="mx">$f$</span> 可测当且仅当每个生成元的原像都可测：</p><p><span class="mx">$f : X \to Y$</span> <strong>可测</strong> <span class="mx">$\iff f^{-1}(E) \in \mathcal{M}\quad  \forall E \in \mathcal{E}$</span></p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.measurable-function.html">可测函数</a> + <a href="../nodes/def.sigma-algebra.html">σ-代数</a> + <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> <a class="pf" href="../proofs/imp.measurable-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measurable-function.html">可测函数</a></p>
+</li>
+<li class="an" id="def.cauchy-in-measure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cauchy-in-measure.html">依测度 Cauchy</a><span class="an-en" lang="en">Cauchy in measure</span><code>def.cauchy-in-measure</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>可测函数列 <span class="mx">$\{f_n\}$</span> 是<strong>依测度 Cauchy 的</strong>，当且仅当</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0, \mu(\{x : |f_n(x) - f_m(x)| \ge \varepsilon\}) \to 0\quad  (m, n \to \infty)$$</div><p>即：在测度意义下，下标够大之后各项彼此越来越近。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measurable-function.html">可测函数</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="cor.continuous-measurable">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.continuous-measurable.html">连续 ⟹ Borel 可测</a><span class="an-en" lang="en">Continuous implies Borel measurable</span><code>cor.continuous-measurable</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y$</span> 是拓扑空间，各配 <strong>Borel <span class="mx">$\sigma$</span>-代数</strong> <span class="mx">$\mathfrak{B}_X, \mathfrak{B}_Y$</span>。则<strong>连续</strong>映射自动是 Borel 可测的：</p><p><span class="mx">$f : X \to Y$</span> <strong>连续</strong> <span class="mx">$\implies f$</span> 是 <span class="mx">$(\mathfrak{B}_X, \mathfrak{B}_Y)$</span>-<strong>可测</strong>的</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.measurable-criterion.html">可测性的两条判定准则</a> <a class="pf" href="../proofs/imp.continuous-borel.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.borel.html">Borel σ-代数</a> · <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a></p>
+</li>
+<li class="an" id="prop.complete-measurable">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.complete-measurable.html">完备性 ⟺ 不破坏可测性</a><span class="an-en" lang="en">Completeness adds no measurable sets</span><code>prop.complete-measurable</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间。则 <span class="mx">$\mu$</span> <strong>完备</strong>当且仅当下面两条都成立：</p><p><strong>(a)</strong> <span class="mx">$f$</span> 可测且 <span class="mx">$f = g$</span> <span class="mx">$\mu -\text{a.e.} \implies$</span> <span class="mx">$g$</span> 可测；</p><p><strong>(b)</strong> 每个 <span class="mx">$f_n$</span> 可测且 <span class="mx">$f_n \to f$</span> <span class="mx">$\mu -\text{a.e.} \implies$</span> <span class="mx">$f$</span> 可测。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.null-set.html">零集与完备</a> + <a href="../nodes/def.ae.html">几乎处处</a> <a class="pf" href="../proofs/imp.complete-measurable.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.null-set.html">零集与完备</a> · <a href="../nodes/def.ae.html">几乎处处</a></p>
+</li>
+<li class="an" id="prop.completion-measurable-function">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.completion-measurable-function.html">完备化后可改在零集上</a><span class="an-en" lang="en">After completion one may change on a null set</span><code>prop.completion-measurable-function</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间，<span class="mx">$(X, \bar{\mathcal{M}}, \bar{\mu})$</span> 是它的完备化（见「完备化定理」）。若 <span class="mx">$f$</span> 是 <span class="mx">$\bar{\mathcal{M}}$</span>-可测的函数，则存在 <strong><span class="mx">$\mathcal{M}$</span>可测</strong>的函数 <span class="mx">$g$</span> 使</p><div class="mx mx-d">$$f = g\quad  \bar{\mu}-\text{a.e.}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.completion.html">完备化定理</a> <a class="pf" href="../proofs/imp.completion-measurable-function.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.null-set.html">零集与完备</a> · <a href="../nodes/def.ae.html">几乎处处</a></p>
+</li>
+<li class="an" id="thm.cauchy-in-measure">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-in-measure.html">依测度 Cauchy ⟹ 收敛</a><span class="an-en" lang="en">Cauchy in measure implies convergence</span><code>thm.cauchy-in-measure</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\{f_n\}$</span> 依测度 Cauchy，则存在可测函数 <span class="mx">$f$</span> 使</p><div class="mx mx-d">$$f_n \xrightarrow{\ \mu\ } f$$</div><p>并且存在<strong>子列</strong> <span class="mx">$\{f_{n_j}\}$</span> 使</p><div class="mx mx-d">$$f_{n_j} \to f\quad  \text{a.e.}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.cauchy-in-measure.html">依测度 Cauchy</a> <a class="pf" href="../proofs/imp.cauchy-in-measure.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cauchy-in-measure.html">依测度 Cauchy</a> · <a href="../nodes/def.ae.html">几乎处处</a></p>
+</li>
+<li class="an" id="def.lebesgue-measurable">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lebesgue-measurable.html">Lebesgue 可测</a><span class="an-en" lang="en">Lebesgue measurable set</span><code>def.lebesgue-measurable</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$f : \mathbb{R} \to \mathbb{C}$</span>：</p><ul><li>若 <span class="mx">$f$</span> 是 <span class="mx">$(\mathcal{L}, \mathfrak{B}_\mathbb{C})$</span>-可测，称 <span class="mx">$f$</span> <strong>Lebesgue 可测</strong>（<span class="mx">$\mathcal{L}$</span> 是 <span class="mx">$Lebesgue \sigma$</span>代数）；</li><li>若 <span class="mx">$f$</span> 是 <span class="mx">$(\mathfrak{B}_\mathbb{R}, \mathfrak{B}_\mathbb{C})$</span>-可测，称 <span class="mx">$f$</span> <strong>Borel 可测</strong>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measurable-function.html">可测函数</a> · <a href="../nodes/def.borel.html">Borel σ-代数</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.real.html">实数系 ℝ</a></p>
+</li>
+<li class="an" id="def.simple-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simple-function.html">简单函数</a><span class="an-en" lang="en">Simple function</span><code>def.simple-function</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>可测函数 <span class="mx">$\varphi : X \to \mathbb{C}$</span> 是<strong>简单函数</strong>，当且仅当它只取<strong>有限多个值</strong>。等价地，它可以写成</p><div class="mx mx-d">$$\varphi = \sum_{j=1}^{n} a_j \chi_{E_j}$$</div><p>其中 <span class="mx">$a_j \in \mathbb{C}$</span>，<span class="mx">$E_j = \varphi^{-1}(\{a_j\}) \in \mathcal{M}$</span> 两两不交。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measurable-function.html">可测函数</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="prop.measurable-product-and-realimag">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.measurable-product-and-realimag.html">积空间与实虚部</a><span class="an-en" lang="en">Products and real and imaginary parts are measurable</span><code>prop.measurable-product-and-realimag</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p><strong>(1)</strong> 设 <span class="mx">$(X, \mathcal{M})$</span>、<span class="mx">$(Y_\alpha , \mathcal{N}_\alpha ) (\alpha \in A)$</span> 是可测空间，<span class="mx">$Y = \prod_{\alpha} Y_\alpha$</span>，<span class="mx">$\mathcal{N} = \otimes _{\alpha} \mathcal{N}_\alpha$</span>，<span class="mx">$\pi _\alpha : Y \to Y_\alpha$</span> 是投影。</p><p>则 <span class="mx">$f$</span> 可测当且仅当所有分量都可测：</p><p><span class="mx">$f : X \to Y$</span> <strong>可测</strong> <span class="mx">$\iff f_\alpha = \pi _\alpha \circ  f$</span> <strong>可测</strong> <span class="mx">$(\forall\alpha \in A)$</span></p><p><strong>(2)</strong> 特别地，<span class="mx">$f : X \to \mathbb{C}$</span> 可测当且仅当实部与虚部都可测。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.arbitrary-product.html">任意族笛卡尔积存在</a> <a class="pf" href="../proofs/imp.measurable-product-cartesian.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.arbitrary-product.html">任意族笛卡尔积存在</a> · <a href="../nodes/def.product-sigma.html">积 σ-代数</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.measurable-function.html">可测函数</a></p>
+</li>
+<li class="an" id="thm.simple-approximation">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.simple-approximation.html">简单函数逼近</a><span class="an-en" lang="en">Approximation by simple functions</span><code>thm.simple-approximation</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p><strong>(a)</strong> 若 <span class="mx">$f : X \to [0, +\infty]$</span> 可测，则存在简单函数列 <span class="mx">$\{\varphi_n\}$</span>，<strong>逐点递增</strong>地逼近 <span class="mx">$f$</span>：</p><div class="mx mx-d">$$0 \le \varphi_1 \le \varphi_2 \le \cdots \le f, \quad  \varphi_n \to f$$</div><p>并且<strong>在 <span class="mx">$f$</span> 有界的集合上还是一致收敛</strong>。</p><p><strong>(b)</strong> 一般地（<span class="mx">$f : X \to \mathbb{C}$</span> 可测），可取简单函数列使绝对值逐点递增、且逐点收敛到 <span class="mx">$f$</span>：</p><div class="mx mx-d">$$0 \le |\varphi_1| \le |\varphi_2| \le \cdots \le |f|, \quad  \varphi_n \to f$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.simple-function.html">简单函数</a> + <a href="../nodes/def.pointwise-convergence.html">逐点收敛</a> + <a href="../nodes/def.uniform-convergence.html">一致收敛</a> + <a href="../nodes/def.measurable-function.html">可测函数</a> <a class="pf" href="../proofs/imp.simple-approximation.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simple-function.html">简单函数</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.uniform-convergence.html">一致收敛</a> · <a href="../nodes/def.pointwise-convergence.html">逐点收敛</a></p>
+</li>
+<li class="an" id="prop.measurable-closure">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.measurable-closure.html">可测函数的封闭性</a><span class="an-en" lang="en">Closure properties of measurable functions</span><code>prop.measurable-closure</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>以下都设函数取值在 <span class="mx">$\overline{\mathbb{R}} = [-\infty , +\infty ]$</span> 或 <span class="mx">$\mathbb{C}$</span> 中，且可测。</p><ul><li><strong>和与积</strong>：<span class="mx">$f + g$</span>、<span class="mx">$fg$</span> 在<strong>有定义处</strong>可测（<span class="mx">$\overline{\mathbb{R}}$</span> 值时要躲开 <span class="mx">$\infty - \infty$</span> 与 <span class="mx">$0 \cdot \infty$</span>；<span class="mx">$\mathbb{C}$</span> 值无此问题）；</li><li><strong>逐点上确界</strong>：可数族 <span class="mx">$\{f_j\}_{j\in\mathbb{N}}$</span> 可测 <span class="mx">$\implies$</span> <span class="mx">$\sup_j f_j$</span> 可测；</li><li><strong>有限个取大</strong>：<span class="mx">$f, g$</span> 可测 <span class="mx">$\implies$</span> <span class="mx">$\max\{f, g\}$</span> 可测；</li><li><strong>极限</strong>：若 <span class="mx">$\lim_j f_j$</span> 逐点存在，则它是可测的。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.simple-function.html">简单函数</a> + <a href="../nodes/thm.simple-approximation.html">简单函数逼近</a> <a class="pf" href="../proofs/imp.measurable-limit.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.convergence-modes">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.convergence-modes.html">五种收敛</a><span class="an-en" lang="en">Modes of convergence</span><code>def.convergence-modes</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f_n, f : X \to \mathbb{C}$</span> 可测，<span class="mx">$X$</span> 带测度 <span class="mx">$\mu$</span>。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measurable-function.html">可测函数</a> · <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="prop.convergence-counterexamples">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.convergence-counterexamples.html">四个标准反例</a><span class="an-en" lang="en">Four standard counterexamples</span><code>prop.convergence-counterexamples</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{R}$</span> 上取 Lebesgue 测度。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.convergence-modes.html">五种收敛</a></p>
+</li>
+<li class="an" id="prop.L1-implies-measure">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.L1-implies-measure.html">L¹ 收敛 ⟹ 依测度收敛</a><span class="an-en" lang="en">L1 convergence implies convergence in measure</span><code>prop.L1-implies-measure</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$f_n \to f$</span> 于 <span class="mx">$L^1$</span>，则 <span class="mx">$f_n \to f$</span> 依测度：</p><div class="mx mx-d">$$\int |f_n - f| \to 0 \implies f_n \xrightarrow{\ \mu\ } f$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.integrable.html">可积 / L¹</a> <a class="pf" href="../proofs/imp.L1-measure.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integrable.html">可积 / L¹</a> · <a href="../nodes/def.convergence-modes.html">五种收敛</a></p>
+</li>
+<li class="an" id="thm.egorov">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.egorov.html">Егоров 定理</a><span class="an-en" lang="en">Egorov</span><code>thm.egorov</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mu(X) &lt; \infty$</span>，且 <span class="mx">$f_n \to f$</span> a.e.。则 <span class="mx">$f_n \to f$</span> <strong>近一致</strong>：</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0,\ \exists E \subseteq X :\ \mu(E) &lt; \varepsilon$$</div><p>且 <span class="mx">$f_n \rightrightarrows  f$</span> 在 <span class="mx">$X \setminus E$</span> 上<strong>一致收敛</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.convergence-modes.html">五种收敛</a> <a class="pf" href="../proofs/imp.egorov.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.convergence-modes.html">五种收敛</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="cor.lusin">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.lusin.html">Лузин 定理</a><span class="an-en" lang="en">Lusin</span><code>cor.lusin</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : [a, b] \to \mathbb{C}$</span> 是 Lebesgue 可测的。则对任意 <span class="mx">$\varepsilon &gt; 0$</span>，存在<strong>紧集</strong> <span class="mx">$E \subseteq [a, b]$</span> 使</p><div class="mx mx-d">$$\mu(E^c) &lt; \varepsilon$$</div><p>且 <span class="mx">$f|_E$</span> <strong>连续</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.approximation-L1.html">L¹ 里的逼近</a> + <a href="../nodes/thm.egorov.html">Егоров 定理</a> <a class="pf" href="../proofs/imp.lusin.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">11</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.measurable-limit.html">imp.measurable-limit</a> <span class="pf-rel"><a href="../nodes/def.simple-function.html">简单函数</a> <span class="op">+</span> <a href="../nodes/thm.simple-approximation.html">简单函数逼近</a> <span class="op">⟹</span> <a href="../nodes/prop.measurable-closure.html">可测函数的封闭性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.continuous-borel.html">imp.continuous-borel</a> <span class="pf-rel"><a href="../nodes/prop.measurable-criterion.html">可测性的两条判定准则</a> <span class="op">⟹</span> <a href="../nodes/cor.continuous-measurable.html">连续 ⟹ Borel 可测</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.completion-measurable-function.html">imp.completion-measurable-function</a> <span class="pf-rel"><a href="../nodes/thm.completion.html">完备化定理</a> <span class="op">⟹</span> <a href="../nodes/prop.completion-measurable-function.html">完备化后可改在零集上</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.measurable-product-cartesian.html">imp.measurable-product-cartesian</a> <span class="pf-rel"><a href="../nodes/thm.arbitrary-product.html">任意族笛卡尔积存在</a> <span class="op">⟹</span> <a href="../nodes/prop.measurable-product-and-realimag.html">积空间与实虚部</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cauchy-in-measure.html">imp.cauchy-in-measure</a> <span class="pf-rel"><a href="../nodes/def.cauchy-in-measure.html">依测度 Cauchy</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-in-measure.html">依测度 Cauchy ⟹ 收敛</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.L1-measure.html">imp.L1-measure</a> <span class="pf-rel"><a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">⟹</span> <a href="../nodes/prop.L1-implies-measure.html">L¹ 收敛 ⟹ 依测度收敛</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.egorov.html">imp.egorov</a> <span class="pf-rel"><a href="../nodes/def.convergence-modes.html">五种收敛</a> <span class="op">⟹</span> <a href="../nodes/thm.egorov.html">Егоров 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lusin.html">imp.lusin</a> <span class="pf-rel"><a href="../nodes/thm.approximation-L1.html">L¹ 里的逼近</a> <span class="op">+</span> <a href="../nodes/thm.egorov.html">Егоров 定理</a> <span class="op">⟹</span> <a href="../nodes/cor.lusin.html">Лузин 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.complete-measurable.html">imp.complete-measurable</a> <span class="pf-rel"><a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">+</span> <a href="../nodes/def.ae.html">几乎处处</a> <span class="op">⟹</span> <a href="../nodes/prop.complete-measurable.html">完备性 ⟺ 不破坏可测性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.measurable-criterion.html">imp.measurable-criterion</a> <span class="pf-rel"><a href="../nodes/def.measurable-function.html">可测函数</a> <span class="op">+</span> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> <span class="op">+</span> <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> <span class="op">⟹</span> <a href="../nodes/prop.measurable-criterion.html">可测性的两条判定准则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.simple-approximation.html">imp.simple-approximation</a> <span class="pf-rel"><a href="../nodes/def.simple-function.html">简单函数</a> <span class="op">+</span> <a href="../nodes/def.pointwise-convergence.html">逐点收敛</a> <span class="op">+</span> <a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">+</span> <a href="../nodes/def.measurable-function.html">可测函数</a> <span class="op">⟹</span> <a href="../nodes/thm.simple-approximation.html">简单函数逼近</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.measure.html">← 测度的构造</a><a href="./">目录 Atlas</a><a href="analysis.integral.html">积分 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

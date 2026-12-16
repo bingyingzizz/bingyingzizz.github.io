@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>万有性质 张量 ⊣ 内 Hom · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：张量积的万有性质 ⟹ 张量 ⊣ 内 Hom。由万有性质，对一切 W, U ： Hom(W ⊗ V, U) ≅ Bil(W, V; U) 另一方面，双线性映射与「取值在线性映射里的线性映射」一一对应（curry 化）：给定 B : W × V → U ，对每个 w 得到 B(w, -…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tensor-hom-adjunction.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.multilinear.html#proofs">多重线性与张量</a><span class="sep">›</span><span aria-current="page">imp.tensor-hom-adjunction</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tensor-hom-adjunction</code></p>
+  <h1>万有性质 <span class="mx">$\implies$</span> 张量 ⊣ 内 Hom</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.tensor-universal-property.html">张量积的万有性质</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.tensor-universal-property.html">张量积的万有性质</a> <span class="an-en" lang="en">Universal property of the tensor product of vector spaces</span> <code>thm.tensor-universal-property</code>
+  <div class="an-stm"><p>对每个<strong>双线性映射</strong> <span class="mx">$B : V \times W \to U$</span>（积空间上的线性映射未必双线性，如 <span class="mx">$B(v,w) = v$</span>），存在<strong>唯一</strong>的线性映射</p><div class="mx mx-d">$$\widetilde{B} : V \otimes W \to U, \qquad \widetilde{B}(v \otimes w) = B(v, w)$$</div><p>反之，任何线性映射 <span class="mx">$\widetilde B$</span> 与 <span class="mx">$\otimes$</span> 复合都给出双线性映射。于是有自然的同构</p><div class="mx mx-d">$$\operatorname{Hom}_K(V \otimes W,\ U) \;\cong\; \operatorname{Bil}(V, W; U)$$</div><p>（对每个 <span class="mx">$U$</span> 自然，这就是「张量积是双线性函子的<strong>表示</strong>」）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a> <span class="an-en" lang="en">Tensor–hom adjunction</span> <code>prop.tensor-hom-adjunction</code>
+  <div class="an-stm"><p>固定 <span class="mx">$V$</span>。则对一切 <span class="mx">$K$</span>-向量空间 <span class="mx">$W, U$</span> 有自然同构</p><div class="mx mx-d">$$\operatorname{Hom}_K(W \otimes V,\ U) \;\cong\; \operatorname{Hom}_K\bigl( W,\ \operatorname{Hom}_K(V, U) \bigr)$$</div><p>即函子 <span class="mx">$(-) \otimes V$</span> 是 <span class="mx">$\operatorname{Hom}(V, -)$</span> 的<strong>左伴随</strong>：</p><div class="mx mx-d">$$(-) \otimes_K V \;\dashv\; \operatorname{Hom}_K(V, -)$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由万有性质，对一切 <span class="mx">$W, U$</span>：</p><div class="mx mx-d">$$\operatorname{Hom}(W \otimes V, U) \cong \operatorname{Bil}(W, V; U)$$</div><p>另一方面，<strong>双线性映射与「取值在线性映射里的线性映射」一一对应</strong>（curry 化）：给定 <span class="mx">$B : W \times V \to U$</span>，对每个 <span class="mx">$w$</span> 得到 <span class="mx">$B(w, -) \in \operatorname{Hom}(V, U)$</span>，且 <span class="mx">$w \mapsto B(w, -)$</span> 线性 —— 这个对应是双射。于是</p><div class="mx mx-d">$$\operatorname{Bil}(W, V; U) \cong \operatorname{Hom}\bigl( W, \operatorname{Hom}(V, U) \bigr)$$</div><p>两式复合即得所要的同构，且逐条验证它对 <span class="mx">$W, U$</span> 自然（同构由「<span class="mx">$w \mapsto$</span> 那个线性映射」显式给出，与别的变元无关）。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整条证明没有用到 <span class="mx">$V$</span> 的有限维（这是纯范畴论的事实），只用到张量积的万有性质。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tensor-hom-adjunction">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.tensor-hom-adjunction.html#e-imp.tensor-hom-adjunction">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.multilinear.html#proofs">多重线性与张量 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tensor-hom-adjunction.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

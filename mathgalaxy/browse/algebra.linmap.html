@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>线性映射与秩（Linear Maps and Rank）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="线性映射与秩 / Linear Maps and Rank：15 个概念。造出「线性映射」这套语言：线性映射 → 核与像 → 商空间与第一同构定理 → 秩-零化度定理 → 对偶空间与零化子。它是「群同态 → 正规子群 → 第一同构定理」那套模板在向量空间上的重演。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.linmap.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">线性映射与秩</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>线性映射与秩 <span lang="en">Linear Maps and Rank</span></h1>
+  <p class="lede">造出「线性映射」这套语言：线性映射 → 核与像 → 商空间与第一同构定理 → **秩-零化度定理** → 对偶空间与零化子。它是「群同态 → 正规子群 → 第一同构定理」那套模板在向量空间上的重演。</p>
+  <p class="at-meta"><code>algebra.linmap</code> · 15 个概念 concepts · 3 个证明页 proof pages ·
+    <a href="../#c=algebra.linmap">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.linear-map">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.linear-map.html">线性映射</a><span class="an-en" lang="en">Linear map</span><code>def.linear-map</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V, W$</span> 是域 <span class="mx">$K$</span> 上的向量空间。映射 <span class="mx">$T : V \to W$</span> 叫 <strong><span class="mx">$K$</span>-线性的</strong>（或线性映射），当且仅当</p><div class="mx mx-d">$$T(u + v) = T(u) + T(v), \qquad T(cu) = c\,T(u)$$</div><p>对一切 <span class="mx">$u, v \in V$</span>、<span class="mx">$c \in K$</span> 成立。等价地：<span class="mx">$T(cu + v) = c\,T(u) + T(v)$</span>。</p><p>两个线性映射的<strong>和</strong>与<strong>数乘</strong>仍是线性映射，于是全体线性映射构成一个 <span class="mx">$K$</span>-向量空间，记</p><div class="mx mx-d">$$\operatorname{Hom}_K(V, W) := \{\, T : V \to W \ \text{linear} \,\}$$</div><p>复合 <span class="mx">$S \circ T$</span> 仍是线性的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vs.html">线性无关与基</a> · <a href="../nodes/def.vector-space.html">向量空间</a></p>
+</li>
+<li class="an" id="def.dual-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dual-space.html">对偶空间</a><span class="an-en" lang="en">Dual space</span><code>def.dual-space</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间。<span class="mx">$V$</span> 的<strong>对偶空间</strong>定义为从 <span class="mx">$V$</span> 到 <span class="mx">$K$</span> 的线性映射全体：</p><div class="mx mx-d">$$V^{\ast} := \operatorname{Hom}_K(V, K)$$</div><p>其中元素叫<strong>线性泛函</strong>。<span class="mx">$V^{\ast}$</span> 按逐点和与逐点数乘成为向量空间。</p><p>若 <span class="mx">$T : V \to W$</span> 线性，定义<strong>转置</strong>（或对偶）映射</p><div class="mx mx-d">$$T^{\ast} : W^{\ast} \to V^{\ast}, \qquad \varphi \longmapsto \varphi \circ T$$</div><p>它线性，且 <span class="mx">$(S \circ T)^{\ast} = T^{\ast} \circ S^{\ast}$</span>（<strong>反变</strong>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="def.kernel-image-vs">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.kernel-image-vs.html">核与像</a><span class="an-en" lang="en">Kernel and image</span><code>def.kernel-image-vs</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to W$</span> 线性。定义</p><div class="mx mx-d">$$\ker T := \{\, v \in V : T(v) = 0 \,\} \subseteq V, \qquad \operatorname{im} T := \{\, T(v) : v \in V \,\} \subseteq W$$</div><p>分别叫 <span class="mx">$T$</span> 的<strong>核</strong>与<strong>像</strong>。两者都是子空间，并且</p><p><span class="mx">$T$</span> <strong>单射</strong>，当且仅当</p><div class="mx mx-d">$$\ker T = \{0\}$$</div><p><span class="mx">$T$</span> <strong>满射</strong>，当且仅当 <span class="mx">$\operatorname{im} T = W$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="def.linear-isomorphism">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.linear-isomorphism.html">线性同构</a><span class="an-en" lang="en">Linear isomorphism</span><code>def.linear-isomorphism</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>线性映射 <span class="mx">$T : V \to W$</span> 叫<strong>线性同构</strong>，当且仅当 <span class="mx">$T$</span> 是<strong>双射</strong>。此时记 <span class="mx">$V \cong W$</span>，并称 <span class="mx">$V$</span> 与 <span class="mx">$W$</span> 同构。</p><p><strong>基本事实</strong>：<span class="mx">$\dim_K V = n &lt; \infty$</span> 时，<span class="mx">$V \cong K^{n}$</span>（取一组基，<span class="mx">$v \mapsto [v]_{\mathcal{B}}$</span> 就是同构）。更一般地，</p><div class="mx mx-d">$$V \cong W \iff \dim V = \dim W$$</div><p>（「<span class="mx">$\iff$</span>」的右到左这一半在有限维时成立；无限维时仍成立，只是「维数」要按基的势来理解。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.linear-map.html">线性映射</a> · <a href="../nodes/def.vector-space.html">向量空间</a></p>
+</li>
+<li class="an" id="def.quotient-vs">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quotient-vs.html">商空间</a><span class="an-en" lang="en">Quotient vector space</span><code>def.quotient-vs</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq V$</span> 是子空间。在 <span class="mx">$V$</span> 上定义等价关系</p><div class="mx mx-d">$$v \sim v' \iff v - v' \in U$$</div><p>等价类 <span class="mx">$v + U := \{\, v + u : u \in U \,\}$</span> 叫 <span class="mx">$U$</span> 的<strong>陪集</strong>。全体陪集记 <span class="mx">$V / U$</span>，在上面定义</p><div class="mx mx-d">$$(v + U) + (v' + U) := (v + v') + U, \qquad c\,(v + U) := (cv) + U$$</div><p>这两条<strong>与代表元的选取无关</strong>（因为 <span class="mx">$U$</span> 是子空间），于是 <span class="mx">$V / U$</span> 成为一个 <span class="mx">$K$</span>-向量空间，叫<strong>商空间</strong>。</p><p>商映射 <span class="mx">$\pi : V \to V/U$</span>、<span class="mx">$v \mapsto v + U$</span> 是满的线性映射，且 <span class="mx">$\ker \pi = U$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.subspace.html">子空间</a> · <a href="../nodes/def.linear-map.html">线性映射</a> · <a href="../nodes/def.vector-space.html">向量空间</a></p>
+</li>
+<li class="an" id="def.annihilator">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.annihilator.html">零化子</a><span class="an-en" lang="en">Annihilator</span><code>def.annihilator</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq V$</span> 是子空间。<span class="mx">$U$</span> 的<strong>零化子</strong>定义为</p><div class="mx mx-d">$$U^{0} := \{\, \varphi \in V^{\ast} : \varphi(u) = 0 \ \text{whenever}\ u \in U \,\} \subseteq V^{\ast}$$</div><p>它是 <span class="mx">$V^{\ast}$</span> 的子空间，并且（<span class="mx">$\dim V &lt; \infty$</span> 时）</p><div class="mx mx-d">$$\dim U^{0} = \dim V - \dim U, \qquad (U^{0})^{0} = U$$</div><p>（第二个等号把 <span class="mx">$U$</span> 看成 <span class="mx">$V^{\ast\ast}$</span> 的子集，用自然同构 <span class="mx">$V \cong V^{\ast\ast}$</span>。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dual-space.html">对偶空间</a></p>
+</li>
+<li class="an" id="def.direct-sum">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.direct-sum.html">直和与补空间</a><span class="an-en" lang="en">Direct sum and complement</span><code>def.direct-sum</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U, W \subseteq V$</span> 是子空间。称 <span class="mx">$V$</span> 是 <span class="mx">$U$</span> 与 <span class="mx">$W$</span> 的<strong>（内部）直和</strong>，记</p><div class="mx mx-d">$$V = U \oplus W$$</div><p>当且仅当</p><ul><li><span class="mx">$U + W = V$</span>（每个向量都能写成 <span class="mx">$u + w$</span>），</li><li><span class="mx">$U \cap W = \{0\}$</span>（写法唯一）。</li></ul><p>此时每个 <span class="mx">$v \in V$</span> 都<strong>唯一</strong>地写成 <span class="mx">$v = u + w$</span>；映射 <span class="mx">$(u, w) \mapsto u + w$</span> 是线性同构 <span class="mx">$U \times W \cong V$</span>。称 <span class="mx">$W$</span> 是 <span class="mx">$U$</span> 在 <span class="mx">$V$</span> 中的<strong>补空间</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subspace.html">子空间</a> · <a href="../nodes/def.linear-isomorphism.html">线性同构</a></p>
+</li>
+<li class="an" id="def.dual-basis">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dual-basis.html">对偶基</a><span class="an-en" lang="en">Dual basis</span><code>def.dual-basis</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{B} = (v_1, \ldots, v_n)$</span> 是 <span class="mx">$V$</span> 的有序基。对每个 <span class="mx">$i$</span> 定义 <span class="mx">$v_i^{\ast} : V \to K$</span> 为</p><div class="mx mx-d">$$v_i^{\ast}(v_j) := \delta_{ij} = \begin{cases} 1, &amp; i = j \\ 0, &amp; i \ne j \end{cases}$$</div><p>（线性地延拓到整个 <span class="mx">$V$</span>。）则 <span class="mx">$(v_1^{\ast}, \ldots, v_n^{\ast})$</span> 是 <span class="mx">$V^{\ast}$</span> 的一组基，叫 <span class="mx">$\mathcal{B}$</span> 的<strong>对偶基</strong>。于是在有限维时 <span class="mx">$\dim V^{\ast} = \dim V$</span>：</p><div class="mx mx-d">$$\dim V^{\ast} = \dim V$$</div><p>并且对任意 <span class="mx">$\varphi \in V^{\ast}$</span> 有 <span class="mx">$\varphi = \sum_i \varphi(v_i)\, v_i^{\ast}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dual-space.html">对偶空间</a></p>
+</li>
+<li class="an" id="def.dual-map">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dual-map.html">对偶映射</a><span class="an-en" lang="en">Dual (transpose) map</span><code>def.dual-map</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$T:V\to W$</span> 是 <span class="mx">$K$</span>-线性映射。它的<strong>对偶映射</strong>（也叫转置映射）<span class="mx">$T^{\ast}:W^{\ast}\to V^{\ast}$</span> 由</p><div class="mx mx-d">$$\langle T^{\ast}\varphi,\,v\rangle=\langle\varphi,\,Tv\rangle,\qquad v\in V,\ \varphi\in W^{\ast}$$</div><p>定义；等价地 <span class="mx">$T^{\ast}\varphi=\varphi\circ T$</span>。</p><p>性质：<span class="mx">$T^{\ast}$</span> 线性；<span class="mx">$(S\circ T)^{\ast}=T^{\ast}\circ S^{\ast}$</span>；<span class="mx">$(\operatorname{id}_V)^{\ast}=\operatorname{id}_{V^{\ast}}$</span>。因此 <span class="mx">$(-)^{\ast}$</span> 是反变函子（见对偶函子节点）。</p><p>有限维、取定基时，<span class="mx">$T^{\ast}$</span> 的矩阵是 <span class="mx">$T$</span> 的矩阵的转置：<span class="mx">$[T^{\ast}]_{\mathcal{B}^{\ast}}^{\mathcal{C}^{\ast}}=([T]_{\mathcal{C}}^{\mathcal{B}})^{\mathsf T}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dual-space.html">对偶空间</a> · <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="def.nullity">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.nullity.html">零化度</a><span class="an-en" lang="en">Nullity</span><code>def.nullity</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to W$</span> 线性。<span class="mx">$T$</span> 的<strong>零化度</strong>定义为核的维数：</p><div class="mx mx-d">$$\operatorname{null} T := \dim \ker T$$</div><p>（也叫<strong>亏格</strong>；英文 nullity 或 defect。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.kernel-image-vs.html">核与像</a></p>
+</li>
+<li class="an" id="def.rank">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.rank.html">秩</a><span class="an-en" lang="en">Rank</span><code>def.rank</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to W$</span> 线性。<span class="mx">$T$</span> 的<strong>秩</strong>定义为像的维数：</p><div class="mx mx-d">$$\operatorname{rank} T := \dim \operatorname{im} T$$</div><p>矩阵 <span class="mx">$A \in M_{m \times n}(K)$</span> 的秩定义为它作为 <span class="mx">$K^{n} \to K^{m}$</span> 的线性映射（<span class="mx">$x \mapsto Ax$</span>）的秩。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.kernel-image-vs.html">核与像</a></p>
+</li>
+<li class="an" id="thm.first-iso-vs">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.first-iso-vs.html">第一同构定理（向量空间版）</a><span class="an-en" lang="en">First isomorphism theorem for vector spaces</span><code>thm.first-iso-vs</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to W$</span> 是线性映射。则</p><div class="mx mx-d">$$\overline{T} : V / \ker T \longrightarrow \operatorname{im} T, \qquad v + \ker T \longmapsto T(v)$$</div><p>是良定义的<strong>线性同构</strong>。特别地</p><div class="mx mx-d">$$V / \ker T \cong \operatorname{im} T$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.kernel-image-vs.html">核与像</a> + <a href="../nodes/def.quotient-vs.html">商空间</a> <a class="pf" href="../proofs/imp.first-iso-vs.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.quotient-universal-vs">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.quotient-universal-vs.html">商空间的万有性质</a><span class="an-en" lang="en">Universal property of the quotient space</span><code>thm.quotient-universal-vs</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq V$</span> 是子空间、<span class="mx">$\pi : V \to V/U$</span> 是商映射。则对每个线性映射 <span class="mx">$T : V \to W$</span> 满足 <span class="mx">$U \subseteq \ker T$</span>，存在<strong>唯一</strong>的线性映射 <span class="mx">$\overline{T} : V/U \to W$</span> 使下图交换：</p><div class="mx mx-d">$$T = \overline{T} \circ \pi$$</div><p>（即：<span class="mx">$U \subseteq \ker T$</span> <span class="mx">$\iff$</span> <span class="mx">$T$</span> 能「穿过」商映射分解。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.quotient-vs.html">商空间</a> <a class="pf" href="../proofs/imp.quotient-universal-vs.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subspace.html">子空间</a> · <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="thm.rank-nullity">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.rank-nullity.html">秩-零化度定理</a><span class="an-en" lang="en">Rank-nullity theorem</span><code>thm.rank-nullity</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维 <span class="mx">$K$</span>-向量空间，<span class="mx">$T : V \to W$</span> 线性。则</p><div class="mx mx-d">$$\dim V = \operatorname{rank} T + \operatorname{null} T = \dim \operatorname{im} T + \dim \ker T$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.first-iso-vs.html">第一同构定理（向量空间版）</a> + <a href="../nodes/thm.dimension.html">维数良定义</a> + <a href="../nodes/def.rank.html">秩</a> + <a href="../nodes/def.nullity.html">零化度</a> <a class="pf" href="../proofs/imp.rank-nullity.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rank.html">秩</a></p>
+</li>
+<li class="an" id="def.idempotent">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.idempotent.html">幂等</a><span class="an-en" lang="en">Idempotent Operator</span><code>def.idempotent</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：「做两次和做一次一样」的算子。它等价于「把空间劈成两块、扔掉其中一块」，所以幂等算子与直和分解是同一件事。</p><p>设 <span class="mx">$T : V \to V$</span> 线性。称 <span class="mx">$T$</span> <strong>幂等</strong>（idempotent），若</p><div class="mx mx-d">$$T^{2} = T .$$</div><p>矩阵情形：<span class="mx">$A^{2} = A$</span>。</p><p><strong>与直和的对应</strong>：<span class="mx">$T$</span> 幂等 <span class="mx">$\iff$</span> <span class="mx">$V = \ker T \oplus \operatorname{im} T$</span>，且 <span class="mx">$T$</span> 就是沿 <span class="mx">$\ker T$</span> 到 <span class="mx">$\operatorname{im} T$</span> 的<strong>投影</strong>。</p><p>此时 <span class="mx">$I - T$</span> 也幂等，且 <span class="mx">$\ker T = \operatorname{im}(I - T)$</span>。</p><p><strong>最小多项式</strong>：幂等算子的最小多项式整除 <span class="mx">$x^{2} - x = x(x-1)$</span>，所以它一定可对角化、特征值只能是 <span class="mx">$0$</span> 或 <span class="mx">$1$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.linear-map.html">线性映射</a> · <a href="../nodes/def.direct-sum.html">直和与补空间</a> · <a href="../nodes/def.orthogonal-projection.html">正交投影</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">3</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.first-iso-vs.html">imp.first-iso-vs</a> <span class="pf-rel"><a href="../nodes/def.kernel-image-vs.html">核与像</a> <span class="op">+</span> <a href="../nodes/def.quotient-vs.html">商空间</a> <span class="op">⟹</span> <a href="../nodes/thm.first-iso-vs.html">第一同构定理（向量空间版）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.quotient-universal-vs.html">imp.quotient-universal-vs</a> <span class="pf-rel"><a href="../nodes/def.quotient-vs.html">商空间</a> <span class="op">⟹</span> <a href="../nodes/thm.quotient-universal-vs.html">商空间的万有性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rank-nullity.html">imp.rank-nullity</a> <span class="pf-rel"><a href="../nodes/thm.first-iso-vs.html">第一同构定理（向量空间版）</a> <span class="op">+</span> <a href="../nodes/thm.dimension.html">维数良定义</a> <span class="op">+</span> <a href="../nodes/def.rank.html">秩</a> <span class="op">+</span> <a href="../nodes/def.nullity.html">零化度</a> <span class="op">⟹</span> <a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.polynomial.html">← 多项式与因式分解</a><a href="./">目录 Atlas</a><a href="algebra.numeric.html">矩阵分解与最小二乘 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bertrand 假设：Чебышёв 估计的区间版 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Чебышёв 估计 ⟹ Bertrand 假设。要证：对 n 1 存在素数 p ∈ (n, 2n) 。 反设没有这样的素数。取 N = binom2nn ，则 N 的每个素因子 p ≤ n （因为 p 2n 不可能， n &lt; p &lt; 2n 被假设排除， p = 2n 不是素数）。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-bertrand.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.nt-bertrand</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-bertrand</code></p>
+  <h1>Bertrand 假设：Чебышёв 估计的区间版</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="op">⟹</span> <a href="../nodes/thm.bertrand.html">Bertrand 假设</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="an-en" lang="en">Chebyshev estimate</span> <code>thm.chebyshev-estimate</code>
+  <div class="an-stm"><p>存在常数 <span class="mx">$0 &lt; c_{1} &lt; c_{2}$</span> 使对一切 <span class="mx">$x \ge 2$</span>，</p><div class="mx mx-d">$$c_{1}\,\frac{x}{\log x} &lt; \pi(x) &lt; c_{2}\,\frac{x}{\log x} .$$</div><p>（<span class="mx">$\pi(x) \asymp x/\log x$</span>；初等证明给出的常数例如 <span class="mx">$0.28$</span> 与 <span class="mx">$6$</span>。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bertrand.html">Bertrand 假设</a> <span class="an-en" lang="en">Bertrand postulate</span> <code>thm.bertrand</code>
+  <div class="an-stm"><p>对每个整数 <span class="mx">$n &gt; 1$</span>，存在素数 <span class="mx">$p$</span> 使 <span class="mx">$n &lt; p &lt; 2n$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>要证：对 <span class="mx">$n &gt; 1$</span> 存在素数 <span class="mx">$p \in (n, 2n)$</span>。</p><p>反设没有这样的素数。取 <span class="mx">$N = \binom{2n}{n}$</span>，则 <span class="mx">$N$</span> 的每个素因子 <span class="mx">$p \le n$</span>（因为 <span class="mx">$p &gt; 2n$</span> 不可能，<span class="mx">$n &lt; p &lt; 2n$</span> 被假设排除，<span class="mx">$p = 2n$</span> 不是素数）。</p><p>把 <span class="mx">$p \le n$</span> 的贡献拆成两段：</p><ul><li><span class="mx">$p \le \sqrt{2n}$</span>：由 <span class="mx">$v_{p}(N) \le \log(2n)/\log p$</span> 得总贡献 <span class="mx">$\le (2n)^{\pi(\sqrt{2n})} \le (2n)^{\sqrt{2n}}$</span>；</li></ul><ul><li><span class="mx">$\sqrt{2n} &lt; p \le 2n/3$</span>：这样的 <span class="mx">$p$</span> 在 <span class="mx">$N$</span> 里最多出现一次（<span class="mx">$p^{2} &gt; 2n$</span>），且 <span class="mx">$p \le 2n/3$</span> 的素数乘积可以用归纳假设的界估计；</li></ul><ul><li><span class="mx">$2n/3 &lt; p \le n$</span>：这一段<strong>不贡献任何因子</strong> —— <span class="mx">$p$</span> 在 <span class="mx">$n!$</span> 里出现一次（<span class="mx">$p\cdot1$</span>），在 <span class="mx">$(n+1)\cdots(2n)$</span> 里也出现一次（<span class="mx">$2p \le 2n$</span>，而 <span class="mx">$3p &gt; 2n$</span>），两个 <span class="mx">$v_{p}$</span> 正好抵消：<span class="mx">$v_{p}\bigl(\binom{2n}{n}\bigr) = 1-1 = 0$</span>。⚠️ 原文写「<span class="mx">$p \mid N$</span> 且只出现一次」是<strong>错的</strong>：<span class="mx">$n = 5$</span> 时 <span class="mx">$\binom{10}{5} = 252$</span> 不被 <span class="mx">$5$</span> 整除。这一段要单列，是为了说明它<strong>根本不出现</strong>，所以前两段给出的界就是全部的界。</li></ul><p>两段合起来给出</p><div class="mx mx-d">$$N = \binom{2n}{n} \le (2n)^{\sqrt{2n}}\cdot 4^{2n/3},$$</div><p>（第二段用 <span class="mx">$\prod_{p\le x}p \le 4^{x}$</span>，取 <span class="mx">$x = 2n/3$</span>）。另一边，<span class="mx">$\sum_{k=0}^{2n}\binom{2n}{k} = 4^{2n}$</span> 且中间那一项最大，故 <span class="mx">$N \ge 4^{n}/(2n+1)$</span>。两边一夹：</p><div class="mx mx-d">$$\frac{4^{n}}{2n+1} \le (2n)^{\sqrt{2n}}\,4^{2n/3} \iff 4^{n/3} \le (2n)^{\sqrt{2n}+1},$$</div><p>右边是 <span class="mx">$n^{O(\sqrt{n})}$</span> 而左边指数增长，故对充分大的 <span class="mx">$n$</span> 不成立；剩下有限多个 <span class="mx">$n$</span> 逐个验证（<span class="mx">$n = 2$</span> 时 <span class="mx">$(2,4)$</span> 里有 <span class="mx">$3$</span>，依次类推）。</p><p>⚠ 这是骨架：三段计数里最容易错的是「<span class="mx">$2n/3 &lt; p \le n$</span> 不贡献」（上面已改正）；更细的分段与小 <span class="mx">$n$</span> 的逐个验证没有逐条写。细节见华罗庚《数论导引》第九章。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-bertrand">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.bertrand.html#e-imp.nt-bertrand">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-bertrand.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

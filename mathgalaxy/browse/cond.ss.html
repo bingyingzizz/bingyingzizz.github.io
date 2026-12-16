@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breen–Deligne 谱序列（Breen-Deligne Spectral Sequences）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="Breen–Deligne 谱序列 / Breen-Deligne Spectral Sequences：5 个概念。把 Ext 展成一片可算的东西：Breen–Deligne 分解（把 ℤ[M] 换成一批「 p 阶乘同伦」的整系数组合）→ 谱序列 E1^p,q = ⨁i H^q(M^sp,i, N) ⟹ Ext…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cond.ss.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#condensed">凝聚态数学</a><span class="sep">›</span><span aria-current="page">Breen–Deligne 谱序列</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1F8A70">
+  <p class="eyebrow">凝聚态数学 · Condensed Mathematics · 星团 cluster</p>
+  <h1>Breen–Deligne 谱序列 <span lang="en">Breen-Deligne Spectral Sequences</span></h1>
+  <p class="lede">把 <span class="mx">$\operatorname{Ext}$</span> 展成一片可算的东西：**Breen–Deligne 分解**（把 <span class="mx">$\mathbb{Z}[M]$</span> 换成一批「<span class="mx">$p$</span> 阶乘同伦」的整系数组合）→ 谱序列 <span class="mx">$E_{1}^{p,q} = \bigoplus_{i} H^{q}(M^{s_{p,i}}, N) \implies \operatorname{Ext}^{p+q}_{\mathbb{Z}}(M,N)$</span> → Stonean / Stone 满射上的 <span class="mx">$1$</span>-有界零调（保证 <span class="mx">$E_{1}$</span> 那一片真的可算）。</p>
+  <p class="at-meta"><code>cond.ss</code> · 5 个概念 concepts · 5 个证明页 proof pages ·
+    <a href="../#c=cond.ss">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="lem.stone-cech-1-bounded">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a><span class="an-en" lang="en">The Augmented Čech Complex of a Stone Surjection Is 1-Bounded Acyclic</span><code>lem.stone-cech-1-bounded</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是半范数阿贝尔群，<span class="mx">$S_{0} \twoheadrightarrow S$</span> 是 <strong>Stone 空间之间的满射</strong>。则增广 Čech 复形</p><div class="mx mx-d">$$\check{C}^{\bullet}\bigl((S_{0} \to S)^{+},\ M\bigr)$$</div><p>是 <strong><span class="mx">$1$</span>-有界零调</strong>的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.cech-complex.html">Čech 复形</a> + <a href="../nodes/def.condensed-set.html">凝聚态集</a> + <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <a class="pf" href="../proofs/imp.stone-cech-1-bounded.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> · <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> · <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a></p>
+</li>
+<li class="an" id="prop.breen-deligne-ss-stonean">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.breen-deligne-ss-stonean.html">Stonean 上 Breen–Deligne 的谱序列</a><span class="an-en" lang="en">The Breen–Deligne Spectral Sequence on Stonean Spaces</span><code>prop.breen-deligne-ss-stonean</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是凝聚态阿贝尔群，<span class="mx">$S$</span> 是 <strong>Stonean 空间</strong>。则有自然谱序列</p><div class="mx mx-d">$$E^{p,q}_{1} = \bigoplus_{i=1}^{r_{p}} H^{q}\bigl(M^{s_{p,i}} \times S,\ N\bigr) \implies \operatorname{Ext}^{p+q}_{\mathbb{Z}}(M, N)(S).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> + <a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <a class="pf" href="../proofs/imp.bd-ss-stonean.html" title="证明 · proof">⊢</a> · <a href="../nodes/lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a> <a class="pf" href="../proofs/imp.stone-cech-ss.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.spectral-sequence.html">谱序列</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+<li class="an" id="thm.breen-deligne">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a><span class="an-en" lang="en">Breen-Deligne</span><code>thm.breen-deligne</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是拓扑斯中的阿贝尔群（例如 <span class="mx">$M \in \mathrm{CondAb}$</span>）。则存在<strong>自然的左消解</strong></p><div class="mx mx-d">$$F(M)^{\bullet} \twoheadrightarrow M,$$</div><p>其中每一项是「自由阿贝尔群 <span class="mx">$\mathbb{Z} \cdot M^{s}$</span>」的有限直和：</p><div class="mx mx-d">$$F(M)_{n} = \bigoplus_{i=1}^{r_{n}} \mathbb{Z} \cdot M^{s_{n,i}}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> · <a href="../nodes/def.topos.html">拓扑斯</a></p>
+</li>
+<li class="an" id="ex.bd-ss">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.bd-ss.html">Breen–Deligne 的一般谱序列</a><span class="an-en" lang="en">The General Breen–Deligne Spectral Sequence</span><code>ex.bd-ss</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是拓扑斯中的阿贝尔群。由 Breen–Deligne 分解得到自然谱序列</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.breen-deligne-ss-stonean.html">Stonean 上 Breen–Deligne 的谱序列</a> <a class="pf" href="../proofs/imp.bd-ss-general.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.spectral-sequence.html">谱序列</a></p>
+</li>
+<li class="an" id="lem.breen-deligne-scalar-homotopy">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.breen-deligne-scalar-homotopy.html">分解上乘 p 与 M 上乘 p 同伦</a><span class="an-en" lang="en">Scalar homotopy</span><code>lem.breen-deligne-scalar-homotopy</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F(M)^{\bullet} \twoheadrightarrow M$</span> 是 Breen–Deligne 分解，<span class="mx">$p$</span> 是整数。则「在 <span class="mx">$F(M)^{\bullet}$</span> 上逐项乘 <span class="mx">$p$</span>」与「在 <span class="mx">$M$</span> 上乘 <span class="mx">$p$</span> 再沿分解提升」所诱导的映射 <span class="mx">$[p]$</span> 是<strong>自然同伦</strong>的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> <a class="pf" href="../proofs/imp.bd-resolution-scalar-homotopy.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.homotopy.html">同伦</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">5</span></h2>
+<ul class="pf-list">
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.bd-ss-stonean.html">imp.bd-ss-stonean</a> <span class="pf-rel"><a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> <span class="op">+</span> <a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <span class="op">⟹</span> <a href="../nodes/prop.breen-deligne-ss-stonean.html">Stonean 上 Breen–Deligne 的谱序列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bd-ss-general.html">imp.bd-ss-general</a> <span class="pf-rel"><a href="../nodes/prop.breen-deligne-ss-stonean.html">Stonean 上 Breen–Deligne 的谱序列</a> <span class="op">⟹</span> <a href="../nodes/ex.bd-ss.html">Breen–Deligne 的一般谱序列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bd-resolution-scalar-homotopy.html">imp.bd-resolution-scalar-homotopy</a> <span class="pf-rel"><a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> <span class="op">⟹</span> <a href="../nodes/lem.breen-deligne-scalar-homotopy.html">分解上乘 p 与 M 上乘 p 同伦</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.stone-cech-ss.html">imp.stone-cech-ss</a> <span class="pf-rel"><a href="../nodes/lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a> <span class="op">⟹</span> <a href="../nodes/prop.breen-deligne-ss-stonean.html">Stonean 上 Breen–Deligne 的谱序列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.stone-cech-1-bounded.html">imp.stone-cech-1-bounded</a> <span class="pf-rel"><a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cond.cohomology.html">← 凝聚态导出函子</a><a href="./">目录 Atlas</a><a href="cond.compute.html">导出 Hom 的具体计算 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

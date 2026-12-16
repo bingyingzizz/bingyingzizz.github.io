@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对偶把「紧」换成「离散」造两项分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Pontryagin–van Kampen 对偶 ⟹ 紧阿贝尔群的两项消解。命题要在 CHaus 里为 M 造出 ℤ^(I)→ M→ 0 型的两项表现。第一步用 thm.pontryagin-van-kampen：对偶 M↦M=Homcts(M,T) 给出 M 紧 ⟺M 离散，并把…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/def-link.ttr-lc.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.topo.html#proofs">拓扑阿贝尔群</a><span class="sep">›</span><span aria-current="page">def-link.ttr-lc</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>def-link.ttr-lc</code></p>
+  <h1>对偶把「紧」换成「离散」造两项分解</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a> <span class="op">⟹</span> <a href="../nodes/prop.chaus-two-term-resolution.html">紧阿贝尔群的两项消解</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pontryagin-van-kampen.html">Pontryagin–van Kampen 对偶</a> <span class="an-en" lang="en">Pontryagin-van Kampen</span> <code>thm.pontryagin-van-kampen</code>
+  <div class="an-stm"><p>函子</p><div class="mx mx-d">$$M \longmapsto \widehat{M} := C_{\mathbb{Z}}(M, \mathbb{T}),$$</div><p>是<strong>局部紧 Hausdorff 阿贝尔群</strong>范畴上的<strong>自等价</strong>（而且是自伴随的等价）。</p><p>特别地，<span class="mx">$\widehat{M}$</span> 仍局部紧 Hausdorff，并且<strong>双重对偶回到自己</strong>：<span class="mx">$\widehat{\widehat{M}} = M$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.chaus-two-term-resolution.html">紧阿贝尔群的两项消解</a> <span class="an-en" lang="en">A two-term resolution of a compact abelian group</span> <code>prop.chaus-two-term-resolution</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>紧 Hausdorff 阿贝尔群</strong>。则存在短正合列（一个「两项消解」）</p><div class="mx mx-d">$$0 \longrightarrow M \longrightarrow M_{0} \longrightarrow M_{1} \longrightarrow 0$$</div><p>其中 <span class="mx">$M_{0}$</span>、<span class="mx">$M_{1}$</span> 都是<strong>连通的</strong>紧 Hausdorff 阿贝尔群。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>命题要在 <span class="mx">$\mathbf{CHaus}$</span> 里为 <span class="mx">$M$</span> 造出 <span class="mx">$\mathbb{Z}^{(I)}\to M\to 0$</span> 型的两项表现。第一步用 <a class="pn-xlink" data-xlink="thm.pontryagin-van-kampen" href="#" title="thm.pontryagin-van-kampen">Pontryagin–van Kampen 对偶</a>：对偶 <span class="mx">$M\mapsto\widehat{M}=\operatorname{Hom}_{\mathrm{cts}}(M,T)$</span> 给出 <span class="mx">$M$</span> 紧 <span class="mx">$\iff\widehat{M}$</span> 离散，并把满射换成单射、单射换成满射。于是取 <span class="mx">$\widehat{M}$</span> 的生成元集 <span class="mx">$(e_{i})_{i\in I}$</span> 得满射 <span class="mx">$\mathbb{Z}^{(I)}\twoheadrightarrow\widehat{M}$</span>，对偶回来得单射 <span class="mx">$M\hookrightarrow T^{I}$</span>，取商即得所需正合列。紧性、离散性与满/单的互换整条都建立在该定理上。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「紧 <span class="mx">$\iff$</span> 对偶离散」用的是 Pontryagin–van Kampen 对偶。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=def-link.ttr-lc">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.chaus-two-term-resolution.html#e-def-link.ttr-lc">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.topo.html#proofs">拓扑阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="def-link.ttr-lc.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

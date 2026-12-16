@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>连续与紧性（Continuity and Compactness）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="连续与紧性 / Continuity and Compactness：9 个概念。造出「连续函数长什么样」：紧集上有界、取到最值、一致连续；介值定理与零点定理。反函数的连续性、初等函数的合法性都挂在这里。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.continuity.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">连续与紧性</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>连续与紧性 <span lang="en">Continuity and Compactness</span></h1>
+  <p class="lede">造出「连续函数长什么样」：紧集上有界、取到最值、一致连续；介值定理与零点定理。反函数的连续性、初等函数的合法性都挂在这里。</p>
+  <p class="at-meta"><code>analysis.continuity</code> · 9 个概念 concepts · 8 个证明页 proof pages ·
+    <a href="../#c=analysis.continuity">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.uniform-continuity">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.uniform-continuity.html">一致连续</a><span class="an-en" lang="en">Uniform continuity</span><code>def.uniform-continuity</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X \subseteq \mathbb{R}$</span>，<span class="mx">$f : X \to \mathbb{R}$</span>。称 <span class="mx">$f$</span> <strong>一致连续</strong>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists \delta &gt; 0,\ \forall x, x' \in X :\ |x - x'| &lt; \delta \implies |f(x) - f(x')| &lt; \varepsilon$$</div><p>与「连续」的唯一差别是量词的<strong>顺序</strong>：这里 <span class="mx">$\delta$</span> 出现在 <span class="mx">$\forall x$</span> 之前，所以同一个 <span class="mx">$\delta$</span> 要对 <span class="mx">$X$</span> 上所有点同时管用。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a></p>
+</li>
+<li class="an" id="prop.continuous-arithmetic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.continuous-arithmetic.html">连续函数的运算</a><span class="an-en" lang="en">Arithmetic of continuous functions</span><code>prop.continuous-arithmetic</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f, g : \mathbb{R} \to \mathbb{R}$</span> 在 <span class="mx">$x_0$</span> 连续，<span class="mx">$c \in \mathbb{R}$</span>。则下列函数在 <span class="mx">$x_0$</span> 连续：</p><div class="mx mx-d">$$f + g, \quad f - g, \quad cf, \quad fg, \quad |f|;$$</div><p>若 <span class="mx">$g(x_0) \ne 0$</span>，则 <span class="mx">$f/g$</span> 在 <span class="mx">$x_0$</span> 连续。若 <span class="mx">$g$</span> 在 <span class="mx">$f(x_0)$</span> 连续，则复合 <span class="mx">$g \circ f$</span> 在 <span class="mx">$x_0$</span> 连续。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> + <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <a class="pf" href="../proofs/imp.continuous-arithmetic.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.discontinuity-types">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.discontinuity-types.html">间断点分类</a><span class="an-en" lang="en">Classification of discontinuities</span><code>prop.discontinuity-types</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 是在 <span class="mx">$x_0$</span> 的某个开邻域上有定义的实值函数，且在 <span class="mx">$x_0$</span> 处不连续。若左右极限都存在且有限，则为第一类间断：两极限相等为可去间断，不相等为跳跃间断。若至少一个单侧极限不存在或为无穷，则为第二类间断。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.limit-point.html">聚点</a> + <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> + <a href="../nodes/def.interior.html">内部</a> <a class="pf" href="../proofs/imp.discontinuity-types.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> · <a href="../nodes/def.function-limit-onesided.html">单侧极限</a></p>
+</li>
+<li class="an" id="thm.ivt">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ivt.html">介值定理</a><span class="an-en" lang="en">Intermediate value theorem</span><code>thm.ivt</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，<span class="mx">$c$</span> 是介于 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> 之间的<strong>任意</strong>实数。则存在 <span class="mx">$\xi \in [a, b]$</span> 使</p><div class="mx mx-d">$$f(\xi) = c$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> + <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <a class="pf" href="../proofs/imp.ivt.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.zero-point">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.zero-point.html">零点定理</a><span class="an-en" lang="en">Bolzano's theorem</span><code>cor.zero-point</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，且 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> <strong>异号</strong>（<span class="mx">$f(a) f(b) &lt; 0$</span>）。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f(\xi) = 0$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ivt.html">介值定理</a> <a class="pf" href="../proofs/imp.zero-point.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.monotone-inverse">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.monotone-inverse.html">反函数连续</a><span class="an-en" lang="en">Continuity of the inverse of a strictly monotone function</span><code>thm.monotone-inverse</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区间 <span class="mx">$I$</span> 上<strong>严格单调</strong>且连续。则</p><ul><li><span class="mx">$f(I)$</span> 是一个区间（<span class="mx">$f$</span> 把区间映成区间）；</li><li><span class="mx">$f : I \to f(I)$</span> 是双射，其反函数 <span class="mx">$f^{-1} : f(I) \to I$</span> 也连续，而且<strong>同向</strong>单调（<span class="mx">$f$</span> 增则 <span class="mx">$f^{-1}$</span> 增）。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ivt.html">介值定理</a> + <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <a class="pf" href="../proofs/imp.monotone-inverse.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.uniform-continuity-compact">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a><span class="an-en" lang="en">Continuous on a compact set implies uniformly continuous</span><code>thm.uniform-continuity-compact</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧度量空间，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上<strong>一致连续</strong>。</p><p>特别地：闭区间 <span class="mx">$[a, b]$</span> 上的连续函数一致连续。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> + <a href="../nodes/def.uniform-continuity.html">一致连续</a> <a class="pf" href="../proofs/imp.uniform-compact.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.continuous-bounded-on-compact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a><span class="an-en" lang="en">Continuous on a compact set implies bounded</span><code>prop.continuous-bounded-on-compact</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧度量空间（例如 <span class="mx">$\mathbb{R}$</span> 中的闭区间 <span class="mx">$[a, b]$</span>），<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上有界：存在 <span class="mx">$M$</span> 使 <span class="mx">$|f(x)| \le M$</span> 对一切 <span class="mx">$x \in X$</span> 成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <a class="pf" href="../proofs/imp.heineborel-bounded.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="thm.evt">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.evt.html">最值定理</a><span class="an-en" lang="en">Extreme value theorem</span><code>thm.evt</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>非空</strong>的紧度量空间，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> <strong>取到</strong>最大值与最小值：存在 <span class="mx">$x_{\min}, x_{\max} \in X$</span>，使对一切 <span class="mx">$x \in X$</span> 有</p><div class="mx mx-d">$$f(x_{\min}) \le f(x) \le f(x_{\max})$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a> + <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <a class="pf" href="../proofs/imp.bounded-evt.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">8</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bounded-evt.html">imp.bounded-evt</a> <span class="pf-rel"><a href="../nodes/prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a> <span class="op">+</span> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">⟹</span> <a href="../nodes/thm.evt.html">最值定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ivt.html">imp.ivt</a> <span class="pf-rel"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">⟹</span> <a href="../nodes/thm.ivt.html">介值定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.zero-point.html">imp.zero-point</a> <span class="pf-rel"><a href="../nodes/thm.ivt.html">介值定理</a> <span class="op">⟹</span> <a href="../nodes/cor.zero-point.html">零点定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.uniform-compact.html">imp.uniform-compact</a> <span class="pf-rel"><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="op">+</span> <a href="../nodes/def.uniform-continuity.html">一致连续</a> <span class="op">⟹</span> <a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.monotone-inverse.html">imp.monotone-inverse</a> <span class="pf-rel"><a href="../nodes/thm.ivt.html">介值定理</a> <span class="op">+</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">⟹</span> <a href="../nodes/thm.monotone-inverse.html">反函数连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.heineborel-bounded.html">imp.heineborel-bounded</a> <span class="pf-rel"><a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-bounded-on-compact.html">紧集上连续 ⟹ 有界</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.continuous-arithmetic.html">imp.continuous-arithmetic</a> <span class="pf-rel"><a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-arithmetic.html">连续函数的运算</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.discontinuity-types.html">imp.discontinuity-types</a> <span class="pf-rel"><a href="../nodes/def.limit-point.html">聚点</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">+</span> <a href="../nodes/def.interior.html">内部</a> <span class="op">⟹</span> <a href="../nodes/prop.discontinuity-types.html">间断点分类</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.completeness.html">← 实数完备性的等价刻画</a><a href="./">目录 Atlas</a><a href="analysis.mvt.html">微分中值定理与 Taylor →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

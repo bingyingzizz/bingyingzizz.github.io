@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>用保圆性与幂/指数把区域搬到标准位置 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：分式线性变换 + 保圆性 + 指数函数的局部逆 ⟹ 标准共形映射。逐条来自 def.mobius（分式线性）与 def.complex-elementary（幂、指数、对数）： z ↦ (z - i)/(z + i) 把实轴送到单位圆（实轴是过 ∞ 的圆，由 prop.mobius…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e101.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e101.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e101.implication</code></p>
+  <h1>用保圆性与幂/指数把区域搬到标准位置</h1>
+  <p class="pf-rel big"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">+</span> <a href="../nodes/prop.mobius-circle.html">保圆性</a> <span class="op">+</span> <a href="../nodes/prop.exp-local-inverse.html">指数函数的局部逆</a> <span class="op">⟹</span> <a href="../nodes/prop.standard-maps.html">标准共形映射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="an-en" lang="en">Möbius Transformation</span> <code>def.mobius</code>
+  <div class="an-stm"><p><strong>白话</strong>：分式线性变换是复球面上最「刚性」的一类全纯双射 —— 它把圆（含直线）送到圆，并且保持交比不变。</p><p>形如</p><div class="mx mx-d">$$f(z) = \frac{az + b}{cz + d}, \qquad a, b, c, d \in \mathbb{C},\ ad - bc \ne 0$$</div><p>的映射称为<strong>分式线性变换</strong>（Möbius 变换）。</p><p>它延拓成 Riemann 球面 <span class="mx">$\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$</span> 到自身的双射：<span class="mx">$c \ne 0$</span> 时 <span class="mx">$f(-d/c) = \infty$</span>、<span class="mx">$f(\infty) = a/c$</span>；</p><p><span class="mx">$c = 0$</span> 时 <span class="mx">$f(\infty) = \infty$</span>。</p><p>逆映射仍是分式线性变换：</p><div class="mx mx-d">$$f^{-1}(w) = \frac{dw - b}{-cw + a}.$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.mobius-circle.html">保圆性</a> <span class="an-en" lang="en">Möbius transformations preserve circles</span> <code>prop.mobius-circle</code>
+  <div class="an-stm"><p>分式线性变换把 <span class="mx">$\widehat{\mathbb{C}}$</span> 中的<strong>圆与直线</strong>（合称「圆」）映成圆或直线。等价说法：把 <span class="mx">$\mathbb{R} \cup \{\infty\}$</span> 的像总是一个圆或一条直线。</p><p>推论：任意两个圆盘（或半平面）之间都有分式线性变换把它们互相映过去；特别地，任意圆盘都共形等价于上半平面，也等价于单位圆盘。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.exp-local-inverse.html">指数函数的局部逆</a> <span class="an-en" lang="en">Local inverse of the exponential</span> <code>prop.exp-local-inverse</code>
+  <div class="an-stm"><p>对每个 <span class="mx">$z_{0} \in \mathbb{C}$</span>，存在 <span class="mx">$z_{0}$</span> 的邻域 <span class="mx">$U$</span> 与开集 <span class="mx">$V$</span>，使 <span class="mx">$\exp : U \to V$</span> 是双全纯映射，且其逆</p><div class="mx mx-d">$$w \longmapsto \log w := \log|w| + i\arg_{U} w$$</div><p>全纯，其中 <span class="mx">$\arg_{U} w$</span> 取在区间 <span class="mx">$(\operatorname{Im} z_{0} - \pi,\ \operatorname{Im} z_{0} + \pi)$</span> 内。</p><p>等价说法：<span class="mx">$\exp$</span> 是局部双全纯的（局部同构），且 <span class="mx">$\exp$</span> 是覆叠映射 <span class="mx">$\mathbb{C} \to \mathbb{C} \setminus \{0\}$</span>，纤维是 <span class="mx">$2\pi i\mathbb{Z}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.standard-maps.html">标准共形映射</a> <span class="an-en" lang="en">Standard conformal maps</span> <code>prop.standard-maps</code>
+  <div class="an-stm"><p>常用的一批「把区域搬到标准位置」的映射（<span class="mx">$\mathbb{H}$</span> = 上半平面，<span class="mx">$\mathbb{D}$</span> = 单位圆盘）：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>逐条来自 <a class="pn-xlink" data-xlink="def.mobius" href="#" title="def.mobius">分式线性变换</a>（分式线性）与 <a class="pn-xlink" data-xlink="def.complex-elementary" href="#" title="def.complex-elementary">复数初等函数</a>（幂、指数、对数）：</p><ol><li value="1"><span class="mx">$z \mapsto (z - i)/(z + i)$</span> 把实轴送到单位圆（实轴是过 <span class="mx">$\infty$</span> 的圆，由 <a class="pn-xlink" data-xlink="prop.mobius-circle" href="#" title="prop.mobius-circle">保圆性</a> 其像仍是圆；代 <span class="mx">$z = \infty$</span> 得 <span class="mx">$1$</span>，代 <span class="mx">$z = i$</span> 得 <span class="mx">$0$</span>，故像是以 <span class="mx">$0$</span> 为心的圆），且 <span class="mx">$z = i$</span> 落在内部，所以 <span class="mx">$\mathbb{H}$</span> 落在圆盘里；</li><li value="2"><span class="mx">$z^{\pi/\alpha}$</span> 把辐角放大 <span class="mx">$\pi/\alpha$</span> 倍，角域张成半平面；</li><li value="3"><span class="mx">$e^{z}$</span> 把 <span class="mx">$0 &lt; \operatorname{Im} z &lt; \pi$</span> 映成上半平面（模与辐角的取值范围一算即得）；</li></ol><p>4/5. 对数、平方根是幂/指数的反函数（<a class="pn-xlink" data-xlink="prop.exp-local-inverse" href="#" title="prop.exp-local-inverse">指数函数的局部逆</a>），自同构公式由<span class="mx">$a \mapsto 0$</span> 的共轭算出。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这一张表是「共形映射」这一章的实用核心。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e101.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.standard-maps.html#e-e101.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e101.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

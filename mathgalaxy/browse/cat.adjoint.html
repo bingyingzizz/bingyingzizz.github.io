@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伴随与反射（Adjunctions and Reflections）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="伴随与反射 / Adjunctions and Reflections：27 个概念。造出「两个方向之间的最佳翻译」：伴随 → 单位与余单位 → 保极限 → 伴随函子定理 → 反射子范畴 → Kan 延拓。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cat.adjoint.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#category">范畴论</a><span class="sep">›</span><span aria-current="page">伴随与反射</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#B03A5B">
+  <p class="eyebrow">范畴论 · Category Theory · 星团 cluster</p>
+  <h1>伴随与反射 <span lang="en">Adjunctions and Reflections</span></h1>
+  <p class="lede">造出「两个方向之间的最佳翻译」：伴随 → 单位与余单位 → 保极限 → 伴随函子定理 → 反射子范畴 → Kan 延拓。</p>
+  <p class="at-meta"><code>cat.adjoint</code> · 27 个概念 concepts · 13 个证明页 proof pages ·
+    <a href="../#c=cat.adjoint">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.adjoint">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.adjoint.html">伴随函子</a><span class="an-en" lang="en">Adjoint Functors</span><code>def.adjoint</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>、<span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 是一对函子。<span class="mx">$(F, G)$</span> 叫一对<strong>伴随函子</strong>，如果存在自然同构</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}\bigl(F(X),\ Y\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ G(Y)\bigr) \qquad (X \in \mathcal{C},\ Y \in \mathcal{D})$$</div><p>这时记 <span class="mx">$F \dashv G$</span>：<span class="mx">$F$</span> 叫 <span class="mx">$G$</span> 的<strong>左伴随</strong>，<span class="mx">$G$</span> 叫 <span class="mx">$F$</span> 的<strong>右伴随</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.adjunction-unit">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.adjunction-unit.html">单位与余单位</a><span class="an-en" lang="en">Unit and Counit of an Adjunction</span><code>def.adjunction-unit</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \dashv G$</span>，记那个自然同构为</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a></p>
+</li>
+<li class="an" id="def.kan-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.kan-extension.html">Kan 延拓</a><span class="an-en" lang="en">Kan extension</span><code>def.kan-extension</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p : \mathcal{C} \to \mathcal{C}'$</span> 是小范畴之间的函子，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>。<span class="mx">$F$</span> 沿 <span class="mx">$p$</span> 的<strong>左 Kan 延拓</strong>是一个函子 <span class="mx">$p_{!}F : \mathcal{C}' \to \mathcal{D}$</span> 连同一个自然变换</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a></p>
+</li>
+<li class="an" id="def.reflective-subcategory">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.reflective-subcategory.html">反射子范畴</a><span class="an-en" lang="en">Reflective subcategory</span><code>def.reflective-subcategory</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>满子范畴 <span class="mx">$\mathcal{C}' \subseteq \mathcal{C}$</span> 叫<strong>反射的</strong>，如果含入函子 <span class="mx">$\mathcal{C}' \hookrightarrow \mathcal{C}$</span> 有左伴随；这个左伴随叫<strong>反射</strong>。对偶的说法是<strong>余反射的</strong>。</p><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 是反射 <span class="mx">$\iff$</span></p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}\bigl(F(X),\ X'\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ X'\bigr) \qquad (X' \in \mathcal{C}')$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a></p>
+</li>
+<li class="an" id="prop.adjunction-composition">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.adjunction-composition.html">伴随的复合</a><span class="an-en" lang="en">Composition of Adjunctions</span><code>prop.adjunction-composition</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F_{1} \dashv G_{1}$</span>（<span class="mx">$\mathcal{C} \to \mathcal{D}$</span>）与 <span class="mx">$F_{2} \dashv G_{2}$</span>（<span class="mx">$\mathcal{D} \to \mathcal{E}$</span>），则</p><div class="mx mx-d">$$F_{2} \circ F_{1} \;\dashv\; G_{1} \circ G_{2}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="prop.adjunction-naturality">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.adjunction-naturality.html">伴随双射的自然性</a><span class="an-en" lang="en">Naturality of the Adjunction Bijection</span><code>prop.adjunction-naturality</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>伴随双射 <span class="mx">$\Phi_{X, X'} : \operatorname{Hom}\bigl(F(X), X'\bigr) \cong \operatorname{Hom}\bigl(X, G(X')\bigr)$</span> 的自然性说的是：对 <span class="mx">$g : Y \to X$</span>、<span class="mx">$g' : X' \to Y'$</span> 与 <span class="mx">$f : F(X) \to X'$</span>，有 <span class="mx">$\Phi\bigl(g' \circ f \circ F(g)\bigr) = G(g') \circ \Phi(f) \circ g$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="prop.currying">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.currying.html">函数的柯里化</a><span class="an-en" lang="en">Currying</span><code>prop.currying</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbf{Set}$</span> 里 <span class="mx">$X \mapsto X \times Y$</span> <strong><span class="mx">$\dashv$</span></strong> <span class="mx">$Z \mapsto \mathbf{Set}(Y, Z)$</span>：</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="prop.forgetful-adjoints-examples">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.forgetful-adjoints-examples.html">遗忘函子的伴随</a><span class="an-en" lang="en">Forgetful Functors and Their Adjoints</span><code>prop.forgetful-adjoints-examples</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>常见的一对对子：<strong>自由 <span class="mx">$\dashv$</span> 遗忘</strong>（<span class="mx">$\mathbf{Mon}$</span>、<span class="mx">$\mathbf{Gr}$</span>、<span class="mx">$\mathbf{Ab}$</span>、<span class="mx">$A\text{-}\mathbf{Mod}$</span>……）、<strong>层化 <span class="mx">$\dashv$</span> 含入</strong>（<span class="mx">$\widetilde{\mathcal{C}} \hookrightarrow \widehat{\mathcal{C}}$</span>）、<strong><span class="mx">$k$</span>-化 <span class="mx">$\dashv$</span> 含入</strong>（<span class="mx">$k\mathbf{Top} \hookrightarrow \mathbf{Top}$</span>）。</p><p>一般规律（代数类）：<strong>「忘掉结构 / 放宽结构」的函子是右伴随，其左伴随即「自由地补上结构」</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.forgetful-functor.html">遗忘函子</a> · <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.adjoint-full-faithful">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.adjoint-full-faithful.html">全忠实与单位</a><span class="an-en" lang="en">Fully faithful iff the unit is an isomorphism</span><code>prop.adjoint-full-faithful</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \dashv G$</span>，单位 <span class="mx">$\eta$</span>、余单位 <span class="mx">$\varepsilon$</span>。则 <span class="mx">$F$</span> <strong>全忠实</strong> <span class="mx">$\iff$</span> <span class="mx">$\eta$</span> 是同构；<span class="mx">$G$</span> <strong>全忠实</strong> <span class="mx">$\iff$</span> <span class="mx">$\varepsilon$</span> 是同构。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.adjunction-unit.html">单位与余单位</a> + <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> <a class="pf" href="../proofs/imp.adjoint-ff.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> · <a href="../nodes/def.adjunction-unit.html">单位与余单位</a></p>
+</li>
+<li class="an" id="prop.counit-epi-iff-faithful">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.counit-epi-iff-faithful.html">余单位与忠实性</a><span class="an-en" lang="en">The Counit Is an Epimorphism iff the Functor Is Faithful</span><code>prop.counit-epi-iff-faithful</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \dashv G$</span>，单位 <span class="mx">$\eta$</span>、余单位 <span class="mx">$\varepsilon$</span>。则 <span class="mx">$G$</span> <strong>忠实</strong> <span class="mx">$\iff$</span> 余单位 <span class="mx">$\varepsilon$</span> 是<strong>满态射</strong>（对偶地：<span class="mx">$F$</span> 忠实 <span class="mx">$\iff$</span> 单位是单态射）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.adjunction-unit.html">单位与余单位</a> + <a href="../nodes/def.adjoint.html">伴随函子</a> <a class="pf" href="../proofs/imp.counit-epi-iff-faithful.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjunction-unit.html">单位与余单位</a> · <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="prop.kan-extension-adjoint">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.kan-extension-adjoint.html">Kan 延拓与伴随的存在性</a><span class="an-en" lang="en">Kan Extensions and the Existence of Adjoints</span><code>prop.kan-extension-adjoint</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p : \mathcal{C} \to \mathcal{C}'$</span> 是小范畴之间的函子，<span class="mx">$\mathcal{D}$</span> 是范畴。则<strong>预复合函子</strong></p><div class="mx mx-d">$$p^{-1} : \operatorname{Hom}(\mathcal{C}', \mathcal{D}) \longrightarrow \operatorname{Hom}(\mathcal{C}, \mathcal{D}), \qquad G \longmapsto G \circ p$$</div><p>有<strong>左伴随</strong> <span class="mx">$p_{!}$</span> <span class="mx">$\iff$</span> <strong>沿 <span class="mx">$p$</span> 的、取值在 <span class="mx">$\mathcal{D}$</span> 中的左 Kan 延拓总存在</strong>。</p><p>对偶地：<span class="mx">$p^{-1}$</span> 有右伴随 <span class="mx">$p_{*}$</span> <span class="mx">$\iff$</span> 右 Kan 延拓总存在。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.kan-extension.html">Kan 延拓</a> + <a href="../nodes/def.adjoint.html">伴随函子</a> <a class="pf" href="../proofs/imp.kan-extension-adjoint.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.kan-extension.html">Kan 延拓</a> · <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="prop.reflection-criterion">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.reflection-criterion.html">反射的判据</a><span class="an-en" lang="en">Criterion for a Reflection</span><code>prop.reflection-criterion</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}'$</span> 是 <span class="mx">$\mathcal{C}$</span> 的<strong>满</strong>子范畴、<span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span>。</p><p>则 <span class="mx">$F$</span> 是<strong>反射</strong> <span class="mx">$\iff$</span> 存在自然态射 <span class="mx">$\alpha_{X} : X \to F(X)$</span>（<span class="mx">$X \in \mathcal{C}$</span>），且 <span class="mx">$X \in \mathcal{C}'$</span> 时 <span class="mx">$\alpha_{X}$</span> 是<strong>同构</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a></p>
+</li>
+<li class="an" id="prop.unit-counit-examples">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.unit-counit-examples.html">常见伴随的单位与余单位</a><span class="an-en" lang="en">Units and Counits in Common Adjunctions</span><code>prop.unit-counit-examples</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>几对常见伴随的单位：<strong>自由 <span class="mx">$\dashv$</span> 遗忘</strong> 的单位是「把 <span class="mx">$x$</span> 送进生成元」；<strong>层化 <span class="mx">$\dashv$</span> 含入</strong> 的单位是 <span class="mx">$T \to T^{\#}$</span>；<strong><span class="mx">$k$</span>-化 <span class="mx">$\dashv$</span> 含入</strong> 的单位是恒等（<span class="mx">$X \to kX$</span> 当 <span class="mx">$X$</span> 已紧生成时）。</p><p>由「余单位满 <span class="mx">$\iff$</span> 忠实」还能从单位/余单位读出忠实性。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjunction-unit.html">单位与余单位</a></p>
+</li>
+<li class="an" id="def.comma-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.comma-category.html">逗号范畴</a><span class="an-en" lang="en">Comma category</span><code>def.comma-category</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{A} \to \mathcal{C}$</span>、<span class="mx">$G : \mathcal{B} \to \mathcal{C}$</span> 是两个<strong>靶相同</strong>的函子。<strong>逗号范畴</strong> <span class="mx">$F \downarrow G$</span> 以</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.elements-category.html">元素范畴</a></p>
+</li>
+<li class="an" id="ex.kan-extension">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/ex.kan-extension.html">Kan 延拓的两个例子</a><span class="an-en" lang="en">Kan extensions: colimits and right adjoints</span><code>ex.kan-extension</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p><strong>(1)</strong> 图 <span class="mx">$D : I \to \mathcal{C}$</span> 有余极限 <span class="mx">$X$</span> <span class="mx">$\iff$</span> 沿投影 <span class="mx">$p : I \to \mathbf{1}$</span> 的左 Kan 延拓 <span class="mx">$p_{!}D : \mathbf{1} \to \mathcal{C}$</span> 存在，且取值为</p><div class="mx mx-d">$$(p_{!}D)(\ast) = \varinjlim_{i \in I} D(i) = X$$</div><p><strong>(2)</strong> 函子 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 有右伴随 <span class="mx">$G$</span> <span class="mx">$\iff$</span> 恒等函子 <span class="mx">$1_{\mathcal{C}}$</span> 沿 <span class="mx">$F$</span> 的左 Kan 延拓存在，且此时</p><div class="mx mx-d">$$G = F_{!}1_{\mathcal{C}}, \qquad \operatorname{Hom}(F_{!}1_{\mathcal{C}},\ G) \cong \operatorname{Hom}(1_{\mathcal{C}},\ G \circ F)$$</div><p>右边那个对应的 <span class="mx">$1_{\mathcal{C}} \implies G \circ F$</span> 正是<strong>单位</strong> <span class="mx">$\eta$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.kan-extension.html">Kan 延拓</a> + <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.adjoint.html">伴随函子</a> <a class="pf" href="../proofs/imp.kan-unifies.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.kan-extension.html">Kan 延拓</a> · <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="prop.filtered-exact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.filtered-exact.html">滤过余极限正合</a><span class="an-en" lang="en">Filtered colimits are exact</span><code>prop.filtered-exact</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbf{Set}$</span> 中，<strong>滤过余极限正合</strong>：<span class="mx">$I$</span> 是滤过范畴时，余极限函子</p><div class="mx mx-d">$$\varinjlim : \mathbf{Set}^{I} \longrightarrow \mathbf{Set}$$</div><p>保持所有有限极限。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> + <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.commutative-diagram.html">图与交换图</a> <a class="pf" href="../proofs/imp.filtered-exact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.commutative-diagram.html">图与交换图</a></p>
+</li>
+<li class="an" id="prop.limit-adjoint">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.limit-adjoint.html">极限即伴随</a><span class="an-en" lang="en">Limits as Adjunctions</span><code>prop.limit-adjoint</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathcal{C}$</span> 中所有以 <span class="mx">$I$</span> 为索引的极限存在 <span class="mx">$\iff$</span> 常图函子 <span class="mx">$\Delta : \mathcal{C} \to \mathcal{C}^{I}$</span> 有<strong>右伴随</strong>，且该右伴随由</p><div class="mx mx-d">$$D \mapsto \lim D$$</div><p>给出。对偶地，所有以 <span class="mx">$I$</span> 为索引的余极限存在 <span class="mx">$\iff$</span> <span class="mx">$\Delta$</span> 有左伴随，由 <span class="mx">$D \mapsto \operatorname{colim} D$</span> 给出。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.commutative-diagram.html">图与交换图</a></p>
+</li>
+<li class="an" id="prop.reflective-limits">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.reflective-limits.html">反射子范畴里的极限</a><span class="an-en" lang="en">Limits and Colimits in Reflective Subcategories</span><code>prop.reflective-limits</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}'$</span> 是 <span class="mx">$\mathcal{C}$</span> 的反射子范畴，反射记为 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span>，并设 <span class="mx">$\mathcal{C}'$</span> <strong>对 <span class="mx">$\mathcal{C}$</span> 中的极限封闭</strong>（等价地 <span class="mx">$F$</span> 左正合）。若 <span class="mx">$\mathcal{C}'$</span> 中的图 <span class="mx">$D'$</span> 在 <span class="mx">$\mathcal{C}$</span> 中有极限（余极限），则它在 <span class="mx">$\mathcal{C}'$</span> 中也有：</p><ul><li>余极限等于 <span class="mx">$F\bigl(\operatorname{colim}_{\mathcal{C}} D'\bigr)$</span>；</li><li>极限等于 <span class="mx">$\operatorname{lim}_{\mathcal{C}} D'$</span>（由封闭性它落在 <span class="mx">$\mathcal{C}'$</span> 里）。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> + <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.adjoint.html">伴随函子</a> <a class="pf" href="../proofs/imp.reflective-limits.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a></p>
+</li>
+<li class="an" id="thm.right-adjoint-preserves-limits">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.right-adjoint-preserves-limits.html">右伴随保极限</a><span class="an-en" lang="en">Right Adjoints Preserve Limits</span><code>thm.right-adjoint-preserves-limits</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \dashv G$</span>。则 <span class="mx">$G$</span> <strong>保持所有（在 <span class="mx">$\mathcal{D}$</span> 中存在的）极限</strong>：对每个图 <span class="mx">$D : I \to \mathcal{D}$</span>，</p><div class="mx mx-d">$$G\bigl(\lim D\bigr) \;\cong\; \lim\, (G \circ D)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.adjoint.html">伴随函子</a> + <a href="../nodes/def.limit.html">极限</a> <a class="pf" href="../proofs/imp.right-adjoint-limits.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="prop.copowers-give-adjoint">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.copowers-give-adjoint.html">有余幂则可表示函子有伴随</a><span class="an-en" lang="en">Copowers Give Adjoints to Representables</span><code>prop.copowers-give-adjoint</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>若小范畴 <span class="mx">$\mathcal{C}$</span> 有<strong>余幂</strong>，则每个可表示函子 <span class="mx">$h_{X}$</span> 都有左伴随：<span class="mx">$\mathbf{Set} \to \mathcal{C},\ I \mapsto X^{(I)}$</span> <strong><span class="mx">$\dashv$</span></strong> <span class="mx">$h_{X} = \operatorname{Hom}_{\mathcal{C}}(X, -)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.representable.html">表示函子</a></p>
+</li>
+<li class="an" id="thm.right-adjoint-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.right-adjoint-criterion.html">右伴随存在的判据</a><span class="an-en" lang="en">Adjoint functor existence</span><code>thm.right-adjoint-criterion</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 有右伴随 <span class="mx">$\iff$</span> 对每个 <span class="mx">$Y \in \mathcal{D}$</span>，函子</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}\bigl(F(-),\ Y\bigr) : \mathcal{C}^{\mathrm{op}} \to \mathbf{Set}$$</div><p>都可表示。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.adjoint.html">伴随函子</a> + <a href="../nodes/def.representable.html">表示函子</a> <a class="pf" href="../proofs/imp.adjoint-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.representable.html">表示函子</a> · <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="thm.saft">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.saft.html">伴随函子定理</a><span class="an-en" lang="en">Special adjoint functor theorem</span><code>thm.saft</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{D}$</span> 是<strong>小</strong>且<strong>完备</strong>的范畴。则函子 <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 有左伴随 <span class="mx">$\iff$</span> <span class="mx">$G$</span> 保持所有极限。</p><p>左伴随由一个极限的构造给出：</p><div class="mx mx-d">$$F(X) \;=\; \varprojlim_{(Y,\, f) \in (X \downarrow G)} Y$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.comma-category.html">逗号范畴</a> <a class="pf" href="../proofs/imp.saft.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.comma-category.html">逗号范畴</a> · <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="prop.coreflective-monoids-full">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.coreflective-monoids-full.html">余反射子范畴上的幺半群</a><span class="an-en" lang="en">Monoids in a Coreflective Subcategory</span><code>prop.coreflective-monoids-full</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{C}'$</span> 是 <span class="mx">$\mathcal{C}$</span> 的<strong>余反射</strong>子范畴，则 <span class="mx">$\mathrm{Mon}(\mathcal{C}')$</span> 是 <span class="mx">$\mathrm{Mon}(\mathcal{C})$</span> 的<strong>满子范畴</strong>；<span class="mx">$\mathrm{Gr}$</span>、<span class="mx">$\mathbf{Ab}$</span> 等同样。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.monoid-object.html">幺半群对象</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.left-adjoint-unique">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.left-adjoint-unique.html">左伴随唯一</a><span class="an-en" lang="en">Uniqueness of Left Adjoints</span><code>prop.left-adjoint-unique</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F_{1} \dashv G$</span> 且 <span class="mx">$F_{2} \dashv G$</span>，则 <span class="mx">$F_{1} \cong F_{2}$</span>（对偶地：同一个左伴随的右伴随在同构意义下唯一）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.adjoint.html">伴随函子</a> + <a href="../nodes/lem.yoneda.html">米田引理</a> <a class="pf" href="../proofs/imp.left-adjoint-unique.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="prop.kan-extension-exists">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a><span class="an-en" lang="en">Left Kan Extensions Exist Given Colimits</span><code>prop.kan-extension-exists</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{D}$</span> 有<strong>所有小余极限</strong>，则任意 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 沿任意 <span class="mx">$p : \mathcal{C} \to \mathcal{C}'$</span> 的<strong>左 Kan 延拓总存在</strong>，并可由<strong>逐点公式</strong>算出：</p><div class="mx mx-d">$$(p_{!}F)(X') \;=\; \varinjlim_{p(X) \to X'} F(X),$$</div><p>其中的余极限沿<strong>逗号范畴</strong> <span class="mx">$p \downarrow X'$</span> 取（对象是形如 <span class="mx">$p(X) \to X'$</span> 的态射）。</p><p>对偶地：<span class="mx">$\mathcal{D}$</span> 有所有小极限 <span class="mx">$\implies$</span> 右 Kan 延拓总存在，<span class="mx">$(p_{*}F)(X') = \varprojlim_{X' \to p(X)} F(X)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.kan-extension.html">Kan 延拓</a> + <a href="../nodes/def.comma-category.html">逗号范畴</a> + <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.universal-colimit.html">万有关系</a> <a class="pf" href="../proofs/imp.kan-extension-exists.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.kan-extension.html">Kan 延拓</a> · <a href="../nodes/def.comma-category.html">逗号范畴</a></p>
+</li>
+<li class="an" id="prop.adjunction-extends-to-diagrams">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.adjunction-extends-to-diagrams.html">伴随延拓到图范畴</a><span class="an-en" lang="en">Adjunctions Extend to Diagram Categories</span><code>prop.adjunction-extends-to-diagrams</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 与 <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 互为伴随，则对任意指标范畴 <span class="mx">$I$</span>，<strong>逐点作用</strong>给出图范畴之间的伴随</p><div class="mx mx-d">$$F_{I} \dashv G_{I}, \qquad F_{I}(D) = F \circ D,\quad G_{I}(E) = G \circ E,$$</div><p>即 <span class="mx">$\operatorname{Hom}_{\mathcal{D}^{I}}\bigl(F \circ D,\ E\bigr) \cong \operatorname{Hom}_{\mathcal{C}^{I}}\bigl(D,\ G \circ E\bigr)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a> <a class="pf" href="../proofs/imp-link.kanex-adjdiag.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="prop.kan-extension-fully-faithful">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.kan-extension-fully-faithful.html">全忠实沿自身的 Kan 延拓</a><span class="an-en" lang="en">Kan Extension along a Fully Faithful Functor</span><code>prop.kan-extension-fully-faithful</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p : \mathcal{C} \to \mathcal{C}'$</span> <strong>全忠实</strong>、<span class="mx">$\mathcal{D}$</span> 有余极限。则对每个 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>，左 Kan 延拓满足</p><div class="mx mx-d">$$p_{!}F \circ p \;\cong\; F.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a> + <a href="../nodes/prop.kan-extension-adjoint.html">Kan 延拓与伴随的存在性</a> <a class="pf" href="../proofs/imp-link.kanex-kanff.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.kan-extension.html">Kan 延拓</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">13</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.adjoint-criterion.html">imp.adjoint-criterion</a> <span class="pf-rel"><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">+</span> <a href="../nodes/def.representable.html">表示函子</a> <span class="op">⟹</span> <a href="../nodes/thm.right-adjoint-criterion.html">右伴随存在的判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.right-adjoint-limits.html">imp.right-adjoint-limits</a> <span class="pf-rel"><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">⟹</span> <a href="../nodes/thm.right-adjoint-preserves-limits.html">右伴随保极限</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.saft.html">imp.saft</a> <span class="pf-rel"><a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.comma-category.html">逗号范畴</a> <span class="op">⟹</span> <a href="../nodes/thm.saft.html">伴随函子定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.adjoint-ff.html">imp.adjoint-ff</a> <span class="pf-rel"><a href="../nodes/def.adjunction-unit.html">单位与余单位</a> <span class="op">+</span> <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="op">⟹</span> <a href="../nodes/prop.adjoint-full-faithful.html">全忠实与单位</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.kan-unifies.html">imp.kan-unifies</a> <span class="pf-rel"><a href="../nodes/def.kan-extension.html">Kan 延拓</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/ex.kan-extension.html">Kan 延拓的两个例子</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.kanex-adjdiag.html">imp-link.kanex-adjdiag</a> <span class="pf-rel"><a href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a> <span class="op">⟹</span> <a href="../nodes/prop.adjunction-extends-to-diagrams.html">伴随延拓到图范畴</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.kanex-kanff.html">imp-link.kanex-kanff</a> <span class="pf-rel"><a href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a> <span class="op">+</span> <a href="../nodes/prop.kan-extension-adjoint.html">Kan 延拓与伴随的存在性</a> <span class="op">⟹</span> <a href="../nodes/prop.kan-extension-fully-faithful.html">全忠实沿自身的 Kan 延拓</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.counit-epi-iff-faithful.html">imp.counit-epi-iff-faithful</a> <span class="pf-rel"><a href="../nodes/def.adjunction-unit.html">单位与余单位</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/prop.counit-epi-iff-faithful.html">余单位与忠实性</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.filtered-exact.html">imp.filtered-exact</a> <span class="pf-rel"><a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.commutative-diagram.html">图与交换图</a> <span class="op">⟹</span> <a href="../nodes/prop.filtered-exact.html">滤过余极限正合</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.kan-extension-adjoint.html">imp.kan-extension-adjoint</a> <span class="pf-rel"><a href="../nodes/def.kan-extension.html">Kan 延拓</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/prop.kan-extension-adjoint.html">Kan 延拓与伴随的存在性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.kan-extension-exists.html">imp.kan-extension-exists</a> <span class="pf-rel"><a href="../nodes/def.kan-extension.html">Kan 延拓</a> <span class="op">+</span> <a href="../nodes/def.comma-category.html">逗号范畴</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.universal-colimit.html">万有关系</a> <span class="op">⟹</span> <a href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.left-adjoint-unique.html">imp.left-adjoint-unique</a> <span class="pf-rel"><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">+</span> <a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/prop.left-adjoint-unique.html">左伴随唯一</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.reflective-limits.html">imp.reflective-limits</a> <span class="pf-rel"><a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/prop.reflective-limits.html">反射子范畴里的极限</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cat.yoneda.html">← 预层与米田</a><a href="./">目录 Atlas</a><a href="cat.sheaf.html">层与拓扑 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

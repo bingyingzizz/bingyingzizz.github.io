@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>平坦模（Flat Modules）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="平坦模 / Flat Modules：14 个概念。「张量不伤正合」的模：定义与一族等价判据 → 自由模平坦、直和项平坦、整环上平坦即无挠 → Lambek 判据（只需对有限生成理想检验）→ Lazard 定理（平坦 = 有限生成自由模的滤过余极限）→ Watts 定理（保直和的正合函子都是张量）。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.flat.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">平坦模</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>平坦模 <span lang="en">Flat Modules</span></h1>
+  <p class="lede">「张量不伤正合」的模：定义与一族等价判据 → 自由模平坦、直和项平坦、整环上平坦即无挠 → Lambek 判据（只需对有限生成理想检验）→ Lazard 定理（平坦 = 有限生成自由模的滤过余极限）→ Watts 定理（保直和的正合函子都是张量）。</p>
+  <p class="at-meta"><code>hom.flat</code> · 14 个概念 concepts · 12 个证明页 proof pages ·
+    <a href="../#c=hom.flat">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.flat-module">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.flat-module.html">平坦模</a><span class="an-en" lang="en">Flat Module</span><code>def.flat-module</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是环、<span class="mx">$F$</span> 是<strong>右</strong> <span class="mx">$R$</span>-模。<span class="mx">$F$</span> 叫<strong>平坦的</strong>（flat），如果函子</p><div class="mx mx-d">$$F \otimes_{R} - : R\text{-}\mathbf{Mod} \longrightarrow \mathbf{Ab}$$</div><p>是<strong>正合</strong>的。展开成一条要求：对每条短正合列 <span class="mx">$0 \to M_{1} \to M \to M_{2} \to 0$</span>，张量后</p><div class="mx mx-d">$$0 \to F\otimes_{R} M_{1} \to F\otimes_{R} M \to F\otimes_{R} M_{2} \to 0$$</div><p>仍正合。（右端自动满，因为 <span class="mx">$\otimes$</span> 右正合；所以真正的要求只有「保住单射」。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exact-functor.html">正合函子</a> · <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.flat-equivalences">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a><span class="an-en" lang="en">Equivalent Characterizations of Flatness</span><code>prop.flat-equivalences</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是交换含幺环，<span class="mx">$N$</span> 是 <span class="mx">$R$</span>-模。下列等价：</p><ol><li value="1"><span class="mx">$N$</span> 平坦，即 <span class="mx">$(-) \otimes_{R} N$</span> 正合；</li><li value="2">对每个单射 <span class="mx">$M_{1} \rightarrowtail M$</span>，<span class="mx">$M_{1} \otimes_{R} N \to M \otimes_{R} N$</span> 单射；</li><li value="3">对一切 <span class="mx">$R$</span>-模 <span class="mx">$M$</span>，<span class="mx">$\operatorname{Tor}_{1}^{R}(M, N) = 0$</span>；</li><li value="4">对每个<strong>理想</strong> <span class="mx">$I \subseteq R$</span>，乘法映射 <span class="mx">$I \otimes_{R} N \to N$</span>、<span class="mx">$a \otimes n \mapsto a n$</span>，是单射（等价地 <span class="mx">$I \otimes_{R} N \cong I N$</span>）；</li><li value="5">对每个由有限表现模给出的短正合列 <span class="mx">$0 \to K \to R^{n} \to M \to 0$</span>，张量后 <span class="mx">$0 \to K \otimes N \to N^{n} \to M \otimes N \to 0$</span> 仍正合。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.tensor-right-exact.html">张量函子右正合</a> + <a href="../nodes/def.flat-module.html">平坦模</a> <a class="pf" href="../proofs/imp.flat-equivalences.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flat-module.html">平坦模</a></p>
+</li>
+<li class="an" id="prop.free-flat">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.free-flat.html">自由模平坦</a><span class="an-en" lang="en">Free and Projective Modules Are Flat</span><code>prop.free-flat</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>自由模 <span class="mx">$R^{(I)}$</span> 是<strong>平坦</strong>的；更一般地，<strong>投射模平坦</strong>。</p><p>具体地，<span class="mx">$M \otimes_{R} R^{(I)} \cong M^{(I)}$</span> 自然（<span class="mx">$m \otimes (r_{i})_{i} \mapsto (m r_{i})_{i}$</span>），而「取 <span class="mx">$I$</span> 重直和」逐分量判定正合性。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.tensor-functor-properties.html">张量积的函子性质</a> + <a href="../nodes/def.flat-module.html">平坦模</a> <a class="pf" href="../proofs/imp.free-flat.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flat-module.html">平坦模</a></p>
+</li>
+<li class="an" id="thm.lazard">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lazard.html">平坦模的结构定理</a><span class="an-en" lang="en">Lazard's Theorem</span><code>thm.lazard</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是环。右 <span class="mx">$R$</span>-模 <span class="mx">$F$</span> <strong>平坦</strong>，当且仅当存在有向集 <span class="mx">$I$</span> 上的正向系 <span class="mx">$(F_{i}, f_{ij})$</span> 与自然同构</p><div class="mx mx-d">$$F \;\cong\; \varinjlim_{i \in I} F_{i} ,$$</div><p>其中每个 <span class="mx">$F_{i}$</span> 是<strong>有限生成自由</strong> <span class="mx">$R$</span>-模，有向集上的过渡映射 <span class="mx">$f_{ij} : F_{i} \to F_{j}$</span> 都是模同态。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flat-module.html">平坦模</a></p>
+</li>
+<li class="an" id="prop.flat-domain-torsionfree">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.flat-domain-torsionfree.html">平坦模无挠</a><span class="an-en" lang="en">Flatness and Torsion-Freeness over a Domain</span><code>prop.flat-domain-torsionfree</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>整环</strong>，<span class="mx">$M$</span> 是平坦 <span class="mx">$R$</span>-模。则 <span class="mx">$M$</span> <strong>无挠</strong>：对 <span class="mx">$r \ne 0$</span> 与 <span class="mx">$m \in M$</span>，<span class="mx">$r m = 0$</span> 蕴含 <span class="mx">$m = 0$</span>。等价地，乘 <span class="mx">$r$</span> 的映射 <span class="mx">$M \xrightarrow{\;\cdot r\;} M$</span> 单射。</p><p>反之，若 <span class="mx">$R$</span> 是<strong>主理想整环</strong>，则无挠 <span class="mx">$\iff$</span> 平坦。一般整环上「无挠」严格弱于「平坦」。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a> + <a href="../nodes/def.flat-module.html">平坦模</a> <a class="pf" href="../proofs/imp.flat-torsionfree.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.flat-summand">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.flat-summand.html">平坦的直和项</a><span class="an-en" lang="en">Flatness of Direct Summands and Direct Sums</span><code>prop.flat-summand</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F$</span> 平坦且 <span class="mx">$M$</span> 是 <span class="mx">$F$</span> 的<strong>直和项</strong>（<span class="mx">$F \cong M \oplus M_{2}$</span>），则 <span class="mx">$M$</span> 平坦。特别地：</p><ul><li>投射模平坦（投射 = 自由模的直和项，配合 <a class="pn-xlink" data-xlink="prop.free-flat" href="#" title="prop.free-flat">自由模平坦</a>）；</li><li>一族模的直和 <span class="mx">$\bigoplus_{i} M_{i}$</span> 平坦，当且仅当每个 <span class="mx">$M_{i}$</span> 平坦。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.free-flat.html">自由模平坦</a> + <a href="../nodes/def.split-exact.html">分裂短正合列</a> <a class="pf" href="../proofs/imp.flat-summand.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.direct-sum.html">直和与补空间</a></p>
+</li>
+<li class="an" id="prop.tor-flat-vanishing">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.tor-flat-vanishing.html">平坦与挠积消失</a><span class="an-en" lang="en">Flatness and the Vanishing of Tor</span><code>prop.tor-flat-vanishing</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是环、<span class="mx">$F$</span> 是右 <span class="mx">$R$</span>-模。下列条件等价：</p><ol><li value="1"><span class="mx">$F$</span> <strong>平坦</strong>；</li><li value="2">对每个左 <span class="mx">$R$</span>-模 <span class="mx">$N$</span>：<span class="mx">$\operatorname{Tor}_{1}^{R}(F, N) = 0$</span>；</li><li value="3">对每个左 <span class="mx">$R$</span>-模 <span class="mx">$N$</span> 与每个 <span class="mx">$n \ge 1$</span>：<span class="mx">$\operatorname{Tor}_{n}^{R}(F, N) = 0$</span>。</li></ol><p>于是「平坦」恰好是「挠积全都消失」的模 —— 与「投射恰好是「<span class="mx">$\operatorname{Ext}$</span> 高次全消失」的模」严格平行。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lazard.html">平坦模的结构定理</a> <a class="pf" href="../proofs/imp-link.lazard-torflat.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flat-module.html">平坦模</a></p>
+</li>
+<li class="an" id="thm.lambek">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lambek.html">只需有限生成理想</a><span class="an-en" lang="en">Lambek's Criterion</span><code>thm.lambek</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>含幺 Noether 环</strong>，<span class="mx">$M$</span> 是<strong>左</strong> <span class="mx">$R$</span>-模。（一般含幺环上判据仍成立，但下面的归纳证明要用「子模仍有限生成」；非 Noether 情形需改用滤过余极限，本节点不展开。）则 <span class="mx">$M$</span> 平坦，当且仅当：对每个<strong>有限生成右理想</strong> <span class="mx">$I \subseteq R$</span>，乘法映射</p><div class="mx mx-d">$$I \otimes_{R} M \longrightarrow M, \qquad a \otimes m \longmapsto a m$$</div><p>都是单射；也等价于 <span class="mx">$\operatorname{Tor}_{1}^{R}(R/I,\ M) = 0$</span> 对每个有限生成右理想 <span class="mx">$I$</span> 成立。</p><p>（交换环上不必区分左右理想。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a> <a class="pf" href="../proofs/imp.lambek.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.tor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tor.html">挠积</a><span class="an-en" lang="en">Tor Functor</span><code>def.tor</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是环，<span class="mx">$M$</span> 是右 <span class="mx">$R$</span>-模、<span class="mx">$N$</span> 是左 <span class="mx">$R$</span>-模，取 <span class="mx">$M$</span> 的一条投射消解 <span class="mx">$P_{\bullet} \twoheadrightarrow M$</span>（用删除消解）。<strong>挠积</strong>定义为 <span class="mx">$H_{n}(P_{\bullet} \otimes_{R} N)$</span>，即</p><div class="mx mx-d">$$\operatorname{Tor}_{n}^{R}(M, N) := H_{n}\bigl(P_{\bullet} \otimes_{R} N\bigr).$$</div><p>也就是说 <span class="mx">$\operatorname{Tor}_{n}^{R}(M, -)$</span> 是张量函子 <span class="mx">$M\otimes_{R} -$</span> 的第 <span class="mx">$n$</span> 个<strong>左导出函子</strong>：<span class="mx">$\operatorname{Tor}_{0}^{R}(M, N) = M\otimes_{R} N$</span>，<span class="mx">$\operatorname{Tor}_{n}^{R}(M, N) = 0$</span>（<span class="mx">$n &lt; 0$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.resolution-homotopy.html">消解的同伦唯一性</a> <a class="pf" href="../proofs/imp.derived-tor-welldefined.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.right-derived-functor.html">右导出函子</a> · <a href="../nodes/prop.module-tensor-universal.html">张量积对双线性映射万有</a> · <a href="../nodes/def.deleted-resolution.html">删除消解</a></p>
+</li>
+<li class="an" id="ex.flat-not-projective">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.flat-not-projective.html">平坦但不投射</a><span class="an-en" lang="en">Flat but Not Projective</span><code>ex.flat-not-projective</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbb{Q}$</span> 是<strong>平坦</strong>的 <span class="mx">$\mathbb{Z}$</span>-模，但<strong>不是投射</strong>的。于是「平坦」严格弱于「投射」。</p><p>附带两条事实：<span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Q}, \mathbb{Z}) = 0$</span>；<span class="mx">$\mathbb{Q}$</span> 的任意两个元素都 <span class="mx">$\mathbb{Z}$</span>-线性相关，所以 <span class="mx">$\mathbb{Q}$</span> 不是自由 <span class="mx">$\mathbb{Z}$</span>-模。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.flat-domain-torsionfree.html">平坦模无挠</a> + <a href="../nodes/thm.lambek.html">只需有限生成理想</a> <a class="pf" href="../proofs/imp.flat-not-projective.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flat-module.html">平坦模</a> · <a href="../nodes/def.projective-object.html">投射 / 内射对象</a></p>
+</li>
+<li class="an" id="prop.tor-symmetry">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.tor-symmetry.html">挠积的对称性</a><span class="an-en" lang="en">Symmetry of Tor</span><code>prop.tor-symmetry</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>交换环</strong>，<span class="mx">$M, N$</span> 是 <span class="mx">$R$</span>-模。则对一切 <span class="mx">$n \ge 0$</span>：</p><div class="mx mx-d">$$\operatorname{Tor}_{n}^{R}(M, N) \;\cong\; \operatorname{Tor}_{n}^{R}(N, M).$$</div><p>于是交换环上挠积可以只写一个符号、把两个变量当对称的看待。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.tor.html">挠积</a> + <a href="../nodes/def.bicomplex.html">双复形</a> + <a href="../nodes/def.spectral-sequence.html">谱序列</a> <a class="pf" href="../proofs/imp.tor-symmetry.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tor.html">挠积</a></p>
+</li>
+<li class="an" id="thm.tor-torsion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.tor-torsion.html">挠积给出挠元</a><span class="an-en" lang="en">First Tor Computes the Torsion Subgroup</span><code>thm.tor-torsion</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>对任意阿贝尔群 <span class="mx">$A$</span>（即 <span class="mx">$\mathbb{Z}$</span>-模）：</p><div class="mx mx-d">$$\operatorname{Tor}_{1}^{\mathbb{Z}}\bigl(\mathbb{Q}/\mathbb{Z},\ A\bigr) \;\cong\; A_{\mathrm{tors}} ,$$</div><p>其中 <span class="mx">$A_{\mathrm{tors}}$</span> 是<strong>挠子群</strong>，即被某个正整数杀死的元素全体。更一般地，<span class="mx">$R$</span> 是整环、<span class="mx">$K$</span> 是分式域时，<span class="mx">$\operatorname{Tor}_{1}^{R}(K/R, M) \cong M_{\mathrm{tors}}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.tor-flat-vanishing.html">平坦与挠积消失</a> <a class="pf" href="../proofs/imp-link.torflat-tortorsion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tor.html">挠积</a> · <a href="../nodes/def.flat-module.html">平坦模</a></p>
+</li>
+<li class="an" id="prop.tensor-right-exact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.tensor-right-exact.html">张量函子右正合</a><span class="an-en" lang="en">Right Exactness of the Tensor Functor</span><code>prop.tensor-right-exact</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$N$</span> 是左 <span class="mx">$R$</span>-模。函子 <span class="mx">$(-) \otimes_{R} N : \mathbf{Mod}\text{-}R \to \mathbf{Ab}$</span> 是<strong>右正合</strong>的：每个短正合列</p><div class="mx mx-d">$$0 \longrightarrow M_{1} \xrightarrow{\;f\;} M \xrightarrow{\;g\;} M_{2} \longrightarrow 0$$</div><p>给出正合列</p><div class="mx mx-d">$$M_{1} \otimes_{R} N \xrightarrow{\;f \otimes 1\;} M \otimes_{R} N \xrightarrow{\;g \otimes 1\;} M_{2} \otimes_{R} N \longrightarrow 0 .$$</div><p>进一步，下列等价：(i) <span class="mx">$(-) \otimes_{R} N$</span> <strong>正合</strong>；(ii) 对每个单射 <span class="mx">$M_{1} \rightarrowtail M$</span>，<span class="mx">$M_{1} \otimes N \to M \otimes N$</span> 仍单射；(iii) <span class="mx">$N$</span> 是<strong>平坦</strong>的。</p><p>（右端那个 <span class="mx">$\to 0$</span> 永远正合；缺的只有左端的 <span class="mx">$0$</span>。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <a class="pf" href="../proofs/imp.tensor-right-exact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exact-sequence.html">一般正合列</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="thm.watts">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.watts.html">张量函子的刻画</a><span class="an-en" lang="en">Watts' Theorem</span><code>thm.watts</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>交换环</strong>，<span class="mx">$F : R\text{-}\mathbf{Mod} \to R\text{-}\mathbf{Mod}$</span> 是<strong>右正合</strong>的 <strong><span class="mx">$R$</span>-线性</strong>加性函子（只有加性不够：复共轭扭曲 <span class="mx">$F(M)$</span>，标量作用取 <span class="mx">$a \cdot m = \bar a m$</span>，它加性、正合、保直和，却不 <span class="mx">$R$</span>-线性，结论也不成立），且 <span class="mx">$F$</span> 与<strong>任意直和</strong>交换（<span class="mx">$F\bigl(\bigoplus_{i} M_{i}\bigr) \cong \bigoplus_{i} F(M_{i})$</span>，自然）。</p><p>则存在自然同构</p><div class="mx mx-d">$$F(M) \;\cong\; M \otimes_{R} F(R) ,$$</div><p>而且 <span class="mx">$F(R)$</span> 上的 <span class="mx">$R$</span>-模结构由 <span class="mx">$F$</span> 自动给出（不另作假设）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.additive-functor.html">加法函子</a> + <a href="../nodes/def.exact-functor.html">正合函子</a> + <a href="../nodes/def.module-category.html">模范畴</a> + <a href="../nodes/def.natural-transformation.html">自然变换</a> + <a href="../nodes/thm.five-lemma.html">五引理</a> <a class="pf" href="../proofs/imp.watts.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.additive-functor.html">加法函子</a> · <a href="../nodes/def.exact-functor.html">正合函子</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">12</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tensor-right-exact.html">imp.tensor-right-exact</a> <span class="pf-rel"><a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-right-exact.html">张量函子右正合</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.flat-equivalences.html">imp.flat-equivalences</a> <span class="pf-rel"><a href="../nodes/prop.tensor-right-exact.html">张量函子右正合</a> <span class="op">+</span> <a href="../nodes/def.flat-module.html">平坦模</a> <span class="op">⟹</span> <a href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.free-flat.html">imp.free-flat</a> <span class="pf-rel"><a href="../nodes/prop.tensor-functor-properties.html">张量积的函子性质</a> <span class="op">+</span> <a href="../nodes/def.flat-module.html">平坦模</a> <span class="op">⟹</span> <a href="../nodes/prop.free-flat.html">自由模平坦</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.flat-summand.html">imp.flat-summand</a> <span class="pf-rel"><a href="../nodes/prop.free-flat.html">自由模平坦</a> <span class="op">+</span> <a href="../nodes/def.split-exact.html">分裂短正合列</a> <span class="op">⟹</span> <a href="../nodes/prop.flat-summand.html">平坦的直和项</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.flat-torsionfree.html">imp.flat-torsionfree</a> <span class="pf-rel"><a href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a> <span class="op">+</span> <a href="../nodes/def.flat-module.html">平坦模</a> <span class="op">⟹</span> <a href="../nodes/prop.flat-domain-torsionfree.html">平坦模无挠</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lambek.html">imp.lambek</a> <span class="pf-rel"><a href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a> <span class="op">⟹</span> <a href="../nodes/thm.lambek.html">只需有限生成理想</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.flat-not-projective.html">imp.flat-not-projective</a> <span class="pf-rel"><a href="../nodes/prop.flat-domain-torsionfree.html">平坦模无挠</a> <span class="op">+</span> <a href="../nodes/thm.lambek.html">只需有限生成理想</a> <span class="op">⟹</span> <a href="../nodes/ex.flat-not-projective.html">平坦但不投射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.lazard-torflat.html">imp-link.lazard-torflat</a> <span class="pf-rel"><a href="../nodes/thm.lazard.html">平坦模的结构定理</a> <span class="op">⟹</span> <a href="../nodes/prop.tor-flat-vanishing.html">平坦与挠积消失</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.torflat-tortorsion.html">imp-link.torflat-tortorsion</a> <span class="pf-rel"><a href="../nodes/prop.tor-flat-vanishing.html">平坦与挠积消失</a> <span class="op">⟹</span> <a href="../nodes/thm.tor-torsion.html">挠积给出挠元</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-tor-welldefined.html">imp.derived-tor-welldefined</a> <span class="pf-rel"><a href="../nodes/prop.resolution-homotopy.html">消解的同伦唯一性</a> <span class="op">⟹</span> <a href="../nodes/def.tor.html">挠积</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.tor-symmetry.html">imp.tor-symmetry</a> <span class="pf-rel"><a href="../nodes/def.tor.html">挠积</a> <span class="op">+</span> <a href="../nodes/def.bicomplex.html">双复形</a> <span class="op">+</span> <a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.tor-symmetry.html">挠积的对称性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.watts.html">imp.watts</a> <span class="pf-rel"><a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/def.module-category.html">模范畴</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">+</span> <a href="../nodes/thm.five-lemma.html">五引理</a> <span class="op">⟹</span> <a href="../nodes/thm.watts.html">张量函子的刻画</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="hom.module.html">← 模的张量积与标量限制</a><a href="./">目录 Atlas</a><a href="hom.injective.html">内射模与可除群 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

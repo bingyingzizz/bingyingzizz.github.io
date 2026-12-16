@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cg-function-space · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧开拓扑 ⟹ 函数空间弱 Hausdorff。证明。 取紧 Hausdorff 的 g : T → kC(X, Y) ，要证 g(T) 在 kC(X,Y) 中闭。 kC(X,Y) 紧生成，故只需证：对每个紧 Hausdorff 的 T' 与连续 h : T'→ kC(X,Y)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cg-function-space.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff</a><span class="sep">›</span><span aria-current="page">imp.cg-function-space</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cg-function-space</code></p>
+  <h1><a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.cg-function-space.html">函数空间弱 Hausdorff</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.cg-function-space.html">函数空间弱 Hausdorff</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <span class="an-en" lang="en">Compact-open topology</span> <code>def.compact-open-topology</code>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y \in \mathbf{Top}$</span>。对每个连续映射 <span class="mx">$g : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff）与每个开集 <span class="mx">$V \subseteq Y$</span>，令</p><div class="mx mx-d">$$W_{S,V} := \{\, f : X \to Y \;\mid\; \operatorname{Im}(f \circ g) \subseteq V \,\}.$$</div><p><span class="mx">$C(X, Y)$</span>（也就是 <span class="mx">$\operatorname{Hom}_{\mathbf{Top}}(X, Y)$</span>）上的<strong>紧开拓扑</strong>是由全体 <span class="mx">$W_{S,V}$</span> 生成的拓扑。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cg-function-space.html">函数空间弱 Hausdorff</a> <span class="an-en" lang="en">Function Spaces into Weakly Hausdorff Spaces</span> <code>prop.cg-function-space</code>
+  <div class="an-stm"><p>若 <span class="mx">$Y$</span> 弱 Hausdorff，则 <span class="mx">$kC(X, Y)$</span>（紧开拓扑再取 <span class="mx">$k$</span>-化）也弱 Hausdorff。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 取紧 Hausdorff 的 <span class="mx">$g : T \to kC(X, Y)$</span>，要证 <span class="mx">$g(T)$</span> 在 <span class="mx">$kC(X,Y)$</span> 中闭。<span class="mx">$kC(X,Y)$</span> 紧生成，故只需证：对<strong>每个</strong>紧 Hausdorff 的 <span class="mx">$T'$</span> 与连续 <span class="mx">$h : T'\to kC(X,Y)$</span>，</p><div class="mx mx-d">$$A := \{\, t'\in T' : h(t')\in g(T) \,\}$$</div><p>在 <span class="mx">$T'$</span> 中闭。</p><ul><li>由指数律（<span class="mx">$T, T'$</span> 紧 Hausdorff <span class="mx">$\implies$</span> 局部紧 Hausdorff），<span class="mx">$g, h$</span> 分别对应连续的 <span class="mx">$\hat g : T\times X\to Y$</span>、<span class="mx">$\hat h : T'\times X\to Y$</span>；</li><li><strong><span class="mx">$X$</span> 紧生成</strong>，所以「两个映射 <span class="mx">$X\to Y$</span> 相等」只需沿所有紧 Hausdorff 的 <span class="mx">$a : S\to X$</span> 验证。于是</li></ul><div class="mx mx-d">$$A = \operatorname{pr}_{T'}\Bigl(\bigcap_{(S,a)} B_{S,a}\Bigr), \qquad B_{S,a} := \{\,(t',t)\in T'\times T : \hat h\bigl(t',a(s)\bigr) = \hat g\bigl(t,a(s)\bigr)\ \ \forall s\in S\,\};$$</div><ul><li>每个 <span class="mx">$B_{S,a} = \operatorname{pr}_{T'\times T}\bigl(\theta_{S,a}^{-1}(\Delta_{Y})\bigr)$</span>，其中 <span class="mx">$\theta_{S,a} : T'\times T\times S \to Y\times Y$</span>，<span class="mx">$(t',t,s)\mapsto\bigl(\hat h(t',a(s)),\ \hat g(t,a(s))\bigr)$</span> 连续。</li></ul><p><span class="mx">$T'\times T\times S$</span> <strong>紧 Hausdorff</strong>，而 <span class="mx">$\Delta_{Y}$</span> 是 <span class="mx">$k$</span>-闭的，故 <span class="mx">$\theta_{S,a}^{-1}(\Delta_{Y})$</span> <strong>闭</strong>；</p><p>又 <span class="mx">$S$</span> 紧 <span class="mx">$\implies$</span> 投影 <span class="mx">$T'\times T\times S\to T'\times T$</span> <strong>闭</strong>，所以 <span class="mx">$B_{S,a}$</span> 闭；</p><p>闭集之交 <span class="mx">$B$</span> 闭；</p><p>最后 <span class="mx">$T$</span> 紧 <span class="mx">$\implies$</span> <span class="mx">$\operatorname{pr}_{T'} : T'\times T\to T'$</span> 闭，故 <span class="mx">$A$</span> 闭 ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cg-function-space">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cg-function-space.html#e-imp.cg-function-space">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cg-function-space.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

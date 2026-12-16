@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>函数列、幂级数与初等函数（Sequences of Functions, Power Series and Elementary Functions）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="函数列、幂级数与初等函数 / Sequences of Functions, Power Series and Elementary Functions：19 个概念。造出「取极限与积分 / 求导能不能交换」的判据：逐点收敛 → 一致收敛（三种交换定理）→ Weierstrass 判别法 → Dini 定理。幂级…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.uniform.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">函数列、幂级数与初等函数</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>函数列、幂级数与初等函数 <span lang="en">Sequences of Functions, Power Series and Elementary Functions</span></h1>
+  <p class="lede">造出「取极限与积分 / 求导能不能交换」的判据：逐点收敛 → **一致收敛**（三种交换定理）→ Weierstrass 判别法 → Dini 定理。**幂级数**是一致收敛的旗舰应用 —— 而 <span class="mx">$\exp$</span>、<span class="mx">$\log$</span>、<span class="mx">$\sin$</span>、<span class="mx">$\cos$</span>、<span class="mx">$\pi$</span> 全都由幂级数定义，初等函数在这里第一次有了合法出身。</p>
+  <p class="at-meta"><code>analysis.uniform</code> · 19 个概念 concepts · 12 个证明页 proof pages ·
+    <a href="../#c=analysis.uniform">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.pointwise-convergence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pointwise-convergence.html">逐点收敛</a><span class="an-en" lang="en">Pointwise convergence</span><code>def.pointwise-convergence</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f_n : X \to \mathbb{R}$</span>（<span class="mx">$n = 1, 2, \ldots$</span>）与 <span class="mx">$f : X \to \mathbb{R}$</span>。称 <span class="mx">$\{f_n\}$</span> <strong>逐点收敛</strong>到 <span class="mx">$f$</span>，当且仅当对<strong>每个固定的</strong> <span class="mx">$x \in X$</span> 都有</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall n \ge N :\ |f_n(x) - f(x)| &lt; \varepsilon$$</div><p>记 <span class="mx">$f_n \to f$</span>（逐点）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sequence-limit.html">数列极限</a></p>
+</li>
+<li class="an" id="def.uniform-convergence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.uniform-convergence.html">一致收敛</a><span class="an-en" lang="en">Uniform convergence</span><code>def.uniform-convergence</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>沿用上面的记号。称 <span class="mx">$\{f_n\}$</span> <strong>一致收敛</strong>到 <span class="mx">$f$</span>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall n \ge N,\ \forall x \in X :\ |f_n(x) - f(x)| &lt; \varepsilon$$</div><p>记 <span class="mx">$f_n \rightrightarrows f$</span>。等价说法（用上确界）：</p><div class="mx mx-d">$$\sup_{x \in X} |f_n(x) - f(x)| \xrightarrow{\;n \to \infty\;} 0$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pointwise-convergence.html">逐点收敛</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="def.uniform-cauchy">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.uniform-cauchy.html">一致 Cauchy 列</a><span class="an-en" lang="en">Uniformly Cauchy sequence</span><code>def.uniform-cauchy</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>称 <span class="mx">$\{f_n\}$</span> 是<strong>一致 Cauchy 列</strong>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall m, n \ge N,\ \forall x \in X :\ |f_m(x) - f_n(x)| &lt; \varepsilon$$</div><p>即 <span class="mx">$\sup_{x} |f_m(x) - f_n(x)| \to 0$</span>（<span class="mx">$m, n \to \infty$</span>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.uniform-convergence.html">一致收敛</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="thm.dini">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.dini.html">Dini 定理</a><span class="an-en" lang="en">Dini's theorem</span><code>thm.dini</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>紧</strong>度量空间，<span class="mx">$f_n : X \to \mathbb{R}$</span> 连续、<span class="mx">$f : X \to \mathbb{R}$</span> 连续，<span class="mx">$f_n \to f$</span> <strong>逐点</strong>收敛，且 <span class="mx">$\{f_n\}$</span> 单调（<span class="mx">$f_n \le f_{n+1}$</span> 或 <span class="mx">$f_n \ge f_{n+1}$</span> 对一切 <span class="mx">$n$</span> 成立）。则</p><div class="mx mx-d">$$f_n \rightrightarrows f$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.uniform-convergence.html">一致收敛</a> + <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> + <a href="../nodes/def.compact.html">紧</a> <a class="pf" href="../proofs/imp.dini.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.uniform-limit-continuous">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.uniform-limit-continuous.html">一致收敛保连续</a><span class="an-en" lang="en">A uniform limit of continuous functions is continuous</span><code>thm.uniform-limit-continuous</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f_n : X \to \mathbb{R}$</span> 都连续，且 <span class="mx">$f_n \rightrightarrows f$</span>。则 <span class="mx">$f$</span> 连续。</p><p>特别地：<strong>一致收敛把 <span class="mx">$C^{0}(X)$</span> 变成封闭的</strong>（在这个意义下 <span class="mx">$(C^{0}, \|\cdot\|_{\infty})$</span> 是完备的）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.uniform-convergence.html">一致收敛</a> + <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <a class="pf" href="../proofs/imp.uniform-limit-continuous.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.uniform-limit-integral">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.uniform-limit-integral.html">积分与极限交换</a><span class="an-en" lang="en">Interchange of integral and limit</span><code>thm.uniform-limit-integral</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f_n$</span> 在 <span class="mx">$[a, b]$</span> 上可积、<span class="mx">$f_n \rightrightarrows f$</span>。则 <span class="mx">$f$</span> 可积，且</p><p>不但极限存在，而且可以给出误差估计：</p><div class="mx mx-d">$$\Bigl| \int_a^b f_n - \int_a^b f \Bigr| \le (b - a)\,\sup_{x} |f_n(x) - f(x)|$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.uniform-convergence.html">一致收敛</a> + <a href="../nodes/prop.integral-order.html">积分的保序与估计</a> <a class="pf" href="../proofs/imp.uniform-limit-integral.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.power-series">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.power-series.html">幂级数</a><span class="an-en" lang="en">Power series</span><code>def.power-series</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>给定数列 <span class="mx">$\{a_n\} \subseteq \mathbb{R}$</span>（或 <span class="mx">$\mathbb{C}$</span>）与中心 <span class="mx">$x_0$</span>，形如</p><div class="mx mx-d">$$\sum_{n=0}^{\infty} a_n (x - x_0)^{n}$$</div><p>的表达式叫<strong>幂级数</strong>。使它在某个 <span class="mx">$x$</span> 处收敛的那些 <span class="mx">$x$</span> 构成<strong>收敛域</strong>；收敛域的<strong>内部</strong>总是一个以 <span class="mx">$x_0$</span> 为中心的区间（或圆盘）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.power.html">整数幂</a></p>
+</li>
+<li class="an" id="def.exp-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.exp-function.html">指数函数</a><span class="an-en" lang="en">The exponential function</span><code>def.exp-function</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$z \in \mathbb{C}$</span>，定义</p><div class="mx mx-d">$$\exp z := \sum_{n=0}^{\infty} \frac{z^{n}}{n!}$$</div><p>该级数对每个 <span class="mx">$z$</span> 都绝对收敛（收敛半径 <span class="mx">$+\infty$</span>），并且满足</p><div class="mx mx-d">$$\exp(z + w) = \exp z \cdot \exp w, \qquad \exp 0 = 1, \qquad \frac{d}{dz}\exp z = \exp z$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power-series.html">幂级数</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.formal-power-series">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.formal-power-series.html">形式幂级数</a><span class="an-en" lang="en">Formal power series</span><code>def.formal-power-series</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是交换环。一个 <span class="mx">$R$</span> 上的<strong>形式幂级数</strong>是一列系数 <span class="mx">$(a_n)_{n \ge 0}$</span>（<span class="mx">$a_n \in R$</span>），形式地写成</p><div class="mx mx-d">$$\sum_{n \ge 0} a_n x^n .$$</div><p>它在 <span class="mx">$R[[x]]$</span> 中：加法逐项相加，乘法用 Cauchy 乘积</p><div class="mx mx-d">$$\Bigl(\sum a_n x^n\Bigr)\Bigl(\sum b_n x^n\Bigr) := \sum_{n \ge 0}\Bigl(\sum_{k=0}^{n} a_k b_{n-k}\Bigr)x^n .$$</div><p><span class="mx">$x$</span> 只是一个<strong>形式变量</strong>；<span class="mx">$x$</span> 不代入任何数值，也不问级数是否收敛。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power-series.html">幂级数</a></p>
+</li>
+<li class="an" id="prop.weierstrass-m-test">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.weierstrass-m-test.html">Weierstrass 判别法</a><span class="an-en" lang="en">Weierstrass M-test</span><code>prop.weierstrass-m-test</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f_n : X \to \mathbb{R}$</span> 满足 <span class="mx">$|f_n(x)| \le M_n$</span> 对一切 <span class="mx">$x \in X$</span> 成立，且<strong>正项级数</strong> <span class="mx">$\sum M_n$</span> 收敛。则函数项级数</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} f_n(x)$$</div><p>在 <span class="mx">$X$</span> 上<strong>一致收敛</strong>（并且绝对收敛）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.comparison-test.html">比较判别法</a> + <a href="../nodes/def.uniform-cauchy.html">一致 Cauchy 列</a> <a class="pf" href="../proofs/imp.weierstrass-m-test.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.absolute-convergence.html">绝对收敛</a></p>
+</li>
+<li class="an" id="def.log-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.log-function.html">对数函数与 e</a><span class="an-en" lang="en">The logarithm and the number e</span><code>def.log-function</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><span class="mx">$\exp$</span> 在 <span class="mx">$\mathbb{R}$</span> 上严格递增（因为 <span class="mx">$(\exp x)' = \exp x &gt; 0$</span>），其像为 <span class="mx">$(0, +\infty)$</span>。定义 <span class="mx">$\log : (0, +\infty) \to \mathbb{R}$</span> 为它的反函数：</p><div class="mx mx-d">$$\log := (\exp|_{\mathbb{R}})^{-1}, \qquad e := \exp 1 = \sum_{n=0}^{\infty} \frac{1}{n!}$$</div><p>于是</p><div class="mx mx-d">$$\log(xy) = \log x + \log y, \qquad \frac{d}{dx}\log x = \frac{1}{x}$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exp-function.html">指数函数</a></p>
+</li>
+<li class="an" id="thm.convergence-radius">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.convergence-radius.html">收敛半径</a><span class="an-en" lang="en">Radius of convergence</span><code>thm.convergence-radius</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\sum a_n (x - x_0)^{n}$</span> 是幂级数，令（约定 <span class="mx">$1/0 = +\infty$</span>、<span class="mx">$1/{+\infty} = 0$</span>）</p><div class="mx mx-d">$$R := \frac{1}{\limsup_{n \to \infty} \sqrt[n]{|a_n|}}$$</div><p>则：<span class="mx">$|x - x_0| &lt; R$</span> 时级数<strong>绝对收敛</strong>；<span class="mx">$|x - x_0| &gt; R$</span> 时级数<strong>发散</strong>；<span class="mx">$|x - x_0| = R$</span> 时<strong>无结论</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.root-test.html">根值判别法</a> + <a href="../nodes/def.power-series.html">幂级数</a> <a class="pf" href="../proofs/imp.convergence-radius.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.nth-root.html">n 次方根</a> <a class="pf" href="../proofs/def-link.nthroot-convergence-radius.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.lagrange-inversion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lagrange-inversion.html">Lagrange 反演公式</a><span class="an-en" lang="en">Lagrange inversion</span><code>thm.lagrange-inversion</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi(t) = \sum_{n \ge 0} \varphi_n t^n$</span> 是形式幂级数，<span class="mx">$\varphi_0 \ne 0$</span>。则方程</p><div class="mx mx-d">$$w = x\,\varphi(w)$$</div><p>有唯一形式解 <span class="mx">$w(x) = \sum_{n \ge 1} w_n x^n$</span>，且对每个 <span class="mx">$n \ge 1$</span>，</p><div class="mx mx-d">$$[x^n]\,w(x) = \frac{1}{n}\,[t^{n-1}]\,\varphi(t)^n .$$</div><p>更一般地，对任意形式幂级数 <span class="mx">$H$</span>，</p><div class="mx mx-d">$$[x^n]\,H(w(x)) = \frac{1}{n}\,[t^{n-1}]\,H'(t)\,\varphi(t)^n .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.formal-power-series.html">形式幂级数</a> <a class="pf" href="../proofs/imp.lagrange-inversion.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.trig-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.trig-function.html">正弦与余弦</a><span class="an-en" lang="en">Sine and cosine</span><code>def.trig-function</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$z \in \mathbb{C}$</span>，定义</p><div class="mx mx-d">$$\cos z := \sum_{k=0}^{\infty} \frac{(-1)^{k}}{(2k)!}\, z^{2k}, \qquad \sin z := \sum_{k=0}^{\infty} \frac{(-1)^{k}}{(2k+1)!}\, z^{2k+1}$$</div><p>两个级数对每个 <span class="mx">$z$</span> 都绝对收敛（收敛半径 <span class="mx">$+\infty$</span>），并且</p><div class="mx mx-d">$$\cos' = -\sin, \qquad \sin' = \cos, \qquad \cos 0 = 1, \qquad \sin 0 = 0$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.convergence-radius.html">收敛半径</a> <a class="pf" href="../proofs/imp.trig-series-radius.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power-series.html">幂级数</a></p>
+</li>
+<li class="an" id="thm.abel-endpoint">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.abel-endpoint.html">Abel 第二定理</a><span class="an-en" lang="en">Abel's second theorem on endpoints</span><code>thm.abel-endpoint</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f(x) = \sum_{n=0}^{\infty} a_n x^{n}$</span> 的收敛半径 <span class="mx">$R = 1$</span>，且 <span class="mx">$\sum a_n$</span> <strong>收敛</strong>（即右端 <span class="mx">$x = 1$</span> 处收敛）。则</p><div class="mx mx-d">$$\lim_{x \to 1^{-}} f(x) = \sum_{n=0}^{\infty} a_n$$</div><p>即 <span class="mx">$f$</span> 在 <span class="mx">$x = 1$</span> 处<strong>左连续</strong>（把 <span class="mx">$f$</span> 在端点补上收敛值之后）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.power-series.html">幂级数</a> + <a href="../nodes/thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a> <a class="pf" href="../proofs/imp.abel-endpoint.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.pi">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pi.html">圆周率 π</a><span class="an-en" lang="en">The number pi</span><code>def.pi</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>由 <span class="mx">$\cos$</span> 的幂级数可以证明：<span class="mx">$\cos$</span> 在 <span class="mx">$(0, 2)$</span> 内<strong>恰有一个</strong>零点。把它记为 <span class="mx">$\pi / 2$</span>，即</p><div class="mx mx-d">$$\pi := 2 \cdot \min \{ x &gt; 0 : \cos x = 0 \}$$</div><p>于是 <span class="mx">$\cos(\pi/2) = 0$</span>、<span class="mx">$\sin(\pi/2) = 1$</span>，而且 <span class="mx">$\cos$</span> 与 <span class="mx">$\sin$</span> 都以 <span class="mx">$2\pi$</span> 为周期。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.trig-function.html">正弦与余弦</a></p>
+</li>
+<li class="an" id="thm.euler-formula">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.euler-formula.html">Euler 公式</a><span class="an-en" lang="en">Euler's formula</span><code>thm.euler-formula</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>对一切实数（或复数）<span class="mx">$\theta$</span>，</p><div class="mx mx-d">$$\exp(i\theta) = e^{i\theta} = \cos\theta + i\sin\theta$$</div><p>特别地 <span class="mx">$e^{i\pi} = -1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.exp-function.html">指数函数</a> + <a href="../nodes/def.trig-function.html">正弦与余弦</a> <a class="pf" href="../proofs/imp.euler-formula.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.uniform-limit-derivative">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.uniform-limit-derivative.html">导数与极限交换</a><span class="an-en" lang="en">Interchange of derivative and uniform limit</span><code>thm.uniform-limit-derivative</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f_n$</span> 在 <span class="mx">$[a, b]$</span> 上可导、<span class="mx">$f_n'$</span> 都连续，且</p><ul><li><span class="mx">$f_n' \rightrightarrows g$</span>（<strong>导数</strong>一致收敛），</li><li>至少有一个点 <span class="mx">$x_0$</span> 处 <span class="mx">$f_n(x_0)$</span> 收敛。</li></ul><p>则 <span class="mx">$f_n$</span> 一致收敛到某 <span class="mx">$f$</span>，<span class="mx">$f$</span> 可导，且</p><div class="mx mx-d">$$f' = g$$</div><p>也就是求导与取极限可以交换：<span class="mx">$\bigl( \lim_n f_n \bigr)' = \lim_n f_n'$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.uniform-convergence.html">一致收敛</a> + <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> + <a href="../nodes/thm.uniform-limit-continuous.html">一致收敛保连续</a> <a class="pf" href="../proofs/imp.uniform-limit-derivative.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.power-series-analytic">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.power-series-analytic.html">幂级数的逐项运算</a><span class="an-en" lang="en">Termwise operations on power series</span><code>thm.power-series-analytic</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f(x) := \sum_{n=0}^{\infty} a_n (x - x_0)^{n}$</span> 的收敛半径为 <span class="mx">$R &gt; 0$</span>。则：</p><ul><li>在 <span class="mx">$|x - x_0| &lt; R$</span> 内 <span class="mx">$f$</span> 连续，而且在每个 <span class="mx">$[x_0 - r, x_0 + r]$</span>（<span class="mx">$r &lt; R$</span>）上<strong>一致收敛</strong>；</li><li><span class="mx">$f$</span> 在 <span class="mx">$|x - x_0| &lt; R$</span> 内可导，且<strong>逐项求导</strong>给出导数，收敛半径仍是 <span class="mx">$R$</span>：</li></ul><div class="mx mx-d">$$f'(x) = \sum_{n=1}^{\infty} n\, a_n (x - x_0)^{n-1}$$</div><ul><li>同理可以<strong>逐项积分</strong>，收敛半径仍是 <span class="mx">$R$</span>。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.uniform-limit-derivative.html">导数与极限交换</a> + <a href="../nodes/prop.weierstrass-m-test.html">Weierstrass 判别法</a> + <a href="../nodes/thm.convergence-radius.html">收敛半径</a> <a class="pf" href="../proofs/imp.power-series-analytic.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">12</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.uniform-limit-continuous.html">imp.uniform-limit-continuous</a> <span class="pf-rel"><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">⟹</span> <a href="../nodes/thm.uniform-limit-continuous.html">一致收敛保连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.uniform-limit-integral.html">imp.uniform-limit-integral</a> <span class="pf-rel"><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">+</span> <a href="../nodes/prop.integral-order.html">积分的保序与估计</a> <span class="op">⟹</span> <a href="../nodes/thm.uniform-limit-integral.html">积分与极限交换</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.uniform-limit-derivative.html">imp.uniform-limit-derivative</a> <span class="pf-rel"><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">+</span> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">+</span> <a href="../nodes/thm.uniform-limit-continuous.html">一致收敛保连续</a> <span class="op">⟹</span> <a href="../nodes/thm.uniform-limit-derivative.html">导数与极限交换</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.weierstrass-m-test.html">imp.weierstrass-m-test</a> <span class="pf-rel"><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">+</span> <a href="../nodes/def.uniform-cauchy.html">一致 Cauchy 列</a> <span class="op">⟹</span> <a href="../nodes/prop.weierstrass-m-test.html">Weierstrass 判别法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dini.html">imp.dini</a> <span class="pf-rel"><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/thm.dini.html">Dini 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.convergence-radius.html">imp.convergence-radius</a> <span class="pf-rel"><a href="../nodes/thm.root-test.html">根值判别法</a> <span class="op">+</span> <a href="../nodes/def.power-series.html">幂级数</a> <span class="op">⟹</span> <a href="../nodes/thm.convergence-radius.html">收敛半径</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.power-series-analytic.html">imp.power-series-analytic</a> <span class="pf-rel"><a href="../nodes/thm.uniform-limit-derivative.html">导数与极限交换</a> <span class="op">+</span> <a href="../nodes/prop.weierstrass-m-test.html">Weierstrass 判别法</a> <span class="op">+</span> <a href="../nodes/thm.convergence-radius.html">收敛半径</a> <span class="op">⟹</span> <a href="../nodes/thm.power-series-analytic.html">幂级数的逐项运算</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.abel-endpoint.html">imp.abel-endpoint</a> <span class="pf-rel"><a href="../nodes/def.power-series.html">幂级数</a> <span class="op">+</span> <a href="../nodes/thm.abel-dirichlet-series.html">Abel–Dirichlet 判别法</a> <span class="op">⟹</span> <a href="../nodes/thm.abel-endpoint.html">Abel 第二定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.trig-series-radius.html">imp.trig-series-radius</a> <span class="pf-rel"><a href="../nodes/thm.convergence-radius.html">收敛半径</a> <span class="op">⟹</span> <a href="../nodes/def.trig-function.html">正弦与余弦</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.euler-formula.html">imp.euler-formula</a> <span class="pf-rel"><a href="../nodes/def.exp-function.html">指数函数</a> <span class="op">+</span> <a href="../nodes/def.trig-function.html">正弦与余弦</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-formula.html">Euler 公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lagrange-inversion.html">imp.lagrange-inversion</a> <span class="pf-rel"><a href="../nodes/def.formal-power-series.html">形式幂级数</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange-inversion.html">Lagrange 反演公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/def-link.nthroot-convergence-radius.html">def-link.nthroot-convergence-radius</a> <span class="pf-rel"><a href="../nodes/thm.nth-root.html">n 次方根</a> <span class="op">⟹</span> <a href="../nodes/thm.convergence-radius.html">收敛半径</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.series.html">← 数项级数的敛散性</a><a href="./">目录 Atlas</a><a href="analysis.multivariable.html">多元微分 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

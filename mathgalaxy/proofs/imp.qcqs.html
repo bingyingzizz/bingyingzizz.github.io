@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拟紧拟分离层 小对象 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：拟紧对象 + 拟分离对象 + 预标准拓扑 ⟹ 预拓扑斯由拓扑斯唯一确定。函子性： X ↦ hX 是米田嵌入，全忠实。要证的是它的本质满性。 （小对象 ⟹ 拟紧且拟分离） 设 X ∈ C 。任给覆盖 (Xi → X)i ∈ I ，即 ∐i Xi → X 是满态射。由预标准拓扑的定义…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.qcqs.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.topos.html#proofs">拓扑斯</a><span class="sep">›</span><span aria-current="page">imp.qcqs</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.qcqs</code></p>
+  <h1>拟紧拟分离层 <span class="mx">$\iff$</span> 小对象</h1>
+  <p class="pf-rel big"><a href="../nodes/def.quasi-compact.html">拟紧对象</a> <span class="op">+</span> <a href="../nodes/def.quasi-separated.html">拟分离对象</a> <span class="op">+</span> <a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> <span class="op">⟹</span> <a href="../nodes/thm.pretopos-qcqs.html">预拓扑斯由拓扑斯唯一确定</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quasi-compact.html">拟紧对象</a> <span class="an-en" lang="en">Quasi-compact</span> <code>def.quasi-compact</code>
+  <div class="an-stm"><p>景 <span class="mx">$\mathcal{C}$</span> 的对象 <span class="mx">$X$</span> 叫<strong>拟紧的</strong>，如果任给生成覆盖筛的族 <span class="mx">$(X_{i} \to X)_{i \in I}$</span>，都存在<strong>有限</strong>的 <span class="mx">$J \subseteq I$</span>，使 <span class="mx">$(X_{i} \to X)_{i \in J}$</span> 生成的筛<strong>也是</strong>覆盖筛。</p><p>在拓扑斯中，等价的说法是：任给满射 <span class="mx">$\coprod_{i \in I} X_{i} \to X$</span>，都存在有限 <span class="mx">$J \subseteq I$</span> 使 <span class="mx">$\coprod_{i \in J} X_{i} \to X$</span> 仍是满射。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quasi-separated.html">拟分离对象</a> <span class="an-en" lang="en">Quasi-separated</span> <code>def.quasi-separated</code>
+  <div class="an-stm"><p>拓扑斯 <span class="mx">$\mathcal{T}$</span> 的对象 <span class="mx">$X$</span> 叫<strong>拟分离的</strong>，如果任给 <span class="mx">$Y \to X$</span>、<span class="mx">$Z \to X$</span>（其中 <span class="mx">$Y, Z$</span> 都拟紧），纤维积</p><div class="mx mx-d">$$Y \times_{X} Z$$</div><p>仍然拟紧。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.precanonical-topology.html">预标准拓扑</a> <span class="an-en" lang="en">Precanonical topology</span> <code>def.precanonical-topology</code>
+  <div class="an-stm"><p>预拓扑斯 <span class="mx">$\mathcal{C}$</span> 上的<strong>预标准预拓扑</strong>由所有<strong>有限</strong>族 <span class="mx">$(X_{i} \to X)_{i \in I}$</span> 组成，使得</p><div class="mx mx-d">$$\coprod_{i \in I} X_{i} \longrightarrow X$$</div><p>是满态射。它生成的 Grothendieck 拓扑叫<strong>预标准拓扑</strong>，配它的 <span class="mx">$\mathcal{C}$</span> 是一个景。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pretopos-qcqs.html">预拓扑斯由拓扑斯唯一确定</a> <span class="an-en" lang="en">A Pretopos Is Determined by Its Topos</span> <code>thm.pretopos-qcqs</code>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{C}$</span> 是预拓扑斯（配预标准拓扑），则函子</p><div class="mx mx-d">$$X \mapsto h_{X}$$</div><p>给出 <span class="mx">$\mathcal{C}$</span> 与「<span class="mx">$\mathcal{C}$</span> 上<strong>拟紧且拟分离</strong>的层」所成范畴之间的<strong>等价</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>函子性</strong>：<span class="mx">$X \mapsto h_{X}$</span> 是米田嵌入，全忠实。要证的是它的本质满性。</p><p><strong>（小对象 <span class="mx">$\implies$</span> 拟紧且拟分离）</strong> 设 <span class="mx">$X \in \mathcal{C}$</span>。任给覆盖 <span class="mx">$(X_{i} \to X)_{i \in I}$</span>，即 <span class="mx">$\coprod_{i} X_{i} \to X$</span> 是满态射。由预标准拓扑的定义，覆盖只由<strong>有限</strong>族给出，所以 <span class="mx">$X$</span> 拟紧（有限子覆盖就是自己）。</p><p>拟分离：设 <span class="mx">$Y \to X$</span>、<span class="mx">$Z \to X$</span> 且 <span class="mx">$Y, Z$</span> 拟紧。要证 <span class="mx">$Y \times_{X} Z$</span> 拟紧。由第 3 条性质（拟紧 <span class="mx">$\iff$</span> 存在小对象到它的满射），取满射 <span class="mx">$Y' \to Y$</span>、<span class="mx">$Z' \to Z$</span>（<span class="mx">$Y', Z' \in \mathcal{C}$</span>），则</p><div class="mx mx-d">$$Y' \times_{X} Z' \longrightarrow Y \times_{X} Z$$</div><p>是满射，而左边的纤维积在 <span class="mx">$\mathcal{C}$</span> 里（<span class="mx">$\mathcal{C}$</span> 有有限极限），所以 <span class="mx">$Y \times_{X} Z$</span> 有小对象满射覆盖，因而拟紧。∎</p><p><strong>（拟紧且拟分离 <span class="mx">$\implies$</span> 小对象）</strong> 设 <span class="mx">$F$</span> 拟紧，则由性质 3 存在满射 <span class="mx">$X \to F$</span>（<span class="mx">$X \in \mathcal{C}$</span>）。要把它压成一个同构。</p><p>取核对 <span class="mx">$R := X \times_{F} X$</span>。因为 <span class="mx">$F$</span> 拟分离、而 <span class="mx">$X$</span> 拟紧，两个投影 <span class="mx">$X \to F$</span> 使 <span class="mx">$R$</span> 是「两个拟紧对象沿拟分离对象的纤维积」，所以 <span class="mx">$R$</span> 也拟紧；再由性质 3 得到 <span class="mx">$R$</span> 被某个 <span class="mx">$R_{0} \in \mathcal{C}$</span> 满射覆盖。</p><p>于是 <span class="mx">$X \to F$</span> 是 <span class="mx">$\mathcal{C}$</span> 中一个「核在小对象里」的满射，由等价关系的有效性，<span class="mx">$F \cong X/R$</span> 落在 <span class="mx">$X \mapsto h_{X}$</span> 的像里。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><strong>拟紧</strong>给出「能被小对象盖住」，<strong>拟分离</strong>给出「连交叠处也能被小对象盖住」；两个合起来才够把任意拟紧拟分离层拉回成一个小对象。这就是为什么定义里要两条而不是一条。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.qcqs">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.pretopos-qcqs.html#e-imp.qcqs">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.topos.html#proofs">拓扑斯 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.qcqs.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

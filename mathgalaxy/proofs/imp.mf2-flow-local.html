@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>卡里化归为自治 ODE 局部流存在唯一且光滑 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：向量场 + 图卡 ⟹ 局部流。化归。 取 p 的卡 (V,x) ，在 V 上 X = ∑iX^i∂i ， X^i ∈ C^∞(V) 。于是「 γ 是积分曲线」等价于「 y := x∘γ 满足 dot y^i = X^i(y) 」。 存在唯一（Picard–Lindelöf）。 f(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf2-flow-local.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">imp.mf2-flow-local</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf2-flow-local</code></p>
+  <h1>卡里化归为自治 ODE <span class="mx">$\implies$</span> 局部流存在唯一且光滑</h1>
+  <p class="pf-rel big"><a href="../nodes/def.vector-field.html">向量场</a> <span class="op">+</span> <a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">⟹</span> <a href="../nodes/thm.flow-local.html">局部流</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.vector-field.html">向量场</a> <span class="an-en" lang="en">Vector Field</span> <code>def.vector-field</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：在每一点各挑一个切向量，并挑得随点光滑 —— 这就是向量场。它真正的身份是「对光滑函数求方向导数」的算子。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="an-en" lang="en">Chart and Transition Maps</span> <code>def.manifold-chart</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：流形没有天生的坐标，所以「坐标」必须一张张地发 —— 一张卡就是「一块地皮 + 一块坐标牌」，换牌子时必须换得光滑。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.flow-local.html">局部流</a> <span class="an-en" lang="en">Existence of a local flow</span> <code>thm.flow-local</code>
+  <div class="an-stm"><p><strong>白话</strong>：向量场的积分曲线在局部一定存在、一定唯一，而且这一族解光滑地依赖起点与时间 —— 也就是说，局部一定有流。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>化归。</strong> 取 <span class="mx">$p$</span> 的卡 <span class="mx">$(V,x)$</span>，在 <span class="mx">$V$</span> 上 <span class="mx">$X = \sum_{i}X^{i}\partial_{i}$</span>，<span class="mx">$X^{i} \in C^{\infty}(V)$</span>。于是「<span class="mx">$\gamma$</span> 是积分曲线」等价于「<span class="mx">$y := x\circ\gamma$</span> 满足 <span class="mx">$\dot y^{i} = X^{i}(y)$</span>」。</p><p><strong>存在唯一（Picard–Lindelöf）。</strong> <span class="mx">$f(y) := (X^{1}(y),\ldots,X^{n}(y))$</span> 在 <span class="mx">$y_{0} := x(p)$</span> 附近光滑，因而局部 Lipschitz。</p><p>取 <span class="mx">$r &gt; 0$</span> 使闭球 <span class="mx">$\overline{B}(y_{0},r) \subseteq x(V)$</span>，令 <span class="mx">$M_{0} := \max_{\overline{B}}\lVert f\rVert$</span>、<span class="mx">$\varepsilon := r/(2M_{0})$</span>。</p><p>则对每个 <span class="mx">$y_{1} \in B(y_{0}, r/2)$</span>，方程有唯一解 <span class="mx">$y : (-\varepsilon,\varepsilon) \to B(y_{0},r)$</span> 满足 <span class="mx">$y(0) = y_{1}$</span>（压缩映射迭代：<span class="mx">$\dot y = f(y)$</span> 的积分形式在 <span class="mx">$C^{0}([-\varepsilon,\varepsilon])$</span> 上是压缩）。</p><p><strong>解对初值光滑。</strong> 同一套 Picard 迭代给出 <span class="mx">$\Phi(t,y_{1}) := y(t)$</span> 对 <span class="mx">$(t,y_{1})$</span> 的各阶偏导数的收敛性（<span class="mx">$f$</span> 光滑），于是 <span class="mx">$\Phi$</span> 光滑；</p><p>令 <span class="mx">$\varphi_{t} := x^{-1}\circ\Phi_{t}\circ x$</span>，得 <span class="mx">$(t,q) \mapsto \varphi_{t}(q)$</span> 光滑（在 <span class="mx">$x^{-1}B(y_{0},r/2)$</span> 上）。</p><p><strong>单参数群。</strong> 固定 <span class="mx">$s$</span>，两条曲线</p><div class="mx mx-d">$$\tau \mapsto \Phi(s+\tau, y_{1}),\qquad \tau \mapsto \Phi\bigl(\tau, \Phi(s,y_{1})\bigr)$$</div><p>在 <span class="mx">$\tau = 0$</span> 处同值（都是 <span class="mx">$\Phi(s,y_{1})$</span>）、同导数（都是 <span class="mx">$f$</span>），由唯一性在公共定义区间上相等。</p><p>共轭回 <span class="mx">$M$</span> 得 <span class="mx">$\varphi_{s+t} = \varphi_{s}\circ\varphi_{t}$</span>（限制在 <span class="mx">$|s|,|t|,|s+t|&lt;\varepsilon$</span> 且中间点落在 <span class="mx">$U$</span> 内的范围）。</p><p><strong><span class="mx">$\varphi_{t}$</span> 是局部微分同胚。</strong> 取 <span class="mx">$s = -t$</span> 得 <span class="mx">$\varphi_{-t}\circ\varphi_{t} = \varphi_{0} = \operatorname{id}$</span>，故 <span class="mx">$\varphi_{t}$</span> 有光滑逆 <span class="mx">$\varphi_{-t}$</span>。</p><p><strong>极大流的拼接。</strong> 每点附近都有局部流，两个局部流在公共点附近由唯一性重合；把这一点当作等价关系把局部解接起来，得到定义域极大的那一个 <span class="mx">$\mathcal{W} \subseteq \mathbb{R}\times M$</span>。∎</p><p>⭐ 全程只有一处用到流形结构：<strong>在卡里做</strong>。「流形上的 ODE」与「<span class="mx">$\mathbb{R}^{n}$</span> 上的 ODE」在局部没有区别，区别只出现在<strong>整体</strong>行为（整体流）。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf2-flow-local">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.flow-local.html#e-imp.mf2-flow-local">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf2-flow-local.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

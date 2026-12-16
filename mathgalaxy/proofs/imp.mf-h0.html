@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>局部常函数在分支上常值 零次上同调是分支数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：de Rham 上同调 + 连通与连通分量 ⟹ 零次上同调。Z^0 就是局部常函数。 ω ∈ Ω^0(M) 是光滑函数 f ， df = ∑i∂if dx^i ，故 df = 0 当且仅当每张卡上所有偏导为零，即 f 在每张连通卡上常值。 局部常 ⟺ 分支上常值。 设 f 局部常。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-h0.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">imp.mf-h0</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf-h0</code></p>
+  <h1>局部常函数在分支上常值 <span class="mx">$\implies$</span> 零次上同调是分支数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.de-rham-complex.html">de Rham 上同调</a> <span class="op">+</span> <a href="../nodes/def.connected.html">连通与连通分量</a> <span class="op">⟹</span> <a href="../nodes/thm.de-rham-h0.html">零次上同调</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.de-rham-complex.html">de Rham 上同调</a> <span class="an-en" lang="en">De Rham Complex and Cohomology</span> <code>def.de-rham-complex</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：外微分满足 <span class="mx">$\mathrm{d}^{2} = 0$</span>，于是 <span class="mx">$k$</span>-形式排成一串「链」；闭形式模掉恰当形式剩下的那部分就是上同调 —— 它量的是「有多少闭形式是假闭的」。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.connected.html">连通与连通分量</a> <span class="an-en" lang="en">Connected</span> <code>def.connected</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>不连通的</strong>，如果它可以写成两个不交非空开集之并 <span class="mx">$X = U \sqcup V$</span>；否则叫<strong>连通的</strong>。</p><p>固定 <span class="mx">$x \in X$</span>，包含 <span class="mx">$x$</span> 的<strong>连通分量</strong> <span class="mx">$C(x)$</span> 是所有含 <span class="mx">$x$</span> 的连通子集的并 —— 它本身连通，且是极大的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.de-rham-h0.html">零次上同调</a> <span class="an-en" lang="en">Zeroth de Rham Cohomology</span> <code>thm.de-rham-h0</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把最低那一格算出来 —— <span class="mx">$0$</span>-形式是函数，「闭」就是「局部常」，于是 <span class="mx">$H^{0}$</span> 精确地数连通分支的个数。</p><p>设 <span class="mx">$M$</span> 是光滑流形，<span class="mx">$c$</span> 是它的连通分支个数。则</p><div class="mx mx-d">$$H^{0}_{\mathrm{dR}}(M) \cong \mathbb{R}^{c}.$$</div><p>特别地，<span class="mx">$M$</span> 连通当且仅当 <span class="mx">$\dim H^{0}_{\mathrm{dR}}(M) = 1$</span>（<span class="mx">$M \ne \emptyset$</span>）。</p><p><span class="mx">$0$</span>-形式就是光滑函数，<span class="mx">$\mathrm{d}f = 0$</span> 等价于 <span class="mx">$f$</span> 在每张连通卡上是常数；而 <span class="mx">$B^{0} = 0$</span>，所以 <span class="mx">$H^{0} = Z^{0}$</span>，没有商可做。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><span class="mx">$Z^{0}$</span> 就是局部常函数。</strong> <span class="mx">$\omega \in \Omega^{0}(M)$</span> 是光滑函数 <span class="mx">$f$</span>，<span class="mx">$\mathrm{d}f = \sum_{i}\partial_{i}f\,\mathrm{d}x^{i}$</span>，故 <span class="mx">$\mathrm{d}f = 0$</span> 当且仅当每张卡上所有偏导为零，即 <span class="mx">$f$</span> 在每张连通卡上常值。</p><p><strong>局部常 <span class="mx">$\iff$</span> 分支上常值。</strong> 设 <span class="mx">$f$</span> 局部常。</p><p>固定连通分支 <span class="mx">$C$</span>，取 <span class="mx">$p \in C$</span>。</p><p>集合 <span class="mx">$A := \{q \in C : f(q) = f(p)\}$</span> 与 <span class="mx">$B := \{q \in C : f(q) \ne f(p)\}$</span> 都开（局部常 + 连续性），且 <span class="mx">$A \cup B = C$</span>、<span class="mx">$A \ne \emptyset$</span>、<span class="mx">$A \cap B = \emptyset$</span>。</p><p>由 <span class="mx">$C$</span> 连通得 <span class="mx">$B = \emptyset$</span>，故 <span class="mx">$f$</span> 在 <span class="mx">$C$</span> 上常值。</p><p>反向显然。</p><p><strong><span class="mx">$B^{0} = 0$</span>。</strong> 没有 <span class="mx">$-1$</span>-形式，<span class="mx">$\operatorname{im}\bigl(\mathrm{d} : \Omega^{-1} \to \Omega^{0}\bigr) = 0$</span>。于是 <span class="mx">$H^{0} = Z^{0}/B^{0} = Z^{0}$</span>。</p><p><strong>维数。</strong> 设分支为 <span class="mx">$\{C_{\lambda}\}_{\lambda \in \Lambda}$</span>（<span class="mx">$|\Lambda| = c$</span>）。</p><p>每个局部常函数对应一族常数 <span class="mx">$(a_{\lambda})$</span>，反之给定 <span class="mx">$(a_{\lambda})$</span> 令 <span class="mx">$f\big|_{C_{\lambda}} \equiv a_{\lambda}$</span> 即得局部常函数（每个分支在 <span class="mx">$M$</span> 里既开又闭，故 <span class="mx">$f$</span> 光滑）。</p><p>所以 <span class="mx">$Z^{0} \cong \mathbb{R}^{\Lambda}$</span>，维数 <span class="mx">$c$</span>。</p><p><strong>连通情形。</strong> <span class="mx">$c = 1$</span> 时 <span class="mx">$H^{0} \cong \mathbb{R}$</span>，维数 <span class="mx">$1$</span>；<span class="mx">$c &gt; 1$</span> 时维数大于 <span class="mx">$1$</span>。故 <span class="mx">$M$</span> 连通当且仅当 <span class="mx">$\dim H^{0} = 1$</span>（<span class="mx">$M \ne \emptyset$</span> 保证至少 <span class="mx">$1$</span> 维）。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-h0">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.de-rham-h0.html#e-imp.mf-h0">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-h0.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

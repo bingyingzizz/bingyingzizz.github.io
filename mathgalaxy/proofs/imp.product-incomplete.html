@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>乘积测度通常不完备 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：乘积测度 ⟹ 乘积测度通常不完备。取 X = Y = [0, 1] ， μ = ν = Lebesgue 测度（都是完备的）。令 D = {(x, x) : x ∈ [0, 1]} 则 D 是闭集，故属于 B[0,1] ⊗ B[0,1] ；且 μ × ν(D) 可以用截口公式算：对…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.product-incomplete.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini</a><span class="sep">›</span><span aria-current="page">imp.product-incomplete</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.product-incomplete</code></p>
+  <h1>乘积测度通常不完备</h1>
+  <p class="pf-rel big"><a href="../nodes/def.product-measure.html">乘积测度</a> <span class="op">⟹</span> <a href="../nodes/prop.product-incomplete.html">乘积测度通常不完备</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.product-measure.html">乘积测度</a> <span class="an-en" lang="en">Product measure</span> <code>def.product-measure</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 与 <span class="mx">$(Y, \mathcal{N}, \nu )$</span> 是测度空间。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.product-incomplete.html">乘积测度通常不完备</a> <span class="an-en" lang="en">Product measures are usually incomplete</span> <code>prop.product-incomplete</code>
+  <div class="an-stm"><p>即使 <span class="mx">$\mu$</span> 与 <span class="mx">$\nu$</span> 都<strong>完备</strong>，<span class="mx">$\mu \times \nu$</span> 也<strong>经常是不完备的</strong>：存在 <span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span> 使 <span class="mx">$\mu \times \nu(E) = 0$</span>，但 <span class="mx">$E$</span> 有子集不属于 <span class="mx">$\mathcal{M} \otimes  \mathcal{N}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$X = Y = [0, 1]$</span>，<span class="mx">$\mu = \nu = Lebesgue$</span> 测度（都是完备的）。令</p><div class="mx mx-d">$$D = \{(x, x) : x \in [0, 1]\}$$</div><p>则 <span class="mx">$D$</span> 是闭集，故属于 <span class="mx">$\mathfrak{B}_{[0,1]} \otimes  \mathfrak{B}_{[0,1]}$</span>；且 <span class="mx">$\mu \times \nu(D)$</span> 可以用截口公式算：对每个 <span class="mx">$x$</span>，<span class="mx">$\nu(D_x) = \nu(\{x\}) = 0$</span>，故</p><div class="mx mx-d">$$\mu \times \nu(D) = \int \nu(D_x) d\mu(x) = 0$$</div><p><strong>关键</strong>：取一个 Lebesgue 测度为 0 但<strong>不可测</strong>（不属 <span class="mx">$\mathfrak{B}_{[0,1]}$</span>）的子集 <span class="mx">$N \subseteq [0,1]$</span>，令</p><div class="mx mx-d">$$G = \{(x, x) : x \in N\} \subseteq D$$</div><p>则 <span class="mx">$G \subseteq D$</span> 而 <span class="mx">$\mu \times \nu (D) = 0$</span>，但 <span class="mx">$G$</span> <strong>不属于</strong> <span class="mx">$\mathfrak{B} \otimes  \mathfrak{B}$</span>（它的截口给出的正是 <span class="mx">$N$</span> —— 若 <span class="mx">$G \in \mathfrak{B} \otimes  \mathfrak{B}$</span>，由截口可测性，对每个 <span class="mx">$x$</span> 都有 <span class="mx">$G_x \in \mathfrak{B}$</span>，而 <span class="mx">$G_x$</span> 是 {x} 或 <span class="mx">$\emptyset$</span> …… 需要用「<span class="mx">$G$</span> 的截面沿对角线还原出 <span class="mx">$N$</span>」这一论证）。</p><p>故 <span class="mx">$\mu \times \nu$</span> 不完备。</p><p>∎</p><p><span class="mx">$&gt;$</span> ⭐ 一句话总结：<strong>完备性可以被「零集的子集」打破，而乘积里零集特别多</strong>。所以实用时必须先完备化 —— 这就是上一条定理存在的理由。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠ 「<span class="mx">$G \notin \mathfrak{B} \otimes \mathfrak{B}$</span>」那一步的细节（如何从截面还原出 <span class="mx">$N$</span>）这里只给了骨架；要写严格版，建议改用「对角线论证 + Fubini 定理给矛盾」的路线。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.product-incomplete">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.product-incomplete.html#e-imp.product-incomplete">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.product-incomplete.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>鼓包函数 局部有限加细 光滑单位分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：仿紧性与单位分解 + 单位分解 ⟹ 光滑单位分解。第一步：造鼓包函数。 令 b(t) := begincases e^-1/t, &amp; t 0, 0, &amp; t ≤ 0,endcases β(x) := fracb(1 - lVert xrVert^2)b(1 - lVert xrVe…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-smooth-partition-unity.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">imp.mf-smooth-partition-unity</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf-smooth-partition-unity</code></p>
+  <h1>鼓包函数 <span class="mx">$+$</span> 局部有限加细 <span class="mx">$\implies$</span> 光滑单位分解</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a> <span class="op">+</span> <a href="../nodes/def.partition-of-unity.html">单位分解</a> <span class="op">⟹</span> <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.paracompact-partition-unity.html">仿紧性与单位分解</a> <span class="an-en" lang="en">Paracompactness and partitions of unity</span> <code>prop.paracompact-partition-unity</code>
+  <div class="an-stm"><p>对拓扑空间 <span class="mx">$X$</span>：</p><ol><li value="1"><span class="mx">$X$</span> 是<strong>仿紧 Hausdorff</strong> 空间 <span class="mx">$\implies$</span> 每个开覆盖都有一族从属于它的<strong>单位分解</strong>（逆向需补分离假设：至少两点的平凡拓扑里常函数 <span class="mx">$1$</span> 就是单位分解，但空间既非 Hausdorff 也非 <span class="mx">$T_1$</span>）；</li><li value="2"><span class="mx">$X$</span> 是<strong>正规</strong>空间 <span class="mx">$\implies$</span> 每个<strong>局部有限</strong>开覆盖都有一族从属于它的单位分解（逆向同样需 <span class="mx">$T_1$</span>/Hausdorff）。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.partition-of-unity.html">单位分解</a> <span class="an-en" lang="en">Partition of Unity</span> <code>def.partition-of-unity</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{U} = \{ U_{i} \}_{i \in I}$</span> 是 <span class="mx">$X$</span> 的开覆盖。一族连续函数 <span class="mx">$\rho_{i} : X \to [0, 1]$</span>（<span class="mx">$i \in I$</span>）叫<strong>从属于 <span class="mx">$\mathcal{U}$</span> 的单位分解</strong>，如果</p><ol><li value="1"><strong>支撑在成员里</strong>：<span class="mx">$\operatorname{supp} \rho_{i} := \overline{\{\, x : \rho_{i}(x) \ne 0 \,\}} \subseteq U_{i}$</span>；</li><li value="2"><strong>支撑族局部有限</strong>：<span class="mx">$\{\, \operatorname{supp} \rho_{i} \,\}_{i \in I}$</span> 是局部有限的族；</li><li value="3"><strong>和恒为 1</strong>：<span class="mx">$\sum_{i \in I} \rho_{i}(x) = 1$</span> 对每个 <span class="mx">$x \in X$</span> 成立。</li></ol><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="an-en" lang="en">Smooth Partition of Unity</span> <code>thm.smooth-partition-unity</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「局部造出来的东西」粘成整体的通用工具：每块地皮上各造一份，乘上权重函数加起来，权重由光滑单位分解提供。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：造鼓包函数。</strong> 令</p><div class="mx mx-d">$$b(t) := \begin{cases} e^{-1/t}, &amp; t &gt; 0,\\ 0, &amp; t \le 0,\end{cases}\qquad \beta(x) := \frac{b(1 - \lVert x\rVert^{2})}{b(1 - \lVert x\rVert^{2}) + b(\lVert x\rVert^{2} - \tfrac{1}{4})}.$$</div><p><span class="mx">$b$</span> 在 <span class="mx">$t = 0$</span> 处各阶导数都是 <span class="mx">$0$</span>，故 <span class="mx">$b$</span> 光滑；分母恒正，故 <span class="mx">$\beta$</span> 光滑，且 <span class="mx">$\beta \equiv 1$</span> 在 <span class="mx">$\lVert x\rVert \le \tfrac{1}{2}$</span> 上、<span class="mx">$\beta \equiv 0$</span> 在 <span class="mx">$\lVert x\rVert \ge 1$</span> 外。</p><p><strong>第二步：局部有限加细。</strong> 流形仿紧（<a class="pn-xlink" data-xlink="prop.paracompact-partition-unity" href="#" title="prop.paracompact-partition-unity">仿紧性与单位分解</a> 的前提），给局部有限加细 <span class="mx">$\{V_{\alpha}\}$</span>，其中每个 <span class="mx">$\overline{V_{\alpha}}$</span> 紧并落在某张卡 <span class="mx">$W_{\alpha} \subseteq U_{\alpha}$</span> 里。</p><p><strong>第三步：在每块上造正鼓包。</strong> 固定 <span class="mx">$\alpha$</span>。<span class="mx">$\overline{V_{\alpha}}$</span> 紧且含于开集 <span class="mx">$W_{\alpha}$</span>，取其有限覆盖 <span class="mx">$B(x_{j}, s_{j})$</span>，并取 <span class="mx">$s_{j}&gt;0$</span> 使 <span class="mx">$B(x_{j}, 2s_{j}) \subseteq W_{\alpha}$</span>；令 <span class="mx">$r_{j}=2s_{j}$</span>，则 <span class="mx">$B(x_{j}, r_{j}/2)$</span> 仍覆盖 <span class="mx">$\overline{V_{\alpha}}$</span> 且 <span class="mx">$B(x_{j}, r_{j}) \subseteq W_{\alpha}$</span>。在每个球上取鼓包 <span class="mx">$\beta_{j} \ge 0$</span>：在 <span class="mx">$B(x_{j}, r_{j}/2)$</span> 内为正、在 <span class="mx">$B(x_{j}, r_{j})$</span> 外为零。令</p><div class="mx mx-d">$$\psi_{\alpha} := \sum_{j}\beta_{j} .$$</div><p>则 <span class="mx">$\psi_{\alpha} \in C^{\infty}(M)$</span>、<span class="mx">$\psi_{\alpha} \ge 0$</span>、<span class="mx">$\psi_{\alpha} &gt; 0$</span> 在 <span class="mx">$V_{\alpha}$</span> 上，且 <span class="mx">$\operatorname{supp}\psi_{\alpha} \subseteq \bigcup_{j}\overline{B(x_{j}, r_{j})} \subseteq W_{\alpha} \subseteq U_{\alpha}$</span>。</p><p><strong>第四步：归一化。</strong> 由 <span class="mx">$\{V_{\alpha}\}$</span> 覆盖 <span class="mx">$M$</span>，每点至少落在一个 <span class="mx">$V_{\alpha}$</span> 里，故 <span class="mx">$\Psi := \sum_{\alpha}\psi_{\alpha} &gt; 0$</span> 处处成立。支撑族局部有限，故 <span class="mx">$\Psi$</span> 光滑。令</p><div class="mx mx-d">$$\rho_{\alpha} := \frac{\psi_{\alpha}}{\Psi}.$$</div><p>则 <span class="mx">$\rho_{\alpha} \in C^{\infty}(M)$</span>、<span class="mx">$0 \le \rho_{\alpha} \le 1$</span>、<span class="mx">$\operatorname{supp}\rho_{\alpha} \subseteq U_{\alpha}$</span>、且 <span class="mx">$\sum_{\alpha}\rho_{\alpha} = 1$</span> 处处成立 —— 三条要求全齐。∎</p><p>⭐ 复用的两件东西是「<span class="mx">$\mathbb{R}^{n}$</span> 上的鼓包」与「仿紧给的局部有限加细」。所以流形上一切「局部造 + 整体粘」的论证都是这张图：局部造出想要的，再用 <span class="mx">$\rho_{\alpha}$</span> 加权求和。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-smooth-partition-unity">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.smooth-partition-unity.html#e-imp.mf-smooth-partition-unity">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-smooth-partition-unity.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

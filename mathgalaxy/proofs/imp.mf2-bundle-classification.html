@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>局部平凡化给出上闭链 丛的同构类 -上闭链模等价 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：向量丛 + Čech 上同调 ⟹ 丛的分类。丛 ↦ 上闭链。 取局部平凡化 Φα : π^-1(Uα) → Uα×ℝ^k ，令 gαβ := Φα∘Φβ^-1 。 它光滑、取值 GL(k,ℝ) ，且 gαβ gβγ = (ΦαΦβ^-1)(ΦβΦγ^-1) = ΦαΦγ^-1 =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf2-bundle-classification.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.characteristic.html#proofs">丛的示性类</a><span class="sep">›</span><span aria-current="page">imp.mf2-bundle-classification</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf2-bundle-classification</code></p>
+  <h1>局部平凡化给出上闭链 <span class="mx">$\implies$</span> 丛的同构类 <span class="mx">$=$</span> <span class="mx">$1$</span>-上闭链模等价</h1>
+  <p class="pf-rel big"><a href="../nodes/def.vector-bundle.html">向量丛</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">⟹</span> <a href="../nodes/thm.bundle-classification.html">丛的分类</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.vector-bundle.html">向量丛</a> <span class="an-en" lang="en">Vector Bundle</span> <code>def.vector-bundle</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：把「每点挂一个向量空间、并且挂得光滑」这件事公理化 —— 切丛、余切丛、张量丛都是它的例子。判据是「局部长得像 <span class="mx">$U \times \mathbb{R}^{k}$</span>」。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="an-en" lang="en">Čech Cohomology</span> <code>def.cech-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔预层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它的第 <span class="mx">$n$</span> 个 <strong>Čech 上同调群</strong>是</p><div class="mx mx-d">$$\check{H}^{n}(X, M^{\bullet}) := \Gamma\bigl(X,\ \check{H}^{n}(M^{\bullet})\bigr).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bundle-classification.html">丛的分类</a> <span class="an-en" lang="en">Classification of bundles</span> <code>thm.bundle-classification</code>
+  <div class="an-stm"><p><strong>白话</strong>：向量丛怎么「粘」，全记在转移函数上；所以「有多少种秩 <span class="mx">$k$</span> 丛」这个问题就是「这些转移函数模掉换基还剩多少」—— 答案是 Čech 的 <span class="mx">$H^{1}$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>丛 <span class="mx">$\mapsto$</span> 上闭链。</strong> 取局部平凡化 <span class="mx">$\Phi_{\alpha} : \pi^{-1}(U_{\alpha}) \to U_{\alpha}\times\mathbb{R}^{k}$</span>，令 <span class="mx">$g_{\alpha\beta} := \Phi_{\alpha}\circ\Phi_{\beta}^{-1}$</span>。</p><p>它光滑、取值 <span class="mx">$\operatorname{GL}(k,\mathbb{R})$</span>，且</p><div class="mx mx-d">$$g_{\alpha\beta}\,g_{\beta\gamma} = \bigl(\Phi_{\alpha}\Phi_{\beta}^{-1}\bigr)\bigl(\Phi_{\beta}\Phi_{\gamma}^{-1}\bigr) = \Phi_{\alpha}\Phi_{\gamma}^{-1} = g_{\alpha\gamma}$$</div><p>在 <span class="mx">$U_{\alpha\beta\gamma}$</span> 上成立（<a class="pn-xlink" data-xlink="def.vector-bundle" href="#" title="def.vector-bundle">向量丛</a> 的上闭链条件）。</p><p><strong>上闭链 <span class="mx">$\mapsto$</span> 丛。</strong> 给定 <span class="mx">$g_{\alpha\beta}$</span>，在 <span class="mx">$\bigsqcup_{\alpha}U_{\alpha}\times\mathbb{R}^{k}$</span> 上令</p><div class="mx mx-d">$$(p, v) \sim \bigl(p,\ g_{\beta\alpha}(p)\,v\bigr)\qquad (p \in U_{\alpha\beta}),$$</div><p>上闭链条件保证它是等价关系（自反：<span class="mx">$g_{\alpha\alpha} = 1$</span>；传递：<span class="mx">$g_{\alpha\beta}g_{\beta\gamma} = g_{\alpha\gamma}$</span>），商空间 <span class="mx">$E$</span> 带自然投影与逐纤维线性结构，各块嵌入即局部平凡化 —— 于是 <span class="mx">$E \to M$</span> 是秩 <span class="mx">$k$</span> 向量丛。</p><p><strong>同构 <span class="mx">$\iff$</span> 上边界。</strong> 若 <span class="mx">$\Psi : E \to E^{\prime}$</span> 是丛同构，在 <span class="mx">$U_{\alpha}$</span> 上读成 <span class="mx">$\mathbb{R}^{k}$</span> 的自同构 <span class="mx">$h_{\alpha}(p) \in \operatorname{GL}(k,\mathbb{R})$</span>，则</p><div class="mx mx-d">$$g^{\prime}_{\alpha\beta} = h_{\alpha}\,g_{\alpha\beta}\,h_{\beta}^{-1}$$</div><p>（左侧与右侧在同一点作用 <span class="mx">$v$</span> 相同）。反之给定这样的 <span class="mx">$h_{\alpha}$</span>，逐块 <span class="mx">$h_{\alpha}$</span> 在重叠处一致（正是那条等式），故拼成整体同构。</p><p><strong>覆盖与加细。</strong> 换覆盖时把 <span class="mx">$g_{\alpha\beta}$</span> 限制到细块的像上，得 <span class="mx">$\check{H}^{1}(\mathfrak{U}) \to \check{H}^{1}(\mathfrak{V})$</span>；</p><p>两个加细有公共加细，于是三角形交换、余极限有意义（这一步是形式的，只用到覆盖族的有向性）。</p><p>仿紧性保证可以只取局部有限的覆盖（<a class="pn-xlink" data-xlink="def.paracompact" href="#" title="def.paracompact">仿紧空间</a>），本条的构造在任何情形都不需要单位分解 —— 单位分解出场的地方是「把局部截面拼成整体截面」那类问题，不是分类。</p><p>∎</p><p>⚠️ 余极限的逐字证明（以及「<span class="mx">$\check{H}^{1}$</span> 与层上同调 <span class="mx">$H^{1}$</span> 在非阿贝尔系数下的关系」）本图不给，只给到「构造 + 相容」这一层；与深定理的折衷口径一致。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf2-bundle-classification">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.bundle-classification.html#e-imp.mf2-bundle-classification">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.characteristic.html#proofs">丛的示性类 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf2-bundle-classification.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

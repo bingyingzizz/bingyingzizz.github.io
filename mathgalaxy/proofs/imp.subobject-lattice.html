@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.subobject-lattice · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：子对象 + 纤维积 / 纤维余积 + 预拓扑斯 ⟹ 子对象构成有界格。证明。 「子对象」是单态射 X' →tail X 的同构类。 交取拉回： X1 ∩ X2 := X1 ×X X2 。单态射的拉回仍是单态射 ✓；泛性给出「同时分解过 X1 与 X2 」 ⟺ 「分解过拉回」，即它恰…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.subobject-lattice.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.topos.html#proofs">拓扑斯</a><span class="sep">›</span><span aria-current="page">imp.subobject-lattice</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.subobject-lattice</code></p>
+  <h1><a href="../nodes/def.subobject.html">子对象</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.pretopos.html">预拓扑斯</a> <span class="op">⟹</span> <a href="../nodes/prop.subobject-lattice.html">子对象构成有界格</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.subobject.html">子对象</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.pretopos.html">预拓扑斯</a> <span class="op">⟹</span> <a href="../nodes/prop.subobject-lattice.html">子对象构成有界格</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subobject.html">子对象</a> <span class="an-en" lang="en">Subobject</span> <code>def.subobject</code>
+  <div class="an-stm"><p>把单态射 <span class="mx">$Y \rightarrowtail X$</span> 看作 <span class="mx">$X$</span> 的一个<strong>子对象</strong>，记 <span class="mx">$Y \subseteq X$</span>。子对象的<strong>交</strong>与沿态射的<strong>原像</strong>分别见 <a class="pn-xlink" data-xlink="def.intersection-subobject" href="#" title="def.intersection-subobject">子对象的交</a> 与 <a class="pn-xlink" data-xlink="def.preimage-subobject" href="#" title="def.preimage-subobject">子对象的原像</a>；下面把两种构造一并写出作为总览，细节以那两个节点为准。</p><div class="mx mx-d">$$Y \cap Z := Y \times_{X} Z, \qquad f^{-1}(Y) := Y \times_{X} X'$$</div><p>（对 <span class="mx">$Y, Z \subseteq X$</span> 与任意 <span class="mx">$f : X' \to X$</span>；存在时才有定义）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="an-en" lang="en">Pullback and pushout</span> <code>def.fibered-product</code>
+  <div class="an-stm"><p>形状为 <span class="mx">$X_1 \xrightarrow{f_1} X_0 \xleftarrow{f_2} X_2$</span> 的图的极限叫<strong>纤维积</strong>，记 <span class="mx">$X_1 \times_{X_0} X_2$</span>，也叫 <span class="mx">$f_1$</span> 沿 <span class="mx">$f_2$</span> 的<strong>拉回</strong>。它补成一个交换方块</p><div class="mx mx-d">$$\begin{array}{ccc} X_1 \times_{X_0} X_2 &amp; \longrightarrow &amp; X_2 \\ \downarrow &amp; &amp; \downarrow f_2 \\ X_1 &amp; \xrightarrow{f_1} &amp; X_0 \end{array}$$</div><p>这样的方块叫<strong>笛卡尔的</strong>。对偶地，图的余极限叫<strong>纤维余积</strong>，也叫<strong>推出</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.pretopos.html">预拓扑斯</a> <span class="an-en" lang="en">Pretopos</span> <code>def.pretopos</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 叫<strong>预拓扑斯</strong>，如果</p><ol><li value="1"><strong>有限极限存在</strong>；</li><li value="2"><strong>有限余积存在</strong>，并且是<strong>不交的</strong>与<strong>万有的</strong>；</li><li value="3"><strong>等价关系是有效的且万有的</strong>；</li><li value="4"><strong>满态射是正则的且万有的</strong>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.subobject-lattice.html">子对象构成有界格</a> <span class="an-en" lang="en">Subobjects Form a Bounded Lattice</span> <code>prop.subobject-lattice</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是预拓扑斯，<span class="mx">$X \in \mathcal{C}$</span>。则子对象全体 <span class="mx">$\{X' : X' \rightarrowtail X\}$</span> 构成一个<strong>有界格</strong>：</p><div class="mx mx-d">$$X_{1} \cup X_{2} := \operatorname{im}\bigl(X_{1} \coprod X_{2} \to X\bigr)$$</div><p>而且<strong>拉回是格之间的同态</strong>（保交、保并、保上界）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 「子对象」是单态射 <span class="mx">$X' \rightarrowtail X$</span> 的同构类。</p><ul><li><strong>交</strong>取<strong>拉回</strong>：<span class="mx">$X_{1} \cap X_{2} := X_{1} \times_{X} X_{2}$</span>。单态射的拉回仍是单态射 ✓；泛性给出「同时分解过 <span class="mx">$X_{1}$</span> 与 <span class="mx">$X_{2}$</span>」<span class="mx">$\iff$</span>「分解过拉回」，即它恰是两个子对象的<strong>最大下界</strong> ✓。</li><li><strong>并</strong>取<strong>像</strong>：<span class="mx">$X_{1} \cup X_{2} := \operatorname{im}(X_{1} \coprod X_{2} \to X)$</span>。</li></ul><p>余积的泛性给出「同时被 <span class="mx">$X_{1}, X_{2}$</span> 包含的态射 <span class="mx">$\iff$</span> 从余积出发的态射」，而取像正是把它变成单态射：<span class="mx">$X_{1} \to X$</span> 与 <span class="mx">$X_{2} \to X$</span> 都分解过它，且任何同时包含两者的子对象都被它分解过（像的泛性）—— 恰是<strong>最小上界</strong> ✓。</p><p>（像的存在来自预拓扑斯里余等化子 / 商的存在。）</p><ul><li><strong>有界</strong>：最小元是始对象到 <span class="mx">$X$</span> 的唯一态射（预拓扑斯里始对象到任何对象都是单态射），最大元是 <span class="mx">$1_{X}$</span> ✓。</li><li><strong>分配律</strong>：<span class="mx">$X_{1} \cap (X_{2}\cup X_{3}) = (X_{1}\cap X_{2}) \cup (X_{1}\cap X_{3})$</span> —— 沿单态射的拉回保余积（预拓扑斯里余积不交且万有），把两边都算成同一个拉回 ✓。</li><li><strong>拉回是格同态</strong>：<span class="mx">$f^{*}(-) := -\times_{Y} X$</span> 保拉回（是极限），故保交、保上下界；而它保余积（万有性）与像（像的计算可以搬到拉回里做），故保并 ✓。∎</li></ul></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.subobject-lattice">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.subobject-lattice.html#e-imp.subobject-lattice">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.topos.html#proofs">拓扑斯 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.subobject-lattice.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>的 – 刻画 函数绝对连续 测度绝对连续 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：规范有界变差函数的导数与测度的关系 + 绝对连续的 ε–δ 刻画 ⟹ 函数绝对连续 ⟺ 测度绝对连续。(⟸ ) 设 μF ≪ m 。应用测度版绝对连续的 ε – δ 刻画（注意 μ F 有限，符合前提）：给定 ε 0 取 δ 0 使 m(E) &lt; δ ⟹ |μF(E)| &lt; ε 现…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ac-measure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">imp.ac-measure</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ac-measure</code></p>
+  <h1><span class="mx">$\mu_F \ll m$</span> 的 <span class="mx">$\varepsilon$</span>–<span class="mx">$\delta$</span> 刻画 <span class="mx">$\implies$</span> 函数绝对连续 <span class="mx">$\iff$</span> 测度绝对连续</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a> <span class="op">+</span> <a href="../nodes/thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a> <span class="op">⟹</span> <a href="../nodes/prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.nbv-derivative.html">规范有界变差函数的导数与测度的关系</a> <span class="an-en" lang="en">Derivative of an NBV function and its measure</span> <code>prop.nbv-derivative</code>
+  <div class="an-stm"><p>设 <span class="mx">$F \in NBV$</span>。则 <span class="mx">$F' \in L^1(m)$</span>，并且</p><div class="mx mx-d">$$\mu_F \perp  m \iff F' = 0\quad  \text{a.e.}$$</div><div class="mx mx-d">$$\mu_F \ll  m \iff F(x) = \int_{-\infty}^{x} F'(t) dt$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a> <span class="an-en" lang="en">Epsilon-delta characterisation of absolute continuity</span> <code>thm.ac-epsilon-delta</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是<strong>有限</strong>符号测度、<span class="mx">$\mu$</span> 是测度。则</p><div class="mx mx-d">$$\nu \ll  \mu \iff \forall\varepsilon &gt; 0, \exists\delta &gt; 0 : \mu(E) &lt; \delta \implies |\nu(E)| \le \varepsilon$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ac-iff-measure-ac.html">函数绝对连续 ⟺ 测度绝对连续</a> <span class="an-en" lang="en">Absolute continuity of functions and of measures</span> <code>prop.ac-iff-measure-ac</code>
+  <div class="an-stm"><p>设 <span class="mx">$F \in NBV$</span>。则 <span class="mx">$F$</span> <strong>绝对连续</strong>当且仅当它对应的测度 <span class="mx">$\mu_F$</span> 关于 Lebesgue 测度绝对连续：</p><p><span class="mx">$F$</span> <strong>绝对连续</strong> <span class="mx">$\iff \mu_F \ll  m$</span></p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><span class="mx">$(\Longleftarrow )$</span></strong> 设 <span class="mx">$\mu_F \ll  m$</span>。应用测度版绝对连续的 <span class="mx">$\varepsilon$</span>–<span class="mx">$\delta$</span> 刻画（注意 <span class="mx">$\mu _F$</span> 有限，符合前提）：给定 <span class="mx">$\varepsilon &gt; 0$</span> 取 <span class="mx">$\delta &gt; 0$</span> 使</p><div class="mx mx-d">$$m(E) &lt; \delta\quad  \implies\quad  |\mu_F(E)| &lt; \varepsilon$$</div><p>现在取有限个两两不交的区间 <span class="mx">$(a_j, b_j) \subseteq [a, b]$</span> 且 <span class="mx">$\sum(b_j - a_j) &lt; \delta$</span>，令 <span class="mx">$E = \bigsqcup_j (a_j, b_j)$</span>。则 <span class="mx">$m(E) &lt; \delta$</span>，于是</p><div class="mx mx-d">$$\sum_j |F(b_j) - F(a_j)| = \sum_j |\mu_F((a_j, b_j])| \le |\mu_F|(E) &lt; \varepsilon$$</div><p>这正是函数绝对连续的定义。</p><p><strong><span class="mx">$(\implies )$</span></strong> 设 <span class="mx">$F$</span> 绝对连续，<span class="mx">$E \in \mathfrak{B}_\mathbb{R}$</span>、<span class="mx">$m(E) = 0$</span>，要证 <span class="mx">$\mu_F(E) = 0$</span>。</p><p>由 <span class="mx">$\mu _F$</span> 的正则性取递减开集列 <span class="mx">$U_1 \supseteq U_2 \supseteq \cdots \supseteq E$</span> 使 <span class="mx">$m(U_k) &lt; \delta$</span>、<span class="mx">$\bigcap_k U_k = E$</span>。</p><p>每个 <span class="mx">$U_{k}$</span> 是区间的可数不交并，把函数绝对连续性的条件用在 <span class="mx">$U_{k}$</span> 的有限截断上，得到 <span class="mx">$|\mu_F(U_j)| &lt; \varepsilon$</span>；</p><p>再由测度的上连续性（递减列，首项有限）得</p><div class="mx mx-d">$$|\mu_F(E)| = \lim_j |\mu_F(U_j)| \le \varepsilon$$</div><p>由 <span class="mx">$\varepsilon$</span> 任意，<span class="mx">$\mu_F(E) = 0$</span>。故 <span class="mx">$\mu_F \ll  m$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ac-measure">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ac-iff-measure-ac.html#e-imp.ac-measure">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ac-measure.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

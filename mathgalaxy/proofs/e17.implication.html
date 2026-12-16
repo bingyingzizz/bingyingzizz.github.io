@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全纯情形：Rouché 直接给不动点；连续情形另需 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：绕数的同伦不变性 + Rouché 定理 ⟹ Brouwer 不动点定理（圆盘）。全纯情形（本图能严格给出的部分）：设 f : D → D 全纯。在 |z| = 1 上 |f(z)| ≤ 1 = |z| ，且 f(z) - z = 0 与 z = 0 不能同时成立，故 f - z…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e17.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.topology-app.html#proofs">复分析的拓扑应用</a><span class="sep">›</span><span aria-current="page">e17.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e17.implication</code></p>
+  <h1>全纯情形：Rouché 直接给不动点；连续情形另需 <span class="mx">$\pi_{1}(S^{1}) \ne 0$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="op">+</span> <a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.brouwer-fixed-point.html">Brouwer 不动点定理（圆盘）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="an-en" lang="en">Homotopy invariance of the winding number</span> <code>thm.winding-homotopy</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma_{0}, \gamma_{1}$</span> 是 <span class="mx">$\mathbb{C} \setminus \{a\}$</span> 中同伦的闭曲线（同伦 <span class="mx">$H : [0,1]^{2} \to \mathbb{C}\setminus\{a\}$</span> 两端分别给出 <span class="mx">$\gamma_{0}, \gamma_{1}$</span>，且对每个 <span class="mx">$s \in [0,1]$</span>，<span class="mx">$H(\cdot, s)$</span> 是闭曲线，即 <span class="mx">$H(0, s) = H(1, s)$</span>）。则</p><div class="mx mx-d">$$n(\gamma_{0}, a) = n(\gamma_{1}, a).$$</div><p>推论（Cauchy 定理的同伦形式）：<span class="mx">$f$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯，<span class="mx">$\gamma_{0}, \gamma_{1}$</span> 在 <span class="mx">$\Omega$</span> 内同伦，则 <span class="mx">$\displaystyle\oint_{\gamma_{0}} f\,\mathrm{d}z = \oint_{\gamma_{1}} f\,\mathrm{d}z$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="an-en" lang="en">Rouché's theorem</span> <code>thm.rouche</code>
+  <div class="an-stm"><p><strong>白话</strong>：如果两个全纯函数在闭曲线的边界上，「扰动项」的模严格小于「主项」的模，那么加上扰动不会改变曲线内部的零点个数。</p><p>设 <span class="mx">$\gamma$</span> 是<strong>正向、简单</strong>的分段光滑闭曲线（逆时针、不自交），<span class="mx">$f, g$</span> 在 <span class="mx">$\gamma$</span> 及其内部全纯，且在 <span class="mx">$\gamma$</span> 上处处</p><div class="mx mx-d">$$|g(z)| &lt; |f(z)|.$$</div><p>则 <span class="mx">$f$</span> 与 <span class="mx">$f + g$</span> 在 <span class="mx">$\gamma$</span> 内部有同样多的零点（都按重数计）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.brouwer-fixed-point.html">Brouwer 不动点定理（圆盘）</a> <span class="an-en" lang="en">Brouwer fixed point theorem</span> <code>thm.brouwer-fixed-point</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : \overline{\mathbb{D}} \to \overline{\mathbb{D}}$</span> 连续（<span class="mx">$\overline{\mathbb{D}} = \{\, |z| \le 1 \,\}$</span>）。则存在 <span class="mx">$z \in \overline{\mathbb{D}}$</span> 使 <span class="mx">$f(z) = z$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>全纯情形</strong>（本图能严格给出的部分）：设 <span class="mx">$f : \overline{\mathbb{D}} \to \overline{\mathbb{D}}$</span> 全纯。在 <span class="mx">$|z| = 1$</span> 上 <span class="mx">$|f(z)| \le 1 = |z|$</span>，且 <span class="mx">$f(z) - z = 0$</span> 与 <span class="mx">$z = 0$</span> 不能同时成立，故 <span class="mx">$f - z$</span> 在边界上无零点。</p><p>由 <strong>Rouché</strong>（<a class="pn-xlink" data-xlink="thm.rouche" href="#" title="thm.rouche">Rouché 定理</a>）比较 <span class="mx">$f - z$</span> 与 <span class="mx">$-z$</span>：后者在 <span class="mx">$\mathbb{D}$</span> 内恰有一个零点，故 <span class="mx">$f - z$</span> 也恰有一个零点，即不动点存在（且唯一）。</p><p><strong>连续情形</strong>：用 <a class="pn-xlink" data-xlink="thm.winding-homotopy" href="#" title="thm.winding-homotopy">绕数的同伦不变性</a> —— 若无不动点，射线投影给出收缩 <span class="mx">$r : \overline{\mathbb{D}} \to S^{1}$</span>；于是 <span class="mx">$\gamma(t) = e^{2\pi i t}$</span> 与常值曲线 <span class="mx">$r(\gamma(0))$</span> 在 <span class="mx">$S^{1}$</span> 内同伦，由同伦不变性两者绕数相同，但一个绕数是 <span class="mx">$1$</span>、另一个是 <span class="mx">$0$</span> —— 矛盾。</p><p>⚠️ 这一步用到「<span class="mx">$S^{1}$</span> 中非零绕数的闭曲线不能缩成一点」，等价于 <span class="mx">$\pi_{1}(S^{1}) = \mathbb{Z} \ne 0$</span>。本图把它记作外部输入，不假装是复分析的产物。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>节点正文里已如实标注：连续版需要基本群，纯复分析只给出全纯版。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e17.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.brouwer-fixed-point.html#e-e17.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.topology-app.html#proofs">复分析的拓扑应用 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e17.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

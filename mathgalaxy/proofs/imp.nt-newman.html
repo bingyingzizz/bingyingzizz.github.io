@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>素数定理的组装：ζ 延拓 + Re s=1 无零点 + Newman + 等价链 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Newman 解析定理 + Чебышёв 估计 + Euler 乘积 + ζ 的亚纯延拓（到 Re s&gt;0） + ζ 在 Re s=1 上无零点 + ψ 与 θ 的差是 o(x) + θ~x 与 π~x/log x 等价 ⟹ 素数定理。取 f(t)=ψ(e^t)e^-t-1 。由…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-newman.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.nt-newman</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-newman</code></p>
+  <h1>素数定理的组装：ζ 延拓 + Re s=1 无零点 + Newman + 等价链</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.newman-tauberian.html">Newman 解析定理</a> <span class="op">+</span> <a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="op">+</span> <a href="../nodes/thm.euler-product.html">Euler 乘积</a> <span class="op">+</span> <a href="../nodes/prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a> <span class="op">+</span> <a href="../nodes/thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a> <span class="op">+</span> <a href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a> <span class="op">+</span> <a href="../nodes/lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a> <span class="op">⟹</span> <a href="../nodes/thm.prime-number-theorem.html">素数定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">7</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.newman-tauberian.html">Newman 解析定理</a> <span class="an-en" lang="en">Newman's Tauberian lemma</span> <code>lem.newman-tauberian</code>
+  <div class="an-stm"><p>设 <span class="mx">$f:[0,\infty)\to\mathbb{C}$</span> 有界、局部可积，且其 Laplace 变换</p><div class="mx mx-d">$$g(z)=\int_{0}^{\infty}f(t)\,e^{-zt}\,\mathrm{d}t\qquad(\operatorname{Re}z&gt;0)$$</div><p>解析延拓到包含闭半平面 <span class="mx">$\{\operatorname{Re}z\ge0\}$</span> 的某个开集上。则反常积分 <span class="mx">$\int_{0}^{\infty}f(t)\,\mathrm{d}t$</span> 收敛，且等于 <span class="mx">$g(0)$</span>。</p><p>这是 Newman 为素数定理给出的 Tauber 引理；它把「<span class="mx">$\psi(x)\sim x$</span>」的分析核心压成一条围道估计，见 <a class="pn-xlink" data-xlink="thm.prime-number-theorem" href="#" title="thm.prime-number-theorem">素数定理</a>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="an-en" lang="en">Chebyshev estimate</span> <code>thm.chebyshev-estimate</code>
+  <div class="an-stm"><p>存在常数 <span class="mx">$0 &lt; c_{1} &lt; c_{2}$</span> 使对一切 <span class="mx">$x \ge 2$</span>，</p><div class="mx mx-d">$$c_{1}\,\frac{x}{\log x} &lt; \pi(x) &lt; c_{2}\,\frac{x}{\log x} .$$</div><p>（<span class="mx">$\pi(x) \asymp x/\log x$</span>；初等证明给出的常数例如 <span class="mx">$0.28$</span> 与 <span class="mx">$6$</span>。）</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.euler-product.html">Euler 乘积</a> <span class="an-en" lang="en">Euler product</span> <code>thm.euler-product</code>
+  <div class="an-stm"><p>对 <span class="mx">$\operatorname{Re} s &gt; 1$</span>，</p><div class="mx mx-d">$$\zeta(s) \;=\; \prod_{p\ \text{素数}} \frac{1}{1 - p^{-s}},$$</div><p>右端的无穷乘积绝对收敛。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a> <span class="an-en" lang="en">Meromorphic continuation of zeta</span> <code>prop.zeta-continuation</code>
+  <div class="an-stm"><p><span class="mx">$\zeta$</span> 延拓为 <span class="mx">$\operatorname{Re}s&gt;0$</span> 上的亚纯函数，唯一极点是 <span class="mx">$s=1$</span> 的单极点、留数 <span class="mx">$1$</span>；在 <span class="mx">$\operatorname{Re}s&gt;0$</span> 上有 <span class="mx">$\zeta(s)=\frac{s}{s-1}-s\int_{1}^{\infty}\{x\}\,x^{-s-1}\,\mathrm{d}x$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a> <span class="an-en" lang="en">Zeta has no zeros on the line Re(s)=1</span> <code>thm.zeta-no-zeros-line1</code>
+  <div class="an-stm"><p>对一切 <span class="mx">$t\in\mathbb{R}$</span>，<span class="mx">$\zeta(1+it)\ne0$</span>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a> <span class="an-en" lang="en">Psi minus theta is little-o of x</span> <code>lem.psi-theta-asymptotic</code>
+  <div class="an-stm"><p><span class="mx">$\psi(x)-\theta(x)=O(\sqrt{x}\log x)=o(x)$</span>。因此 <span class="mx">$\psi(x)\sim x\iff\theta(x)\sim x$</span>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a> <span class="an-en" lang="en">Equivalence of theta and pi asymptotics</span> <code>lem.theta-pi-equivalence</code>
+  <div class="an-stm"><p><span class="mx">$\theta(x)\sim x$</span> 当且仅当 <span class="mx">$\pi(x)\sim x/\log x$</span>（<span class="mx">$x\to\infty$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.prime-number-theorem.html">素数定理</a> <span class="an-en" lang="en">Prime number theorem</span> <code>thm.prime-number-theorem</code>
+  <div class="an-stm"><div class="mx mx-d">$$\lim_{x \to \infty} \frac{\pi(x)}{x / \log x} = 1 .$$</div><p>等价形式：<span class="mx">$\theta(x) \sim x$</span>、<span class="mx">$\psi(x) \sim x$</span>、<span class="mx">$p_{n} \sim n\log n$</span>（<span class="mx">$p_{n}$</span> 是第 <span class="mx">$n$</span> 个素数）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$f(t)=\psi(e^{t})e^{-t}-1$</span>。由 Chebyshev 估计 <span class="mx">$0\le\psi(x)\le Cx$</span>，<span class="mx">$f$</span> 有界、局部可积。对 <span class="mx">$\operatorname{Re}z&gt;0$</span>，换元 <span class="mx">$u=e^{t}$</span> 并用 <span class="mx">$-\zeta'/\zeta(s)=s\int_{1}^{\infty}\psi(u)u^{-s-1}\mathrm{d}u$</span>（<span class="mx">$s=1+z$</span>）得</p><div class="mx mx-d">$$g(z)=\int_{0}^{\infty}f(t)e^{-zt}\,\mathrm{d}t=\frac{-\zeta'(1+z)/\zeta(1+z)}{1+z}-\frac{1}{z}.$$</div><p>由 <a class="pn-xlink" data-xlink="prop.zeta-continuation" href="#" title="prop.zeta-continuation">ζ 的亚纯延拓（到 Re s&gt;0）</a>，<span class="mx">$\zeta$</span> 在 <span class="mx">$s=1$</span> 有单极点、留数 <span class="mx">$1$</span>，故 <span class="mx">$-\zeta'(1+z)/\zeta(1+z)=1/z-\gamma+O(z)$</span>，从而 <span class="mx">$g(z)=-(1+\gamma)+O(z)$</span>：<span class="mx">$z=0$</span> 是可去奇点。由 <a class="pn-xlink" data-xlink="thm.zeta-no-zeros-line1" href="#" title="thm.zeta-no-zeros-line1">ζ 在 Re s=1 上无零点</a>，<span class="mx">$\zeta$</span> 在 <span class="mx">$\operatorname{Re}s=1$</span> 上无零点；与 <span class="mx">$\zeta$</span> 在 <span class="mx">$\operatorname{Re}s&gt;1$</span> 无零点合起来，紧性给出每个闭半圆盘 <span class="mx">$\{|z|\le R,\operatorname{Re}z\ge0\}$</span> 的邻域上 <span class="mx">$g$</span> 全纯。于是 <a class="pn-xlink" data-xlink="lem.newman-tauberian" href="#" title="lem.newman-tauberian">Newman 解析定理</a> 适用，<span class="mx">$\int_{0}^{\infty}f$</span> 收敛且等于 <span class="mx">$g(0)$</span>。</p><p>记 <span class="mx">$h(t)=\psi(e^{t})e^{-t}$</span>，则 <span class="mx">$f=h-1$</span>。由 <span class="mx">$\int_{0}^{\infty}f$</span> 收敛，<span class="mx">$\int_{T}^{T+\varepsilon}f\to0$</span>，即 <span class="mx">$\frac1\varepsilon\int_{T}^{T+\varepsilon}h\to1$</span>。由 <span class="mx">$\psi$</span> 单调不减，<span class="mx">$e^{-\varepsilon}h(T)\le\frac1\varepsilon\int_{T}^{T+\varepsilon}h\le e^{\varepsilon}h(T+\varepsilon)$</span>；令 <span class="mx">$T\to\infty$</span> 得 <span class="mx">$\limsup h\le e^{\varepsilon}$</span>、<span class="mx">$\liminf h\ge e^{-\varepsilon}$</span>，再令 <span class="mx">$\varepsilon\to0$</span> 得 <span class="mx">$h\to1$</span>，即 <span class="mx">$\psi(x)\sim x$</span>。</p><p>由 <a class="pn-xlink" data-xlink="lem.psi-theta-asymptotic" href="#" title="lem.psi-theta-asymptotic">ψ 与 θ 的差是 o(x)</a>，<span class="mx">$\psi\sim x\iff\theta\sim x$</span>；由 <a class="pn-xlink" data-xlink="lem.theta-pi-equivalence" href="#" title="lem.theta-pi-equivalence">θ~x 与 π~x/log x 等价</a>，<span class="mx">$\theta\sim x\iff\pi(x)\sim x/\log x$</span>。故 <span class="mx">$\pi(x)\sim x/\log x$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-newman">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.prime-number-theorem.html#e-imp.nt-newman">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-newman.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

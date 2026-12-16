@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.lp-inclusion-finite · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：L^p 范数 + 有限 / σ-有限 / 半有限 + Hölder 不等式 ⟹ 有限测度时方向反过来。证明： q = ∞ 时， |f|p^p = ∫ |f|^p ≤ |f|∞^p ∫ 1 = |f|∞^p μ(X) 一般 q &lt; ∞ 时，把 |f|^p 看作 |f|^p · 1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lp-inclusion-finite.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.lp.html#proofs">L^p 空间</a><span class="sep">›</span><span aria-current="page">imp.lp-inclusion-finite</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lp-inclusion-finite</code></p>
+  <h1><a href="../nodes/def.lp-norm.html">L^p 范数</a> <span class="op">+</span> <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <span class="op">+</span> <a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="op">⟹</span> <a href="../nodes/prop.lp-inclusion-finite.html">有限测度时方向反过来</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.lp-norm.html">L^p 范数</a> <span class="op">+</span> <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <span class="op">+</span> <a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="op">⟹</span> <a href="../nodes/prop.lp-inclusion-finite.html">有限测度时方向反过来</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lp-norm.html">L^p 范数</a> <span class="an-en" lang="en">Lp norm</span> <code>def.lp-norm</code>
+  <div class="an-stm"><p>固定测度空间 <span class="mx">$(X, \mathcal{M}, \mu)$</span>。对可测 <span class="mx">$f$</span> 与 <span class="mx">$0 &lt; p &lt; \infty$</span> 定义<strong>准范数</strong></p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <span class="an-en" lang="en">Sigma-finite</span> <code>def.measure-space</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间。</p><ul><li><strong>有限</strong>：<span class="mx">$\mu(X) &lt; \infty$</span></li><li><strong><span class="mx">$\sigma$</span>有限</strong>：<span class="mx">$X$</span> 能写成可数个测度有限的集合之并：<span class="mx">$X = \bigcup_{j=1}^{\infty} E_j, \quad  \mu(E_j) &lt; \infty$</span></li><li><strong>半有限</strong>：每个无穷测度的集合里都藏着正有限测度的子集：</li></ul><div class="mx mx-d">$$\forall E \in \mathcal{M}, \mu(E) = \infty \implies \exists F \subseteq E, F \in \mathcal{M}, 0 &lt; \mu(F) &lt; \infty$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="an-en" lang="en">Hölder</span> <code>thm.holder</code>
+  <div class="an-stm"><p>设 <span class="mx">$1 &lt; p &lt; \infty$</span>，<span class="mx">$q$</span> 是 <span class="mx">$p$</span> 的<strong>共轭指数</strong>：<span class="mx">$\dfrac{1}{p} + \dfrac{1}{q} = 1$</span>。则对可测 <span class="mx">$f, g$</span>：</p><div class="mx mx-d">$$\|fg\|_1 \le \|f\|_p \, \|g\|_q$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.lp-inclusion-finite.html">有限测度时方向反过来</a> <span class="an-en" lang="en">On finite measure spaces the inclusion is reversed</span> <code>prop.lp-inclusion-finite</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu(X) &lt; \infty$</span>，<span class="mx">$0 &lt; p &lt; q \le \infty$</span>。则</p><div class="mx mx-d">$$L^q(\mu) \subseteq L^p(\mu), \qquad \|f\|_p \le \|f\|_q \, \mu(X)^{\,(1/p) - (1/q)}$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>证明：<span class="mx">$q = \infty$</span> 时，</p><div class="mx mx-d">$$\|f\|_p^p = \int |f|^p \le \|f\|_\infty^p \int 1 = \|f\|_\infty^p \, \mu(X)$$</div><p>一般 <span class="mx">$q &lt; \infty$</span> 时，把 <span class="mx">$|f|^p$</span> 看作 <span class="mx">$|f|^p \cdot 1$</span>，对它用 Hölder，指数取 <span class="mx">$q/p$</span> 与 <span class="mx">$q/(q-p)$</span>：</p><div class="mx mx-d">$$\|f\|_p^p = \int |f|^p \cdot 1 \le \big\| |f|^p \big\|_{q/p} \, \|1\|_{q/(q-p)} = \|f\|_q^p \, \mu(X)^{(q-p)/q}$$</div><p>两边开 <span class="mx">$p$</span> 次方即得。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lp-inclusion-finite">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.lp-inclusion-finite.html#e-imp.lp-inclusion-finite">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.lp.html#proofs">L^p 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lp-inclusion-finite.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

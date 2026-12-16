@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blaschke 因子除掉零点，再用调和函数的均值性质 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：零点的孤立性与阶 + 调和函数的均值性质 ⟹ Jensen 公式。先设 f 在 |z| ≤ R 上无零点。则 log|f| 在该圆盘内调和（它是全纯函数 log f 的实部），由 thm.harmonic-mean-value， log|f(0)| 等于边界上的平均值 —— 这正是…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e26.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.entire.html#proofs">解析延拓与整函数</a><span class="sep">›</span><span aria-current="page">e26.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e26.implication</code></p>
+  <h1>Blaschke 因子除掉零点，再用调和函数的均值性质</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> <span class="op">+</span> <a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <span class="op">⟹</span> <a href="../nodes/prop.jensen.html">Jensen 公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> <span class="an-en" lang="en">Isolated zeros and their order</span> <code>prop.zero-isolated</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯、<span class="mx">$f(z_{0}) = 0$</span> 且 <span class="mx">$f$</span> 在 <span class="mx">$z_{0}$</span> 的每个邻域内都不恒为零。则存在<strong>唯一</strong>的整数 <span class="mx">$m \ge 1$</span> 与在 <span class="mx">$z_{0}$</span> 附近全纯的 <span class="mx">$g$</span>，使</p><div class="mx mx-d">$$f(z) = (z - z_{0})^{m}\, g(z), \qquad g(z_{0}) \ne 0.$$</div><p><span class="mx">$m$</span> 叫 <span class="mx">$z_{0}$</span> 处零点的<strong>阶</strong>。于是 <span class="mx">$z_{0}$</span> 是 <span class="mx">$f$</span> 的孤立零点，并且非零全纯函数的零点集在 <span class="mx">$\Omega$</span> 内<strong>没有聚点</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <span class="an-en" lang="en">Mean value property of harmonic functions</span> <code>thm.harmonic-mean-value</code>
+  <div class="an-stm"><p><strong>白话</strong>：调和函数在一点的值，等于它在以该点为心、任意半径的圆周上的平均值；也等于圆盘上的面积平均值。</p><p>设 <span class="mx">$u$</span> 在 <span class="mx">$B(a, R)$</span> 上调和，<span class="mx">$0 &lt; r &lt; R$</span>。则</p><div class="mx mx-d">$$u(a) = \frac{1}{2\pi}\int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta,$$</div><p>并且（面积平均）</p><div class="mx mx-d">$$u(a) = \frac{1}{\pi r^2}\iint_{B(a, r)} u(x, y)\,\mathrm{d}x\,\mathrm{d}y.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.jensen.html">Jensen 公式</a> <span class="an-en" lang="en">Jensen's formula</span> <code>prop.jensen</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$|z| \le R$</span> 上全纯、<span class="mx">$f(0) \ne 0$</span>，零点为 <span class="mx">$z_{1}, \ldots, z_{n}$</span>（按重数计，<span class="mx">$0 &lt; |z_{j}| \le R$</span>）。则</p><div class="mx mx-d">$$\log |f(0)| + \sum_{j=1}^{n} \log \frac{R}{|z_{j}|} = \frac{1}{2\pi}\int_{0}^{2\pi} \log |f(R e^{i\theta})|\,\mathrm{d}\theta.$$</div><p>等价地：零点越多、越靠近原点，右端（边界上的平均对数模）就越大。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>先设 <span class="mx">$f$</span> 在 <span class="mx">$|z| \le R$</span> 上无零点。则 <span class="mx">$\log|f|$</span> 在该圆盘内调和（它是全纯函数 <span class="mx">$\log f$</span> 的实部），由 <a class="pn-xlink" data-xlink="thm.harmonic-mean-value" href="#" title="thm.harmonic-mean-value">调和函数的均值性质</a>，<span class="mx">$\log|f(0)|$</span> 等于边界上的平均值 —— 这正是 <span class="mx">$n = 0$</span> 时的公式。</p><p>一般情形：对每个零点 <span class="mx">$z_{j}$</span>（由 <a class="pn-xlink" data-xlink="prop.zero-isolated" href="#" title="prop.zero-isolated">零点的孤立性与阶</a>，零点是孤立的，<span class="mx">$|z| \le R$</span> 内只有有限个）乘上 Blaschke 因子 <span class="mx">$\frac{R(z - z_{j})}{R^{2} - \bar z_{j} z}$</span>。它在 <span class="mx">$|z| = R$</span> 上模长为 <span class="mx">$1$</span>、把 <span class="mx">$z_{j}$</span> 送到 <span class="mx">$0$</span>，且不引入新零点。</p><p>令 <span class="mx">$g := f\big/\prod B_{j}$</span>，则 <span class="mx">$g$</span> 无零点，用无零点情形；再把<span class="mx">$\log|B_{j}(0)| = \log(|z_{j}|/R)$</span> 逐项加回去即得。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>Jensen 把「R 内零点有几个」压在「2R 上最大模多大」之下。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e26.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.jensen.html#e-e26.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.entire.html#proofs">解析延拓与整函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e26.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

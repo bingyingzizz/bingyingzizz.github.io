@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>辐角原理 Rouché 定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：辐角原理 ⟹ Rouché 定理。第一步：把 f 与 f + g 连起来。 对 t ∈ [0, 1] 令 ht := f + t g 。在 γ 上 |ht| ≥ |f| - t|g| ≥ |f| - |g| 0, 所以每个 ht 在 γ 上都没有零点，辐角原理对每个 t 都能用。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.rouche.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.residue.html#proofs">留数与辐角原理</a><span class="sep">›</span><span aria-current="page">imp.rouche</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.rouche</code></p>
+  <h1>辐角原理 <span class="mx">$\implies$</span> Rouché 定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.argument-principle.html">辐角原理</a> <span class="op">⟹</span> <a href="../nodes/thm.rouche.html">Rouché 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.argument-principle.html">辐角原理</a> <span class="an-en" lang="en">Argument principle</span> <code>thm.argument-principle</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数沿闭曲线「转了几圈」，正好等于曲线内部的零点个数减去极点个数（都按重数算）—— 数辐角的变化量就等于数零极点。</p><p>设 <span class="mx">$\gamma$</span> 是<strong>正向、简单</strong>的分段光滑闭曲线（逆时针、不自交），<span class="mx">$\Omega$</span> 含 <span class="mx">$\gamma$</span> 及其内部，<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上除有限个极点外全纯，且在 <span class="mx">$\gamma$</span> 上既无零点也无极点。则</p><div class="mx mx-d">$$\frac{1}{2\pi i}\oint_{\gamma} \frac{f'(z)}{f(z)}\,\mathrm{d}z = Z - P = n(f \circ \gamma,\, 0),$$</div><p>其中 <span class="mx">$Z$</span> 是 <span class="mx">$f$</span> 在 <span class="mx">$\gamma$</span> 内部的零点个数（按重数计），<span class="mx">$P$</span> 是极点个数（按阶数计），<span class="mx">$n$</span> 是绕数。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="an-en" lang="en">Rouché's theorem</span> <code>thm.rouche</code>
+  <div class="an-stm"><p><strong>白话</strong>：如果两个全纯函数在闭曲线的边界上，「扰动项」的模严格小于「主项」的模，那么加上扰动不会改变曲线内部的零点个数。</p><p>设 <span class="mx">$\gamma$</span> 是<strong>正向、简单</strong>的分段光滑闭曲线（逆时针、不自交），<span class="mx">$f, g$</span> 在 <span class="mx">$\gamma$</span> 及其内部全纯，且在 <span class="mx">$\gamma$</span> 上处处</p><div class="mx mx-d">$$|g(z)| &lt; |f(z)|.$$</div><p>则 <span class="mx">$f$</span> 与 <span class="mx">$f + g$</span> 在 <span class="mx">$\gamma$</span> 内部有同样多的零点（都按重数计）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：把 <span class="mx">$f$</span> 与 <span class="mx">$f + g$</span> 连起来。</strong> 对 <span class="mx">$t \in [0, 1]$</span> 令 <span class="mx">$h_t := f + t g$</span>。在 <span class="mx">$\gamma$</span> 上</p><div class="mx mx-d">$$|h_t| \ge |f| - t|g| \ge |f| - |g| &gt; 0,$$</div><p>所以每个 <span class="mx">$h_t$</span> 在 <span class="mx">$\gamma$</span> 上都没有零点，辐角原理对每个 <span class="mx">$t$</span> 都能用。</p><p><strong>第二步：数零点的量是整数。</strong> 令</p><div class="mx mx-d">$$N(t) := \frac{1}{2\pi i}\oint_{\gamma} \frac{h_t'(z)}{h_t(z)}\,\mathrm{d}z.$$</div><p>由辐角原理，<span class="mx">$N(t)$</span> 就是 <span class="mx">$h_t$</span> 在 <span class="mx">$\gamma$</span> 内部的零点数（按重数），是整数。</p><p><strong>第三步：它连续。</strong> 被积函数 <span class="mx">$(z, t) \mapsto \dfrac{h_t'(z)}{h_t(z)} = \dfrac{f'(z) + t g'(z)}{f(z) + t g(z)}$</span> 在紧集 <span class="mx">$\gamma \times [0, 1]$</span> 上连续（分母那里 <span class="mx">$|f + tg| \ge |f| - |g| &gt; 0$</span>），故关于 <span class="mx">$t$</span> 一致连续，<span class="mx">$N$</span> 连续。</p><p><strong>第四步：整数 + 连续 = 常数。</strong> 于是 <span class="mx">$N(0) = N(1)$</span>，即 <span class="mx">$f$</span> 与 <span class="mx">$f + g$</span> 在 <span class="mx">$\gamma$</span> 内部的零点数相同。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整个证明只用一件事：零点个数会随参数连续变化，而它只能取整数值。所以除了「<span class="mx">$|g| &lt; |f|$</span> 保证分母不为零」之外，没有任何定量估计。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.rouche">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.rouche.html#e-imp.rouche">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.residue.html#proofs">留数与辐角原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.rouche.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

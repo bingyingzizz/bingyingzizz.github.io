@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>仿射情形 + 基变换 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧支撑推前 f_! + 有限生成代数的解析环 ⟹ 对偶函子的扭转与基变换。一切局部化良好，归约到 f : R → A 是 A = R[T] 或 f 满射两种情形。 f 满射。 f! = f 是遗忘函子， f^! = RHomR(A,-) ；有限 Tor 维数使 A 是 R 上的 p…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.f-shriek-base-change.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analytic.dual.html#proofs">相干对偶</a><span class="sep">›</span><span aria-current="page">imp.f-shriek-base-change</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.f-shriek-base-change</code></p>
+  <h1>仿射情形 + 基变换</h1>
+  <p class="pf-rel big"><a href="../nodes/def.f-shriek.html">紧支撑推前 f_!</a> <span class="op">+</span> <a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a> <span class="op">⟹</span> <a href="../nodes/prop.f-shriek-base-change.html">对偶函子的扭转与基变换</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.f-shriek.html">紧支撑推前 f_!</a> <span class="an-en" lang="en">Compactly supported pushforward</span> <code>def.f-shriek</code>
+  <div class="an-stm"><p>白话：<strong><span class="mx">$f_!$</span> 就是「先在开的地方塞进去、再沿相对化的空间正常推前」两步的复合</strong>；它的右伴随 <span class="mx">$f^!$</span> 就是对偶复形函子。名字里的「紧支撑」来自直觉：<span class="mx">$f_!$</span> 只记得「支撑在每根纤维的紧集上」的那部分上同调，就像积分只在有界区域上算。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.za-analytic.html">有限生成代数的解析环</a> <span class="an-en" lang="en">Analytic rings from finitely generated algebras</span> <code>thm.za-analytic</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是有限生成 <span class="mx">$\mathbb{Z}$</span>-代数，<span class="mx">$A_\blacksquare$</span> 是自由模为</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.f-shriek-base-change.html">对偶函子的扭转与基变换</a> <span class="an-en" lang="en">Base change for the exceptional inverse image</span> <code>prop.f-shriek-base-change</code>
+  <div class="an-stm"><p>白话：<strong><span class="mx">$f^!$</span> 不必单独造 —— 它就是「先 <span class="mx">$f^*$</span> 拉回来，再乘一个固定的东西 <span class="mx">$f^!R$</span>」</strong>。这个固定的东西叫<strong>对偶复形</strong>（扭转，twist：把 <span class="mx">$f^*$</span> 扭一下）。于是算对偶这件事被压成算一个复形 <span class="mx">$f^!R$</span>；再往下两个节点就是把这个复形算出来（正则闭浸入、光滑映射）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>一切局部化良好，归约到 <span class="mx">$f : R \to A$</span> 是 <span class="mx">$A = R[T]$</span> 或 <span class="mx">$f$</span> 满射两种情形。</p><p><strong><span class="mx">$f$</span> 满射。</strong> <span class="mx">$f_! = f_*$</span> 是遗忘函子，<span class="mx">$f^! = \operatorname{RHom}_R(A,-)$</span>；有限 Tor 维数使 <span class="mx">$A$</span> 是 <span class="mx">$R$</span> 上的 perfect 复形，于是</p><div class="mx mx-d">$$f^! = \operatorname{RHom}_R(A, R) \otimes^{L}_{R_\blacksquare} f^*,$$</div><p>而 <span class="mx">$\operatorname{RHom}_R(A,R)$</span> 与平坦基变换交换。</p><p><strong><span class="mx">$A = R[T]$</span>。</strong> <span class="mx">$f_!M = M \otimes_{(A,R)_\blacksquare} R((T^{-1}))/R[T][-1]$</span>，<span class="mx">$f^!R = R[T][1]$</span>；基变换就是 <span class="mx">$R((T^{-1}))/R[T]$</span> 的基变换。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠ 本边证明条件于 <a class="pn-xlink" data-xlink="prop.open-immersion-shriek" href="#" title="prop.open-immersion-shriek">开浸入的 j_!</a>（<a class="pn-xlink" data-xlink="prop.open-immersion-shriek" href="#" title="prop.open-immersion-shriek">开浸入的 j_!</a> 仍 skeleton）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.f-shriek-base-change">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.f-shriek-base-change.html#e-imp.f-shriek-base-change">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analytic.dual.html#proofs">相干对偶 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.f-shriek-base-change.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

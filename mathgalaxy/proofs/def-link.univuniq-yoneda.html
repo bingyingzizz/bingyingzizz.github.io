@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>米田引理给出万有元素的唯一同构 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：米田引理 ⟹ 万有元素唯一到唯一同构。设 (X,s) 、 (X^′,s^′) 都是 F 的万有元素。万有性给唯一 f:X→ X^′ 使 F(f)(s)=s^′ ，以及 g:X^′→ X 使 F(g)(s^′)=s 。于是 F(gf)(s)=s ，而 F(idX)(s)=s ，由「满…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/def-link.univuniq-yoneda.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.yoneda.html#proofs">预层与米田</a><span class="sep">›</span><span aria-current="page">def-link.univuniq-yoneda</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>def-link.univuniq-yoneda</code></p>
+  <h1>米田引理给出万有元素的唯一同构</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="op">⟹</span> <a href="../nodes/prop.universal-unique-iso.html">万有元素唯一到唯一同构</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.yoneda.html">米田引理</a> <span class="an-en" lang="en">Yoneda lemma</span> <code>lem.yoneda</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 是函子，<span class="mx">$X \in \mathcal{C}$</span>，并记</p><div class="mx mx-d">$$h^{X} = \operatorname{Hom}_{\mathcal{C}}(X, -) : \mathcal{C} \to \mathbf{Set}$$</div><p>则存在自然双射</p><div class="mx mx-d">$$\operatorname{Hom}(h^{X}, F) \;\cong\; F(X), \qquad \alpha \mapsto \alpha_{X}(1_{X})$$</div><p>即「全体自然变换」与「<span class="mx">$F(X)$</span> 的元素」一一对应。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.universal-unique-iso.html">万有元素唯一到唯一同构</a> <span class="an-en" lang="en">A universal element is unique up to unique isomorphism</span> <code>prop.universal-unique-iso</code>
+  <div class="an-stm"><p>若 <span class="mx">$(X, s)$</span> 与 <span class="mx">$(X', s')$</span> 都是函子 <span class="mx">$F$</span> 的<strong>万有元素</strong>，则存在<strong>唯一的同构</strong> <span class="mx">$f : X \to X'$</span> 使 <span class="mx">$F(f)(s) = s'$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$(X,s)$</span>、<span class="mx">$(X^{\prime},s^{\prime})$</span> 都是 <span class="mx">$F$</span> 的万有元素。万有性给唯一 <span class="mx">$f:X\to X^{\prime}$</span> 使 <span class="mx">$F(f)(s)=s^{\prime}$</span>，以及 <span class="mx">$g:X^{\prime}\to X$</span> 使 <span class="mx">$F(g)(s^{\prime})=s$</span>。于是 <span class="mx">$F(gf)(s)=s$</span>，而 <span class="mx">$F(\operatorname{id}_{X})(s)=s$</span>，由「满足 <span class="mx">$F(h)(s)=s$</span> 的 <span class="mx">$h$</span> 唯一」得 <span class="mx">$gf=\operatorname{id}_{X}$</span>；对称地 <span class="mx">$fg=\operatorname{id}_{X^{\prime}}$</span>。唯一性这一步是 <a class="pn-xlink" data-xlink="lem.yoneda" href="#" title="lem.yoneda">米田引理</a>：<span class="mx">$\operatorname{Nat}(h_{X},F)\cong F(X)$</span> 是双射，故至多一个。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>唯一性由米田引理给出。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=def-link.univuniq-yoneda">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.universal-unique-iso.html#e-def-link.univuniq-yoneda">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.yoneda.html#proofs">预层与米田 的全部推导 · all derivations in this cluster</a> · 
+  <a href="def-link.univuniq-yoneda.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

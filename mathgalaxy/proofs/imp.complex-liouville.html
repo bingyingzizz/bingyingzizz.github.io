@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy 不等式（ ） Liouville 定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy 不等式 ⟹ Liouville 定理。设 f 在 ℂ 上全纯且 |f| ≤ M 。 逐点估计。 固定任意 z ∈ ℂ 与任意 R 0 。 f 在 B(z, R) 上全纯，由 n = 1 的 Cauchy 不等式 |f'(z)| ≤ frac1!R^1 M(R) ≤ (…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.complex-liouville.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论</a><span class="sep">›</span><span aria-current="page">imp.complex-liouville</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.complex-liouville</code></p>
+  <h1>Cauchy 不等式（<span class="mx">$n = 1$</span>）<span class="mx">$\implies$</span> Liouville 定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.liouville.html">Liouville 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="an-en" lang="en">Cauchy's Inequality</span> <code>thm.cauchy-inequality</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$n$</span> 阶导数是一个半径 <span class="mx">$R$</span> 的圆周上的积分，所以它的模被「圆上 <span class="mx">$|f|$</span> 的最大值除以 <span class="mx">$R^n$</span>」卡住 —— 半径越大，导数估计越好。</p><p>设 <span class="mx">$f$</span> 在圆盘 <span class="mx">$B(z_0, R)$</span> 上全纯，记</p><div class="mx mx-d">$$M(R) := \sup_{z \in B(z_0, R)} |f(z)|.$$</div><p>则对每个 <span class="mx">$n = 0, 1, 2, \cdots$</span>，</p><div class="mx mx-d">$$\left| f^{(n)}(z_0) \right| \le \frac{n!}{R^n}\,M(R).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.liouville.html">Liouville 定理</a> <span class="an-en" lang="en">Liouville's Theorem</span> <code>thm.liouville</code>
+  <div class="an-stm"><p><strong>白话</strong>：在整个复平面上全纯、又有界的函数只能是常数 —— 复平面「太挤」了，容不下一个非常数的有界全纯函数。</p><p>若 <span class="mx">$f$</span> 在 <span class="mx">$\mathbb{C}$</span> 上全纯（这样的函数叫<strong>整函数</strong>），且存在常数 <span class="mx">$M$</span> 使</p><div class="mx mx-d">$$|f(z)| \le M, \qquad \forall z \in \mathbb{C},$$</div><p>则 <span class="mx">$f$</span> 是常数。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$\mathbb{C}$</span> 上全纯且 <span class="mx">$|f| \le M$</span>。</p><p><strong>逐点估计。</strong> 固定任意 <span class="mx">$z \in \mathbb{C}$</span> 与任意 <span class="mx">$R &gt; 0$</span>。<span class="mx">$f$</span> 在 <span class="mx">$B(z, R)$</span> 上全纯，由 <span class="mx">$n = 1$</span> 的 Cauchy 不等式</p><div class="mx mx-d">$$|f'(z)| \le \frac{1!}{R^{1}}\,M(R) \le \frac{M}{R}.$$</div><p><strong>让 <span class="mx">$R \to \infty$</span>。</strong> 右端与 <span class="mx">$z$</span> 无关，左端与 <span class="mx">$R$</span> 无关，故 <span class="mx">$f'(z) = 0$</span> 对每个 <span class="mx">$z$</span> 成立。</p><p><strong>从导数到函数。</strong> <span class="mx">$f' \equiv 0$</span> 且 <span class="mx">$\mathbb{C}$</span> 连通：沿连接任意两点的折线，<span class="mx">$\frac{\mathrm{d}}{\mathrm{d}t} f(z_0 + tv) = f' \cdot v = 0$</span>，故 <span class="mx">$f$</span> 在这条路上为常数。所以 <span class="mx">$f$</span> 是常数。</p><p><strong>为什么必须是「全平面」。</strong> 同一论证在 <span class="mx">$B(0, R_0)$</span> 上只给出 <span class="mx">$|f'(z)| \le M/(R_0 - |z|)$</span>，右端随 <span class="mx">$R_0$</span> 固定而不趋零 —— 所以有界全纯函数在<strong>有界</strong>区域上可以非常数（恒等映射在单位圆盘上就是）。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.complex-liouville">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.liouville.html#e-imp.complex-liouville">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.complex-liouville.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>商环与模的张量积 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：张量积 ⟹ 商环与模的张量积。映射 (r+I,m)↦ rm+IM 良定、双线性且 R -平衡，诱导 f:(R/I)⊗R M→ M/IM 。反向映射 g(m+IM)=(1+I)⊗ m 良定，因为对 i∈ I ， (1+I)⊗ im=(i+I)⊗ m=0 。两复合在生成元 m+IM 与…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-tensor-quotient.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.module.html#proofs">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-tensor-quotient</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-tensor-quotient</code></p>
+  <h1>商环与模的张量积</h1>
+  <p class="pf-rel big"><a href="../nodes/def.tensor-module.html">张量积</a> <span class="op">⟹</span> <a href="../nodes/cor.tensor-quotient.html">商环与模的张量积</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tensor-module.html">张量积</a> <span class="an-en" lang="en">Tensor Product of Modules</span> <code>def.tensor-module</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$M$</span> 是右 <span class="mx">$R$</span>-模、<span class="mx">$N$</span> 是左 <span class="mx">$R$</span>-模。取以 <span class="mx">$M \times N$</span> 为基的自由阿贝尔群 <span class="mx">$F := \mathbb{Z}^{(M \times N)}$</span>，令 <span class="mx">$K \subseteq F$</span> 是由形如</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.tensor-quotient.html">商环与模的张量积</a> <span class="an-en" lang="en">Tensor product with a quotient ring</span> <code>cor.tensor-quotient</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为含幺交换环，<span class="mx">$I$</span> 为理想，<span class="mx">$M$</span> 为 <span class="mx">$R$</span>-模。记 <span class="mx">$IM$</span> 为所有有限和 <span class="mx">$\sum_j i_jm_j$</span> 构成的子模。存在关于 <span class="mx">$M$</span> 自然的 <span class="mx">$R$</span>-模同构 <span class="mx">$(R/I)\otimes_R M\cong M/IM$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>映射 <span class="mx">$(r+I,m)\mapsto rm+IM$</span> 良定、双线性且 <span class="mx">$R$</span>-平衡，诱导 <span class="mx">$f:(R/I)\otimes_R M\to M/IM$</span>。反向映射 <span class="mx">$g(m+IM)=(1+I)\otimes m$</span> 良定，因为对 <span class="mx">$i\in I$</span>，<span class="mx">$(1+I)\otimes im=(i+I)\otimes m=0$</span>。两复合在生成元 <span class="mx">$m+IM$</span> 与纯张量 <span class="mx">$(r+I)\otimes m$</span> 上恒等，故互逆。若 <span class="mx">$h:M\to N$</span> 为模同态，<span class="mx">$h(IM)\subseteq IN$</span>，由上述公式知同构与 <span class="mx">$h$</span> 诱导的两侧映射交换。 由 <span class="mx">$f((sr+I)\otimes m)=s(rm+IM)$</span> 及 <span class="mx">$g(sm+IM)=(1+I)\otimes sm=s((1+I)\otimes m)$</span>，两映射均为 <span class="mx">$R$</span>-线性。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-tensor-quotient">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.tensor-quotient.html#e-imp.mg4h1-tensor-quotient">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.module.html#proofs">模的张量积与标量限制 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-tensor-quotient.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

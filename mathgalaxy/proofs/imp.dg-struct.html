@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>给出两条结构方程 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：活动标架 + 联络形式 ⟹ 结构方程。第一式。 对 dr = ∑iω^iei 取外微分（ ω^i 是 1 -形式， ei 是向量值 0 -形式，故第二项带负号）： 0 = d^2r = ∑idω^i∧ ei-∑iω^i∧ dei = ∑j(dω^j-∑iω^i∧ω^j i)ej.…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.dg-struct.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">imp.dg-struct</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dg-struct</code></p>
+  <h1><span class="mx">$\mathrm{d}^{2}=0$</span> 给出两条结构方程</h1>
+  <p class="pf-rel big"><a href="../nodes/def.moving-frame.html">活动标架</a> <span class="op">+</span> <a href="../nodes/def.connection-form.html">联络形式</a> <span class="op">⟹</span> <a href="../nodes/thm.structure-equations.html">结构方程</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.moving-frame.html">活动标架</a> <span class="an-en" lang="en">Moving Frame</span> <code>def.moving-frame</code>
+  <div class="an-stm"><p>设 <span class="mx">$U_{0} \subseteq S$</span> 是曲面上的开集。<strong>活动标架</strong>是三个 <span class="mx">$C^{1}$</span> 向量场 <span class="mx">$e_{1}, e_{2}, e_{3}$</span>，使每点的 <span class="mx">$(e_{1}, e_{2}, e_{3})$</span> 都是 <span class="mx">$\mathbb{R}^{3}$</span> 的标准正交基（随点移动而变，故名「活动」）。<strong>对偶余标架</strong>是</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.connection-form.html">联络形式</a> <span class="an-en" lang="en">Connection Form</span> <code>def.connection-form</code>
+  <div class="an-stm"><p>白话：标架<strong>自己也会转</strong> —— 沿某个方向走一小步，<span class="mx">$(e_{1},e_{2},e_{3})$</span> 就微微转动一点。<strong>联络形式</strong>就是把这件「转动」记下来的九个 <span class="mx">$1$</span>-形式：喂给它一个方向，它告诉你标架绕哪个轴、转多快。和 Christoffel 符号是一回事，只是换了正交标架来记。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.structure-equations.html">结构方程</a> <span class="an-en" lang="en">Structure Equations</span> <code>thm.structure-equations</code>
+  <div class="an-stm"><p>白话：<strong>这两条方程管着「标架怎么动」</strong>。第一式（挠率为零）说「余标架的变化完全由联络形式决定，没有额外的拧劲」；第二式（<span class="mx">$\mathbb{R}^{3}$</span> 是平的）说「沿两个方向各转一次，结果与先后顺序无关」。合起来就是 <span class="mx">$\mathrm{d}^{2} = 0$</span> 在标架下的样子。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一式。</strong> 对 <span class="mx">$\mathrm{d}r = \sum_{i}\omega^{i}e_{i}$</span> 取外微分（<span class="mx">$\omega^{i}$</span> 是 <span class="mx">$1$</span>-形式，<span class="mx">$e_{i}$</span> 是向量值 <span class="mx">$0$</span>-形式，故第二项带负号）：</p><div class="mx mx-d">$$0 = \mathrm{d}^{2}r = \sum_{i}\mathrm{d}\omega^{i}\wedge e_{i}-\sum_{i}\omega^{i}\wedge \mathrm{d}e_{i} = \sum_{j}\Bigl(\mathrm{d}\omega^{j}-\sum_{i}\omega^{i}\wedge\omega^{j}_{\ i}\Bigr)e_{j}.$$</div><p>最后的等号是把 <span class="mx">$-\sum_{i}\omega^{i}\wedge \mathrm{d}e_{i} = -\sum_{i,j}\omega^{i}\wedge\omega^{j}_{\ i}e_{j}$</span> 按 <span class="mx">$e_{j}$</span> 归并。</p><p><span class="mx">$e_{j}$</span> 处处线性无关，故系数为零：<span class="mx">$\mathrm{d}\omega^{j} = \sum_{i}\omega^{i}\wedge\omega^{j}_{\ i}$</span>，改换指标即第一结构方程。</p><p><strong>第二式。</strong> 对 <span class="mx">$\mathrm{d}e_{i} = \sum_{j}\omega^{j}_{\ i}e_{j}$</span> 取外微分：</p><div class="mx mx-d">$$0 = \mathrm{d}^{2}e_{i} = \sum_{j}\mathrm{d}\omega^{j}_{\ i}\wedge e_{j}-\sum_{j,k}\omega^{j}_{\ i}\wedge\omega^{k}_{\ j}e_{k} = \sum_{j}\Bigl(\mathrm{d}\omega^{j}_{\ i}-\sum_{k}\omega^{k}_{\ i}\wedge\omega^{j}_{\ k}\Bigr)e_{j},$$</div><p>故 <span class="mx">$\mathrm{d}\omega^{j}_{\ i} = \sum_{k}\omega^{k}_{\ i}\wedge\omega^{j}_{\ k}$</span>；改换指标得 <span class="mx">$\mathrm{d}\omega^{i}_{\ j} = \sum_{k}\omega^{k}_{\ j}\wedge\omega^{i}_{\ k}$</span>。</p><p>由 <span class="mx">$1$</span>-形式反交换，这等于 <span class="mx">$\mathrm{d}\omega^{i}_{\ j} = -\sum_{k}\omega^{i}_{\ k}\wedge\omega^{k}_{\ j}$</span>，即曲率形式 <span class="mx">$\Omega^{i}_{\ j} := \mathrm{d}\omega^{i}_{\ j}+\sum_{k}\omega^{i}_{\ k}\wedge\omega^{k}_{\ j}$</span> 恒为零。</p><p>∎</p><p>⭐ 反过来也是同一件事：能构造出标架的<strong>唯一</strong>障碍就是这个 <span class="mx">$\mathrm{d}^{2}=0$</span>（曲面论基本定理用的就是这一点）。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dg-struct">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.structure-equations.html#e-imp.dg-struct">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dg-struct.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

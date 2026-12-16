@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>归纳 二项式定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：整数幂 + 归纳原理与递推定义 ⟹ 二项式定理。n = 0 时两边都是 1 。设对 n 成立，则 (a+b)^n+1 = (∑k=0^n binomnk a^kb^n-k)(a+b) = ∑k=0^n binomnk a^k+1b^n-k + ∑k=0^n binomnk a^kb…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.binomial.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式</a><span class="sep">›</span><span aria-current="page">imp.binomial</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.binomial</code></p>
+  <h1>归纳 <span class="mx">$\implies$</span> 二项式定理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.power.html">整数幂</a> <span class="op">+</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">⟹</span> <a href="../nodes/thm.binomial.html">二项式定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.power.html">整数幂</a> <span class="an-en" lang="en">Integer powers</span> <code>def.power</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环（如 <span class="mx">$\mathbb{Z}$</span>、<span class="mx">$\mathbb{R}$</span>），<span class="mx">$a \in A$</span>。<strong>整数幂</strong>由递推定义（<span class="mx">$a^{0} := 1$</span> 是<strong>空乘积</strong>的约定，<span class="mx">$a = 0$</span> 时也取 <span class="mx">$0^{0} := 1$</span>）：</p><div class="mx mx-d">$$a^{0} := 1, \qquad a^{n+1} := a^{n} \cdot a \quad (n \in \mathbb{N});$$</div><p>若 <span class="mx">$a$</span> 可逆（在 <span class="mx">$\mathbb{R}$</span> 中即 <span class="mx">$a \ne 0$</span>），再对 <span class="mx">$n \ge 1$</span> 定义</p><div class="mx mx-d">$$a^{-n} := (a^{-1})^{n} = \frac{1}{a^{n}}.$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="an-en" lang="en">Induction and recursion</span> <code>thm.induction</code>
+  <div class="an-stm"><p>设 <span class="mx">$\omega$</span> 是最小归纳集（即 <span class="mx">$\mathbb{N}$</span>）。</p><p><strong>(i) 归纳原理</strong>：若 <span class="mx">$S \subseteq \omega$</span> 满足</p><div class="mx mx-d">$$\emptyset \in S, \qquad x \in S \implies x \cup \{x\} \in S$$</div><p>则 <span class="mx">$S = \omega$</span>。</p><p><strong>(ii) 递推定义</strong>：给定集合 <span class="mx">$A$</span>、元素 <span class="mx">$a_0 \in A$</span> 与函数 <span class="mx">$F : A \to A$</span>，存在<strong>唯一</strong>的函数 <span class="mx">$g : \omega \to A$</span> 使</p><div class="mx mx-d">$$g(\emptyset) = a_0, \qquad g(x \cup \{x\}) = F(g(x)) \quad \forall x \in \omega$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.binomial.html">二项式定理</a> <span class="an-en" lang="en">Binomial theorem</span> <code>thm.binomial</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换环，<span class="mx">$a, b \in A$</span>，<span class="mx">$n \in \mathbb{N}$</span>。则</p><div class="mx mx-d">$$(a + b)^{n} = \sum_{k=0}^{n} \binom{n}{k} a^{k}\, b^{n-k}, \qquad \binom{n}{k} := \frac{n!}{k!\,(n-k)!}.$$</div><p>系数满足 <strong>Pascal 递推</strong></p><div class="mx mx-d">$$\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k},$$</div><p>从而是自然数（<span class="mx">$\binom{n}{k}$</span> 就是「从 <span class="mx">$n$</span> 个里挑 <span class="mx">$k$</span> 个」的个数）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$n = 0$</span> 时两边都是 <span class="mx">$1$</span>。设对 <span class="mx">$n$</span> 成立，则</p><div class="mx mx-d">$$(a+b)^{n+1} = \left(\sum_{k=0}^{n} \binom{n}{k} a^{k}b^{n-k}\right)(a+b) = \sum_{k=0}^{n} \binom{n}{k} a^{k+1}b^{n-k} + \sum_{k=0}^{n} \binom{n}{k} a^{k}b^{n-k+1}.$$</div><p>第一个和里令 <span class="mx">$j = k+1$</span>，得 <span class="mx">$\sum_{j=1}^{n+1} \binom{n}{j-1} a^{j}b^{n+1-j}$</span>；第二个和是 <span class="mx">$\sum_{j=0}^{n} \binom{n}{j} a^{j}b^{n+1-j}$</span>。</p><p>两者相加，<span class="mx">$1 \le j \le n$</span> 的系数是 <span class="mx">$\binom{n}{j-1} + \binom{n}{j} = \binom{n+1}{j}$</span>（Pascal），端点系数为 <span class="mx">$1$</span>。</p><p>这正是 <span class="mx">$(a+b)^{n+1}$</span> 的展开。</p><p>Pascal 递推本身由 <span class="mx">$\binom{n}{k} = \dfrac{n!}{k!(n-k)!}$</span> 直接算得；<span class="mx">$\binom{n}{k} \in \mathbb{N}$</span> 由递推与归纳（或在 <span class="mx">$\mathbb{N}$</span> 上直接做组合计数）得到。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.binomial">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.binomial.html#e-imp.binomial">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.binomial.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

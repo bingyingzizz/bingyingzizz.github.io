@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>切空间 = + 极值 乘子存在 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正则值原像定理 ⟹ Lagrange 乘子法。记 M := g^-1(0) 。由假设 rank Dg(a) = m ， a 是 M 的正则点，于是由 thm.regular-value， M 在 a 附近是 (n-m) 维子流形。 第一步：切空间 = ker Dg(a) 。 M 是…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lagrange-multiplier.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.lagrange-multiplier</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lagrange-multiplier</code></p>
+  <h1>切空间 = <span class="mx">$\ker Dg(a)$</span> + 极值 <span class="mx">$\implies$</span> 乘子存在</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.regular-value.html">正则值原像定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange-multiplier.html">Lagrange 乘子法</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.regular-value.html">正则值原像定理</a> <span class="an-en" lang="en">Regular Value Theorem</span> <code>thm.regular-value</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>（<span class="mx">$m \le n$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lagrange-multiplier.html">Lagrange 乘子法</a> <span class="an-en" lang="en">Lagrange Multipliers</span> <code>thm.lagrange-multiplier</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 与 <span class="mx">$g = (g_1, \ldots, g_m) : U \to \mathbb{R}^{m}$</span> 都是 <span class="mx">$C^{1}$</span>，<span class="mx">$a \in U$</span> 满足</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$M := g^{-1}(0)$</span>。由假设 <span class="mx">$\operatorname{rank} Dg(a) = m$</span>，<span class="mx">$a$</span> 是 <span class="mx">$M$</span> 的正则点，于是由 <a class="pn-xlink" data-xlink="thm.regular-value" href="#" title="thm.regular-value">正则值原像定理</a>，<span class="mx">$M$</span> 在 <span class="mx">$a$</span> 附近是 <span class="mx">$(n-m)$</span> 维子流形。</p><p><strong>第一步：切空间 = <span class="mx">$\ker Dg(a)$</span>。</strong> <span class="mx">$M$</span> 是 <span class="mx">$g$</span> 的水平集，故 <span class="mx">$M$</span> 上任何一条过 <span class="mx">$a$</span> 的曲线的速度向量 <span class="mx">$\gamma'(0)$</span> 都满足 <span class="mx">$Dg(a)\gamma'(0) = 0$</span>（对 <span class="mx">$g \circ \gamma \equiv 0$</span> 求导）。</p><p>两个维度都对：<span class="mx">$\dim \ker Dg(a) = n - m = \dim M$</span>，所以</p><div class="mx mx-d">$$T_a M = \ker Dg(a)$$</div><p><strong>第二步：<span class="mx">$Df(a)$</span> 在 <span class="mx">$T_aM$</span> 上为零。</strong> 设 <span class="mx">$v \in T_aM$</span>，取过 <span class="mx">$a$</span> 的曲线 <span class="mx">$\gamma$</span>（<span class="mx">$\gamma(0) = a$</span>，<span class="mx">$\gamma'(0) = v$</span>，<span class="mx">$\gamma \subset M$</span>）。</p><p>函数 <span class="mx">$t \mapsto f(\gamma(t))$</span> 在 <span class="mx">$t = 0$</span> 取局部极值，故其导数为零：由链式法则 <span class="mx">$Df(a)(v) = 0$</span>。</p><p><strong>第三步：纯线性代数。</strong> 现在有两个线性映射 <span class="mx">$Dg(a) : \mathbb{R}^{n} \to \mathbb{R}^{m}$</span>（满射）与 <span class="mx">$Df(a) : \mathbb{R}^{n} \to \mathbb{R}$</span>（线性型），满足</p><div class="mx mx-d">$$\ker Dg(a) \subseteq \ker Df(a)$$</div><p><strong>引理（因子化）</strong>：若线性映射 <span class="mx">$S : E \to F$</span> 满射、线性型 <span class="mx">$\ell : E \to K$</span> 满足 <span class="mx">$\ker S \subseteq \ker \ell$</span>，则 <span class="mx">$\ell$</span> 可分解为 <span class="mx">$\ell = \lambda \circ S$</span>，其中 <span class="mx">$\lambda : F \to K$</span> 线性。</p><p><strong>引理的证明</strong>：由秩–零化度，<span class="mx">$S$</span> 诱导线性同构 <span class="mx">$\overline S : E/\ker S \to F$</span>；而 <span class="mx">$\ker S \subseteq \ker \ell$</span> 说明 <span class="mx">$\ell$</span> 穿过商，给出 <span class="mx">$\overline \ell : E/\ker S \to K$</span>。</p><p>取 <span class="mx">$\lambda := \overline \ell \circ \overline S^{-1}$</span> 即可。</p><p>∎（引理）</p><p><strong>第四步：翻译回梯度。</strong> 把 <span class="mx">$\lambda$</span> 在 <span class="mx">$\mathbb{R}^{m}$</span> 的标准基下写成 <span class="mx">$(\lambda_1, \ldots, \lambda_m)$</span>，即得 <span class="mx">$Df(a) = \sum_i \lambda_i Dg_i(a)$</span>。</p><p>再用标准内积与 Riesz 表示（每边换成梯度向量）得 <span class="mx">$\nabla f(a) = \sum_i \lambda_i \nabla g_i(a)$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 这条证明完全没有用到 <span class="mx">$M$</span> 的几何 —— <strong>极值的分析内容只有第二步一行</strong>，其余全是线性代数（引理）。这也是乘子法能做出来的原因：它是一条「对偶空间里取正交补」的事实。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lagrange-multiplier">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lagrange-multiplier.html#e-imp.lagrange-multiplier">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lagrange-multiplier.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

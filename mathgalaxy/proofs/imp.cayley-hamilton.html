@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>特征多项式 + 伴随矩阵 Cayley–Hamilton · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：特征多项式 + Laplace 展开 ⟹ Cayley–Hamilton 定理。记 A ∈ Mn(K) ，考虑多项式矩阵 B(x) := xI - A ∈ Mn(K[x]) ，以及它的伴随矩阵 adj B(x) = ( Cji(x) ), deg Cji ≤ n - 1 由伴随矩阵…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cayley-hamilton.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.cayley-hamilton</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cayley-hamilton</code></p>
+  <h1>特征多项式 + 伴随矩阵 <span class="mx">$\implies$</span> Cayley–Hamilton</h1>
+  <p class="pf-rel big"><a href="../nodes/def.char-poly.html">特征多项式</a> <span class="op">+</span> <a href="../nodes/prop.det-laplace.html">Laplace 展开</a> <span class="op">⟹</span> <a href="../nodes/thm.cayley-hamilton.html">Cayley–Hamilton 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.char-poly.html">特征多项式</a> <span class="an-en" lang="en">Characteristic polynomial</span> <code>def.char-poly</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 线性、<span class="mx">$\dim V = n &lt; \infty$</span>。任取一组基把 <span class="mx">$T$</span> 写成矩阵 <span class="mx">$A$</span>，定义</p><div class="mx mx-d">$$\chi_T(x) := \det(x\,I_n - A) \in K[x]$$</div><p>叫 <span class="mx">$T$</span> 的<strong>特征多项式</strong>。它是一个 <span class="mx">$n$</span> 次首一多项式，且与基的选取无关（换基给出相似的 <span class="mx">$A$</span>，而 <span class="mx">$\det(P^{-1}(xI - A)P) = \det(xI - A)$</span>）。</p><p>它的根（在 <span class="mx">$K$</span> 中，或扩域中）恰好是 <span class="mx">$T$</span> 的特征值，重数叫<strong>代数重数</strong>。展开后</p><div class="mx mx-d">$$\chi_T(x) = x^{n} - (\operatorname{tr} T)\,x^{n-1} + \cdots + (-1)^{n} \det T$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.det-laplace.html">Laplace 展开</a> <span class="an-en" lang="en">Laplace expansion</span> <code>prop.det-laplace</code>
+  <div class="an-stm"><p>设 <span class="mx">$A = (a_{ij}) \in M_n(K)$</span>，记 <span class="mx">$A_{ij}$</span> 为划掉第 <span class="mx">$i$</span> 行与第 <span class="mx">$j$</span> 列后得到的 <span class="mx">$(n-1)$</span> 阶矩阵，<span class="mx">$M_{ij} := \det A_{ij}$</span>（<strong>余子式</strong>），<span class="mx">$C_{ij} := (-1)^{i+j} M_{ij}$</span>（<strong>代数余子式</strong>）。则对每个固定的 <span class="mx">$i$</span>：</p><div class="mx mx-d">$$\det A = \sum_{j=1}^{n} a_{ij}\, C_{ij}$$</div><p>（<strong>按第 <span class="mx">$i$</span> 行展开</strong>；按列同理。）并且「错位展开」给出零：<span class="mx">$\sum_j a_{kj} C_{ij} = 0$</span>（<span class="mx">$k \ne i$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cayley-hamilton.html">Cayley–Hamilton 定理</a> <span class="an-en" lang="en">Cayley–Hamilton theorem</span> <code>thm.cayley-hamilton</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 是有限维 <span class="mx">$K$</span>-向量空间上的线性映射，<span class="mx">$\chi_T$</span> 是它的特征多项式。把 <span class="mx">$\chi_T$</span> 里出现的 <span class="mx">$x$</span> 换成 <span class="mx">$T$</span>（常数项乘 <span class="mx">$I$</span>），得到算子 <span class="mx">$\chi_T(T)$</span>。则</p><div class="mx mx-d">$$\chi_T(T) = 0$$</div><p>（右边是<strong>零算子</strong>；矩阵形式是零矩阵。）</p><p>矩阵形式：对 <span class="mx">$A \in M_n(K)$</span> 有 <span class="mx">$\chi_A(A) = 0$</span>（零矩阵）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$A \in M_n(K)$</span>，考虑<strong>多项式矩阵</strong> <span class="mx">$B(x) := xI - A \in M_n(K[x])$</span>，以及它的伴随矩阵</p><div class="mx mx-d">$$\operatorname{adj} B(x) = \bigl( C_{ji}(x) \bigr), \qquad \deg C_{ji} \le n - 1$$</div><ol><li value="1">由伴随矩阵的基本等式（见「Laplace 展开」）<span class="mx">$B(x) \operatorname{adj} B(x) = \det B(x)\, I = \chi_A(x)\, I$</span>。</li><li value="2">把 <span class="mx">$\operatorname{adj} B(x)$</span> 按 <span class="mx">$x$</span> 的幂展开：<span class="mx">$\operatorname{adj} B(x) = \sum_{k=0}^{n-1} B_k\, x^{k}$</span>（<span class="mx">$B_k \in M_n(K)$</span>）。代入第 1 步并比较 <span class="mx">$x$</span> 的各次系数，得到一串矩阵等式</li></ol><div class="mx mx-d">$$B_0 = -A B_0, \qquad B_k = -A B_k + B_{k-1}, \qquad \cdots$$</div><ol><li value="3">把第 <span class="mx">$k$</span> 个等式左乘 <span class="mx">$A^{k}$</span> 并全部相加 —— 中间项<strong>全部相消</strong>，只剩</li></ol><div class="mx mx-d">$$0 = A^{n} + c_{n-1}A^{n-1} + \cdots + c_0 I = \chi_A(A)$$</div><p>（其中 <span class="mx">$\chi_A(x) = x^{n} + c_{n-1}x^{n-1} + \cdots + c_0$</span>。）∎</p><p>一般算子 <span class="mx">$T$</span> 的情形：取一组基把它写成 <span class="mx">$A$</span>，把上式翻译回算子语言即可。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 3 步「中间项全部相消」是全部技巧：那一串等式被设计成望远镜式（<span class="mx">$A^{k} B_k - A^{k+1}B_{k-1}$</span> 型），所以相加之后只剩两头。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cayley-hamilton">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.cayley-hamilton.html#e-imp.cayley-hamilton">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cayley-hamilton.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

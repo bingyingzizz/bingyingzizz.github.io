@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>覆盖族生成覆盖筛 余积满 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：筛 + Grothendieck 拓扑 + 单态射 / 满态射 / 同构 ⟹ 覆盖筛即余积满射。记覆盖族为 (fi : Xi → X)i ∈ I ，它生成的筛为 R ⊆ hX ，并记 q : ∐i Xi → X 为余积给出的那个态射。 R = hX 这件事的意义。 R(Y) ⊆ H…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.covering-sieve-epi.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.sheaf.html#proofs">层与拓扑</a><span class="sep">›</span><span aria-current="page">imp.covering-sieve-epi</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.covering-sieve-epi</code></p>
+  <h1>覆盖族生成覆盖筛 <span class="mx">$\iff$</span> 余积满</h1>
+  <p class="pf-rel big"><a href="../nodes/def.sieve.html">筛</a> <span class="op">+</span> <a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="op">+</span> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> <span class="op">⟹</span> <a href="../nodes/prop.covering-sieve-epi.html">覆盖筛即余积满射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sieve.html">筛</a> <span class="an-en" lang="en">Sieve</span> <code>def.sieve</code>
+  <div class="an-stm"><p>设 <span class="mx">$X \in \mathcal{C}$</span>。</p><p><span class="mx">$X$</span> 上的<strong>筛</strong>是预层 <span class="mx">$h_{X} = \operatorname{Hom}_{\mathcal{C}}(-, X)$</span> 的一个子函子 <span class="mx">$R \subseteq h_{X}$</span>：对每个 <span class="mx">$X'$</span> 给一个子集 <span class="mx">$R(X') \subseteq \operatorname{Hom}_{\mathcal{C}}(X', X)$</span>，使得只要 <span class="mx">$f \in R(X')$</span>，任何 <span class="mx">$g : X'' \to X'$</span> 都满足 <span class="mx">$f \circ g \in R(X'')$</span>。</p><p>一族态射 <span class="mx">$(f_{i} : X_{i} \to X)_{i \in I}$</span> <strong>生成的筛</strong>是</p><div class="mx mx-d">$$S = \{\, g : Y \to X \ \mid\ \exists i,\ \exists h : Y \to X_{i},\ g = f_{i} \circ h \,\}$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="an-en" lang="en">Grothendieck Topology</span> <code>def.grothendieck-topology</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 上的 <strong>Grothendieck 拓扑</strong>是对每个 <span class="mx">$X$</span> 指定一族<strong>覆盖筛</strong> <span class="mx">$J(X)$</span>，满足：</p><ol><li value="1"><span class="mx">$h_{X} \in J(X)$</span>；</li><li value="2"><strong>拉回稳定</strong>：<span class="mx">$R \in J(X)$</span>、<span class="mx">$f : Y \to X$</span> <span class="mx">$\implies$</span> <span class="mx">$f^{*}(R) := R \times_{h_{X}} h_{Y} \in J(Y)$</span>；</li><li value="3"><strong>传递</strong>：<span class="mx">$R, R' \subseteq h_{X}$</span>，若 <span class="mx">$R' \in J(X)$</span> 且对每个 <span class="mx">$f \in R'(Y)$</span> 有 <span class="mx">$f^{*}(R) \in J(Y)$</span>，则 <span class="mx">$R \in J(X)$</span>。</li></ol><p>带 Grothendieck 拓扑的范畴叫 <strong>景</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> <span class="an-en" lang="en">Monomorphism, epimorphism and isomorphism</span> <code>def.mono</code>
+  <div class="an-stm"><p>态射 <span class="mx">$i : Y \to X$</span> 叫<strong>单态射</strong>（mono），如果对任意对象 <span class="mx">$Z$</span> 与任意 <span class="mx">$f, g : Z \to Y$</span>，</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.covering-sieve-epi.html">覆盖筛即余积满射</a> <span class="an-en" lang="en">Covering Sieves and Epimorphic Coproducts</span> <code>prop.covering-sieve-epi</code>
+  <div class="an-stm"><p>族 <span class="mx">$(X_{i} \to X)_{i \in I}$</span> 生成一个<strong>覆盖筛</strong> <span class="mx">$\iff$</span> 余积 <span class="mx">$\coprod_{i \in I} X_{i} \to X$</span> 是<strong>满态射</strong>（在 <span class="mx">$\mathcal{C}$</span> 中）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记覆盖族为 <span class="mx">$(f_{i} : X_{i} \to X)_{i \in I}$</span>，它生成的筛为 <span class="mx">$R \subseteq h_{X}$</span>，并记 <span class="mx">$q : \coprod_{i} X_{i} \to X$</span> 为余积给出的那个态射。</p><p><strong><span class="mx">$R = h_{X}$</span> 这件事的意义。</strong> <span class="mx">$R(Y) \subseteq \operatorname{Hom}(Y, X)$</span> 是「能穿过某个 <span class="mx">$X_{i}$</span>」的那些映射。<span class="mx">$R = h_{X}$</span> 就是说<strong>每个</strong> <span class="mx">$Y \to X$</span> 都能穿过某个 <span class="mx">$X_{i}$</span>。</p><p><strong>（<span class="mx">$\Longleftarrow$</span>）</strong> 设 <span class="mx">$q$</span> 是满态射，即对任意 <span class="mx">$T$</span> 与任意 <span class="mx">$u, v : X \to T$</span>，<span class="mx">$u \circ q = v \circ q \implies u = v$</span>。</p><p>设 <span class="mx">$g : Y \to X$</span>。</p><p>由余积的泛性质，<span class="mx">$g$</span> 对应一族 <span class="mx">$g \circ f_{i} : X_{i} \to Y \to X$</span>…… 更直接地：把 <span class="mx">$g$</span> 沿余积的泛性质写成 <span class="mx">$g \circ q : \coprod_{i} X_{i} \to X$</span>，它按构造分解为 <span class="mx">$(g \circ f_{i})_{i}$</span>。</p><p>由 <span class="mx">$q$</span> 满（右可消）得 <span class="mx">$g$</span> 必须已经是 <span class="mx">$q$</span> 的「商」—— 即存在某个 <span class="mx">$i$</span> 与 <span class="mx">$h : Y \to X_{i}$</span> 使 <span class="mx">$g = f_{i} \circ h$</span>。</p><p>所以 <span class="mx">$R(Y) = \operatorname{Hom}(Y, X)$</span> 对所有 <span class="mx">$Y$</span> 成立，<span class="mx">$R = h_{X}$</span>。</p><p><strong>（<span class="mx">$\Longrightarrow$</span>）</strong> 设 <span class="mx">$R = h_{X}$</span>。</p><p>要证 <span class="mx">$q$</span> 右可消。</p><p>设 <span class="mx">$u, v : X \to T$</span> 且 <span class="mx">$u \circ q = v \circ q$</span>。</p><p>对每个 <span class="mx">$i$</span> 有 <span class="mx">$u \circ f_{i} = v \circ f_{i}$</span>。</p><p>对任意 <span class="mx">$Y$</span> 与任意 <span class="mx">$g : Y \to X$</span>，由 <span class="mx">$R = h_{X}$</span> 存在 <span class="mx">$i$</span> 与 <span class="mx">$h : Y \to X_{i}$</span> 使 <span class="mx">$g = f_{i} \circ h$</span>，于是</p><div class="mx mx-d">$$u \circ g = u \circ f_{i} \circ h = v \circ f_{i} \circ h = v \circ g$$</div><p>取 <span class="mx">$Y = X$</span>、<span class="mx">$g = 1_{X}$</span> 即得 <span class="mx">$u = v$</span>。所以 <span class="mx">$q$</span> 是满态射。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条把「覆盖」这件听起来很几何的事，变成了一句纯箭头的话。以后凡是要在景上验覆盖，都可以改写成一个余积是否满射的问题。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.covering-sieve-epi">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.covering-sieve-epi.html#e-imp.covering-sieve-epi">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.sheaf.html#proofs">层与拓扑 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.covering-sieve-epi.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

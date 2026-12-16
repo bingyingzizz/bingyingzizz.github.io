@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模素数有原根： 且总和相等 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：阶整除 Euler 函数 ⟹ 模素数有原根。设 p 素， G = 𝔽p^× ， |G| = p-1 。对每个 d mid p-1 ，记 ψ(d) := #{g ∈ G : ord(g) = d} 。 ① 分段互斥：每个 g 的阶由 thm.order-divides-phi 必整…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-primitive-root.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.quadratic.html#proofs">二次剩余与原根</a><span class="sep">›</span><span aria-current="page">imp.nt-primitive-root</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-primitive-root</code></p>
+  <h1>模素数有原根：<span class="mx">$\psi(d) \le \varphi(d)$</span> 且总和相等</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.order-divides-phi.html">阶整除 Euler 函数</a> <span class="op">⟹</span> <a href="../nodes/thm.primitive-root-exists.html">模素数有原根</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.order-divides-phi.html">阶整除 Euler 函数</a> <span class="an-en" lang="en">The order divides the totient</span> <code>thm.order-divides-phi</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gcd(a, n) = 1$</span>。则 <span class="mx">$\operatorname{ord}_{n}(a) \mid \varphi(n)$</span>；特别地 <span class="mx">$a^{\varphi(n)} \equiv 1 \pmod n$</span>（Euler 定理）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.primitive-root-exists.html">模素数有原根</a> <span class="an-en" lang="en">A primitive root exists modulo a prime</span> <code>thm.primitive-root-exists</code>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是素数。则单位群 <span class="mx">$\mathbb{F}_{p}^{\times} = (\mathbb{Z}/p\mathbb{Z})^{\times}$</span> 是 <span class="mx">$p-1$</span> 阶循环群；它的生成元叫模 <span class="mx">$p$</span> 的<strong>原根</strong>，共有 <span class="mx">$\varphi(p-1)$</span> 个。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$p$</span> 素，<span class="mx">$G = \mathbb{F}_{p}^{\times}$</span>，<span class="mx">$|G| = p-1$</span>。对每个 <span class="mx">$d \mid p-1$</span>，记 <span class="mx">$\psi(d) := \#\{g \in G : \operatorname{ord}(g) = d\}$</span>。</p><p><strong>① 分段互斥</strong>：每个 <span class="mx">$g$</span> 的阶由 <a class="pn-xlink" data-xlink="thm.order-divides-phi" href="#" title="thm.order-divides-phi">阶整除 Euler 函数</a> 必整除 <span class="mx">$p-1$</span>，故 <span class="mx">$\sum_{d \mid p-1}\psi(d) = p-1$</span>。</p><p><strong>② 另一侧</strong>：<span class="mx">$\sum_{d \mid p-1}\varphi(d) = p-1$</span>（经典恒等式，由「按 <span class="mx">$\gcd(k, p-1)$</span> 分类」可得）。</p><p><strong>③ <span class="mx">$\psi(d) \le \varphi(d)$</span></strong>：若 <span class="mx">$\psi(d) = 0$</span> 显然。</p><p>否则取阶为 <span class="mx">$d$</span> 的 <span class="mx">$g$</span>，则 <span class="mx">$g^{t}$</span>（<span class="mx">$1 \le t \le d$</span>）全部互异，其中阶恰为 <span class="mx">$d$</span> 的恰是 <span class="mx">$\gcd(t, d) = 1$</span> 的那些，共 <span class="mx">$\varphi(d)$</span> 个 —— 所以阶为 <span class="mx">$d$</span> 的元素不超过 <span class="mx">$\varphi(d)$</span> 个。</p><p><strong>④ 收尾</strong>：<span class="mx">$\sum \psi(d) = \sum \varphi(d)$</span> 且逐项 <span class="mx">$\psi(d) \le \varphi(d)$</span>，故每项相等；特别地 <span class="mx">$\psi(p-1) = \varphi(p-1) &gt; 0$</span>。存在阶为 <span class="mx">$p-1$</span> 的元素 —— 即原根，共 <span class="mx">$\varphi(p-1)$</span> 个。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-primitive-root">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.primitive-root-exists.html#e-imp.nt-primitive-root">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.quadratic.html#proofs">二次剩余与原根 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-primitive-root.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

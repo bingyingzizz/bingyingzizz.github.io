@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内射性逐层抬起链映射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：内射对象的判据 + 投射 / 内射对象 ⟹ 内射消解之间的提升。比较定理要从 F^0 逐层造出 F^n+1 : I^n+1 → J^n+1 使 Fd = dF 。 第 0 层： M ↪ I^0 是单射，复合 M → N → J^0 由 J^0 的内射性（def.projective…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/def-link.injl-injective.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">def-link.injl-injective</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>def-link.injl-injective</code></p>
+  <h1>内射性逐层抬起链映射</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.injective-criterion.html">内射对象的判据</a> <span class="op">+</span> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">⟹</span> <a href="../nodes/prop.injective-resolution-lift.html">内射消解之间的提升</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.injective-criterion.html">内射对象的判据</a> <span class="an-en" lang="en">Injective criterion</span> <code>prop.injective-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$I \in \mathcal{A}$</span>。下列等价：</p><ol><li value="1"><span class="mx">$I$</span> 是<strong>内射对象</strong>；</li><li value="2">每个单态射 <span class="mx">$I \rightarrowtail M$</span> 都有<strong>收缩</strong> <span class="mx">$M \to I$</span>；</li><li value="3">函子 <span class="mx">$\operatorname{Hom}_{\mathcal{A}}(-, I)$</span> <strong>正合</strong>；</li><li value="4">每个短正合列 <span class="mx">$0 \to I \to M \to M'' \to 0$</span> 都<strong>分裂</strong>。</li></ol><p>进一步：若 <span class="mx">$0 \to M' \to M \to M'' \to 0$</span> 正合且 <span class="mx">$M'$</span> 内射，则</p><p><span class="mx">$M$</span> <strong>内射</strong> <span class="mx">$\iff M\prime\prime$</span> <strong>内射</strong></p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="an-en" lang="en">Projective and Injective Objects</span> <code>def.projective-object</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 中对象 <span class="mx">$P$</span> 叫<strong>投射的</strong>，如果函子 <span class="mx">$h_{P} = \operatorname{Hom}_{\mathcal{C}}(P, -)$</span> <strong>保持满态射</strong>。对偶地，<span class="mx">$I$</span> 叫<strong>内射的</strong>，如果 <span class="mx">$h^{I}$</span> 把单态射送到满态射。</p><p>展开成提升条件就是：对每个满态射 <span class="mx">$A \twoheadrightarrow B$</span> 与每个 <span class="mx">$P \to B$</span>，都存在提升 <span class="mx">$P \to A$</span> 使三角形交换：</p><div class="mx mx-d">$$\begin{array}{ccc} &amp; P &amp; \\ \swarrow &amp; \downarrow &amp; \searrow \\ A &amp; \twoheadrightarrow &amp; B \end{array}$$</div><p>对偶地，<span class="mx">$I$</span> 内射说的是每个 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$A \to I$</span> 都能延拓成 <span class="mx">$B \to I$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.injective-resolution-lift.html">内射消解之间的提升</a> <span class="an-en" lang="en">Lifting Maps to Injective Resolutions</span> <code>prop.injective-resolution-lift</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$I^{\bullet} \to M$</span>、<span class="mx">$J^{\bullet} \to N$</span> 是 <span class="mx">$\mathcal{C}^{+}(\mathcal{A})$</span> 中的<strong>内射消解</strong>（<span class="mx">$I^{n}$</span>、<span class="mx">$J^{n}$</span> 内射、有界下方、拟同构于 <span class="mx">$M$</span>、<span class="mx">$N$</span>）。</p><p>则对每个态射 <span class="mx">$f : M \to N$</span>：</p><ol><li value="1"><strong>存在</strong>复形态射 <span class="mx">$F : I^{\bullet} \to J^{\bullet}$</span> 提升 <span class="mx">$f$</span>（即诱导 <span class="mx">$H^{0}(F) = f$</span>）；</li><li value="2">任何两个这样的提升<strong>同伦</strong>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>比较定理要从 <span class="mx">$F^{0}$</span> 逐层造出 <span class="mx">$F^{n+1} : I^{n+1} \to J^{n+1}$</span> 使 <span class="mx">$Fd = dF$</span>。 第 <span class="mx">$0$</span> 层：<span class="mx">$M \hookrightarrow I^{0}$</span> 是单射，复合 <span class="mx">$M \to N \to J^{0}$</span> 由 <span class="mx">$J^{0}$</span> 的内射性（<a class="pn-xlink" data-xlink="def.projective-object" href="#" title="def.projective-object">投射 / 内射对象</a>）抬成 <span class="mx">$F^{0}$</span>。 归纳步同理：障碍映射 <span class="mx">$I^{n+1} \to J^{n+1}$</span> 沿单射 <span class="mx">$I^{n} \hookrightarrow I^{n+1}$</span> 抬起，用的正是 <a class="pn-xlink" data-xlink="prop.injective-criterion" href="#" title="prop.injective-criterion">内射对象的判据</a> 的抬起性质。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>提升的每一步都靠内射对象抬起映射（判据见 <a class="pn-xlink" data-xlink="prop.injective-criterion" href="#" title="prop.injective-criterion">内射对象的判据</a>）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=def-link.injl-injective">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.injective-resolution-lift.html#e-def-link.injl-injective">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="def-link.injl-injective.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

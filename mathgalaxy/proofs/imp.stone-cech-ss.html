@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>-有界零调 那一片真的可算 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Stone 满射的 Čech 复形 1-有界零调 ⟹ Stonean 上 Breen–Deligne 的谱序列。谱序列的 E1 项是 H^q(M^s × S, N) 。要把它算出来，需要一条能从 S 上「一层层剥」的复形 —— 用的正是 Stone 满射 S0 ↠ S 的增广 Če…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.stone-cech-ss.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.ss.html#proofs">Breen–Deligne 谱序列</a><span class="sep">›</span><span aria-current="page">imp.stone-cech-ss</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.stone-cech-ss</code></p>
+  <h1><span class="mx">$1$</span>-有界零调 <span class="mx">$\implies$</span> <span class="mx">$E_{1}$</span> 那一片真的可算</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a> <span class="op">⟹</span> <a href="../nodes/prop.breen-deligne-ss-stonean.html">Stonean 上 Breen–Deligne 的谱序列</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.stone-cech-1-bounded.html">Stone 满射的 Čech 复形 1-有界零调</a> <span class="an-en" lang="en">The Augmented Čech Complex of a Stone Surjection Is 1-Bounded Acyclic</span> <code>lem.stone-cech-1-bounded</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是半范数阿贝尔群，<span class="mx">$S_{0} \twoheadrightarrow S$</span> 是 <strong>Stone 空间之间的满射</strong>。则增广 Čech 复形</p><div class="mx mx-d">$$\check{C}^{\bullet}\bigl((S_{0} \to S)^{+},\ M\bigr)$$</div><p>是 <strong><span class="mx">$1$</span>-有界零调</strong>的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.breen-deligne-ss-stonean.html">Stonean 上 Breen–Deligne 的谱序列</a> <span class="an-en" lang="en">The Breen–Deligne Spectral Sequence on Stonean Spaces</span> <code>prop.breen-deligne-ss-stonean</code>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是凝聚态阿贝尔群，<span class="mx">$S$</span> 是 <strong>Stonean 空间</strong>。则有自然谱序列</p><div class="mx mx-d">$$E^{p,q}_{1} = \bigoplus_{i=1}^{r_{p}} H^{q}\bigl(M^{s_{p,i}} \times S,\ N\bigr) \implies \operatorname{Ext}^{p+q}_{\mathbb{Z}}(M, N)(S).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>谱序列的 <span class="mx">$E_{1}$</span> 项是 <span class="mx">$H^{q}(M^{s} \times S,\ N)$</span>。要把它算出来，需要一条能从 <span class="mx">$S$</span> 上「一层层剥」的复形 —— 用的正是 Stone 满射 <span class="mx">$S_{0} \twoheadrightarrow S$</span> 的增广 Čech 复形。</p><p><span class="mx">$1$</span>-有界零调保证这条复形在 <span class="mx">$q &gt; 0$</span> 的部分有正确的零调性、<span class="mx">$q = 0$</span> 的部分给出截面，于是每一项都能被压成「<span class="mx">$M^{s}$</span> 上的同调 + <span class="mx">$S$</span> 上的截面」，<span class="mx">$E_{1}$</span> 页才真的可算。</p><p>⚠ <strong>骨架说明</strong>：本图没有收 <span class="mx">$1$</span>-有界零调的证明（它是 Clausen–Scholze 讲义里对半范数复形的一整套估计），这里只把它当<strong>输入</strong>用。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.stone-cech-ss">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.breen-deligne-ss-stonean.html#e-imp.stone-cech-ss">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.ss.html#proofs">Breen–Deligne 谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.stone-cech-ss.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

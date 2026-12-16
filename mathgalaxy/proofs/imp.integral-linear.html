@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>振幅判据 线性与区间可加 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可积的振幅判据 ⟹ 积分的线性与区间可加。振幅的次可加性：在同一区间 I 上， ω(f + g) ≤ ω(f) + ω(g) ， ω(cf) = |c| ω(f) （因为 sup(f + g) ≤ sup f + sup g 、 inf(f + g) ≥ inf f + inf g…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.integral-linear.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.riemann.html#proofs">Riemann 积分</a><span class="sep">›</span><span aria-current="page">imp.integral-linear</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.integral-linear</code></p>
+  <h1>振幅判据 <span class="mx">$\implies$</span> 线性与区间可加</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> <span class="op">⟹</span> <a href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> <span class="an-en" lang="en">Riemann Criterion for Integrability</span> <code>thm.riemann-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。则 <span class="mx">$f$</span> 可积，当且仅当对每个 <span class="mx">$\varepsilon &gt; 0$</span> 都存在分割 <span class="mx">$P$</span> 使</p><div class="mx mx-d">$$U(f, P) - L(f, P) = \sum_{i} \omega_i\,\Delta x_i &lt; \varepsilon$$</div><p>（<span class="mx">$\omega_i$</span> 是 <span class="mx">$f$</span> 在第 <span class="mx">$i$</span> 段上的振幅。）并且此时两种定义（标记和极限 / Darboux 确界）给出的积分值相同。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a> <span class="an-en" lang="en">Linearity and Additivity of the Integral</span> <code>prop.integral-linear</code>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在 <span class="mx">$[a, b]$</span> 上可积，<span class="mx">$c \in \mathbb{R}$</span>。则 <span class="mx">$f + g$</span> 与 <span class="mx">$cf$</span> 都可积，且</p><div class="mx mx-d">$$\int_a^b (f + g) = \int_a^b f + \int_a^b g, \qquad \int_a^b cf = c\int_a^b f$$</div><p>并且对 <span class="mx">$a &lt; c &lt; b$</span>：<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上可积，当且仅当它在 <span class="mx">$[a, c]$</span> 与 <span class="mx">$[c, b]$</span> 上分别可积，此时</p><div class="mx mx-d">$$\int_a^b f = \int_a^c f + \int_c^b f$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>振幅的次可加性</strong>：在同一区间 <span class="mx">$I$</span> 上，<span class="mx">$\omega(f + g) \le \omega(f) + \omega(g)$</span>，<span class="mx">$\omega(cf) = |c|\,\omega(f)$</span>（因为 <span class="mx">$\sup(f + g) \le \sup f + \sup g$</span>、<span class="mx">$\inf(f + g) \ge \inf f + \inf g$</span>）。</p><ol><li value="1">设 <span class="mx">$f, g$</span> 可积。</li></ol><p>给定 <span class="mx">$\varepsilon &gt; 0$</span>，取分割 <span class="mx">$P_f$</span> 使 <span class="mx">$\sum \omega(f)\Delta x &lt; \varepsilon / 2$</span>，<span class="mx">$P_g$</span> 同理；</p><p>令 <span class="mx">$P = P_f \cup P_g$</span>，加细不增振幅和，于是 <span class="mx">$\sum \omega(f + g)\Delta x \le \sum \omega(f)\Delta x + \sum \omega(g)\Delta x &lt; \varepsilon$</span>。</p><p>故 <span class="mx">$f + g$</span> 可积。</p><ol><li value="2">值的关系 <span class="mx">$\int (f + g) = \int f + \int g$</span>：在同一分割上，<span class="mx">$L(f,P) + L(g,P) \le L(f+g,P) \le U(f+g,P) \le U(f,P) + U(g,P)$</span>，令分割变细即得。</li><li value="3">数乘同理（<span class="mx">$\omega(cf) = |c|\omega(f)$</span>，值的关系由 <span class="mx">$U(cf,P) = cU(f,P)$</span> 当 <span class="mx">$c \ge 0$</span>、<span class="mx">$c &lt; 0$</span> 时互换上下的角色）。</li><li value="4"><strong>区间可加</strong>：设 <span class="mx">$P$</span> 是 <span class="mx">$[a, b]$</span> 的分割，取 <span class="mx">$c$</span> 为分割点，则 <span class="mx">$P$</span> 分裂成 <span class="mx">$[a, c]$</span> 与 <span class="mx">$[c, b]$</span> 的分割，<span class="mx">$U(f, P) = U_{[a,c]}(f) + U_{[c,b]}(f)$</span>（<span class="mx">$L$</span> 同）。</li></ol><p>由振幅判据，一侧的振幅和可以任意小当且仅当两侧都可以，故可积性等价；</p><p>取极限得 <span class="mx">$\int_a^b f = \int_a^c f + \int_c^b f$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「振幅的次可加性」是这一整包的主引擎：可积性的一切运算性质（和、数乘、乘积、区间可加）都是它的推论。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.integral-linear">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.integral-linear.html#e-imp.integral-linear">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.riemann.html#proofs">Riemann 积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.integral-linear.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.finite-integral-consequences · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：非负可测函数类 + 零集与完备 + 有限 / σ-有限 / 半有限 ⟹ 积分有限的后果。证明。 设 f ∈ L^+ 、 ∫ f &lt; ∞ 。 {f = +∞} 是零集：若 μ({f = ∞}) 0 ，则对每个 n…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.finite-integral-consequences.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.integral.html#proofs">积分</a><span class="sep">›</span><span aria-current="page">imp.finite-integral-consequences</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.finite-integral-consequences</code></p>
+  <h1><a href="../nodes/def.lplus.html">非负可测函数类</a> <span class="op">+</span> <a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">+</span> <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <span class="op">⟹</span> <a href="../nodes/prop.finite-integral-consequences.html">积分有限的后果</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.lplus.html">非负可测函数类</a> <span class="op">+</span> <a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">+</span> <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <span class="op">⟹</span> <a href="../nodes/prop.finite-integral-consequences.html">积分有限的后果</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lplus.html">非负可测函数类</a> <span class="an-en" lang="en">The class of non-negative measurable functions</span> <code>def.lplus</code>
+  <div class="an-stm"><p>固定测度空间 <span class="mx">$(X, \mathcal{M}, \mu )$</span>。记 <span class="mx">$L^+$</span> 为取值在<strong>扩充</strong>非负实数里的<strong>可测</strong>函数全体：</p><p><span class="mx">$L^+ := \{ f : X \to [0, +\infty] : f$</span> <strong>可测</strong> <span class="mx">$\}$</span></p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.null-set.html">零集与完备</a> <span class="an-en" lang="en">Null set</span> <code>def.null-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间，<span class="mx">$E \in \mathcal{M}$</span>。</p><p>若 <span class="mx">$\mu(E) = 0$</span>，则称 <span class="mx">$E$</span> 是 <strong><span class="mx">$\mu$</span>零集</strong>（<span class="mx">$\mu -null set$</span>）。</p><p>若<strong>零集的每个子集都可测</strong>：</p><div class="mx mx-d">$$\forall E \in \mathcal{M}, \forall F \subseteq E : \mu(E) = 0 \implies F \in \mathcal{M}$$</div><p>则称 <span class="mx">$\mu$</span>（或这个测度空间）<strong>完备</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <span class="an-en" lang="en">Sigma-finite</span> <code>def.measure-space</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间。</p><ul><li><strong>有限</strong>：<span class="mx">$\mu(X) &lt; \infty$</span></li><li><strong><span class="mx">$\sigma$</span>有限</strong>：<span class="mx">$X$</span> 能写成可数个测度有限的集合之并：<span class="mx">$X = \bigcup_{j=1}^{\infty} E_j, \quad  \mu(E_j) &lt; \infty$</span></li><li><strong>半有限</strong>：每个无穷测度的集合里都藏着正有限测度的子集：</li></ul><div class="mx mx-d">$$\forall E \in \mathcal{M}, \mu(E) = \infty \implies \exists F \subseteq E, F \in \mathcal{M}, 0 &lt; \mu(F) &lt; \infty$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.finite-integral-consequences.html">积分有限的后果</a> <span class="an-en" lang="en">Consequences of a finite integral</span> <code>prop.finite-integral-consequences</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^+$</span> 且 <span class="mx">$\int f &lt; \infty$</span>。则</p><ul><li><span class="mx">$\{x : f(x) = \infty\}$</span> 是零集；</li><li><span class="mx">$\{x : f(x) &gt; 0\}$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>的（即它是可数个有限测度集之并）。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 设 <span class="mx">$f \in L^{+}$</span>、<span class="mx">$\int f &lt; \infty$</span>。</p><ul><li><strong><span class="mx">$\{f = +\infty\}$</span> 是零集</strong>：若 <span class="mx">$\mu(\{f = \infty\}) &gt; 0$</span>，则对每个 <span class="mx">$n$</span> 有 <span class="mx">$n\,\chi_{\{f=\infty\}} \le f$</span>，故 <span class="mx">$\int f \ge n\,\mu(\{f=\infty\}) \to \infty$</span>，与 <span class="mx">$\int f &lt; \infty$</span> 矛盾 ✓。</li><li><strong><span class="mx">$\{f &gt; 0\}$</span> 是 <span class="mx">$\sigma$</span> 有限</strong>：</li></ul><div class="mx mx-d">$$\{f &gt; 0\} = \bigcup_{n \ge 1}\bigl\{f &gt; \tfrac1n\bigr\},$$</div><p>而由 <span class="mx">$\frac1n\chi_{\{f&gt;1/n\}} \le f$</span> 得 <span class="mx">$\mu(\{f &gt; 1/n\}) \le n\int f &lt; \infty$</span>，所以这是一族可数多个<strong>有限测度</strong>集之并，即 <span class="mx">$\sigma$</span> 有限 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.finite-integral-consequences">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.finite-integral-consequences.html#e-imp.finite-integral-consequences">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.integral.html#proofs">积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.finite-integral-consequences.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

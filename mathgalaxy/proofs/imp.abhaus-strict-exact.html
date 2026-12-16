@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.abhaus-strict-exact · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：拓扑阿贝尔群 + 核与余核 + 一般正合列 ⟹ Hausdorff 拓扑阿贝尔群的核与余核。证明。 1. 核是 f 与 0 的等化子；在拓扑阿贝尔群里等化子就是 {x : f(x) = 0} 配子空间拓扑（ f 连续而 N 是 Hausdorff，所以这个集合闭）✓。 余核是余等化…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.abhaus-strict-exact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.topo.html#proofs">拓扑阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.abhaus-strict-exact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.abhaus-strict-exact</code></p>
+  <h1><a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="op">+</span> <a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">⟹</span> <a href="../nodes/prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="op">+</span> <a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">⟹</span> <a href="../nodes/prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> <span class="an-en" lang="en">Topological abelian group</span> <code>def.topo-ab-group</code>
+  <div class="an-stm"><p><strong>拓扑阿贝尔群</strong> <span class="mx">$(M, +, \tau)$</span> 是一个<strong>阿贝尔群</strong> <span class="mx">$M$</span> 连带一个拓扑 <span class="mx">$\tau$</span>，使运算连续：</p><div class="mx mx-d">$$+ : M \times M \longrightarrow M, \qquad - : M \longrightarrow M.$$</div><p>两个拓扑阿贝尔群之间的<strong>连续同态</strong>记作</p><div class="mx mx-d">$$C_{\mathbb{Z}}(M, N) \;\subseteq\; C(M, N),$$</div><p>右边带<strong>紧开拓扑</strong>，左边取<strong>子空间拓扑</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="an-en" lang="en">Kernel and Cokernel</span> <code>def.kernel-cokernel</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是（预）加法范畴，<span class="mx">$f : M \to N$</span>。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="an-en" lang="en">Exact sequence</span> <code>def.exact-sequence</code>
+  <div class="an-stm"><p>设</p><div class="mx mx-d">$$\cdots \longrightarrow M^{n-1} \xrightarrow{\ d^{n-1}\ } M^{n} \xrightarrow{\ d^{n}\ } M^{n+1} \longrightarrow \cdots$$</div><p>是阿贝尔范畴中的复形（<span class="mx">$d^{n} \circ d^{n-1} = 0$</span>）。称它在 <span class="mx">$M^{n}$</span> 处<strong>正合</strong>，如果</p><div class="mx mx-d">$$\operatorname{im}(d^{n-1}) = \ker(d^{n}).$$</div><p>处处正合的复形叫<strong>正合列</strong>。特别地，<strong>短正合列</strong></p><div class="mx mx-d">$$0 \longrightarrow M' \xrightarrow{\ f\ } M \xrightarrow{\ g\ } M'' \longrightarrow 0$$</div><p>意思是：<span class="mx">$f$</span> 是单态射、<span class="mx">$g$</span> 是满态射，且 <span class="mx">$\operatorname{im}(f) = \ker(g)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.abhaus-strict-exact.html">Hausdorff 拓扑阿贝尔群的核与余核</a> <span class="an-en" lang="en">Kernels and cokernels in Hausdorff topological abelian groups</span> <code>prop.abhaus-strict-exact</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathbf{AbHaus}$</span> 是 <strong>Hausdorff 拓扑阿贝尔群</strong>（态射取连续同态）的范畴。则</p><ol><li value="1">对连续同态 <span class="mx">$f : M \to N$</span>：<span class="mx">$\ker f = f^{-1}(0)$</span>（带子空间拓扑），<span class="mx">$\operatorname{coker} f = N/\overline{f(M)}$</span>（带商拓扑）；</li><li value="2">连续同态是核 <span class="mx">$\iff$</span> 它是<strong>到闭子群上的同胚嵌入</strong>；是余核 <span class="mx">$\iff$</span> 它是<strong>开满射</strong>；</li><li value="3">列 <span class="mx">$0 \to M' \xrightarrow{\varphi} M \xrightarrow{\psi} M'' \to 0$</span> <strong>严格正合</strong> <span class="mx">$\iff$</span> 它作为抽象阿贝尔群正合、且 <span class="mx">$\varphi$</span> 是闭嵌入、<span class="mx">$\psi$</span> 是开满射。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong>1.</strong> 核是 <span class="mx">$f$</span> 与 <span class="mx">$0$</span> 的等化子；在拓扑阿贝尔群里等化子就是 <span class="mx">$\{x : f(x) = 0\}$</span> 配<strong>子空间拓扑</strong>（<span class="mx">$f$</span> 连续而 <span class="mx">$N$</span> 是 Hausdorff，所以这个集合闭）✓。</p><p>余核是余等化子：<span class="mx">$\mathbf{AbHaus}$</span> 里的商必须仍然 Hausdorff，而 <span class="mx">$N/f(M)$</span> 只有在 <span class="mx">$f(M)$</span> <strong>闭</strong>时才 Hausdorff，故余等化子只能是 <span class="mx">$N/\overline{f(M)}$</span>（带商拓扑）✓ —— 一般连续同态的像<strong>不必闭</strong>（<span class="mx">$\mathbb{Z}^{\mathrm{disc}} \to \mathbb{Z}^{\mathrm{coarse}}$</span> 的像稠密而不闭），所以闭包不能省；</p><p>像已经闭时就退化成 <span class="mx">$N/f(M)$</span> ✓。 <strong>2.</strong> 「核」是带子空间拓扑的那个等化子，所以它作为映射必然是到闭子群上的同胚嵌入 ✓；反过来，闭嵌入 <span class="mx">$\varphi : M' \to M$</span> 恰好是 <span class="mx">$\varphi$</span> 与 <span class="mx">$0$</span> 的等化子（等化子带的就是子空间拓扑，像闭保证商/余核那边也对）✓。</p><p>余核那条同理：商映射是开满射 ✓，反之开满射正是它自己核的余等化子 ✓ —— 「开」不能省：<span class="mx">$\mathbb{Z}^{\mathrm{disc}} \to \mathbb{Z}^{\mathrm{coarse}}$</span> 满，但不是余核。 <strong>3.</strong> 若列严格正合，则 <span class="mx">$\varphi$</span> 实现 <span class="mx">$\ker\psi$</span>、<span class="mx">$\psi$</span> 实现 <span class="mx">$\operatorname{coker}\varphi$</span>，由 2 得 <span class="mx">$\varphi$</span> 闭嵌入、<span class="mx">$\psi$</span> 开满射 ✓。</p><p>反过来，若作为抽象群正合、且 <span class="mx">$\varphi$</span> 闭嵌入、<span class="mx">$\psi$</span> 开满射，则 <span class="mx">$\varphi$</span> 与「<span class="mx">$\psi^{-1}(0)$</span> 带子空间拓扑」一致、<span class="mx">$\psi$</span> 与「商去 <span class="mx">$\overline{\varphi(M)}$</span>」一致，而 <span class="mx">$\varphi(M)$</span> 闭、故就是商去像 ✓。</p><p>于是这条列是核-余核列，即严格正合 ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.abhaus-strict-exact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.abhaus-strict-exact.html#e-imp.abhaus-strict-exact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.topo.html#proofs">拓扑阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.abhaus-strict-exact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>映射锥 三角可旋转、可延拓 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：映射锥 + 导出三角 ⟹ 三角的旋转与延拓。旋转。 按定义，导出三角就是某个映射锥三角的同构像，而「旋转」在链同构下保持，所以只需对锥三角验证：设 M = M(f) ，三角是 K → L → M(f) → K[1] 。 要证 L → M(f) → K[1] → L[1] 导出。 把…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.triangle-rotation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.triangle-rotation</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.triangle-rotation</code></p>
+  <h1>映射锥 <span class="mx">$\implies$</span> 三角可旋转、可延拓</h1>
+  <p class="pf-rel big"><a href="../nodes/def.mapping-cone.html">映射锥</a> <span class="op">+</span> <a href="../nodes/def.distinguished-triangle.html">导出三角</a> <span class="op">⟹</span> <a href="../nodes/prop.triangle-rotation.html">三角的旋转与延拓</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mapping-cone.html">映射锥</a> <span class="an-en" lang="en">Mapping cone</span> <code>def.mapping-cone</code>
+  <div class="an-stm"><p>态射 <span class="mx">$f : K \to L$</span> 的<strong>映射锥</strong>是复形</p><div class="mx mx-d">$$M(f)^{n} := K^{n+1} \oplus L^{n}, \qquad d^{n} := \begin{pmatrix} -d^{n+1} &amp; 0 \\ f^{n} &amp; d^{n} \end{pmatrix}$$</div><p>（矩阵按 <span class="mx">$K^{n+1} \oplus L^{n}$</span> 分块：左上取自 <span class="mx">$K$</span> 的微分，右下取自 <span class="mx">$L$</span> 的微分，左下是 <span class="mx">$f$</span> 的分量；<span class="mx">$d^{2} = 0$</span> 只要 <span class="mx">$f$</span> 与微分交换。）<span class="mx">$k$</span>-<strong>位移</strong> <span class="mx">$K[k]$</span> 取 <span class="mx">$K[k]^{n} := K^{n+k}$</span>，微分带符号 <span class="mx">$(-1)^{k} d^{n+k}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.distinguished-triangle.html">导出三角</a> <span class="an-en" lang="en">Distinguished Triangle</span> <code>def.distinguished-triangle</code>
+  <div class="an-stm"><p><span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中的<strong>导出三角</strong>是形状为</p><div class="mx mx-d">$$K \longrightarrow L \longrightarrow M \longrightarrow K[1]$$</div><p>的图。它叫<strong>导出的</strong>，如果它在 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中同构于某个映射锥三角</p><div class="mx mx-d">$$K \xrightarrow{\ f\ } L \longrightarrow M(f) \longrightarrow K[1]$$</div><p>三角之间的<strong>态射</strong>是一族映射 <span class="mx">$(u, v, w, u[1])$</span>，使所有方块交换。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.triangle-rotation.html">三角的旋转与延拓</a> <span class="an-en" lang="en">Rotation</span> <code>prop.triangle-rotation</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中：</p><ol><li value="1"><span class="mx">$K \xrightarrow{\ 1\ } K \to 0 \to K[1]$</span> 是导出三角；</li><li value="2"><strong>旋转</strong>：<span class="mx">$K \xrightarrow{\ f\ } L \xrightarrow{\ g\ } M \xrightarrow{\ h\ } K[1]$</span> 导出 <span class="mx">$\iff$</span> 旋转后的 <span class="mx">$L \xrightarrow{\ g\ } M \xrightarrow{\ h\ } K[1] \xrightarrow{\ -f[1]\ } L[1]$</span> 导出；</li></ol><ol><li value="3">任意 <span class="mx">$f : K \to L$</span> 都能（<strong>不唯一</strong>地）嵌入一个导出三角；</li><li value="4">导出三角之间的态射可以（<strong>不唯一</strong>地）延拓。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>旋转。</strong> 按定义，导出三角就是<strong>某个映射锥三角的同构像</strong>，而「旋转」在链同构下保持，所以只需对锥三角验证：设 <span class="mx">$M = M(f)$</span>，三角是 <span class="mx">$K \xrightarrow{\ f\ } L \to M(f) \to K[1]$</span>。</p><p>要证 <span class="mx">$L \to M(f) \to K[1] \xrightarrow{\ -f[1]\ } L[1]$</span> 导出。</p><p>把 <span class="mx">$g : L \to M(f)$</span> 取成含入 <span class="mx">$(0, 1)^{\mathrm{T}}$</span>，则它的映射锥是</p><div class="mx mx-d">$$M(g)^{n} = M(f)^{n+1} \oplus L^{n} = L^{n+2} \oplus K^{n+1} \oplus L^{n}$$</div><p>再消掉一个<strong>可缩直和项</strong>：锥里带着 <span class="mx">$L$</span> 的两次平移 <span class="mx">$L^{n+2}\oplus L^{n+1}$</span>，其中那一段的微分是恒等（可缩），消掉后剩下的正好是 <span class="mx">$K[1]$</span>。把这两步写成显式的链映射 <span class="mx">$\varphi : K[1] \to M(g)$</span> 与 <span class="mx">$\psi : M(g) \to K[1]$</span>，配上同伦 <span class="mx">$s$</span> 使 <span class="mx">$\psi\varphi \sim 1$</span>、<span class="mx">$\varphi\psi \sim 1$</span>，就得到两个三角在同伦范畴里同构，于是旋转后的三角也是导出的。</p><p>⚠️ <span class="mx">$\varphi, \psi, s$</span> 的矩阵本图<strong>没有逐项写出</strong>（<span class="mx">$3\times3$</span> 分块、带符号），这里只说明<strong>可以</strong>显式消去；细节属于「矩阵硬算」。∎</p><p><strong>反复旋转</strong>就得到整条长序列 <span class="mx">$\cdots \to K \to L \to M \to K[1] \to L[1] \to \cdots$</span>。∎</p><p><strong>延拓。</strong> 给定 <span class="mx">$f : K \to L$</span>，直接取三角 <span class="mx">$K \to L \to M(f) \to K[1]$</span> 即得第 3 条。</p><p>给定三角态射的左边两步 <span class="mx">$u : K' \to K''$</span>、<span class="mx">$v : L' \to L''$</span>，先把 <span class="mx">$f'$</span> 与 <span class="mx">$f''$</span> 都取成映射锥的形式。要造 <span class="mx">$w$</span>，令其矩阵形式为</p><div class="mx mx-d">$$w := \begin{pmatrix} s^{n+1} &amp; v^{n} \end{pmatrix} : K'^{n+1} \oplus L'^{n} \longrightarrow K''^{n+1} \oplus L''^{n}$$</div><p>其中 <span class="mx">$s$</span> 是 <span class="mx">$v \circ f' - f'' \circ u$</span> 的一个同伦（它零伦来自三角的交换性）。逐项验证 <span class="mx">$w \circ d = d \circ w$</span> 即可，这一步用到同伦方程本身。∎</p><p><strong>推论（映射锥唯一）。</strong> 在显式模型里，锥是 <span class="mx">$f$</span> 的<strong>函子性</strong>构造（复形 <span class="mx">$L\oplus K[1]$</span> 带微分 <span class="mx">$\mathrm{d} = \begin{pmatrix}\mathrm{d}_{L} &amp; f\\ 0 &amp; -\mathrm{d}_{K}\end{pmatrix}$</span>），所以同一条 <span class="mx">$f$</span> 只有一个锥 —— 唯一性在这里是<strong>构造出来的</strong>，不需要 9 引理。</p><p>⚠️ 但这是<strong>同构类</strong>意义上的唯一：锥的自同构一般不是恒等（见 <a class="pn-xlink" data-xlink="prop.triangle-rotation" href="#" title="prop.triangle-rotation">三角的旋转与延拓</a> 的注里那个 <span class="mx">$k^{2}[0]$</span> 的反例），所以「把 <span class="mx">$f$</span> 融入导出三角」确实<strong>不唯一</strong>。要从「两条三角都实现 <span class="mx">$f$</span>」推出第三步同伦等价，需要「前两步同伦等价 <span class="mx">$\implies$</span> 第三步同伦等价」——那正是下一条（9 引理），而它<strong>通常反过来用旋转来证</strong>，所以本图<strong>不拿它当本条的论据</strong>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明的模式很固定：<strong>先把三角摆成映射锥的样子，然后矩阵硬算</strong>。同伦范畴里所有三角的定理都是这么来的。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.triangle-rotation">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.triangle-rotation.html#e-imp.triangle-rotation">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.triangle-rotation.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

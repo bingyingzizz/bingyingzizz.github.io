@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>乘积测度与 Fubini（Product Measures and Fubini）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="乘积测度与 Fubini / Product Measures and Fubini：11 个概念。造出「一块块算」的办法：积 σ-代数 → 截口 → 乘积测度 → Fubini–Tonelli。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.product.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis-measure">实变函数</a><span class="sep">›</span><span aria-current="page">乘积测度与 Fubini</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1C86B0">
+  <p class="eyebrow">实变函数 · Functions of a Real Variable · 星团 cluster</p>
+  <h1>乘积测度与 Fubini <span lang="en">Product Measures and Fubini</span></h1>
+  <p class="lede">造出「一块块算」的办法：积 σ-代数 → 截口 → 乘积测度 → Fubini–Tonelli。</p>
+  <p class="at-meta"><code>analysis.product</code> · 11 个概念 concepts · 9 个证明页 proof pages ·
+    <a href="../#c=analysis.product">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.section">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.section.html">截口</a><span class="an-en" lang="en">Section</span><code>def.section</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E \subseteq X \times Y$</span>。对 <span class="mx">$x \in X$</span>、<span class="mx">$y \in Y$</span> 定义</p><div class="mx mx-d">$$E_x := \{y \in Y : (x, y) \in E\}$$</div><div class="mx mx-d">$$E^y := \{x \in X : (x, y) \in E\}$$</div><p>分别叫 <span class="mx">$E$</span> 在 <span class="mx">$x$</span> 处的<strong>纵截口</strong>与在 <span class="mx">$y$</span> 处的<strong>横截口</strong>。</p><p>类似地，对函数 <span class="mx">$f : X \times Y \to \mathbb{C}$</span> 定义</p><div class="mx mx-d">$$f_x(y) := f^y(x) := f(x, y)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.product.html">笛卡尔积存在</a> <a class="pf" href="../proofs/imp.product-section.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pair.html">有序对</a> · <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.product-sigma">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.product-sigma.html">积 σ-代数</a><span class="an-en" lang="en">Product sigma-algebra</span><code>def.product-sigma</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{ (X_\alpha , \mathcal{M}_\alpha ) \}_{\alpha \in A}$</span> 是一族可测空间，<span class="mx">$X = \prod_{\alpha \in A} X_\alpha$</span>，投影 <span class="mx">$\pi _\alpha : X \to X_\alpha$</span>。</p><p><strong>积 <span class="mx">$\sigma$</span>代数</strong>定义为</p><div class="mx mx-d">$$\otimes _{\alpha \in A} \mathcal{M}_\alpha := \mathcal{M}(\{ \pi _\alpha^{-1}(E_\alpha) : E_\alpha \in \mathcal{M}_\alpha, \alpha \in A \})$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.arbitrary-product.html">任意族笛卡尔积存在</a> · <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> · <a href="../nodes/def.sigma-algebra.html">σ-代数</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="prop.product-sigma-base">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.product-sigma-base.html">积 σ-代数的生成基</a><span class="an-en" lang="en">A generating base for the product sigma-algebra</span><code>prop.product-sigma-base</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设每个 <span class="mx">$\mathcal{M}_\alpha = \mathcal{M}(\mathcal{E}_\alpha )$</span>（即 <span class="mx">$\mathcal{M}_\alpha$</span> 由 <span class="mx">$\mathcal{E}_\alpha$</span> 生成）。令</p><div class="mx mx-d">$$\mathcal{F} = \{ \pi _\alpha^{-1}(E_\alpha) : E_\alpha \in \mathcal{E}_\alpha, \alpha \in A \}$$</div><p>则</p><div class="mx mx-d">$$\otimes _{\alpha \in A} \mathcal{M}_\alpha = \mathcal{M}(\mathcal{F})$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.product-sigma.html">积 σ-代数</a> · <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a></p>
+</li>
+<li class="an" id="prop.product-sigma-generated">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.product-sigma-generated.html">可数积的生成集</a><span class="an-en" lang="en">A generating set for a countable product</span><code>prop.product-sigma-generated</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>若指标集 <span class="mx">$A$</span> <strong>可数</strong>，则</p><div class="mx mx-d">$$\otimes _{\alpha \in A} \mathcal{M}_\alpha = \mathcal{M}(\{ \prod_{\alpha \in A} E_\alpha : E_\alpha \in \mathcal{M}_\alpha \})$$</div><p>即：可数积的 <span class="mx">$\sigma$</span>代数，恰好是由全体「矩形」生成的 <span class="mx">$\sigma$</span>代数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.product-sigma.html">积 σ-代数</a> <a class="pf" href="../proofs/imp.product-sigma-generated.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.product-sigma.html">积 σ-代数</a></p>
+</li>
+<li class="an" id="prop.section-measurable">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.section-measurable.html">截口可测</a><span class="an-en" lang="en">Sections of measurable sets and functions</span><code>prop.section-measurable</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p><strong>(a)</strong> 若 <span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span>，则对一切 <span class="mx">$x \in X$</span> 有 <span class="mx">$E_x \in \mathcal{N}$</span>，对一切 <span class="mx">$y \in Y$</span> 有 <span class="mx">$E^y \in \mathcal{M}$</span>。</p><p><strong>(b)</strong> 若 <span class="mx">$f$</span> 是 <span class="mx">$\mathcal{M} \otimes  \mathcal{N}$</span>-可测的，则对一切 <span class="mx">$x$</span> 有 <span class="mx">$f_x$</span> 是 <span class="mx">$\mathcal{N}$</span>-可测的，对一切 <span class="mx">$y$</span> 有 <span class="mx">$f^y$</span> 是 <span class="mx">$\mathcal{M}$</span>-可测的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.section.html">截口</a> <a class="pf" href="../proofs/imp.section-measurable.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.section.html">截口</a> · <a href="../nodes/def.measurable-function.html">可测函数</a> · <a href="../nodes/def.product-sigma.html">积 σ-代数</a></p>
+</li>
+<li class="an" id="cor.borel-product">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.borel-product.html">可数积的 Borel 代数</a><span class="an-en" lang="en">The Borel algebra of a countable product</span><code>cor.borel-product</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>若每个 <span class="mx">$X_j$</span> 都<strong>可分</strong>，则积 <span class="mx">$\sigma$</span>-代数与 Borel <span class="mx">$\sigma$</span>-代数重合：</p><p><span class="mx">$\bigotimes_{j=1}^{\infty} \mathfrak{B}_{X_j} = \mathfrak{B}_{X}$</span></p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.product-sigma.html">积 σ-代数</a> + <a href="../nodes/def.borel.html">Borel σ-代数</a> + <a href="../nodes/def.metric-space.html">距离空间</a> <a class="pf" href="../proofs/imp.borel-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.product-sigma.html">积 σ-代数</a> · <a href="../nodes/def.borel.html">Borel σ-代数</a> · <a href="../nodes/def.metric-space.html">距离空间</a></p>
+</li>
+<li class="an" id="def.product-measure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.product-measure.html">乘积测度</a><span class="an-en" lang="en">Product measure</span><code>def.product-measure</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 与 <span class="mx">$(Y, \mathcal{N}, \nu )$</span> 是测度空间。</p><p><strong>① 矩形</strong>：形如 <span class="mx">$A \times B$</span>（<span class="mx">$A \in \mathcal{M}$</span>，<span class="mx">$B \in \mathcal{N}$</span>）的集合叫（可测）矩形。全体矩形<strong>生成</strong> <span class="mx">$\mathcal{M} \otimes  \mathcal{N}$</span>。</p><p><strong>② 矩形上的预测度</strong>：令 <span class="mx">$\mathcal{A}$</span> 为<strong>矩形的有限不交并</strong>全体。对</p><div class="mx mx-d">$$E = \bigsqcup_{j=1}^{n} (A_j \times B_j)$$</div><p>定义</p><div class="mx mx-d">$$\mu_{0} (E) := \sum_{j=1}^{n} \mu(A_j) \nu(B_j)$$</div><p>则 <span class="mx">$\mu_{0}$</span> 是代数 <span class="mx">$\mathcal{A}$</span> 上的<strong>预测度</strong>。</p><p><strong>③ 扩张</strong>：<span class="mx">$\mu_{0}$</span> 诱导 <span class="mx">$X \times Y$</span> 上的外测度，限制在 <span class="mx">$\mathcal{M} \otimes  \mathcal{N}$</span> 上得到一个测度，记作</p><div class="mx mx-d">$$\mu \times \nu$$</div><p>即<strong>乘积测度</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.premeasure.html">预测度</a> + <a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <a class="pf" href="../proofs/imp.product-measure.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.premeasure.html">预测度</a> · <a href="../nodes/def.product-sigma.html">积 σ-代数</a> · <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.outer-measure.html">外测度</a></p>
+</li>
+<li class="an" id="prop.product-incomplete">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.product-incomplete.html">乘积测度通常不完备</a><span class="an-en" lang="en">Product measures are usually incomplete</span><code>prop.product-incomplete</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>即使 <span class="mx">$\mu$</span> 与 <span class="mx">$\nu$</span> 都<strong>完备</strong>，<span class="mx">$\mu \times \nu$</span> 也<strong>经常是不完备的</strong>：存在 <span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span> 使 <span class="mx">$\mu \times \nu(E) = 0$</span>，但 <span class="mx">$E$</span> 有子集不属于 <span class="mx">$\mathcal{M} \otimes  \mathcal{N}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.product-measure.html">乘积测度</a> <a class="pf" href="../proofs/imp.product-incomplete.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.product-measure-sections">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.product-measure-sections.html">乘积测度由截口给出</a><span class="an-en" lang="en">Product measure via sections</span><code>thm.product-measure-sections</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span>、<span class="mx">$(Y, \mathcal{N}, \nu )$</span> 都是 <strong><span class="mx">$\sigma$</span>有限</strong>的，<span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span>。则</p><ul><li><span class="mx">$x \mapsto \nu(E_x)$</span> 在 <span class="mx">$X$</span> 上可测；</li><li><span class="mx">$y \mapsto \mu(E^y)$</span> 在 <span class="mx">$Y$</span> 上可测；</li></ul><p>并且</p><div class="mx mx-d">$$\mu \times \nu(E) = \int_X \nu(E_x) d\mu(x) = \int_Y \mu(E^y) d\nu(y)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.monotone-class.html">单调类定理</a> + <a href="../nodes/prop.section-measurable.html">截口可测</a> <a class="pf" href="../proofs/imp.product-sections.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.monotone-class.html">单调类</a> · <a href="../nodes/def.product-measure.html">乘积测度</a></p>
+</li>
+<li class="an" id="thm.fubini-tonelli">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.fubini-tonelli.html">Fubini–Tonelli 定理</a><span class="an-en" lang="en">Fubini–Tonelli theorem</span><code>thm.fubini-tonelli</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span>、<span class="mx">$(Y, \mathcal{N}, \nu )$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>的测度空间。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.product-measure-sections.html">乘积测度由截口给出</a> + <a href="../nodes/thm.mct.html">单调收敛定理</a> <a class="pf" href="../proofs/imp.tonelli.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.section.html">截口</a> · <a href="../nodes/def.product-measure.html">乘积测度</a> · <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="thm.fubini-complete">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.fubini-complete.html">完备情形的 F–T</a><span class="an-en" lang="en">Fubini–Tonelli theorem in the complete case</span><code>thm.fubini-complete</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span>、<span class="mx">$(Y, \mathcal{N}, \nu )$</span> 都是<strong>完备</strong>的 <span class="mx">$\sigma$</span>有限测度空间，<span class="mx">$(X \times Y, \mathcal{L}, \lambda)$</span> 是</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.fubini-tonelli.html">Fubini–Tonelli 定理</a> + <a href="../nodes/thm.completion.html">完备化定理</a> + <a href="../nodes/prop.product-incomplete.html">乘积测度通常不完备</a> <a class="pf" href="../proofs/imp.fubini-complete.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.product-measure.html">乘积测度</a> · <a href="../nodes/def.null-set.html">零集与完备</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">9</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.product-measure.html">imp.product-measure</a> <span class="pf-rel"><a href="../nodes/def.premeasure.html">预测度</a> <span class="op">+</span> <a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="op">⟹</span> <a href="../nodes/def.product-measure.html">乘积测度</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.section-measurable.html">imp.section-measurable</a> <span class="pf-rel"><a href="../nodes/def.section.html">截口</a> <span class="op">⟹</span> <a href="../nodes/prop.section-measurable.html">截口可测</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.product-sections.html">imp.product-sections</a> <span class="pf-rel"><a href="../nodes/thm.monotone-class.html">单调类定理</a> <span class="op">+</span> <a href="../nodes/prop.section-measurable.html">截口可测</a> <span class="op">⟹</span> <a href="../nodes/thm.product-measure-sections.html">乘积测度由截口给出</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tonelli.html">imp.tonelli</a> <span class="pf-rel"><a href="../nodes/thm.product-measure-sections.html">乘积测度由截口给出</a> <span class="op">+</span> <a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">⟹</span> <a href="../nodes/thm.fubini-tonelli.html">Fubini–Tonelli 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fubini-complete.html">imp.fubini-complete</a> <span class="pf-rel"><a href="../nodes/thm.fubini-tonelli.html">Fubini–Tonelli 定理</a> <span class="op">+</span> <a href="../nodes/thm.completion.html">完备化定理</a> <span class="op">+</span> <a href="../nodes/prop.product-incomplete.html">乘积测度通常不完备</a> <span class="op">⟹</span> <a href="../nodes/thm.fubini-complete.html">完备情形的 F–T</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.product-incomplete.html">imp.product-incomplete</a> <span class="pf-rel"><a href="../nodes/def.product-measure.html">乘积测度</a> <span class="op">⟹</span> <a href="../nodes/prop.product-incomplete.html">乘积测度通常不完备</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.product-section.html">imp.product-section</a> <span class="pf-rel"><a href="../nodes/thm.product.html">笛卡尔积存在</a> <span class="op">⟹</span> <a href="../nodes/def.section.html">截口</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.borel-product.html">imp.borel-product</a> <span class="pf-rel"><a href="../nodes/def.product-sigma.html">积 σ-代数</a> <span class="op">+</span> <a href="../nodes/def.borel.html">Borel σ-代数</a> <span class="op">+</span> <a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/cor.borel-product.html">可数积的 Borel 代数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.product-sigma-generated.html">imp.product-sigma-generated</a> <span class="pf-rel"><a href="../nodes/def.product-sigma.html">积 σ-代数</a> <span class="op">⟹</span> <a href="../nodes/prop.product-sigma-generated.html">可数积的生成集</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.integral.html">← 积分</a><a href="./">目录 Atlas</a><a href="analysis.signed.html">符号测度与分解 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

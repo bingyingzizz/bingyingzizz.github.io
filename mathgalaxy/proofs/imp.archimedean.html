@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>完备性 阿基米德性质 + 稠密 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：ℝ 是完备有序域 ⟹ Archimedes 性质。设 K 是完备有序域（把 ℕ 、 ℤ 、 ℚ 按 1 生成的子域嵌进去看）。 (i) 自然数无上界。 反设 ℕ 在 K 中有上界。 由完备性， s := sup ℕ 存在。 s - 1 &lt; s ，故 s - 1 不是上界，于是存在…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.archimedean.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式</a><span class="sep">›</span><span aria-current="page">imp.archimedean</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.archimedean</code></p>
+  <h1>完备性 <span class="mx">$\implies$</span> 阿基米德性质 + <span class="mx">$\mathbb{Q}$</span> 稠密</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">⟹</span> <a href="../nodes/lem.archimedean.html">Archimedes 性质</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="an-en" lang="en">Least upper bound property</span> <code>thm.real-ordered-field</code>
+  <div class="an-stm"><p>上面构造出来的 <span class="mx">$(\mathbb{R}, +, \cdot, \le)$</span> 满足三组性质：</p><p><strong>(i) 域公理</strong>：<span class="mx">$(\mathbb{R}, +, \cdot)$</span> 是域 —— 加减乘除（除以非零元）都封闭，且有结合、交换、分配律；</p><p><strong>(ii) 序公理</strong>：<span class="mx">$\le$</span> 是全序，且与运算相容：</p><div class="mx mx-d">$$a \le b \implies a + c \le b + c, \qquad a \le b,\ 0 \le c \implies ac \le bc$$</div><p><strong>(iii) 完备性（确界原理）</strong>：<span class="mx">$\mathbb{R}$</span> 的<strong>每个非空有上界的子集都有上确界</strong>。</p><p>此外 <span class="mx">$\mathbb{Q}$</span> 的嵌入像在 <span class="mx">$\mathbb{R}$</span> 中<strong>稠密</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="an-en" lang="en">Archimedean</span> <code>lem.archimedean</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是一个<strong>完备有序域</strong>（比如 <span class="mx">$\mathbb{R}$</span>）。则：</p><p><strong>(i) 阿基米德性质</strong>：自然数在 <span class="mx">$K$</span> 中没有上界 ——</p><div class="mx mx-d">$$\forall x \in K,\ \exists n \in \mathbb{N} : n &gt; x$$</div><p><strong>(ii) <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中稠密</strong>：任意两个元素之间都夹着一个有理数 ——</p><div class="mx mx-d">$$\forall x, y \in K,\ x &lt; y \implies \exists q \in \mathbb{Q} : x &lt; q &lt; y$$</div><p>（这里的 <span class="mx">$\mathbb{Q}$</span> 指 <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中的嵌入像：<span class="mx">$1$</span> 在 <span class="mx">$K$</span> 中生成 <span class="mx">$\mathbb{Z}$</span>，再取分式得到 <span class="mx">$\mathbb{Q}$</span>。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$K$</span> 是完备有序域（把 <span class="mx">$\mathbb{N}$</span>、<span class="mx">$\mathbb{Z}$</span>、<span class="mx">$\mathbb{Q}$</span> 按 <span class="mx">$1$</span> 生成的子域嵌进去看）。</p><p><strong>(i) 自然数无上界。</strong> 反设 <span class="mx">$\mathbb{N}$</span> 在 <span class="mx">$K$</span> 中有上界。</p><p>由<strong>完备性</strong>，<span class="mx">$s := \sup \mathbb{N}$</span> 存在。</p><p><span class="mx">$s - 1 &lt; s$</span>，故 <span class="mx">$s - 1$</span> 不是上界，于是存在 <span class="mx">$n \in \mathbb{N}$</span> 使 <span class="mx">$n &gt; s - 1$</span>。</p><p>但那样 <span class="mx">$n + 1 &gt; s$</span>，而 <span class="mx">$n + 1 \in \mathbb{N}$</span> —— 与 <span class="mx">$s$</span> 是上界矛盾。</p><p>故</p><div class="mx mx-d">$$\forall x \in K, \exists n \in \mathbb{N}: n &gt; x$$</div><p>（顺带一句：若 <span class="mx">$x &gt; 0$</span>，把 <span class="mx">$n$</span> 换成 <span class="mx">$n + 1$</span> 还能保证 <span class="mx">$n \ge 1$</span>、<span class="mx">$1/n &lt; x$</span>。）</p><p><strong>(ii) <span class="mx">$\mathbb{Q}$</span> 稠密。</strong> 设 <span class="mx">$x &lt; y$</span>，则 <span class="mx">$y - x &gt; 0$</span>。由 (i)（取 <span class="mx">$x$</span> 换成 <span class="mx">$1/(y-x)$</span> 的用法）可取 <span class="mx">$n \in \mathbb{N}$</span>，<span class="mx">$n \ge 1$</span>，使</p><div class="mx mx-d">$$n (y - x) &gt; 1, \qquad \text{即}\quad \frac{1}{n} &lt; y - x$$</div><p>再对实数 <span class="mx">$nx$</span> 用一次 (i) 的整数版本：存在 <span class="mx">$m \in \mathbb{Z}$</span> 使</p><div class="mx mx-d">$$m \le nx &lt; m + 1$$</div><p>（「整数版本」：先用 (i) 取 <span class="mx">$k &gt; nx$</span>，再从 <span class="mx">$\{0, 1, \ldots, k\}$</span> 中取最小的使 <span class="mx">$\ge nx$</span> 的那个。）令 <span class="mx">$q := (m+1)/n \in \mathbb{Q}$</span>。则</p><ul><li><span class="mx">$q &gt; x$</span>：由 <span class="mx">$nx &lt; m + 1$</span> 两边除以 <span class="mx">$n &gt; 0$</span>；</li><li><span class="mx">$q &lt; y$</span>：由 <span class="mx">$q = \frac{m+1}{n} \le \frac{nx + 1}{n} = x + \frac{1}{n} &lt; x + (y - x) = y$</span>。</li></ul><p>故 <span class="mx">$x &lt; q &lt; y$</span>，<span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中稠密。<span class="mx">$\blacksquare$</span></p><blockquote>⭐ 注意 (i) 的证明只用了「<span class="mx">$\mathbb{N}$</span> 的每个元都有后继」与「上确界存在」这两件事 —— 这就是为什么<strong>完备性蕴含阿基米德性</strong>。</blockquote></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.archimedean">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.archimedean.html#e-imp.archimedean">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.archimedean.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

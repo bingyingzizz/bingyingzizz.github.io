@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐函数定理 正则值的原像是子流形 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：隐函数定理 ⟹ 正则值原像定理。设 c 是正则值、 x0 ∈ f^-1(c) 。要在 x0 附近把 f^-1(c) 写成图。 第一步：选主元。 Df(x0) 是 m × n 满秩矩阵，故有某个 m × m 子式非零。重排坐标使后 m 个坐标对应的子式非零（把 x 写成 (u, v)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.regular-value.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.regular-value</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.regular-value</code></p>
+  <h1>隐函数定理 <span class="mx">$\implies$</span> 正则值的原像是子流形</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="op">⟹</span> <a href="../nodes/thm.regular-value.html">正则值原像定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="an-en" lang="en">Implicit Function Theorem</span> <code>thm.implicit-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n} \times \mathbb{R}^{m}$</span> 开，<span class="mx">$F : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$(a, b) \in U$</span> 满足 <span class="mx">$F(a, b) = 0$</span>，且 <span class="mx">$D_y F(a, b)$</span> <strong>可逆</strong>：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.regular-value.html">正则值原像定理</a> <span class="an-en" lang="en">Regular Value Theorem</span> <code>thm.regular-value</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>（<span class="mx">$m \le n$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$c$</span> 是正则值、<span class="mx">$x_0 \in f^{-1}(c)$</span>。要在 <span class="mx">$x_0$</span> 附近把 <span class="mx">$f^{-1}(c)$</span> 写成图。</p><p><strong>第一步：选主元。</strong> <span class="mx">$Df(x_0)$</span> 是 <span class="mx">$m \times n$</span> 满秩矩阵，故有某个 <span class="mx">$m \times m$</span> 子式非零。重排坐标使<strong>后</strong> <span class="mx">$m$</span> 个坐标对应的子式非零（把 <span class="mx">$x$</span> 写成 <span class="mx">$(u, v) \in \mathbb{R}^{n-m} \times \mathbb{R}^{m}$</span>）。</p><p><strong>第二步：用隐函数定理解出 <span class="mx">$v$</span>。</strong> 令 <span class="mx">$F(u, v) := f(u, v) - c$</span>。</p><p>则 <span class="mx">$F(x_0) = 0$</span>，且 <span class="mx">$D_vF(x_0)$</span> 就是上一步那个可逆的 <span class="mx">$m \times m$</span> 块。</p><p>由隐函数定理，存在 <span class="mx">$u_0$</span> 的邻域 <span class="mx">$V$</span> 与唯一 <span class="mx">$C^{1}$</span> 映射 <span class="mx">$g : V \to \mathbb{R}^{m}$</span> 使 <span class="mx">$g(u_0) = v_0$</span> 且 <span class="mx">$F(u, g(u)) = 0$</span>。</p><p><strong>第三步：认出图。</strong> 由第二步，</p><div class="mx mx-d">$$f^{-1}(c) \cap (V \times \mathbb{R}^{m}) = \{(u, g(u)) : u \in V\}$$</div><p>右边是 <span class="mx">$C^{1}$</span> 函数的<strong>图</strong>，即 <span class="mx">$n - m$</span> 维子流形；而 <span class="mx">$x_0$</span> 是它的内点。<strong>每个</strong> <span class="mx">$x_0 \in f^{-1}(c)$</span> 都能这样处理，所以 <span class="mx">$f^{-1}(c)$</span> 是 <span class="mx">$n - m$</span> 维子流形。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 「子流形」在这里的操作定义就是「局部是 <span class="mx">$C^{1}$</span> 函数的图」—— 这条定理顺带说明了几件事等价：局部是图、局部由若干独立方程定义、局部同胚于开球。⚠ 结论里的 <span class="mx">$C^{1}$</span> 只用到 <span class="mx">$f \in C^{1}$</span>；要「光滑子流形」就把 <span class="mx">$f$</span> 提成 <span class="mx">$C^{\infty}$</span>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.regular-value">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.regular-value.html#e-imp.regular-value">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.regular-value.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

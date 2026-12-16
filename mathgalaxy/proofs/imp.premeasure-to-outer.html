@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>预测度 诱导的外测度 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：预测度 ⟹ 由预测度诱导外测度。设 A 是代数， μ 0 是 A 上的预测度。对 A ⊆ X 令 μ^(A) = inf { ∑j μ0(Ej) : Ej ∈ A, A ⊆ ⋃j Ej } ① 定义合理： A ⊆ X 且 X ∈ A ，所以总有覆盖，inf 是对非空集合取。 ② μ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.premeasure-to-outer.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.premeasure-to-outer</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.premeasure-to-outer</code></p>
+  <h1>预测度 <span class="mx">$\implies$</span> 诱导的外测度</h1>
+  <p class="pf-rel big"><a href="../nodes/def.premeasure.html">预测度</a> <span class="op">⟹</span> <a href="../nodes/prop.outer-measure-induced.html">由预测度诱导外测度</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.premeasure.html">预测度</a> <span class="an-en" lang="en">Premeasure</span> <code>def.premeasure</code>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{M}$</span> 只是一个<strong>环</strong>（不必是 <span class="mx">$\sigma$</span>代数），而 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> 仍满足测度的两条：</p><div class="mx mx-d">$$\mu(\emptyset) = 0, \quad E_j \cap E_k = \emptyset\ (j \ne k),\ \bigcup_j E_j \in \mathcal{M} \implies \mu\Bigl(\bigcup_j E_j\Bigr) = \sum_j \mu(E_j)$$</div><p>则称 <span class="mx">$\mu$</span> 是 <span class="mx">$\mathcal{M}$</span> 上的<strong>预测度</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.outer-measure-induced.html">由预测度诱导外测度</a> <span class="an-en" lang="en">Outer measure induced by a premeasure</span> <code>prop.outer-measure-induced</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{E} \subseteq \mathcal{P}(X)$</span>，<span class="mx">$\emptyset \in \mathcal{E}$</span>，<span class="mx">$X \in \mathcal{E}$</span>，<span class="mx">$\rho : \mathcal{E} \to [0, +\infty ]$</span> 满足 <span class="mx">$\rho (\emptyset ) = 0$</span>。</p><p>对 <span class="mx">$A \subseteq X$</span> 定义</p><div class="mx mx-d">$$\mu^*(A) := \inf \{ \sum_{j=1}^{\infty} \rho(E_j) : E_j \in \mathcal{E}, A \subseteq \bigcup_{j=1}^{\infty} E_j \}$$</div><p>（用 <span class="mx">$\mathcal{E}$</span> 中可数个集合覆盖 <span class="mx">$A$</span>，取下确界。）则 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的一个<strong>外测度</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\mathfrak{A}$</span> 是代数，<span class="mx">$\mu _{0}$</span> 是 <span class="mx">$\mathfrak{A}$</span> 上的预测度。对 <span class="mx">$A \subseteq X$</span> 令</p><div class="mx mx-d">$$\mu^*(A) = \inf \{ \sum_j \mu_0(E_j) : E_j \in \mathfrak{A}, A \subseteq \bigcup_j E_j \}$$</div><p><strong>① 定义合理</strong>：<span class="mx">$A \subseteq X$</span> 且 <span class="mx">$X \in \mathfrak{A}$</span>，所以总有覆盖，inf 是对非空集合取。</p><p><strong>② <span class="mx">$\mu^{*}(\emptyset ) = 0$</span></strong>：取 <span class="mx">$E_{1} = \emptyset$</span>、<span class="mx">$E_{2} = E_{3} = \cdots = \emptyset$</span>，则 <span class="mx">$\sum \mu _{0}(E_{j}) = 0$</span>，故 <span class="mx">$0 \le \mu^{*}(\emptyset ) \le 0$</span>。</p><p><strong>③ 单调</strong>：<span class="mx">$A \subseteq B$</span> 时，<span class="mx">$B$</span> 的每个覆盖也是 <span class="mx">$A$</span> 的覆盖，故 <span class="mx">$A$</span> 的下确界集合更大，<span class="mx">$\mu^{*}(A) \le \mu^{*}$</span>(B)。</p><p><strong>④ 可数次可加</strong>：设 <span class="mx">$A_{j} \subseteq X$</span>。若某个 <span class="mx">$\mu^{*}(A_{j}) = \infty$</span> 则不等式平凡；否则给定 <span class="mx">$\varepsilon &gt; 0$</span>，对每个 <span class="mx">$j$</span> 取 <span class="mx">$\mathfrak{A}$</span> 中的覆盖 <span class="mx">$\{E_{j,k}\}_{k}$</span> 使</p><div class="mx mx-d">$$\sum_k \mu_0(E_{j,k}) &lt; \mu^*(A_j) + (\varepsilon/2)^j$$</div><p>把 {E_{j,k}}_{j,k} 按 (j, k) 之外再用双射排成一列（可数个可数集之并仍可数），它是 <span class="mx">$\bigcup _{j} A_{j}$</span> 的一个覆盖，于是</p><div class="mx mx-d">$$\mu^*(\bigcup_j A_j) \le \sum_{j,k} \mu_0(E_{j,k}) \le \sum_j \mu^*(A_j) + \varepsilon$$</div><p>令 <span class="mx">$\varepsilon \to 0$</span> 即得。∎</p><p><span class="mx">$&gt;$</span> ⚠ ④ 的每一步都只需取<strong>一个</strong>覆盖 —— 这用的是 <span class="mx">$\mathbb{N}$</span> 上的可数选择（可以从自然数的良序性显式给出），不需要完整的 AC。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.premeasure-to-outer">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.outer-measure-induced.html#e-imp.premeasure-to-outer">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.premeasure-to-outer.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cech-section-vanishing · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：拓扑斯 + Čech 函子 + 阿贝尔层 ⟹ 带截面的覆盖上 Čech 零调。证明。 对每个 n ≥ -1 取 s^n := s ×X 1Xn : Xn ⟶ Xn+1 （ n = -1 时它就是 s 本身）。这是「沿截面把次数提高一格」的那一族映射，满足收缩同伦的恒等式 1Xn =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cech-section-vanishing.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.cech-section-vanishing</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cech-section-vanishing</code></p>
+  <h1><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="op">+</span> <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-section-vanishing.html">带截面的覆盖上 Čech 零调</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="op">+</span> <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-section-vanishing.html">带截面的覆盖上 Čech 零调</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.topos.html">拓扑斯</a> <span class="an-en" lang="en">Topos</span> <code>def.topos</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{T}$</span> 叫<strong>拓扑斯</strong>，如果</p><ol><li value="1">存在一个<strong>小</strong>的生成元集；</li><li value="2">有限极限存在；</li><li value="3">余积存在，并且是不交的、万有的（等价地说：所有余极限存在）；</li><li value="4">等价关系是有效的且万有的。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="an-en" lang="en">Čech Functor</span> <code>def.cech-functor</code>
+  <div class="an-stm"><p>景 <span class="mx">$\mathcal{C}$</span> 上的 <strong>Čech 函子</strong> <span class="mx">$\widehat{H}$</span> 定义在预层上：</p><div class="mx mx-d">$$\widehat{H}(T)(X) \;:=\; \varinjlim_{R \in J(X)} \operatorname{Hom}(R, T)$$</div><p>（因为 <span class="mx">$J(X)$</span> 是滤子，这是一个<strong>滤过余极限</strong>。）由 <span class="mx">$h_{X} \in J(X)$</span> 与 <span class="mx">$\operatorname{Hom}(h_{X}, T) \cong T(X)$</span>，得到自然映射 <span class="mx">$T \to \widehat{H}(T)$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <span class="an-en" lang="en">Abelian sheaf</span> <code>def.abelian-sheaf</code>
+  <div class="an-stm"><p>固定景 <span class="mx">$\mathcal{C}$</span>。记</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cech-section-vanishing.html">带截面的覆盖上 Čech 零调</a> <span class="an-en" lang="en">Covers with Sections Have Acyclic Čech Complexes</span> <code>prop.cech-section-vanishing</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$X_{0} \xrightarrow{\ p\ } X$</span> 是态射且<strong>有截面</strong> <span class="mx">$s$</span>（<span class="mx">$p s = 1_{X}$</span>）。记</p><div class="mx mx-d">$$X_{n} := X_{0} \times_{X} \cdots \times_{X} X_{0},$$</div><p>（共 <span class="mx">$n+1$</span> 个因子。）</p><p>则对 <span class="mx">$\mathcal{T}$</span> 中任何阿贝尔群 <span class="mx">$M$</span>，增广 Čech 复形 <span class="mx">$\check{C}^{\bullet}\bigl((X_{0} \to X)^{+}, M\bigr)$</span> 是<strong>同伦平凡</strong>的；特别地</p><div class="mx mx-d">$$\check{H}^{n}\bigl((X_{0} \to X),\ M\bigr) = 0 \qquad (n &gt; 0).$$</div><p>同伦的形状是 <span class="mx">$f \mapsto f \circ s^{n}$</span>，其中 <span class="mx">$s^{n} : X_{n} \to X_{n+1}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 对每个 <span class="mx">$n \ge -1$</span> 取</p><div class="mx mx-d">$$s^{n} := s \times_{X} 1_{X_{n}} : X_{n} \longrightarrow X_{n+1}$$</div><p>（<span class="mx">$n = -1$</span> 时它就是 <span class="mx">$s$</span> 本身）。这是「沿截面把次数提高一格」的那一族映射，满足收缩同伦的恒等式</p><div class="mx mx-d">$$1_{X_{n}} = s^{n+1} d_{n} + d_{n+1} s^{n}, \qquad d_{n} := \sum_{i=0}^{n}(-1)^{i} d^{n}_{i}$$</div><p>（把两边逐项展开成各面映射 <span class="mx">$d^{n}_{i}$</span> 的复合即可验证）✓。把 <span class="mx">$s^{n}$</span> 线性延拓到自由对象上，同一恒等式说明 <span class="mx">$\mathbb{Z}\cdot X^{+}_{\bullet}$</span> 上的恒等映射<strong>同伦于 0</strong> —— 即这个复形同伦平凡 ✓。 而 <span class="mx">$\check{C}^{\bullet} = \operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot X^{+}_{\bullet},\ M\bigr)$</span>，Hom 函子把同伦 <span class="mx">$(s^{n})$</span> 送到同伦 <span class="mx">$(\operatorname{Hom}(s^{n}, M))$</span>，故 Čech 复形也同伦平凡，正次数上同调为零 ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cech-section-vanishing">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cech-section-vanishing.html#e-imp.cech-section-vanishing">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cech-section-vanishing.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>坐标 + 线性 线性映射与矩阵一一对应 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：坐标 + 线性映射 + 矩阵 ⟹ 线性映射 ⟷ 矩阵。记 B = (v1, …, vn) 、 C = (w1, …, wm) 。 构造：给定 T ，它在每个基向量上的值 T(vj) ∈ W 有唯一坐标 (a1j, …, amj)^mathsfT ，排成矩阵 [T]B^C := (a…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.matrix-linear-map.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.matrix.html#proofs">矩阵与行列式</a><span class="sep">›</span><span aria-current="page">imp.matrix-linear-map</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.matrix-linear-map</code></p>
+  <h1>坐标 + 线性 <span class="mx">$\implies$</span> 线性映射与矩阵一一对应</h1>
+  <p class="pf-rel big"><a href="../nodes/def.coordinate.html">坐标</a> <span class="op">+</span> <a href="../nodes/def.linear-map.html">线性映射</a> <span class="op">+</span> <a href="../nodes/def.matrix.html">矩阵</a> <span class="op">⟹</span> <a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.coordinate.html">坐标</a> <span class="an-en" lang="en">Coordinates</span> <code>def.coordinate</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{B} = (v_1, \ldots, v_n)$</span> 是 <span class="mx">$V$</span> 的<strong>有序</strong>基（顺序算进去）。由「基」的定义，每个 <span class="mx">$v \in V$</span> 都能<strong>唯一</strong>地写成</p><div class="mx mx-d">$$v = c_1 v_1 + \cdots + c_n v_n, \qquad c_i \in K$$</div><p>把系数排成列</p><div class="mx mx-d">$$[v]_{\mathcal{B}} := \begin{pmatrix} c_1 \\ \vdots \\ c_n \end{pmatrix} \in K^{n}$$</div><p>叫 <span class="mx">$v$</span> 在基 <span class="mx">$\mathcal{B}$</span> 下的<strong>坐标</strong>。于是</p><div class="mx mx-d">$$v \mapsto [v]_{\mathcal{B}}$$</div><p>是 <span class="mx">$V \to K^{n}$</span> 的双射，而且是线性的（保持加法与数乘）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.linear-map.html">线性映射</a> <span class="an-en" lang="en">Linear map</span> <code>def.linear-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$V, W$</span> 是域 <span class="mx">$K$</span> 上的向量空间。映射 <span class="mx">$T : V \to W$</span> 叫 <strong><span class="mx">$K$</span>-线性的</strong>（或线性映射），当且仅当</p><div class="mx mx-d">$$T(u + v) = T(u) + T(v), \qquad T(cu) = c\,T(u)$$</div><p>对一切 <span class="mx">$u, v \in V$</span>、<span class="mx">$c \in K$</span> 成立。等价地：<span class="mx">$T(cu + v) = c\,T(u) + T(v)$</span>。</p><p>两个线性映射的<strong>和</strong>与<strong>数乘</strong>仍是线性映射，于是全体线性映射构成一个 <span class="mx">$K$</span>-向量空间，记</p><div class="mx mx-d">$$\operatorname{Hom}_K(V, W) := \{\, T : V \to W \ \text{linear} \,\}$$</div><p>复合 <span class="mx">$S \circ T$</span> 仍是线性的。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.matrix.html">矩阵</a> <span class="an-en" lang="en">Matrix</span> <code>def.matrix</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$m, n \ge 1$</span>。一个 <span class="mx">$m \times n$</span> 的<strong>矩阵</strong>是 <span class="mx">$K$</span> 中元素排成的长方形阵列</p><div class="mx mx-d">$$A = (a_{ij}) = \begin{pmatrix} a_{11} &amp; \cdots &amp; a_{1n} \\ \vdots &amp; &amp; \vdots \\ a_{m1} &amp; \cdots &amp; a_{mn} \end{pmatrix}, \qquad a_{ij} \in K$$</div><p>（<span class="mx">$i$</span> 是行指标、<span class="mx">$j$</span> 是列指标，都从 <span class="mx">$1$</span> 数起。）全体 <span class="mx">$m \times n$</span> 矩阵记 <span class="mx">$M_{m \times n}(K)$</span>，方阵记 <span class="mx">$M_n(K) := M_{n \times n}(K)$</span>。</p><p><span class="mx">$A$</span> 的第 <span class="mx">$j$</span> <strong>列</strong>是 <span class="mx">$K^{m}$</span> 中的列向量，第 <span class="mx">$i$</span> <strong>行</strong>是 <span class="mx">$K^{n}$</span> 中的行向量。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="an-en" lang="en">Linear maps and matrices</span> <code>thm.matrix-linear-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 有有序基 <span class="mx">$\mathcal{B} = (v_1, \ldots, v_n)$</span>、<span class="mx">$W$</span> 有有序基 <span class="mx">$\mathcal{C} = (w_1, \ldots, w_m)$</span>，都是有限维 <span class="mx">$K$</span>-向量空间。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$\mathcal{B} = (v_1, \ldots, v_n)$</span>、<span class="mx">$\mathcal{C} = (w_1, \ldots, w_m)$</span>。</p><p><strong>构造</strong>：给定 <span class="mx">$T$</span>，它在每个基向量上的值 <span class="mx">$T(v_j) \in W$</span> 有唯一坐标 <span class="mx">$(a_{1j}, \ldots, a_{mj})^{\mathsf{T}}$</span>，排成矩阵 <span class="mx">$[T]_{\mathcal{B}}^{\mathcal{C}} := (a_{ij})$</span>。</p><p><strong>反过来</strong>：给定矩阵 <span class="mx">$A = (a_{ij})$</span>，定义 <span class="mx">$T(v_j) := \sum_i a_{ij} w_i$</span>，再线性地延拓到整个 <span class="mx">$V$</span>（每个 <span class="mx">$v = \sum_j c_j v_j$</span> 令 <span class="mx">$T(v) := \sum_j c_j T(v_j)$</span>）。<strong>良定义</strong>：因为坐标 <span class="mx">$c_j$</span> 唯一（基的定义）。</p><p><strong>互逆</strong>：两个构造显然互相还原，故 <span class="mx">$T \mapsto [T]$</span> 是双射。</p><p><strong>线性</strong>：<span class="mx">$[T + cS]$</span> 的第 <span class="mx">$j$</span> 列 <span class="mx">$= (T + cS)(v_j)$</span> 的坐标 <span class="mx">$= T(v_j)$</span> 的坐标 <span class="mx">$+ c \cdot S(v_j)$</span> 的坐标 <span class="mx">$=$</span> 相应两列之和再加数乘。</p><p><strong>复合对应乘法</strong>：设 <span class="mx">$T : V \to W$</span>、<span class="mx">$S : W \to U$</span>，<span class="mx">$S$</span> 在 <span class="mx">$\mathcal{C}, \mathcal{E}$</span> 下的矩阵为 <span class="mx">$B$</span>、<span class="mx">$T$</span> 在 <span class="mx">$\mathcal{B}, \mathcal{C}$</span> 下的矩阵为 <span class="mx">$A$</span>。则</p><div class="mx mx-d">$$(S \circ T)(v_j) = S\Bigl( \sum_i a_{ij} w_i \Bigr) = \sum_i a_{ij} S(w_i) = \sum_i a_{ij} \sum_k b_{ki} u_k = \sum_k \Bigl( \sum_i b_{ki} a_{ij} \Bigr) u_k$$</div><p>括号里正是 <span class="mx">$(BA)_{kj}$</span>，故 <span class="mx">$[S \circ T] = BA$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「良定义」那一步用到了<strong>坐标的唯一性</strong>（即基的定义）。这正是整条定理的地基 —— 若基不是基，<span class="mx">$T$</span> 就定义不出来。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.matrix-linear-map">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.matrix-linear-map.html#e-imp.matrix-linear-map">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.matrix.html#proofs">矩阵与行列式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.matrix-linear-map.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

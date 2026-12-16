@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cg-equivalent-conditions · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧生成空间 + 商拓扑 ⟹ 紧生成空间的等价刻画。证明的走法。 (1) ⟺ (6) 是定义换一种说法：余极限就是「由全体映射决定」。 (6) ⟹ (2)：取 Y = ∐S → X S （沿所有连续映射 S → X ， S 紧 Hausdorff）。全体映射拼出 Y → X ，它显然…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cg-equivalent-conditions.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff</a><span class="sep">›</span><span aria-current="page">imp.cg-equivalent-conditions</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cg-equivalent-conditions</code> · <span class="sk">skeleton</span></p>
+  <h1><a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">+</span> <a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.cg-equivalent-conditions.html">紧生成空间的等价刻画</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">+</span> <a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.cg-equivalent-conditions.html">紧生成空间的等价刻画</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="an-en" lang="en">Compactly generated</span> <code>def.compactly-generated</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>紧生成的</strong>（也叫 <strong><span class="mx">$k$</span>-空间</strong>），如果它是紧 Hausdorff 空间的余极限。</p><p>等价地：<span class="mx">$X$</span> 的拓扑由「从紧 Hausdorff 空间进来的连续映射」完全决定 —— <span class="mx">$Y \subseteq X$</span> 是开（闭）集 <span class="mx">$\iff$</span> 对每个紧 Hausdorff 空间 <span class="mx">$S$</span> 与每个连续映射 <span class="mx">$f : S \to X$</span>，<span class="mx">$f^{-1}(Y)$</span> 在 <span class="mx">$S$</span> 中开（闭）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="an-en" lang="en">Quotient topology</span> <code>def.quotient-topology</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间，<span class="mx">$\pi : X \twoheadrightarrow Y$</span> 是满射。<span class="mx">$Y$</span> 上的<strong>商拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, V \subseteq Y : \pi^{-1}(V) \in \mathcal{T} \,\}$$</div><p>这是使 <span class="mx">$\pi$</span> 连续的最细拓扑；带这个拓扑的 <span class="mx">$Y$</span> 叫 <span class="mx">$X$</span> 的<strong>商空间</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cg-equivalent-conditions.html">紧生成空间的等价刻画</a> <span class="an-en" lang="en">Equivalent Characterizations of Compact Generation</span> <code>prop.cg-equivalent-conditions</code>
+  <div class="an-stm"><p>下面六条等价：</p><ol><li value="1"><span class="mx">$X$</span> 是紧生成的；</li><li value="2"><span class="mx">$X$</span> 是「紧 Hausdorff 空间的不交并」的商空间；</li><li value="3"><span class="mx">$X$</span> 是「局部紧 Hausdorff 空间」的商空间；</li><li value="4"><span class="mx">$Y \subseteq X$</span> 开 <span class="mx">$\iff$</span> 对每个从紧 Hausdorff 空间出发的连续 <span class="mx">$f : S \to X$</span>，<span class="mx">$f^{-1}(Y)$</span> 开；</li><li value="5"><span class="mx">$X \to Y$</span> 连续 <span class="mx">$\iff$</span> 对每个连续 <span class="mx">$f : S \to X$</span>，复合 <span class="mx">$S \to X \to Y$</span> 连续；</li><li value="6"><span class="mx">$X$</span> 是所有连续映射 <span class="mx">$S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff）的余极限。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明的走法。</strong> (1) <span class="mx">$\iff$</span> (6) 是定义换一种说法：余极限就是「由全体映射决定」。</p><ul><li>(6) <span class="mx">$\implies$</span> (2)：取 <span class="mx">$Y = \coprod_{S \to X} S$</span>（沿所有连续映射 <span class="mx">$S \to X$</span>，<span class="mx">$S$</span> 紧 Hausdorff）。全体映射拼出 <span class="mx">$Y \to X$</span>，它显然满 —— <strong>满的连续映射就是商映射</strong>。</li><li>(2) <span class="mx">$\implies$</span> (3)：紧 Hausdorff 空间本身局部紧。</li><li>(3) <span class="mx">$\implies$</span> (1)：商映射 <span class="mx">$Z \twoheadrightarrow X$</span>（<span class="mx">$Z$</span> 局部紧 Hausdorff）把 <span class="mx">$Z$</span> 的紧生成性传下去 —— 商是余极限，而余极限的余极限还是余极限。</li><li>(4) <span class="mx">$\iff$</span> (1)：这是「由映射决定拓扑」的逐字翻译：用 <span class="mx">$S$</span> 是紧空间这一条，把 <span class="mx">$f^{-1}(Y)$</span> 的开性从 <span class="mx">$f(S)$</span> 拉回到 <span class="mx">$S$</span> 上。</li><li>(5) <span class="mx">$\iff$</span> (4)：把「<span class="mx">$X \to Y$</span> 连续」按定义展开成「开集的原像开」，再用 (4) 换成紧 Hausdorff 空间上的检验。</li></ul></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>骨架：六条等价按方向给出的证明是路线图；各方向用到的泛性质（尤其 (2)=&gt; 商泛性质与 (6) 余极限存在性）未逐步展开，细节见节点注。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cg-equivalent-conditions">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cg-equivalent-conditions.html#e-imp.cg-equivalent-conditions">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cg-equivalent-conditions.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

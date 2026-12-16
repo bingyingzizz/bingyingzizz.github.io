@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>群与代数表示（Group and Algebra Representations）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="群与代数表示 / Group and Algebra Representations：48 个概念。造出「让代数作用在向量空间上」这套机器：表示 ⇔ 模 → 子表示 / 商 / 直和 / 张量 / 对偶 → 不可约与半单 → Schur 引理 → 半单代数的 Wedderburn–Artin 结构 → 有限群的特…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.representation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">群与代数表示</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>群与代数表示 <span lang="en">Group and Algebra Representations</span></h1>
+  <p class="lede">造出「让代数作用在向量空间上」这套机器：表示 ⇔ 模 → 子表示 / 商 / 直和 / 张量 / 对偶 → 不可约与半单 → **Schur 引理** → 半单代数的 Wedderburn–Artin 结构 → 有限群的**特征标**与正交关系 → **Maschke 定理**与群代数的 Wedderburn 分解 → **Krull–Schmidt**。核心一句话：**线性作用就是模，半单就是能拆成不可约直和**。</p>
+  <p class="at-meta"><code>algebra.representation</code> · 48 个概念 concepts · 25 个证明页 proof pages ·
+    <a href="../#c=algebra.representation">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.algebra-over-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.algebra-over-ring.html">环上的代数</a><span class="an-en" lang="en">Algebra over a Ring</span><code>def.algebra-over-ring</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是有单位元的交换环。<span class="mx">$R$</span>-代数是一个 <span class="mx">$R$</span>-模 <span class="mx">$A$</span> 连同 <span class="mx">$R$</span>-双线性乘法 <span class="mx">$A\times A\to A$</span>，<span class="mx">$(x,y)\mapsto xy$</span>。若乘法满足结合律，称 <span class="mx">$A$</span> 为结合代数；若存在 <span class="mx">$1_A\in A$</span> 使 <span class="mx">$1_Ax=x1_A=x$</span>，称 <span class="mx">$A$</span> 为含幺代数。含幺结合 <span class="mx">$R$</span>-代数与保乘法、保单位的 <span class="mx">$R$</span>-线性映射构成范畴 <span class="mx">$\mathrm{Alg}_R^{\mathrm{uni}}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.group-ring.html">群环</a></p>
+</li>
+<li class="an" id="def.division-algebra">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.division-algebra.html">除法代数</a><span class="an-en" lang="en">Division Algebra</span><code>def.division-algebra</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p><span class="mx">$F$</span> 上的除法代数是一个含幺 <span class="mx">$F$</span>-代数 <span class="mx">$D$</span>（不假定交换），其中每个非零元素可逆；等价地，<span class="mx">$D$</span> 是作为 <span class="mx">$F$</span>-代数的除环。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.vector-space.html">向量空间</a> · <a href="../nodes/def.algebra-over-ring.html">环上的代数</a></p>
+</li>
+<li class="an" id="def.simple-algebra">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simple-algebra.html">单代数</a><span class="an-en" lang="en">Simple Algebra</span><code>def.simple-algebra</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>非零代数 <span class="mx">$A$</span> 称为单代数，若它只有 <span class="mx">$0$</span> 与 <span class="mx">$A$</span> 两个双边理想。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.ideal.html">理想</a></p>
+</li>
+<li class="an" id="thm.jacobson-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.jacobson-criterion.html">Jacobson 根判定半单</a><span class="an-en" lang="en">Semisimplicity via the Jacobson Radical</span><code>thm.jacobson-criterion</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>有限维 <span class="mx">$F$</span>-代数 <span class="mx">$A$</span> 半单当且仅当 <span class="mx">$J(A)=0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.jacobson-radical.html">Jacobson 根</a> + <a href="../nodes/def.semisimple-representation.html">半单表示</a> + <a href="../nodes/def.irreducible-representation.html">不可约表示</a> + <a href="../nodes/prop.semisimple-subquotient.html">半单表示的子与商</a> <a class="pf" href="../proofs/imp.jacobson.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebra-over-ring.html">环上的代数</a></p>
+</li>
+<li class="an" id="def.class-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.class-function.html">类函数</a><span class="an-en" lang="en">Class Function</span><code>def.class-function</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>函数 <span class="mx">$f:G\to F$</span> 称为类函数，若对所有 <span class="mx">$g,h\in G$</span> 有 <span class="mx">$f(hgh^{-1})=f(g)$</span>；等价地，<span class="mx">$f$</span> 在共轭类上为常数。群特征标是类函数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-character.html">群特征标</a> <a class="pf" href="../proofs/imp.gchar-cf.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/def.centralizer.html">中心化子</a></p>
+</li>
+<li class="an" id="def.algebra-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.algebra-representation.html">代数的线性表示</a><span class="an-en" lang="en">Linear Representation of an Algebra</span><code>def.algebra-representation</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺结合 <span class="mx">$F$</span>-代数。<span class="mx">$A$</span> 的线性表示是一对 <span class="mx">$(M,\theta)$</span>，其中 <span class="mx">$M$</span> 是 <span class="mx">$F$</span>-向量空间，<span class="mx">$\theta:A\to\operatorname{End}_F(M)$</span> 是代数同态（不要求 <span class="mx">$\theta(1_A)=\operatorname{id}_M$</span>）。若附加 <span class="mx">$\theta(1_A)=\operatorname{id}_M$</span>，称含幺表示；此时令 <span class="mx">$a\cdot m=\theta(a)(m)$</span>，含幺表示与左 <span class="mx">$A$</span>-模一一对应。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebra-over-ring.html">环上的代数</a> · <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.vector-space.html">向量空间</a> · <a href="../nodes/def.module-category.html">模范畴</a></p>
+</li>
+<li class="an" id="def.direct-sum-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.direct-sum-representation.html">表示的直和</a><span class="an-en" lang="en">Direct Sum of Representations</span><code>def.direct-sum-representation</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>给定 <span class="mx">$A$</span> 的表示 <span class="mx">$V_1,\ldots,V_n$</span>，直和 <span class="mx">$V_1\oplus\cdots\oplus V_n$</span> 上取分量作用 <span class="mx">$a(v_1,\ldots,v_n)=(av_1,\ldots,av_n)$</span>；它是 <span class="mx">$\mathrm{Rep}_A$</span> 中的双积。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.direct-sum.html">直和与补空间</a> · <a href="../nodes/def.algebra-representation.html">代数的线性表示</a></p>
+</li>
+<li class="an" id="def.dual-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dual-representation.html">对偶表示</a><span class="an-en" lang="en">Dual Representation</span><code>def.dual-representation</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\theta)$</span> 是 <span class="mx">$A$</span> 的表示。对偶空间 <span class="mx">$V^*=\operatorname{Hom}_F(V,F)$</span> 上取 <span class="mx">$\theta^*(a)\ell=\ell\circ\theta(a)$</span>。由于 <span class="mx">$\theta^*(ab)=\theta^*(b)\theta^*(a)$</span>，<span class="mx">$V^*$</span> 是反代数 <span class="mx">$A^{\mathrm{op}}$</span> 的表示，一般不是 <span class="mx">$A$</span> 的表示。对群表示，<span class="mx">$\rho^*(g)=\rho(g^{-1})^T$</span> 使 <span class="mx">$V^*$</span> 成为 <span class="mx">$G$</span> 的表示。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.dual-space.html">对偶空间</a> · <a href="../nodes/def.algebra-representation.html">代数的线性表示</a></p>
+</li>
+<li class="an" id="def.group-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-representation.html">有限群表示</a><span class="an-en" lang="en">Representation of a Finite Group</span><code>def.group-representation</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群。<span class="mx">$G$</span> 在 <span class="mx">$F$</span> 上的表示是一对 <span class="mx">$(V,\rho)$</span>，其中 <span class="mx">$V$</span> 是 <span class="mx">$F$</span>-向量空间，<span class="mx">$\rho:G\to GL(V)$</span> 是群同态。它等价于 <span class="mx">$V$</span> 上的含幺左 <span class="mx">$F[G]$</span>-模结构；因此 <span class="mx">$G$</span> 的表示与群代数 <span class="mx">$F[G]$</span> 的含幺表示相同。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.vector-space.html">向量空间</a> · <a href="../nodes/def.group-ring.html">群环</a> · <a href="../nodes/def.g-module.html">群模</a> · <a href="../nodes/def.algebra-representation.html">代数的线性表示</a> · <a href="../nodes/def.group-action.html">群作用</a></p>
+</li>
+<li class="an" id="def.representation-annihilator">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.representation-annihilator.html">表示的零化子</a><span class="an-en" lang="en">Annihilator of a Representation</span><code>def.representation-annihilator</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$A$</span> 的表示 <span class="mx">$V$</span>，定义 <span class="mx">$\operatorname{Ann}(V)=\{a\in A: aV=0\}$</span>。它是 <span class="mx">$A$</span> 的双边理想，等于代数同态 <span class="mx">$\theta:A\to\operatorname{End}_F(V)$</span> 的核；若 <span class="mx">$\operatorname{Ann}(V)=0$</span> 则称 <span class="mx">$V$</span> 忠实。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebra-representation.html">代数的线性表示</a> · <a href="../nodes/def.ideal.html">理想</a></p>
+</li>
+<li class="an" id="def.representation-morphism">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.representation-morphism.html">表示同态</a><span class="an-en" lang="en">Morphism of Representations</span><code>def.representation-morphism</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\theta)$</span>、<span class="mx">$(W,\varphi)$</span> 是 <span class="mx">$A$</span> 的表示。<span class="mx">$A$</span>-线性映射（ intertwiner）是 <span class="mx">$F$</span>-线性映射 <span class="mx">$h:V\to W$</span>，满足对所有 <span class="mx">$a\in A$</span>、<span class="mx">$v\in V$</span> 有 <span class="mx">$h(\theta(a)v)=\varphi(a)h(v)$</span>。以这些态射构成范畴 <span class="mx">$\mathrm{Rep}_A$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebra-representation.html">代数的线性表示</a> · <a href="../nodes/def.module-hom.html">模同态</a> · <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="def.subrepresentation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.subrepresentation.html">子表示</a><span class="an-en" lang="en">Subrepresentation</span><code>def.subrepresentation</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>子空间 <span class="mx">$W\subseteq V$</span> 称为子表示，若对所有 <span class="mx">$a\in A$</span> 有 <span class="mx">$\theta(a)W\subseteq W$</span>；此时 <span class="mx">$\theta$</span> 限制为 <span class="mx">$W$</span> 上的表示。对群表示即对所有 <span class="mx">$g\in G$</span> 有 <span class="mx">$\rho(g)W\subseteq W$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebra-representation.html">代数的线性表示</a> · <a href="../nodes/def.invariant-subspace.html">不变子空间</a></p>
+</li>
+<li class="an" id="def.indecomposable-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.indecomposable-representation.html">不可分解表示</a><span class="an-en" lang="en">Indecomposable Representation</span><code>def.indecomposable-representation</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>非零表示 <span class="mx">$V$</span> 称为不可分解，若由子表示写成 <span class="mx">$V=W_1\oplus W_2$</span> 时必有 <span class="mx">$W_1=0$</span> 或 <span class="mx">$W_2=0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.irreducible-representation.html">不可约表示</a> <a class="pf" href="../proofs/imp.irr-indec.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> · <a href="../nodes/def.subrepresentation.html">子表示</a></p>
+</li>
+<li class="an" id="def.irreducible-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.irreducible-representation.html">不可约表示</a><span class="an-en" lang="en">Irreducible Representation</span><code>def.irreducible-representation</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>非零表示 <span class="mx">$V$</span> 称为不可约（单）表示，若它只有 <span class="mx">$0$</span> 与 <span class="mx">$V$</span> 两个子表示。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subrepresentation.html">子表示</a></p>
+</li>
+<li class="an" id="def.quotient-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quotient-representation.html">商表示</a><span class="an-en" lang="en">Quotient Representation</span><code>def.quotient-representation</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$W\subseteq V$</span> 是子表示，商空间 <span class="mx">$V/W$</span> 上有良定义的表示作用 <span class="mx">$a(v+W)=av+W$</span>；商映射 <span class="mx">$V\to V/W$</span> 是 <span class="mx">$A$</span>-线性的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subrepresentation.html">子表示</a> · <a href="../nodes/def.quotient-module.html">商模</a></p>
+</li>
+<li class="an" id="def.tensor-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tensor-representation.html">张量积表示</a><span class="an-en" lang="en">Tensor Product Representation</span><code>def.tensor-representation</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\rho)$</span>、<span class="mx">$(W,\sigma)$</span> 是群 <span class="mx">$G$</span> 的表示。张量积 <span class="mx">$V\otimes_F W$</span> 上取作用 <span class="mx">$g(v\otimes w)=\rho(g)v\otimes\sigma(g)w$</span>，称为 <span class="mx">$G$</span> 的张量积表示。对一般 <span class="mx">$F$</span>-代数 <span class="mx">$A$</span>，需要代数同态 <span class="mx">$A\to A\otimes A$</span> 才能这样作用；群情形用的是对角。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-product-vs.html">张量积（向量空间）</a> · <a href="../nodes/def.group-representation.html">有限群表示</a></p>
+</li>
+<li class="an" id="ex.regular-representation">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.regular-representation.html">正则表示</a><span class="an-en" lang="en">Regular Representation</span><code>ex.regular-representation</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群。正则表示是 <span class="mx">$G$</span> 在 <span class="mx">$F[G]$</span> 上的左乘作用 <span class="mx">$\rho_{\mathrm{reg}}(g)(h)=gh$</span>，作为 <span class="mx">$F^G$</span> 上的置换表示。其特征标为 <span class="mx">$\chi_{\mathrm{reg}}(1)=|G|$</span>，且 <span class="mx">$g\ne1$</span> 时 <span class="mx">$\chi_{\mathrm{reg}}(g)=0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-ring.html">群环</a> · <a href="../nodes/def.group-representation.html">有限群表示</a></p>
+</li>
+<li class="an" id="prop.fitting-decomposition">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a><span class="an-en" lang="en">Fitting Decomposition</span><code>prop.fitting-decomposition</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f\in\operatorname{End}_A(V)$</span>，<span class="mx">$\dim V&lt;\infty$</span>。则 <span class="mx">$V=\operatorname{Im}(f^\infty)\oplus\operatorname{Ker}(f^\infty)$</span>，其中 <span class="mx">$\operatorname{Im}(f^\infty)=\bigcap_n\operatorname{Im}(f^n)$</span>，<span class="mx">$\operatorname{Ker}(f^\infty)=\bigcup_n\operatorname{Ker}(f^n)$</span>；<span class="mx">$f$</span> 在 <span class="mx">$\operatorname{Im}(f^\infty)$</span> 上是自同构，在 <span class="mx">$\operatorname{Ker}(f^\infty)$</span> 上幂零。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.representation-morphism.html">表示同态</a> + <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> <a class="pf" href="../proofs/imp.fitting.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.indecomposable-endomorphism">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a><span class="an-en" lang="en">Endomorphisms of an Indecomposable Representation</span><code>cor.indecomposable-endomorphism</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维不可分解表示。则每个 <span class="mx">$f\in\operatorname{End}_A(V)$</span> 要么是自同构，要么幂零。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> + <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <a class="pf" href="../proofs/imp.indec-end.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.exterior-power-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.exterior-power-representation.html">外平方表示</a><span class="an-en" lang="en">Exterior Square Representation</span><code>def.exterior-power-representation</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\rho)$</span> 是群 <span class="mx">$G$</span> 的表示。外平方表示定义为商表示 <span class="mx">$\operatorname{Alt}^2V=(V\otimes V)/\langle v\otimes w+w\otimes v\rangle$</span>，<span class="mx">$G$</span> 通过 <span class="mx">$g(v\wedge w)=\rho(g)v\wedge\rho(g)w$</span> 作用。若 <span class="mx">$\operatorname{char}F\ne2$</span> 且 <span class="mx">$e_1,\ldots,e_n$</span> 是基，则 <span class="mx">$\{e_i\wedge e_j:1\le i&lt;j\le n\}$</span> 是基，维数为 <span class="mx">$n(n-1)/2$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-representation.html">张量积表示</a> · <a href="../nodes/def.algebra-representation.html">代数的线性表示</a></p>
+</li>
+<li class="an" id="def.jacobson-radical">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.jacobson-radical.html">Jacobson 根</a><span class="an-en" lang="en">Jacobson Radical</span><code>def.jacobson-radical</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>环 <span class="mx">$A$</span> 的 Jacobson 根 <span class="mx">$J(A)=\bigcap_{V}\operatorname{Ann}(V)$</span>，其中 <span class="mx">$V$</span> 取遍单左模；等价地，它等于所有极大左理想的交。它是双边理想。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.representation-annihilator.html">表示的零化子</a> · <a href="../nodes/def.irreducible-representation.html">不可约表示</a></p>
+</li>
+<li class="an" id="def.semisimple-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.semisimple-representation.html">半单表示</a><span class="an-en" lang="en">Semisimple Representation</span><code>def.semisimple-representation</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><span class="mx">$A$</span> 的表示 <span class="mx">$V$</span> 称为半单（完全可约），若它是若干不可约子表示的直和。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.irreducible-representation.html">不可约表示</a> · <a href="../nodes/def.direct-sum-representation.html">表示的直和</a></p>
+</li>
+<li class="an" id="def.symmetric-power-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.symmetric-power-representation.html">对称平方表示</a><span class="an-en" lang="en">Symmetric Square Representation</span><code>def.symmetric-power-representation</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\rho)$</span> 是群 <span class="mx">$G$</span> 的表示。对称平方表示定义为商表示 <span class="mx">$\operatorname{Sym}^2V=(V\otimes V)/\langle v\otimes w-w\otimes v\rangle$</span>，<span class="mx">$G$</span> 通过 <span class="mx">$g(vw)=\rho(g)v\,\rho(g)w$</span> 作用（<span class="mx">$vw$</span> 记 <span class="mx">$v\otimes w$</span> 的类）。若 <span class="mx">$e_1,\ldots,e_n$</span> 是 <span class="mx">$V$</span> 的基，则 <span class="mx">$\{e_ie_j:1\le i\le j\le n\}$</span> 是 <span class="mx">$\operatorname{Sym}^2V$</span> 的基。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-representation.html">张量积表示</a> · <a href="../nodes/def.algebra-representation.html">代数的线性表示</a></p>
+</li>
+<li class="an" id="lem.iso-factorization">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.iso-factorization.html">同构因子引理</a><span class="an-en" lang="en">Isomorphism Factorization Lemma</span><code>lem.iso-factorization</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V,W$</span> 是有限维不可分解表示，<span class="mx">$\alpha:W\to V$</span>、<span class="mx">$\beta:V\to W$</span> 是 <span class="mx">$A$</span>-线性映射，且 <span class="mx">$\alpha\circ\beta$</span> 是 <span class="mx">$V$</span> 的自同构。则 <span class="mx">$\alpha,\beta$</span> 是同构。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> + <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <a class="pf" href="../proofs/imp.iso-factor.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.schur-lemma">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.schur-lemma.html">Schur 引理</a><span class="an-en" lang="en">Schur lemma</span><code>thm.schur-lemma</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V_1,V_2$</span> 是 <span class="mx">$A$</span> 的不可约表示。任意非零 <span class="mx">$A$</span>-线性映射 <span class="mx">$h:V_1\to V_2$</span> 是同构；特别地，<span class="mx">$\operatorname{End}_A(V)$</span> 是除法代数。<span class="mx">$F$</span> 代数闭时的纯量结论见推论 cor.schur-scalar。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.irreducible-representation.html">不可约表示</a> · <a href="../nodes/def.representation-morphism.html">表示同态</a> · <a href="../nodes/def.division-algebra.html">除法代数</a></p>
+</li>
+<li class="an" id="lem.endomorphism-local">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.endomorphism-local.html">自同态环是局部环</a><span class="an-en" lang="en">Endomorphism ring is local</span><code>lem.endomorphism-local</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维不可分解表示。则 <span class="mx">$\operatorname{End}_A(V)$</span> 是局部环，其极大理想恰为幂零自同态全体。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> + <a href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a> <a class="pf" href="../proofs/imp.endomorphism-local.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> · <a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> · <a href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a></p>
+</li>
+<li class="an" id="thm.burnside-surjectivity">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.burnside-surjectivity.html">Burnside 满射性定理</a><span class="an-en" lang="en">Burnside Surjectivity Theorem</span><code>thm.burnside-surjectivity</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维半单 <span class="mx">$A$</span>-模，<span class="mx">$A'=\operatorname{End}_A(V)$</span>，<span class="mx">$A''=\operatorname{End}_{A'}(V)$</span>。自然映射 <span class="mx">$\Phi:A\to A''$</span>，<span class="mx">$a\mapsto(v\mapsto av)$</span>，是满射。等价地，对任意 <span class="mx">$f\in A''$</span> 与任意有限组 <span class="mx">$v_1,\ldots,v_n\in V$</span>，存在 <span class="mx">$a\in A$</span> 使 <span class="mx">$av_i=f(v_i)$</span> 对所有 <span class="mx">$i$</span> 成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.semisimple-representation.html">半单表示</a> + <a href="../nodes/def.representation-morphism.html">表示同态</a> + <a href="../nodes/def.subrepresentation.html">子表示</a> + <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> <a class="pf" href="../proofs/imp.burnside.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.maschke">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.maschke.html">Maschke 定理</a><span class="an-en" lang="en">Maschke theorem</span><code>thm.maschke</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$F$</span> 是域且 <span class="mx">$\operatorname{char}F\nmid|G|$</span>。则群代数 <span class="mx">$F[G]$</span> 半单；等价地，<span class="mx">$G$</span> 的每个有限维表示都半单（完全可约）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-representation.html">有限群表示</a> + <a href="../nodes/def.semisimple-representation.html">半单表示</a> + <a href="../nodes/def.quotient-representation.html">商表示</a> <a class="pf" href="../proofs/imp.maschke.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subrepresentation.html">子表示</a></p>
+</li>
+<li class="an" id="thm.semisimple-characterizations">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.semisimple-characterizations.html">半单表示的等价刻画</a><span class="an-en" lang="en">Characterizations of Semisimple Representations</span><code>thm.semisimple-characterizations</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$A$</span> 的有限维表示 <span class="mx">$V$</span>，下列条件等价：(1) <span class="mx">$V$</span> 半单；(2) <span class="mx">$V$</span> 是不可约子表示的和；(3) 每个子表示 <span class="mx">$W\subseteq V$</span> 都有补 <span class="mx">$W'$</span> 使 <span class="mx">$V=W\oplus W'$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.semisimple-representation.html">半单表示</a> + <a href="../nodes/def.subrepresentation.html">子表示</a> + <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> + <a href="../nodes/def.irreducible-representation.html">不可约表示</a> + <a href="../nodes/def.quotient-representation.html">商表示</a> <a class="pf" href="../proofs/imp.ss-tfae.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.wedderburn-artin">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.wedderburn-artin.html">Wedderburn–Artin 定理</a><span class="an-en" lang="en">Wedderburn–Artin Theorem</span><code>thm.wedderburn-artin</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是有限维半单 <span class="mx">$F$</span>-代数。则 <span class="mx">$A\cong\prod_{i=1}^s M_{n_i}(D_i)$</span>，其中 <span class="mx">$D_i$</span> 是除法代数；等价地，每个有限维 <span class="mx">$A$</span>-模都是半单的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.semisimple-representation.html">半单表示</a> + <a href="../nodes/thm.schur-lemma.html">Schur 引理</a> <a class="pf" href="../proofs/imp.wedderburn-artin.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="lem.nilpotent-sum">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.nilpotent-sum.html">幂零自同态之和</a><span class="an-en" lang="en">Sum of Nilpotent Endomorphisms</span><code>lem.nilpotent-sum</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维不可分解表示，<span class="mx">$r,\eta\in\operatorname{End}_A(V)$</span> 幂零。则 <span class="mx">$r+\eta$</span> 幂零。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.endomorphism-local.html">自同态环是局部环</a> + <a href="../nodes/def.nilpotent.html">幂零</a> <a class="pf" href="../proofs/imp.nilpotent-sum.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a></p>
+</li>
+<li class="an" id="prop.partition-of-unity">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.partition-of-unity.html">不可约表示的单位分解</a><span class="an-en" lang="en">Partition of Unity for Irreducible Representations</span><code>prop.partition-of-unity</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V_1,\ldots,V_s$</span> 是 <span class="mx">$A$</span> 的两两不同构的有限维不可约表示。则存在 <span class="mx">$a_i\in A$</span>，使对所有 <span class="mx">$i,j$</span> 有 <span class="mx">$\theta_j(a_i)=\delta_{ij}\operatorname{id}_{V_j}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.burnside-surjectivity.html">Burnside 满射性定理</a> + <a href="../nodes/def.irreducible-representation.html">不可约表示</a> + <a href="../nodes/def.subrepresentation.html">子表示</a> + <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> <a class="pf" href="../proofs/imp.partition.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.semisimple-subquotient">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.semisimple-subquotient.html">半单表示的子与商</a><span class="an-en" lang="en">Subrepresentations and Quotients of Semisimple Representations</span><code>prop.semisimple-subquotient</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>半单表示的子表示与商表示都是半单的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.semisimple-representation.html">半单表示</a> + <a href="../nodes/def.subrepresentation.html">子表示</a> + <a href="../nodes/def.quotient-representation.html">商表示</a> + <a href="../nodes/thm.semisimple-characterizations.html">半单表示的等价刻画</a> <a class="pf" href="../proofs/imp.subquotient.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.wedderburn-simple">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.wedderburn-simple.html">单代数的 Wedderburn 结构定理</a><span class="an-en" lang="en">Wedderburn Structure Theorem for Simple Algebras</span><code>thm.wedderburn-simple</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是有限维单 <span class="mx">$F$</span>-代数。则 <span class="mx">$A\cong M_n(D^{\mathrm{op}})$</span>，其中 <span class="mx">$D$</span> 是除法代数、<span class="mx">$n\ge1$</span>，且对单左理想 <span class="mx">$V$</span> 有 <span class="mx">$D\cong\operatorname{End}_A(V)$</span>。若 <span class="mx">$F$</span> 代数闭，则 <span class="mx">$D=F$</span>，<span class="mx">$A\cong M_n(F)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.simple-algebra.html">单代数</a> + <a href="../nodes/def.division-algebra.html">除法代数</a> + <a href="../nodes/thm.burnside-surjectivity.html">Burnside 满射性定理</a> + <a href="../nodes/thm.jacobson-criterion.html">Jacobson 根判定半单</a> <a class="pf" href="../proofs/imp.wedderburn-simple.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.krull-schmidt">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.krull-schmidt.html">Krull–Schmidt 定理</a><span class="an-en" lang="en">Krull–Schmidt Theorem</span><code>thm.krull-schmidt</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>每个有限维表示都可分解为有限个不可分解表示的直和，且该分解在置换与同构意义下唯一。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.iso-factorization.html">同构因子引理</a> + <a href="../nodes/lem.nilpotent-sum.html">幂零自同态之和</a> + <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> + <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> <a class="pf" href="../proofs/imp.krull-schmidt.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> · <a href="../nodes/def.direct-sum-representation.html">表示的直和</a></p>
+</li>
+<li class="an" id="cor.group-algebra-wedderburn">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.group-algebra-wedderburn.html">群代数的 Wedderburn 分解</a><span class="an-en" lang="en">Wedderburn Decomposition of a Group Algebra</span><code>cor.group-algebra-wedderburn</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 有限，<span class="mx">$\operatorname{char}F=0$</span>，<span class="mx">$F$</span> 代数闭。则 <span class="mx">$F[G]\cong\prod_{i=1}^s M_{n_i}(F)$</span>，且作为左 <span class="mx">$F[G]$</span>-模有 <span class="mx">$F[G]\cong\bigoplus_{i=1}^s n_iV_i$</span>，其中 <span class="mx">$V_i$</span> 是两两不同构的不可约表示，<span class="mx">$n_i=\dim V_i$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.maschke.html">Maschke 定理</a> + <a href="../nodes/thm.wedderburn-artin.html">Wedderburn–Artin 定理</a> + <a href="../nodes/def.algebraically-closed.html">代数闭域</a> <a class="pf" href="../proofs/imp.group-algebra-wedderburn.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.schur-scalar">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.schur-scalar.html">代数闭域上的 Schur 推论</a><span class="an-en" lang="en">Schur corollary over algebraically closed fields</span><code>cor.schur-scalar</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 代数闭，<span class="mx">$V$</span> 是 <span class="mx">$A$</span> 的有限维不可约表示。则 <span class="mx">$\operatorname{End}_A(V)=F\cdot\operatorname{id}_V$</span>，即每个 <span class="mx">$A$</span>-自同态都是纯量。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.schur-lemma.html">Schur 引理</a> + <a href="../nodes/def.algebraically-closed.html">代数闭域</a> + <a href="../nodes/def.division-algebra.html">除法代数</a> <a class="pf" href="../proofs/imp.schur-scalar.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebraically-closed.html">代数闭域</a></p>
+</li>
+<li class="an" id="def.character">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.character.html">代数的特征标</a><span class="an-en" lang="en">Character of an Algebra Representation</span><code>def.character</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\theta)$</span> 是 <span class="mx">$A$</span> 的有限维表示。其特征标是函数 <span class="mx">$\chi_\theta:A\to F$</span>，<span class="mx">$\chi_\theta(a)=\operatorname{tr}\theta(a)$</span>。它只依赖 <span class="mx">$V$</span> 的同构类；<span class="mx">$\chi_{V\oplus W}=\chi_V+\chi_W$</span>，<span class="mx">$\chi_V(1_A)=\dim V$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebra-representation.html">代数的线性表示</a> · <a href="../nodes/def.trace.html">迹</a></p>
+</li>
+<li class="an" id="def.group-character">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-character.html">群特征标</a><span class="an-en" lang="en">Character of a Group Representation</span><code>def.group-character</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\rho)$</span> 是有限群 <span class="mx">$G$</span> 的有限维表示。其特征标是 <span class="mx">$\chi_\rho:G\to F$</span>，<span class="mx">$\chi_\rho(g)=\operatorname{tr}\rho(g)$</span>。它满足 <span class="mx">$\chi_\rho(1)=\dim V$</span>，且在共轭类上为常数。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-representation.html">有限群表示</a> · <a href="../nodes/def.character.html">代数的特征标</a> · <a href="../nodes/def.centralizer.html">中心化子</a></p>
+</li>
+<li class="an" id="thm.character-determines-semisimple">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.character-determines-semisimple.html">特征标决定半单表示</a><span class="an-en" lang="en">Characters Determine Semisimple Representations</span><code>thm.character-determines-semisimple</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\operatorname{char}F=0$</span>。若 <span class="mx">$W_1,W_2$</span> 是 <span class="mx">$A$</span> 的有限维半单表示，则 <span class="mx">$W_1\cong W_2$</span> 当且仅当 <span class="mx">$\chi_{W_1}=\chi_{W_2}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.character.html">代数的特征标</a> + <a href="../nodes/def.semisimple-representation.html">半单表示</a> + <a href="../nodes/prop.partition-of-unity.html">不可约表示的单位分解</a> <a class="pf" href="../proofs/imp.char-determines.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.character-inner-product">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.character-inner-product.html">特征标内积</a><span class="an-en" lang="en">Inner Product of Class Functions</span><code>def.character-inner-product</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$\operatorname{char}F\nmid|G|$</span>。对函数 <span class="mx">$f_1,f_2:G\to F$</span> 定义 <span class="mx">$\langle f_1,f_2\rangle=\frac{1}{|G|}\sum_{g\in G}f_1(g)f_2(g^{-1})$</span>。这是 <span class="mx">$F$</span>-双线性型；限制在类函数空间上给出特征标理论所用的配对。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.class-function.html">类函数</a> · <a href="../nodes/def.group-character.html">群特征标</a></p>
+</li>
+<li class="an" id="def.character-table">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.character-table.html">特征标表</a><span class="an-en" lang="en">Character Table</span><code>def.character-table</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$\operatorname{char}F=0$</span>，<span class="mx">$F$</span> 代数闭，<span class="mx">$\operatorname{Irr}(G)_F=\{V_1,\ldots,V_s\}$</span>，共轭类 <span class="mx">$CL(G)=\{C_1,\ldots,C_r\}$</span>，取代表元 <span class="mx">$g_j\in C_j$</span>。特征标表是 <span class="mx">$s\times r$</span> 矩阵 <span class="mx">$T=(\chi_{V_i}(g_j))_{i,j}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.class-function.html">类函数</a> · <a href="../nodes/def.group-character.html">群特征标</a> · <a href="../nodes/def.irreducible-representation.html">不可约表示</a></p>
+</li>
+<li class="an" id="lem.fixed-space-dimension">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.fixed-space-dimension.html">不动点维数与特征标</a><span class="an-en" lang="en">Dimension of the Fixed Space</span><code>lem.fixed-space-dimension</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\operatorname{char}F\nmid|G|$</span>，<span class="mx">$(V,\rho)$</span> 是有限维表示。则 <span class="mx">$\dim_F V^G=\langle\chi_\rho,\mathbf 1\rangle$</span>，其中 <span class="mx">$V^G=\{v\in V:\rho(g)v=v\ \text{for all }g\in G\}$</span>，<span class="mx">$\mathbf 1$</span> 是常值函数 <span class="mx">$g\mapsto1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-character.html">群特征标</a> + <a href="../nodes/def.invariant-subspace.html">不变子空间</a> <a class="pf" href="../proofs/imp.fixed-space-dimension.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-character.html">群特征标</a> · <a href="../nodes/def.invariant-subspace.html">不变子空间</a></p>
+</li>
+<li class="an" id="prop.character-operations">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.character-operations.html">特征标的运算</a><span class="an-en" lang="en">Operations on Characters</span><code>prop.character-operations</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V,W$</span> 是有限群 <span class="mx">$G$</span> 的有限维表示，<span class="mx">$\operatorname{char}F\nmid|G|$</span>。则： (1) <span class="mx">$\chi_{V\oplus W}=\chi_V+\chi_W$</span>； (2) <span class="mx">$\chi_{V\otimes W}=\chi_V\chi_W$</span>； (3) <span class="mx">$\chi_{V^*}(g)=\chi_V(g^{-1})$</span>； (4) 若 <span class="mx">$\operatorname{char}F\ne2$</span>，<span class="mx">$\chi_{\operatorname{Sym}^2V}(g)=\frac12(\chi_V(g)^2+\chi_V(g^2))$</span>； (5) 若 <span class="mx">$\operatorname{char}F\ne2$</span>，<span class="mx">$\chi_{\operatorname{Alt}^2V}(g)=\frac12(\chi_V(g)^2-\chi_V(g^2))$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-character.html">群特征标</a> + <a href="../nodes/def.symmetric-power-representation.html">对称平方表示</a> + <a href="../nodes/def.exterior-power-representation.html">外平方表示</a> <a class="pf" href="../proofs/imp.char-ops.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.character-inner-product-hom">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.character-inner-product-hom.html">特征标内积与 Hom 维数</a><span class="an-en" lang="en">Character Inner Product and Hom Dimension</span><code>prop.character-inner-product-hom</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\operatorname{char}F\nmid|G|$</span>，<span class="mx">$V_1,V_2$</span> 是有限维表示。则 <span class="mx">$\langle\chi_{V_1},\chi_{V_2}\rangle=\dim_F\operatorname{Hom}_G(V_1,V_2)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.fixed-space-dimension.html">不动点维数与特征标</a> + <a href="../nodes/prop.character-operations.html">特征标的运算</a> + <a href="../nodes/def.tensor-representation.html">张量积表示</a> + <a href="../nodes/def.dual-representation.html">对偶表示</a> <a class="pf" href="../proofs/imp.character-inner-product-hom.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.character-orthogonality">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.character-orthogonality.html">不可约特征标的正交性</a><span class="an-en" lang="en">Orthogonality of Irreducible Characters</span><code>thm.character-orthogonality</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\operatorname{char}F\nmid|G|$</span>，<span class="mx">$F$</span> 代数闭，<span class="mx">$V_1,V_2$</span> 是有限维不可约表示。则 <span class="mx">$\langle\chi_{V_1},\chi_{V_2}\rangle=1$</span>（若 <span class="mx">$V_1\cong V_2$</span>），否则为 <span class="mx">$0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.character-inner-product-hom.html">特征标内积与 Hom 维数</a> + <a href="../nodes/thm.schur-lemma.html">Schur 引理</a> + <a href="../nodes/cor.schur-scalar.html">代数闭域上的 Schur 推论</a> + <a href="../nodes/def.irreducible-representation.html">不可约表示</a> <a class="pf" href="../proofs/imp.character-orthogonality.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.character-multiplicity">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.character-multiplicity.html">重数由特征标内积给出</a><span class="an-en" lang="en">Multiplicity Formula for Characters</span><code>cor.character-multiplicity</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\operatorname{char}F\nmid|G|$</span>，<span class="mx">$F$</span> 代数闭，<span class="mx">$V$</span> 是有限维半单表示，<span class="mx">$V\cong\bigoplus_i n_iV_i$</span>，其中 <span class="mx">$V_i$</span> 两两不同构不可约。则 <span class="mx">$n_i=\langle\chi_V,\chi_{V_i}\rangle$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.character-orthogonality.html">不可约特征标的正交性</a> + <a href="../nodes/prop.character-operations.html">特征标的运算</a> + <a href="../nodes/def.semisimple-representation.html">半单表示</a> <a class="pf" href="../proofs/imp.character-multiplicity.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.regular-character-decomposition">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.regular-character-decomposition.html">正则特征标的分解</a><span class="an-en" lang="en">Decomposition of the Regular Character</span><code>cor.regular-character-decomposition</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\operatorname{char}F\nmid|G|$</span>，<span class="mx">$F$</span> 代数闭。正则表示分解为 <span class="mx">$\rho_{\mathrm{reg}}\cong\bigoplus_{V\in\operatorname{Irr}(G)_F}(\dim V)\,V$</span>，故 <span class="mx">$\chi_{\mathrm{reg}}=\sum_V(\dim V)\chi_V$</span>。特别地 <span class="mx">$|G|=\sum_V(\dim V)^2$</span>，且对 <span class="mx">$g\ne1$</span> 有 <span class="mx">$\sum_V(\dim V)\chi_V(g)=0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/cor.character-multiplicity.html">重数由特征标内积给出</a> + <a href="../nodes/thm.maschke.html">Maschke 定理</a> + <a href="../nodes/def.group-character.html">群特征标</a> + <a href="../nodes/ex.regular-representation.html">正则表示</a> <a class="pf" href="../proofs/imp.regular-character.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">25</span></h2>
+<ul class="pf-list">
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.irr-indec.html">imp.irr-indec</a> <span class="pf-rel"><a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="op">⟹</span> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.gchar-cf.html">imp.gchar-cf</a> <span class="pf-rel"><a href="../nodes/def.group-character.html">群特征标</a> <span class="op">⟹</span> <a href="../nodes/def.class-function.html">类函数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ss-tfae.html">imp.ss-tfae</a> <span class="pf-rel"><a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/def.subrepresentation.html">子表示</a> <span class="op">+</span> <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> <span class="op">+</span> <a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="op">+</span> <a href="../nodes/def.quotient-representation.html">商表示</a> <span class="op">⟹</span> <a href="../nodes/thm.semisimple-characterizations.html">半单表示的等价刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.subquotient.html">imp.subquotient</a> <span class="pf-rel"><a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/def.subrepresentation.html">子表示</a> <span class="op">+</span> <a href="../nodes/def.quotient-representation.html">商表示</a> <span class="op">+</span> <a href="../nodes/thm.semisimple-characterizations.html">半单表示的等价刻画</a> <span class="op">⟹</span> <a href="../nodes/prop.semisimple-subquotient.html">半单表示的子与商</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.burnside.html">imp.burnside</a> <span class="pf-rel"><a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/def.representation-morphism.html">表示同态</a> <span class="op">+</span> <a href="../nodes/def.subrepresentation.html">子表示</a> <span class="op">+</span> <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> <span class="op">⟹</span> <a href="../nodes/thm.burnside-surjectivity.html">Burnside 满射性定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.wedderburn-simple.html">imp.wedderburn-simple</a> <span class="pf-rel"><a href="../nodes/def.simple-algebra.html">单代数</a> <span class="op">+</span> <a href="../nodes/def.division-algebra.html">除法代数</a> <span class="op">+</span> <a href="../nodes/thm.burnside-surjectivity.html">Burnside 满射性定理</a> <span class="op">+</span> <a href="../nodes/thm.jacobson-criterion.html">Jacobson 根判定半单</a> <span class="op">⟹</span> <a href="../nodes/thm.wedderburn-simple.html">单代数的 Wedderburn 结构定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.wedderburn-artin.html">imp.wedderburn-artin</a> <span class="pf-rel"><a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/thm.schur-lemma.html">Schur 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.wedderburn-artin.html">Wedderburn–Artin 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.jacobson.html">imp.jacobson</a> <span class="pf-rel"><a href="../nodes/def.jacobson-radical.html">Jacobson 根</a> <span class="op">+</span> <a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="op">+</span> <a href="../nodes/prop.semisimple-subquotient.html">半单表示的子与商</a> <span class="op">⟹</span> <a href="../nodes/thm.jacobson-criterion.html">Jacobson 根判定半单</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.partition.html">imp.partition</a> <span class="pf-rel"><a href="../nodes/thm.burnside-surjectivity.html">Burnside 满射性定理</a> <span class="op">+</span> <a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="op">+</span> <a href="../nodes/def.subrepresentation.html">子表示</a> <span class="op">+</span> <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> <span class="op">⟹</span> <a href="../nodes/prop.partition-of-unity.html">不可约表示的单位分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.char-determines.html">imp.char-determines</a> <span class="pf-rel"><a href="../nodes/def.character.html">代数的特征标</a> <span class="op">+</span> <a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/prop.partition-of-unity.html">不可约表示的单位分解</a> <span class="op">⟹</span> <a href="../nodes/thm.character-determines-semisimple.html">特征标决定半单表示</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fitting.html">imp.fitting</a> <span class="pf-rel"><a href="../nodes/def.representation-morphism.html">表示同态</a> <span class="op">+</span> <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> <span class="op">⟹</span> <a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.indec-end.html">imp.indec-end</a> <span class="pf-rel"><a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> <span class="op">+</span> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="op">⟹</span> <a href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nilpotent-sum.html">imp.nilpotent-sum</a> <span class="pf-rel"><a href="../nodes/lem.endomorphism-local.html">自同态环是局部环</a> <span class="op">+</span> <a href="../nodes/def.nilpotent.html">幂零</a> <span class="op">⟹</span> <a href="../nodes/lem.nilpotent-sum.html">幂零自同态之和</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.iso-factor.html">imp.iso-factor</a> <span class="pf-rel"><a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> <span class="op">+</span> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="op">⟹</span> <a href="../nodes/lem.iso-factorization.html">同构因子引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.krull-schmidt.html">imp.krull-schmidt</a> <span class="pf-rel"><a href="../nodes/lem.iso-factorization.html">同构因子引理</a> <span class="op">+</span> <a href="../nodes/lem.nilpotent-sum.html">幂零自同态之和</a> <span class="op">+</span> <a href="../nodes/def.indecomposable-representation.html">不可分解表示</a> <span class="op">+</span> <a href="../nodes/def.direct-sum-representation.html">表示的直和</a> <span class="op">⟹</span> <a href="../nodes/thm.krull-schmidt.html">Krull–Schmidt 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.maschke.html">imp.maschke</a> <span class="pf-rel"><a href="../nodes/def.group-representation.html">有限群表示</a> <span class="op">+</span> <a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/def.quotient-representation.html">商表示</a> <span class="op">⟹</span> <a href="../nodes/thm.maschke.html">Maschke 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.group-algebra-wedderburn.html">imp.group-algebra-wedderburn</a> <span class="pf-rel"><a href="../nodes/thm.maschke.html">Maschke 定理</a> <span class="op">+</span> <a href="../nodes/thm.wedderburn-artin.html">Wedderburn–Artin 定理</a> <span class="op">+</span> <a href="../nodes/def.algebraically-closed.html">代数闭域</a> <span class="op">⟹</span> <a href="../nodes/cor.group-algebra-wedderburn.html">群代数的 Wedderburn 分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.char-ops.html">imp.char-ops</a> <span class="pf-rel"><a href="../nodes/def.group-character.html">群特征标</a> <span class="op">+</span> <a href="../nodes/def.symmetric-power-representation.html">对称平方表示</a> <span class="op">+</span> <a href="../nodes/def.exterior-power-representation.html">外平方表示</a> <span class="op">⟹</span> <a href="../nodes/prop.character-operations.html">特征标的运算</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.schur-scalar.html">imp.schur-scalar</a> <span class="pf-rel"><a href="../nodes/thm.schur-lemma.html">Schur 引理</a> <span class="op">+</span> <a href="../nodes/def.algebraically-closed.html">代数闭域</a> <span class="op">+</span> <a href="../nodes/def.division-algebra.html">除法代数</a> <span class="op">⟹</span> <a href="../nodes/cor.schur-scalar.html">代数闭域上的 Schur 推论</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.endomorphism-local.html">imp.endomorphism-local</a> <span class="pf-rel"><a href="../nodes/prop.fitting-decomposition.html">Fitting 分解</a> <span class="op">+</span> <a href="../nodes/cor.indecomposable-endomorphism.html">不可分解表示的自同态</a> <span class="op">⟹</span> <a href="../nodes/lem.endomorphism-local.html">自同态环是局部环</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fixed-space-dimension.html">imp.fixed-space-dimension</a> <span class="pf-rel"><a href="../nodes/def.group-character.html">群特征标</a> <span class="op">+</span> <a href="../nodes/def.invariant-subspace.html">不变子空间</a> <span class="op">⟹</span> <a href="../nodes/lem.fixed-space-dimension.html">不动点维数与特征标</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.character-inner-product-hom.html">imp.character-inner-product-hom</a> <span class="pf-rel"><a href="../nodes/lem.fixed-space-dimension.html">不动点维数与特征标</a> <span class="op">+</span> <a href="../nodes/prop.character-operations.html">特征标的运算</a> <span class="op">+</span> <a href="../nodes/def.tensor-representation.html">张量积表示</a> <span class="op">+</span> <a href="../nodes/def.dual-representation.html">对偶表示</a> <span class="op">⟹</span> <a href="../nodes/prop.character-inner-product-hom.html">特征标内积与 Hom 维数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.character-orthogonality.html">imp.character-orthogonality</a> <span class="pf-rel"><a href="../nodes/prop.character-inner-product-hom.html">特征标内积与 Hom 维数</a> <span class="op">+</span> <a href="../nodes/thm.schur-lemma.html">Schur 引理</a> <span class="op">+</span> <a href="../nodes/cor.schur-scalar.html">代数闭域上的 Schur 推论</a> <span class="op">+</span> <a href="../nodes/def.irreducible-representation.html">不可约表示</a> <span class="op">⟹</span> <a href="../nodes/thm.character-orthogonality.html">不可约特征标的正交性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.character-multiplicity.html">imp.character-multiplicity</a> <span class="pf-rel"><a href="../nodes/thm.character-orthogonality.html">不可约特征标的正交性</a> <span class="op">+</span> <a href="../nodes/prop.character-operations.html">特征标的运算</a> <span class="op">+</span> <a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">⟹</span> <a href="../nodes/cor.character-multiplicity.html">重数由特征标内积给出</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.regular-character.html">imp.regular-character</a> <span class="pf-rel"><a href="../nodes/cor.character-multiplicity.html">重数由特征标内积给出</a> <span class="op">+</span> <a href="../nodes/thm.maschke.html">Maschke 定理</a> <span class="op">+</span> <a href="../nodes/def.group-character.html">群特征标</a> <span class="op">+</span> <a href="../nodes/ex.regular-representation.html">正则表示</a> <span class="op">⟹</span> <a href="../nodes/cor.regular-character-decomposition.html">正则特征标的分解</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.numeric.html">← 矩阵分解与最小二乘</a><a href="./">目录 Atlas</a><a href="topology.general.html">拓扑空间的基本语汇 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

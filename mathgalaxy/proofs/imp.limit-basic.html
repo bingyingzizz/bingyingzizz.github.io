@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>- 定义 极限的基本性质 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：数列极限 + 序与四则运算 ⟹ 极限的基本性质。(i) 设 xn → x 、 xn → x' 且 x ≠ x' ，不妨 x &lt; x' 。 取 ε = (x' - x)/2 0 ，则 n 充分大时同时有 |xn - x| &lt; ε 、 |xn - x'| &lt; ε ，于是 x' - x…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.limit-basic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real.html#proofs">实数与极限</a><span class="sep">›</span><span aria-current="page">imp.limit-basic</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.limit-basic</code></p>
+  <h1><span class="mx">$\varepsilon$</span>-<span class="mx">$N$</span> 定义 <span class="mx">$\implies$</span> 极限的基本性质</h1>
+  <p class="pf-rel big"><a href="../nodes/def.sequence-limit.html">数列极限</a> <span class="op">+</span> <a href="../nodes/prop.order-rules.html">序与四则运算</a> <span class="op">⟹</span> <a href="../nodes/prop.limit-basic.html">极限的基本性质</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sequence-limit.html">数列极限</a> <span class="an-en" lang="en">Limit of a sequence</span> <code>def.sequence-limit</code>
+  <div class="an-stm"><p>数列 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span> <strong>收敛到</strong> <span class="mx">$x$</span>（记 <span class="mx">$x_n \to x$</span> 或 <span class="mx">$\lim_{n \to \infty} x_n = x$</span>），当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0, \exists N, \forall n \ge N : |x_n - x| &lt; \varepsilon$$</div><p>即：不管给出多小的 <span class="mx">$\varepsilon$</span>，从某一项之后，所有项都落在 <span class="mx">$x$</span> 的 <span class="mx">$\varepsilon$</span> 邻域里。</p><p>不收敛的数列叫<strong>发散</strong>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.order-rules.html">序与四则运算</a> <span class="an-en" lang="en">Order and the arithmetic operations</span> <code>prop.order-rules</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是有序域，<span class="mx">$a, b, c, d \in K$</span>。则</p><p><strong>(i)</strong> <span class="mx">$a &lt; b \iff a + c &lt; b + c$</span>；</p><p><strong>(ii)</strong> <span class="mx">$a &lt; b$</span> 且 <span class="mx">$c &lt; d$</span> <span class="mx">$\implies$</span> <span class="mx">$a + c &lt; b + d$</span>；</p><p><strong>(iii)</strong> <span class="mx">$c &gt; 0$</span> 时 <span class="mx">$a &lt; b \implies ac &lt; bc$</span>；<span class="mx">$c &lt; 0$</span> 时 <span class="mx">$a &lt; b \implies ac &gt; bc$</span>；</p><p><strong>(iv)</strong> <span class="mx">$0 &lt; a &lt; b \implies 0 &lt; \dfrac{1}{b} &lt; \dfrac{1}{a}$</span>；</p><p><strong>(v)</strong> <span class="mx">$0 &lt; 1$</span>；且 <span class="mx">$a \ne 0 \implies a^{2} &gt; 0$</span>；</p><p><strong>(vi)</strong> <span class="mx">$a &lt; b \implies a &lt; \dfrac{a + b}{2} &lt; b$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.limit-basic.html">极限的基本性质</a> <span class="an-en" lang="en">Basic properties of limits</span> <code>prop.limit-basic</code>
+  <div class="an-stm"><p>设数列 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span> 收敛到 <span class="mx">$x$</span>。则：</p><p><strong>(i) 唯一性</strong>：若 <span class="mx">$x_n \to x$</span> 且 <span class="mx">$x_n \to x'$</span>，则 <span class="mx">$x = x'$</span>；</p><p><strong>(ii) 有界性</strong>：存在 <span class="mx">$M$</span> 使 <span class="mx">$|x_n| \le M$</span> 对一切 <span class="mx">$n$</span> 成立；</p><p><strong>(iii) 保号性</strong>：若 <span class="mx">$x &gt; 0$</span>，则存在 <span class="mx">$N$</span> 使 <span class="mx">$n \ge N$</span> 时 <span class="mx">$x_n &gt; x/2 &gt; 0$</span>；若 <span class="mx">$x &lt; 0$</span>，则存在 <span class="mx">$N$</span> 使 <span class="mx">$n \ge N$</span> 时 <span class="mx">$x_n &lt; x/2 &lt; 0$</span>；</p><p><strong>(iv) 子列</strong>：任何子列 <span class="mx">$x_{n_k} \to x$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(i)</strong> 设 <span class="mx">$x_n \to x$</span>、<span class="mx">$x_n \to x'$</span> 且 <span class="mx">$x \ne x'$</span>，不妨 <span class="mx">$x &lt; x'$</span>。</p><p>取 <span class="mx">$\varepsilon = (x' - x)/2 &gt; 0$</span>，则 <span class="mx">$n$</span> 充分大时同时有 <span class="mx">$|x_n - x| &lt; \varepsilon$</span>、<span class="mx">$|x_n - x'| &lt; \varepsilon$</span>，于是</p><div class="mx mx-d">$$x' - x \le |x' - x_n| + |x_n - x| &lt; 2\varepsilon = x' - x,$$</div><p>矛盾。</p><p><strong>(ii)</strong> 取 <span class="mx">$\varepsilon = 1$</span>，存在 <span class="mx">$N$</span> 使 <span class="mx">$n \ge N$</span> 时 <span class="mx">$|x_n - x| &lt; 1$</span>，故 <span class="mx">$|x_n| \le |x| + 1$</span>。令 <span class="mx">$M := \max\{|x_1|, \ldots, |x_{N-1}|, |x| + 1\}$</span> 即可。</p><p><strong>(iii)</strong> 设 <span class="mx">$x &gt; 0$</span>，取 <span class="mx">$\varepsilon = x/2$</span>，则 <span class="mx">$n \ge N$</span> 时 <span class="mx">$|x_n - x| &lt; x/2$</span>，即 <span class="mx">$x_n &gt; x - x/2 = x/2 &gt; 0$</span>。<span class="mx">$x &lt; 0$</span> 时对 <span class="mx">$-x_n$</span> 用同一结论。</p><p><strong>(iv)</strong> 若 <span class="mx">$n_k \ge k$</span>（子列指标的单调性），则 <span class="mx">$n_k \ge N$</span> 当 <span class="mx">$k \ge N$</span>，于是 <span class="mx">$|x_{n_k} - x| &lt; \varepsilon$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.limit-basic">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.limit-basic.html#e-imp.limit-basic">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real.html#proofs">实数与极限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.limit-basic.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

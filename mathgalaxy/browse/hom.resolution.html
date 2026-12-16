@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>消解与维数（Resolutions and Dimensions）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="消解与维数 / Resolutions and Dimensions：16 个概念。把「算导出函子」变成可操作的机器：投射/内射消解 → 删除消解与比较定理（消解在同伦意义下唯一）→ 马蹄引理（短正合列的三个消解拼成双复形）→ 合冲 → 维数转移 → 投射维数与内射维数。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.resolution.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">消解与维数</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>消解与维数 <span lang="en">Resolutions and Dimensions</span></h1>
+  <p class="lede">把「算导出函子」变成可操作的机器：投射/内射消解 → 删除消解与比较定理（消解在同伦意义下唯一）→ 马蹄引理（短正合列的三个消解拼成双复形）→ 合冲 → 维数转移 → 投射维数与内射维数。</p>
+  <p class="at-meta"><code>hom.resolution</code> · 16 个概念 concepts · 10 个证明页 proof pages ·
+    <a href="../#c=hom.resolution">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.syzygy">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.syzygy.html">合冲</a><span class="an-en" lang="en">Syzygy</span><code>def.syzygy</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模，取满射 <span class="mx">$\pi_{0} : P_{0} \twoheadrightarrow M$</span>（通常 <span class="mx">$P_{0}$</span> 自由）。它的核</p><div class="mx mx-d">$$\Omega M := \ker\bigl(\pi_{0} : P_{0} \to M\bigr)$$</div><p>叫 <span class="mx">$M$</span> 的<strong>（第一）合冲</strong>（syzygy），也记 <span class="mx">$\Omega^{1}M$</span>。递归地：给定 <span class="mx">$\pi_{n} : P_{n} \twoheadrightarrow \Omega^{n}M$</span>，令</p><div class="mx mx-d">$$\Omega^{n+1}M := \ker\bigl(\pi_{n}\bigr), \qquad \Omega^{0}M := M .$$</div><p>于是这些 <span class="mx">$P_{n}$</span> 与 <span class="mx">$\pi_{n}$</span> 拼成 <span class="mx">$M$</span> 的一条投射（自由）消解，而 <span class="mx">$\Omega^{n}M$</span> 就是这条消解在 <span class="mx">$n$</span> 次处的「像 / 核」。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a></p>
+</li>
+<li class="an" id="def.deleted-resolution">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.deleted-resolution.html">删除消解</a><span class="an-en" lang="en">Deleted Resolution</span><code>def.deleted-resolution</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\varepsilon : P_{0} \to M$</span> 是 <span class="mx">$R$</span>-模 <span class="mx">$M$</span> 的一条投射消解的<strong>增广</strong>，即</p><div class="mx mx-d">$$\cdots \to P_{2} \xrightarrow{\ d_{2}\ } P_{1} \xrightarrow{\ d_{1}\ } P_{0} \xrightarrow{\ \varepsilon\ } M \to 0$$</div><p>处处正合、每项 <span class="mx">$P_{n}$</span> 投射。<strong>删除消解</strong>（deleted resolution）是<strong>去掉增广</strong>留下的链复形</p><div class="mx mx-d">$$P_{\bullet} : \quad \cdots \to P_{2} \xrightarrow{\ d_{2}\ } P_{1} \xrightarrow{\ d_{1}\ } P_{0} \to 0 .$$</div><p>换句话说：把 <span class="mx">$M$</span> 支在 <span class="mx">$-1$</span> 次的那条正合复形，删掉 <span class="mx">$-1$</span> 次的那一项，其余原样保留。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a></p>
+</li>
+<li class="an" id="lem.schanuel">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.schanuel.html">合冲比较引理</a><span class="an-en" lang="en">Schanuel's Lemma</span><code>lem.schanuel</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模，另有两条短正合列</p><div class="mx mx-d">$$0 \to K \to P \xrightarrow{\ \pi\ } M \to 0, \qquad 0 \to K_{1} \to P_{1} \xrightarrow{\ \pi_{1}\ } M \to 0,$$</div><p>其中 <span class="mx">$P, P_{1}$</span> 都<strong>投射</strong>。则</p><div class="mx mx-d">$$P_{1} \oplus K \;\cong\; P \oplus K_{1} .$$</div><p>也就是说：两条「<span class="mx">$M$</span> 的投射预覆盖」各自的核，可以互相补偿成同一个模。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> + <a href="../nodes/def.module.html">模</a> <a class="pf" href="../proofs/imp.schanuel.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> · <a href="../nodes/def.module.html">模</a></p>
+</li>
+<li class="an" id="prop.syzygy-stability">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.syzygy-stability.html">合冲的稳定性</a><span class="an-en" lang="en">Stability of Syzygies</span><code>prop.syzygy-stability</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模，<span class="mx">$P_{\bullet}$</span>、<span class="mx">$Q_{\bullet}$</span> 是它的两条投射消解，各自算出第 <span class="mx">$n$</span> 合冲 <span class="mx">$\Omega^{n}M$</span> 与 <span class="mx">$\Omega_{1}^{n}M$</span>。则对每个 <span class="mx">$n \ge 0$</span> 存在投射模 <span class="mx">$F, F_{1}$</span> 与同构</p><div class="mx mx-d">$$\Omega^{n}M \oplus F \;\cong\; \Omega_{1}^{n}M \oplus F_{1} .$$</div><p>特别地：<span class="mx">$\Omega^{n}M$</span> 投射 <span class="mx">$\iff$</span> <span class="mx">$\Omega_{1}^{n}M$</span> 投射。于是「第 <span class="mx">$n$</span> 合冲是否投射」与消解的选取无关 —— 这正是投射维数能良定义的原因。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.schanuel.html">合冲比较引理</a> <a class="pf" href="../proofs/imp-link.schanuel-syzstab.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.syzygy.html">合冲</a></p>
+</li>
+<li class="an" id="def.projective-dimension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.projective-dimension.html">投射维数</a><span class="an-en" lang="en">Projective Dimension</span><code>def.projective-dimension</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模。说 <span class="mx">$\operatorname{pd}_{R} M \le n$</span>，如果 <span class="mx">$M$</span> 有一条<strong>长度 <span class="mx">$n$</span> 的投射消解</strong>，即存在正合列</p><div class="mx mx-d">$$0 \to P_{n} \to \cdots \to P_{1} \to P_{0} \to M \to 0$$</div><p>而每项 <span class="mx">$P_{k}$</span> 都投射。<span class="mx">$M$</span> 的<strong>投射维数</strong> <span class="mx">$\operatorname{pd}_{R} M \in \mathbb{N} \cup \{\infty\}$</span> 是使此式成立的最小 <span class="mx">$n$</span>；若没有这样的 <span class="mx">$n$</span>，记 <span class="mx">$\operatorname{pd}_{R} M = \infty$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.resolution.html">消解</a></p>
+</li>
+<li class="an" id="lem.horseshoe">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.horseshoe.html">马蹄引理</a><span class="an-en" lang="en">Horseshoe Lemma</span><code>lem.horseshoe</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$0 \to M_{1} \xrightarrow{\ i\ } M \xrightarrow{\ p\ } M_{2} \to 0$</span> 是 <span class="mx">$R$</span>-模的短正合列，两端各有投射消解</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.snake-lemma.html">蛇引理</a> + <a href="../nodes/thm.long-exact.html">长正合列</a> <a class="pf" href="../proofs/imp-link.snake-horseshoe.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.enough-projectives.html">足够多投射对象</a> · <a href="../nodes/def.split-exact.html">分裂短正合列</a></p>
+</li>
+<li class="an" id="thm.comparison-theorem">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.comparison-theorem.html">比较定理</a><span class="an-en" lang="en">Comparison Theorem</span><code>thm.comparison-theorem</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是环，<span class="mx">$M, N$</span> 是 <span class="mx">$R$</span>-模，<span class="mx">$f : M \to N$</span> 是模同态。又设</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.resolution.html">消解</a> + <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> + <a href="../nodes/def.chain-homotopy.html">链同伦</a> <a class="pf" href="../proofs/imp.comparison-theorem.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.resolution.html">消解</a> · <a href="../nodes/def.projective-object.html">投射 / 内射对象</a></p>
+</li>
+<li class="an" id="def.flat-dimension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.flat-dimension.html">平坦维数</a><span class="an-en" lang="en">Flat dimension</span><code>def.flat-dimension</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模。<span class="mx">$M$</span> 的<strong>平坦维数</strong> <span class="mx">$\operatorname{fd}_{R}M$</span> 是使 <span class="mx">$M$</span> 有一条长度 <span class="mx">$n$</span> 的平坦消解（正合列 <span class="mx">$0\to F_{n}\to\cdots\to F_{0}\to M\to 0$</span>，各项 <span class="mx">$F_{i}$</span> 平坦）的最小整数 <span class="mx">$n$</span>；若不存在，记 <span class="mx">$\operatorname{fd}_{R}M=\infty$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flat-module.html">平坦模</a> · <a href="../nodes/def.projective-dimension.html">投射维数</a></p>
+</li>
+<li class="an" id="def.global-dimension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.global-dimension.html">整体维数</a><span class="an-en" lang="en">Global Dimension</span><code>def.global-dimension</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>环 <span class="mx">$R$</span> 的<strong>（左）整体维数</strong>是全体左模的投射维数的上确界：</p><div class="mx mx-d">$$\operatorname{gl.dim} R := \sup_{M} \operatorname{pd}_{R} M ,$$</div><p>上确界取遍所有左 <span class="mx">$R$</span>-模 <span class="mx">$M$</span>。等价地</p><div class="mx mx-d">$$\operatorname{gl.dim} R = \sup_{M} \operatorname{id}_{R} M ,$$</div><p>也等于使「<span class="mx">$\operatorname{Ext}^{n}_{R}(-,-)$</span> 对一切 <span class="mx">$n &gt; d$</span> 恒为零」成立的最小 <span class="mx">$d$</span>。</p><p>相应地还有<strong>右整体维数</strong> <span class="mx">$\operatorname{gl.dim} R^{\mathrm{op}}$</span>；两者可以不相等。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-dimension.html">投射维数</a></p>
+</li>
+<li class="an" id="prop.resolution-homotopy">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.resolution-homotopy.html">消解的同伦唯一性</a><span class="an-en" lang="en">Homotopy Uniqueness of Projective Resolutions</span><code>prop.resolution-homotopy</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$P_{\bullet} \twoheadrightarrow M$</span> 与 <span class="mx">$Q_{\bullet} \twoheadrightarrow M$</span> 是同一个 <span class="mx">$R$</span>-模 <span class="mx">$M$</span> 的两条<strong>投射消解</strong>。则存在链映射</p><div class="mx mx-d">$$P_{\bullet} \xrightarrow{\ \varphi\ } Q_{\bullet}, \qquad Q_{\bullet} \xrightarrow{\ \psi\ } P_{\bullet}$$</div><p>使 <span class="mx">$\psi\varphi \sim 1_{P_{\bullet}}$</span>、<span class="mx">$\varphi\psi \sim 1_{Q_{\bullet}}$</span>。也就是说：两条投射消解在<strong>同伦范畴</strong>里同构。</p><p>特别地，对任意 <span class="mx">$R$</span>-模 <span class="mx">$N$</span> 与每个 <span class="mx">$n \ge 0$</span>，<span class="mx">$\operatorname{Hom}(- , N)$</span> 作用后取同调给出的群都同构 —— 于是 <span class="mx">$\operatorname{Ext}^{n}_{R}(M, N)$</span> 与消解的选取无关。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.comparison-theorem.html">比较定理</a> <a class="pf" href="../proofs/imp-link.comparison-reshomotopy.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.homotopy.html">同伦</a></p>
+</li>
+<li class="an" id="def.injective-dimension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.injective-dimension.html">内射维数</a><span class="an-en" lang="en">Injective Dimension</span><code>def.injective-dimension</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模。说 <span class="mx">$\operatorname{id}_{R} M \le n$</span>，如果 <span class="mx">$M$</span> 有一条<strong>长度 <span class="mx">$n$</span> 的内射消解</strong>，即存在正合列</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.resolution.html">消解</a> · <a href="../nodes/def.flat-dimension.html">平坦维数</a></p>
+</li>
+<li class="an" id="prop.dimension-shift">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.dimension-shift.html">维数转移</a><span class="an-en" lang="en">Dimension Shift</span><code>prop.dimension-shift</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$0 \to K \to P \xrightarrow{\ \pi\ } M \to 0$</span> 是 <span class="mx">$R$</span>-模的短正合列，且 <span class="mx">$P$</span> <strong>投射</strong>（等价地：<span class="mx">$K$</span> 是 <span class="mx">$M$</span> 的一个合冲）。则对一切 <span class="mx">$n \ge 1$</span> 与任意 <span class="mx">$R$</span>-模 <span class="mx">$N$</span>：</p><div class="mx mx-d">$$\operatorname{Ext}^{n+1}_{R}(M, N) \;\cong\; \operatorname{Ext}^{n}_{R}(K, N), \qquad \operatorname{Tor}_{n+1}^{R}(M, N) \;\cong\; \operatorname{Tor}_{n}^{R}(K, N).$$</div><p>反复使用即得：对 <span class="mx">$k \ge 0$</span>，<span class="mx">$\operatorname{Ext}^{n+k}_{R}(M, N) \cong \operatorname{Ext}^{n}_{R}(\Omega^{k}M, N)$</span>（<span class="mx">$n \ge 1$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.ext-is-rhom.html">Ext 就是导出 Hom</a> + <a href="../nodes/thm.long-exact.html">长正合列</a> + <a href="../nodes/prop.ext-projective-vanishes.html">投射对象没有高次 Ext</a> <a class="pf" href="../proofs/imp-link.dimshift-extrhom.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.syzygy.html">合冲</a></p>
+</li>
+<li class="an" id="thm.ext-balanced">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ext-balanced.html">扩展群的双边算法</a><span class="an-en" lang="en">Balancedness of Ext</span><code>thm.ext-balanced</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$P_{\bullet} \twoheadrightarrow M$</span> 是 <span class="mx">$M$</span> 的投射消解（取删除消解），<span class="mx">$N \to I^{\bullet}$</span> 是 <span class="mx">$N$</span> 的内射消解（<span class="mx">$N$</span> 为任意 <span class="mx">$R$</span>-模）。则对每个 <span class="mx">$n \ge 0$</span>：</p><div class="mx mx-d">$$H^{n}\bigl(\operatorname{Hom}_{R}(P_{\bullet}, N)\bigr) \;\cong\; \operatorname{Ext}^{n}_{R}(M, N) \;\cong\; H^{n}\bigl(\operatorname{Hom}_{R}(M, I^{\bullet})\bigr).$$</div><p>也就是说：<span class="mx">$\operatorname{Ext}$</span> 既可以用<strong>第一个变量</strong>的投射消解算（左边），也可以用<strong>第二个变量</strong>的内射消解算（右边），两边给出同一个群。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.resolution-homotopy.html">消解的同伦唯一性</a> + <a href="../nodes/thm.k-plus-injectives.html">内射复形就是导出范畴</a> <a class="pf" href="../proofs/imp-link.reshomotopy-extbal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.resolution.html">消解</a> · <a href="../nodes/def.right-derived-functor.html">右导出函子</a></p>
+</li>
+<li class="an" id="thm.ext1-extensions">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ext1-extensions.html">一阶扩展的分类</a><span class="an-en" lang="en">First Ext Classifies Extensions</span><code>thm.ext1-extensions</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是 <span class="mx">$R$</span>-模。<span class="mx">$N$</span> 被 <span class="mx">$M$</span> 的一个<strong>扩张</strong>是一条短正合列</p><div class="mx mx-d">$$0 \to N \to E \xrightarrow{\ \pi\ } M \to 0 .$$</div><p>两个扩张之间若有使两个方形都交换的同构（在 <span class="mx">$N$</span> 与 <span class="mx">$M$</span> 上都取恒等），就叫<strong>等价</strong>。则：等价类与 <span class="mx">$\operatorname{Ext}^{1}_{R}(M, N)$</span> <strong>一一对应</strong>；在等价类上取 <strong>Baer 和</strong>使它成为一个阿贝尔群，与之同构。</p><p>其中<strong>分裂扩张</strong>（<span class="mx">$E \cong N\oplus M$</span>）恰对应零元。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.dimension-shift.html">维数转移</a> <a class="pf" href="../proofs/imp-link.dimshift-ext1.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ext.html">扩展群 Ext</a></p>
+</li>
+<li class="an" id="prop.pd-vanishing">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.pd-vanishing.html">投射维数与消失</a><span class="an-en" lang="en">Projective Dimension and the Vanishing of Ext</span><code>prop.pd-vanishing</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模、<span class="mx">$n \ge 0$</span>。下列条件<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$\operatorname{pd}_{R} M \le n$</span>；</li><li value="2">第 <span class="mx">$n$</span> 合冲 <span class="mx">$\Omega^{n}M$</span> <strong>投射</strong>（等价地：<span class="mx">$M$</span> 有长度 <span class="mx">$n$</span> 的投射消解）；</li><li value="3">对一切 <span class="mx">$R$</span>-模 <span class="mx">$N$</span> 与一切 <span class="mx">$k &gt; n$</span>：<span class="mx">$\operatorname{Ext}^{k}_{R}(M, N) = 0$</span>；</li><li value="4">对一切 <span class="mx">$R$</span>-模 <span class="mx">$N$</span>：<span class="mx">$\operatorname{Ext}^{n+1}_{R}(M, N) = 0$</span>。</li></ol><p>对偶地：<span class="mx">$\operatorname{id}_{R} M \le n$</span> 当且仅当 <span class="mx">$\operatorname{Ext}^{k}_{R}(N, M) = 0$</span> 对一切 <span class="mx">$N$</span> 与一切 <span class="mx">$k &gt; n$</span> 成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.dimension-shift.html">维数转移</a> + <a href="../nodes/thm.ext1-extensions.html">一阶扩展的分类</a> <a class="pf" href="../proofs/imp-link.dimshift-pdvan.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ext.html">扩展群 Ext</a> · <a href="../nodes/def.projective-object.html">投射 / 内射对象</a></p>
+</li>
+<li class="an" id="cor.gldim-pid">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.gldim-pid.html">主理想整环的整体维数</a><span class="an-en" lang="en">Global Dimension of a Principal Ideal Domain</span><code>cor.gldim-pid</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>主理想整环</strong>。则每个 <span class="mx">$R$</span>-模 <span class="mx">$M$</span> 都有长度不超过 <span class="mx">$1$</span> 的<strong>自由</strong>消解，于是</p><div class="mx mx-d">$$\operatorname{pd}_{R} M \le 1 , \qquad \operatorname{gl.dim} R \le 1 .$$</div><p>（上式对一切 <span class="mx">$R$</span>-模 <span class="mx">$M$</span> 成立。）进一步：<span class="mx">$R$</span> 是域时 <span class="mx">$\operatorname{gl.dim} R = 0$</span>，否则 <span class="mx">$\operatorname{gl.dim} R = 1$</span>。特别地</p><div class="mx mx-d">$$\operatorname{gl.dim} \mathbb{Z} = 1 .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.pd-vanishing.html">投射维数与消失</a> + <a href="../nodes/prop.ext-abelian-groups.html">阿贝尔群的 Ext</a> <a class="pf" href="../proofs/imp-link.pdvan-gldimpid.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-dimension.html">投射维数</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">10</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.comparison-reshomotopy.html">imp-link.comparison-reshomotopy</a> <span class="pf-rel"><a href="../nodes/thm.comparison-theorem.html">比较定理</a> <span class="op">⟹</span> <a href="../nodes/prop.resolution-homotopy.html">消解的同伦唯一性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.reshomotopy-extbal.html">imp-link.reshomotopy-extbal</a> <span class="pf-rel"><a href="../nodes/prop.resolution-homotopy.html">消解的同伦唯一性</a> <span class="op">+</span> <a href="../nodes/thm.k-plus-injectives.html">内射复形就是导出范畴</a> <span class="op">⟹</span> <a href="../nodes/thm.ext-balanced.html">扩展群的双边算法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.dimshift-extrhom.html">imp-link.dimshift-extrhom</a> <span class="pf-rel"><a href="../nodes/prop.ext-is-rhom.html">Ext 就是导出 Hom</a> <span class="op">+</span> <a href="../nodes/thm.long-exact.html">长正合列</a> <span class="op">+</span> <a href="../nodes/prop.ext-projective-vanishes.html">投射对象没有高次 Ext</a> <span class="op">⟹</span> <a href="../nodes/prop.dimension-shift.html">维数转移</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.dimshift-pdvan.html">imp-link.dimshift-pdvan</a> <span class="pf-rel"><a href="../nodes/prop.dimension-shift.html">维数转移</a> <span class="op">+</span> <a href="../nodes/thm.ext1-extensions.html">一阶扩展的分类</a> <span class="op">⟹</span> <a href="../nodes/prop.pd-vanishing.html">投射维数与消失</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.schanuel-syzstab.html">imp-link.schanuel-syzstab</a> <span class="pf-rel"><a href="../nodes/lem.schanuel.html">合冲比较引理</a> <span class="op">⟹</span> <a href="../nodes/prop.syzygy-stability.html">合冲的稳定性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.pdvan-gldimpid.html">imp-link.pdvan-gldimpid</a> <span class="pf-rel"><a href="../nodes/prop.pd-vanishing.html">投射维数与消失</a> <span class="op">+</span> <a href="../nodes/prop.ext-abelian-groups.html">阿贝尔群的 Ext</a> <span class="op">⟹</span> <a href="../nodes/cor.gldim-pid.html">主理想整环的整体维数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.snake-horseshoe.html">imp-link.snake-horseshoe</a> <span class="pf-rel"><a href="../nodes/thm.snake-lemma.html">蛇引理</a> <span class="op">+</span> <a href="../nodes/thm.long-exact.html">长正合列</a> <span class="op">⟹</span> <a href="../nodes/lem.horseshoe.html">马蹄引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.dimshift-ext1.html">imp-link.dimshift-ext1</a> <span class="pf-rel"><a href="../nodes/prop.dimension-shift.html">维数转移</a> <span class="op">⟹</span> <a href="../nodes/thm.ext1-extensions.html">一阶扩展的分类</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.schanuel.html">imp.schanuel</a> <span class="pf-rel"><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.module.html">模</a> <span class="op">⟹</span> <a href="../nodes/lem.schanuel.html">合冲比较引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.comparison-theorem.html">imp.comparison-theorem</a> <span class="pf-rel"><a href="../nodes/def.resolution.html">消解</a> <span class="op">+</span> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.chain-homotopy.html">链同伦</a> <span class="op">⟹</span> <a href="../nodes/thm.comparison-theorem.html">比较定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="hom.injective.html">← 内射模与可除群</a><a href="./">目录 Atlas</a><a href="hom.group.html">群上同调 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

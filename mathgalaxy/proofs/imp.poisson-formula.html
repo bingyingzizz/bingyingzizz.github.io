@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy 积分公式 + 调和 Poisson 公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy 积分公式 + 调和函数 ⟹ Poisson 积分公式。设 f 在 B(0, R) 的邻域上全纯， |z| &lt; r &lt; R ，记 u = Re f 。 第一步：把圆周积分写成 θ 。 在 |ζ| = r 上 dζ = iζ dθ ，故 f(z) = (1)/(2π i)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.poisson-formula.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.harmonic.html#proofs">调和函数</a><span class="sep">›</span><span aria-current="page">imp.poisson-formula</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.poisson-formula</code></p>
+  <h1>Cauchy 积分公式 + 调和 <span class="mx">$\implies$</span> Poisson 公式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">+</span> <a href="../nodes/def.harmonic.html">调和函数</a> <span class="op">⟹</span> <a href="../nodes/thm.poisson-formula.html">Poisson 积分公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="an-en" lang="en">Cauchy Integral Formula</span> <code>thm.cauchy-integral-formula</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在内部一点的值，由它在边界上的值<strong>完全决定</strong> —— 内部的每一点都在「听」边界的话。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.harmonic.html">调和函数</a> <span class="an-en" lang="en">Harmonic function</span> <code>def.harmonic</code>
+  <div class="an-stm"><p><strong>白话</strong>：二阶偏导连续、并且满足 Laplace 方程 <span class="mx">$\Delta u = 0$</span> 的实值函数。通俗说就是「处处不会比周围更凸也不会更凹」的函数。</p><p>设 <span class="mx">$\Omega \subset \mathbb{R}^2 \cong \mathbb{C}$</span> 是区域，<span class="mx">$u: \Omega \to \mathbb{R}$</span> 属于 <span class="mx">$C^2$</span>。若</p><div class="mx mx-d">$$\Delta u := \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0$$</div><p>在 <span class="mx">$\Omega$</span> 上处处成立，称 <span class="mx">$u$</span> 是 <span class="mx">$\Omega$</span> 上的<strong>调和函数</strong>。</p><p>等价的刻画（局部）：<span class="mx">$u$</span> 是某个全纯函数的实部（圆盘上总可以，单连通区域上也可以，见「调和函数的共轭」那条）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.poisson-formula.html">Poisson 积分公式</a> <span class="an-en" lang="en">Poisson integral formula</span> <code>thm.poisson-formula</code>
+  <div class="an-stm"><p><strong>白话</strong>：圆内的取值由边界上的取值<strong>唯一决定</strong>，而且是有明确公式的加权平均 —— 权重就是 Poisson 核，它在边界附近会「尖起来」。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$B(0, R)$</span> 的邻域上全纯，<span class="mx">$|z| &lt; r &lt; R$</span>，记 <span class="mx">$u = \operatorname{Re} f$</span>。</p><p><strong>第一步：把圆周积分写成 <span class="mx">$\theta$</span>。</strong> 在 <span class="mx">$|\zeta| = r$</span> 上 <span class="mx">$\mathrm{d}\zeta = i\zeta\,\mathrm{d}\theta$</span>，故</p><div class="mx mx-d">$$f(z) = \frac{1}{2\pi i}\oint_{|\zeta| = r} \frac{f(\zeta)}{\zeta - z}\,\mathrm{d}\zeta = \frac{1}{2\pi}\int_0^{2\pi} \frac{\zeta\, f(\zeta)}{\zeta - z}\,\mathrm{d}\theta.$$</div><p><strong>第二步：凑一个零积分。</strong> 点 <span class="mx">$r^2/\overline{z}$</span> 在圆<strong>外</strong>（<span class="mx">$r^2/|z| &gt; r$</span>），故 <span class="mx">$\dfrac{f(\zeta)}{\zeta - r^2/\overline{z}}$</span> 在 <span class="mx">$|\zeta| \le r$</span> 上全纯，积分为零：</p><div class="mx mx-d">$$0 = \frac{1}{2\pi}\int_0^{2\pi} \frac{\zeta\, f(\zeta)}{\zeta - r^2/\overline{z}}\,\mathrm{d}\theta.$$</div><p><strong>第三步：相减，算核。</strong> 在 <span class="mx">$|\zeta| = r$</span> 上 <span class="mx">$\zeta\overline{\zeta} = r^2$</span>，故 <span class="mx">$r^2/\overline{z} = \zeta\overline{\zeta}/\overline{z}$</span>，于是 <span class="mx">$\dfrac{\zeta}{\zeta - r^2/\overline{z}} = \dfrac{\overline{z}}{\overline{z} - \overline{\zeta}}$</span>。</p><p>通分得</p><div class="mx mx-d">$$\frac{\zeta}{\zeta - z} - \frac{\overline{z}}{\overline{z} - \overline{\zeta}} = \frac{\zeta(\overline{z} - \overline{\zeta}) - \overline{z}(\zeta - z)}{(\zeta - z)(\overline{z} - \overline{\zeta})} = \frac{|z|^2 - r^2}{-|\zeta - z|^2} = \frac{r^2 - |z|^2}{|\zeta - z|^2},$$</div><p>其中 <span class="mx">$(\zeta - z)(\overline{z} - \overline{\zeta}) = -(\zeta - z)\overline{(\zeta - z)} = -|\zeta - z|^2$</span>。所以核是<strong>实值</strong>的，且</p><div class="mx mx-d">$$f(z) = \frac{1}{2\pi}\int_0^{2\pi} \frac{r^2 - |z|^2}{|r e^{i\theta} - z|^2}\, f(r e^{i\theta})\,\mathrm{d}\theta.$$</div><p><strong>第四步：取实部。</strong> 核实值 <span class="mx">$\implies$</span> 逐点取实部即得 <span class="mx">$u$</span> 的公式。</p><p><strong>第五步：核的两条性质。</strong> <span class="mx">$r^2 - |z|^2 &gt; 0$</span> 给 <span class="mx">$P_r \ge 0$</span>；把 <span class="mx">$f \equiv 1$</span> 代入（此时 <span class="mx">$u \equiv 1$</span>）得 <span class="mx">$\dfrac{1}{2\pi}\int P_r = 1$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.poisson-formula">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.poisson-formula.html#e-imp.poisson-formula">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.harmonic.html#proofs">调和函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.poisson-formula.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

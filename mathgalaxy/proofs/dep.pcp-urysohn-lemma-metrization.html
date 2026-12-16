@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Urysohn 引理造可数族分离函数 Urysohn 度量化定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Урысон 引理 ⟹ Урысон 度量化定理。节点注里那条嵌入证明的第 3 步：取可数基 {Bn} ，对每一对满足 Bm⊆ Bn 的 (m,n) ，用 Urysohn 引理取连续函数 fm,n: X → [0,1] ，使 fm,n|Bm ≡ 0 、 fm,n|X∖ Bn ≡ 1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.pcp-urysohn-lemma-metrization.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metrizable.html#proofs">可度量化</a><span class="sep">›</span><span aria-current="page">dep.pcp-urysohn-lemma-metrization</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.pcp-urysohn-lemma-metrization</code></p>
+  <h1>Urysohn 引理造可数族分离函数 <span class="mx">$\implies$</span> Urysohn 度量化定理</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.urysohn-metrization.html">Урысон 度量化定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="an-en" lang="en">Urysohn</span> <code>lem.urysohn</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。则 <span class="mx">$X$</span> <strong>正规</strong> <span class="mx">$\iff$</span> 对任意两个不交闭集 <span class="mx">$A, B \subseteq X$</span>，存在连续函数</p><div class="mx mx-d">$$f : X \longrightarrow [0, 1], \qquad f|_{A} \equiv 0, \qquad f|_{B} \equiv 1.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.urysohn-metrization.html">Урысон 度量化定理</a> <span class="an-en" lang="en">Urysohn Metrization Theorem</span> <code>thm.urysohn-metrization</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正则</strong>（含 <span class="mx">$T_{1}$</span>）的<strong>第二可数</strong>空间。则 <span class="mx">$X$</span> 是<strong>可度量化的</strong>：存在与 <span class="mx">$X$</span> 的拓扑相容的距离。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>节点注里那条嵌入证明的第 3 步：取可数基 <span class="mx">$\{B_n\}$</span>，对每一对满足 <span class="mx">$\overline{B_m}\subseteq B_n$</span> 的 <span class="mx">$(m,n)$</span>，用 <strong>Urysohn 引理</strong>取连续函数 <span class="mx">$f_{m,n}: X \to [0,1]$</span>，使 <span class="mx">$f_{m,n}|_{\overline{B_m}} \equiv 0$</span>、<span class="mx">$f_{m,n}|_{X\setminus B_n} \equiv 1$</span>。这样的函数只有可数多个，编号成 <span class="mx">$f_k$</span> 后令 <span class="mx">$F(x) := (f_k(x)/k)_{k\ge 1}: X \to [0,1]^{\mathbb N}$</span>，再验证 <span class="mx">$F$</span> 是同胚嵌入。引理的前提「<span class="mx">$X$</span> 正规」由第 2 步「正则 <span class="mx">$+$</span> Lindelöf（第二可数）<span class="mx">$\implies$</span> 正规」给出。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>AUD-061 A 类。原记 definition；改 imp：分离函数族是整条证明的引擎。⚠ 本图 <a class="pn-xlink" data-xlink="thm.urysohn-metrization" href="#" title="thm.urysohn-metrization">Урысон 度量化定理</a> 另有一条经 Nagata–Smirnov 的证明边（源是 <a class="pn-xlink" data-xlink="thm.nagata-smirnov" href="#" title="thm.nagata-smirnov">局部有限基度量化定理</a>），本条对应注里那条嵌入证明，两条是<strong>不同证明</strong>，不是重复。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.pcp-urysohn-lemma-metrization">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.urysohn-metrization.html#e-dep.pcp-urysohn-lemma-metrization">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metrizable.html#proofs">可度量化 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.pcp-urysohn-lemma-metrization.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

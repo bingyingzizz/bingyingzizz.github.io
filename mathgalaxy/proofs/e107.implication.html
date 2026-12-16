@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>球极投影是同胚， 紧 紧 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：扩充复平面与球极投影 ⟹ 扩充复平面是紧的。同胚：球极投影 σ : ℂ → S^2 由有理公式给出，在 ℂ 上连续；在 ∞ 处， |z| → ∞ 时 σ(z) → (0,0,1) = N ，故整体连续。 它是双射（逆公式 z = (x + iy)/(1 - w) 在 S^2 ∖ {…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e107.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">e107.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e107.implication</code></p>
+  <h1>球极投影是同胚，<span class="mx">$S^{2}$</span> 紧 <span class="mx">$\implies$</span> <span class="mx">$\widehat{\mathbb{C}}$</span> 紧</h1>
+  <p class="pf-rel big"><a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a> <span class="op">⟹</span> <a href="../nodes/prop.extended-plane-compact.html">扩充复平面是紧的</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a> <span class="an-en" lang="en">Riemann sphere</span> <code>def.riemann-sphere</code>
+  <div class="an-stm"><p><strong>扩充复平面</strong> <span class="mx">$\widehat{\mathbb{C}} := \mathbb{C} \cup \{\infty\}$</span>：在复平面上补一个点 <span class="mx">$\infty$</span>，规定它的邻域是 <span class="mx">$\{\, |z| &gt; R \,\} \cup \{\infty\}$</span>（<span class="mx">$R &gt; 0$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.extended-plane-compact.html">扩充复平面是紧的</a> <span class="an-en" lang="en">The extended complex plane is compact</span> <code>prop.extended-plane-compact</code>
+  <div class="an-stm"><p>球极投影是 <span class="mx">$\widehat{\mathbb{C}} \to S^{2}$</span> 的同胚，因此：</p><ol><li value="1"><span class="mx">$\widehat{\mathbb{C}}$</span> 是<strong>紧</strong>的（<span class="mx">$S^{2}$</span> 紧，同胚保紧性）；</li><li value="2"><span class="mx">$z_{n} \to \infty$</span> <span class="mx">$\iff$</span> <span class="mx">$|z_{n}| \to +\infty$</span>；</li><li value="3">每个无穷序列都有收敛子列（在 <span class="mx">$\widehat{\mathbb{C}}$</span> 里），极限可能是 <span class="mx">$\infty$</span>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>同胚</strong>：球极投影 <span class="mx">$\sigma : \widehat{\mathbb{C}} \to S^{2}$</span> 由有理公式给出，在 <span class="mx">$\mathbb{C}$</span> 上连续；在 <span class="mx">$\infty$</span> 处，<span class="mx">$|z| \to \infty$</span> 时 <span class="mx">$\sigma(z) \to (0,0,1) = N$</span>，故整体连续。</p><p>它是双射（逆公式 <span class="mx">$z = (x + iy)/(1 - w)$</span> 在 <span class="mx">$S^{2} \setminus \{N\}$</span> 上连续）。</p><p>紧空间到 Hausdorff 空间的连续双射是同胚。</p><p><strong>紧</strong>：<span class="mx">$S^{2} \subset \mathbb{R}^{3}$</span> 有界闭，故紧；紧性被同胚保持。</p><p><strong>列紧</strong>：紧距离空间列紧因此成立；把序列翻译到球面上，<span class="mx">$z_{n} \to \infty$</span> 就是<span class="mx">$\sigma(z_{n}) \to N$</span>，即 <span class="mx">$|z_{n}| \to +\infty$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条让「<span class="mx">$\infty$</span> 处的奇点」有了拓扑意义。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e107.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.extended-plane-compact.html#e-e107.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e107.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一致等度连续 + 逐点全有界 全有界 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：等度连续与一致等度连续 + Arzelà–Ascoli 定理 ⟹ 广义 Arzelà–Ascoli。等度连续在紧度量上自动升为一致等度连续。给 ε ，取 η 0 使 δ(x,y) &lt; η ⟹ d(f(x), f(y)) &lt; ε/3 （一切 f ）。 ⛔ 本条为骨架（待重写）：端点…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-ascoli.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.ck.html#proofs">C(K) 与 Stone–Weierstrass</a><span class="sep">›</span><span aria-current="page">imp.fa-ascoli</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-ascoli</code></p>
+  <h1>一致等度连续 + 逐点全有界 <span class="mx">$\implies$</span> 全有界</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.equicontinuous-uniform.html">等度连续与一致等度连续</a> <span class="op">+</span> <a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.arzela-ascoli-general.html">广义 Arzelà–Ascoli</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.equicontinuous-uniform.html">等度连续与一致等度连续</a> <span class="an-en" lang="en">Equicontinuous implies uniformly equicontinuous on compacta</span> <code>thm.equicontinuous-uniform</code>
+  <div class="an-stm"><p>设 <span class="mx">$(K, \delta)$</span> 紧度量、<span class="mx">$(E, d)$</span> 度量、<span class="mx">$\mathcal{H} \subseteq C(K, E)$</span> 等度连续。则 <span class="mx">$\mathcal{H}$</span> <strong>一致等度连续</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="an-en" lang="en">Arzelà–Ascoli theorem</span> <code>thm.arzela-ascoli</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧距离空间，<span class="mx">$\mathcal{F} \subset C(X)$</span>（连续函数，取一致范数）满足</p><ol><li value="1"><strong>一致有界</strong>：存在 <span class="mx">$M$</span> 使 <span class="mx">$|f(x)| \le M$</span> 对一切 <span class="mx">$f \in \mathcal{F}$</span>、<span class="mx">$x \in X$</span> 成立；</li><li value="2"><strong>等度连续</strong>：<span class="mx">$\forall \varepsilon &gt; 0$</span> 存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$d(x, y) &lt; \delta$</span> 时 <span class="mx">$|f(x) - f(y)| &lt; \varepsilon$</span> 对<strong>一切</strong> <span class="mx">$f \in \mathcal{F}$</span> 同时成立。</li></ol><p>则 <span class="mx">$\mathcal{F}$</span> 在 <span class="mx">$C(X)$</span> 中<strong>相对紧</strong>：<span class="mx">$\mathcal{F}$</span> 中每个序列都有在一致范数下收敛的子列。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.arzela-ascoli-general.html">广义 Arzelà–Ascoli</a> <span class="an-en" lang="en">General Arzela-Ascoli theorem</span> <code>thm.arzela-ascoli-general</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧、<span class="mx">$(E, d)$</span> 度量、<span class="mx">$\mathcal{H} \subseteq C(K, E)$</span>。则下列<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$\mathcal{H}$</span> 在 <span class="mx">$(C(K,E), \Delta)$</span> 中<strong>全有界</strong>；</li><li value="2">(a) <span class="mx">$\mathcal{H}$</span> 等度连续；(b) <span class="mx">$\mathcal{H}(x) := \{f(x) : f \in \mathcal{H}\}$</span> 对每个 <span class="mx">$x \in K$</span> <strong>全有界</strong>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>等度连续在紧度量上自动升为一致等度连续。给 <span class="mx">$\varepsilon$</span>，取 <span class="mx">$\eta &gt; 0$</span> 使 <span class="mx">$\delta(x,y) &lt; \eta \implies d(f(x), f(y)) &lt; \varepsilon/3$</span>（一切 <span class="mx">$f$</span>）。 ⛔ <strong>本条为骨架（待重写）</strong>：端点 <a class="pn-xlink" data-xlink="thm.arzela-ascoli-general" href="#" title="thm.arzela-ascoli-general">广义 Arzelà–Ascoli</a> 只假设 <span class="mx">$K$</span> <strong>紧</strong>（未必可度量），而下面用了距离与有限 <span class="mx">$\eta$</span>-网 —— 那只在紧<strong>度量</strong>空间里有效；一般紧空间要把「<span class="mx">$\eta$</span>-网」换成等度连续性给出的<strong>有限开邻域覆盖</strong>，并且延拓要按单位分解拼接（原来的「最近网点常值延拓」还不能保证连续）。本图未展开。</p><p>取有限 <span class="mx">$\eta$</span>-网 <span class="mx">$x_1,..,x_N$</span> 覆盖 <span class="mx">$K$</span>。每个 <span class="mx">$\mathcal{H}(x_i)$</span> 全有界，取有限 <span class="mx">$\varepsilon/3$</span>-网，把这些点合起来得有限集 <span class="mx">$T \subseteq E$</span>。 对每个 <span class="mx">$f$</span> 与每个 <span class="mx">$i$</span> 取 <span class="mx">$t_i \in T$</span> 使 <span class="mx">$d(f(x_i), t_i) &lt; \varepsilon/3$</span>；由「网点取值落在有限集 <span class="mx">$T$</span> 里」给出<strong>有限</strong>多个候选函数 <span class="mx">$\Phi$</span>。对任意 <span class="mx">$f$</span> 与任意 <span class="mx">$x \in B(x_i, \eta)$</span>：</p><div class="mx mx-d">$$d(f(x), \varphi(x)) \le \underbrace{d(f(x), f(x_i))}_{&lt; \varepsilon/3} + \underbrace{d(f(x_i), \varphi(x_i))}_{&lt; \varepsilon/3} + \underbrace{d(\varphi(x_i), \varphi(x))}_{&lt; \varepsilon/3} &lt; \varepsilon ,$$</div><p>故 <span class="mx">$\Phi$</span> 是 <span class="mx">$\mathcal{H}$</span> 的有限 <span class="mx">$\varepsilon$</span>-网，<span class="mx">$\mathcal{H}$</span> 全有界。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠️ 这段是<strong>骨架</strong>：第三段「<span class="mx">$\Phi$</span> 的构造」（把网点取值按最近网点常值延拓）在不同的书里写法不同。方向是对的，细节没逐字展开。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-ascoli">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.arzela-ascoli-general.html#e-imp.fa-ascoli">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.ck.html#proofs">C(K) 与 Stone–Weierstrass 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-ascoli.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

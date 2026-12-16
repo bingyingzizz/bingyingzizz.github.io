@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>a.e. 收敛 + 有限测度 近一致 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：五种收敛 ⟹ Егоров 定理。设 fn → f a.e.， μ(X) &lt; ∞ 。 ① 收敛点集与坏集合。 令 F = {x : fn(x) → f(x)} ，则 μ(F^c) = 0 。对每个固定的 k ∈ ℕ 令 En(k) = ⋃m ≥ n {x : |fm(x) - f(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.egorov.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measurable.html#proofs">可测函数与收敛</a><span class="sep">›</span><span aria-current="page">imp.egorov</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.egorov</code></p>
+  <h1>a.e. 收敛 + 有限测度 <span class="mx">$\implies$</span> 近一致</h1>
+  <p class="pf-rel big"><a href="../nodes/def.convergence-modes.html">五种收敛</a> <span class="op">⟹</span> <a href="../nodes/thm.egorov.html">Егоров 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.convergence-modes.html">五种收敛</a> <span class="an-en" lang="en">Modes of convergence</span> <code>def.convergence-modes</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_n, f : X \to \mathbb{C}$</span> 可测，<span class="mx">$X$</span> 带测度 <span class="mx">$\mu$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.egorov.html">Егоров 定理</a> <span class="an-en" lang="en">Egorov</span> <code>thm.egorov</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu(X) &lt; \infty$</span>，且 <span class="mx">$f_n \to f$</span> a.e.。则 <span class="mx">$f_n \to f$</span> <strong>近一致</strong>：</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0,\ \exists E \subseteq X :\ \mu(E) &lt; \varepsilon$$</div><p>且 <span class="mx">$f_n \rightrightarrows  f$</span> 在 <span class="mx">$X \setminus E$</span> 上<strong>一致收敛</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f_n \to f$</span> a.e.，<span class="mx">$\mu(X) &lt; \infty$</span>。</p><p><strong>① 收敛点集与坏集合。</strong> 令 <span class="mx">$F = \{x : f_n(x) \to f(x)\}$</span>，则 <span class="mx">$\mu(F^c) = 0$</span>。对每个固定的 <span class="mx">$k \in \mathbb{N}$</span> 令</p><div class="mx mx-d">$$E_n(k) = \bigcup_{m \ge n} \{x : |f_m(x) - f(x)| \ge k^{-1}\}$$</div><p>（「从第 <span class="mx">$n$</span> 项起还有偏差 <span class="mx">$\ge 1/k$</span> 的点」）。</p><p><strong>② 对固定 <span class="mx">$k$</span>，<span class="mx">$E_n(k)$</span> 随 <span class="mx">$n$</span> 递减，且 <span class="mx">$\bigcap_n E_n(k) = F^c$</span>。</strong>（若 <span class="mx">$x$</span> 最终偏差都 <span class="mx">$&lt; 1/k$</span>，就不在任何足够靠后的 <span class="mx">$E_n(k)$</span> 里。）</p><p><strong>③ 用有限测度取极限。</strong> 由 <span class="mx">$\mu(X) &lt; \infty$</span> 与测度的上连续性（递减列），</p><div class="mx mx-d">$$\mu(E_n(k)) \to \mu(F^c) = 0\quad  (n \to \infty)$$</div><p><strong>④ 挑出「足够快趋于 0」的那些 <span class="mx">$n$</span>。</strong> 给定 <span class="mx">$\varepsilon &gt; 0$</span>，对每个 <span class="mx">$k$</span> 选 <span class="mx">$n_k$</span> 使</p><div class="mx mx-d">$$\mu(E_{n_k}(k)) &lt; \varepsilon \cdot 2^{-k}$$</div><p><strong>⑤ 并起来。</strong> 令 <span class="mx">$E = \bigcup_k E_{n_k}(k)$</span>。则</p><div class="mx mx-d">$$\mu(E) \le \sum_k \mu(E_{n_k}(k)) &lt; \varepsilon \cdot \sum_k 2^{-k} = \varepsilon$$</div><p><strong>⑥ 在 <span class="mx">$E^c$</span> 上一致收敛。</strong> 取 <span class="mx">$x \notin E$</span>。对任意 <span class="mx">$k$</span>，<span class="mx">$x \notin E_{n_k}(k)$</span>，即对一切 <span class="mx">$n \ge n_k$</span> 有</p><div class="mx mx-d">$$|f_n(x) - f(x)| &lt; k^{-1}$$</div><p>这正是「<span class="mx">$f_n \rightrightarrows  f$</span> 在 <span class="mx">$E^c$</span> 上」的定义（给定精度 <span class="mx">$k^{-1}$</span> <span class="mx">$\le \varepsilon$</span> 后，取 <span class="mx">$N = n_k$</span>）。∎</p><p><span class="mx">$&gt;$</span> ⚠ ③ 是唯一用到 <span class="mx">$\mu(X) &lt; \infty$</span> 的地方（递减列的上连续性需要首项有限）。少了它这一步就不成立，反例见节点正文。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.egorov">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.egorov.html#e-imp.egorov">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measurable.html#proofs">可测函数与收敛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.egorov.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

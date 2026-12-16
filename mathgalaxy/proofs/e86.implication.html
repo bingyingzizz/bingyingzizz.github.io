@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>短正合列 加追图给出连接同态 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：奇异同调群 ⟹ 对的长正合列。子复形：对 A ⊆ X ，包含 i : A ↪ X 给出 Sp(A) → Sp(X) ， σ ↦ i ∘ σ 。它是单射（作为自由群上的映射，基映射是单射），像是「完全落在 A 里的奇异单纯形」生成的子群，而 ∂(i ∘ σ) = i ∘ (∂σ) 仍…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e86.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.homology.html#proofs">同调群</a><span class="sep">›</span><span aria-current="page">e86.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e86.implication</code></p>
+  <h1>短正合列 <span class="mx">$0 \to S_{*}(A) \to S_{*}(X) \to S_{*}(X,A) \to 0$</span> 加追图给出连接同态</h1>
+  <p class="pf-rel big"><a href="../nodes/def.singular-homology.html">奇异同调群</a> <span class="op">⟹</span> <a href="../nodes/thm.long-exact-pair.html">对的长正合列</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.singular-homology.html">奇异同调群</a> <span class="an-en" lang="en">Singular homology groups</span> <code>def.singular-homology</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是任意拓扑空间。一个<strong>奇异 <span class="mx">$p$</span>-单纯形</strong>是任意连续映射</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.long-exact-pair.html">对的长正合列</a> <span class="an-en" lang="en">Long exact sequence of a pair</span> <code>thm.long-exact-pair</code>
+  <div class="an-stm"><p>一个<strong>拓扑对</strong>就是一个子空间对 <span class="mx">$A \subseteq X$</span>。由于 <span class="mx">$A$</span> 里的奇异单纯形自动也是 <span class="mx">$X$</span> 里的，<span class="mx">$S_{*}(A) \subseteq S_{*}(X)$</span> 是<strong>子复形</strong>；定义<strong>相对链群</strong>与<strong>相对同调群</strong></p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>子复形</strong>：对 <span class="mx">$A \subseteq X$</span>，包含 <span class="mx">$i : A \hookrightarrow X$</span> 给出 <span class="mx">$S_{p}(A) \to S_{p}(X)$</span>，<span class="mx">$\sigma \mapsto i \circ \sigma$</span>。它是单射（作为自由群上的映射，基映射是单射），像是「完全落在 <span class="mx">$A$</span> 里的奇异单纯形」生成的子群，而 <span class="mx">$\partial(i \circ \sigma) = i \circ (\partial\sigma)$</span> 仍落在 <span class="mx">$A$</span> 里 —— 所以 <span class="mx">$S_{*}(A)$</span> 是<strong>子复形</strong>。</p><p><strong>过商</strong>：<span class="mx">$S_{p}(X, A) := S_{p}(X)/S_{p}(A)$</span>。因为 <span class="mx">$\partial$</span> 保持 <span class="mx">$S_{p}(A)$</span>，它过商给出 <span class="mx">$\bar\partial$</span>，并且 <span class="mx">$\bar\partial^{2} = 0$</span> 由 <span class="mx">$\partial^{2} = 0$</span> 直接继承。于是 <span class="mx">$H_{p}(X,A) := \ker\bar\partial/\operatorname{im}\bar\partial$</span> 有意义。</p><p><strong>逐项短正合</strong>：对每个固定的 <span class="mx">$p$</span> 有</p><div class="mx mx-d">$$0 \to S_{p}(A) \to S_{p}(X) \to S_{p}(X, A) \to 0,$$</div><p>而且三个系统之间由 <span class="mx">$\partial, \bar\partial$</span> 连接（<span class="mx">$A$</span> 里的链参与的是同一个 <span class="mx">$\partial$</span>，所以图交换）。</p><p><strong>追图给 <span class="mx">$\partial_{*}$</span></strong>：对 <span class="mx">$[c] \in H_{p}(X, A)$</span>，取代表 <span class="mx">$c \in S_{p}(X)$</span>。「<span class="mx">$c$</span> 是相对闭链」的意思是 <span class="mx">$\bar\partial[c] = 0$</span>，即 <span class="mx">$\partial c \in S_{p-1}(A)$</span> —— <strong>这正好让 <span class="mx">$\partial c$</span> 可以被看成 <span class="mx">$H_{p-1}(A)$</span> 的元素</strong>。令</p><div class="mx mx-d">$$\partial_{*}[c] := [\partial c] \in H_{p-1}(A).$$</div><p>三件要验的事：① <span class="mx">$\partial c \in Z_{p-1}(A)$</span>（因为 <span class="mx">$\partial\partial = 0$</span>）；② 换代表元 <span class="mx">$c \mapsto c + \partial b + a$</span>（<span class="mx">$a \in S_{p}(A)$</span>）时，<span class="mx">$\partial c$</span> 只变一个 <span class="mx">$A$</span> 里的边缘，类不变；③ 三段正合性 <span class="mx">$\operatorname{im} = \ker$</span> 各追一次图。</p><p>⚠️ 第 ③ 步本图<strong>不展开</strong>：它是标准的图追踪，写全要一整页纸。上面给的是完整结构。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>关键在于「相对闭链」的定义恰好保证 <span class="mx">$\partial c$</span> 掉进 <span class="mx">$S_{p-1}(A)$</span> —— 连接同态就是这样被逼出来的。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e86.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.long-exact-pair.html#e-e86.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.homology.html#proofs">同调群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e86.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

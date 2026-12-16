@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>留数与辐角原理（Residues and the Argument Principle）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="留数与辐角原理 / Residues and the Argument Principle：10 个概念。造出「不用原函数也能算积分、也能数零点」的一套：留数 → 留数定理 → 极点处的留数公式 → 实积分（有理、三角、Jordan 引理）→ 辐角原理 → Rouché → Hurwitz；再加 Mittag-L…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.residue.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#complex">复变函数</a><span class="sep">›</span><span aria-current="page">留数与辐角原理</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3E7FB8">
+  <p class="eyebrow">复变函数 · Complex Analysis · 星团 cluster</p>
+  <h1>留数与辐角原理 <span lang="en">Residues and the Argument Principle</span></h1>
+  <p class="lede">造出「不用原函数也能算积分、也能数零点」的一套：留数 → 留数定理 → 极点处的留数公式 → 实积分（有理、三角、Jordan 引理）→ 辐角原理 → Rouché → Hurwitz；再加 Mittag-Leffler（亚纯函数的构造）。</p>
+  <p class="at-meta"><code>analysis.residue</code> · 10 个概念 concepts · 10 个证明页 proof pages ·
+    <a href="../#c=analysis.residue">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.residue">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.residue.html">留数</a><span class="an-en" lang="en">Residue</span><code>def.residue</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：留数是 <span class="mx">$f$</span> 在孤立奇点附近 Laurent 展开里 <span class="mx">$(z - a)^{-1}$</span> 那一项的系数 —— 也是沿小圆周积分再除以 <span class="mx">$2\pi i$</span> 得到的那个数。</p><p>设 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的孤立奇点，<span class="mx">$f$</span> 在 <span class="mx">$B(a, \varepsilon) \setminus \{a\}$</span> 上全纯。定义</p><div class="mx mx-d">$$\operatorname{Res}(f, a) := \frac{1}{2\pi i}\oint_{|\zeta - a| = r} f(\zeta)\,\mathrm{d}\zeta, \qquad 0 &lt; r &lt; \varepsilon,$$</div><p>这个值与 <span class="mx">$r$</span> 无关，且等于 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 处 Laurent 展开的系数 <span class="mx">$c_{-1}$</span>。</p><p>对<strong>无穷远点</strong>（<span class="mx">$f$</span> 在 <span class="mx">$|z| &gt; R$</span> 上全纯）：<span class="mx">$\operatorname{Res}(f, \infty) := -\dfrac{1}{2\pi i}\oint_{|\zeta| = \rho} f(\zeta)\,\mathrm{d}\zeta = -c_{-1}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.contour-integral.html">复围道积分</a></p>
+</li>
+<li class="an" id="lem.jordan">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.jordan.html">Jordan 引理</a><span class="an-en" lang="en">Jordan's lemma</span><code>lem.jordan</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：上半平面的大半圆弧上，<span class="mx">$e^{iaz}$</span>（<span class="mx">$a &gt; 0$</span>）在圆弧顶部指数衰减；只要 <span class="mx">$f$</span> 在弧上一致趋于零，<span class="mx">$f e^{iaz}$</span> 在弧上的积分就趋于零 —— 比「弧长乘最大模」的粗糙估计强得多。</p><p>设 <span class="mx">$f$</span> 在 <span class="mx">$\{\, \operatorname{Im} z \ge 0,\ |z| \ge R_0 \,\}$</span> 上连续，且</p><div class="mx mx-d">$$\lim_{R \to \infty}\ \max_{|z| = R,\ \operatorname{Im} z \ge 0} |f(z)| = 0.$$</div><p>则对任意 <span class="mx">$a &gt; 0$</span>，以 <span class="mx">$C_R$</span> 记上半平面内半径为 <span class="mx">$R$</span> 的半圆弧（从 <span class="mx">$R$</span> 到 <span class="mx">$-R$</span>，逆时针），有</p><div class="mx mx-d">$$\lim_{R \to \infty} \int_{C_R} f(z)\, e^{i a z}\,\mathrm{d}z = 0.$$</div><p>定量形式：若 <span class="mx">$|f(z)| \le M_R$</span> 于 <span class="mx">$C_R$</span> 上，则</p><div class="mx mx-d">$$\left| \int_{C_R} f(z)\, e^{i a z}\,\mathrm{d}z \right| \le \frac{\pi M_R}{a}.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.contour-integral.html">复围道积分</a> <a class="pf" href="../proofs/imp.jordan-lemma.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.contour-integral.html">复围道积分</a></p>
+</li>
+<li class="an" id="prop.residue-at-pole">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.residue-at-pole.html">极点处的留数公式</a><span class="an-en" lang="en">Residue Formula at a Pole</span><code>prop.residue-at-pole</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：如果奇点是 <span class="mx">$m$</span> 阶极点，留数不必真去积分 —— 用 <span class="mx">$(z - a)^m f(z)$</span> 在 <span class="mx">$a$</span> 处的第 <span class="mx">$m - 1$</span> 阶导数就能算出来。</p><p>设 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的 <span class="mx">$m$</span> 阶极点，<span class="mx">$f(z) = \psi(z)/(z - a)^m$</span>，<span class="mx">$\psi$</span> 在 <span class="mx">$a$</span> 的邻域全纯且 <span class="mx">$\psi(a) \ne 0$</span>。则</p><div class="mx mx-d">$$\operatorname{Res}(f, a) = \frac{\psi^{(m-1)}(a)}{(m-1)!}.$$</div><p>特别地：一阶极点时 <span class="mx">$\operatorname{Res}(f, a) = \lim_{z \to a} (z - a) f(z) = \psi(a)$</span>；二阶时 <span class="mx">$\operatorname{Res}(f, a) = \psi'(a)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.residue.html">留数</a> + <a href="../nodes/def.laurent-series.html">Laurent 级数</a> <a class="pf" href="../proofs/imp.residue-pole.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.isolated-singularity.html">孤立奇点及其分类</a></p>
+</li>
+<li class="an" id="thm.residue">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.residue.html">留数定理</a><span class="an-en" lang="en">Residue Theorem</span><code>thm.residue</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：沿闭曲线的积分等于 <span class="mx">$2\pi i$</span> 乘上曲线内部所有奇点的留数之和 —— 一个二维的积分问题被压缩成有限个代数计算。</p><p>设 <span class="mx">$\Omega$</span> 是有界区域，边界 <span class="mx">$\partial\Omega$</span> 由有限条分段光滑的简单闭曲线组成、取正向。<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上除有限个点 <span class="mx">$z_1, \cdots, z_n$</span> 外全纯，这些点都是<strong>孤立</strong>奇点且不在 <span class="mx">$\partial\Omega$</span> 上；并且 <span class="mx">$f$</span> 在 <span class="mx">$\overline{\Omega}$</span> 的某个<strong>邻域</strong>上、除这些点外全纯。（⚠ 最后这一条不能省：只说「奇点不在边界上」不够 —— 例 <span class="mx">$\Omega = \mathbb{D}$</span>、<span class="mx">$f = 1/(1-z)$</span>，<span class="mx">$z = 1$</span> 落在 <span class="mx">$\partial\mathbb{D}$</span> 上而 <span class="mx">$f$</span> 在那里没有定义，<span class="mx">$\oint_{\partial\Omega} f\,dz$</span> 根本不存在。）则</p><div class="mx mx-d">$$\oint_{\partial\Omega} f(z)\,\mathrm{d}z = 2\pi i \sum_{k=1}^{n} \operatorname{Res}(f, z_k).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> + <a href="../nodes/def.residue.html">留数</a> <a class="pf" href="../proofs/imp.residue-theorem.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.residue.html">留数</a></p>
+</li>
+<li class="an" id="thm.argument-principle">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.argument-principle.html">辐角原理</a><span class="an-en" lang="en">Argument principle</span><code>thm.argument-principle</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数沿闭曲线「转了几圈」，正好等于曲线内部的零点个数减去极点个数（都按重数算）—— 数辐角的变化量就等于数零极点。</p><p>设 <span class="mx">$\gamma$</span> 是<strong>正向、简单</strong>的分段光滑闭曲线（逆时针、不自交），<span class="mx">$\Omega$</span> 含 <span class="mx">$\gamma$</span> 及其内部，<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上除有限个极点外全纯，且在 <span class="mx">$\gamma$</span> 上既无零点也无极点。则</p><div class="mx mx-d">$$\frac{1}{2\pi i}\oint_{\gamma} \frac{f'(z)}{f(z)}\,\mathrm{d}z = Z - P = n(f \circ \gamma,\, 0),$$</div><p>其中 <span class="mx">$Z$</span> 是 <span class="mx">$f$</span> 在 <span class="mx">$\gamma$</span> 内部的零点个数（按重数计），<span class="mx">$P$</span> 是极点个数（按阶数计），<span class="mx">$n$</span> 是绕数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.residue.html">留数定理</a> + <a href="../nodes/def.winding-number.html">绕数</a> <a class="pf" href="../proofs/imp.argument-principle.html" title="证明 · proof">⊢</a> · <a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> <a class="pf" href="../proofs/e20.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.winding-number.html">绕数</a></p>
+</li>
+<li class="an" id="thm.integral-rational">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.integral-rational.html">实轴上有理函数的积分</a><span class="an-en" lang="en">Integrals of rational functions on the real line</span><code>thm.integral-rational</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：分母比分子至少高两次、并且在实轴上没有零点的有理函数，它在整条实轴上的积分等于 <span class="mx">$2\pi i$</span> 乘上半平面所有极点的留数之和。</p><p>设 <span class="mx">$R(x) = P(x)/Q(x)$</span>，<span class="mx">$P, Q$</span> 是实系数多项式，<span class="mx">$\deg Q \ge \deg P + 2$</span>，且 <span class="mx">$Q$</span> 在 <span class="mx">$\mathbb{R}$</span> 上无零点。则</p><div class="mx mx-d">$$\int_{-\infty}^{\infty} R(x)\,\mathrm{d}x = 2\pi i \sum_{\operatorname{Im} a_k &gt; 0} \operatorname{Res}(R, a_k),$$</div><p>右端对上半平面内的全部极点求和。因为 <span class="mx">$R$</span> 取实值、左边的积分是<strong>实数</strong>，所以那个留数之和自动是<strong>纯虚数</strong>（要乘上 <span class="mx">$2\pi i$</span> 才回到实轴）。例：<span class="mx">$R = 1/(1+x^{2})$</span> 在上半平面的唯一极点是 <span class="mx">$i$</span>，<span class="mx">$\operatorname{Res}(R,\, i) = 1/(2i) = -i/2$</span> 确实是纯虚的，而 <span class="mx">$2\pi i\cdot(-i/2) = \pi$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.residue.html">留数定理</a> <a class="pf" href="../proofs/imp.integral-rational.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.residue.html">留数</a></p>
+</li>
+<li class="an" id="thm.integral-trig">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.integral-trig.html">三角有理函数的积分</a><span class="an-en" lang="en">Integrals of rational functions of sine and cosine</span><code>thm.integral-trig</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$\cos\theta$</span>、<span class="mx">$\sin\theta$</span> 的有理式在整圈上的积分，用 <span class="mx">$z = e^{i\theta}$</span> 换成单位圆上的围道积分，就化成了留数计算。</p><p>设 <span class="mx">$R(u, v)$</span> 是 <span class="mx">$u, v$</span> 的有理函数，在圆周（即 <span class="mx">$[0, 2\pi]$</span> 上对应的全部 <span class="mx">$\theta$</span>）处无极点。则</p><div class="mx mx-d">$$\int_0^{2\pi} R(\cos\theta, \sin\theta)\,\mathrm{d}\theta = \oint_{|z| = 1} R\left( \frac{z + z^{-1}}{2},\ \frac{z - z^{-1}}{2 i} \right) \frac{\mathrm{d}z}{i z}.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.residue.html">留数定理</a> <a class="pf" href="../proofs/imp.integral-trig.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.residue.html">留数</a></p>
+</li>
+<li class="an" id="thm.mittag-leffler">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mittag-leffler.html">Mittag-Leffler 定理</a><span class="an-en" lang="en">Mittag-Leffler theorem</span><code>thm.mittag-leffler</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：给定一串没有聚点的点和每个点处的一截「极点主部」，总能造出一个亚纯函数，使它在这些点处的行为恰好就是给定的那些主部。</p><p>设 <span class="mx">$\Omega \subset \mathbb{C}$</span> 是区域，<span class="mx">$\{a_k\} \subset \Omega$</span> 在 <span class="mx">$\Omega$</span> 内没有聚点，每个 <span class="mx">$a_k$</span> 配一个主部</p><div class="mx mx-d">$$P_k\left( \frac{1}{z - a_k} \right) = \sum_{j=1}^{m_k} \frac{c_{k j}}{(z - a_k)^{j}}.$$</div><p>则存在 <span class="mx">$\Omega$</span> 上的亚纯函数 <span class="mx">$f$</span>，它恰以 <span class="mx">$\{a_k\}$</span> 为极点（<span class="mx">$a_k$</span> 处的阶不超过 <span class="mx">$m_k$</span>），且 <span class="mx">$f - P_k$</span> 在 <span class="mx">$a_k$</span> 处全纯，即 <span class="mx">$a_k$</span> 处的主部正是 <span class="mx">$P_k$</span>；这样的 <span class="mx">$f$</span> 在相差一个 <span class="mx">$\Omega$</span> 上整函数的意义下唯一。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.entire-meromorphic.html">整函数与亚纯函数</a> + <a href="../nodes/thm.runge.html">Runge 逼近定理</a> + <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <a class="pf" href="../proofs/imp.mittag-leffler.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.entire-meromorphic.html">整函数与亚纯函数</a></p>
+</li>
+<li class="an" id="thm.rouche">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.rouche.html">Rouché 定理</a><span class="an-en" lang="en">Rouché's theorem</span><code>thm.rouche</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：如果两个全纯函数在闭曲线的边界上，「扰动项」的模严格小于「主项」的模，那么加上扰动不会改变曲线内部的零点个数。</p><p>设 <span class="mx">$\gamma$</span> 是<strong>正向、简单</strong>的分段光滑闭曲线（逆时针、不自交），<span class="mx">$f, g$</span> 在 <span class="mx">$\gamma$</span> 及其内部全纯，且在 <span class="mx">$\gamma$</span> 上处处</p><div class="mx mx-d">$$|g(z)| &lt; |f(z)|.$$</div><p>则 <span class="mx">$f$</span> 与 <span class="mx">$f + g$</span> 在 <span class="mx">$\gamma$</span> 内部有同样多的零点（都按重数计）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.argument-principle.html">辐角原理</a> <a class="pf" href="../proofs/imp.rouche.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.hurwitz">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.hurwitz.html">Hurwitz 定理</a><span class="an-en" lang="en">Hurwitz theorem</span><code>thm.hurwitz</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：一列都没有零点的全纯函数，如果在内闭一致收敛，那么极限函数要么恒等于零，要么也没有零点。</p><p>设 <span class="mx">$\Omega$</span> 是区域，<span class="mx">$f_k$</span> 在 <span class="mx">$\Omega$</span> 上全纯，且在 <span class="mx">$\Omega$</span> 的每个紧子集上一致收敛到 <span class="mx">$f$</span>。若每个 <span class="mx">$f_k$</span> 在 <span class="mx">$\Omega$</span> 上<strong>无零点</strong>，则极限 <span class="mx">$f$</span> 或者恒等于零，或者在 <span class="mx">$\Omega$</span> 上处处不为零。</p><p>等价的说法：若 <span class="mx">$f$</span> 不恒为零而 <span class="mx">$f(z_0) = 0$</span>，则对每个充分大的 <span class="mx">$k$</span>，<span class="mx">$f_k$</span> 在 <span class="mx">$z_0$</span> 的任意小邻域内都有零点。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.rouche.html">Rouché 定理</a> <a class="pf" href="../proofs/imp.hurwitz.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">10</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.residue-theorem.html">imp.residue-theorem</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="op">+</span> <a href="../nodes/def.residue.html">留数</a> <span class="op">⟹</span> <a href="../nodes/thm.residue.html">留数定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.residue-pole.html">imp.residue-pole</a> <span class="pf-rel"><a href="../nodes/def.residue.html">留数</a> <span class="op">+</span> <a href="../nodes/def.laurent-series.html">Laurent 级数</a> <span class="op">⟹</span> <a href="../nodes/prop.residue-at-pole.html">极点处的留数公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.argument-principle.html">imp.argument-principle</a> <span class="pf-rel"><a href="../nodes/thm.residue.html">留数定理</a> <span class="op">+</span> <a href="../nodes/def.winding-number.html">绕数</a> <span class="op">⟹</span> <a href="../nodes/thm.argument-principle.html">辐角原理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rouche.html">imp.rouche</a> <span class="pf-rel"><a href="../nodes/thm.argument-principle.html">辐角原理</a> <span class="op">⟹</span> <a href="../nodes/thm.rouche.html">Rouché 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.hurwitz.html">imp.hurwitz</a> <span class="pf-rel"><a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.hurwitz.html">Hurwitz 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mittag-leffler.html">imp.mittag-leffler</a> <span class="pf-rel"><a href="../nodes/def.entire-meromorphic.html">整函数与亚纯函数</a> <span class="op">+</span> <a href="../nodes/thm.runge.html">Runge 逼近定理</a> <span class="op">+</span> <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="op">⟹</span> <a href="../nodes/thm.mittag-leffler.html">Mittag-Leffler 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.jordan-lemma.html">imp.jordan-lemma</a> <span class="pf-rel"><a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">⟹</span> <a href="../nodes/lem.jordan.html">Jordan 引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integral-rational.html">imp.integral-rational</a> <span class="pf-rel"><a href="../nodes/thm.residue.html">留数定理</a> <span class="op">⟹</span> <a href="../nodes/thm.integral-rational.html">实轴上有理函数的积分</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integral-trig.html">imp.integral-trig</a> <span class="pf-rel"><a href="../nodes/thm.residue.html">留数定理</a> <span class="op">⟹</span> <a href="../nodes/thm.integral-trig.html">三角有理函数的积分</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e20.implication.html">e20.implication</a> <span class="pf-rel"><a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> <span class="op">⟹</span> <a href="../nodes/thm.argument-principle.html">辐角原理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.cauchy.html">← Cauchy 理论</a><a href="./">目录 Atlas</a><a href="analysis.mapping.html">共形映射与正规族 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

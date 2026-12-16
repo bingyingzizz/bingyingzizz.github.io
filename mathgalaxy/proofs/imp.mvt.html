@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rolle 定理 Lagrange 中值定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Rolle 中值定理 ⟹ Lagrange 中值定理。令 g(x) := f(x) - (f(b) - f(a))/(b - a) (x - a) 即把 f 减去那条弦。 g 在 [a, b] 上连续、在 (a, b) 内可导（差一个线性函数），且 g(a) = f(a), g(b…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mvt.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor</a><span class="sep">›</span><span aria-current="page">imp.mvt</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mvt</code></p>
+  <h1>Rolle 定理 <span class="mx">$\implies$</span> Lagrange 中值定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <span class="an-en" lang="en">Rolle's theorem</span> <code>thm.rolle</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f$</span> 在闭区间 <span class="mx">$[a, b]$</span> 上连续、在开区间 <span class="mx">$(a, b)$</span> 内可导，且 <span class="mx">$f(a) = f(b)$</span>。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f'(\xi) = 0$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="an-en" lang="en">Mean value theorem</span> <code>thm.mvt</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续、在 <span class="mx">$(a, b)$</span> 内可导。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f(b) - f(a) = f'(\xi)\,(b - a)$$</div><p>等价地 <span class="mx">$f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$</span>：<strong>平均变化率必在某点被瞬时变化率取到</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>令</p><div class="mx mx-d">$$g(x) := f(x) - \frac{f(b) - f(a)}{b - a}\,(x - a)$$</div><p>即把 <span class="mx">$f$</span> 减去那条弦。<span class="mx">$g$</span> 在 <span class="mx">$[a, b]$</span> 上连续、在 <span class="mx">$(a, b)$</span> 内可导（差一个线性函数），且</p><div class="mx mx-d">$$g(a) = f(a), \qquad g(b) = f(b) - (f(b) - f(a)) = f(a)$$</div><p>故 <span class="mx">$g(a) = g(b)$</span>。由 Rolle 定理，存在 <span class="mx">$\xi \in (a, b)$</span> 使 <span class="mx">$g'(\xi) = 0$</span>，即</p><div class="mx mx-d">$$f'(\xi) = \frac{f(b) - f(a)}{b - a}$$</div><p>整理即得 <span class="mx">$f(b) - f(a) = f'(\xi)(b - a)$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「减去弦」这个手法（找一个辅助函数让它满足 Rolle 的条件）在中值定理家族里是标准动作，下面 Cauchy 版也是同一招。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mvt">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.mvt.html#e-imp.mvt">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mvt.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>profinite 集的结构 自由 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：投射有限空间 + 整值测度 ⟹ 连续函数群是自由的。把 S 嵌入某个乘积 ∏I{0,1} ，并给 I 一个良序，写成序数 λ 。对 λ 作超限归纳。 极限序数。 S 是诸 Sμ （ μ &lt; λ ）的滤过极限， C(S,ℤ) = varinjlimμ C(Sμ,ℤ) 是自由群的滤过余…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.csz-free.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.solid.html#proofs">固态阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.csz-free</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.csz-free</code></p>
+  <h1>profinite 集的结构 <span class="mx">$\implies$</span> <span class="mx">$C(S,\mathbb{Z})$</span> 自由</h1>
+  <p class="pf-rel big"><a href="../nodes/def.profinite.html">投射有限空间</a> <span class="op">+</span> <a href="../nodes/def.cond-measure.html">整值测度</a> <span class="op">⟹</span> <a href="../nodes/thm.csz-free.html">连续函数群是自由的</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.profinite.html">投射有限空间</a> <span class="an-en" lang="en">Profinite space</span> <code>def.profinite</code>
+  <div class="an-stm"><p><strong>投射有限空间</strong>是有限离散空间沿一个<strong>有向</strong>系统取极限得到的拓扑空间：</p><div class="mx mx-d">$$X \;=\; \varprojlim_{i \in I} X_{i},$$</div><p>其中每个 <span class="mx">$X_{i}$</span> 是<strong>有限离散</strong>空间、<span class="mx">$I$</span> 是<strong>有向</strong>集。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cond-measure.html">整值测度</a> <span class="an-en" lang="en">Integer-valued measures</span> <code>def.cond-measure</code>
+  <div class="an-stm"><p>白话：<span class="mx">$S$</span> 上取值在 <span class="mx">$\mathbb{Z}$</span> 的连续函数全体记作 <span class="mx">$C(S,\mathbb{Z})$</span>（按逐点相加成群）；<strong>整值测度</strong>就是「能对这些函数做带权和（也就是『积分』）的东西」，即从 <span class="mx">$C(S,\mathbb{Z})$</span> 到 <span class="mx">$\mathbb{Z}$</span> 的群同态。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.csz-free.html">连续函数群是自由的</a> <span class="an-en" lang="en">C(S,Z) is a free abelian group</span> <code>thm.csz-free</code>
+  <div class="an-stm"><p>白话：一件反直觉的事 —— 「<span class="mx">$S$</span> 上取整数值的连续函数」看上去像「无穷多个 <span class="mx">$\mathbb{Z}$</span> 拼起来」的东西，它却<strong>总是</strong>自由阿贝尔群（有基、无关系）。这是整块固态理论能立住的那根钉子。</p><p>对任意 profinite 集 <span class="mx">$S$</span>，连续函数群 <span class="mx">$C(S, \mathbb{Z})$</span>（见 <a class="pn-xlink" data-xlink="def.cond-measure" href="#" title="def.cond-measure">整值测度</a>）</p><div class="mx mx-d">$$C(S, \mathbb{Z}) = \{\, f : S \to \mathbb{Z}\ \mid f \text{continuous}\, \}$$</div><p>是<strong>自由阿贝尔群</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>把 <span class="mx">$S$</span> 嵌入某个乘积 <span class="mx">$\prod_{I}\{0,1\}$</span>，并给 <span class="mx">$I$</span> 一个良序，写成序数 <span class="mx">$\lambda$</span>。对 <span class="mx">$\lambda$</span> 作超限归纳。</p><p><strong>极限序数。</strong> <span class="mx">$S$</span> 是诸 <span class="mx">$S_\mu$</span>（<span class="mx">$\mu &lt; \lambda$</span>）的滤过极限，<span class="mx">$C(S,\mathbb{Z}) = \varinjlim_\mu C(S_\mu,\mathbb{Z})$</span> 是自由群的滤过余极限；更准确地说，沿 <span class="mx">$\mu &lt; \nu$</span> 的过渡映射 <span class="mx">$S_\nu \to S_\mu$</span> 是满射，故 <span class="mx">$C(S_\mu,\mathbb{Z}) \to C(S_\nu,\mathbb{Z})$</span> 是分裂单射，<span class="mx">$C(S_\mu,\mathbb{Z})$</span> 是 <span class="mx">$C(S_\nu,\mathbb{Z})$</span> 的直和项，滤过余极限仍自由。</p><p><strong>后继序数 <span class="mx">$\lambda = \rho + 1$</span>。</strong> 设 <span class="mx">$S \subset S_\rho \times \{0,1\}$</span>，令 <span class="mx">$S_i = S \cap (S_\rho \times \{i\})$</span>（<span class="mx">$i = 0,1$</span>），<span class="mx">$S' = S_0 \cap S_1$</span>。有短正合列</p><div class="mx mx-d">$$0 \longrightarrow C(S_\rho, \mathbb{Z}) \longrightarrow C(S_\rho, \mathbb{Z}) \longrightarrow C(S', \mathbb{Z}) \longrightarrow 0,$$</div><p>第二个箭头是「在 <span class="mx">$S' \times \{1\}$</span> 与 <span class="mx">$S' \times \{0\}$</span> 上取值之差」。</p><p>由归纳假设 <span class="mx">$C(S_\rho,\mathbb{Z})$</span> 与 <span class="mx">$C(S',\mathbb{Z})$</span> 都自由，且自由群的满射分裂，故中间项自由。</p><p>取基时按「从 <span class="mx">$e_\rho$</span> 出发的单项式」作字典序，可把两边的基拼起来。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.csz-free">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.csz-free.html#e-imp.csz-free">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.solid.html#proofs">固态阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.csz-free.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

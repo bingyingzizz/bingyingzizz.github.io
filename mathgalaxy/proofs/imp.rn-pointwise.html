@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>微分定理 + 正则性 导数的点态公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可缩族的微分定理 + 正则 Borel 测度 + 覆盖引理 ⟹ Radon–Nikodym 导数的点态公式。设 dν = dλ + f· dm （ λ ⊥ m ）， ν 正则。 ① 先算全变差。 由全变差的性质， d|ν| = d|λ| + |f|· dm 。 既然 ν 正则， |…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.rn-pointwise.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.differentiation.html#proofs">微分定理</a><span class="sep">›</span><span aria-current="page">imp.rn-pointwise</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.rn-pointwise</code></p>
+  <h1>微分定理 + 正则性 <span class="mx">$\implies RN$</span> 导数的点态公式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.differentiation-general.html">可缩族的微分定理</a> <span class="op">+</span> <a href="../nodes/def.regular-measure.html">正则 Borel 测度</a> <span class="op">+</span> <a href="../nodes/lem.covering.html">覆盖引理</a> <span class="op">⟹</span> <a href="../nodes/thm.rn-pointwise.html">Radon–Nikodym 导数的点态公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.differentiation-general.html">可缩族的微分定理</a> <span class="an-en" lang="en">Lebesgue differentiation theorem for contractible families</span> <code>thm.differentiation-general</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>，<span class="mx">$x \in L_f$</span>。则对<strong>每一个</strong>可缩地趋于 <span class="mx">$x$</span> 的族 <span class="mx">$\{E_r\}_{r&gt;0}$</span>：</p><div class="mx mx-d">$$\lim_{r\to0} \frac{1}{m(E_r)} \int_{E_r} |f(y) - f(x)| dy = 0, $$</div><div class="mx mx-d">$$\lim_{r\to0} \frac{1}{m(E_r)} \int_{E_r} f(y) dy = f(x)$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.regular-measure.html">正则 Borel 测度</a> <span class="an-en" lang="en">Regular measure</span> <code>def.regular-measure</code>
+  <div class="an-stm"><p><span class="mx">$\mathbb{R}^{n}$</span> 上的 Borel 测度 <span class="mx">$\nu$</span> 是<strong>正则的</strong>，当且仅当</p><p><span class="mx">$\cdot$</span> <span class="mx">$\nu(K) &lt; \infty$</span> 对每个紧集 <span class="mx">$K$</span> 成立； <span class="mx">$\cdot$</span> <span class="mx">$\nu(E) = \inf\{ \nu(U) : U \in \mathcal{T},\ E \subseteq U \}$</span> 对每个 <span class="mx">$E \in \mathfrak{B}_{\mathbb{R}^n}$</span> 成立（<strong>外正则</strong>）。</p><p>符号测度或复测度 <span class="mx">$\nu$</span> 叫正则 <span class="mx">$\iff$</span> <span class="mx">$|\nu|$</span> 正则。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.covering.html">覆盖引理</a> <span class="an-en" lang="en">Covering lemma</span> <code>lem.covering</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{E}$</span> 是一族 <span class="mx">$\mathbb{R}^{n}$</span> 中的开球，<span class="mx">$U = \bigcup\mathcal{E}$</span>。若 <span class="mx">$c &lt; m(U)$</span>，则存在 <span class="mx">$\mathcal{E}$</span> 中<strong>两两不交</strong>的球 <span class="mx">$B_1, \ldots , B_k$</span> 使</p><div class="mx mx-d">$$\sum_{j=1}^{k} m(B_j) &gt; 3^{-n} c$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rn-pointwise.html">Radon–Nikodym 导数的点态公式</a> <span class="an-en" lang="en">Pointwise formula for the Radon–Nikodym derivative</span> <code>thm.rn-pointwise</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <span class="mx">$\mathbb{R}^{n}$</span> 上的<strong>正则</strong>符号/复 Borel 测度，<span class="mx">$d\nu = d\lambda + f\cdot dm$</span> 是它关于 Lebesgue 测度 <span class="mx">$m$</span> 的 Lebesgue–Radon–Nikodym 表示。</p><p>则对 <strong>m-a.e.</strong> 的 <span class="mx">$x \in \mathbb{R}^n$</span>，</p><div class="mx mx-d">$$\lim_{r\to0} \nu(E_r) / m(E_r) = f(x)$$</div><p>对<strong>每一个</strong>可缩地趋于 <span class="mx">$x$</span> 的族 <span class="mx">$\{E_r\}_{r&gt;0}$</span> 成立。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$d\nu = d\lambda + f\cdot dm$</span>（<span class="mx">$\lambda \perp  m$</span>），<span class="mx">$\nu$</span> 正则。</p><p><strong>① 先算全变差。</strong> 由全变差的性质，<span class="mx">$d|\nu| = d|\lambda| + |f|\cdot dm$</span>。</p><p>既然 <span class="mx">$\nu$</span> 正则，<span class="mx">$|\nu |$</span> 正则，于是 <span class="mx">$\lambda$</span> 与 <span class="mx">$f\cdot dm$</span> 都正则；</p><p>由「<span class="mx">$g\cdot dm$</span> 正则 <span class="mx">$\iff$</span> <span class="mx">$g \in L^1_{loc}$</span>」得 <span class="mx">$f \in L^1_{loc}$</span>。</p><p><strong>② 拆比值。</strong></p><div class="mx mx-d">$$\nu(E_r) / m(E_r) = \lambda(E_r) / m(E_r) + \frac{1}{m(E_r)} \int_{E_r} f\cdot dm$$</div><p>第二项由<strong>可缩族的微分定理</strong>趋于 <span class="mx">$f(x)$</span>（对 m-a.e. x）。所以只需证第一项趋于 0。</p><p><strong>③ 把 <span class="mx">$\lambda$</span> 的坏点收集起来。</strong> 不妨设 <span class="mx">$\lambda \ge 0$</span>，并取 <span class="mx">$A$</span> 使 <span class="mx">$\lambda(A) = m(A^c) = 0$</span>（<span class="mx">$\lambda \perp m$</span> 的见证）。令</p><div class="mx mx-d">$$F_k = \{ x \in A : \limsup_{r\to0} \lambda(B(x, r)) / m(B(x, r)) &gt; 1 / k \}$$</div><p><strong>④ 用正则性把 <span class="mx">$\lambda$</span> 压小。</strong> 给定 <span class="mx">$\varepsilon &gt; 0$</span>，由 <span class="mx">$\lambda$</span> 的正则性（从外面用开集逼近）取开集 <span class="mx">$U \supseteq A$</span> 使 <span class="mx">$\lambda(U) &lt; \varepsilon$</span>（注意 <span class="mx">$\lambda(A) = 0$</span>，但 <span class="mx">$U$</span> 比 <span class="mx">$A$</span> 大，多出来的部分也可以做得任意小）。</p><p><strong>⑤ 每个坏点配一个小球。</strong> 对 <span class="mx">$x \in F_k$</span>，由 <span class="mx">$F_k$</span> 的定义与 <span class="mx">$B_x \subseteq U$</span>（在 <span class="mx">$A$</span> 附近取足够小的球即可），存在球 <span class="mx">$B_x$</span> 使</p><div class="mx mx-d">$$\lambda(B_x) &gt; (1/k)\cdot m(B_x)$$</div><p><strong>⑥ 覆盖引理再来一次。</strong> 令 <span class="mx">$V_\varepsilon = \bigcup_{x \in F_k} B_x$</span>（它是 <span class="mx">$U$</span> 中的开集，故 <span class="mx">$\lambda(V_\varepsilon) \le \lambda(U) &lt; \varepsilon$</span>）。</p><p>取 <span class="mx">$c &lt; m(V_\varepsilon)$</span>，由<strong>覆盖引理</strong>挑出不交的 <span class="mx">$B_{x_1}, \ldots , B_{x_j}$</span> 使 <span class="mx">$\sum m(B_{x_i}) &gt; 3^{-n} c$</span>。</p><p>于是</p><div class="mx mx-d">$$c &lt; 3^n \sum_i m(B_{x_i}) \le 3^n k \sum_i \lambda(B_{x_i}) \le 3^n k\cdot\lambda(V_\varepsilon) \le 3^n k \varepsilon$$</div><p><strong>⑦ 令 <span class="mx">$\varepsilon \to 0$</span>。</strong> 得 <span class="mx">$m(V_\varepsilon) = 0$</span>，故某个零集包含了一切 <span class="mx">$F_k$</span>，即 <span class="mx">$F_k$</span> 全是零集，从而 <span class="mx">$\lim_{r\to0} \lambda(B(x, r))/m(B(x, r)) = 0$</span> 对 m-a.e. x 成立。</p><p><strong>⑧ 从球换到可缩族。</strong> 上面用的是球；要换成一般的可缩族 <span class="mx">$E_r$</span>，用</p><div class="mx mx-d">$$\lambda(E_r) / m(E_r) \le \lambda(B(x, r)) / m(E_r) \le (1/\alpha)\cdot\lambda(B(x, r)) / m(B(x, r)) \to 0$$</div><p>（第二个不等号用了 <span class="mx">$m(E_r) &gt; \alpha m(B(x, r))$</span>，并且 <span class="mx">$E_r \subseteq B(x, r)$</span> 使分子变大。）把 ⑦ 的结果搬过来即可。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 这条把 Radon–Nikodym 导数彻底「算得出来」了：它就是在小球上质量比的极限 —— 正是「密度 <span class="mx">$=$</span> 质量/体积」的严格版本。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.rn-pointwise">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.rn-pointwise.html#e-imp.rn-pointwise">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.differentiation.html#proofs">微分定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.rn-pointwise.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

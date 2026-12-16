@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>型缩并就是取迹 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：缩并 ⟹ 迹。取 (1,1) 型张量场 T （ r = s = 1 ），缩并 C^1 1T 是 (0,0) 型 —— 一个函数。在卡里它是 (C^1 1T)p = ∑a=1^n T^a a. 它就是迹。 把 T…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-trace-from-contraction.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.derived-trace-from-contraction</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-trace-from-contraction</code></p>
+  <h1><span class="mx">$(1,1)$</span> 型缩并就是取迹</h1>
+  <p class="pf-rel big"><a href="../nodes/def.tensor-contraction.html">缩并</a> <span class="op">⟹</span> <a href="../nodes/def.trace.html">迹</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tensor-contraction.html">缩并</a> <span class="an-en" lang="en">Contraction of a tensor</span> <code>def.tensor-contraction</code>
+  <div class="an-stm"><p><strong>白话</strong>：张量上有一个上标和一个下标时，可以把它们「配对吃掉」，得到一个少两阶的张量 —— 这就是缩并；矩阵的取迹是它最熟悉的特例。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.trace.html">迹</a> <span class="an-en" lang="en">Trace</span> <code>def.trace</code>
+  <div class="an-stm"><p>对方阵 <span class="mx">$A = (a_{ij}) \in M_n(K)$</span>，定义<strong>迹</strong>为对角线之和：</p><div class="mx mx-d">$$\operatorname{tr} A := \sum_{i=1}^{n} a_{ii}$$</div><p>基本性质：</p><ul><li><span class="mx">$\operatorname{tr}(A + B) = \operatorname{tr} A + \operatorname{tr} B$</span>，<span class="mx">$\operatorname{tr}(cA) = c\operatorname{tr} A$</span>（线性）；</li><li><span class="mx">$\operatorname{tr}(AB) = \operatorname{tr}(BA)$</span>，于是 <span class="mx">$\operatorname{tr}(P^{-1}AP) = \operatorname{tr} A$</span>（<strong>相似不变</strong>）；</li><li><span class="mx">$\operatorname{tr}(ABC) = \operatorname{tr}(BCA)$</span>（<strong>循环不变</strong>）。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$(1,1)$</span> 型张量场 <span class="mx">$T$</span>（<span class="mx">$r = s = 1$</span>），缩并 <span class="mx">$\mathrm{C}^{1}_{\,1}T$</span> 是 <span class="mx">$(0,0)$</span> 型 —— 一个函数。在卡里它是</p><div class="mx mx-d">$$\bigl(\mathrm{C}^{1}_{\,1}T\bigr)_{p} = \sum_{a=1}^{n} T^{a}_{\ a}.$$</div><p><strong>它就是迹。</strong> 把 <span class="mx">$T$</span> 在某点的分量写成矩阵 <span class="mx">$A = (T^{i}_{\ j})$</span>（第 <span class="mx">$i$</span> 行是上标、第 <span class="mx">$j$</span> 列是下标），则上式正是 <span class="mx">$\sum_{a} A_{aa} = \operatorname{tr} A$</span>。所以「缩并」在 <span class="mx">$r = s = 1$</span> 这一格上退化成取迹。</p><p><strong>顺带得到 <span class="mx">$\operatorname{tr}(AB) = \operatorname{tr}(BA)$</span>。</strong> 缩并按哪一个上标与哪一个下标配对来定义；而求和号 <span class="mx">$\sum_{a} T^{\ldots a \ldots}_{\ldots a \ldots}$</span> 里的哑标可以任意换名 —— 换成另一对上下标就是另一种缩并，在 <span class="mx">$A B$</span> 上分别算得 <span class="mx">$\operatorname{tr}(AB)$</span> 与 <span class="mx">$\operatorname{tr}(BA)$</span>。</p><p>两者是同一个张量的同一组求和指标的重排，故相等。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>蓝色定义线 <code>dep.mf2-trace-contraction</code> 说的是「取迹要用缩并这个定义」；这条粉边说的是反向的识别：取迹就是缩并的最简单一格。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-trace-from-contraction">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.trace.html#e-imp.derived-trace-from-contraction">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-trace-from-contraction.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

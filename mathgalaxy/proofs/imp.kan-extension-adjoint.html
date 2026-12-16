@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.kan-extension-adjoint · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Kan 延拓 + 伴随函子 ⟹ Kan 延拓与伴随的存在性。证明。 两边逐字对照即可。 「 p^-1 有左伴随 p! 」说的是：对每个 F ∈ Hom(C, D) 存在 p!F ∈ Hom(C', D) 与自然同构 Hom(p!F, G) ≅ Hom(F, p^-1G) = Hom…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.kan-extension-adjoint.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp.kan-extension-adjoint</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.kan-extension-adjoint</code></p>
+  <h1><a href="../nodes/def.kan-extension.html">Kan 延拓</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/prop.kan-extension-adjoint.html">Kan 延拓与伴随的存在性</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.kan-extension.html">Kan 延拓</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/prop.kan-extension-adjoint.html">Kan 延拓与伴随的存在性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.kan-extension.html">Kan 延拓</a> <span class="an-en" lang="en">Kan extension</span> <code>def.kan-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$p : \mathcal{C} \to \mathcal{C}'$</span> 是小范畴之间的函子，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>。<span class="mx">$F$</span> 沿 <span class="mx">$p$</span> 的<strong>左 Kan 延拓</strong>是一个函子 <span class="mx">$p_{!}F : \mathcal{C}' \to \mathcal{D}$</span> 连同一个自然变换</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="an-en" lang="en">Adjoint Functors</span> <code>def.adjoint</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>、<span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 是一对函子。<span class="mx">$(F, G)$</span> 叫一对<strong>伴随函子</strong>，如果存在自然同构</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}\bigl(F(X),\ Y\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ G(Y)\bigr) \qquad (X \in \mathcal{C},\ Y \in \mathcal{D})$$</div><p>这时记 <span class="mx">$F \dashv G$</span>：<span class="mx">$F$</span> 叫 <span class="mx">$G$</span> 的<strong>左伴随</strong>，<span class="mx">$G$</span> 叫 <span class="mx">$F$</span> 的<strong>右伴随</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.kan-extension-adjoint.html">Kan 延拓与伴随的存在性</a> <span class="an-en" lang="en">Kan Extensions and the Existence of Adjoints</span> <code>prop.kan-extension-adjoint</code>
+  <div class="an-stm"><p>设 <span class="mx">$p : \mathcal{C} \to \mathcal{C}'$</span> 是小范畴之间的函子，<span class="mx">$\mathcal{D}$</span> 是范畴。则<strong>预复合函子</strong></p><div class="mx mx-d">$$p^{-1} : \operatorname{Hom}(\mathcal{C}', \mathcal{D}) \longrightarrow \operatorname{Hom}(\mathcal{C}, \mathcal{D}), \qquad G \longmapsto G \circ p$$</div><p>有<strong>左伴随</strong> <span class="mx">$p_{!}$</span> <span class="mx">$\iff$</span> <strong>沿 <span class="mx">$p$</span> 的、取值在 <span class="mx">$\mathcal{D}$</span> 中的左 Kan 延拓总存在</strong>。</p><p>对偶地：<span class="mx">$p^{-1}$</span> 有右伴随 <span class="mx">$p_{*}$</span> <span class="mx">$\iff$</span> 右 Kan 延拓总存在。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 两边逐字对照即可。 「<span class="mx">$p^{-1}$</span> 有左伴随 <span class="mx">$p_{!}$</span>」说的是：对每个 <span class="mx">$F \in \operatorname{Hom}(\mathcal{C}, \mathcal{D})$</span> 存在 <span class="mx">$p_{!}F \in \operatorname{Hom}(\mathcal{C}', \mathcal{D})$</span> 与自然同构</p><div class="mx mx-d">$$\operatorname{Hom}\bigl(p_{!}F,\ G\bigr) \;\cong\; \operatorname{Hom}\bigl(F,\ p^{-1}G\bigr) = \operatorname{Hom}\bigl(F,\ G \circ p\bigr).$$</div><p>右边的数据正是「<span class="mx">$F$</span> 沿 <span class="mx">$p$</span> 的左 Kan 延拓」的定义（泛性质）✓：伴随的<strong>单位</strong> <span class="mx">$\eta_{F} : F \implies p_{!}F \circ p$</span> 就是定义里的那条 <span class="mx">$\alpha$</span>，而同构本身给出 <span class="mx">$\alpha$</span> 的泛性质 ✓。 所以「每个 <span class="mx">$F$</span> 都有左 Kan 延拓」与「<span class="mx">$p^{-1}$</span> 有左伴随」是同一句话；对偶地把箭头反过来即得右 Kan 延拓那一条 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.kan-extension-adjoint">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.kan-extension-adjoint.html#e-imp.kan-extension-adjoint">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.kan-extension-adjoint.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.counit-epi-iff-faithful · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：单位与余单位 + 伴随函子 ⟹ 余单位与忠实性。证明。 设 F ⊣ G ，伴随同构 φY,Z : HomD(FY, Z) → HomC(Y, GZ) ，余单位 εY = φ^-1(1GY) 。 关键同构：由三角恒…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.counit-epi-iff-faithful.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp.counit-epi-iff-faithful</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.counit-epi-iff-faithful</code></p>
+  <h1><a href="../nodes/def.adjunction-unit.html">单位与余单位</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/prop.counit-epi-iff-faithful.html">余单位与忠实性</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.adjunction-unit.html">单位与余单位</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/prop.counit-epi-iff-faithful.html">余单位与忠实性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.adjunction-unit.html">单位与余单位</a> <span class="an-en" lang="en">Unit and Counit of an Adjunction</span> <code>def.adjunction-unit</code>
+  <div class="an-stm"><p>设 <span class="mx">$F \dashv G$</span>，记那个自然同构为</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="an-en" lang="en">Adjoint Functors</span> <code>def.adjoint</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>、<span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 是一对函子。<span class="mx">$(F, G)$</span> 叫一对<strong>伴随函子</strong>，如果存在自然同构</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}\bigl(F(X),\ Y\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ G(Y)\bigr) \qquad (X \in \mathcal{C},\ Y \in \mathcal{D})$$</div><p>这时记 <span class="mx">$F \dashv G$</span>：<span class="mx">$F$</span> 叫 <span class="mx">$G$</span> 的<strong>左伴随</strong>，<span class="mx">$G$</span> 叫 <span class="mx">$F$</span> 的<strong>右伴随</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.counit-epi-iff-faithful.html">余单位与忠实性</a> <span class="an-en" lang="en">The Counit Is an Epimorphism iff the Functor Is Faithful</span> <code>prop.counit-epi-iff-faithful</code>
+  <div class="an-stm"><p>设 <span class="mx">$F \dashv G$</span>，单位 <span class="mx">$\eta$</span>、余单位 <span class="mx">$\varepsilon$</span>。则 <span class="mx">$G$</span> <strong>忠实</strong> <span class="mx">$\iff$</span> 余单位 <span class="mx">$\varepsilon$</span> 是<strong>满态射</strong>（对偶地：<span class="mx">$F$</span> 忠实 <span class="mx">$\iff$</span> 单位是单态射）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 设 <span class="mx">$F \dashv G$</span>，伴随同构 <span class="mx">$\varphi_{Y,Z} : \operatorname{Hom}_{\mathcal{D}}(FY, Z) \xrightarrow{\ \cong\ } \operatorname{Hom}_{\mathcal{C}}(Y, GZ)$</span>，余单位 <span class="mx">$\varepsilon_{Y} = \varphi^{-1}(1_{GY})$</span>。</p><ul><li><strong>关键同构</strong>：由三角恒等式，下面的方块交换（对一切 <span class="mx">$Z$</span>）：</li></ul><div class="mx mx-d">$$\begin{array}{ccc} \operatorname{Hom}_{\mathcal{D}}(Y, Z) &amp; \xrightarrow{\ G_{Y,Z}\ } &amp; \operatorname{Hom}_{\mathcal{C}}(GY, GZ)\\ {\scriptstyle \operatorname{Hom}(\varepsilon_{Y}, Z)}\big\downarrow &amp; &amp; \big\downarrow{\scriptstyle \cong\ \varphi_{GY,Z}} \\ \operatorname{Hom}_{\mathcal{D}}(FGY, Z) &amp; \xrightarrow[\ \cong\ ]{} &amp; \operatorname{Hom}_{\mathcal{C}}(GY, GZ)\end{array}$$</div><p>即 <span class="mx">$\varphi_{GY,Z}\circ\operatorname{Hom}(\varepsilon_{Y}, Z) = G_{Y,Z}$</span> ✓。</p><ul><li>于是（用「<span class="mx">$e$</span> 是满态射 <span class="mx">$\iff$</span> <span class="mx">$\operatorname{Hom}(e, Z)$</span> 对一切 <span class="mx">$Z$</span> 是单射」这条刻画）</li></ul><div class="mx mx-d">$$\varepsilon_{Y}\text{ 满} \iff \forall Z:\ \operatorname{Hom}(\varepsilon_{Y},Z)\text{ 单} \iff \forall Z:\ G_{Y,Z}\text{ 单} \iff G\text{ 忠实} ✓$$</div><ul><li>对偶地（把整个论证搬到 <span class="mx">$\mathcal{C}^{\mathrm{op}}, \mathcal{D}^{\mathrm{op}}$</span>）得 <span class="mx">$F$</span> 忠实 <span class="mx">$\iff$</span> 单位 <span class="mx">$\eta$</span> 是单态射 ✓。∎</li></ul></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.counit-epi-iff-faithful">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.counit-epi-iff-faithful.html#e-imp.counit-epi-iff-faithful">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.counit-epi-iff-faithful.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谱定理 Sylvester 判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：二次型 + 谱定理（实对称） ⟹ Sylvester 判据。设 A 实对称。 ( ⟸ ) 设所有顺序主子式 Dk 0 。 对 k 归纳证明 A 的前 k 阶主子矩阵正定： k = 1 显然（ a11 = D1 0 ）。 归纳步：把 Ak 分块 beginpmatrix Ak-1 &amp;…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.sylvester.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.sylvester</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sylvester</code></p>
+  <h1>谱定理 <span class="mx">$\implies$</span> Sylvester 判据</h1>
+  <p class="pf-rel big"><a href="../nodes/def.quadratic-form.html">二次型</a> <span class="op">+</span> <a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="op">⟹</span> <a href="../nodes/thm.sylvester-criterion.html">Sylvester 判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quadratic-form.html">二次型</a> <span class="an-en" lang="en">Quadratic form</span> <code>def.quadratic-form</code>
+  <div class="an-stm"><p>设 <span class="mx">$A \in M_n(\mathbb{R})$</span> 对称。由它给出的函数</p><div class="mx mx-d">$$q(x) := x^{\mathsf{T}} A\, x = \sum_{i, j} a_{ij}\, x_i x_j \in \mathbb{R}, \qquad x \in \mathbb{R}^{n}$$</div><p>叫<strong>二次型</strong>（它是 <span class="mx">$x$</span> 的二次齐次函数）。称 <span class="mx">$q$</span>（或 <span class="mx">$A$</span>）：</p><ul><li><strong>正定</strong>：<span class="mx">$x \ne 0 \implies q(x) &gt; 0$</span>；</li><li><strong>半正定</strong>：<span class="mx">$x \ne 0 \implies q(x) \ge 0$</span>；</li><li><strong>负定</strong> / <strong>不定</strong> 同理定义。</li></ul><p>由谱定理，<span class="mx">$q$</span> 正定 <span class="mx">$\iff$</span> <span class="mx">$A$</span> 的所有特征值为正 <span class="mx">$\iff$</span> 存在可逆 <span class="mx">$P$</span> 使 <span class="mx">$A = P^{\mathsf{T}}P$</span>（即 <span class="mx">$A$</span> 与正定矩阵合同）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.spectral-theorem.html">谱定理（实对称）</a> <span class="an-en" lang="en">Spectral theorem for real symmetric operators</span> <code>thm.spectral-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维<strong>实</strong>内积空间，<span class="mx">$T : V \to V$</span> <strong>自伴</strong>（即实对称）。则存在 <span class="mx">$V$</span> 的<strong>标准正交基</strong>，使 <span class="mx">$T$</span> 在其中是对角阵：</p><div class="mx mx-d">$$V = E_{\lambda_1} \oplus \cdots \oplus E_{\lambda_m}$$</div><p>（这些特征子空间<strong>两两正交</strong>。）</p><p>并且所有特征值 <span class="mx">$\lambda_i$</span> <strong>都是实数</strong>。矩阵形式：实对称矩阵 <span class="mx">$A$</span> 存在正交矩阵 <span class="mx">$Q$</span> 使 <span class="mx">$Q^{\mathsf{T}} A Q = \operatorname{diag}(\lambda_1, \ldots, \lambda_n)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.sylvester-criterion.html">Sylvester 判据</a> <span class="an-en" lang="en">Sylvester's criterion</span> <code>thm.sylvester-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$A \in M_n(\mathbb{R})$</span> 对称。记 <span class="mx">$D_k$</span> 为 <span class="mx">$A$</span> 的<strong>左上角</strong> <span class="mx">$k \times k$</span> 子矩阵的行列式（<strong>顺序主子式</strong>）。则</p><div class="mx mx-d">$$A\ \text{ 正定} \iff D_1 &gt; 0,\quad D_2 &gt; 0,\quad \ldots,\quad D_n &gt; 0.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$A$</span> 实对称。</p><p><strong>(<span class="mx">$\Longleftarrow$</span>)</strong> 设所有顺序主子式 <span class="mx">$D_k &gt; 0$</span>。</p><p>对 <span class="mx">$k$</span> 归纳证明 <span class="mx">$A$</span> 的前 <span class="mx">$k$</span> 阶主子矩阵正定：<span class="mx">$k = 1$</span> 显然（<span class="mx">$a_{11} = D_1 &gt; 0$</span>）。</p><p>归纳步：把 <span class="mx">$A_k$</span> 分块 <span class="mx">$\begin{pmatrix} A_{k-1} &amp; b \\ b^{\mathsf{T}} &amp; a_{kk}\end{pmatrix}$</span>，由 <span class="mx">$D_{k} = D_{k-1}\cdot(a_{kk} - b^{\mathsf{T}}A_{k-1}^{-1}b) &gt; 0$</span>（<strong>分块行列式公式</strong>）与归纳假设 <span class="mx">$D_{k-1} &gt; 0$</span> 得 Schur 补 <span class="mx">$a_{kk} - b^{\mathsf{T}}A_{k-1}^{-1}b &gt; 0$</span>；</p><p>由 Schur 补正定 <span class="mx">$\implies A_k$</span> 正定。</p><p><strong>(<span class="mx">$\implies$</span>)</strong> 若 <span class="mx">$A$</span> 正定，则每个左上角主子矩阵 <span class="mx">$A_k$</span> 也正定（对 <span class="mx">$A_k$</span> 上的 <span class="mx">$x$</span> 补零得 <span class="mx">$x^{\mathsf{T}}A_kx = \tilde x^{\mathsf{T}}A\tilde x &gt; 0$</span>）。</p><p>由谱定理 <span class="mx">$A_k = Q\Lambda Q^{\mathsf{T}}$</span>（<span class="mx">$\Lambda$</span> 对角且对角元 <span class="mx">$&gt; 0$</span>），故 <span class="mx">$D_k = \det A_k = \prod_i \lambda_i &gt; 0$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两个方向的分量不同：(<span class="mx">$\Longleftarrow$</span>) 是<strong>归纳 + Schur 补</strong>（纯代数），(<span class="mx">$\implies$</span>) 用的是<strong>谱定理</strong>（特征值全正 <span class="mx">$\implies$</span> 行列式为正）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sylvester">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.sylvester-criterion.html#e-imp.sylvester">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sylvester.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

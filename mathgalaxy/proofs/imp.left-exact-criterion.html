@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.left-exact-criterion · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正合函子 + 加法函子 + 保极限的函子 + 阿贝尔范畴 ⟹ 左正合性的判据。证明。 (⟹) 左正合就是保有限极限 ✓。 保有限极限当然保有限积与核，于是： F 保双积 ⟹ F 加法（见「加法函子的刻画」）✓； 而左正合列 0 → M' → M → M'' 本身就是一个有限极限图表…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.left-exact-criterion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴</a><span class="sep">›</span><span aria-current="page">imp.left-exact-criterion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.left-exact-criterion</code></p>
+  <h1><a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.preserves-limit.html">保极限的函子</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.left-exact-criterion.html">左正合性的判据</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.preserves-limit.html">保极限的函子</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.left-exact-criterion.html">左正合性的判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exact-functor.html">正合函子</a> <span class="an-en" lang="en">Exact functor</span> <code>def.exact-functor</code>
+  <div class="an-stm"><p>函子 <span class="mx">$F$</span> 叫<strong>左正合的</strong>（left exact），如果它保所有<strong>有限极限</strong>；叫<strong>右正合的</strong>（right exact），如果它保所有<strong>有限余极限</strong>；两者都对时叫<strong>正合的</strong>（exact）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.additive-functor.html">加法函子</a> <span class="an-en" lang="en">Additive functor</span> <code>def.additive-functor</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是两个<strong>预加性范畴</strong>。函子 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 叫<strong>加法函子</strong>，如果对每对 <span class="mx">$M, N \in \mathcal{C}$</span>，映射</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(M, N) \longrightarrow \operatorname{Hom}_{\mathcal{D}}(F(M), F(N)), \qquad f \longmapsto F(f)$$</div><p>是<strong>阿贝尔群同态</strong>（即保加法、保 <span class="mx">$0$</span>）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.preserves-limit.html">保极限的函子</a> <span class="an-en" lang="en">Preserves limits</span> <code>def.preserves-limit</code>
+  <div class="an-stm"><p>设 <span class="mx">$D : I \to \mathcal{C}$</span> 是图、<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 是函子。<span class="mx">$F$</span> 诱导出锥之间的比较映射</p><div class="mx mx-d">$$F(\lim D) \longrightarrow \lim (F \circ D).$$</div><p>若这个比较映射对<strong>每个</strong>（相应型别的）图 <span class="mx">$D$</span> 都是同构，就说 <span class="mx">$F$</span> <strong>保极限</strong>（记 <span class="mx">$\lim D \cong \lim F \circ D$</span>）。对偶地：<strong>保余极限</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="an-en" lang="en">Abelian category</span> <code>def.abelian-category</code>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.left-exact-criterion.html">左正合性的判据</a> <span class="an-en" lang="en">Criterion for Left Exactness</span> <code>prop.left-exact-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是阿贝尔范畴，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 是函子。则</p><p><span class="mx">$F$</span> <strong>左正合</strong> <span class="mx">$\iff$</span> <span class="mx">$F$</span> <strong>加法，且把左正合列送到左正合列</strong></p><p>对偶地：<span class="mx">$F$</span> 右正合 <span class="mx">$\iff$</span> <span class="mx">$F$</span> 加法，且把右正合列送到右正合列。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong><span class="mx">$(\Longrightarrow)$</span></strong> 左正合就是<strong>保有限极限</strong> ✓。</p><p>保有限极限当然保有限积与核，于是：<span class="mx">$F$</span> 保双积 <span class="mx">$\implies$</span> <span class="mx">$F$</span> 加法（见「加法函子的刻画」）✓；</p><p>而左正合列 <span class="mx">$0 \to M' \to M \to M''$</span> 本身就是一个有限极限图表，被 <span class="mx">$F$</span> 送到同样的图表，即仍是左正合列 ✓。 <strong><span class="mx">$(\Longleftarrow)$</span></strong> 设 <span class="mx">$F$</span> 加法且保左正合列。由「保有限积 + 保核 <span class="mx">$\implies$</span> 保所有有限极限」，只需证这两条 ✓：</p><ul><li><strong>保核</strong>：<span class="mx">$0 \to \ker f \xrightarrow{\ i\ } M \xrightarrow{\ f\ } N$</span> 是左正合列 ✓，被送到左正合列 <span class="mx">$0 \to F(\ker f) \xrightarrow{\ Fi\ } FM \xrightarrow{\ Ff\ } FN$</span>，这正是 <span class="mx">$F(\ker f) \cong \ker(Ff)$</span> ✓；</li></ul><ul><li><strong>保有限积</strong>：<span class="mx">$0 \to M \xrightarrow{\ i_{1}\ } M \oplus N \xrightarrow{\ p_{2}\ } N$</span> 也是左正合列（<span class="mx">$i_{1}$</span> 单、<span class="mx">$\operatorname{im}i_{1} = \ker p_{2}$</span>）✓，被送到左正合列 <span class="mx">$0 \to FM \to F(M\oplus N) \to FN$</span>；</li></ul><p>而 <span class="mx">$F$</span> <strong>加法</strong>说明 <span class="mx">$F$</span> 保双积、<span class="mx">$Fi_{1}$</span> 就是第一个含入 ✓，于是 <span class="mx">$F(M \oplus N)$</span> 连同 <span class="mx">$Fi_{1}, Fi_{2}$</span> 满足直和的三条等式（见「直和就是积」），即 <span class="mx">$F(M\oplus N) \cong FM \oplus FN$</span> ✓。 两条合起来：<span class="mx">$F$</span> 保有限积与核，从而保所有有限极限，即左正合 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.left-exact-criterion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.left-exact-criterion.html#e-imp.left-exact-criterion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.left-exact-criterion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>标准消解 显式上链复形算出群上同调 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：标准消解 + 群上同调 ⟹ 用标准消解计算群上同调。要证： H^n(G, M) = H^n(HomR[G](Bbullet, M)) 。 第一步： Bbullet 是自由（因而投射）消解。 由「标准消解」那条， Bbullet → R 正合、每项自由。自由 ⟹ 投射，投射消解可以拿…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.bar-compute.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.group.html#proofs">群上同调</a><span class="sep">›</span><span aria-current="page">imp.bar-compute</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.bar-compute</code></p>
+  <h1>标准消解 <span class="mx">$\implies$</span> 显式上链复形算出群上同调</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bar-resolution.html">标准消解</a> <span class="op">+</span> <a href="../nodes/def.group-cohomology.html">群上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.group-cohom-compute.html">用标准消解计算群上同调</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bar-resolution.html">标准消解</a> <span class="an-en" lang="en">Bar Resolution</span> <code>def.bar-resolution</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是有 <span class="mx">$1$</span> 的交换环、<span class="mx">$G$</span> 是群，<span class="mx">$R$</span> 带平凡 <span class="mx">$G$</span>-作用。<strong>标准消解</strong>（bar resolution）是 <span class="mx">$R$</span> 的一个自由 <span class="mx">$R[G]$</span>-模消解</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-cohomology.html">群上同调</a> <span class="an-en" lang="en">Group Cohomology</span> <code>def.group-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模。群 <span class="mx">$G$</span> 系数在 <span class="mx">$M$</span> 里的<strong>第 <span class="mx">$n$</span> 个上同调群</strong>是<strong>不变量函子的右导出函子</strong>：</p><div class="mx mx-d">$$H^{n}(G, M) := R^{n}(-)^{G}(M),$$</div><p>等价地</p><div class="mx mx-d">$$H^{n}(G, M) = \operatorname{Ext}^{n}_{R[G]}\bigl(R,\ M\bigr),$$</div><p>其中 <span class="mx">$R$</span> 带平凡 <span class="mx">$G$</span>-作用。特别地 <span class="mx">$H^{0}(G, M) = M^{G}$</span> 且 <span class="mx">$H^{n}(G, M) = 0$</span>（<span class="mx">$n &lt; 0$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.group-cohom-compute.html">用标准消解计算群上同调</a> <span class="an-en" lang="en">Computing Group Cohomology via the Bar Resolution</span> <code>prop.group-cohom-compute</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <strong><span class="mx">$R[G]$</span>-模</strong>（<span class="mx">$G$</span>-模就是 <span class="mx">$\mathbb{Z}[G]$</span>-模；这里写 <span class="mx">$\operatorname{Hom}_{R[G]}$</span>，所以 <span class="mx">$M$</span> 必须是 <span class="mx">$R[G]$</span>-模 —— 取 <span class="mx">$R = \mathbb{Z}$</span> 就回到普通的 <span class="mx">$G$</span>-模）。令</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>要证</strong>：<span class="mx">$H^{n}(G, M) = H^{n}\bigl(\operatorname{Hom}_{R[G]}(B_{\bullet}, M)\bigr)$</span>。</p><p><strong>第一步：<span class="mx">$B_{\bullet}$</span> 是自由（因而投射）消解。</strong> 由「标准消解」那条，<span class="mx">$B_{\bullet} \to R$</span> 正合、每项自由。自由 <span class="mx">$\implies$</span> 投射，投射消解可以拿来算右导出函子。</p><p><strong>第二步：投射消解算 <span class="mx">$R^{n}\operatorname{Hom}$</span>。</strong> 对左正合加法函子 <span class="mx">$F = \operatorname{Hom}_{R[G]}(R, -)$</span>，取 <span class="mx">$R$</span> 的投射消解 <span class="mx">$P_{\bullet} \to R$</span>，则</p><div class="mx mx-d">$$R^{n}F(M) = H^{n}\bigl(\operatorname{Hom}_{R[G]}(P_{\bullet}, M)\bigr).$$</div><p>为什么：<span class="mx">$\operatorname{Hom}_{R[G]}(P_{\bullet}, M)$</span> 与「先取 <span class="mx">$M$</span> 的内射消解再取 Hom」给出同一族右导出函子（两者都是 <span class="mx">$\delta$</span>-函子，且在 <span class="mx">$n = 0$</span> 处都与 <span class="mx">$\operatorname{Hom}_{R[G]}(R, M) = M^{G}$</span> 一致、都可擦除），由同调代数的唯一性比较即得。</p><p>取 <span class="mx">$P_{\bullet} = B_{\bullet}$</span> 即可。</p><p><strong>第三步：把 Hom 翻译成函数。</strong> <span class="mx">$\operatorname{Hom}_{R[G]}(B_{n}, M)$</span> 里的元素由 <span class="mx">$c(g_{1}, \cdots, g_{n}) := f\bigl([1|g_{1}|\cdots|g_{n}]\bigr)$</span> 唯一确定：给定任意 <span class="mx">$c$</span>，令 <span class="mx">$f\bigl(g_{0}[1|g_{1}|\cdots|g_{n}]\bigr) := g_{0}\, c(g_{1}, \cdots, g_{n})$</span> 即得 <span class="mx">$R[G]$</span>-线性映射（良定义因为 <span class="mx">$\{[1|g_{1}|\cdots|g_{n}]\}$</span> 是 <span class="mx">$R[G]$</span>-基）。</p><p>于是 <span class="mx">$C^{n}(G, M) \cong \{c : G^{n} \to M\}$</span>。</p><p><strong>第四步：微分对上号。</strong> 由 <span class="mx">$d_{n}[1|g_{1}|\cdots|g_{n}] = [g_{1}|\cdots|g_{n}] + \sum_{i=1}^{n} (-1)^{i}[1|\cdots|g_{i}g_{i+1}|\cdots|g_{n}] + (-1)^{n+1}[1|\cdots|g_{n}]$</span>（把 <span class="mx">$i = 0$</span> 那一项用 <span class="mx">$R[G]$</span>-线性搬到最左边：<span class="mx">$[g_{1}|\cdots|g_{n}] = g_{1}\cdot[1|g_{2}|\cdots|g_{n}]$</span>），对 <span class="mx">$f$</span> 取值并记 <span class="mx">$c$</span> 为对应的函数，逐项读出的就是</p><div class="mx mx-d">$$(\delta c)(g_{1}, \cdots, g_{n+1}) = g_{1}c(g_{2}, \cdots, g_{n+1}) + \sum_{i=1}^{n}(-1)^{i} c(\cdots, g_{i}g_{i+1}, \cdots) + (-1)^{n+1} c(g_{1}, \cdots, g_{n}).$$</div><p>三步合起来即得 <span class="mx">$H^{n}(G, M) \cong H^{n}(C^{\bullet}(G, M))$</span>，且同构是自然的。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这是「群上同调可算」的全部内容：把内射消解换成 bar 消解，再把 Hom 翻译成 <span class="mx">$G^{n}$</span> 上的函数。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bar-compute">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.group-cohom-compute.html#e-imp.bar-compute">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.group.html#proofs">群上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bar-compute.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

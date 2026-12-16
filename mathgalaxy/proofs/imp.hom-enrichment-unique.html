@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.hom-enrichment-unique · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：阿贝尔范畴 + 零对象与直和 ⟹ 预加性结构唯一。证明。 记 ΔM : M → M ⊕ M 是由积的泛性给出的「对角线」（ pkΔM = 1M ）、 ∇N : N ⊕ N → N 是由余积的泛性给出的「余对角线」（ ∇Nik = 1N ）、 f ⊕ g : M ⊕ M → N ⊕…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.hom-enrichment-unique.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴</a><span class="sep">›</span><span aria-current="page">imp.hom-enrichment-unique</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.hom-enrichment-unique</code></p>
+  <h1><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.zero-object.html">零对象与直和</a> <span class="op">⟹</span> <a href="../nodes/prop.hom-enrichment-unique.html">预加性结构唯一</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.zero-object.html">零对象与直和</a> <span class="op">⟹</span> <a href="../nodes/prop.hom-enrichment-unique.html">预加性结构唯一</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="an-en" lang="en">Abelian category</span> <code>def.abelian-category</code>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.zero-object.html">零对象与直和</a> <span class="an-en" lang="en">Zero object and biproduct</span> <code>def.zero-object</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 里的对象 <span class="mx">$0$</span> 叫<strong>零对象</strong>，如果它<strong>既是终对象又是始对象</strong>。</p><p>一族对象 <span class="mx">$(M_{i})_{i \in I}$</span> 的<strong>双积</strong>（biproduct）是「积与余积恰好重合」的对象，记 <span class="mx">$\bigoplus_{i \in I} M_{i}$</span>；代数里就叫<strong>直和</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.hom-enrichment-unique.html">预加性结构唯一</a> <span class="an-en" lang="en">Uniqueness of the Abelian Group Structure on Hom</span> <code>prop.hom-enrichment-unique</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是<strong>加法范畴</strong>。则使复合双线性、并与直和结构相容的 <span class="mx">$\operatorname{Hom}_{\mathcal{C}}(M,N)$</span> 的阿贝尔群结构是<strong>唯一</strong>的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记 <span class="mx">$\Delta_{M} : M \to M \oplus M$</span> 是由<strong>积</strong>的泛性给出的「对角线」（<span class="mx">$p_{k}\Delta_{M} = 1_{M}$</span>）、<span class="mx">$\nabla_{N} : N \oplus N \to N$</span> 是由<strong>余积</strong>的泛性给出的「余对角线」（<span class="mx">$\nabla_{N}i_{k} = 1_{N}$</span>）、<span class="mx">$f \oplus g : M \oplus M \to N \oplus N$</span> 是由四个角 <span class="mx">$p_{k}(f\oplus g)i_{l} = \delta_{kl}\,(f \text{ 或 } g)$</span> 刻画的映射。</p><p>这三个映射<strong>只用到直和的对象、投影与含入</strong>，与任何群结构无关 ✓。 <strong>关键公式</strong>：</p><div class="mx mx-d">$$f + g = \nabla_{N}\circ (f \oplus g)\circ \Delta_{M}.$$</div><p>验证：由 <span class="mx">$p_{k}(f\oplus g) = (\text{第} k \text{分量})p_{k}$</span> 得 <span class="mx">$(f\oplus g)\Delta_{M}$</span> 的两个分量恰是 <span class="mx">$f$</span> 与 <span class="mx">$g$</span>，即 <span class="mx">$(f\oplus g)\Delta_{M} = i_{1}f + i_{2}g$</span>；</p><p>再作用 <span class="mx">$\nabla_{N}$</span>，用 <span class="mx">$\nabla_{N}i_{k} = 1_{N}$</span> 得 <span class="mx">$f + g$</span> ✓。</p><p>（这一步的<strong>计算</strong>用到了群结构，但公式右边本身不依赖它。） <strong>唯一性</strong>：既然「<span class="mx">$f$</span> 与 <span class="mx">$g$</span> 的和」等于一个只由范畴结构与直和写出的表达式，任何使复合双线性的群结构都必须满足同一公式，故与它逐对一致 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.hom-enrichment-unique">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.hom-enrichment-unique.html#e-imp.hom-enrichment-unique">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.hom-enrichment-unique.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

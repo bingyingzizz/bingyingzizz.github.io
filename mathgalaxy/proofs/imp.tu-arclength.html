@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正则性 弧长参数化存在且单位速 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正则曲线 ⟹ 弧长。设 γ : [a,b]→ℝ^3 正则且 C^1 ， s(t) := ∫a^tlVertγ'(u)rVert du 。被积函数连续且处处 0 ，故 s 严格递增、 C^1 ，且 s'(t) = lVertγ'(t)rVert 0 . 于是 s 有 C^1 的反函数…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-arclength.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">imp.tu-arclength</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-arclength</code></p>
+  <h1>正则性 <span class="mx">$\implies$</span> 弧长参数化存在且单位速</h1>
+  <p class="pf-rel big"><a href="../nodes/def.regular-curve.html">正则曲线</a> <span class="op">⟹</span> <a href="../nodes/def.arc-length.html">弧长</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.regular-curve.html">正则曲线</a> <span class="an-en" lang="en">Regular Curve</span> <code>def.regular-curve</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：先把「一条能走的线」钉死 —— 它要有速度，而且速度处处不为零，这样才有切线、才能量弧长、才能谈弯曲。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.arc-length.html">弧长</a> <span class="an-en" lang="en">Arc Length</span> <code>def.arc-length</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给曲线装一把尺 —— 把速度的模长一路累加得到长度，再用长度当参数，把曲线改写成匀速的。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\gamma : [a,b]\to\mathbb{R}^{3}$</span> 正则且 <span class="mx">$C^{1}$</span>，<span class="mx">$s(t) := \int_{a}^{t}\lVert\gamma'(u)\rVert\,\mathrm{d}u$</span>。被积函数连续且处处 <span class="mx">$&gt;0$</span>，故 <span class="mx">$s$</span> 严格递增、<span class="mx">$C^{1}$</span>，且</p><div class="mx mx-d">$$s'(t) = \lVert\gamma'(t)\rVert &gt; 0 .$$</div><p>于是 <span class="mx">$s$</span> 有 <span class="mx">$C^{1}$</span> 的反函数 <span class="mx">$h := s^{-1} : [0,L]\to[a,b]$</span>，满足 <span class="mx">$h'(s) = 1/\lVert\gamma'(h(s))\rVert$</span>。令 <span class="mx">$\tilde\gamma := \gamma\circ h$</span>，则</p><div class="mx mx-d">$$\tilde\gamma'(s) = \gamma'(h(s))\,h'(s),\qquad \lVert\tilde\gamma'(s)\rVert = \lVert\gamma'(h(s))\rVert\cdot\frac{1}{\lVert\gamma'(h(s))\rVert} = 1 ,$$</div><p>所以 <span class="mx">$\tilde\gamma$</span> 是弧长参数化。</p><p><strong>长度不变</strong>：换元 <span class="mx">$t = h(s)$</span> 给出 <span class="mx">$\int_{a}^{b}\lVert\gamma'(t)\rVert\,\mathrm{d}t = \int_{0}^{L}\lVert\tilde\gamma'(s)\rVert\,\mathrm{d}s = L$</span>。</p><p>∎</p><p>⭐ 反过来，弧长参数在差一个常数与定向的意义下唯一：若 <span class="mx">$s_{1},s_{2}$</span> 都是弧长参数，则 <span class="mx">$\mathrm{d}s_{2}/\mathrm{d}s_{1} = \pm 1$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-arclength">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.arc-length.html#e-imp.tu-arclength">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-arclength.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>交叉同态 + 半直积 一维上同调分类分裂结构 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：一维上同调与交叉同态 + 半直积 ⟹ 一维上同调与分裂扩张。设 1 → A → E → G → 1 有同态截面 s 。 ① 截面就是交叉同态。 对 d : G → A 令 sd(g) := i(d(g)) s(g) ；则 π sd = π s = id ，所以 sd 是截面。又 s…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.h1-semidirect.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.group.html#proofs">群上同调</a><span class="sep">›</span><span aria-current="page">imp.h1-semidirect</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.h1-semidirect</code></p>
+  <h1>交叉同态 + 半直积 <span class="mx">$\implies$</span> 一维上同调分类分裂结构</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.h1-crossed.html">一维上同调与交叉同态</a> <span class="op">+</span> <a href="../nodes/def.semidirect-product.html">半直积</a> <span class="op">⟹</span> <a href="../nodes/thm.h1-semidirect.html">一维上同调与分裂扩张</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.h1-crossed.html">一维上同调与交叉同态</a> <span class="an-en" lang="en">First Cohomology and Crossed Homomorphisms</span> <code>thm.h1-crossed</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模（记法用加法）。映射 <span class="mx">$d : G \to M$</span> 叫<strong>交叉同态</strong>（crossed homomorphism，也就是 <span class="mx">$1$</span>-上圈），如果</p><div class="mx mx-d">$$d(g_{1} g_{2}) = d(g_{1}) + g_{1}\, d(g_{2}) \qquad (g_{1}, g_{2} \in G).$$</div><p>由<strong>固定元素</strong>给出的那一类</p><div class="mx mx-d">$$d_{m}(g) := g\, m - m \qquad (m \in M)$$</div><p>叫<strong>主交叉同态</strong>（<span class="mx">$1$</span>-上边界）。记全体交叉同态为 <span class="mx">$Z^{1}(G, M)$</span>、全体主交叉同态为 <span class="mx">$B^{1}(G, M) \subseteq Z^{1}(G, M)$</span>。则</p><div class="mx mx-d">$$H^{1}(G, M) \;\cong\; Z^{1}(G, M) \big/ B^{1}(G, M) .$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.semidirect-product.html">半直积</a> <span class="an-en" lang="en">Semidirect Product</span> <code>def.semidirect-product</code>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span>、<span class="mx">$G$</span> 是群，<span class="mx">$\varphi : G \to \operatorname{Aut}(H)$</span> 是群同态。<strong>半直积</strong> <span class="mx">$H \rtimes_{\varphi} G$</span> 的底层集合是 <span class="mx">$H \times G$</span>，乘法取</p><div class="mx mx-d">$$(h_{1}, g_{1})(h_{2}, g_{2}) := \bigl(h_{1}\, \varphi(g_{1})(h_{2}),\ g_{1} g_{2}\bigr).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.h1-semidirect.html">一维上同调与分裂扩张</a> <span class="an-en" lang="en">First Cohomology and Split Extensions</span> <code>thm.h1-semidirect</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是 <span class="mx">$G$</span>-模，<span class="mx">$1 \to A \xrightarrow{i} E \xrightarrow{\pi} G \to 1$</span> 是一个固定的扩张，并且它有<strong>同态截面</strong> <span class="mx">$s : G \to E$</span>（即 <span class="mx">$\pi s = \operatorname{id}_{G}$</span>）。则：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$1 \to A \xrightarrow{i} E \xrightarrow{\pi} G \to 1$</span> 有同态截面 <span class="mx">$s$</span>。</p><p><strong>① 截面就是交叉同态。</strong> 对 <span class="mx">$d : G \to A$</span> 令 <span class="mx">$s_{d}(g) := i(d(g)) s(g)$</span>；则 <span class="mx">$\pi s_{d} = \pi s = \operatorname{id}$</span>，所以 <span class="mx">$s_{d}$</span> 是截面。又</p><div class="mx mx-d">$$s_{d}(g_{1})s_{d}(g_{2}) = i(d(g_{1}))\, s(g_{1})\, i(d(g_{2}))\, s(g_{2}) = i\bigl(d(g_{1}) + g_{1}d(g_{2})\bigr)\, s(g_{1}g_{2}),$$</div><p>其中用了共轭恒等式 <span class="mx">$s(g_{1})\, i(a)\, s(g_{1})^{-1} = i(g_{1} \cdot a)$</span>（这正是 <span class="mx">$A$</span> 上 <span class="mx">$G$</span>-模结构的定义）。</p><p>而 <span class="mx">$s_{d}(g_{1}g_{2}) = i(d(g_{1}g_{2})) s(g_{1}g_{2})$</span>。</p><p>两式相等 <span class="mx">$\iff$</span> <span class="mx">$d(g_{1}g_{2}) = d(g_{1}) + g_{1}d(g_{2})$</span>，即 <span class="mx">$d \in Z^{1}$</span>。</p><p>反向：任何截面 <span class="mx">$s^{\prime}$</span> 都满足 <span class="mx">$s^{\prime}(g)s(g)^{-1} \in \ker\pi = i(A)$</span>，故唯一地是 <span class="mx">$i(d(g))$</span> 的形状，而上面的计算说明 <span class="mx">$d \in Z^{1}$</span>。</p><p><strong>② 共轭就是加上一个上边界。</strong> 取 <span class="mx">$a \in A$</span>，把 <span class="mx">$s_{d}$</span> 换成 <span class="mx">$i(a)^{-1} s_{d}(g) i(a)$</span>：</p><div class="mx mx-d">$$i(a)^{-1} i(d(g)) s(g) i(a) = i\bigl(-a + d(g)\bigr)\, i(g \cdot a)\, s(g) = i\bigl(d(g) + g\cdot a - a\bigr)\, s(g) = s_{d + \delta^{1}a}(g).$$</div><p>所以 <span class="mx">$A$</span>-共轭类恰是 <span class="mx">$d$</span> 模 <span class="mx">$B^{1}(G, A)$</span>。</p><p>另一方面，任何保持 <span class="mx">$i$</span> 与 <span class="mx">$\pi$</span> 的扩张同构 <span class="mx">$E \to E$</span> 由 <span class="mx">$\alpha(i(a)s(g)) = i(a)\alpha(s(g))$</span> 决定，而 <span class="mx">$\alpha \circ s$</span> 是另一个同态截面，于是又回到上面那族 <span class="mx">$d$</span> —— 即「扩张等价」与「<span class="mx">$A$</span>-共轭」是同一件事。</p><p><strong>③ 零类就是半直积那一档。</strong> 若 <span class="mx">$E = A \rtimes_{\varphi} G$</span> 且 <span class="mx">$s(g) = (0, g)$</span> 是规范截面，则 <span class="mx">$s_{d}(g) = (d(g), g)$</span>；</p><p>而 <span class="mx">$i(a)^{-1}(0,g)i(a) = (g\cdot a - a,\ g)$</span>。</p><p>于是 <span class="mx">$s_{d}$</span> 与 <span class="mx">$s$</span> 共轭 <span class="mx">$\iff$</span> <span class="mx">$d = g \mapsto g\cdot a - a \in B^{1}$</span>，即 <span class="mx">$[d] = 0$</span>。</p><p><strong>④ 双射。</strong> 由 ①②，映射 <span class="mx">$d \mapsto s_{d}$</span> 把 <span class="mx">$Z^{1}$</span> 双射到全体同态截面、把 <span class="mx">$B^{1}$</span> 双射到与 <span class="mx">$s$</span> 共轭的那一片，于是 <span class="mx">$H^{1}(G, A) \to \{A\text{-共轭类}\}$</span> 是双射。∎</p><p>⚠️ <strong>注意定理说了什么、没说什么</strong>：它分类的是<strong>截面</strong>，不是扩张。给定 <span class="mx">$G$</span>-模结构后，分裂扩张在相差同构的意义下只有一个（<span class="mx">$A \rtimes_{\varphi} G$</span>）。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这是「<span class="mx">$H^{1}$</span> 管调整截面的旋钮」的精确版：截面 = 交叉同态，共轭 = 上边界。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.h1-semidirect">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.h1-semidirect.html#e-imp.h1-semidirect">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.group.html#proofs">群上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.h1-semidirect.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

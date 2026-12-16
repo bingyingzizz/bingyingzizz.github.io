@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.monotone-integral-derivative · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：非负函数的积分 + Lebesgue–Radon–Nikodym 定理 ⟹ 递增函数的导数积分不等式。证明： G 右连续递增，诱导一个正则 Borel 测度 μ G 。写它的 Lebesgue–Radon–Nikodym 分解 dμG = dλ + f· dm, f = lim μ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.monotone-integral-derivative.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">imp.monotone-integral-derivative</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.monotone-integral-derivative</code></p>
+  <h1><a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.monotone-integral-derivative.html">递增函数的导数积分不等式</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.monotone-integral-derivative.html">递增函数的导数积分不等式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> <span class="an-en" lang="en">Integral of a non-negative function</span> <code>def.integral-nonneg</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^+$</span>。定义 <span class="mx">$f$</span> 的积分为「不超过它的简单函数积分」的上确界：</p><p><span class="mx">$\int f d\mu := \sup \{ \int \varphi d\mu : 0 \le \varphi \le f,\ \varphi$</span> <strong>是简单函数</strong> <span class="mx">$\}$</span></p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="an-en" lang="en">Radon-Nikodym theorem</span> <code>thm.lebesgue-radon-nikodym</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>符号测度、<span class="mx">$\mu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>正测度，都在 <span class="mx">$(X, \mathcal{M})$</span> 上。则存在<strong>唯一</strong>的一对 <span class="mx">$\sigma$</span>有限符号测度 <span class="mx">$\lambda$</span>、<span class="mx">$\rho$</span> 使</p><div class="mx mx-d">$$\lambda \perp  \mu, \quad  \rho \ll  \mu, \quad  \nu = \lambda + \rho$$</div><p>且 <span class="mx">$\rho$</span> 可以写成积分：存在广义 <span class="mx">$\mu$</span>可积函数 <span class="mx">$f$</span> 使</p><div class="mx mx-d">$$d\rho = f d\mu$$</div><p>任何两个这样的 <span class="mx">$f$</span> 都在 <span class="mx">$\mu -\text{a.e.}$</span> 意义下相等。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.monotone-integral-derivative.html">递增函数的导数积分不等式</a> <span class="an-en" lang="en">Integral inequality for the derivative of an increasing function</span> <code>prop.monotone-integral-derivative</code>
+  <div class="an-stm"><p>设 <span class="mx">$F \nearrow $</span> 递增，<span class="mx">$G(x) = F(x+)$</span>（右连续递增）。则</p><div class="mx mx-d">$$\int_a^b F' \le F(b) - F(a)$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>证明：<span class="mx">$G$</span> 右连续递增，诱导一个正则 Borel 测度 <span class="mx">$\mu _G$</span>。写它的 Lebesgue–Radon–Nikodym 分解</p><div class="mx mx-d">$$d\mu_G = d\lambda + f\cdot dm, \quad  f = \lim \mu_G(E_h) / m(E_h)\quad  \text{a.e.}$$</div><p>而差商恰好是那个比值，所以 <span class="mx">$f = G' = F'$</span> a.e.。于是</p><div class="mx mx-d">$$\int_a^b F' = \int_a^b f\cdot dm \le \int_a^b d\mu_G = G(b) - G(a) \le F(b) - F(a)$$</div><p>（中间那个不等号是因为省略了奇异的 <span class="mx">$\lambda \ge 0$</span>。）∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.monotone-integral-derivative">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.monotone-integral-derivative.html#e-imp.monotone-integral-derivative">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.monotone-integral-derivative.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

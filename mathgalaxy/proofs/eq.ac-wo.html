@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>选择公理 良序定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="等价（equivalence）：选择公理 ⟹ 良序定理。设 X 是集合。 X = ∅ 时平凡，以下设 X ≠ ∅ 。 由 AC，非空子集族 P(X) ∖ {∅ } 上有选择函数 φ ，即 φ (A) ∈ A 对每个非空 A ⊆ X 成立。 用超限递归往下取元素：对序数 α ，只要余集非空就令 x(α) = φ(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/eq.ac-wo.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/order.choice.html#proofs">选择原理</a><span class="sep">›</span><span aria-current="page">eq.ac-wo</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="equivalence">
+  <p class="eyebrow"><span class="kb">等价</span> <span lang="en">equivalence</span> · <code>eq.ac-wo</code></p>
+  <h1>选择公理 <span class="mx">$\iff$</span> 良序定理</h1>
+  <p class="pf-rel big"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟺</span> <a href="../nodes/thm.wellordering.html">良序定理</a></p>
+  
+</header>
+<section class="sec"><h2>两端 · The two sides</h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.choice.html">选择公理</a> <span class="an-en" lang="en">Axiom of choice</span> <code>ax.choice</code>
+  <div class="an-stm"><p>任意一族非空集合都可以「同时」各挑出一个元素。写成选择函数的形式：</p><p><span class="mx">$\operatorname{dom}$</span> 只对函数有定义，所以这句说的是「存在函数 <span class="mx">$f$</span>，<span class="mx">$\operatorname{dom} f = F$</span>，且每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$f(X) \in X$</span>」：</p><p><span class="mx">$\forall F [ ( \forall X \in F, X \ne \emptyset ) \to \exists f ( \operatorname{dom} f = F \wedge  \forall X \in F, f(X) \in X ) ]$</span></p><p>另一种常见形式（两两不交形式）：若 <span class="mx">$F$</span> 是两两不交的非空集合族，则存在集合 <span class="mx">$C$</span>，使对每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$\#(C \cap X) = 1$</span>。</p><p>选择函数 <span class="mx">$f$</span> 就是「同时挑元素」的工具；AC 断言这种同时挑选永远做得到。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.wellordering.html">良序定理</a> <span class="an-en" lang="en">Well-ordering theorem</span> <code>thm.wellordering</code>
+  <div class="an-stm"><p>每个集合都能被赋予一个良序：对任何集合 <span class="mx">$X$</span>，都存在 <span class="mx">$X$</span> 上的良序关系 <span class="mx">$\preceq$</span>。</p><p>换句话说：任何集合 <span class="mx">$X$</span> 都与某个序数等势。</p><p>特别地，每个集合都有基数；实数集上存在良序（但这个良序无法被显式写出）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><h3 class="proof-label">选择公理 ⇒ 良序定理（路线 1⟹4）</h3><p>设 <span class="mx">$X$</span> 是集合。<span class="mx">$X = \emptyset$</span> 时平凡，以下设 <span class="mx">$X \ne \emptyset$</span>。</p><ol><li value="1">由 AC，非空子集族 <span class="mx">$\mathcal{P}(X) \setminus \{\emptyset \}$</span> 上有选择函数 <span class="mx">$\varphi$</span>，即 <span class="mx">$\varphi (A) \in A$</span> 对每个非空 <span class="mx">$A \subseteq X$</span> 成立。</li><li value="2">用超限递归往下取元素：对序数 <span class="mx">$\alpha$</span>，只要余集非空就令</li></ol><div class="mx mx-d">$$x(\alpha) = \varphi( X \setminus \{ x(\beta) : \beta &lt; \alpha \} )$$</div><p>一旦余集为空就停止。</p><ol><li value="3"><strong>过程一定会停</strong>：取 <span class="mx">$X$</span> 的 <strong>Hartogs 数</strong> <span class="mx">$\aleph (X)$</span>，即最小的不能单射进 <span class="mx">$X$</span> 的序数（见「Hartogs 定理」——它在 ZF 里就能证，不需要 AC）。</li></ol><p>若对一切 <span class="mx">$\alpha &lt; \aleph (X)$</span> 过程都没停，则 <span class="mx">$\alpha \mapsto x(\alpha )$</span> 就是 <span class="mx">$\aleph (X)$</span> 到 <span class="mx">$X$</span> 的单射，与 <span class="mx">$\aleph (X)$</span> 的定义矛盾。</p><p>故存在序数 <span class="mx">$\gamma$</span> 使 <span class="mx">$x : \gamma \to X$</span> 是双射。</p><ol><li value="4">把 <span class="mx">$\gamma$</span> 上的序经 <span class="mx">$x$</span> 搬到 <span class="mx">$X$</span> 上：</li></ol><div class="mx mx-d">$$a \preceq b :\iff x^{-1}(a) \le x^{-1}(b)$$</div><p>因为序数在 <span class="mx">$\in$</span>／<span class="mx">$\le$</span> 下是良序的，<span class="mx">$X$</span> 上这个序也是良序。∎</p></div><div class="proof"><h3 class="proof-label">良序定理 ⇒ 选择公理（路线 4⟹1）</h3><p>设 <span class="mx">$F$</span> 是一族非空集合（即 <span class="mx">$\emptyset \notin F$</span>）。</p><ol><li value="1">由良序定理，取 <span class="mx">$U = \bigcup F$</span> 的一个良序 <span class="mx">$\preceq$</span>。</li><li value="2">对每个 <span class="mx">$X \in F$</span>：<span class="mx">$X \ne \emptyset$</span> 且 <span class="mx">$X \subseteq U$</span>，所以 <span class="mx">$X$</span> 是 <span class="mx">$U$</span> 的非空子集，有 <span class="mx">$\preceq$</span>最小元 m(X)。</li><li value="3">定义 <span class="mx">$f(X) = m(X)$</span>（<span class="mx">$X$</span> 唯一确定 m(X)，故这是一个函数）。则 <span class="mx">$\operatorname{dom} f = F$</span> 且 <span class="mx">$f(X) \in X$</span> 对一切 <span class="mx">$X \in F$</span> 成立，即 <span class="mx">$f$</span> 是 <span class="mx">$F$</span> 的选择函数。</li></ol><p>由 <span class="mx">$F$</span> 的任意性，AC 成立。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这是整张星图里最关键的一条等价链的起点：AC 给「挑选」，良序给「最小」，两者互为表里。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=eq.ac-wo">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.wellordering.html#e-eq.ac-wo">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/order.choice.html#proofs">选择原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="eq.ac-wo.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

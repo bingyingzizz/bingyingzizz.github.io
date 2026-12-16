@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内射的天际线层 层范畴有足够多内射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：天际线层是内射层 + 天际线层的茎 ⟹ 足够多内射层。目标：每个 F ∈ Ab(X) 嵌进一个内射层。 第一步：构造。 对每点 x ，把茎 Fx 嵌进 Ab 里的内射包 Fx →tail Ix （ Ab 有足够多内射： ℚ/ℤ 的适当直积给出内射余生成元）。 令 I := ∏x ∈…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.enough-injectives-sheaf.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.enough-injectives-sheaf</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.enough-injectives-sheaf</code></p>
+  <h1>内射的天际线层 <span class="mx">$\implies$</span> 层范畴有足够多内射</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.skyscraper-injective.html">天际线层是内射层</a> <span class="op">+</span> <a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a> <span class="op">⟹</span> <a href="../nodes/thm.pushforward-enough-injectives.html">足够多内射层</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.skyscraper-injective.html">天际线层是内射层</a> <span class="an-en" lang="en">Skyscraper Sheaves Are Injective</span> <code>prop.skyscraper-injective</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群。若 <span class="mx">$A$</span> 在 <span class="mx">$\mathbf{Ab}$</span> 中是<strong>内射对象</strong>（即 <span class="mx">$A$</span> 是可除群），则天际线层 <span class="mx">$i_{x,*}A$</span> 在阿贝尔层范畴 <span class="mx">$\mathbf{Ab}(X)$</span> 中是<strong>内射对象</strong>。</p><p>反过来，若 <span class="mx">$i_{x,*}A$</span> 在 <span class="mx">$\mathbf{Ab}(X)$</span> 中内射，则 <span class="mx">$A$</span> 在 <span class="mx">$\mathbf{Ab}$</span> 中内射。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a> <span class="an-en" lang="en">Stalks of a Skyscraper Sheaf</span> <code>prop.skyscraper-stalks</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群。则天际线层 <span class="mx">$i_{x,*}A$</span> 在 <span class="mx">$y \in X$</span> 处的茎是</p><div class="mx mx-d">$$(i_{x,*}A)_{y} \;=\; \begin{cases} A, &amp; y \in \overline{\{x\}}, \\ 0, &amp; y \notin \overline{\{x\}} . \end{cases}$$</div><p>特别地 <span class="mx">$(i_{x,*}A)_{x} = A$</span>；若 <span class="mx">$X$</span> 是 <span class="mx">$T_{1}$</span> 空间（Hausdorff 就够），则 <span class="mx">$y \ne x$</span> 时 <span class="mx">$(i_{x,*}A)_{y} = 0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pushforward-enough-injectives.html">足够多内射层</a> <span class="an-en" lang="en">Abelian Sheaves Have Enough Injectives</span> <code>thm.pushforward-enough-injectives</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。则阿贝尔层范畴 <span class="mx">$\mathbf{Ab}(X)$</span> <strong>有足够多内射对象</strong>：对每个 <span class="mx">$\mathcal{F} \in \mathbf{Ab}(X)$</span>，把每根茎嵌进它在 <span class="mx">$\mathbf{Ab}$</span> 里的内射包 <span class="mx">$\mathcal{F}_{x} \rightarrowtail I_{x}$</span>，则自然映射</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>目标</strong>：每个 <span class="mx">$\mathcal{F} \in \mathbf{Ab}(X)$</span> 嵌进一个内射层。</p><p><strong>第一步：构造。</strong> 对每点 <span class="mx">$x$</span>，把茎 <span class="mx">$\mathcal{F}_{x}$</span> 嵌进 <span class="mx">$\mathbf{Ab}$</span> 里的内射包 <span class="mx">$\mathcal{F}_{x} \rightarrowtail I_{x}$</span>（<span class="mx">$\mathbf{Ab}$</span> 有足够多内射：<span class="mx">$\mathbb{Q}/\mathbb{Z}$</span> 的适当直积给出内射余生成元）。</p><p>令</p><div class="mx mx-d">$$\mathcal{I} := \prod_{x \in X} i_{x,*}\, I_{x} .$$</div><p><strong>第二步：<span class="mx">$\mathcal{F} \to \mathcal{I}$</span> 是单。</strong> 层的映射是单 <span class="mx">$\iff$</span> 在每个开集上取截面后是单。</p><p>取 <span class="mx">$U$</span> 开、<span class="mx">$s \in \mathcal{F}(U)$</span>、<span class="mx">$s \ne 0$</span>。</p><p>层由其全部茎决定，故存在 <span class="mx">$x_{0} \in U$</span> 使 <span class="mx">$s_{x_{0}} \ne 0$</span>。</p><p><span class="mx">$s$</span> 在第 <span class="mx">$x_{0}$</span> 个分量上的像是 <span class="mx">$\mathcal{F}(U) \to \mathcal{F}_{x_{0}} \rightarrowtail I_{x_{0}}$</span> 下的 <span class="mx">$s_{x_{0}}$</span>（<span class="mx">$x_{0} \in U$</span>，故这个分量落在 <span class="mx">$I_{x_{0}}$</span> 而不是 <span class="mx">$0$</span>），非零。</p><p>于是整个像非零 —— 逐 <span class="mx">$U$</span> 单，故是层的单射。</p><p><strong>第三步：<span class="mx">$\mathcal{I}$</span> 内射。</strong> 由上一条，每个 <span class="mx">$i_{x,*}I_{x}$</span> 内射。</p><p>要证它们的<strong>直积</strong>内射：对层的单射 <span class="mx">$\mathcal{G} \rightarrowtail \mathcal{H}$</span> 与任意 <span class="mx">$\mathcal{G} \to \mathcal{I}$</span>，竖着拆成每个 <span class="mx">$x$</span> 的分量 <span class="mx">$\mathcal{G} \to i_{x,*}I_{x}$</span>；</p><p>用第二步那个伴随同构，这等价于 <span class="mx">$\mathcal{G}_{x} \to I_{x}$</span>，而 <span class="mx">$\mathcal{G}_{x} \rightarrowtail \mathcal{H}_{x}$</span> 是阿贝尔群的单射、<span class="mx">$I_{x}$</span> 内射，故可沿 <span class="mx">$\mathcal{G}_{x} \to \mathcal{H}_{x}$</span> 提升为 <span class="mx">$\mathcal{H}_{x} \to I_{x}$</span>，再翻译回 <span class="mx">$\mathcal{H} \to i_{x,*}I_{x}$</span>。</p><p>逐分量做完、由直积的泛性质拼成一个 <span class="mx">$\mathcal{H} \to \mathcal{I}$</span>。</p><p>故 <span class="mx">$\mathcal{I}$</span> 内射。</p><p>∎</p><p><strong>第四步：导出函子合法。</strong> 有了「每个层嵌入内射层」，逐项把 <span class="mx">$\mathcal{F}$</span> 换成内射层即得内射消解（<span class="mx">$\mathcal{F} \to I^{0} \to I^{1} \to \cdots$</span>，每次对余核重复），且可取下有界。</p><p>于是 <span class="mx">$R^{q}\Gamma$</span>、<span class="mx">$R^{q}f_{*}$</span> 按「内射消解 + 取同调」有定义；</p><p>再由比较定理（任一两个内射消解之间的态射在同伦意义下唯一），<span class="mx">$R^{q}$</span> 与消解选取无关。</p><p>∎</p><p><strong>第五步：<span class="mx">$f_{*}$</span> 保内射。</strong> <span class="mx">$f^{-1} \dashv f_{*}$</span> 且 <span class="mx">$f^{-1}$</span> 正合；右伴随的左伴随正合 <span class="mx">$\implies$</span> 右伴随保内射。</p><p>故 <span class="mx">$f_{*}$</span> 把 <span class="mx">$X$</span> 上的内射层送到 <span class="mx">$Y$</span> 上的内射层 —— 这就是「<span class="mx">$f_{*}$</span> 这一侧有足够多内射」的确切含义，也是 <span class="mx">$Rf_{*}$</span> 能用 <span class="mx">$X$</span> 上的内射消解去算的理由。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「层范畴有足够多内射」的整个证明只用到两件事：取茎是正合的、直积可以逐分量提升。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.enough-injectives-sheaf">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.pushforward-enough-injectives.html#e-imp.enough-injectives-sheaf">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.enough-injectives-sheaf.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

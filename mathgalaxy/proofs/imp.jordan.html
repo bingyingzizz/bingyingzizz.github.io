@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hahn 分解 Jordan 分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Hahn 分解定理 ⟹ Jordan 分解定理。取 ν 的一个 Hahn 分解 X = P ⊔ N （ P 正、 N 负）。定义 ν^+(E) := ν(E ∩ P), ν^-(E) := -ν(E ∩ N) ① 它们都是测度。 对 ν ^+ ： ν^+(∅) = ν(∅) = 0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.jordan.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.signed.html#proofs">符号测度与分解</a><span class="sep">›</span><span aria-current="page">imp.jordan</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.jordan</code></p>
+  <h1>Hahn 分解 <span class="mx">$\implies$</span> Jordan 分解</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="op">⟹</span> <a href="../nodes/thm.jordan-decomposition.html">Jordan 分解定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="an-en" lang="en">Hahn decomposition</span> <code>thm.hahn-decomposition</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的符号测度。则存在 <span class="mx">$P, N \in \mathcal{M}$</span> 使</p><div class="mx mx-d">$$P \cup N = X, \quad  P \cap N = \emptyset, $$</div><p>其中 <strong><span class="mx">$P$</span> 是正集、<span class="mx">$N$</span> 是负集</strong>。</p><p>若 <span class="mx">$P', N'$</span> 是另一对这样的集合，则 <span class="mx">$P \triangle  P' = N \triangle  N'$</span> 是 <span class="mx">$\nu$</span>零集。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.jordan-decomposition.html">Jordan 分解定理</a> <span class="an-en" lang="en">Jordan decomposition</span> <code>thm.jordan-decomposition</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是符号测度。则存在<strong>测度</strong> <span class="mx">$\mu_1, \mu_2$</span> 使</p><div class="mx mx-d">$$\nu = \mu_1 - \mu_2, \quad  \mu_1 \perp  \mu_2, $$</div><p>且其中<strong>至少一个是有限的</strong>。这样的分解是唯一的。</p><p>具体地，取 <span class="mx">$\nu$</span> 的一个 Hahn 分解 <span class="mx">$X = P \sqcup  N$</span>，令</p><div class="mx mx-d">$$\nu^+ := \nu(\cdot \cap P), \quad  \nu^- := -\nu(\cdot \cap N)$$</div><p>则 <span class="mx">$\nu = \nu^+ - \nu^-$</span> 且 <span class="mx">$\nu^+ \perp  \nu^-$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$\nu$</span> 的一个 Hahn 分解 <span class="mx">$X = P \sqcup  N$</span>（<span class="mx">$P$</span> 正、<span class="mx">$N$</span> 负）。定义</p><div class="mx mx-d">$$\nu^+(E) := \nu(E \cap P), \quad  \nu^-(E) := -\nu(E \cap N)$$</div><p><strong>① 它们都是测度。</strong> 对 <span class="mx">$\nu ^{+}$</span>：<span class="mx">$\nu^+(\emptyset) = \nu(\emptyset) = 0$</span>；对不交的 <span class="mx">$\{E_j\}$</span>，</p><div class="mx mx-d">$$\nu^+( \bigsqcup_j E_j ) = \nu( \bigsqcup_j (E_j \cap P) ) = \sum_j \nu(E_j \cap P) = \sum_j \nu^+(E_j)$$</div><p>（右边的每一项都 <span class="mx">$\ge 0$</span>，因为 <span class="mx">$E_j \cap P$</span> 是正集的子集。）<span class="mx">$\nu ^{-}$</span> 同理。</p><p><strong>② <span class="mx">$\nu = \nu ^{+} - \nu ^{-}$</span>。</strong> 对任意 <span class="mx">$E$</span>，</p><div class="mx mx-d">$$\nu(E) = \nu(E \cap P) + \nu(E \cap N) = \nu^+(E) - \nu^-(E)$$</div><p><strong>③ <span class="mx">$\nu ^{+} \perp \nu ^{-}$</span>。</strong> 取 <span class="mx">$E = P$</span>、<span class="mx">$F = N$</span>：<span class="mx">$P$</span> 是 <span class="mx">$\nu ^{-}$</span>零集（<span class="mx">$\nu ^{-}(P) = -\nu (P \cap N) = 0$</span>），<span class="mx">$N$</span> 是 <span class="mx">$\nu ^{+}$</span>零集。</p><p><strong>④ 至少一个有限。</strong> 由符号测度的定义，<span class="mx">$\nu$</span> 至多取到 <span class="mx">$\pm \infty$</span> 中的一个：若 <span class="mx">$\nu$</span> 不取 <span class="mx">$\infty$</span> 则 <span class="mx">$\nu ^{+}$</span> 有限，若 <span class="mx">$\nu$</span> 不取 <span class="mx">$-\infty$</span> 则 <span class="mx">$\nu ^{-}$</span> 有限。</p><p><strong>⑤ 唯一性。</strong> 设 <span class="mx">$\nu = \mu_1 - \mu_2$</span> 也是这种分解（<span class="mx">$\mu_1 \perp  \mu_2$</span>）。</p><p>取见证奇异性的划分 <span class="mx">$X = E \sqcup  F$</span>（<span class="mx">$E$</span> 是 <span class="mx">$\mu _{1}$</span>零集、<span class="mx">$F$</span> 是 <span class="mx">$\mu _{2}$</span>零集）。</p><p>由 Hahn 分解的唯一性只能差一个零集，逐块比较即可得到 <span class="mx">$\mu_1 = \nu^+$</span>、<span class="mx">$\mu_2 = \nu^-$</span>。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.jordan">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.jordan-decomposition.html#e-imp.jordan">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.signed.html#proofs">符号测度与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.jordan.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

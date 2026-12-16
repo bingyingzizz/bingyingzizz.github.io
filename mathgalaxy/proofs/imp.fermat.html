@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>导数与局部极值的定义 Fermat 引理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：局部极值 + 导数 ⟹ Fermat 引理。设 x0 是内点局部极大值点（极小同理，把不等号反向）。由定义存在 δ 0 ，使 |x - x0| &lt; δ 时 f(x) ≤ f(x0) 。 对 0 &lt; h &lt; δ 有 f(x0 + h) - f(x0) ≤ 0 ，故差商 ≤ 0 ；对…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fermat.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor</a><span class="sep">›</span><span aria-current="page">imp.fermat</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fermat</code></p>
+  <h1>导数与局部极值的定义 <span class="mx">$\implies$</span> Fermat 引理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.local-extremum.html">局部极值</a> <span class="op">+</span> <a href="../nodes/def.derivative.html">导数</a> <span class="op">⟹</span> <a href="../nodes/thm.fermat.html">Fermat 引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.local-extremum.html">局部极值</a> <span class="an-en" lang="en">Local extremum</span> <code>def.local-extremum</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 的某个邻域上有定义。称 <span class="mx">$x_0$</span> 是 <span class="mx">$f$</span> 的</p><ul><li><strong>局部极大值点</strong>：存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$|x - x_0| &lt; \delta$</span> 时 <span class="mx">$f(x) \le f(x_0)$</span>；</li><li><strong>局部极小值点</strong>：存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$|x - x_0| &lt; \delta$</span> 时 <span class="mx">$f(x) \ge f(x_0)$</span>。</li></ul><p>两者统称<strong>局部极值点</strong>。把 <span class="mx">$\le$</span>、<span class="mx">$\ge$</span> 换成 <span class="mx">$&lt;$</span>、<span class="mx">$&gt;$</span>（对 <span class="mx">$x \ne x_0$</span>）就得到<strong>严格</strong>局部极值。</p><p>若 <span class="mx">$x_0$</span> 在定义域<strong>内部</strong>且是局部极值点，则称它是<strong>内点极值点</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.derivative.html">导数</a> <span class="an-en" lang="en">Derivative</span> <code>def.derivative</code>
+  <div class="an-stm"><p><span class="mx">$F : (a, b) \to \mathbb{C}$</span> 在 <span class="mx">$x_0 \in (a, b)$</span> <strong>可导</strong>，当且仅当极限</p><div class="mx mx-d">$$F'(x_0) := \lim_{h \to 0} \frac{F(x_0 + h) - F(x_0)}{h}$$</div><p>存在（有限）。这个数叫 <span class="mx">$F$</span> 在 <span class="mx">$x_0$</span> 的<strong>导数</strong>。</p><p>在 <span class="mx">$(a, b)$</span> 上处处可导，就得到一个函数 <span class="mx">$F'$</span>；称 <span class="mx">$F$</span> <strong>可导</strong>。</p><p>若不要求极限存在而允许 <span class="mx">$\pm\infty$</span>，得到的是<strong>广义导数</strong>，单调函数的导数理论要用它。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fermat.html">Fermat 引理</a> <span class="an-en" lang="en">Fermat's lemma on interior extrema</span> <code>thm.fermat</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 的某个邻域上有定义、在 <span class="mx">$x_0$</span> 处可导，且 <span class="mx">$x_0$</span> 是 <span class="mx">$f$</span> 的<strong>内点</strong>局部极值点。则</p><div class="mx mx-d">$$f'(x_0) = 0$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$x_0$</span> 是内点局部极大值点（极小同理，把不等号反向）。由定义存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$|x - x_0| &lt; \delta$</span> 时 <span class="mx">$f(x) \le f(x_0)$</span>。</p><p>对 <span class="mx">$0 &lt; h &lt; \delta$</span> 有 <span class="mx">$f(x_0 + h) - f(x_0) \le 0$</span>，故差商 <span class="mx">$\le 0$</span>；对 <span class="mx">$-\delta &lt; h &lt; 0$</span> 差商的分子 <span class="mx">$\le 0$</span> 而分母 <span class="mx">$&lt; 0$</span>，故差商 <span class="mx">$\ge 0$</span>。</p><p>于是</p><div class="mx mx-d">$$\lim_{h \to 0^{+}} \frac{f(x_0 + h) - f(x_0)}{h} \le 0, \qquad \lim_{h \to 0^{-}} \frac{f(x_0 + h) - f(x_0)}{h} \ge 0$$</div><p>而 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 可导，两个单侧极限都等于 <span class="mx">$f'(x_0)$</span>，故 <span class="mx">$f'(x_0) \le 0$</span> 且 <span class="mx">$f'(x_0) \ge 0$</span>，即 <span class="mx">$f'(x_0) = 0$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「内点」用在了 <span class="mx">$h$</span> 可以取正负两侧 —— 若 <span class="mx">$x_0$</span> 是端点，只有一侧的差商可谈，结论就不成立（<span class="mx">$f(x) = x$</span> 在 <span class="mx">$[0, 1]$</span> 的端点）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fermat">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.fermat.html#e-imp.fermat">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fermat.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

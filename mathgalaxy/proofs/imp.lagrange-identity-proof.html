@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lagrange 恒等式：面积平方的坐标展开 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：内积 + Gram 矩阵 + 行列式 + 正交基 ⟹ Lagrange 恒等式。取 u,w 张成的子空间的一组正交归一基 e1,…,em （由 Gram–Schmidt 得到； m≤2 ）。写 u=∑ ui ei 、 w=∑ wi ei ，则 ⟨ u,w⟩=∑ ui wi 、 lV…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lagrange-identity-proof.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.multilinear.html#proofs">多重线性与张量</a><span class="sep">›</span><span aria-current="page">imp.lagrange-identity-proof</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lagrange-identity-proof</code></p>
+  <h1>Lagrange 恒等式：面积平方的坐标展开</h1>
+  <p class="pf-rel big"><a href="../nodes/def.inner-product.html">内积</a> <span class="op">+</span> <a href="../nodes/def.gram-matrix.html">Gram 矩阵</a> <span class="op">+</span> <a href="../nodes/def.determinant.html">行列式</a> <span class="op">+</span> <a href="../nodes/def.orthonormal-set.html">正交基</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange-identity.html">Lagrange 恒等式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.inner-product.html">内积</a> <span class="an-en" lang="en">Inner product</span> <code>def.inner-product</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间（<span class="mx">$K = \mathbb{R}$</span> 或 <span class="mx">$\mathbb{C}$</span>）。映射</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.gram-matrix.html">Gram 矩阵</a> <span class="an-en" lang="en">Gram Matrix</span> <code>def.gram-matrix</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：内积也是双线性型（实情形对称、复情形 Hermite），所以它也有矩阵。这个矩阵总是<strong>半正定</strong>的，且当 <span class="mx">$v_{1}, \ldots, v_{k}$</span> 线性无关时<strong>正定</strong> —— 反过来每个正定矩阵都给出一个内积。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.determinant.html">行列式</a> <span class="an-en" lang="en">Determinant</span> <code>def.determinant</code>
+  <div class="an-stm"><p>对 <span class="mx">$A = (a_{ij}) \in M_n(K)$</span>，定义<strong>行列式</strong></p><div class="mx mx-d">$$\det A := \sum_{\sigma \in S_n} \operatorname{sgn}(\sigma)\ \prod_{i=1}^{n} a_{i,\sigma(i)}$$</div><p>（<span class="mx">$S_n$</span> 是 <span class="mx">$n$</span> 次对称群、<span class="mx">$\operatorname{sgn}$</span> 是置换的符号；共 <span class="mx">$n!$</span> 项。）</p><p>把 <span class="mx">$A$</span> 的列看成 <span class="mx">$V = K^{n}$</span> 中的向量，则 <span class="mx">$\det$</span> 就是「行列式的存在唯一性」里那个唯一的 <span class="mx">$D$</span>。</p><p>基本性质：<span class="mx">$\det I_n = 1$</span>；交换两列变号；有两列相同则为 <span class="mx">$0$</span>；<span class="mx">$\det A^{\mathsf{T}} = \det A$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.orthonormal-set.html">正交基</a> <span class="an-en" lang="en">Orthonormal set and orthonormal basis</span> <code>def.orthonormal-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_i\}_{i \in I} \subseteq H$</span>。</p><ul><li><strong>正交</strong>：<span class="mx">$f_i \perp f_j$</span>（<span class="mx">$i \ne j$</span>）；</li><li><strong>标准正交</strong>：正交 + <span class="mx">$\|f_i\| = 1$</span>；</li><li><strong>完备</strong>：<span class="mx">$\overline{\operatorname{span}\{f_i\}} = H$</span>；</li><li><strong>正交基</strong>：标准正交 + 完备。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lagrange-identity.html">Lagrange 恒等式</a> <span class="an-en" lang="en">Lagrange’s Identity</span> <code>thm.lagrange-identity</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 <span class="mx">$\lVert u\rVert^{2}\lVert w\rVert^{2} - \langle u,w\rangle^{2}$</span> 写成「面积的平方」—— 它既是 Cauchy–Schwarz 不等式的等式来源，也是 Gram 行列式的二维情形。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$u,w$</span> 张成的子空间的一组正交归一基 <span class="mx">$e_1,\ldots,e_m$</span>（由 Gram–Schmidt 得到；<span class="mx">$m\le2$</span>）。写 <span class="mx">$u=\sum u_i e_i$</span>、<span class="mx">$w=\sum w_i e_i$</span>，则 <span class="mx">$\langle u,w\rangle=\sum u_i w_i$</span>、<span class="mx">$\lVert u\rVert^{2}=\sum u_i^{2}$</span>、<span class="mx">$\lVert w\rVert^{2}=\sum w_i^{2}$</span>。</p><p>展开：</p><div class="mx mx-d">$$\lVert u\rVert^{2}\lVert w\rVert^{2}-\langle u,w\rangle^{2}=\Bigl(\sum_i u_i^{2}\Bigr)\Bigl(\sum_j w_j^{2}\Bigr)-\Bigl(\sum_i u_i w_i\Bigr)^{2}=\sum_{i&lt;j}(u_i w_j-u_j w_i)^{2}.$$</div><p>（右端展开后 <span class="mx">$\sum u_i^2w_j^2$</span> 全部保留，交叉项 <span class="mx">$2\sum_{i&lt;j}u_iu_jw_iw_j$</span> 与左端平方展开的交叉项相消。）</p><p>另一方面，<span class="mx">$u,w$</span> 的 Gram 矩阵</p><div class="mx mx-d">$$G=\begin{pmatrix}\langle u,u\rangle&amp;\langle u,w\rangle\\ \langle w,u\rangle&amp;\langle w,w\rangle\end{pmatrix}$$</div><p>的行列式正是 <span class="mx">$\lVert u\rVert^{2}\lVert w\rVert^{2}-\langle u,w\rangle^{2}$</span>（实情形 <span class="mx">$\langle w,u\rangle=\langle u,w\rangle$</span>），故左边 <span class="mx">$=\det G$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>完整证明见本条边；节点注只保留动机与缺口。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lagrange-identity-proof">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lagrange-identity.html#e-imp.lagrange-identity-proof">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.multilinear.html#proofs">多重线性与张量 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lagrange-identity-proof.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

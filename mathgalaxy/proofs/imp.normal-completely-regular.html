@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.normal-completely-regular · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：正规空间 ⟹ 完全正则空间。正规空间的定义里已含 T1 ，所以只需证 T3.5 那一半。 设 F ⊆ X 闭、 x ∉ F 。由 T1 ， {x} 是闭集，于是 F 与 {x} 是两个不交闭集。由 Urysohn…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.normal-completely-regular.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.separation.html#proofs">分离公理</a><span class="sep">›</span><span aria-current="page">imp.normal-completely-regular</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.normal-completely-regular</code></p>
+  <h1><a href="../nodes/def.normal-space.html">正规空间</a> <span class="op">⟹</span> <a href="../nodes/def.completely-regular-space.html">完全正则空间</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.normal-space.html">正规空间</a> <span class="op">⟹</span> <a href="../nodes/def.completely-regular-space.html">完全正则空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.normal-space.html">正规空间</a> <span class="an-en" lang="en">Normal space</span> <code>def.normal-space</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>正规的</strong>，如果它是 <span class="mx">$T_{1}$</span> 的，并且任意两个<strong>不交闭集</strong> <span class="mx">$A, B$</span> 都能被开集分开：存在开集 <span class="mx">$U \supseteq A$</span>、<span class="mx">$V \supseteq B$</span> 使 <span class="mx">$U \cap V = \emptyset$</span>。</p><p>把「不交闭集」换成「一点与不含该点的闭集」，得到的是<strong>正则</strong>空间；再换成「两点」，得到的就是 <strong>Hausdorff</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.completely-regular-space.html">完全正则空间</a> <span class="an-en" lang="en">Completely Regular Space</span> <code>def.completely-regular-space</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：<span class="mx">$T_{3.5}$</span> 再加上 <span class="mx">$T_{1}$</span>。这一格是「连续函数足够多」的标准口径，也是紧化与度量化理论默认的假设。</p><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>完全正则空间</strong>（completely regular space），若</p><ol><li value="1"><span class="mx">$X$</span> 是 <strong><span class="mx">$T_{3.5}$</span></strong> 的：单点与不含它的闭集可由连续函数分开（<a class="pn-xlink" data-xlink="def.t35-space" href="#" title="def.t35-space">T3.5 空间</a>）；</li><li value="2"><span class="mx">$X$</span> 是 <strong><span class="mx">$T_{1}$</span></strong> 的。</li></ol><p>满足这两条的空间也叫 <strong>Tychonoff 空间</strong>。</p><p><strong>等价说法</strong>：<span class="mx">$X$</span> 能嵌入某个方体 <span class="mx">$[0,1]^{I}$</span>（即「有足够多的连续函数把点与闭集分开」）。</p><p><strong>链的位置</strong>：正规空间 <span class="mx">$\implies$</span> 完全正则空间 <span class="mx">$\implies$</span> 正则空间 <span class="mx">$\implies T_{2}$</span>。唯一的非平凡一步是「正规 <span class="mx">$\implies$</span> 完全正则」（Urysohn 引理 <a class="pn-xlink" data-xlink="lem.urysohn" href="#" title="lem.urysohn">Урысон 引理</a>）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>正规空间的定义里已含 <span class="mx">$T_{1}$</span>，所以只需证 <span class="mx">$T_{3.5}$</span> 那一半。</p><p>设 <span class="mx">$F \subseteq X$</span> 闭、<span class="mx">$x \notin F$</span>。由 <span class="mx">$T_{1}$</span>，<span class="mx">$\{x\}$</span> 是闭集，于是 <span class="mx">$F$</span> 与 <span class="mx">$\{x\}$</span> 是两个<strong>不交闭集</strong>。由 Urysohn 引理存在连续 <span class="mx">$f : X \to [0,1]$</span> 使</p><div class="mx mx-d">$$f|_{F} \equiv 0, \qquad f(x) = 1 .$$</div><p>对任意闭集 <span class="mx">$F$</span> 与 <span class="mx">$x \notin F$</span> 都有这样的 <span class="mx">$f$</span>，即 <span class="mx">$X$</span> 是 <span class="mx">$T_{3.5}$</span>；又已知 <span class="mx">$T_{1}$</span>，故完全正则 ✓。∎</p><p>⛔ <strong>方向不能反</strong>：这里用的是<strong>正规</strong>，不是正则。<span class="mx">$T_{3}$</span> 只给不交开集、不给连续函数，所以「正则 <span class="mx">$\implies$</span> 完全正则」是<strong>假</strong>的（Sorgenfrey 平面正是这种例子：它正则、完全正则，但存在正则而不完全正则的空间）。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「强 <span class="mx">$\implies$</span> 弱」的推出：用更强的分离公理去证更弱的，若参与分层会与定义边形成层号倒置（正则 L18 vs T3.5 L6）。按<strong>推论边</strong>处理：真推得通，但不是建造顺序。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.normal-completely-regular">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.completely-regular-space.html#e-imp.normal-completely-regular">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.separation.html#proofs">分离公理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.normal-completely-regular.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

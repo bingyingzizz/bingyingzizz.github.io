@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保度量 无挠 曲率张量的四条对称性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Riemann 曲率张量 + 仿射联络 ⟹ 曲率张量的对称性。(1) 对 X,Y 反称： R(X,Y) = [∇X,∇Y]-∇[X,Y] 中交换 X,Y ，每一项都反号。 (2) 对 Z,W 反称（用保度量）。先证 ⟨ R(X,Y)Z,Z⟩ = 0 。由 ⟨∇UZ,Z⟩ = (1)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-curvature-symmetries.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.tu-curvature-symmetries</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-curvature-symmetries</code></p>
+  <h1>保度量 <span class="mx">$+$</span> 无挠 <span class="mx">$\implies$</span> 曲率张量的四条对称性</h1>
+  <p class="pf-rel big"><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/def.affine-connection.html">仿射联络</a> <span class="op">⟹</span> <a href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="an-en" lang="en">Riemann Curvature Tensor</span> <code>def.curvature-tensor</code>
+  <div class="an-stm"><p>白话：<strong>曲率张量量的是「沿两个方向搬来搬去，顺序换一下，结果差多少」</strong>。在平坦的平面里怎么换都对，差为零；在球面上换顺序就会差一点，那一点就是曲率。它是内蕴的：公式里只出现 <span class="mx">$g$</span> 与它的导数，没有法向、没有第二基本形式。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.affine-connection.html">仿射联络</a> <span class="an-en" lang="en">Affine Connection</span> <code>def.affine-connection</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：规定「把一个向量沿某个方向搬运时怎么变」—— 有了这条规则才能对向量场求导，进而谈加速度、测地线与曲率。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a> <span class="an-en" lang="en">Symmetries of the Curvature Tensor</span> <code>prop.curvature-tensor-symmetries</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：清点曲率张量到底有几个独立分量 —— 四条对称性把它从 <span class="mx">$n^{4}$</span> 砍到 <span class="mx">$n^{2}(n^{2}-1)/12$</span>。这是「二维曲率只有一个数、四维有两个张量」的算术来源。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>(1) <strong>对 <span class="mx">$X,Y$</span> 反称</strong>：<span class="mx">$R(X,Y) = [\nabla_{X},\nabla_{Y}]-\nabla_{[X,Y]}$</span> 中交换 <span class="mx">$X,Y$</span>，每一项都反号。</p><p>(2) <strong>对 <span class="mx">$Z,W$</span> 反称</strong>（用保度量）。先证 <span class="mx">$\langle R(X,Y)Z,Z\rangle = 0$</span>。由 <span class="mx">$\langle\nabla_{U}Z,Z\rangle = \frac{1}{2}U\langle Z,Z\rangle$</span>：</p><div class="mx mx-d">$$\langle\nabla_{X}\nabla_{Y}Z,Z\rangle = X\langle\nabla_{Y}Z,Z\rangle-\langle\nabla_{Y}Z,\nabla_{X}Z\rangle = \frac{1}{2}XY\langle Z,Z\rangle-\langle\nabla_{Y}Z,\nabla_{X}Z\rangle ,$$</div><p>同理 <span class="mx">$\langle\nabla_{Y}\nabla_{X}Z,Z\rangle = \frac{1}{2}YX\langle Z,Z\rangle-\langle\nabla_{X}Z,\nabla_{Y}Z\rangle$</span>，而 <span class="mx">$\langle\nabla_{[X,Y]}Z,Z\rangle = \frac{1}{2}[X,Y]\langle Z,Z\rangle$</span>。</p><p>三项相减：二阶项合成 <span class="mx">$\frac{1}{2}\bigl(XY-YX-[X,Y]\bigr)\langle Z,Z\rangle = 0$</span>，两个内积项相消。</p><p>再把 <span class="mx">$\langle R(X,Y)(Z+W),Z+W\rangle = 0$</span> 展开，即得 <span class="mx">$\langle R(X,Y)Z,W\rangle = -\langle R(X,Y)W,Z\rangle$</span>。</p><p>(3) <strong>第一比安基</strong>（用无挠）。记 <span class="mx">$\nabla^{2}Z(X,Y) := \nabla_{X}\nabla_{Y}Z-\nabla_{\nabla_{X}Y}Z$</span>。无挠给 <span class="mx">$\nabla_{X}Y-\nabla_{Y}X = [X,Y]$</span>，于是</p><div class="mx mx-d">$$\nabla^{2}Z(X,Y)-\nabla^{2}Z(Y,X) = \nabla_{X}\nabla_{Y}Z-\nabla_{Y}\nabla_{X}Z-\nabla_{[X,Y]}Z = R(X,Y)Z ,$$</div><p>而 <span class="mx">$\nabla^{2}Z$</span> 关于 <span class="mx">$X,Y$</span> 对称。对三个变元做循环求和时，两个对称项互换位置、逐项抵消，故 <span class="mx">$R(X,Y)Z+R(Y,Z)X+R(Z,X)Y = 0$</span>。</p><p>(4) <strong>两对指标可交换</strong>：把 (3) 的三种循环取法写出、用 (1)(2) 把符号搬正再相加，剩下的正是 <span class="mx">$R_{ijk\ell}-R_{k\ell ij}$</span>（这一条是纯指标记账，不含几何）。</p><p><strong>计数</strong>：(1)(2) 说明 <span class="mx">$R$</span> 可看成 <span class="mx">$\bigwedge^{2}T_{p}M$</span> 上的双线性型，(4) 说明它对称，故有 <span class="mx">$\frac{N(N+1)}{2}$</span> 个分量（<span class="mx">$N = \binom{n}{2}$</span>）；</p><p>再扣掉 (3) 给出的 <span class="mx">$\binom{n}{4}$</span> 个独立关系，得 <span class="mx">$\frac{n^{2}(n^{2}-1)}{12}$</span>。（关系数是 <span class="mx">$\binom{n}{4}$</span>，不是 <span class="mx">$\binom{n}{3}$</span>：<span class="mx">$n = 4$</span> 时 <span class="mx">$\binom{4}{2} = 6$</span> 个配对数给出 <span class="mx">$\frac{6\cdot7}{2} = 21$</span>，扣 <span class="mx">$\binom{4}{4} = 1$</span> 得 <span class="mx">$20 = \frac{16\cdot15}{12}$</span> ✓；<span class="mx">$n = 3$</span> 时 <span class="mx">$\binom{3}{4} = 0$</span>、恰 <span class="mx">$6 = \frac{9\cdot8}{12}$</span> ✓。）</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-curvature-symmetries">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.curvature-tensor-symmetries.html#e-imp.tu-curvature-symmetries">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-curvature-symmetries.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

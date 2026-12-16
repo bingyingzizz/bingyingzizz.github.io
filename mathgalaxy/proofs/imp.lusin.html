@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>简单函数逼近 + Egorov Lusin · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：L¹ 里的逼近 + Егоров 定理 ⟹ Лузин 定理。① 先用简单函数逼近。 由「 L^1 里的逼近」，取简单函数列 {φn} 使 ∫|f - φn| → 0 ；取子列还可保证 φn → f a.e.（由 L^1 收敛 ⟹ 依测度收敛 + 抽 a.e. 子列）。 而简单函数…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lusin.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measurable.html#proofs">可测函数与收敛</a><span class="sep">›</span><span aria-current="page">imp.lusin</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lusin</code></p>
+  <h1>简单函数逼近 + Egorov <span class="mx">$\implies$</span> Lusin</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.approximation-L1.html">L¹ 里的逼近</a> <span class="op">+</span> <a href="../nodes/thm.egorov.html">Егоров 定理</a> <span class="op">⟹</span> <a href="../nodes/cor.lusin.html">Лузин 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.approximation-L1.html">L¹ 里的逼近</a> <span class="an-en" lang="en">Approximation in L1</span> <code>thm.approximation-L1</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1(\mu)$</span>。则对任意 <span class="mx">$\varepsilon &gt; 0$</span>，存在简单函数 <span class="mx">$\varphi = \sum_j a_j \chi_{E_j}$</span> 使</p><div class="mx mx-d">$$\int |f - \varphi| d\mu &lt; \varepsilon$$</div><p>进一步，若 <span class="mx">$\mu$</span> 是 <strong><span class="mx">$\mathbb{R}$</span> 上的 Lebesgue–Stieltjes 测度</strong>，还可以要求 <span class="mx">$E_{j}$</span> 是开区间的有限并；甚至可以取一个<strong>连续函数</strong> <span class="mx">$g$</span>（在某个有界区间外恒为 0）使</p><div class="mx mx-d">$$\int |f - g| d\mu &lt; \varepsilon$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.egorov.html">Егоров 定理</a> <span class="an-en" lang="en">Egorov</span> <code>thm.egorov</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu(X) &lt; \infty$</span>，且 <span class="mx">$f_n \to f$</span> a.e.。则 <span class="mx">$f_n \to f$</span> <strong>近一致</strong>：</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0,\ \exists E \subseteq X :\ \mu(E) &lt; \varepsilon$$</div><p>且 <span class="mx">$f_n \rightrightarrows  f$</span> 在 <span class="mx">$X \setminus E$</span> 上<strong>一致收敛</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.lusin.html">Лузин 定理</a> <span class="an-en" lang="en">Lusin</span> <code>cor.lusin</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : [a, b] \to \mathbb{C}$</span> 是 Lebesgue 可测的。则对任意 <span class="mx">$\varepsilon &gt; 0$</span>，存在<strong>紧集</strong> <span class="mx">$E \subseteq [a, b]$</span> 使</p><div class="mx mx-d">$$\mu(E^c) &lt; \varepsilon$$</div><p>且 <span class="mx">$f|_E$</span> <strong>连续</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 先用简单函数逼近。</strong> 由「<span class="mx">$L^{1}$</span> 里的逼近」，取简单函数列 <span class="mx">$\{\varphi_n\}$</span> 使 <span class="mx">$\int|f - \varphi_n| \to 0$</span>；取子列还可保证 <span class="mx">$\varphi_n \to f$</span> a.e.（由 <span class="mx">$L^{1}$</span> 收敛 <span class="mx">$\implies$</span> 依测度收敛 + 抽 a.e. 子列）。</p><p>而简单函数是有限个可测集的特征函数之和。</p><p><strong>② 先对「指示函数」办到。</strong> 对可测集 <span class="mx">$A \subseteq [a, b]$</span> 与任意 <span class="mx">$\varepsilon &gt; 0$</span>，由测度的正则性可找到紧集 <span class="mx">$E \subseteq A$</span> 使 <span class="mx">$\mu(A \setminus E) &lt; \varepsilon$</span>，于是 <span class="mx">$\chi_A|_{E}$</span> 连续（在 <span class="mx">$E$</span> 上恒为 1）。</p><p>有限多个这样的紧集取交，就能让一整个简单函数在某个紧集上连续。</p><p><strong>③ 用 Egorov 把「几乎处处」升级成「一致」。</strong> 把 ①② 得到的「在紧集上连续」逐步加细：取一列越来越好的紧集，用 Egorov 保证 <span class="mx">$\varphi_n \to f$</span> 在某块丢掉任意小测度的集合后<strong>一致</strong>收敛。一致收敛保持连续性，故 <span class="mx">$f$</span> 限制在剩下的那个紧集上连续。</p><p><strong>④ 收尾。</strong> 每一步丢掉的测度都可以预先取得任意小，全部并起来仍小于 <span class="mx">$\varepsilon$</span>（把 <span class="mx">$\varepsilon$</span> 预先换成 <span class="mx">$\varepsilon /3$</span>、<span class="mx">$\varepsilon /9$</span>、… 再求和）。</p><p>于是得到一个紧集 <span class="mx">$E \subseteq [a, b]$</span>，<span class="mx">$\mu(E^c) &lt; \varepsilon$</span> 且 <span class="mx">$f|_E$</span> 连续。</p><p>∎</p><p><span class="mx">$&gt;$</span> ⭐ 核心思想与 Egorov 一样是「<strong>丢掉一小块，换取好性质</strong>」：这次换到的是连续性。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>路线是「Egorov + 简单函数逼近」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lusin">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.lusin.html#e-imp.lusin">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measurable.html#proofs">可测函数与收敛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lusin.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

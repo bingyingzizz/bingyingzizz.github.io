@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.L1-vector-space · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可积 / L¹ + 单调收敛定理 ⟹ L¹ 是向量空间。证明。 非负函数的可加性： f, g ∈ L^+ 时， ∫(f+g) = ∫ f + ∫ g —— 对简单函数逐条验证（线性性），再用简单函数逼近 + 单调收敛定理取极限 ✓；齐次性 ∫ cf = c∫ f （ c ≥ 0 ）…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.L1-vector-space.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.integral.html#proofs">积分</a><span class="sep">›</span><span aria-current="page">imp.L1-vector-space</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.L1-vector-space</code></p>
+  <h1><a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">+</span> <a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">⟹</span> <a href="../nodes/prop.L1-vector-space.html">L¹ 是向量空间</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">+</span> <a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">⟹</span> <a href="../nodes/prop.L1-vector-space.html">L¹ 是向量空间</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="an-en" lang="en">Integrable</span> <code>def.integrable</code>
+  <div class="an-stm"><p>实值可测 <span class="mx">$f$</span> <strong>可积</strong>，当且仅当 <span class="mx">$\int f^+ &lt; \infty$</span> 且 <span class="mx">$\int f^- &lt; \infty$</span>。等价地，<span class="mx">$f$</span> 可积当且仅当 <span class="mx">$|f|$</span> 的积分有限：</p><p><span class="mx">$f$</span> <strong>可积</strong> <span class="mx">$\iff \int |f| d\mu &lt; \infty$</span></p><p>复值可测 <span class="mx">$f$</span> 可积，当且仅当 <span class="mx">$\int |f| d\mu &lt; \infty$</span>。可积函数全体记作 <span class="mx">$L^1$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="an-en" lang="en">Monotone convergence theorem</span> <code>thm.mct</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^+$</span> 是<strong>逐点递增</strong>序列：</p><div class="mx mx-d">$$f_1 \le f_2 \le \cdots, \quad  f_n \uparrow  f$$</div><p>则积分与极限可以交换：</p><div class="mx mx-d">$$\int f = \lim_{n\to\infty} \int f_n$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.L1-vector-space.html">L¹ 是向量空间</a> <span class="an-en" lang="en">L1 is a vector space</span> <code>prop.L1-vector-space</code>
+  <div class="an-stm"><p><span class="mx">$X$</span> 上可积的（实值）函数全体构成一个<strong>实向量空间</strong>，并且</p><div class="mx mx-d">$$\int (af + bg) = a\int f + b\int g\quad  \forall a, b \in \mathbb{R}$$</div><p>即 <span class="mx">$f \mapsto \int f$</span> 是线性的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong></p><ul><li><strong>非负函数的可加性</strong>：<span class="mx">$f, g \in L^{+}$</span> 时，<span class="mx">$\int(f+g) = \int f + \int g$</span> —— 对简单函数逐条验证（线性性），再用简单函数逼近 + 单调收敛定理取极限 ✓；<strong>齐次性</strong> <span class="mx">$\int cf = c\int f$</span>（<span class="mx">$c \ge 0$</span>）同理 ✓。</li><li><strong>一般实值</strong>：<span class="mx">$f = f^{+} - f^{-}$</span>、<span class="mx">$g = g^{+} - g^{-}$</span>，展开 <span class="mx">$(af+bg)^{\pm}$</span> 并把上面的线性性逐项用上，得 <span class="mx">$\int(af+bg) = a\int f + b\int g$</span> ✓（复值再对实部虚部各做一次）。</li><li><strong>是向量空间</strong>：<span class="mx">$f, g \in L^{1}$</span>、<span class="mx">$a, b \in \mathbb{R}$</span> 时</li></ul><div class="mx mx-d">$$\int|af+bg| \le |a|\int|f| + |b|\int|g| &lt; \infty,$$</div><p>故 <span class="mx">$af+bg \in L^{1}$</span> ✓；元素的加法与数乘按 <strong>a.e.</strong> 意义定义（两个 a.e. 相等的可积函数视为同一元素），<span class="mx">$\int$</span> 在这个商下良定义 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.L1-vector-space">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.L1-vector-space.html#e-imp.L1-vector-space">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.integral.html#proofs">积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.L1-vector-space.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

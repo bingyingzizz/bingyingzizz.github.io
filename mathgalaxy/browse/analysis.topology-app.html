@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复分析的拓扑应用（Topological Applications of Complex Analysis）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="复分析的拓扑应用 / Topological Applications of Complex Analysis：3 个概念。把前面几团的力量往外用一次：绕数（同伦不变）→ Brouwer 不动点 → Borsuk–Ulam → 火腿三明治定理。⚠️ 连续版的 Brouwer 需要 π1(S^1) ≠ 0 ，图上把…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.topology-app.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#complex">复变函数</a><span class="sep">›</span><span aria-current="page">复分析的拓扑应用</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3E7FB8">
+  <p class="eyebrow">复变函数 · Complex Analysis · 星团 cluster</p>
+  <h1>复分析的拓扑应用 <span lang="en">Topological Applications of Complex Analysis</span></h1>
+  <p class="lede">把前面几团的力量往外用一次：绕数（同伦不变）→ Brouwer 不动点 → Borsuk–Ulam → 火腿三明治定理。⚠️ 连续版的 Brouwer 需要 <span class="mx">$\pi_1(S^1) \ne 0$</span>，图上把这一步标注为外部输入。</p>
+  <p class="at-meta"><code>analysis.topology-app</code> · 3 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=analysis.topology-app">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="thm.brouwer-fixed-point">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.brouwer-fixed-point.html">Brouwer 不动点定理（圆盘）</a><span class="an-en" lang="en">Brouwer fixed point theorem</span><code>thm.brouwer-fixed-point</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : \overline{\mathbb{D}} \to \overline{\mathbb{D}}$</span> 连续（<span class="mx">$\overline{\mathbb{D}} = \{\, |z| \le 1 \,\}$</span>）。则存在 <span class="mx">$z \in \overline{\mathbb{D}}$</span> 使 <span class="mx">$f(z) = z$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> + <a href="../nodes/thm.rouche.html">Rouché 定理</a> <a class="pf" href="../proofs/e17.implication.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.no-retraction-disk.html">圆盘不收缩</a> <a class="pf" href="../proofs/e65.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.borsuk-ulam">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.borsuk-ulam.html">Borsuk–Ulam 定理（二维）</a><span class="an-en" lang="en">Borsuk–Ulam theorem in dimension two</span><code>thm.borsuk-ulam</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>对每个连续映射 <span class="mx">$f : S^{2} \to \mathbb{R}^{2}$</span>，存在 <span class="mx">$x \in S^{2}$</span> 使</p><div class="mx mx-d">$$f(x) = f(-x).$$</div><p>等价说法：不存在连续奇映射（<span class="mx">$g(-x) = -g(x)$</span>）<span class="mx">$g : S^{2} \to S^{1}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.brouwer-fixed-point.html">Brouwer 不动点定理（圆盘）</a> <a class="pf" href="../proofs/e18.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.ham-sandwich">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ham-sandwich.html">火腿三明治定理</a><span class="an-en" lang="en">Ham sandwich theorem</span><code>thm.ham-sandwich</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A_{1}, A_{2}, A_{3} \subset \mathbb{R}^{3}$</span> 是<strong>有界可测</strong>集（三块「火腿、奶酪、面包」）。则存在一个平面 <span class="mx">$P$</span>，使每个 <span class="mx">$A_{i}$</span> 的体积被 <span class="mx">$P$</span> 两侧<strong>平分</strong>：</p><div class="mx mx-d">$$\operatorname{vol}\left(A_{i} \cap P^{+}\right) = \operatorname{vol}\left(A_{i} \cap P^{-}\right)$$</div><p>对 <span class="mx">$i = 1, 2, 3$</span> 同时成立。</p><p>一般地：<span class="mx">$\mathbb{R}^{n}$</span> 中任意 <span class="mx">$n$</span> 块有界可测集可被一个超平面同时平分。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.borsuk-ulam.html">Borsuk–Ulam 定理（二维）</a> <a class="pf" href="../proofs/e19.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/e17.implication.html">e17.implication</a> <span class="pf-rel"><a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="op">+</span> <a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.brouwer-fixed-point.html">Brouwer 不动点定理（圆盘）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e18.implication.html">e18.implication</a> <span class="pf-rel"><a href="../nodes/thm.brouwer-fixed-point.html">Brouwer 不动点定理（圆盘）</a> <span class="op">⟹</span> <a href="../nodes/thm.borsuk-ulam.html">Borsuk–Ulam 定理（二维）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e19.implication.html">e19.implication</a> <span class="pf-rel"><a href="../nodes/thm.borsuk-ulam.html">Borsuk–Ulam 定理（二维）</a> <span class="op">⟹</span> <a href="../nodes/thm.ham-sandwich.html">火腿三明治定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e65.implication.html">e65.implication</a> <span class="pf-rel"><a href="../nodes/thm.no-retraction-disk.html">圆盘不收缩</a> <span class="op">⟹</span> <a href="../nodes/thm.brouwer-fixed-point.html">Brouwer 不动点定理（圆盘）</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.entire.html">← 解析延拓与整函数</a><a href="./">目录 Atlas</a><a href="diffgeom.manifold.html">流形与向量丛 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

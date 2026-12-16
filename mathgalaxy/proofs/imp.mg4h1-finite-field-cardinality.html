@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限域的元素个数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：域的特征 + 维数良定义 + 线性无关与基 ⟹ 有限域的元素个数。有限域的特征不可能为0，否则包含无限素域 mathbb Q 。域无零因子保证正特征是素数 p ，素域为 mathbb Fp 。有限集合 F 作为 mathbb Fp -向量空间必有限维，取基 e1,…,ed ，每个元…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-finite-field-cardinality.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.galois.html#proofs">Galois 理论</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-finite-field-cardinality</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-finite-field-cardinality</code></p>
+  <h1>有限域的元素个数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.characteristic.html">域的特征</a> <span class="op">+</span> <a href="../nodes/thm.dimension.html">维数良定义</a> <span class="op">+</span> <a href="../nodes/def.vs.html">线性无关与基</a> <span class="op">⟹</span> <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.characteristic.html">域的特征</a> <span class="an-en" lang="en">Characteristic of a Field</span> <code>def.characteristic</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给域配一个数，记「<span class="mx">$1$</span> 要加多少次才回到 <span class="mx">$0$</span>」。它决定了域里能不能做除法以外的「模 <span class="mx">$p$</span> 运算」，也决定素域是哪个。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.dimension.html">维数良定义</a> <span class="an-en" lang="en">Dimension is well defined</span> <code>thm.dimension</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间，<span class="mx">$\mathcal{B}$</span> 与 <span class="mx">$\mathcal{B}'$</span> 是 <span class="mx">$V$</span> 的两组基。则 <span class="mx">$\mathcal{B}$</span> 与 <span class="mx">$\mathcal{B}'$</span> <strong>等势</strong>（有双射）。</p><p>于是可以无矛盾地定义 <span class="mx">$V$</span> 的<strong>维数</strong></p><div class="mx mx-d">$$\dim_K V := \#\mathcal{B}$$</div><p>（<span class="mx">$V = \{0\}$</span> 时约定 <span class="mx">$\dim V = 0$</span>；没有有限基时称 <span class="mx">$V$</span> 是<strong>无限维</strong>的。）</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.vs.html">线性无关与基</a> <span class="an-en" lang="en">Basis</span> <code>def.vs</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$V$</span> 是 <span class="mx">$K$</span> 上的向量空间，<span class="mx">$S \subseteq V$</span>。</p><ul><li><strong><span class="mx">$S$</span> 线性无关</strong>：<span class="mx">$S$</span> 的每个有限子集都线性无关，即不存在不全为零的 <span class="mx">$c_{1}$</span>…<span class="mx">$c_{n} \in K$</span> 使 <span class="mx">$c_{1}v_{1} + \cdots + c_{n}v_{n} = 0$</span>。</li><li><strong><span class="mx">$S$</span> 生成 <span class="mx">$V$</span></strong>：<span class="mx">$V$</span> 中每个向量都是 <span class="mx">$S$</span> 中有限多个向量的线性组合。</li><li><strong><span class="mx">$S$</span> 是 <span class="mx">$V$</span> 的基</strong>：<span class="mx">$S$</span> 既线性无关又生成 <span class="mx">$V$</span>。</li></ul><p>注意线性无关性是<strong>逐有限子集</strong>定义的性质——这正是它「具有有限特征」的原因。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a> <span class="an-en" lang="en">Cardinalities of finite fields</span> <code>thm.finite-field-cardinality</code>
+  <div class="an-stm"><p>若 <span class="mx">$F$</span> 为有限域，则 <span class="mx">$\operatorname{char}F=p$</span> 为素数，且 <span class="mx">$|F|=p^{[F:\mathbb F_p]}$</span>。 更一般地，若 <span class="mx">$E/F$</span> 为有限域扩张（<span class="mx">$F,E$</span> 均为有限域），则 <span class="mx">$|E|=|F|^{[E:F]}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>有限域的特征不可能为0，否则包含无限素域 <span class="mx">$\mathbb Q$</span>。域无零因子保证正特征是素数 <span class="mx">$p$</span>，素域为 <span class="mx">$\mathbb F_p$</span>。有限集合 <span class="mx">$F$</span> 作为 <span class="mx">$\mathbb F_p$</span>-向量空间必有限维，取基 <span class="mx">$e_1,\ldots,e_d$</span>，每个元素有唯一的 <span class="mx">$d$</span> 元坐标，故 <span class="mx">$|F|=p^d$</span>。同理任意有限扩张 <span class="mx">$E/F$</span> 有 <span class="mx">$|E|=|F|^{[E:F]}$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-finite-field-cardinality">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.finite-field-cardinality.html#e-imp.mg4h1-finite-field-cardinality">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.galois.html#proofs">Galois 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-finite-field-cardinality.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fermat 引理 + 最值定理 Rolle 中值定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Fermat 引理 + 最值定理 ⟹ Rolle 中值定理。设 f 在 [a, b] 上连续、在 (a, b) 内可导、 f(a) = f(b) 。 由最值定理， f 在 [a, b] 上取到最大值 M 与最小值 m 。 若 M = m ，则 f 是常数，于是 (a, b) 内任取…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.rolle.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor</a><span class="sep">›</span><span aria-current="page">imp.rolle</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.rolle</code></p>
+  <h1>Fermat 引理 + 最值定理 <span class="mx">$\implies$</span> Rolle 中值定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.fermat.html">Fermat 引理</a> <span class="op">+</span> <a href="../nodes/thm.evt.html">最值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.rolle.html">Rolle 中值定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fermat.html">Fermat 引理</a> <span class="an-en" lang="en">Fermat's lemma on interior extrema</span> <code>thm.fermat</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 的某个邻域上有定义、在 <span class="mx">$x_0$</span> 处可导，且 <span class="mx">$x_0$</span> 是 <span class="mx">$f$</span> 的<strong>内点</strong>局部极值点。则</p><div class="mx mx-d">$$f'(x_0) = 0$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.evt.html">最值定理</a> <span class="an-en" lang="en">Extreme value theorem</span> <code>thm.evt</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>非空</strong>的紧度量空间，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> <strong>取到</strong>最大值与最小值：存在 <span class="mx">$x_{\min}, x_{\max} \in X$</span>，使对一切 <span class="mx">$x \in X$</span> 有</p><div class="mx mx-d">$$f(x_{\min}) \le f(x) \le f(x_{\max})$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <span class="an-en" lang="en">Rolle's theorem</span> <code>thm.rolle</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f$</span> 在闭区间 <span class="mx">$[a, b]$</span> 上连续、在开区间 <span class="mx">$(a, b)$</span> 内可导，且 <span class="mx">$f(a) = f(b)$</span>。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f'(\xi) = 0$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续、在 <span class="mx">$(a, b)$</span> 内可导、<span class="mx">$f(a) = f(b)$</span>。</p><ol><li value="1">由最值定理，<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上取到最大值 <span class="mx">$M$</span> 与最小值 <span class="mx">$m$</span>。</li><li value="2">若 <span class="mx">$M = m$</span>，则 <span class="mx">$f$</span> 是常数，于是 <span class="mx">$(a, b)$</span> 内任取 <span class="mx">$\xi$</span> 都有 <span class="mx">$f'(\xi) = 0$</span>。</li><li value="3">否则 <span class="mx">$M &gt; m$</span>。因为 <span class="mx">$f(a) = f(b)$</span>，两个数 <span class="mx">$M, m$</span> 中至少有一个<strong>不等于</strong> <span class="mx">$f(a)$</span>，所以它在 <span class="mx">$(a, b)$</span> 内的某点 <span class="mx">$\xi$</span> 处被取到 —— 这个 <span class="mx">$\xi$</span> 是内点极值点。</li><li value="4">由 Fermat 引理，<span class="mx">$f'(\xi) = 0$</span>。∎</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 3 步是全部技巧所在：「两端相等」保证最值不能在两个端点同时取到，于是必有一个最值被内点取到 —— 紧性（由最值定理提供）与可导性（由 Fermat 引理使用）就在这一点上汇合。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.rolle">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.rolle.html#e-imp.rolle">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.rolle.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cohomology-of-coproduct · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：层上同调 + 阿贝尔层 ⟹ 上同调与不交并。证明。 取 M 的内射消解 I^bullet ✓。截面函子把不交并送成积： Γ(∐i Xi, -) = ∏i Γ(Xi, -) ✓ （从余积出发的映射恰是一族相容的映射…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cohomology-of-coproduct.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.cohomology-of-coproduct</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.cohomology-of-coproduct</code></p>
+  <h1><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-of-coproduct.html">上同调与不交并</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-of-coproduct.html">上同调与不交并</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="an-en" lang="en">Sheaf cohomology</span> <code>def.sheaf-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它在 <span class="mx">$X$</span> 上的<strong>第 <span class="mx">$n$</span> 个上同调群</strong>是</p><div class="mx mx-d">$$H^{n}(X, M^{\bullet}) := R^{n}\Gamma(X, M^{\bullet}),$$</div><p>其中 <span class="mx">$\Gamma(X, -)$</span> 是 <span class="mx">$X$</span> 处的<strong>截面函子</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-sheaf.html">阿贝尔层</a> <span class="an-en" lang="en">Abelian sheaf</span> <code>def.abelian-sheaf</code>
+  <div class="an-stm"><p>固定景 <span class="mx">$\mathcal{C}$</span>。记</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cohomology-of-coproduct.html">上同调与不交并</a> <span class="an-en" lang="en">Cohomology of a Coproduct</span> <code>prop.cohomology-of-coproduct</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$(X_{i})_{i \in I}$</span> 是一族对象，<span class="mx">$M$</span> 是 <span class="mx">$\mathcal{T}$</span> 中的阿贝尔群。则对一切 <span class="mx">$n \ge 0$</span></p><div class="mx mx-d">$$H^{n}\Bigl(\coprod_{i \in I} X_{i},\ M\Bigr) \;\cong\; \prod_{i \in I} H^{n}(X_{i},\ M).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 取 <span class="mx">$M$</span> 的<strong>内射消解</strong> <span class="mx">$I^{\bullet}$</span> ✓。截面函子把不交并送成<strong>积</strong>：</p><div class="mx mx-d">$$\Gamma\Bigl(\coprod_{i} X_{i},\ -\Bigr) \;=\; \prod_{i} \Gamma(X_{i},\ -) ✓$$</div><p>（从余积出发的映射恰是一族相容的映射；等价地，<span class="mx">$\Gamma(X, -) = \operatorname{Hom}(h_{X}, -)$</span> 而 <span class="mx">$h$</span> 保余积。）于是</p><div class="mx mx-d">$$\Gamma\Bigl(\coprod_{i} X_{i},\ I^{\bullet}\Bigr) = \prod_{i} \Gamma(X_{i},\ I^{\bullet}) ✓$$</div><p>在 <span class="mx">$\mathbf{Ab}$</span> 里<strong>积是正合的</strong>，所以逐项取积不影响上同调的计算：</p><div class="mx mx-d">$$H^{n}\Bigl(\Gamma\bigl(\coprod_{i} X_{i},\ I^{\bullet}\bigr)\Bigr) \cong \prod_{i} H^{n}\bigl(\Gamma(X_{i},\ I^{\bullet})\bigr) = \prod_{i} H^{n}(X_{i},\ M) ✓$$</div><p>（每个 <span class="mx">$\Gamma(X_{i}, I^{\bullet})$</span> 都算 <span class="mx">$H^{n}(X_{i}, M)$</span>：<span class="mx">$I^{\bullet}$</span> 逐项内射，对<strong>每个</strong>测试对象 <span class="mx">$X_{i}$</span> 仍然给出消解。）∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cohomology-of-coproduct">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cohomology-of-coproduct.html#e-imp.cohomology-of-coproduct">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cohomology-of-coproduct.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

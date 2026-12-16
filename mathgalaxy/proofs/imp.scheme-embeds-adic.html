@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>赋值判据 分离/固有 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：离散 adic 空间 + 有理开集上的局部化 ⟹ 概形嵌入 adic 空间。有限型时，仿射局部上 Xad → Xad/R 就是 Spa(A,A) → Spa(A,widetildeR) ，由 prop.rational-localization 知是开浸入。 整体上，开浸入 ⟺ 点…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.scheme-embeds-adic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analytic.adic.html#proofs">adic 空间</a><span class="sep">›</span><span aria-current="page">imp.scheme-embeds-adic</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.scheme-embeds-adic</code></p>
+  <h1>赋值判据 <span class="mx">$\implies$</span> 分离/固有</h1>
+  <p class="pf-rel big"><a href="../nodes/def.discrete-adic-space.html">离散 adic 空间</a> <span class="op">+</span> <a href="../nodes/prop.rational-localization.html">有理开集上的局部化</a> <span class="op">⟹</span> <a href="../nodes/prop.scheme-embeds-adic.html">概形嵌入 adic 空间</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.discrete-adic-space.html">离散 adic 空间</a> <span class="an-en" lang="en">Discrete adic space</span> <code>def.discrete-adic-space</code>
+  <div class="an-stm"><p>白话：<strong>把仿射的 <span class="mx">$\operatorname{Spa}(A,A^+)$</span> 像橡皮泥一样一块块粘起来，就得到 adic 空间</strong> —— 它是「环层 + 每点一个赋值」的三元组，局部看起来就是上面的仿射谱。它扮演的是概形里 <span class="mx">$\operatorname{Spec}$</span> 的角色，只是多了「每点能量大小」。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.rational-localization.html">有理开集上的局部化</a> <span class="an-en" lang="en">Localisation on rational open sets</span> <code>prop.rational-localization</code>
+  <div class="an-stm"><p>设 <span class="mx">$(A,A^+) \to (B,B^+)$</span> 是离散 Huber pair 的映射，且 <span class="mx">$\operatorname{Spa}(B,B^+) \to \operatorname{Spa}(A,A^+)$</span> 穿过有理开集 <span class="mx">$U = U\!\left(\frac{g_1,\ldots,g_n}{f}\right)$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.scheme-embeds-adic.html">概形嵌入 adic 空间</a> <span class="an-en" lang="en">Schemes embed into adic spaces</span> <code>prop.scheme-embeds-adic</code>
+  <div class="an-stm"><p>白话：<strong>概形塞进 adic 空间这一步是忠实的</strong> —— 概形 <span class="mx">$X$</span> 有两个 adic 化版本（「一切有界」的 <span class="mx">$X_{\mathrm{ad}}$</span> 与「相对 <span class="mx">$R$</span>」的 <span class="mx">$X_{\mathrm{ad}/R}$</span>），两者之间的比较映射在 <span class="mx">$X$</span> 分离（separation：点能被开集分开）时是开浸入、在 <span class="mx">$X$</span> 固有（proper：紧致性的相对版本）时是同构。</p><p>于是概形的几何完全落在 adic 几何里。</p><p>设 <span class="mx">$X$</span> 是 <span class="mx">$\operatorname{Spec} R$</span> 上有限型的概形。则比较映射</p><div class="mx mx-d">$$X_{\mathrm{ad}} \longrightarrow X_{\mathrm{ad}/R}$$</div><p>在 <span class="mx">$X$</span> 分离时是<strong>开浸入</strong>；在 <span class="mx">$X$</span> <strong>固有</strong>时是同构。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>有限型时，仿射局部上 <span class="mx">$X_{\mathrm{ad}} \to X_{\mathrm{ad}/R}$</span> 就是 <span class="mx">$\operatorname{Spa}(A,A) \to \operatorname{Spa}(A,\widetilde{R})$</span>，由 <a class="pn-xlink" data-xlink="prop.rational-localization" href="#" title="prop.rational-localization">有理开集上的局部化</a> 知是开浸入。</p><p>整体上，开浸入 <span class="mx">$\iff$</span> 点集上单射（局部已是开浸入）；</p><p>而点集上的单射 / 双射正是分离 / 固有的<strong>赋值判据</strong>（用 <a class="pn-xlink" data-xlink="def.discrete-adic-space" href="#" title="def.discrete-adic-space">离散 adic 空间</a> 里「点 = 赋值环映射」的描述）。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.scheme-embeds-adic">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.scheme-embeds-adic.html#e-imp.scheme-embeds-adic">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analytic.adic.html#proofs">adic 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.scheme-embeds-adic.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

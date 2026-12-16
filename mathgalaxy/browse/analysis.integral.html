@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>积分（Integration）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="积分 / Integration：22 个概念。造出 Lebesgue 积分与 L¹：简单函数的加权和 → 非负函数的 sup → 单调收敛 / Fatou / 控制收敛三大定理 → 可积函数。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.integral.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis-measure">实变函数</a><span class="sep">›</span><span aria-current="page">积分</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1C86B0">
+  <p class="eyebrow">实变函数 · Functions of a Real Variable · 星团 cluster</p>
+  <h1>积分 <span lang="en">Integration</span></h1>
+  <p class="lede">造出 Lebesgue 积分与 L¹：简单函数的加权和 → 非负函数的 sup → 单调收敛 / Fatou / 控制收敛三大定理 → 可积函数。</p>
+  <p class="at-meta"><code>analysis.integral</code> · 22 个概念 concepts · 13 个证明页 proof pages ·
+    <a href="../#c=analysis.integral">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.lplus">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lplus.html">非负可测函数类</a><span class="an-en" lang="en">The class of non-negative measurable functions</span><code>def.lplus</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>固定测度空间 <span class="mx">$(X, \mathcal{M}, \mu )$</span>。记 <span class="mx">$L^+$</span> 为取值在<strong>扩充</strong>非负实数里的<strong>可测</strong>函数全体：</p><p><span class="mx">$L^+ := \{ f : X \to [0, +\infty] : f$</span> <strong>可测</strong> <span class="mx">$\}$</span></p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measurable-function.html">可测函数</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="prop.finite-integral-consequences">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.finite-integral-consequences.html">积分有限的后果</a><span class="an-en" lang="en">Consequences of a finite integral</span><code>prop.finite-integral-consequences</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^+$</span> 且 <span class="mx">$\int f &lt; \infty$</span>。则</p><ul><li><span class="mx">$\{x : f(x) = \infty\}$</span> 是零集；</li><li><span class="mx">$\{x : f(x) &gt; 0\}$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>的（即它是可数个有限测度集之并）。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.lplus.html">非负可测函数类</a> + <a href="../nodes/def.null-set.html">零集与完备</a> + <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <a class="pf" href="../proofs/imp.finite-integral-consequences.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lplus.html">非负可测函数类</a> · <a href="../nodes/def.null-set.html">零集与完备</a> · <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a></p>
+</li>
+<li class="an" id="prop.integral-zero-iff">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.integral-zero-iff.html">积分为零 ⟺ 几乎处处为零</a><span class="an-en" lang="en">Integral zero iff zero almost everywhere</span><code>prop.integral-zero-iff</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^+$</span>。则</p><div class="mx mx-d">$$\int f d\mu = 0 \iff f = 0 \mu-\text{a.e.}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.null-set.html">零集与完备</a> + <a href="../nodes/def.ae.html">几乎处处</a> <a class="pf" href="../proofs/imp.integral-zero-iff.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.null-set.html">零集与完备</a> · <a href="../nodes/def.ae.html">几乎处处</a></p>
+</li>
+<li class="an" id="def.integral-simple">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.integral-simple.html">简单函数的积分</a><span class="an-en" lang="en">Integral of a simple function</span><code>def.integral-simple</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi \in L^+$</span> 是简单函数，写成标准形式 —— 系数非负、底集两两不交且都在 <span class="mx">$\mathcal{M}$</span> 里：</p><p><span class="mx">$\varphi = \sum_{j=1}^{n} a_j \chi_{E_j}, \quad  a_j \ge 0,\ E_j \in \mathcal{M}$</span> <strong>两两不交</strong></p><p>则定义</p><div class="mx mx-d">$$\int \varphi d\mu := \sum_{j=1}^{n} a_j \mu(E_j)$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simple-function.html">简单函数</a> · <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.lplus.html">非负可测函数类</a></p>
+</li>
+<li class="an" id="def.integral-nonneg">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.integral-nonneg.html">非负函数的积分</a><span class="an-en" lang="en">Integral of a non-negative function</span><code>def.integral-nonneg</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^+$</span>。定义 <span class="mx">$f$</span> 的积分为「不超过它的简单函数积分」的上确界：</p><p><span class="mx">$\int f d\mu := \sup \{ \int \varphi d\mu : 0 \le \varphi \le f,\ \varphi$</span> <strong>是简单函数</strong> <span class="mx">$\}$</span></p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integral-simple.html">简单函数的积分</a> · <a href="../nodes/def.bound.html">界与确界</a> · <a href="../nodes/def.lplus.html">非负可测函数类</a></p>
+</li>
+<li class="an" id="prop.simple-integral-props">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.simple-integral-props.html">简单函数积分的性质</a><span class="an-en" lang="en">Properties of the integral of simple functions</span><code>prop.simple-integral-props</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi, \psi$</span> 是简单函数。</p><ul><li><strong>(a)</strong> <span class="mx">$c &gt; 0 \implies \int c\varphi = c\int \varphi$</span></li><li><strong>(b)</strong> <span class="mx">$\int (\varphi + \psi) = \int \varphi + \int \psi$</span></li><li><strong>(c)</strong> <span class="mx">$\varphi \le \psi \implies \int \varphi \le \int \psi$</span></li><li><strong>(d)</strong> <span class="mx">$A \mapsto \int_A \varphi d\mu$</span> 是 <span class="mx">$\mathcal{M}$</span> 上的<strong>测度</strong>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integral-simple.html">简单函数的积分</a> · <a href="../nodes/def.simple-function.html">简单函数</a></p>
+</li>
+<li class="an" id="def.integral-complex">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.integral-complex.html">复函数的积分</a><span class="an-en" lang="en">Integral of a complex-valued function</span><code>def.integral-complex</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to \overline{\mathbb{R}}$</span> 可测，记正部与负部</p><div class="mx mx-d">$$f^{+} = \max\{f, 0\}, \qquad f^{-} = \max\{-f, 0\}$$</div><p>（两者都属于 <span class="mx">$L^{+}$</span>，且 <span class="mx">$f = f^+ - f^-$</span>、<span class="mx">$|f| = f^+ + f^-$</span>。）若 <span class="mx">$\int f^+$</span> 与 <span class="mx">$\int f^-$</span> 中<strong>至少一个有限</strong>，定义</p><div class="mx mx-d">$$\int f := \int f^+ - \int f^-$$</div><p>对复值函数，拆实部虚部：<span class="mx">$\int f := \int \operatorname{Re} f + i \int \operatorname{Im} f$</span>（要求两个积分都有意义）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lplus.html">非负可测函数类</a> · <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.integral-nonneg.html">非负函数的积分</a></p>
+</li>
+<li class="an" id="def.integral-over-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.integral-over-set.html">集合上的积分</a><span class="an-en" lang="en">Integral over a set</span><code>def.integral-over-set</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{A}, \mu)$</span> 是测度空间，<span class="mx">$E \in \mathcal{A}$</span>，<span class="mx">$f$</span> 可测。若 <span class="mx">$f \ge 0$</span>，定义</p><p><span class="mx">$\int_E f\,d\mu := \int f\,\mathbf{1}_E\,d\mu \in [0, \infty].$</span></p><p>若 <span class="mx">$f$</span> 可积（<span class="mx">$\int |f| &lt; \infty$</span>），同样定义 <span class="mx">$\int_E f := \int f\mathbf{1}_E$</span>，复值函数拆实部虚部。<span class="mx">$E = X$</span> 时回到全空间积分；<span class="mx">$\mu(E) = 0$</span> 时 <span class="mx">$\int_E f = 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integral-nonneg.html">非负函数的积分</a></p>
+</li>
+<li class="an" id="thm.mct">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mct.html">单调收敛定理</a><span class="an-en" lang="en">Monotone convergence theorem</span><code>thm.mct</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^+$</span> 是<strong>逐点递增</strong>序列：</p><div class="mx mx-d">$$f_1 \le f_2 \le \cdots, \quad  f_n \uparrow  f$$</div><p>则积分与极限可以交换：</p><div class="mx mx-d">$$\int f = \lim_{n\to\infty} \int f_n$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> + <a href="../nodes/prop.simple-integral-props.html">简单函数积分的性质</a> <a class="pf" href="../proofs/imp.mct.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> · <a href="../nodes/def.lplus.html">非负可测函数类</a></p>
+</li>
+<li class="an" id="cor.mct-ae">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.mct-ae.html">单调收敛定理（几乎处处版本）</a><span class="an-en" lang="en">Monotone convergence theorem, almost everywhere version</span><code>cor.mct-ae</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^+$</span>，<span class="mx">$f \in L^+$</span>。若对<strong>几乎处处的</strong> <span class="mx">$x$</span> 有</p><div class="mx mx-d">$$f_n(x) \uparrow  f(x), $$</div><p>则</p><div class="mx mx-d">$$\int f = \lim_{n\to\infty} \int f_n$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mct.html">单调收敛定理</a> <a class="pf" href="../proofs/imp.mct-ae.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.null-set.html">零集与完备</a> · <a href="../nodes/def.ae.html">几乎处处</a></p>
+</li>
+<li class="an" id="def.integrable">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.integrable.html">可积 / L¹</a><span class="an-en" lang="en">Integrable</span><code>def.integrable</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>实值可测 <span class="mx">$f$</span> <strong>可积</strong>，当且仅当 <span class="mx">$\int f^+ &lt; \infty$</span> 且 <span class="mx">$\int f^- &lt; \infty$</span>。等价地，<span class="mx">$f$</span> 可积当且仅当 <span class="mx">$|f|$</span> 的积分有限：</p><p><span class="mx">$f$</span> <strong>可积</strong> <span class="mx">$\iff \int |f| d\mu &lt; \infty$</span></p><p>复值可测 <span class="mx">$f$</span> 可积，当且仅当 <span class="mx">$\int |f| d\mu &lt; \infty$</span>。可积函数全体记作 <span class="mx">$L^1$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lplus.html">非负可测函数类</a> · <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> · <a href="../nodes/def.integral-complex.html">复函数的积分</a></p>
+</li>
+<li class="an" id="lem.fatou">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.fatou.html">Fatou 引理</a><span class="an-en" lang="en">Fatou's lemma</span><code>lem.fatou</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^+$</span>，则</p><div class="mx mx-d">$$\int \liminf_{n\to\infty} f_n \le \liminf_{n\to\infty} \int f_n$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mct.html">单调收敛定理</a> <a class="pf" href="../proofs/imp.fatou.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.termwise-integration">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.termwise-integration.html">逐项积分</a><span class="an-en" lang="en">Term-by-term integration</span><code>thm.termwise-integration</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^+$</span>，则</p><div class="mx mx-d">$$\int \sum_{n=1}^{\infty} f_n = \sum_{n=1}^{\infty} \int f_n$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mct.html">单调收敛定理</a> <a class="pf" href="../proofs/imp.termwise.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="cor.fatou">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.fatou.html">Fatou 的推论</a><span class="an-en" lang="en">Corollary of Fatou's lemma</span><code>cor.fatou</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^+$</span>，<span class="mx">$f \in L^+$</span>，且 <span class="mx">$f_n \to f$</span> a.e.。则</p><div class="mx mx-d">$$\int f \le \liminf_{n\to\infty} \int f_n$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.fatou.html">Fatou 引理</a> <a class="pf" href="../proofs/imp.fatou-corollary.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lplus.html">非负可测函数类</a> · <a href="../nodes/def.ae.html">几乎处处</a></p>
+</li>
+<li class="an" id="prop.integral-abs-ineq">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.integral-abs-ineq.html">积分绝对值不等式</a><span class="an-en" lang="en">Triangle inequality for the integral</span><code>prop.integral-abs-ineq</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1(\mu)$</span>，则</p><div class="mx mx-d">$$| \int f d\mu | \le \int |f| d\mu$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.integrable.html">可积 / L¹</a> + <a href="../nodes/def.integral-complex.html">复函数的积分</a> <a class="pf" href="../proofs/imp.integral-abs-ineq.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integrable.html">可积 / L¹</a> · <a href="../nodes/def.integral-complex.html">复函数的积分</a></p>
+</li>
+<li class="an" id="prop.integrals-equal-iff">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.integrals-equal-iff.html">何时两个函数积分处处相同</a><span class="an-en" lang="en">When two functions have equal integrals everywhere</span><code>prop.integrals-equal-iff</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f, g \in L^1(\mu)$</span>。则下列三条等价：</p><div class="mx mx-d">$$\int_E f d\mu = \int_E g d\mu\quad  \forall E \in \mathcal{M}; $$</div><div class="mx mx-d">$$\int |f - g| d\mu = 0; $$</div><div class="mx mx-d">$$f = g\quad  \mu-\text{a.e.}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.integral-zero-iff.html">积分为零 ⟺ 几乎处处为零</a> <a class="pf" href="../proofs/imp.integrals-equal-iff.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="prop.L1-support-sigma-finite">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.L1-support-sigma-finite.html">L¹ 函数的支撑 σ-有限</a><span class="an-en" lang="en">The support of an L1 function is sigma-finite</span><code>prop.L1-support-sigma-finite</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$f \in L^1(\mu)$</span>，则</p><div class="mx mx-d">$$\{x : f(x) \ne 0\}$$</div><p>是 <span class="mx">$\sigma$</span>有限的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integrable.html">可积 / L¹</a> · <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a></p>
+</li>
+<li class="an" id="prop.L1-vector-space">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.L1-vector-space.html">L¹ 是向量空间</a><span class="an-en" lang="en">L1 is a vector space</span><code>prop.L1-vector-space</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p><span class="mx">$X$</span> 上可积的（实值）函数全体构成一个<strong>实向量空间</strong>，并且</p><div class="mx mx-d">$$\int (af + bg) = a\int f + b\int g\quad  \forall a, b \in \mathbb{R}$$</div><p>即 <span class="mx">$f \mapsto \int f$</span> 是线性的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.integrable.html">可积 / L¹</a> + <a href="../nodes/thm.mct.html">单调收敛定理</a> <a class="pf" href="../proofs/imp.L1-vector-space.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="thm.approximation-L1">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.approximation-L1.html">L¹ 里的逼近</a><span class="an-en" lang="en">Approximation in L1</span><code>thm.approximation-L1</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1(\mu)$</span>。则对任意 <span class="mx">$\varepsilon &gt; 0$</span>，存在简单函数 <span class="mx">$\varphi = \sum_j a_j \chi_{E_j}$</span> 使</p><div class="mx mx-d">$$\int |f - \varphi| d\mu &lt; \varepsilon$$</div><p>进一步，若 <span class="mx">$\mu$</span> 是 <strong><span class="mx">$\mathbb{R}$</span> 上的 Lebesgue–Stieltjes 测度</strong>，还可以要求 <span class="mx">$E_{j}$</span> 是开区间的有限并；甚至可以取一个<strong>连续函数</strong> <span class="mx">$g$</span>（在某个有界区间外恒为 0）使</p><div class="mx mx-d">$$\int |f - g| d\mu &lt; \varepsilon$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integrable.html">可积 / L¹</a> · <a href="../nodes/def.simple-function.html">简单函数</a></p>
+</li>
+<li class="an" id="thm.dct">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.dct.html">控制收敛定理</a><span class="an-en" lang="en">Dominated convergence</span><code>thm.dct</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_n\} \subseteq L^1$</span>，<span class="mx">$f$</span> <strong>可测</strong>，<span class="mx">$f_n \to f$</span> a.e.，且存在<strong>控制函数</strong> <span class="mx">$g \in L^1$</span> 使</p><div class="mx mx-d">$$|f_n| \le g\quad  \text{a.e.}\quad  \forall n$$</div><p>则 <span class="mx">$f \in L^1$</span> 且</p><div class="mx mx-d">$$\int f = \lim_{n\to\infty} \int f_n$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.fatou.html">Fatou 引理</a> <a class="pf" href="../proofs/imp.dct.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integrable.html">可积 / L¹</a> · <a href="../nodes/def.lplus.html">非负可测函数类</a></p>
+</li>
+<li class="an" id="thm.termwise-L1">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.termwise-L1.html">L¹ 的逐项积分</a><span class="an-en" lang="en">Termwise integration of L1 series</span><code>thm.termwise-L1</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_j\} \subseteq L^1$</span> 满足</p><div class="mx mx-d">$$\sum_{j=1}^{\infty} \int |f_j| d\mu &lt; \infty$$</div><p>则 <span class="mx">$\sum_j f_j$</span> 几乎处处收敛到一个 <span class="mx">$L^1$</span> 中的函数，并且可以逐项积分：</p><div class="mx mx-d">$$\int \sum_{j=1}^{\infty} f_j = \sum_{j=1}^{\infty} \int f_j$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.termwise-integration.html">逐项积分</a> + <a href="../nodes/prop.integral-zero-iff.html">积分为零 ⟺ 几乎处处为零</a> <a class="pf" href="../proofs/imp.termwise-L1.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.differentiate-under-integral">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.differentiate-under-integral.html">交换极限/导数与积分</a><span class="an-en" lang="en">Differentiation under the integral sign</span><code>thm.differentiate-under-integral</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \times [a, b] \to \mathbb{C}$</span>（<span class="mx">$-\infty &lt; a &lt; b &lt; \infty$</span>），<span class="mx">$f(\cdot, t)$</span> 对每个 <span class="mx">$t \in [a, b]$</span> 都可积。记</p><div class="mx mx-d">$$F(t) := \int_X f(x, t) d\mu(x)$$</div><p><strong>(a) 连续性</strong>：若存在 <span class="mx">$g \in L^1(\mu)$</span> 使 <span class="mx">$|f(x, t)| \le g(x)$</span> 对一切 <span class="mx">$x, t$</span> 成立，且对每个 <span class="mx">$x$</span> 有 <span class="mx">$\lim_{t\to t_0} f(x, t) = f(x, t_0)$</span>，则</p><div class="mx mx-d">$$\lim_{t\to t_0} F(t) = F(t_0)$$</div><p><strong>(b) 求导</strong>：若 <span class="mx">$\partial f / \partial t$</span> 处处存在，且存在 <span class="mx">$g \in L^1(\mu)$</span> 使 <span class="mx">$| \partial f / \partial t(x, t) | \le g(x)$</span> 对一切 <span class="mx">$x, t$</span> 成立，则 <span class="mx">$F$</span> 可微，且</p><div class="mx mx-d">$$F'(t) = \int_X \partial f / \partial t(x, t) d\mu(x)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.dct.html">控制收敛定理</a> <a class="pf" href="../proofs/imp.differentiate-under-integral.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">13</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mct.html">imp.mct</a> <span class="pf-rel"><a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> <span class="op">+</span> <a href="../nodes/prop.simple-integral-props.html">简单函数积分的性质</a> <span class="op">⟹</span> <a href="../nodes/thm.mct.html">单调收敛定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.termwise.html">imp.termwise</a> <span class="pf-rel"><a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">⟹</span> <a href="../nodes/thm.termwise-integration.html">逐项积分</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fatou.html">imp.fatou</a> <span class="pf-rel"><a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">⟹</span> <a href="../nodes/lem.fatou.html">Fatou 引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dct.html">imp.dct</a> <span class="pf-rel"><a href="../nodes/lem.fatou.html">Fatou 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.dct.html">控制收敛定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.differentiate-under-integral.html">imp.differentiate-under-integral</a> <span class="pf-rel"><a href="../nodes/thm.dct.html">控制收敛定理</a> <span class="op">⟹</span> <a href="../nodes/thm.differentiate-under-integral.html">交换极限/导数与积分</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.termwise-L1.html">imp.termwise-L1</a> <span class="pf-rel"><a href="../nodes/thm.termwise-integration.html">逐项积分</a> <span class="op">+</span> <a href="../nodes/prop.integral-zero-iff.html">积分为零 ⟺ 几乎处处为零</a> <span class="op">⟹</span> <a href="../nodes/thm.termwise-L1.html">L¹ 的逐项积分</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integrals-equal-iff.html">imp.integrals-equal-iff</a> <span class="pf-rel"><a href="../nodes/prop.integral-zero-iff.html">积分为零 ⟺ 几乎处处为零</a> <span class="op">⟹</span> <a href="../nodes/prop.integrals-equal-iff.html">何时两个函数积分处处相同</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fatou-corollary.html">imp.fatou-corollary</a> <span class="pf-rel"><a href="../nodes/lem.fatou.html">Fatou 引理</a> <span class="op">⟹</span> <a href="../nodes/cor.fatou.html">Fatou 的推论</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mct-ae.html">imp.mct-ae</a> <span class="pf-rel"><a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">⟹</span> <a href="../nodes/cor.mct-ae.html">单调收敛定理（几乎处处版本）</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.finite-integral-consequences.html">imp.finite-integral-consequences</a> <span class="pf-rel"><a href="../nodes/def.lplus.html">非负可测函数类</a> <span class="op">+</span> <a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">+</span> <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <span class="op">⟹</span> <a href="../nodes/prop.finite-integral-consequences.html">积分有限的后果</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integral-abs-ineq.html">imp.integral-abs-ineq</a> <span class="pf-rel"><a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">+</span> <a href="../nodes/def.integral-complex.html">复函数的积分</a> <span class="op">⟹</span> <a href="../nodes/prop.integral-abs-ineq.html">积分绝对值不等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integral-zero-iff.html">imp.integral-zero-iff</a> <span class="pf-rel"><a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">+</span> <a href="../nodes/def.ae.html">几乎处处</a> <span class="op">⟹</span> <a href="../nodes/prop.integral-zero-iff.html">积分为零 ⟺ 几乎处处为零</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.L1-vector-space.html">imp.L1-vector-space</a> <span class="pf-rel"><a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">+</span> <a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">⟹</span> <a href="../nodes/prop.L1-vector-space.html">L¹ 是向量空间</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.measurable.html">← 可测函数与收敛</a><a href="./">目录 Atlas</a><a href="analysis.product.html">乘积测度与 Fubini →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

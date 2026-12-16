@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.ext-projective-vanishes · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：扩展群 Ext + 投射 / 内射对象 ⟹ 投射对象没有高次 Ext。证明。 P 投射意味着函子 HomA(P, -) 正合 ✓。而 P 的投射消解可以取成 ⋯ → 0 → 0 → P → P → 0, 即「长度…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ext-projective-vanishes.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.ext-projective-vanishes</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.ext-projective-vanishes</code></p>
+  <h1><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">⟹</span> <a href="../nodes/prop.ext-projective-vanishes.html">投射对象没有高次 Ext</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">⟹</span> <a href="../nodes/prop.ext-projective-vanishes.html">投射对象没有高次 Ext</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="an-en" lang="en">Extension group</span> <code>def.ext</code>
+  <div class="an-stm"><p><span class="mx">$L^{\bullet}$</span> 被 <span class="mx">$K^{\bullet}$</span> 的<strong>第 <span class="mx">$n$</span> 个扩展群</strong>是</p><div class="mx mx-d">$$\operatorname{Ext}^{n}(K^{\bullet}, L^{\bullet}) := \operatorname{Hom}_{D(\mathcal{A})}\bigl(K^{\bullet},\ L^{\bullet}[n]\bigr).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="an-en" lang="en">Projective and Injective Objects</span> <code>def.projective-object</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 中对象 <span class="mx">$P$</span> 叫<strong>投射的</strong>，如果函子 <span class="mx">$h_{P} = \operatorname{Hom}_{\mathcal{C}}(P, -)$</span> <strong>保持满态射</strong>。对偶地，<span class="mx">$I$</span> 叫<strong>内射的</strong>，如果 <span class="mx">$h^{I}$</span> 把单态射送到满态射。</p><p>展开成提升条件就是：对每个满态射 <span class="mx">$A \twoheadrightarrow B$</span> 与每个 <span class="mx">$P \to B$</span>，都存在提升 <span class="mx">$P \to A$</span> 使三角形交换：</p><div class="mx mx-d">$$\begin{array}{ccc} &amp; P &amp; \\ \swarrow &amp; \downarrow &amp; \searrow \\ A &amp; \twoheadrightarrow &amp; B \end{array}$$</div><p>对偶地，<span class="mx">$I$</span> 内射说的是每个 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$A \to I$</span> 都能延拓成 <span class="mx">$B \to I$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ext-projective-vanishes.html">投射对象没有高次 Ext</a> <span class="an-en" lang="en">Ext Vanishes on Projectives</span> <code>prop.ext-projective-vanishes</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$P \in \mathcal{A}$</span> 是<strong>投射</strong>对象，<span class="mx">$M \in \mathcal{A}$</span> 任意。则</p><div class="mx mx-d">$$\operatorname{Ext}^{n}_{\mathcal{A}}(P,\ M) = 0 \qquad (n &gt; 0), \qquad \operatorname{Ext}^{0}_{\mathcal{A}}(P,\ M) = \operatorname{Hom}_{\mathcal{A}}(P,\ M).$$</div><p>注意：这句话<strong>不需要</strong> <span class="mx">$\mathcal{A}$</span> 有足够多投射对象 —— <span class="mx">$P$</span> 投射本身就给出 <span class="mx">$P$</span> 的一条长度 <span class="mx">$0$</span> 的投射消解。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <span class="mx">$P$</span> <strong>投射</strong>意味着函子 <span class="mx">$\operatorname{Hom}_{\mathcal{A}}(P, -)$</span> <strong>正合</strong> ✓。而 <span class="mx">$P$</span> 的投射消解可以取成</p><div class="mx mx-d">$$\cdots \to 0 \to 0 \to P \xrightarrow{\ 1\ } P \to 0,$$</div><p>即「长度 <span class="mx">$0$</span> 的消解」（<span class="mx">$P$</span> 自己就是投射的，不需要再找覆盖）✓。</p><p>把 <span class="mx">$\operatorname{Hom}(P, -)$</span> 作用在 <span class="mx">$M$</span> 的内射消解 <span class="mx">$M \to I^{\bullet}$</span> 上：因为 <span class="mx">$\operatorname{Hom}(P,-)$</span> 正合、<span class="mx">$M \to I^{\bullet}$</span> 正合，复形 <span class="mx">$\operatorname{Hom}(P, I^{\bullet})$</span> 只可能在 <span class="mx">$0$</span> 次有上同调 ✓，即</p><div class="mx mx-d">$$R^{n}\operatorname{Hom}(P, M) = \operatorname{Ext}^{n}(P, M) = 0 \quad (n &gt; 0) ✓$$</div><p>（也可以直接从 <span class="mx">$\operatorname{RHom}(P, M) = \operatorname{Hom}(P, M)$</span> 这件事读出来：正合函子的右导出函子就是它自己。）∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ext-projective-vanishes">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ext-projective-vanishes.html#e-imp.ext-projective-vanishes">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ext-projective-vanishes.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

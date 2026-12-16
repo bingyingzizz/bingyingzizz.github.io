@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>简单函数逼近 可测函数在极限下封闭 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：简单函数 + 简单函数逼近 ⟹ 可测函数的封闭性。① 上确界。 设 fj 可测。要证 supj fj 可测。由判定准则 (2)，只需对生成元 (a, +∞] （ a ∈ ℝ ）验证： (supj fj)^-1((a, +∞]) = ⋃j fj^-1((a, +∞]) ∈ M 是可数…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.measurable-limit.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measurable.html#proofs">可测函数与收敛</a><span class="sep">›</span><span aria-current="page">imp.measurable-limit</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.measurable-limit</code></p>
+  <h1>简单函数逼近 <span class="mx">$\implies$</span> 可测函数在极限下封闭</h1>
+  <p class="pf-rel big"><a href="../nodes/def.simple-function.html">简单函数</a> <span class="op">+</span> <a href="../nodes/thm.simple-approximation.html">简单函数逼近</a> <span class="op">⟹</span> <a href="../nodes/prop.measurable-closure.html">可测函数的封闭性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.simple-function.html">简单函数</a> <span class="an-en" lang="en">Simple function</span> <code>def.simple-function</code>
+  <div class="an-stm"><p>可测函数 <span class="mx">$\varphi : X \to \mathbb{C}$</span> 是<strong>简单函数</strong>，当且仅当它只取<strong>有限多个值</strong>。等价地，它可以写成</p><div class="mx mx-d">$$\varphi = \sum_{j=1}^{n} a_j \chi_{E_j}$$</div><p>其中 <span class="mx">$a_j \in \mathbb{C}$</span>，<span class="mx">$E_j = \varphi^{-1}(\{a_j\}) \in \mathcal{M}$</span> 两两不交。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.simple-approximation.html">简单函数逼近</a> <span class="an-en" lang="en">Approximation by simple functions</span> <code>thm.simple-approximation</code>
+  <div class="an-stm"><p><strong>(a)</strong> 若 <span class="mx">$f : X \to [0, +\infty]$</span> 可测，则存在简单函数列 <span class="mx">$\{\varphi_n\}$</span>，<strong>逐点递增</strong>地逼近 <span class="mx">$f$</span>：</p><div class="mx mx-d">$$0 \le \varphi_1 \le \varphi_2 \le \cdots \le f, \quad  \varphi_n \to f$$</div><p>并且<strong>在 <span class="mx">$f$</span> 有界的集合上还是一致收敛</strong>。</p><p><strong>(b)</strong> 一般地（<span class="mx">$f : X \to \mathbb{C}$</span> 可测），可取简单函数列使绝对值逐点递增、且逐点收敛到 <span class="mx">$f$</span>：</p><div class="mx mx-d">$$0 \le |\varphi_1| \le |\varphi_2| \le \cdots \le |f|, \quad  \varphi_n \to f$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.measurable-closure.html">可测函数的封闭性</a> <span class="an-en" lang="en">Closure properties of measurable functions</span> <code>prop.measurable-closure</code>
+  <div class="an-stm"><p>以下都设函数取值在 <span class="mx">$\overline{\mathbb{R}} = [-\infty , +\infty ]$</span> 或 <span class="mx">$\mathbb{C}$</span> 中，且可测。</p><ul><li><strong>和与积</strong>：<span class="mx">$f + g$</span>、<span class="mx">$fg$</span> 在<strong>有定义处</strong>可测（<span class="mx">$\overline{\mathbb{R}}$</span> 值时要躲开 <span class="mx">$\infty - \infty$</span> 与 <span class="mx">$0 \cdot \infty$</span>；<span class="mx">$\mathbb{C}$</span> 值无此问题）；</li><li><strong>逐点上确界</strong>：可数族 <span class="mx">$\{f_j\}_{j\in\mathbb{N}}$</span> 可测 <span class="mx">$\implies$</span> <span class="mx">$\sup_j f_j$</span> 可测；</li><li><strong>有限个取大</strong>：<span class="mx">$f, g$</span> 可测 <span class="mx">$\implies$</span> <span class="mx">$\max\{f, g\}$</span> 可测；</li><li><strong>极限</strong>：若 <span class="mx">$\lim_j f_j$</span> 逐点存在，则它是可测的。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 上确界。</strong> 设 <span class="mx">$f_j$</span> 可测。要证 <span class="mx">$\sup_j f_j$</span> 可测。由判定准则 (2)，只需对生成元 <span class="mx">$(a, +\infty]$</span>（<span class="mx">$a \in \mathbb{R}$</span>）验证：</p><div class="mx mx-d">$$(\sup_j f_j)^{-1}((a, +\infty]) = \bigcup_j f_j^{-1}((a, +\infty]) \in \mathcal{M}$$</div><p>是可数并，故可测。</p><p><strong>② 下确界。</strong> <span class="mx">$\inf_j f_j = -\sup_j(-f_j)$</span>，而取负保持可测性，故 inf 也可测。</p><p><strong>③ 极限。</strong> <span class="mx">$\liminf_j f_j = \sup_n \inf_{j \ge n} f_j$</span>，由 ①② 可测；同理 <span class="mx">$\limsup$</span> 可测。当极限存在时两者相等，故极限可测。</p><p><strong>④ 和与积。</strong> 先看 <span class="mx">$f + g$</span>：对任意 <span class="mx">$a \in \mathbb{R}$</span>，</p><div class="mx mx-d">$$\{f + g &gt; a\} = \bigcup_{q \in \mathbb{Q}} ( \{f &gt; q\} \cap \{g &gt; a - q\} )$$</div><p>（左边 <span class="mx">$\subseteq$</span> 右边：取有理数 <span class="mx">$q$</span> 夹在 <span class="mx">$a - g$</span> 与 <span class="mx">$f$</span> 之间；反向显然。）右边是可数并交，故可测。积 <span class="mx">$fg$</span> 由 <span class="mx">$fg = ((f+g)^2 - f^2 - g^2) / 2$</span> 化归（对非负情形直接验证，一般情形先做正负部分分解）。</p><p><strong>⑤ 与简单函数的关系。</strong> 上面 ①~④ 已经把「可测」做成了一个对极限与代数运算封闭的类；而简单函数逼近定理保证<strong>每个非负可测函数都是一列简单函数的逐点极限</strong>，所以这个类是「刚好够用」的：从简单函数出发，取极限就得到全部可测函数。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条是把「sup 可测、max 可测、极限可测、和积可测」几条合并成的总纲 —— 单独看每一条都很碎，合起来才是它的分量。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.measurable-limit">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.measurable-closure.html#e-imp.measurable-limit">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measurable.html#proofs">可测函数与收敛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.measurable-limit.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

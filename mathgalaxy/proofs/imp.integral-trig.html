@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>留数定理 三角有理函数的积分 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：留数定理 ⟹ 三角有理函数的积分。第一步：代换。 令 z = e^iθ ， θ 从 0 走到 2π 时 z 逆时针走完单位圆一圈。此时 cosθ = fracz + z^-12, sinθ = fracz - z^-12 i, dθ = (dz)/(i z). 第二步：化成有理函数…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.integral-trig.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.residue.html#proofs">留数与辐角原理</a><span class="sep">›</span><span aria-current="page">imp.integral-trig</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.integral-trig</code></p>
+  <h1>留数定理 <span class="mx">$\implies$</span> 三角有理函数的积分</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.residue.html">留数定理</a> <span class="op">⟹</span> <a href="../nodes/thm.integral-trig.html">三角有理函数的积分</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.residue.html">留数定理</a> <span class="an-en" lang="en">Residue Theorem</span> <code>thm.residue</code>
+  <div class="an-stm"><p><strong>白话</strong>：沿闭曲线的积分等于 <span class="mx">$2\pi i$</span> 乘上曲线内部所有奇点的留数之和 —— 一个二维的积分问题被压缩成有限个代数计算。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.integral-trig.html">三角有理函数的积分</a> <span class="an-en" lang="en">Integrals of rational functions of sine and cosine</span> <code>thm.integral-trig</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$\cos\theta$</span>、<span class="mx">$\sin\theta$</span> 的有理式在整圈上的积分，用 <span class="mx">$z = e^{i\theta}$</span> 换成单位圆上的围道积分，就化成了留数计算。</p><p>设 <span class="mx">$R(u, v)$</span> 是 <span class="mx">$u, v$</span> 的有理函数，在圆周（即 <span class="mx">$[0, 2\pi]$</span> 上对应的全部 <span class="mx">$\theta$</span>）处无极点。则</p><div class="mx mx-d">$$\int_0^{2\pi} R(\cos\theta, \sin\theta)\,\mathrm{d}\theta = \oint_{|z| = 1} R\left( \frac{z + z^{-1}}{2},\ \frac{z - z^{-1}}{2 i} \right) \frac{\mathrm{d}z}{i z}.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：代换。</strong> 令 <span class="mx">$z = e^{i\theta}$</span>，<span class="mx">$\theta$</span> 从 <span class="mx">$0$</span> 走到 <span class="mx">$2\pi$</span> 时 <span class="mx">$z$</span> 逆时针走完单位圆一圈。此时</p><div class="mx mx-d">$$\cos\theta = \frac{z + z^{-1}}{2}, \qquad \sin\theta = \frac{z - z^{-1}}{2 i}, \qquad \mathrm{d}\theta = \frac{\mathrm{d}z}{i z}.$$</div><p><strong>第二步：化成有理函数的围道积分。</strong> 代入得</p><div class="mx mx-d">$$\int_0^{2\pi} R(\cos\theta, \sin\theta)\,\mathrm{d}\theta = \oint_{|z| = 1} R\left( \frac{z + z^{-1}}{2}, \frac{z - z^{-1}}{2i} \right)\frac{\mathrm{d}z}{i z},$$</div><p>被积函数是 <span class="mx">$z$</span> 的有理函数（<span class="mx">$z^{\pm 1}$</span> 的有限和）。</p><p><strong>第三步：用留数定理。</strong> 把代换后的被积函数记作 <span class="mx">$g(z)$</span>。若 <span class="mx">$g$</span> 在单位圆上无极点，则积分 <span class="mx">$= 2\pi i \sum_{|a_k| &lt; 1} \operatorname{Res}(g, a_k)$</span>，只对<strong>圆内</strong>的极点求和。</p><p><strong>第四步：检验一个算例。</strong> 对 <span class="mx">$a &gt; 1$</span>，代换后</p><div class="mx mx-d">$$\int_0^{2\pi}\frac{\mathrm{d}\theta}{a + \cos\theta} = \frac{2}{i}\oint_{|z|=1}\frac{\mathrm{d}z}{z^2 + 2az + 1}.$$</div><p>分母两根之积为 <span class="mx">$1$</span>，故恰有一根 <span class="mx">$z_{+} = -a + \sqrt{a^2 - 1}$</span> 在圆内，其留数为 <span class="mx">$\dfrac{1}{2\sqrt{a^2 - 1}}$</span>。</p><p>于是积分 <span class="mx">$= \dfrac{2}{i}\cdot\dfrac{2\pi i}{2\sqrt{a^2 - 1}} = \dfrac{2\pi}{\sqrt{a^2 - 1}}$</span>，与标准答案相符。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.integral-trig">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.integral-trig.html#e-imp.integral-trig">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.residue.html#proofs">留数与辐角原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.integral-trig.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

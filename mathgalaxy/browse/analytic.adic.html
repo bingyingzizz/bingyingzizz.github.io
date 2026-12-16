@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>adic 空间（Adic Spaces）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="adic 空间 / Adic Spaces：8 个概念。造出解析几何的舞台：离散 Huber pair (A,A^+) → 谱 Spa → 有理开集上的局部化 → 结构层是层 → 离散 adic 空间 → 概形的全忠实嵌入 → 导出范畴按 ∞-范畴粘合。来源：Clausen–Scholze 讲义 Lectures…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analytic.adic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analytic">解析空间</a><span class="sep">›</span><span aria-current="page">adic 空间</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#7A4E9E">
+  <p class="eyebrow">解析空间 · Analytic Spaces · 星团 cluster</p>
+  <h1>adic 空间 <span lang="en">Adic Spaces</span></h1>
+  <p class="lede">造出解析几何的舞台：离散 Huber pair <span class="mx">$(A,A^+)$</span> → 谱 <span class="mx">$\operatorname{Spa}$</span> → 有理开集上的局部化 → 结构层是层 → 离散 adic 空间 → 概形的全忠实嵌入 → 导出范畴按 ∞-范畴粘合。来源：Clausen–Scholze 讲义 Lectures IX–X。</p>
+  <p class="at-meta"><code>analytic.adic</code> · 8 个概念 concepts · 5 个证明页 proof pages ·
+    <a href="../#c=analytic.adic">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.discrete-huber-pair">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.discrete-huber-pair.html">离散 Huber pair</a><span class="an-en" lang="en">Discrete Huber pair</span><code>def.discrete-huber-pair</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>白话：<strong>Huber pair = 环 <span class="mx">$A$</span> + 「哪些元素算有界」的指定 <span class="mx">$A^+$</span></strong>。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.analytic-ring.html">解析环</a></p>
+</li>
+<li class="an" id="def.adic-spectrum">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.adic-spectrum.html">adic 谱 Spa</a><span class="an-en" lang="en">The adic spectrum</span><code>def.adic-spectrum</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>白话：<strong>把环 <span class="mx">$A$</span> 的元素「量大小」的所有方式收集起来，就得到 adic 谱</strong>。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.discrete-huber-pair.html">离散 Huber pair</a></p>
+</li>
+<li class="an" id="def.discrete-adic-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.discrete-adic-space.html">离散 adic 空间</a><span class="an-en" lang="en">Discrete adic space</span><code>def.discrete-adic-space</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>白话：<strong>把仿射的 <span class="mx">$\operatorname{Spa}(A,A^+)$</span> 像橡皮泥一样一块块粘起来，就得到 adic 空间</strong> —— 它是「环层 + 每点一个赋值」的三元组，局部看起来就是上面的仿射谱。它扮演的是概形里 <span class="mx">$\operatorname{Spec}$</span> 的角色，只是多了「每点能量大小」。</p><p>一个<strong>离散 adic 空间</strong>是一个三元组 <span class="mx">$(X, \mathcal{O}_X, (|\cdot(x)|)_{x \in X})$</span>：</p><ul><li>拓扑空间 <span class="mx">$X$</span>；</li><li>环层 <span class="mx">$\mathcal{O}_X$</span>；</li><li>每个点 <span class="mx">$x$</span> 处 <span class="mx">$\mathcal{O}_{X,x}$</span> 上一个赋值等价类 <span class="mx">$|\cdot(x)|$</span>，</li></ul><p>使得 <span class="mx">$(X, \mathcal{O}_X, (|\cdot(x)|))$</span> <strong>局部</strong>同构于</p><div class="mx mx-d">$$\bigl(\operatorname{Spa}(A,A^+),\ \mathcal{O}_{\operatorname{Spa}(A,A^+)},\ (|\cdot(x)|)_{x}\bigr),$$</div><p>其中 <span class="mx">$(A,A^+)$</span> 是离散 Huber pair。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adic-spectrum.html">adic 谱 Spa</a></p>
+</li>
+<li class="an" id="prop.huber-subring-recovery">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.huber-subring-recovery.html">A⁺ 由谱决定</a><span class="an-en" lang="en">The integrally closed subring is determined by the spectrum</span><code>prop.huber-subring-recovery</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>白话：<strong><span class="mx">$A^+$</span> 看着像「额外数据」，其实由谱自己决定</strong> —— 「整闭子环 <span class="mx">$A^+$</span>」与「谱里形如 <span class="mx">$\bigcap U_{1,f}$</span> 的那块子集 <span class="mx">$U$</span>」一一对应。所以 <span class="mx">$(A,A^+)$</span> 与「环 <span class="mx">$A$</span> 加上谱里的一块区域」是同一件事，这就是把环论翻译成几何的那一步。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.adic-spectrum.html">adic 谱 Spa</a> + <a href="../nodes/def.discrete-huber-pair.html">离散 Huber pair</a> <a class="pf" href="../proofs/imp.huber-subring-recovery.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.rational-localization">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.rational-localization.html">有理开集上的局部化</a><span class="an-en" lang="en">Localisation on rational open sets</span><code>prop.rational-localization</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(A,A^+) \to (B,B^+)$</span> 是离散 Huber pair 的映射，且 <span class="mx">$\operatorname{Spa}(B,B^+) \to \operatorname{Spa}(A,A^+)$</span> 穿过有理开集 <span class="mx">$U = U\!\left(\frac{g_1,\ldots,g_n}{f}\right)$</span>。</p><p>则映射唯一地穿过</p><div class="mx mx-d">$$\Bigl(A\bigl[\tfrac{1}{f}\bigr],\ \widetilde{A^+\bigl[\tfrac{g_1}{f}, \ldots, \tfrac{g_n}{f}\bigr]}\Bigr),$$</div><p>其中波浪号表示在 <span class="mx">$A[1/f]$</span> 中的整闭包。并且</p><div class="mx mx-d">$$\operatorname{Spa}\Bigl(A\bigl[\tfrac{1}{f}\bigr],\ \widetilde{A^+\bigl[\tfrac{g_i}{f}\bigr]}\Bigr) \longrightarrow \operatorname{Spa}(A,A^+)$$</div><p>是到 <span class="mx">$U$</span> 上的同胚。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.adic-spectrum.html">adic 谱 Spa</a> + <a href="../nodes/prop.huber-subring-recovery.html">A⁺ 由谱决定</a> <a class="pf" href="../proofs/imp.rational-localization.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.scheme-embeds-adic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.scheme-embeds-adic.html">概形嵌入 adic 空间</a><span class="an-en" lang="en">Schemes embed into adic spaces</span><code>prop.scheme-embeds-adic</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>白话：<strong>概形塞进 adic 空间这一步是忠实的</strong> —— 概形 <span class="mx">$X$</span> 有两个 adic 化版本（「一切有界」的 <span class="mx">$X_{\mathrm{ad}}$</span> 与「相对 <span class="mx">$R$</span>」的 <span class="mx">$X_{\mathrm{ad}/R}$</span>），两者之间的比较映射在 <span class="mx">$X$</span> 分离（separation：点能被开集分开）时是开浸入、在 <span class="mx">$X$</span> 固有（proper：紧致性的相对版本）时是同构。</p><p>于是概形的几何完全落在 adic 几何里。</p><p>设 <span class="mx">$X$</span> 是 <span class="mx">$\operatorname{Spec} R$</span> 上有限型的概形。则比较映射</p><div class="mx mx-d">$$X_{\mathrm{ad}} \longrightarrow X_{\mathrm{ad}/R}$$</div><p>在 <span class="mx">$X$</span> 分离时是<strong>开浸入</strong>；在 <span class="mx">$X$</span> <strong>固有</strong>时是同构。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.discrete-adic-space.html">离散 adic 空间</a> + <a href="../nodes/prop.rational-localization.html">有理开集上的局部化</a> <a class="pf" href="../proofs/imp.scheme-embeds-adic.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.adic-structure-sheaf">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a><span class="an-en" lang="en">The adic structure sheaf is a sheaf</span><code>thm.adic-structure-sheaf</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X = \operatorname{Spa}(A,A^+)$</span>。在有理开集上定义</p><div class="mx mx-d">$$\mathcal{O}_X(U) := A\bigl[\tfrac{1}{f}\bigr], \qquad \mathcal{O}_X^+(U) := \widetilde{A^+\bigl[\tfrac{g_1}{f}, \ldots, \tfrac{g_n}{f}\bigr]}$$</div><p>（<span class="mx">$U = U\!\left(\frac{g_1,\ldots,g_n}{f}\right)$</span>）。则：</p><p><strong>(i)</strong> <span class="mx">$\mathcal{O}_X$</span> 与 <span class="mx">$\mathcal{O}_X^+$</span> 都是<strong>层</strong>；</p><p><strong>(ii)</strong> 每个点 <span class="mx">$x \in X$</span> 的赋值 <span class="mx">$f \mapsto |f(x)|$</span> 唯一地延拓到茎 <span class="mx">$\mathcal{O}_{X,x}$</span>；</p><p><strong>(iii)</strong> <span class="mx">$\mathcal{O}_X^+(U) = \{f \in \mathcal{O}_X(U) : \forall x \in U,\ |f(x)| \le 1\}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.rational-localization.html">有理开集上的局部化</a> + <a href="../nodes/prop.huber-subring-recovery.html">A⁺ 由谱决定</a> <a class="pf" href="../proofs/imp.adic-structure-sheaf.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.adic-gluing">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.adic-gluing.html">导出范畴按无穷范畴粘合</a><span class="an-en" lang="en">Gluing derived categories via infinity categories</span><code>thm.adic-gluing</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>白话：<strong>在 adic 空间上，「层」这件事要按无穷范畴来做，不能按普通层（阿贝尔范畴）做</strong>。原因很具体：把「在每个仿射开集上给出的导出范畴」沿开集粘起来时，阿贝尔层面的基变换不保持正合，粘不上；只有把同伦也留住（<span class="mx">$\infty$</span>-范畴层）才能粘。</p><p>设 <span class="mx">$X$</span> 是离散 adic 空间。把仿射开集 <span class="mx">$U = \operatorname{Spa}(A,A^+) \subseteq X$</span> 送到</p><div class="mx mx-d">$$D\bigl((A,A^+)_\blacksquare\bigr) \subset D(\operatorname{Cond}(A)),$$</div><p>这个对应定义了一个 <span class="mx">$X$</span> 上的 <strong><span class="mx">$\infty$</span>-范畴层</strong>（严格说：从仿射开集范畴到 <span class="mx">$\infty$</span>-范畴的函子，所有函子有左伴随）。取整体截面得</p><div class="mx mx-d">$$D\bigl((\mathcal{O}_X, \mathcal{O}_X^+)_\blacksquare\bigr),$$</div><p>取同伦范畴得到三角范畴，记作 <span class="mx">$D(\mathcal{O}_{X,\blacksquare})$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a> + <a href="../nodes/prop.analytic-base-change.html">解析环的 base change</a> <a class="pf" href="../proofs/imp.adic-gluing.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">5</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.huber-subring-recovery.html">imp.huber-subring-recovery</a> <span class="pf-rel"><a href="../nodes/def.adic-spectrum.html">adic 谱 Spa</a> <span class="op">+</span> <a href="../nodes/def.discrete-huber-pair.html">离散 Huber pair</a> <span class="op">⟹</span> <a href="../nodes/prop.huber-subring-recovery.html">A⁺ 由谱决定</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rational-localization.html">imp.rational-localization</a> <span class="pf-rel"><a href="../nodes/def.adic-spectrum.html">adic 谱 Spa</a> <span class="op">+</span> <a href="../nodes/prop.huber-subring-recovery.html">A⁺ 由谱决定</a> <span class="op">⟹</span> <a href="../nodes/prop.rational-localization.html">有理开集上的局部化</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.adic-structure-sheaf.html">imp.adic-structure-sheaf</a> <span class="pf-rel"><a href="../nodes/prop.rational-localization.html">有理开集上的局部化</a> <span class="op">+</span> <a href="../nodes/prop.huber-subring-recovery.html">A⁺ 由谱决定</a> <span class="op">⟹</span> <a href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.scheme-embeds-adic.html">imp.scheme-embeds-adic</a> <span class="pf-rel"><a href="../nodes/def.discrete-adic-space.html">离散 adic 空间</a> <span class="op">+</span> <a href="../nodes/prop.rational-localization.html">有理开集上的局部化</a> <span class="op">⟹</span> <a href="../nodes/prop.scheme-embeds-adic.html">概形嵌入 adic 空间</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.adic-gluing.html">imp.adic-gluing</a> <span class="pf-rel"><a href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a> <span class="op">+</span> <a href="../nodes/prop.analytic-base-change.html">解析环的 base change</a> <span class="op">⟹</span> <a href="../nodes/thm.adic-gluing.html">导出范畴按无穷范畴粘合</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cond.analytic.html">← 解析环与固态模</a><a href="./">目录 Atlas</a><a href="analytic.dual.html">相干对偶 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

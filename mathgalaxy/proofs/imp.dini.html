@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧性 + 单调 + 连续性 Dini 定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：一致收敛 + 连续（ε-δ 判据） + 紧 ⟹ Dini 定理。若 X=∅ 结论平凡；以下设 X 非空（ X≠∅ ）。 以 fn uparrow f 为例（ fn downarrow f 时对 -fn 用同样的论证）。给定 ε 0 。 对每个 x ∈ X ，由逐点单调收敛存在 nx…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.dini.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">imp.dini</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dini</code></p>
+  <h1>紧性 + 单调 + 连续性 <span class="mx">$\implies$</span> Dini 定理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/thm.dini.html">Dini 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="an-en" lang="en">Uniform convergence</span> <code>def.uniform-convergence</code>
+  <div class="an-stm"><p>沿用上面的记号。称 <span class="mx">$\{f_n\}$</span> <strong>一致收敛</strong>到 <span class="mx">$f$</span>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall n \ge N,\ \forall x \in X :\ |f_n(x) - f(x)| &lt; \varepsilon$$</div><p>记 <span class="mx">$f_n \rightrightarrows f$</span>。等价说法（用上确界）：</p><div class="mx mx-d">$$\sup_{x \in X} |f_n(x) - f(x)| \xrightarrow{\;n \to \infty\;} 0$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="an-en" lang="en">Continuous</span> <code>def.continuous</code>
+  <div class="an-stm"><p><strong>定理（<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 判据）</strong>：下面这个条件不是定义，而是度量连续性的判据；定义见 <a class="pn-xlink" data-xlink="def.metric-continuity" href="#" title="def.metric-continuity">度量空间的连续</a>，<span class="mx">$\mathbb{R}$</span> 上的度量见 <a class="pn-xlink" data-xlink="def.real-metric-space" href="#" title="def.real-metric-space">实数的度量</a>。 <span class="mx">$f : \mathbb{R} \to \mathbb{R}$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，当且仅当</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact.html">紧</a> <span class="an-en" lang="en">Compact</span> <code>def.compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>拓扑空间</strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong>开覆盖</strong>都有有限子覆盖：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p>子集 <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配子空间拓扑后是紧空间。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.dini.html">Dini 定理</a> <span class="an-en" lang="en">Dini's theorem</span> <code>thm.dini</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>紧</strong>度量空间，<span class="mx">$f_n : X \to \mathbb{R}$</span> 连续、<span class="mx">$f : X \to \mathbb{R}$</span> 连续，<span class="mx">$f_n \to f$</span> <strong>逐点</strong>收敛，且 <span class="mx">$\{f_n\}$</span> 单调（<span class="mx">$f_n \le f_{n+1}$</span> 或 <span class="mx">$f_n \ge f_{n+1}$</span> 对一切 <span class="mx">$n$</span> 成立）。则</p><div class="mx mx-d">$$f_n \rightrightarrows f$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$X=\emptyset$</span> 结论平凡；以下设 <span class="mx">$X$</span> 非空（<span class="mx">$X\ne\emptyset$</span>）。</p><p>以 <span class="mx">$f_n \uparrow f$</span> 为例（<span class="mx">$f_n \downarrow f$</span> 时对 <span class="mx">$-f_n$</span> 用同样的论证）。给定 <span class="mx">$\varepsilon &gt; 0$</span>。</p><ol><li value="1">对每个 <span class="mx">$x \in X$</span>，由逐点单调收敛存在 <span class="mx">$n_x$</span> 使 <span class="mx">$0 \le f(x) - f_{n_x}(x) &lt; \varepsilon$</span>（这里用到了「<span class="mx">$f_n(x)$</span> 单调递增地收敛到 <span class="mx">$f(x)$</span>」）。</li><li value="2">由 <span class="mx">$f$</span> 与 <span class="mx">$f_{n_x}$</span> 都连续，存在 <span class="mx">$x$</span> 的邻域 <span class="mx">$U_x$</span> 使 <span class="mx">$y \in U_x$</span> 时 <span class="mx">$|f(y) - f(x)| &lt; \varepsilon$</span> 且 <span class="mx">$|f_{n_x}(y) - f_{n_x}(x)| &lt; \varepsilon$</span>。</li></ol><p>合并：<span class="mx">$y \in U_x$</span> 时 <span class="mx">$f(y) - f_{n_x}(y) &lt; 3\varepsilon$</span>。</p><ol><li value="3"><span class="mx">$\{U_x\}_{x \in X}$</span> 是紧空间 <span class="mx">$X$</span> 的开覆盖，取出有限子覆盖 <span class="mx">$U_{x_1}, \ldots, U_{x_k}$</span>，令 <span class="mx">$N := \max\{n_{x_1}, \ldots, n_{x_k}\}$</span>。</li><li value="4">对任意 <span class="mx">$y \in X$</span>，<span class="mx">$y$</span> 落在某个 <span class="mx">$U_{x_j}$</span> 里；由<strong>单调性</strong> <span class="mx">$n \ge N \ge n_{x_j}$</span> 时 <span class="mx">$f_{n}(y) \ge f_{n_{x_j}}(y)$</span>，于是 <span class="mx">$f(y) - f_n(y) \le f(y) - f_{n_{x_j}}(y) &lt; 3\varepsilon$</span>。</li></ol><p>故 <span class="mx">$\sup_y |f(y) - f_n(y)| \le 3\varepsilon$</span> 对一切 <span class="mx">$n \ge N$</span> 成立，即 <span class="mx">$f_n \rightrightarrows f$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 4 步是<strong>单调性唯一</strong>出场的地方：它把「<span class="mx">$n = n_{x_j}$</span> 时误差小」升级成「一切 <span class="mx">$n \ge N$</span> 时误差小」。没有单调性，有限覆盖给出的只是一列互不相干的点。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dini">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.dini.html#e-imp.dini">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dini.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

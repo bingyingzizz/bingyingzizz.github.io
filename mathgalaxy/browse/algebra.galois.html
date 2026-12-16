@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Galois 理论（Galois Theory）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="Galois 理论 / Galois Theory：44 个概念。从「域扩张」到「五次方程没有根式解」的一条链：域扩张与次数 → 代数元与极小多项式 → 分裂域 → 正规 / 可分 → 伽罗瓦群 → 伽罗瓦扩张 → 伽罗瓦对应（基本定理）→ 根式可解 ⟺ 群可解 → 五次方程。核心是「域与群是同一张格子的两面」。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.galois.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">Galois 理论</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>Galois 理论 <span lang="en">Galois Theory</span></h1>
+  <p class="lede">从「域扩张」到「五次方程没有根式解」的一条链：域扩张与次数 → 代数元与极小多项式 → 分裂域 → 正规 / 可分 → 伽罗瓦群 → 伽罗瓦扩张 → 伽罗瓦对应（基本定理）→ 根式可解 ⟺ 群可解 → 五次方程。核心是「域与群是同一张格子的两面」。</p>
+  <p class="at-meta"><code>algebra.galois</code> · 44 个概念 concepts · 30 个证明页 proof pages ·
+    <a href="../#c=algebra.galois">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.field-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.field-extension.html">域扩张</a><span class="an-en" lang="en">Field extension</span><code>def.field-extension</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F \subseteq K$</span> 都是域，且 <span class="mx">$F$</span> 的运算就是 <span class="mx">$K$</span> 的运算在 <span class="mx">$F$</span> 上的限制。这时称 <span class="mx">$K$</span> 是 <span class="mx">$F$</span> 的一个<strong>扩域</strong>，记作 <span class="mx">$K/F$</span>（读作「<span class="mx">$K$</span> over <span class="mx">$F$</span>」）。</p><p>把 <span class="mx">$K$</span> 看成 <span class="mx">$F$</span> 上的<strong>向量空间</strong>（加法来自 <span class="mx">$K$</span>，纯量乘法就是 <span class="mx">$F$</span> 中的乘法），它的维数叫<strong>次数</strong>：</p><div class="mx mx-d">$$[K : F] := \dim_{F} K .$$</div><p><span class="mx">$[K:F] &lt; \infty$</span> 时叫<strong>有限扩张</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.vector-space.html">向量空间</a></p>
+</li>
+<li class="an" id="def.perfect-positive-char">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.perfect-positive-char.html">正特征完全域</a><span class="an-en" lang="en">Perfect fields in positive characteristic</span><code>def.perfect-positive-char</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设域 <span class="mx">$F$</span> 的特征为素数 <span class="mx">$p&gt;0$</span>。若 Frobenius 同态 <span class="mx">$x\mapsto x^p$</span> 满射，则称 <span class="mx">$F$</span> 为完全域。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.characteristic.html">域的特征</a> · <a href="../nodes/def.field.html">域</a></p>
+</li>
+<li class="an" id="lem.field-hom-injective">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.field-hom-injective.html">保单位域同态为单射</a><span class="an-en" lang="en">Field homomorphisms are injective</span><code>lem.field-hom-injective</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>任意保单位域同态 <span class="mx">$\varphi:F\to K$</span> 均为单射。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.group-hom-injective.html">群同态的单射判据</a> <a class="pf" href="../proofs/imp.mg4h1-field-hom-injective.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring-hom.html">环同态</a> · <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.group-hom.html">群同态、核与像</a></p>
+</li>
+<li class="an" id="def.algebraic-element">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.algebraic-element.html">代数元与极小多项式</a><span class="an-en" lang="en">Algebraic element</span><code>def.algebraic-element</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 是域扩张，<span class="mx">$\alpha \in K$</span>。称 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上<strong>代数</strong>，如果存在<strong>非零</strong>多项式 <span class="mx">$f \in F[x]$</span> 使</p><div class="mx mx-d">$$f(\alpha) = 0 ;$$</div><p>否则叫<strong>超越</strong>。</p><p>若 <span class="mx">$\alpha$</span> 代数，则集合 <span class="mx">$\{\, f \in F[x] : f(\alpha) = 0 \,\}$</span> 是 <span class="mx">$F[x]$</span> 的<strong>非零理想</strong>，它由唯一一个<strong>首一</strong>多项式 <span class="mx">$m_{\alpha}$</span> 生成，叫 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上的<strong>极小多项式</strong>；<span class="mx">$\deg m_{\alpha}$</span> 叫 <span class="mx">$\alpha$</span> 的<strong>次数</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.polynomial-ring.html">多项式环</a> · <a href="../nodes/def.field-extension.html">域扩张</a> · <a href="../nodes/def.ideal.html">理想</a></p>
+</li>
+<li class="an" id="def.compositum">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.compositum.html">复合域</a><span class="an-en" lang="en">Compositum of fields</span><code>def.compositum</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K_1,K_2$</span> 是域扩张 <span class="mx">$K/F$</span> 的中间域。复合域 <span class="mx">$K_1K_2$</span> 是 <span class="mx">$K$</span> 中包含 <span class="mx">$K_1,K_2$</span> 的最小子域。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a></p>
+</li>
+<li class="an" id="def.generated-field">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.generated-field.html">生成的中间域</a><span class="an-en" lang="en">Field generated by elements</span><code>def.generated-field</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 为域扩张，<span class="mx">$\alpha_1,\ldots,\alpha_n\in K$</span>。<span class="mx">$F(\alpha_1,\ldots,\alpha_n)$</span> 表示 <span class="mx">$K$</span> 中包含 <span class="mx">$F$</span> 与这些元素的最小子域。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a></p>
+</li>
+<li class="an" id="def.splitting-field">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.splitting-field.html">分裂域</a><span class="an-en" lang="en">Splitting field</span><code>def.splitting-field</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是域，<span class="mx">$f \in F[x]$</span> 是<strong>非零</strong>多项式。扩域 <span class="mx">$K/F$</span> 叫 <span class="mx">$f$</span> 的<strong>分裂域</strong>，如果</p><ul><li><span class="mx">$f$</span> 在 <span class="mx">$K[x]$</span> 中分解成<strong>一次因子</strong>的乘积：<span class="mx">$f = c\,(x - \alpha_{1})\cdots(x - \alpha_{n})$</span>，<span class="mx">$c \in F^{\times}$</span>；</li><li>且 <span class="mx">$K = F(\alpha_{1}, \ldots, \alpha_{n})$</span> —— 由这些根<strong>生成</strong>，不多不少。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.polynomial-ring.html">多项式环</a> · <a href="../nodes/def.field-extension.html">域扩张</a></p>
+</li>
+<li class="an" id="def.algebraic-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.algebraic-extension.html">代数扩张</a><span class="an-en" lang="en">Algebraic extension</span><code>def.algebraic-extension</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>域扩张 <span class="mx">$K/F$</span> 叫<strong>代数扩张</strong>，如果 <span class="mx">$K$</span> 中<strong>每一个</strong>元素在 <span class="mx">$F$</span> 上都是代数的；否则叫<strong>超越扩张</strong>。</p><p>有限扩张一定是代数的：若 <span class="mx">$[K:F] = n &lt; \infty$</span>，取 <span class="mx">$0 \ne \alpha \in K$</span>，则 <span class="mx">$1, \alpha, \ldots, \alpha^{n}$</span> 这 <span class="mx">$n+1$</span> 个向量在 <span class="mx">$n$</span> 维空间里<strong>必线性相关</strong>，给出一个以 <span class="mx">$\alpha$</span> 为根的非零多项式。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a></p>
+</li>
+<li class="an" id="def.galois-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.galois-group.html">伽罗瓦群</a><span class="an-en" lang="en">Galois group</span><code>def.galois-group</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 是域扩张。<span class="mx">$K$</span> 的<strong><span class="mx">$F$</span>-自同构</strong>指域同构 <span class="mx">$\sigma : K \to K$</span> 且 <span class="mx">$\sigma|_{F} = \mathrm{id}_{F}$</span>。它们全体在复合下构成一个群，记</p><div class="mx mx-d">$$\operatorname{Gal}(K/F) := \operatorname{Aut}_{F}(K).$$</div><p>对多项式 <span class="mx">$f \in F[x]$</span>，常记 <span class="mx">$\operatorname{Gal}(f) := \operatorname{Gal}(K/F)$</span>，其中 <span class="mx">$K$</span> 是 <span class="mx">$f$</span> 的分裂域。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a> · <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.splitting-field.html">分裂域</a></p>
+</li>
+<li class="an" id="def.relative-algebraic-closure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.relative-algebraic-closure.html">相对代数闭包</a><span class="an-en" lang="en">Relative algebraic closure</span><code>def.relative-algebraic-closure</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 为域扩张。<span class="mx">$K$</span> 中在 <span class="mx">$F$</span> 上代数的元素组成的集合称为 <span class="mx">$F$</span> 在 <span class="mx">$K$</span> 中的相对代数闭包。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> · <a href="../nodes/def.field-extension.html">域扩张</a></p>
+</li>
+<li class="an" id="def.separable-element">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.separable-element.html">可分代数元</a><span class="an-en" lang="en">Separable element</span><code>def.separable-element</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 为域扩张，<span class="mx">$\alpha\in K$</span> 在 <span class="mx">$F$</span> 上代数。若其在 <span class="mx">$F$</span> 上的极小多项式在分裂域中无重根，则称 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上可分。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> · <a href="../nodes/def.splitting-field.html">分裂域</a></p>
+</li>
+<li class="an" id="lem.splitting-field-same-ambient">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.splitting-field-same-ambient.html">共同扩张内分裂域唯一</a><span class="an-en" lang="en">Uniqueness of splitting fields in a common extension</span><code>lem.splitting-field-same-ambient</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 为域扩张，<span class="mx">$f\in F[X]$</span> 非常数。若中间域 <span class="mx">$E,E^{\prime}$</span> 都是 <span class="mx">$f$</span> 在 <span class="mx">$F$</span> 上的分裂域，则 <span class="mx">$E=E^{\prime}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.splitting-field.html">分裂域</a> <a class="pf" href="../proofs/imp.mg4h1-splitting-field-same-ambient.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.generated-field.html">生成的中间域</a> · <a href="../nodes/def.field-extension.html">域扩张</a></p>
+</li>
+<li class="an" id="thm.multiple-root-gcd">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a><span class="an-en" lang="en">Repeated-root criterion via the greatest common divisor</span><code>thm.multiple-root-gcd</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 为域且 <span class="mx">$0\ne f\in F[X]$</span>。则 <span class="mx">$f$</span> 在分裂域中有重根当且仅当 <span class="mx">$\gcd(f,f^{\prime})\ne1$</span>，其中最大公因式取首一形式。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.division-algorithm.html">带余除法</a> <a class="pf" href="../proofs/imp.mg4h1-multiple-root-gcd.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.polynomial-ring.html">多项式环</a> · <a href="../nodes/def.splitting-field.html">分裂域</a></p>
+</li>
+<li class="an" id="cor.irreducible-inseparable">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.irreducible-inseparable.html">不可约多项式的重根判据</a><span class="an-en" lang="en">Inseparability criterion for irreducible polynomials</span><code>cor.irreducible-inseparable</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 为域，<span class="mx">$f\in F[X]$</span> 为非常数不可约多项式。则 <span class="mx">$f$</span> 有重根当且仅当其形式导数 <span class="mx">$f^{\prime}=0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a> <a class="pf" href="../proofs/imp.mg4h1-irreducible-inseparable.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.polynomial-ring.html">多项式环</a></p>
+</li>
+<li class="an" id="def.fixed-field">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.fixed-field.html">不动域</a><span class="an-en" lang="en">Fixed field</span><code>def.fixed-field</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$L/K$</span> 是域扩张，<span class="mx">$H \le \operatorname{Aut}(L/K)$</span> 是 <span class="mx">$K$</span>-自同构群的子群。集合 <span class="mx">$L^{H} := \{\, x \in L : \sigma(x) = x \ \text{for all } \sigma \in H \,\}$</span> 称为 <span class="mx">$H$</span> 的<strong>不动域</strong>（fixed field）。它是 <span class="mx">$L$</span> 的子域，且 <span class="mx">$K \subseteq L^{H} \subseteq L$</span>。</p><p>在有限 Galois 扩张的 Galois 对应中，<span class="mx">$H \mapsto L^{H}$</span> 与中间域 <span class="mx">$M \mapsto \operatorname{Gal}(L/M)$</span> 互为逆映射（见 <a class="pn-xlink" data-xlink="thm.galois-correspondence" href="#" title="thm.galois-correspondence">伽罗瓦基本定理</a>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.galois-group.html">伽罗瓦群</a> · <a href="../nodes/def.field.html">域</a></p>
+</li>
+<li class="an" id="def.normal-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.normal-extension.html">正规扩张</a><span class="an-en" lang="en">Normal extension</span><code>def.normal-extension</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>代数扩张 <span class="mx">$K/F$</span> 叫<strong>正规</strong>（normal），如果 <span class="mx">$F[x]$</span> 中每个<strong>不可约</strong>多项式只要在 <span class="mx">$K$</span> 中有一个根，就<strong>在 <span class="mx">$K$</span> 中分裂</strong>（全部根都在 <span class="mx">$K$</span> 里）。</p><p>等价说法：<span class="mx">$K$</span> 是 <span class="mx">$F[x]$</span> 中<strong>某一族</strong>多项式的分裂域。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebraic-extension.html">代数扩张</a> · <a href="../nodes/def.splitting-field.html">分裂域</a></p>
+</li>
+<li class="an" id="def.separable-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.separable-extension.html">可分扩张</a><span class="an-en" lang="en">Separable extension</span><code>def.separable-extension</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>代数扩张 <span class="mx">$K/F$</span> 叫<strong>可分</strong>（separable），如果每个 <span class="mx">$\alpha \in K$</span> 的极小多项式 <span class="mx">$m_{\alpha}$</span> 在其分裂域中<strong>没有重根</strong>（等价地：<span class="mx">$m_{\alpha}$</span> 与它的形式导数 <span class="mx">$m_{\alpha}'$</span> 互素）。</p><p><strong>特征 0 的域上，一切代数扩张都自动可分。</strong></p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> · <a href="../nodes/def.characteristic.html">域的特征</a> · <a href="../nodes/def.algebraic-extension.html">代数扩张</a></p>
+</li>
+<li class="an" id="lem.isomorphism-extension">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.isomorphism-extension.html">同构延拓</a><span class="an-en" lang="en">Isomorphism extension</span><code>lem.isomorphism-extension</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\sigma:F\to F'$</span> 是域同构，<span class="mx">$p\in F[x]$</span> 不可约，<span class="mx">$p^{\sigma}\in F'[x]$</span> 是系数逐项取 <span class="mx">$\sigma$</span> 的像所得多项式。若 <span class="mx">$\alpha$</span> 是 <span class="mx">$p$</span> 在 <span class="mx">$F$</span> 的扩域中的根，<span class="mx">$\alpha'$</span> 是 <span class="mx">$p^{\sigma}$</span> 在 <span class="mx">$F'$</span> 的扩域中的根，则 <span class="mx">$\sigma$</span> 唯一地延拓为域同构 <span class="mx">$\tilde\sigma:F(\alpha)\to F'(\alpha')$</span>，且 <span class="mx">$\tilde\sigma(\alpha)=\alpha'$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.field-extension.html">域扩张</a> + <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> + <a href="../nodes/def.quotient-ring.html">商环</a> + <a href="../nodes/def.polynomial-ring.html">多项式环</a> <a class="pf" href="../proofs/imp.isomorphism-extension.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.finite-field-cardinality">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a><span class="an-en" lang="en">Cardinalities of finite fields</span><code>thm.finite-field-cardinality</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F$</span> 为有限域，则 <span class="mx">$\operatorname{char}F=p$</span> 为素数，且 <span class="mx">$|F|=p^{[F:\mathbb F_p]}$</span>。 更一般地，若 <span class="mx">$E/F$</span> 为有限域扩张（<span class="mx">$F,E$</span> 均为有限域），则 <span class="mx">$|E|=|F|^{[E:F]}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.characteristic.html">域的特征</a> + <a href="../nodes/thm.dimension.html">维数良定义</a> + <a href="../nodes/def.vs.html">线性无关与基</a> <a class="pf" href="../proofs/imp.mg4h1-finite-field-cardinality.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a> · <a href="../nodes/def.field.html">域</a></p>
+</li>
+<li class="an" id="thm.splitting-field-exists">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.splitting-field-exists.html">分裂域存在</a><span class="an-en" lang="en">Splitting field existence</span><code>thm.splitting-field-exists</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是域、<span class="mx">$f\in F[x]$</span> 非零，<span class="mx">$n=\deg f$</span>。则 <span class="mx">$f$</span> 在 <span class="mx">$F$</span> 上有分裂域 <span class="mx">$K$</span>，且 <span class="mx">$[K:F]\le n!$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.splitting-field.html">分裂域</a> + <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> + <a href="../nodes/def.quotient-ring.html">商环</a> + <a href="../nodes/def.polynomial-ring.html">多项式环</a> + <a href="../nodes/def.field-extension.html">域扩张</a> <a class="pf" href="../proofs/imp.splitting-field-exists.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.tower-degree">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.tower-degree.html">有限扩张的塔式次数公式</a><span class="an-en" lang="en">Tower law for finite field extensions</span><code>thm.tower-degree</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F\subseteq E\subseteq K$</span> 且 <span class="mx">$E/F,K/E$</span> 有限，则 <span class="mx">$[K:F]=[K:E][E:F]$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.vs.html">线性无关与基</a> + <a href="../nodes/thm.dimension.html">维数良定义</a> <a class="pf" href="../proofs/imp.mg4h1-tower-degree-support.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a></p>
+</li>
+<li class="an" id="cor.finite-field-separable">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.finite-field-separable.html">有限域扩张可分</a><span class="an-en" lang="en">Finite fields have separable extensions</span><code>cor.finite-field-separable</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>有限域之间的有限扩张都是可分扩张。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a> + <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a> + <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> + <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> <a class="pf" href="../proofs/imp.mg4h1-finite-field-separable.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.separable-extension.html">可分扩张</a> · <a href="../nodes/def.separable-element.html">可分代数元</a></p>
+</li>
+<li class="an" id="def.galois-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.galois-extension.html">伽罗瓦扩张</a><span class="an-en" lang="en">Galois extension</span><code>def.galois-extension</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>有限扩张 <span class="mx">$K/F$</span> 叫<strong>伽罗瓦扩张</strong>，如果它<strong>同时</strong>是正规的（<a class="pn-xlink" data-xlink="def.normal-extension" href="#" title="def.normal-extension">正规扩张</a>）与可分的（<a class="pn-xlink" data-xlink="def.separable-extension" href="#" title="def.separable-extension">可分扩张</a>）。</p><p>等价条件（任一）：</p><ul><li><span class="mx">$|\operatorname{Gal}(K/F)| = [K:F]$</span>；</li><li><span class="mx">$F = K^{\operatorname{Gal}(K/F)}$</span>（被群固定的元素只有 <span class="mx">$F$</span> 自己）；</li><li><span class="mx">$K$</span> 是某个<strong>可分</strong>多项式在 <span class="mx">$F$</span> 上的分裂域。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-extension.html">正规扩张</a> · <a href="../nodes/def.separable-extension.html">可分扩张</a> · <a href="../nodes/def.galois-group.html">伽罗瓦群</a></p>
+</li>
+<li class="an" id="thm.normal-splitting">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.normal-splitting.html">有限正规扩张的分裂域刻画</a><span class="an-en" lang="en">Finite normal extensions as splitting fields</span><code>thm.normal-splitting</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>有限域扩张 <span class="mx">$K/F$</span> 正规当且仅当 <span class="mx">$K$</span> 是某个非零多项式 <span class="mx">$f\in F[X]$</span> 在 <span class="mx">$F$</span> 上的分裂域。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.normal-extension.html">正规扩张</a> + <a href="../nodes/def.vs.html">线性无关与基</a> <a class="pf" href="../proofs/imp.mg4h1-normal-splitting.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a> · <a href="../nodes/def.splitting-field.html">分裂域</a> · <a href="../nodes/def.generated-field.html">生成的中间域</a></p>
+</li>
+<li class="an" id="thm.simple-algebraic-degree">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a><span class="an-en" lang="en">Degree of a simple algebraic extension</span><code>thm.simple-algebraic-degree</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上代数，<span class="mx">$m=m_{\alpha,F}$</span> 为首一极小多项式，则 <span class="mx">$[F(\alpha):F]=\deg m$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> + <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> + <a href="../nodes/thm.division-algorithm.html">带余除法</a> + <a href="../nodes/prop.prime-ideal.html">素理想与极大理想</a> <a class="pf" href="../proofs/imp.mg4h1-simple-algebraic-degree-support.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a> · <a href="../nodes/def.generated-field.html">生成的中间域</a> · <a href="../nodes/def.vs.html">线性无关与基</a> · <a href="../nodes/def.polynomial-ring.html">多项式环</a></p>
+</li>
+<li class="an" id="thm.splitting-field-unique">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.splitting-field-unique.html">分裂域唯一</a><span class="an-en" lang="en">Splitting field uniqueness</span><code>thm.splitting-field-unique</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\sigma:F\to F'$</span> 是域同构，<span class="mx">$f\in F[x]$</span> 非零，<span class="mx">$f^{\sigma}$</span> 是系数像，<span class="mx">$K/F$</span> 与 <span class="mx">$K'/F'$</span> 分别是 <span class="mx">$f$</span> 与 <span class="mx">$f^{\sigma}$</span> 的分裂域。则 <span class="mx">$\sigma$</span> 可延拓为域同构 <span class="mx">$K\to K'$</span>；特别地，<span class="mx">$f$</span> 在 <span class="mx">$F$</span> 上的任意两个分裂域是 <span class="mx">$F$</span>-同构的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.splitting-field-exists.html">分裂域存在</a> + <a href="../nodes/lem.isomorphism-extension.html">同构延拓</a> + <a href="../nodes/def.splitting-field.html">分裂域</a> + <a href="../nodes/def.field-extension.html">域扩张</a> <a class="pf" href="../proofs/imp.splitting-field-unique.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.compositum-degree">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a><span class="an-en" lang="en">Degree bound for composita</span><code>cor.compositum-degree</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K_1,K_2$</span> 为共同扩张 <span class="mx">$K/F$</span> 的有限中间扩张，则 <span class="mx">$[K_1K_2:F]\le[K_1:F][K_2:F]$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a> + <a href="../nodes/def.vs.html">线性无关与基</a> <a class="pf" href="../proofs/imp.mg4h1-compositum-degree.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compositum.html">复合域</a> · <a href="../nodes/def.field-extension.html">域扩张</a></p>
+</li>
+<li class="an" id="cor.normal-upstairs">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.normal-upstairs.html">正规扩张扩大基域仍正规</a><span class="an-en" lang="en">Normality over an intermediate field</span><code>cor.normal-upstairs</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 为有限正规扩张，<span class="mx">$E$</span> 为中间域，则 <span class="mx">$K/E$</span> 正规。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.normal-splitting.html">有限正规扩张的分裂域刻画</a> <a class="pf" href="../proofs/imp.mg4h1-normal-upstairs.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-extension.html">正规扩张</a> · <a href="../nodes/def.field-extension.html">域扩张</a> · <a href="../nodes/def.splitting-field.html">分裂域</a></p>
+</li>
+<li class="an" id="def.abelian-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.abelian-extension.html">Abel 扩张</a><span class="an-en" lang="en">Abelian extension</span><code>def.abelian-extension</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>有限 Galois 扩张 <span class="mx">$K/F$</span> 称为 Abel 扩张，若其 Galois 群为 Abel 群。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.galois-extension.html">伽罗瓦扩张</a> · <a href="../nodes/def.galois-group.html">伽罗瓦群</a> · <a href="../nodes/def.abelian-group.html">阿贝尔群</a></p>
+</li>
+<li class="an" id="def.cyclic-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cyclic-extension.html">循环扩张</a><span class="an-en" lang="en">Cyclic extension</span><code>def.cyclic-extension</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>有限 Galois 扩张 <span class="mx">$K/F$</span> 称为循环扩张，若 <span class="mx">$\operatorname{Gal}(K/F)$</span> 为循环群。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.galois-extension.html">伽罗瓦扩张</a> · <a href="../nodes/def.galois-group.html">伽罗瓦群</a> · <a href="../nodes/def.cyclic-group.html">循环群</a></p>
+</li>
+<li class="an" id="lem.minimal-polynomial-base-change">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.minimal-polynomial-base-change.html">扩大基域后的极小多项式</a><span class="an-en" lang="en">Minimal polynomials under extension of the base field</span><code>lem.minimal-polynomial-base-change</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F\subseteq E\subseteq K$</span> 为域，<span class="mx">$\alpha\in K$</span> 在 <span class="mx">$F$</span> 上代数，则 <span class="mx">$\alpha$</span> 在 <span class="mx">$E$</span> 上代数，且 <span class="mx">$m_{\alpha,E}\mid m_{\alpha,F}$</span> 于 <span class="mx">$E[X]$</span>，特别地 <span class="mx">$[E(\alpha):E]\le[F(\alpha):F]$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> + <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> <a class="pf" href="../proofs/imp.mg4h1-minimal-polynomial-base-change.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a></p>
+</li>
+<li class="an" id="thm.finite-field-existence">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.finite-field-existence.html">有限域的存在与唯一性</a><span class="an-en" lang="en">Existence and uniqueness of finite fields</span><code>thm.finite-field-existence</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>对每个素数 <span class="mx">$p$</span> 与整数 <span class="mx">$n\ge1$</span>，存在唯一到同构的 <span class="mx">$p^n$</span> 元域 <span class="mx">$\mathbb F_{p^n}$</span>；它是 <span class="mx">$X^{p^n}-X$</span> 在 <span class="mx">$\mathbb F_p$</span> 上的分裂域。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.splitting-field-exists.html">分裂域存在</a> + <a href="../nodes/thm.splitting-field-unique.html">分裂域唯一</a> + <a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a> + <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a> + <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> + <a href="../nodes/thm.binomial.html">二项式定理</a> <a class="pf" href="../proofs/imp.mg4h1-finite-field-existence.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.characteristic.html">域的特征</a> · <a href="../nodes/def.field.html">域</a></p>
+</li>
+<li class="an" id="thm.galois-correspondence">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a><span class="an-en" lang="en">Fundamental theorem of Galois theory</span><code>thm.galois-correspondence</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 是<strong>有限伽罗瓦扩张</strong>，<span class="mx">$G = \operatorname{Gal}(K/F)$</span>。则</p><ul><li>映射 <span class="mx">$E \mapsto \operatorname{Gal}(K/E)$</span> 给出「中间域 <span class="mx">$F \subseteq E \subseteq K$</span>」与「<span class="mx">$G$</span> 的子群」之间的<strong>反序双射</strong></li></ul><p>（<span class="mx">$E_{1} \subseteq E_{2} \iff \operatorname{Gal}(K/E_{1}) \supseteq \operatorname{Gal}(K/E_{2})$</span>）；</p><ul><li><span class="mx">$[K:E] = |\operatorname{Gal}(K/E)|$</span>，且 <span class="mx">$[E:F] = [G : \operatorname{Gal}(K/E)]$</span>；</li><li><span class="mx">$E/F$</span> 是<strong>正规</strong>扩张 <span class="mx">$\iff \operatorname{Gal}(K/E) \trianglelefteq G$</span>；此时</li></ul><div class="mx mx-d">$$\operatorname{Gal}(E/F) \;\cong\; G \big/ \operatorname{Gal}(K/E).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <a class="pf" href="../proofs/dep.lagrange-correspondence.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.galois-extension.html">伽罗瓦扩张</a> + <a href="../nodes/def.galois-group.html">伽罗瓦群</a> + <a href="../nodes/def.fixed-field.html">不动域</a> + <a href="../nodes/def.separable-extension.html">可分扩张</a> + <a href="../nodes/def.normal-subgroup.html">正规子群</a> + <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <a class="pf" href="../proofs/imp.galois-correspondence.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.galois-extension.html">伽罗瓦扩张</a> · <a href="../nodes/def.galois-group.html">伽罗瓦群</a> · <a href="../nodes/def.normal-subgroup.html">正规子群</a> · <a href="../nodes/def.fixed-field.html">不动域</a></p>
+</li>
+<li class="an" id="thm.finite-extension-characterization">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a><span class="an-en" lang="en">Characterization of finite field extensions</span><code>thm.finite-extension-characterization</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>域扩张 <span class="mx">$K/F$</span> 有限当且仅当其为有限生成的代数扩张。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> + <a href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a> + <a href="../nodes/thm.dimension.html">维数良定义</a> <a class="pf" href="../proofs/imp.mg4h1-finite-extension-characterization.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebraic-extension.html">代数扩张</a> · <a href="../nodes/def.generated-field.html">生成的中间域</a> · <a href="../nodes/def.field-extension.html">域扩张</a> · <a href="../nodes/def.vs.html">线性无关与基</a></p>
+</li>
+<li class="an" id="thm.finite-field-subfield">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.finite-field-subfield.html">有限域的子域判据</a><span class="an-en" lang="en">Subfields of finite fields</span><code>thm.finite-field-subfield</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 为素数，<span class="mx">$m,n\ge1$</span>。存在保单位域嵌入 <span class="mx">$\mathbb F_{p^m}\hookrightarrow\mathbb F_{p^n}$</span> 当且仅当 <span class="mx">$m\mid n$</span>；此时像为唯一的 <span class="mx">$p^m$</span> 元子域。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.finite-field-existence.html">有限域的存在与唯一性</a> + <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a> + <a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a> + <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <a class="pf" href="../proofs/imp.mg4h1-finite-field-subfield.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a> · <a href="../nodes/def.characteristic.html">域的特征</a></p>
+</li>
+<li class="an" id="cor.algebraic-elements-closed">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.algebraic-elements-closed.html">代数元对四则运算封闭</a><span class="an-en" lang="en">Algebraic elements are closed under field operations</span><code>cor.algebraic-elements-closed</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 为域扩张，<span class="mx">$\alpha,\beta\in K$</span> 在 <span class="mx">$F$</span> 上代数。则 <span class="mx">$\alpha\pm\beta,\alpha\beta$</span> 在 <span class="mx">$F$</span> 上代数；若 <span class="mx">$\beta\ne0$</span>，则 <span class="mx">$\alpha/\beta$</span> 亦在 <span class="mx">$F$</span> 上代数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> + <a href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a> + <a href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a> <a class="pf" href="../proofs/imp.mg4h1-algebraic-elements-closed.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.generated-field.html">生成的中间域</a> · <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a></p>
+</li>
+<li class="an" id="prop.algebraic-transitivity">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.algebraic-transitivity.html">代数扩张的传递性</a><span class="an-en" lang="en">Transitivity of algebraic extensions</span><code>prop.algebraic-transitivity</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F\subseteq E\subseteq K$</span> 为域，若 <span class="mx">$K/E$</span> 与 <span class="mx">$E/F$</span> 都是代数扩张，则 <span class="mx">$K/F$</span> 是代数扩张。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a> + <a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> + <a href="../nodes/thm.tower-degree.html">有限扩张的塔式次数公式</a> <a class="pf" href="../proofs/imp.mg4h1-algebraic-transitivity.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.algebraic-extension.html">代数扩张</a> · <a href="../nodes/def.generated-field.html">生成的中间域</a></p>
+</li>
+<li class="an" id="thm.finite-field-galois">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.finite-field-galois.html">有限域扩张的 Galois 群</a><span class="an-en" lang="en">Galois group of a finite field extension</span><code>thm.finite-field-galois</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$q$</span> 为素数幂，<span class="mx">$n\ge1$</span>，将 <span class="mx">$\mathbb F_q$</span> 视为 <span class="mx">$\mathbb F_{q^n}$</span> 中唯一的 <span class="mx">$q$</span> 元子域。则 <span class="mx">$\operatorname{Gal}(\mathbb F_{q^n}/\mathbb F_q)$</span> 是由 <span class="mx">$x\mapsto x^q$</span> 生成的 <span class="mx">$n$</span> 阶循环群。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.finite-field-subfield.html">有限域的子域判据</a> + <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a> + <a href="../nodes/cor.finite-field-separable.html">有限域扩张可分</a> + <a href="../nodes/thm.normal-splitting.html">有限正规扩张的分裂域刻画</a> + <a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a> <a class="pf" href="../proofs/imp.mg4h1-finite-field-galois.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.galois-extension.html">伽罗瓦扩张</a> · <a href="../nodes/def.galois-group.html">伽罗瓦群</a> · <a href="../nodes/def.cyclic-group.html">循环群</a></p>
+</li>
+<li class="an" id="prop.relative-algebraic-closure-field">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.relative-algebraic-closure-field.html">相对代数闭包是中间域</a><span class="an-en" lang="en">The relative algebraic closure is an intermediate field</span><code>prop.relative-algebraic-closure-field</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 为域扩张。<span class="mx">$F$</span> 在 <span class="mx">$K$</span> 中的相对代数闭包是 <span class="mx">$K/F$</span> 的中间域。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/cor.algebraic-elements-closed.html">代数元对四则运算封闭</a> <a class="pf" href="../proofs/imp.mg4h1-relative-algebraic-closure-field.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.relative-algebraic-closure.html">相对代数闭包</a> · <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> · <a href="../nodes/def.field-extension.html">域扩张</a></p>
+</li>
+<li class="an" id="def.algebraically-closed">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.algebraically-closed.html">代数闭域</a><span class="an-en" lang="en">Algebraically closed field</span><code>def.algebraically-closed</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>域 <span class="mx">$K$</span> 叫<strong>代数闭</strong>的，如果 <span class="mx">$K[x]$</span> 中每个<strong>非常数</strong>多项式都在 <span class="mx">$K[x]$</span> 中分解成一次因子的乘积（等价地：每个非常数 <span class="mx">$f \in K[x]$</span> 在 <span class="mx">$K$</span> 中有根）。</p><p>若 <span class="mx">$\overline{F}/F$</span> 是代数扩张且 <span class="mx">$\overline{F}$</span> 代数闭，则称 <span class="mx">$\overline{F}$</span> 是 <span class="mx">$F$</span> 的<strong>代数闭包</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field-extension.html">域扩张</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.roots-of-unity">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.roots-of-unity.html">单位根</a><span class="an-en" lang="en">Roots of unity</span><code>def.roots-of-unity</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n \ge 1$</span>。多项式 <span class="mx">$x^{n} - 1$</span> 在 <span class="mx">$\mathbb{C}$</span> 中的根叫 <strong><span class="mx">$n$</span> 次单位根</strong>：</p><p><span class="mx">$\mu_{n} := \{\, \zeta \in \mathbb{C} : \zeta^{n} = 1 \,\} = \{\, e^{2\pi i k/n} : k = 0, 1, \ldots, n-1 \,\}.$</span></p><p>它在乘法下构成一个 <span class="mx">$n$</span> 阶<strong>循环群</strong>。其中<strong>本原</strong>的那些（阶恰为 <span class="mx">$n$</span>）有 <span class="mx">$\varphi(n)$</span> 个，以它们为根的首一多项式</p><p><span class="mx">$\Phi_{n}(x) := \prod_{\zeta \text{ 本原}} (x - \zeta)$</span></p><p>叫<strong>第 <span class="mx">$n$</span> 个分圆多项式</strong>，它整系数、不可约（Gauss），且 <span class="mx">$x^{n} - 1 = \prod_{d \mid n} \Phi_{d}(x)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.cyclic-group.html">循环群</a> · <a href="../nodes/def.polynomial-ring.html">多项式环</a> · <a href="../nodes/def.euler-phi.html">Euler 函数</a></p>
+</li>
+<li class="an" id="def.algebraic-closure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.algebraic-closure.html">代数闭包</a><span class="an-en" lang="en">Algebraic closure</span><code>def.algebraic-closure</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域。域扩张 <span class="mx">$\bar K / K$</span> 称为 <span class="mx">$K$</span> 的<strong>代数闭包</strong>，若</p><ol><li value="1"><span class="mx">$\bar K$</span> 是<strong>代数闭</strong>的（每个非常数多项式在 <span class="mx">$\bar K$</span> 中有根，见 <a class="pn-xlink" data-xlink="def.algebraically-closed" href="#" title="def.algebraically-closed">代数闭域</a>）；</li><li value="2"><span class="mx">$\bar K / K$</span> 是<strong>代数扩张</strong>（每个元素都是 <span class="mx">$K$</span> 上某个非零多项式的根）。</li></ol><p>在 Zorn 引理下，每个域都有代数闭包；并且任意两个代数闭包之间存在 <span class="mx">$K$</span>-同构（在同构意义下唯一）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.algebraically-closed.html">代数闭域</a></p>
+</li>
+<li class="an" id="thm.radical-solvable">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a><span class="an-en" lang="en">Solvable by radicals</span><code>thm.radical-solvable</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是<strong>特征 0</strong> 的域，<span class="mx">$f \in F[x]$</span> 非零，<span class="mx">$K$</span> 是 <span class="mx">$f$</span> 的分裂域。则</p><p><span class="mx">$f$</span> 的根可以用<strong>根式</strong>（四则运算与开 <span class="mx">$n$</span> 次方）从 <span class="mx">$F$</span> 的元素表示出来 <span class="mx">$\iff$</span> <span class="mx">$\operatorname{Gal}(K/F)$</span> 是<strong>可解群</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> <a class="pf" href="../proofs/dep.solvablequotients-radical.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a> + <a href="../nodes/def.solvable-group.html">可解群</a> + <a href="../nodes/prop.sn-solvable.html">对称群的可解性</a> + <a href="../nodes/def.galois-extension.html">伽罗瓦扩张</a> + <a href="../nodes/def.roots-of-unity.html">单位根</a> + <a href="../nodes/thm.cayley-hamilton.html">Cayley–Hamilton 定理</a> <a class="pf" href="../proofs/imp.radical-solvable.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a> + <a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> <a class="pf" href="../proofs/dep.correspondence-radical.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.galois-group.html">伽罗瓦群</a> · <a href="../nodes/def.solvable-group.html">可解群</a> · <a href="../nodes/def.splitting-field.html">分裂域</a> · <a href="../nodes/def.roots-of-unity.html">单位根</a></p>
+</li>
+<li class="an" id="thm.quintic-unsolvable">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.quintic-unsolvable.html">五次方程没有根式解</a><span class="an-en" lang="en">Insolubility of the quintic</span><code>thm.quintic-unsolvable</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>存在有理系数的五次多项式 <span class="mx">$f \in \mathbb{Q}[x]$</span>，它的根<strong>不能</strong>用四则运算与开方从 <span class="mx">$\mathbb{Q}$</span> 的元素表示；更准确地说，<span class="mx">$\operatorname{Gal}(f) \cong S_{5}$</span>，而 <span class="mx">$S_{5}$</span> 不可解。</p><p>因此<strong>不存在</strong>用根式写出一般五次方程根的通用公式（Abel–Ruffini，1824）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a> <a class="pf" href="../proofs/dep.radical-quintic.html" title="证明 · proof">⊢</a> · <a href="../nodes/prop.sn-solvable.html">对称群的可解性</a> + <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a> <a class="pf" href="../proofs/dep.snsolvable-quintic.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a> + <a href="../nodes/prop.sn-solvable.html">对称群的可解性</a> + <a href="../nodes/def.galois-group.html">伽罗瓦群</a> + <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <a class="pf" href="../proofs/imp.quintic-unsolvable.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.solvable-group.html">可解群</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">30</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.lagrange-correspondence.html">dep.lagrange-correspondence</a> <span class="pf-rel"><a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.solvablequotients-radical.html">dep.solvablequotients-radical</a> <span class="pf-rel"><a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> <span class="op">⟹</span> <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.radical-quintic.html">dep.radical-quintic</a> <span class="pf-rel"><a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a> <span class="op">⟹</span> <a href="../nodes/thm.quintic-unsolvable.html">五次方程没有根式解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.snsolvable-quintic.html">dep.snsolvable-quintic</a> <span class="pf-rel"><a href="../nodes/prop.sn-solvable.html">对称群的可解性</a> <span class="op">+</span> <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a> <span class="op">⟹</span> <a href="../nodes/thm.quintic-unsolvable.html">五次方程没有根式解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.isomorphism-extension.html">imp.isomorphism-extension</a> <span class="pf-rel"><a href="../nodes/def.field-extension.html">域扩张</a> <span class="op">+</span> <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <span class="op">+</span> <a href="../nodes/def.quotient-ring.html">商环</a> <span class="op">+</span> <a href="../nodes/def.polynomial-ring.html">多项式环</a> <span class="op">⟹</span> <a href="../nodes/lem.isomorphism-extension.html">同构延拓</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.splitting-field-exists.html">imp.splitting-field-exists</a> <span class="pf-rel"><a href="../nodes/def.splitting-field.html">分裂域</a> <span class="op">+</span> <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <span class="op">+</span> <a href="../nodes/def.quotient-ring.html">商环</a> <span class="op">+</span> <a href="../nodes/def.polynomial-ring.html">多项式环</a> <span class="op">+</span> <a href="../nodes/def.field-extension.html">域扩张</a> <span class="op">⟹</span> <a href="../nodes/thm.splitting-field-exists.html">分裂域存在</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.splitting-field-unique.html">imp.splitting-field-unique</a> <span class="pf-rel"><a href="../nodes/thm.splitting-field-exists.html">分裂域存在</a> <span class="op">+</span> <a href="../nodes/lem.isomorphism-extension.html">同构延拓</a> <span class="op">+</span> <a href="../nodes/def.splitting-field.html">分裂域</a> <span class="op">+</span> <a href="../nodes/def.field-extension.html">域扩张</a> <span class="op">⟹</span> <a href="../nodes/thm.splitting-field-unique.html">分裂域唯一</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.galois-correspondence.html">imp.galois-correspondence</a> <span class="pf-rel"><a href="../nodes/def.galois-extension.html">伽罗瓦扩张</a> <span class="op">+</span> <a href="../nodes/def.galois-group.html">伽罗瓦群</a> <span class="op">+</span> <a href="../nodes/def.fixed-field.html">不动域</a> <span class="op">+</span> <a href="../nodes/def.separable-extension.html">可分扩张</a> <span class="op">+</span> <a href="../nodes/def.normal-subgroup.html">正规子群</a> <span class="op">+</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.radical-solvable.html">imp.radical-solvable</a> <span class="pf-rel"><a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a> <span class="op">+</span> <a href="../nodes/def.solvable-group.html">可解群</a> <span class="op">+</span> <a href="../nodes/prop.sn-solvable.html">对称群的可解性</a> <span class="op">+</span> <a href="../nodes/def.galois-extension.html">伽罗瓦扩张</a> <span class="op">+</span> <a href="../nodes/def.roots-of-unity.html">单位根</a> <span class="op">+</span> <a href="../nodes/thm.cayley-hamilton.html">Cayley–Hamilton 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.quintic-unsolvable.html">imp.quintic-unsolvable</a> <span class="pf-rel"><a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a> <span class="op">+</span> <a href="../nodes/prop.sn-solvable.html">对称群的可解性</a> <span class="op">+</span> <a href="../nodes/def.galois-group.html">伽罗瓦群</a> <span class="op">+</span> <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <span class="op">⟹</span> <a href="../nodes/thm.quintic-unsolvable.html">五次方程没有根式解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.correspondence-radical.html">dep.correspondence-radical</a> <span class="pf-rel"><a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a> <span class="op">+</span> <a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> <span class="op">⟹</span> <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-field-hom-injective.html">imp.mg4h1-field-hom-injective</a> <span class="pf-rel"><a href="../nodes/lem.group-hom-injective.html">群同态的单射判据</a> <span class="op">⟹</span> <a href="../nodes/lem.field-hom-injective.html">保单位域同态为单射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-minimal-polynomial-base-change.html">imp.mg4h1-minimal-polynomial-base-change</a> <span class="pf-rel"><a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="op">+</span> <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> <span class="op">⟹</span> <a href="../nodes/lem.minimal-polynomial-base-change.html">扩大基域后的极小多项式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-compositum-degree.html">imp.mg4h1-compositum-degree</a> <span class="pf-rel"><a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a> <span class="op">+</span> <a href="../nodes/def.vs.html">线性无关与基</a> <span class="op">⟹</span> <a href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-algebraic-elements-closed.html">imp.mg4h1-algebraic-elements-closed</a> <span class="pf-rel"><a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="op">+</span> <a href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a> <span class="op">+</span> <a href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a> <span class="op">⟹</span> <a href="../nodes/cor.algebraic-elements-closed.html">代数元对四则运算封闭</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-finite-extension-characterization.html">imp.mg4h1-finite-extension-characterization</a> <span class="pf-rel"><a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="op">+</span> <a href="../nodes/cor.compositum-degree.html">有限复合域的次数上界</a> <span class="op">+</span> <a href="../nodes/thm.dimension.html">维数良定义</a> <span class="op">⟹</span> <a href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-algebraic-transitivity.html">imp.mg4h1-algebraic-transitivity</a> <span class="pf-rel"><a href="../nodes/thm.finite-extension-characterization.html">有限扩张的刻画</a> <span class="op">+</span> <a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="op">+</span> <a href="../nodes/thm.tower-degree.html">有限扩张的塔式次数公式</a> <span class="op">⟹</span> <a href="../nodes/prop.algebraic-transitivity.html">代数扩张的传递性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-normal-upstairs.html">imp.mg4h1-normal-upstairs</a> <span class="pf-rel"><a href="../nodes/thm.normal-splitting.html">有限正规扩张的分裂域刻画</a> <span class="op">⟹</span> <a href="../nodes/cor.normal-upstairs.html">正规扩张扩大基域仍正规</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-irreducible-inseparable.html">imp.mg4h1-irreducible-inseparable</a> <span class="pf-rel"><a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a> <span class="op">⟹</span> <a href="../nodes/cor.irreducible-inseparable.html">不可约多项式的重根判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-finite-field-separable.html">imp.mg4h1-finite-field-separable</a> <span class="pf-rel"><a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a> <span class="op">+</span> <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a> <span class="op">+</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">+</span> <a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> <span class="op">⟹</span> <a href="../nodes/cor.finite-field-separable.html">有限域扩张可分</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-finite-field-subfield.html">imp.mg4h1-finite-field-subfield</a> <span class="pf-rel"><a href="../nodes/thm.finite-field-existence.html">有限域的存在与唯一性</a> <span class="op">+</span> <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a> <span class="op">+</span> <a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a> <span class="op">+</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.finite-field-subfield.html">有限域的子域判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-finite-field-galois.html">imp.mg4h1-finite-field-galois</a> <span class="pf-rel"><a href="../nodes/thm.finite-field-subfield.html">有限域的子域判据</a> <span class="op">+</span> <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a> <span class="op">+</span> <a href="../nodes/cor.finite-field-separable.html">有限域扩张可分</a> <span class="op">+</span> <a href="../nodes/thm.normal-splitting.html">有限正规扩张的分裂域刻画</a> <span class="op">+</span> <a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a> <span class="op">⟹</span> <a href="../nodes/thm.finite-field-galois.html">有限域扩张的 Galois 群</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-splitting-field-same-ambient.html">imp.mg4h1-splitting-field-same-ambient</a> <span class="pf-rel"><a href="../nodes/def.splitting-field.html">分裂域</a> <span class="op">⟹</span> <a href="../nodes/lem.splitting-field-same-ambient.html">共同扩张内分裂域唯一</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-normal-splitting.html">imp.mg4h1-normal-splitting</a> <span class="pf-rel"><a href="../nodes/def.normal-extension.html">正规扩张</a> <span class="op">+</span> <a href="../nodes/def.vs.html">线性无关与基</a> <span class="op">⟹</span> <a href="../nodes/thm.normal-splitting.html">有限正规扩张的分裂域刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-multiple-root-gcd.html">imp.mg4h1-multiple-root-gcd</a> <span class="pf-rel"><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-finite-field-existence.html">imp.mg4h1-finite-field-existence</a> <span class="pf-rel"><a href="../nodes/thm.splitting-field-exists.html">分裂域存在</a> <span class="op">+</span> <a href="../nodes/thm.splitting-field-unique.html">分裂域唯一</a> <span class="op">+</span> <a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a> <span class="op">+</span> <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a> <span class="op">+</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">+</span> <a href="../nodes/thm.binomial.html">二项式定理</a> <span class="op">⟹</span> <a href="../nodes/thm.finite-field-existence.html">有限域的存在与唯一性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-finite-field-cardinality.html">imp.mg4h1-finite-field-cardinality</a> <span class="pf-rel"><a href="../nodes/def.characteristic.html">域的特征</a> <span class="op">+</span> <a href="../nodes/thm.dimension.html">维数良定义</a> <span class="op">+</span> <a href="../nodes/def.vs.html">线性无关与基</a> <span class="op">⟹</span> <a href="../nodes/thm.finite-field-cardinality.html">有限域的元素个数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-simple-algebraic-degree-support.html">imp.mg4h1-simple-algebraic-degree-support</a> <span class="pf-rel"><a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> <span class="op">+</span> <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <span class="op">+</span> <a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="op">+</span> <a href="../nodes/prop.prime-ideal.html">素理想与极大理想</a> <span class="op">⟹</span> <a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-tower-degree-support.html">imp.mg4h1-tower-degree-support</a> <span class="pf-rel"><a href="../nodes/def.vs.html">线性无关与基</a> <span class="op">+</span> <a href="../nodes/thm.dimension.html">维数良定义</a> <span class="op">⟹</span> <a href="../nodes/thm.tower-degree.html">有限扩张的塔式次数公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-relative-algebraic-closure-field.html">imp.mg4h1-relative-algebraic-closure-field</a> <span class="pf-rel"><a href="../nodes/cor.algebraic-elements-closed.html">代数元对四则运算封闭</a> <span class="op">⟹</span> <a href="../nodes/prop.relative-algebraic-closure-field.html">相对代数闭包是中间域</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topology.surfaces.html">← 曲面的地形</a><a href="./">目录 Atlas</a><a href="algebra.rings.html">整环与分解 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

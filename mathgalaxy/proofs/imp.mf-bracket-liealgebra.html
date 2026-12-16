@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>反称 Jacobi 向量场的括号是一个 Lie 代数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lie 括号 ⟹ Lie 代数。取 g := X(M) （作为实向量空间），括号取 [·,·] 。逐条核对 def.lie-algebra 的公理： 是实向量空间：向量场逐点相加、乘实数仍是向量场； 双线性：来自 [X,Y]f = X(Yf) - Y(Xf) 对两个变元的线性； 反…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-bracket-liealgebra.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">imp.mf-bracket-liealgebra</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf-bracket-liealgebra</code></p>
+  <h1>反称 <span class="mx">$+$</span> Jacobi <span class="mx">$\implies$</span> 向量场的括号是一个 Lie 代数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="op">⟹</span> <a href="../nodes/def.lie-algebra.html">Lie 代数</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="an-en" lang="en">Lie Bracket</span> <code>def.lie-bracket</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：两个向量场各自都不能与另一个「合成」出新的向量场，但它们的交换子可以 —— 两次方向导数相减，二阶项自动抵消，剩下的仍是向量场。这个差值就是 Lie 括号。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-algebra.html">Lie 代数</a> <span class="an-en" lang="en">Lie Algebra</span> <code>def.lie-algebra</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：一个向量空间配一个「反称、且满足 Jacobi」的括号 —— 它是 Lie 群在单位元处的线性化，也是「无穷小对称」的代数。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$\mathfrak{g} := \mathfrak{X}(M)$</span>（作为实向量空间），括号取 <span class="mx">$[\cdot,\cdot]$</span>。逐条核对 <a class="pn-xlink" data-xlink="def.lie-algebra" href="#" title="def.lie-algebra">Lie 代数</a> 的公理：</p><ul><li><strong>是实向量空间</strong>：向量场逐点相加、乘实数仍是向量场；</li><li><strong>双线性</strong>：来自 <span class="mx">$[X,Y]f = X(Yf) - Y(Xf)$</span> 对两个变元的线性；</li><li><strong>反称</strong>：<span class="mx">$[X,Y] = -[Y,X]$</span>；</li><li><strong>Jacobi</strong>：<span class="mx">$[X,[Y,Z]] + [Y,[Z,X]] + [Z,[X,Y]] = 0$</span>。</li></ul><p>四条都已在上一条边（<code>imp.mf-bracket-properties</code>）里逐项验过，这里只是把它们打包成「<span class="mx">$(\mathfrak{X}(M),[\cdot,\cdot])$</span> 是 Lie 代数」这一句话。</p><p><strong>这个例子的地位</strong>：它是 Lie 代数的<strong>原型</strong> —— 抽象定义里的两条公理就是从这里抄下来的。所以「Lie 代数」不是新发明的代数结构，而是把向量场括号的性质抄成一页纸。</p><p><strong>一条容易忽略的差别</strong>：<span class="mx">$\mathfrak{X}(M)$</span> 是 <span class="mx">$C^{\infty}(M)$</span>-模，而 <span class="mx">$[\cdot,\cdot]$</span> <strong>不是</strong> <span class="mx">$C^{\infty}(M)$</span>-双线性的（第 4 条里那个 <span class="mx">$(Xf)Y$</span> 项）。</p><p>所以「<span class="mx">$C^{\infty}(M)$</span>-模 + Lie 括号」是一份比「Lie 代数」更丰富的结构；</p><p>把它公理化就是 Lie 代数胚，本图不展开。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-bracket-liealgebra">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.lie-algebra.html#e-imp.mf-bracket-liealgebra">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-bracket-liealgebra.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

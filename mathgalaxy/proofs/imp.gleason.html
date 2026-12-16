@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>投射对象 Stonean 空间 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：投射 / 内射对象 + 全不连通与 Stone 空间 + 紧 Hausdorff 空间范畴 ⟹ Gleason 定理。（投射 ⟹ Stonean） 设 S 是 CHaus 的投射对象，要证 S 极端不连通，即任一开集 U 的闭包闭开。 令 F := U^c ，考虑 p : U ⊔…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.gleason.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.stone.html#proofs">Stone 与 Stonean</a><span class="sep">›</span><span aria-current="page">imp.gleason</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.gleason</code></p>
+  <h1>投射对象 <span class="mx">$\iff$</span> Stonean 空间</h1>
+  <p class="pf-rel big"><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/thm.gleason.html">Gleason 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="an-en" lang="en">Projective and Injective Objects</span> <code>def.projective-object</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 中对象 <span class="mx">$P$</span> 叫<strong>投射的</strong>，如果函子 <span class="mx">$h_{P} = \operatorname{Hom}_{\mathcal{C}}(P, -)$</span> <strong>保持满态射</strong>。对偶地，<span class="mx">$I$</span> 叫<strong>内射的</strong>，如果 <span class="mx">$h^{I}$</span> 把单态射送到满态射。</p><p>展开成提升条件就是：对每个满态射 <span class="mx">$A \twoheadrightarrow B$</span> 与每个 <span class="mx">$P \to B$</span>，都存在提升 <span class="mx">$P \to A$</span> 使三角形交换：</p><div class="mx mx-d">$$\begin{array}{ccc} &amp; P &amp; \\ \swarrow &amp; \downarrow &amp; \searrow \\ A &amp; \twoheadrightarrow &amp; B \end{array}$$</div><p>对偶地，<span class="mx">$I$</span> 内射说的是每个 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$A \to I$</span> 都能延拓成 <span class="mx">$B \to I$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> <span class="an-en" lang="en">Stone space and Stonean space</span> <code>def.stone-space</code>
+  <div class="an-stm"><ul><li><span class="mx">$X$</span> <strong>全不连通</strong>（totally disconnected），如果其中每个连通分量都是单点；</li><li><span class="mx">$X$</span> <strong>极端不连通</strong>（extremally disconnected），如果任一开集的<strong>闭包仍是闭开集</strong>；</li><li><strong>Stone 空间</strong> = 全不连通的紧 Hausdorff 空间；</li><li><strong>Stonean 空间</strong> = 极端不连通的紧 Hausdorff 空间。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="an-en" lang="en">Compact Hausdorff</span> <code>def.chaus</code>
+  <div class="an-stm"><p><strong>紧 Hausdorff 空间</strong>是既紧又 Hausdorff 的拓扑空间。以它们为对象、连续映射为态射，得到范畴 <span class="mx">$\mathbf{CHaus}$</span>。含入函子记 <span class="mx">$\mathbf{CHaus} \hookrightarrow \mathbf{Top}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.gleason.html">Gleason 定理</a> <span class="an-en" lang="en">Gleason</span> <code>thm.gleason</code>
+  <div class="an-stm"><p><span class="mx">$\mathbf{CHaus}$</span> 中的<strong>投射对象恰好是 Stonean 空间</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（投射 <span class="mx">$\Longrightarrow$</span> Stonean）</strong> 设 <span class="mx">$S$</span> 是 <span class="mx">$\mathbf{CHaus}$</span> 的投射对象，要证 <span class="mx">$S$</span> 极端不连通，即任一开集 <span class="mx">$U$</span> 的闭包闭开。</p><p>令 <span class="mx">$F := U^{c}$</span>，考虑 <span class="mx">$p : U \sqcup F \to S$</span>（<span class="mx">$U \sqcup F$</span> 取不交并拓扑，<span class="mx">$p$</span> 在 <span class="mx">$U$</span> 与 <span class="mx">$F$</span> 上取含入）—— 它是连续满射。由投射性，<span class="mx">$p$</span> 有连续截面 <span class="mx">$s : S \to U \sqcup F$</span>，即 <span class="mx">$p \circ s = 1_{S}$</span>。</p><p>于是 <span class="mx">$s(U) \subseteq U$</span> 且 <span class="mx">$p(s(U)) = U$</span>；又 <span class="mx">$p(F) \cap U = \emptyset$</span> 迫使 <span class="mx">$s(U) \subseteq U$</span>。</p><p>开集在连续映射下的原像开：<span class="mx">$U = s^{-1}(U)$</span> 是开的；</p><p>再由 <span class="mx">$s^{-1}(F) = U^{c}$</span> 也开可得 <span class="mx">$U$</span> 闭。</p><p>所以 <span class="mx">$U$</span> 闭开，<span class="mx">$S$</span> 极端不连通。</p><p>∎</p><p><strong>（Stonean <span class="mx">$\Longrightarrow$</span> 投射）</strong> 因为 <span class="mx">$\mathbf{CHaus}$</span> 有纤维积、满态射在这里是「universal」的，投射性等价于「每个满态射都有截面」。所以只要证：<span class="mx">$S$</span> Stonean 时每个满态射 <span class="mx">$f : T \to S$</span> 都有截面。</p><p>由「满射有极小闭子集」那条引理，可以设 <span class="mx">$f$</span> 在<strong>极小</strong>意义下满：即没有真闭子集 <span class="mx">$T' \subset T$</span> 使 <span class="mx">$f|_{T'}$</span> 满。我们来证这样的 <span class="mx">$f$</span> 是单射。</p><p>反设 <span class="mx">$x \ne x' \in T$</span> 且 <span class="mx">$f(x) = f(x')$</span>。</p><p>取不交邻域 <span class="mx">$U \ni x$</span>、<span class="mx">$U' \ni x'$</span>。</p><p><span class="mx">$f$</span> 是闭映射（紧到 Hausdorff 的连续映射把闭集送到闭集），所以 <span class="mx">$S_{1} := f(U^{c})$</span> 与 <span class="mx">$S_{1}' := f(U'^{c})$</span> 是 <span class="mx">$S$</span> 中的闭集。</p><p>由 <span class="mx">$f$</span> 的极小满性，<span class="mx">$f|_{U^{c}}$</span> 与 <span class="mx">$f|_{U'^{c}}$</span> 都不满，故 <span class="mx">$S_{1}, S_{1}' \subset S$</span>；</p><p>于是它们各自的补 <span class="mx">$V := S \setminus S_{1}$</span>、<span class="mx">$V' := S \setminus S_{1}'$</span> 是非空开集，且 <span class="mx">$V \subseteq f(U)$</span>、<span class="mx">$V' \subseteq f(U')$</span>。</p><p><span class="mx">$f(x) = f(x') \in V \cap V'$</span>，所以 <span class="mx">$V \cap V' \ne \emptyset$</span>。</p><p>又 <span class="mx">$U, U'$</span> 不交，故 <span class="mx">$f(U) \cap f(U')$</span> 中的点只有可能来自交叠，于是 <span class="mx">$V \cap V' \subseteq \overline{f(U)} \cap \overline{f(U')}$</span>。</p><p>而 <span class="mx">$V \cap V'$</span> 非空是开集、<span class="mx">$S$</span> 极端不连通意味着不交开集的闭包不交（前一条性质），矛盾。</p><p>所以 <span class="mx">$f$</span> 是单射，从而是同胚，于是它有截面。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两个方向用的是<strong>同一条投射性</strong>的两种面貌：一面是「把对象从它的两块拼回来」（<span class="mx">$U \sqcup F \to S$</span> 有截面），另一面是「每个满射有截面」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.gleason">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.gleason.html#e-imp.gleason">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.stone.html#proofs">Stone 与 Stonean 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.gleason.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.pid-fg-module-structure · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：模 + 主理想整环 + Smith 标准形 ⟹ PID 上有限生成模的结构。设 x1,…,xn 生成 M ，取满射 φ:R^n→ M 、 ei↦ xi 。核 K=kerφ 是 R^n 的子模。 先证 K 有限生成且自由（PID 上自由模的子模自由）：对 n 归纳。 n=0 显然。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pid-fg-module-structure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.pid-fg-module-structure</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pid-fg-module-structure</code></p>
+  <h1><a href="../nodes/def.module.html">模</a> <span class="op">+</span> <a href="../nodes/def.pid.html">主理想整环</a> <span class="op">+</span> <a href="../nodes/thm.smith-normal-form.html">Smith 标准形</a> <span class="op">⟹</span> <a href="../nodes/thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.module.html">模</a> <span class="op">+</span> <a href="../nodes/def.pid.html">主理想整环</a> <span class="op">+</span> <a href="../nodes/thm.smith-normal-form.html">Smith 标准形</a> <span class="op">⟹</span> <a href="../nodes/thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.module.html">模</a> <span class="an-en" lang="en">Module</span> <code>def.module</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环、<span class="mx">$M$</span> 是<strong>阿贝尔群</strong>。称 <span class="mx">$M$</span> 是一个 <strong><span class="mx">$A$</span>-模</strong>，如果给定了一个映射</p><div class="mx mx-d">$$A \times M \longrightarrow M, \qquad (a, m) \longmapsto a \cdot m,$$</div><p>满足 <span class="mx">$a(bm) = (ab)m$</span>、<span class="mx">$(a + b)m = am + bm$</span>、<span class="mx">$a(m + n) = am + an$</span>、<span class="mx">$1 \cdot m = m$</span>。</p><p>保持这个作用的加法群同态叫 <strong><span class="mx">$A$</span>-模同态</strong>：<span class="mx">$f(am) = a f(m)$</span>。全体 <span class="mx">$A$</span>-模与模同态构成范畴 <span class="mx">$A\text{-}\mathbf{Mod}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.pid.html">主理想整环</a> <span class="an-en" lang="en">Principal ideal domain</span> <code>def.pid</code>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫<strong>主理想整环</strong>（PID），若每个理想都是主理想：对任意理想 <span class="mx">$I$</span> 存在 <span class="mx">$a$</span> 使 <span class="mx">$I = (a) = aA$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.smith-normal-form.html">Smith 标准形</a> <span class="an-en" lang="en">Smith normal form</span> <code>thm.smith-normal-form</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是主理想整环，<span class="mx">$A \in M_{m \times n}(R)$</span>。则存在可逆矩阵 <span class="mx">$P \in \operatorname{GL}_{m}(R)$</span>、<span class="mx">$Q \in \operatorname{GL}_{n}(R)$</span>，使</p><p><span class="mx">$P A Q = \operatorname{diag}(d_1, d_2, \ldots, d_r, 0, \ldots, 0),$</span></p><p>其中 <span class="mx">$d_i \ne 0$</span>，且 <span class="mx">$d_1 \mid d_2 \mid \cdots \mid d_r$</span>。这些 <span class="mx">$d_i$</span> 在相差单位的意义下由 <span class="mx">$A$</span> 唯一确定，称为 <span class="mx">$A$</span> 的<strong>不变因子</strong>（invariant factors）。</p><p>等价地，<span class="mx">$d_1 \cdots d_k$</span> 等于 <span class="mx">$A$</span> 的全部 <span class="mx">$k$</span> 阶子式的最大公因子（<strong>行列式因子</strong>），这给出唯一性的具体算法。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pid-fg-module-structure.html">PID 上有限生成模的结构</a> <span class="an-en" lang="en">Structure Theorem for Finitely Generated Modules over a PID</span> <code>thm.pid-fg-module-structure</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是主理想整环，<span class="mx">$M$</span> 是有限生成 <span class="mx">$R$</span>-模。则存在 <span class="mx">$r\ge0$</span>、<span class="mx">$k\ge0$</span> 与非零非单位 <span class="mx">$d_1,\ldots,d_k\in R$</span>，满足 <span class="mx">$d_1\mid d_2\mid\cdots\mid d_k$</span>，使 <span class="mx">$M\cong R^r\oplus R/(d_1)\oplus\cdots\oplus R/(d_k).$</span> 自由秩 <span class="mx">$r$</span> 与理想 <span class="mx">$(d_1),\ldots,(d_k)$</span>（在相差单位的意义下）由 <span class="mx">$M$</span> 唯一确定；<span class="mx">$k=0$</span> 当且仅当 <span class="mx">$M$</span> 无挠。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$x_1,\ldots,x_n$</span> 生成 <span class="mx">$M$</span>，取满射 <span class="mx">$\varphi:R^n\to M$</span>、<span class="mx">$e_i\mapsto x_i$</span>。核 <span class="mx">$K=\ker\varphi$</span> 是 <span class="mx">$R^n$</span> 的子模。</p><p>先证 <span class="mx">$K$</span> 有限生成且自由（PID 上自由模的子模自由）：对 <span class="mx">$n$</span> 归纳。<span class="mx">$n=0$</span> 显然。<span class="mx">$n\ge1$</span> 时令 <span class="mx">$\pi:R^n\to R$</span> 为最后一个坐标，<span class="mx">$\pi(K)$</span> 是 <span class="mx">$R$</span> 的理想，故 <span class="mx">$\pi(K)=(a)$</span>。若 <span class="mx">$a=0$</span>，则 <span class="mx">$K\subseteq R^{n-1}$</span>，由归纳 <span class="mx">$K$</span> 自由。若 <span class="mx">$a\ne0$</span>，取 <span class="mx">$k_0\in K$</span> 使 <span class="mx">$\pi(k_0)=a$</span>；对任意 <span class="mx">$k\in K$</span> 有 <span class="mx">$\pi(k)=ra$</span>，故 <span class="mx">$k-rk_0\in K\cap R^{n-1}$</span>。于是 <span class="mx">$K=Rk_0\oplus(K\cap R^{n-1})$</span>，由归纳 <span class="mx">$K$</span> 自由。</p><p>取 <span class="mx">$K$</span> 的 <span class="mx">$R$</span>-基为列向量 <span class="mx">$a_1,\ldots,a_m$</span>，组成 <span class="mx">$n\times m$</span> 矩阵 <span class="mx">$A$</span>。换基给出 <span class="mx">$M\cong R^n/K=\operatorname{coker}(A)$</span>。对 <span class="mx">$A$</span> 用 Smith 标准形：存在 <span class="mx">$P\in\operatorname{GL}_n(R)$</span>、<span class="mx">$Q\in\operatorname{GL}_m(R)$</span> 使</p><div class="mx mx-d">$$PAQ=\operatorname{diag}(d_1,\ldots,d_r,0,\ldots,0),\qquad d_1\mid\cdots\mid d_r.$$</div><p>左乘 <span class="mx">$P$</span>、右乘 <span class="mx">$Q$</span> 只是换 <span class="mx">$R^n$</span> 与 <span class="mx">$R^m$</span> 的基，故 <span class="mx">$\operatorname{coker}(A)\cong\operatorname{coker}(PAQ)$</span>。后者的像由 <span class="mx">$d_1e_1,\ldots,d_re_r$</span> 生成，故</p><div class="mx mx-d">$$\operatorname{coker}(PAQ)\cong R^{n-r}\oplus R/(d_1)\oplus\cdots\oplus R/(d_r).$$</div><p>删去单位 <span class="mx">$d_i$</span>（此时 <span class="mx">$R/(d_i)=0$</span>），余下的非零非单位项仍满足整除链，即得所述分解。</p><p>唯一性。自由秩由 <span class="mx">$r=\dim_{\operatorname{Frac}R}(M\otimes_R\operatorname{Frac}R)$</span> 决定。对素元 <span class="mx">$p$</span> 与 <span class="mx">$j\ge1$</span>，令 <span class="mx">$M[p^j]=\{m\in M:p^jm=0\}$</span>，它由 <span class="mx">$M$</span> 决定；<span class="mx">$p^{j-1}M[p^j]/p^jM[p^j]$</span> 是 <span class="mx">$R/(p)$</span>-向量空间。对 <span class="mx">$R/(d)$</span>，写 <span class="mx">$d=p^vu$</span>（<span class="mx">$p\nmid u$</span>），由中国剩余定理 <span class="mx">$R/(d)\cong R/(p^v)\oplus R/(u)$</span>，且 <span class="mx">$R/(d)[p^j]\cong R/(p^{\min(j,v)})$</span>。于是</p><div class="mx mx-d">$$c_j(p):=\dim_{R/(p)}\frac{p^{j-1}M[p^j]}{p^jM[p^j]}=\#\{i:v_p(d_i)\ge j\}$$</div><p>由 <span class="mx">$M$</span> 决定。整除链给出 <span class="mx">$v_p(d_1)\le\cdots\le v_p(d_k)$</span>，故</p><div class="mx mx-d">$$v_p(d_i)=\#\{j\ge1:c_j(p)\ge k-i+1\},$$</div><p>全部 <span class="mx">$d_i$</span> 由 <span class="mx">$M$</span> 决定（相差单位）。<span class="mx">$K[x]$</span> 中取首一代表即唯一。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pid-fg-module-structure">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.pid-fg-module-structure.html#e-imp.pid-fg-module-structure">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pid-fg-module-structure.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

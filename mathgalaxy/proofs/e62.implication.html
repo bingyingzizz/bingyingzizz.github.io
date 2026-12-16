@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>层数给等势，提升数（度数）给同态 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：覆叠的指数 ⟹ 圆周的基本群。覆叠： p(t) = e^2π i t ， p : ℝ → S^1 。每个 s ∈ S^1 的开半圆邻域被 ℝ 上间隔为 1 的开区间们同胚地盖住，故 p 是覆叠。 π1(ℝ) = 1 ： ℝ 凸，任意闭道路 σ 取 F(t, s) := (1 - s…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e62.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">e62.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e62.implication</code></p>
+  <h1>层数给等势，提升数（度数）给同态</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.covering-index.html">覆叠的指数</a> <span class="op">⟹</span> <a href="../nodes/thm.pi1-circle.html">圆周的基本群</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.covering-index.html">覆叠的指数</a> <span class="an-en" lang="en">Index of a covering</span> <code>prop.covering-index</code>
+  <div class="an-stm"><p>设 <span class="mx">$p : (E, e_{0}) \to (B, b_{0})$</span> 是覆叠映射，<span class="mx">$E, B$</span> 道路连通且局部道路连通。则</p><ol><li value="1"><strong>单射</strong>：<span class="mx">$p_{*} : \pi_{1}(E, e_{0}) \to \pi_{1}(B, b_{0})$</span> 是单射；</li><li value="2"><strong>纤维 = 陪集</strong>：存在双射</li></ol><div class="mx mx-d">$$p^{-1}(b_{0}) \;\longleftrightarrow\; \pi_{1}(B, b_{0}) \big/ p_{*}\pi_{1}(E, e_{0}),$$</div><p>把 <span class="mx">$e \in p^{-1}(b_{0})$</span> 送到「从 <span class="mx">$e_{0}$</span> 走到 <span class="mx">$e$</span> 的那条道路的投影」所在的右陪集。</p><p>因此层数 <span class="mx">$\#p^{-1}(b_{0})$</span> 等于指数 <span class="mx">$[\pi_{1}(B) : p_{*}\pi_{1}(E)]$</span>（两者都有限时）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pi1-circle.html">圆周的基本群</a> <span class="an-en" lang="en">The fundamental group of the circle</span> <code>thm.pi1-circle</code>
+  <div class="an-stm"><p>令 <span class="mx">$p : \mathbb{R} \to S^{1}$</span>，<span class="mx">$p(t) = e^{2\pi i t}$</span>（这是覆叠映射）。对以 <span class="mx">$1 \in S^{1}$</span> 为基点的闭道路 <span class="mx">$\alpha$</span>，取唯一提升 <span class="mx">$\tilde{\alpha}$</span> 且 <span class="mx">$\tilde{\alpha}(0) = 0$</span>，定义</p><div class="mx mx-d">$$\deg[\alpha] := \tilde{\alpha}(1) \in \mathbb{Z}$$</div><p>（<strong>绕数</strong>，也叫<strong>度数</strong>）。则 <span class="mx">$\deg$</span> 是良定义的群同构</p><div class="mx mx-d">$$\deg : \pi_{1}(S^{1}, 1) \xrightarrow{\ \cong\ } \mathbb{Z}.$$</div><p>具体地，<span class="mx">$\deg[\alpha] = n$</span> 的生成元类是 <span class="mx">$\alpha_{n}(t) = e^{2\pi i n t}$</span>，<span class="mx">$n &gt; 0$</span> 表示「逆时针绕了 <span class="mx">$n$</span> 圈」，<span class="mx">$n &lt; 0$</span> 表示「顺时针绕了 <span class="mx">$|n|$</span> 圈」。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>覆叠</strong>：<span class="mx">$p(t) = e^{2\pi i t}$</span>，<span class="mx">$p : \mathbb{R} \to S^{1}$</span>。每个 <span class="mx">$s \in S^{1}$</span> 的开半圆邻域被 <span class="mx">$\mathbb{R}$</span> 上间隔为 <span class="mx">$1$</span> 的开区间们同胚地盖住，故 <span class="mx">$p$</span> 是覆叠。</p><p><strong><span class="mx">$\pi_{1}(\mathbb{R}) = 1$</span></strong>：<span class="mx">$\mathbb{R}$</span> 凸，任意闭道路 <span class="mx">$\sigma$</span> 取 <span class="mx">$F(t, s) := (1 - s)\,\sigma(t)$</span> 就缩成 <span class="mx">$0$</span>。</p><p><strong>（集合层面）</strong> 由 <a class="pn-xlink" data-xlink="prop.covering-index" href="#" title="prop.covering-index">覆叠的指数</a>，<span class="mx">$p^{-1}(1) = \mathbb{Z}$</span> 与 <span class="mx">$\pi_{1}(S^{1}, 1)/1 = \pi_{1}(S^{1}, 1)$</span> 等势。显式的双射是 <span class="mx">$n \mapsto$</span> 类 <span class="mx">$[t \mapsto e^{2\pi i n t}]$</span>（它从 <span class="mx">$0$</span> 起的提升是 <span class="mx">$t \mapsto nt$</span>）。<strong>到此只拿到等势，没拿到同构。</strong></p><p><strong>度数</strong>：令 <span class="mx">$\deg[\alpha] := \tilde{\alpha}(1)$</span>，其中 <span class="mx">$\tilde{\alpha}$</span> 是 <span class="mx">$\alpha$</span> 从 <span class="mx">$0$</span> 出发的唯一提升。良定义由同伦提升：若 <span class="mx">$F : \alpha \simeq_{p} \beta$</span>，则 <span class="mx">$\tilde{F}$</span> 是 <span class="mx">$\tilde{\alpha}$</span> 与 <span class="mx">$\tilde{\beta}$</span> 之间的道路同伦，它对 <span class="mx">$s$</span> 的每个值都是同一条道路的端点，故 <span class="mx">$\tilde{\alpha}(1) = \tilde{\beta}(1)$</span>。</p><p><strong><span class="mx">$\deg$</span> 是同态</strong>：考虑 <span class="mx">$\alpha * \beta$</span> 的提升。令 <span class="mx">$\tilde{h}(t) := \tilde{\alpha}(2t)$</span> 当 <span class="mx">$t \le 1/2$</span>，<span class="mx">$\tilde{h}(t) := \tilde{\beta}(2t - 1) + \deg\alpha$</span> 当 <span class="mx">$t \ge 1/2$</span>。</p><p>它在 <span class="mx">$t = 1/2$</span> 处衔接（<span class="mx">$\tilde{\alpha}(1) = \deg\alpha$</span> 而 <span class="mx">$\tilde{\beta}(0) + \deg\alpha = \deg\alpha$</span>），连续（粘贴引理），且 <span class="mx">$p \circ \tilde{h} = \alpha * \beta$</span>、<span class="mx">$\tilde{h}(0) = 0$</span>。由<strong>提升唯一性</strong>，<span class="mx">$\tilde{h} = \widetilde{\alpha * \beta}$</span>，于是</p><div class="mx mx-d">$$\deg([\alpha][\beta]) = \tilde{h}(1) = \deg\beta + \deg\alpha.$$</div><p><strong>单射</strong>：<span class="mx">$\deg[\alpha] = 0$</span> 时 <span class="mx">$\tilde{\alpha}$</span> 是 <span class="mx">$\mathbb{R}$</span> 中以 <span class="mx">$0$</span> 为基点的闭道路，<span class="mx">$\mathbb{R}$</span> 可缩故 <span class="mx">$\tilde{\alpha} \simeq_{p} e_{0}$</span>；取 <span class="mx">$p \circ$</span> 得 <span class="mx">$\alpha \simeq_{p} e_{1}$</span>，即 <span class="mx">$[\alpha] = 1$</span>。</p><p><strong>满射</strong>：对 <span class="mx">$n \in \mathbb{Z}$</span>，<span class="mx">$\alpha_{n}(t) = e^{2\pi i n t}$</span> 的提升是 <span class="mx">$t \mapsto nt$</span>，故 <span class="mx">$\deg[\alpha_{n}] = n$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>注意这条边的作用：<a class="pn-xlink" data-xlink="prop.covering-index" href="#" title="prop.covering-index">覆叠的指数</a> 只够等势，同态性必须靠<strong>提升的唯一性</strong>重新算一遍。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e62.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.pi1-circle.html#e-e62.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e62.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

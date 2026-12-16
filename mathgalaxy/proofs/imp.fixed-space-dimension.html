@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不动点维数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：群特征标 + 不变子空间 ⟹ 不动点维数与特征标。平均算子 φ(v)=frac1|G|∑g∈ Gρ(g)v 是 G -等变投影： φ^2=φ 且 φ|V^G=id 。故 V=imφ⊕kerφ 且 imφ=V^G 。 取基使 φ 在 V^G 上为恒等、在 kerφ 上为零，则 trφ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fixed-space-dimension.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.representation.html#proofs">群与代数表示</a><span class="sep">›</span><span aria-current="page">imp.fixed-space-dimension</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fixed-space-dimension</code></p>
+  <h1>不动点维数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.group-character.html">群特征标</a> <span class="op">+</span> <a href="../nodes/def.invariant-subspace.html">不变子空间</a> <span class="op">⟹</span> <a href="../nodes/lem.fixed-space-dimension.html">不动点维数与特征标</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-character.html">群特征标</a> <span class="an-en" lang="en">Character of a Group Representation</span> <code>def.group-character</code>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\rho)$</span> 是有限群 <span class="mx">$G$</span> 的有限维表示。其特征标是 <span class="mx">$\chi_\rho:G\to F$</span>，<span class="mx">$\chi_\rho(g)=\operatorname{tr}\rho(g)$</span>。它满足 <span class="mx">$\chi_\rho(1)=\dim V$</span>，且在共轭类上为常数。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.invariant-subspace.html">不变子空间</a> <span class="an-en" lang="en">Invariant subspace</span> <code>def.invariant-subspace</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 线性。子空间 <span class="mx">$U \subseteq V$</span> 叫 <span class="mx">$T$</span>-<strong>不变</strong>的，当且仅当</p><div class="mx mx-d">$$T(U) \subseteq U$$</div><p>即 <span class="mx">$u \in U \implies T(u) \in U$</span>。此时 <span class="mx">$T$</span> 限制在 <span class="mx">$U$</span> 上给出一个线性映射 <span class="mx">$T|_U : U \to U$</span>。</p><p><span class="mx">$\{0\}$</span> 与 <span class="mx">$V$</span> 永远是 <span class="mx">$T$</span>-不变的（<strong>平凡</strong>不变子空间）；<span class="mx">$T$</span> 的核与像也都是 <span class="mx">$T$</span>-不变的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.fixed-space-dimension.html">不动点维数与特征标</a> <span class="an-en" lang="en">Dimension of the Fixed Space</span> <code>lem.fixed-space-dimension</code>
+  <div class="an-stm"><p>设 <span class="mx">$\operatorname{char}F\nmid|G|$</span>，<span class="mx">$(V,\rho)$</span> 是有限维表示。则 <span class="mx">$\dim_F V^G=\langle\chi_\rho,\mathbf 1\rangle$</span>，其中 <span class="mx">$V^G=\{v\in V:\rho(g)v=v\ \text{for all }g\in G\}$</span>，<span class="mx">$\mathbf 1$</span> 是常值函数 <span class="mx">$g\mapsto1$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>平均算子 <span class="mx">$\varphi(v)=\frac1{|G|}\sum_{g\in G}\rho(g)v$</span> 是 <span class="mx">$G$</span>-等变投影：<span class="mx">$\varphi^2=\varphi$</span> 且 <span class="mx">$\varphi|_{V^G}=\mathrm{id}$</span>。故 <span class="mx">$V=\mathrm{im}\varphi\oplus\ker\varphi$</span> 且 <span class="mx">$\mathrm{im}\varphi=V^G$</span>。 取基使 <span class="mx">$\varphi$</span> 在 <span class="mx">$V^G$</span> 上为恒等、在 <span class="mx">$\ker\varphi$</span> 上为零，则 <span class="mx">$\operatorname{tr}\varphi=\dim V^G$</span>。 另一方面 <span class="mx">$\operatorname{tr}\varphi=\frac1{|G|}\sum_g\operatorname{tr}\rho(g)=\langle\chi_\rho,\mathbf 1\rangle$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fixed-space-dimension">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.fixed-space-dimension.html#e-imp.fixed-space-dimension">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.representation.html#proofs">群与代数表示 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fixed-space-dimension.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

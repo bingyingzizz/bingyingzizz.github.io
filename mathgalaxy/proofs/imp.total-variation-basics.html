@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.total-variation-basics · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：测度 + 符号测度 + 复测度 + 简单函数逼近 ⟹ 全变差的基本性质。证明。 记 |ν|(E) := sup{∑j|ν(Ej)| : E = bigsqcupj Ej 可数划分 } 。 (a) 对任意划分，由三角不等式 |ν(E)| = |∑jν(Ej)| ≤ ∑j|ν(Ej)|…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.total-variation-basics.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.signed.html#proofs">符号测度与分解</a><span class="sep">›</span><span aria-current="page">imp.total-variation-basics</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.total-variation-basics</code></p>
+  <h1><a href="../nodes/def.measure.html">测度</a> <span class="op">+</span> <a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">+</span> <a href="../nodes/def.complex-measure.html">复测度</a> <span class="op">+</span> <a href="../nodes/thm.simple-approximation.html">简单函数逼近</a> <span class="op">⟹</span> <a href="../nodes/prop.total-variation-basics.html">全变差的基本性质</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.measure.html">测度</a> <span class="op">+</span> <a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">+</span> <a href="../nodes/def.complex-measure.html">复测度</a> <span class="op">+</span> <a href="../nodes/thm.simple-approximation.html">简单函数逼近</a> <span class="op">⟹</span> <a href="../nodes/prop.total-variation-basics.html">全变差的基本性质</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.measure.html">测度</a> <span class="an-en" lang="en">Measure</span> <code>def.measure</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{M}$</span> 是 <span class="mx">$X$</span> 上的 <span class="mx">$\sigma$</span>代数。函数 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> 是一个<strong>测度</strong>，当且仅当</p><ul><li><strong>(i)</strong>　<span class="mx">$\mu(\emptyset) = 0$</span></li><li><strong>(ii) 可数可加</strong>：若 <span class="mx">$\{E_{j}\}$</span> 是 <span class="mx">$\mathcal{M}$</span> 中两两不交的集合列，则</li></ul><div class="mx mx-d">$$\mu( \bigcup_{j=1}^{\infty} E_j ) = \sum_{j=1}^{\infty} \mu(E_j)$$</div><p><span class="mx">$(X, \mathcal{M}, \mu )$</span> 称为<strong>测度空间</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.signed-measure.html">符号测度</a> <span class="an-en" lang="en">Signed measure</span> <code>def.signed-measure</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M})$</span> 是可测空间。<span class="mx">$\nu : \mathcal{M} \to [-\infty, +\infty]$</span> 是<strong>符号测度</strong>，当且仅当</p><ul><li><span class="mx">$\nu(\emptyset) = 0$</span>；</li><li><span class="mx">$\nu$</span> <strong>至多取到 <span class="mx">$\pm \infty$</span> 中的一个</strong>（不能同时取到 <span class="mx">$\infty$</span> 与 <span class="mx">$-\infty$</span>）；</li><li>对两两不交的 <span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span>：</li></ul><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j),$$</div><p>其中右边的级数<strong>绝对收敛</strong>（在 <span class="mx">$|\nu(\bigsqcup_j E_j)| &lt; \infty$</span> 时）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complex-measure.html">复测度</a> <span class="an-en" lang="en">Complex measure</span> <code>def.complex-measure</code>
+  <div class="an-stm"><p>可测空间 <span class="mx">$(X, \mathcal{M})$</span> 上的<strong>复测度</strong>是一个映射</p><div class="mx mx-d">$$\nu : \mathcal{M} \to \mathbb{C}$$</div><p>满足</p><div class="mx mx-d">$$\nu(\emptyset) = 0, $$</div><p>且对两两不交的 <span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span>：</p><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j)$$</div><p>（右边的级数绝对收敛。）</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.simple-approximation.html">简单函数逼近</a> <span class="an-en" lang="en">Approximation by simple functions</span> <code>thm.simple-approximation</code>
+  <div class="an-stm"><p><strong>(a)</strong> 若 <span class="mx">$f : X \to [0, +\infty]$</span> 可测，则存在简单函数列 <span class="mx">$\{\varphi_n\}$</span>，<strong>逐点递增</strong>地逼近 <span class="mx">$f$</span>：</p><div class="mx mx-d">$$0 \le \varphi_1 \le \varphi_2 \le \cdots \le f, \quad  \varphi_n \to f$$</div><p>并且<strong>在 <span class="mx">$f$</span> 有界的集合上还是一致收敛</strong>。</p><p><strong>(b)</strong> 一般地（<span class="mx">$f : X \to \mathbb{C}$</span> 可测），可取简单函数列使绝对值逐点递增、且逐点收敛到 <span class="mx">$f$</span>：</p><div class="mx mx-d">$$0 \le |\varphi_1| \le |\varphi_2| \le \cdots \le |f|, \quad  \varphi_n \to f$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.total-variation-basics.html">全变差的基本性质</a> <span class="an-en" lang="en">Total variation</span> <code>prop.total-variation-basics</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是复测度（或符号测度），<span class="mx">$|\nu|$</span> 是它的全变差。则</p><p><strong>(a)</strong> <span class="mx">$|\nu(E)| \le |\nu|(E)$</span> 对一切 <span class="mx">$E \in \mathcal{M}$</span> 成立；</p><p><strong>(b)</strong> 若 <span class="mx">$d\nu = f d\mu$</span>（即 <span class="mx">$\nu \ll \mu$</span>）则 <span class="mx">$d|\nu| = |f| d\mu$</span>，即</p><div class="mx mx-d">$$|\nu|(E) = \int_E |f| d\mu$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记 <span class="mx">$|\nu|(E) := \sup\bigl\{\sum_{j}|\nu(E_{j})| : E = \bigsqcup_{j} E_{j} \text{ 可数划分} \bigr\}$</span>。 <strong>(a)</strong> 对任意划分，由三角不等式</p><div class="mx mx-d">$$|\nu(E)| = \Bigl|\sum_{j}\nu(E_{j})\Bigr| \le \sum_{j}|\nu(E_{j})|,$$</div><p>对一切划分取上确界得 <span class="mx">$|\nu(E)| \le |\nu|(E)$</span> ✓。 <strong>(b)</strong> 设 <span class="mx">$d\nu = f\,\mathrm{d}\mu$</span>。</p><ul><li><strong>上界</strong>：对任意划分</li></ul><div class="mx mx-d">$$\sum_{j}|\nu(E_{j})| = \sum_{j}\Bigl|\int_{E_{j}} f\,\mathrm{d}\mu\Bigr| \le \sum_{j}\int_{E_{j}}|f|\,\mathrm{d}\mu = \int_{E}|f|\,\mathrm{d}\mu,$$</div><p>取上确界得 <span class="mx">$|\nu|(E) \le \int_{E}|f|\,\mathrm{d}\mu$</span> ✓；</p><ul><li><strong>下界</strong>：对 <span class="mx">$\varepsilon&gt;0$</span>，取简单函数 <span class="mx">$s=\sum_{k} c_{k}\chi_{F_{k}}$</span> 使 <span class="mx">$|s|\le|f|$</span> 且 <span class="mx">$\|f-s\|_{L^{1}(\mu)}&lt;\varepsilon$</span>（<a class="pn-xlink" data-xlink="thm.simple-approximation" href="#" title="thm.simple-approximation">简单函数逼近</a>）。令 <span class="mx">$E_{k}=E\cap F_{k}$</span>（忽略零测的 <span class="mx">$\{s=0\}$</span>）。对每个 <span class="mx">$k$</span>，<span class="mx">$\nu(E_{k})=c_{k}\mu(E_{k})+\int_{E_{k}}(f-s)\,\mathrm{d}\mu$</span>，故 <span class="mx">$|\nu(E_{k})|\ge|c_{k}|\mu(E_{k})-\int_{E_{k}}|f-s|\,\mathrm{d}\mu$</span>；求和得 <span class="mx">$\sum_{k}|\nu(E_{k})|\ge\int_{E}|s|\,\mathrm{d}\mu-\|f-s\|_{L^{1}}\ge\int_{E}|f|\,\mathrm{d}\mu-2\varepsilon$</span>。对一切划分取上确界并令 <span class="mx">$\varepsilon\to0$</span> 得 <span class="mx">$|\nu|(E)\ge\int_{E}|f|\,\mathrm{d}\mu$</span> ✓；</li></ul><p>两边合起来：<span class="mx">$|\nu|(E) = \int_{E}|f|\,\mathrm{d}\mu$</span>，即 <span class="mx">$d|\nu| = |f|\,\mathrm{d}\mu$</span> ✓。 <strong>不同表示的一致性</strong>：若同时有 <span class="mx">$d\nu = f_{1}d\mu_{1} = f_{2}d\mu_{2}$</span>，取公共基准 <span class="mx">$\rho := |\nu| + \mu_{1} + \mu_{2}$</span>，把两边都用链式法则换到 <span class="mx">$\rho$</span> 上，再用上式的上确界论证即得 <span class="mx">$|f_{1}|\frac{d\mu_{1}}{d\rho} = |f_{2}|\frac{d\mu_{2}}{d\rho}$</span> <span class="mx">$\rho$</span>-a.e. ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.total-variation-basics">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.total-variation-basics.html#e-imp.total-variation-basics">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.signed.html#proofs">符号测度与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.total-variation-basics.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

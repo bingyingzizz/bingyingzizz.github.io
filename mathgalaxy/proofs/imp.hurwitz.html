@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rouché 定理 Hurwitz 定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Rouché 定理 ⟹ Hurwitz 定理。设 f 不恒为零，且 f(z0) = 0 。只需在这个零点处导出矛盾。 第一步：挖一个只含这个零点的小圆盘。 不恒为零的全纯函数零点是孤立的，取 r 0 使 B(z0, r) ⊂ Ω ，且 f 在 B(z0, r) 内只有 z0 一个零…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.hurwitz.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.residue.html#proofs">留数与辐角原理</a><span class="sep">›</span><span aria-current="page">imp.hurwitz</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.hurwitz</code></p>
+  <h1>Rouché 定理 <span class="mx">$\implies$</span> Hurwitz 定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.hurwitz.html">Hurwitz 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="an-en" lang="en">Rouché's theorem</span> <code>thm.rouche</code>
+  <div class="an-stm"><p><strong>白话</strong>：如果两个全纯函数在闭曲线的边界上，「扰动项」的模严格小于「主项」的模，那么加上扰动不会改变曲线内部的零点个数。</p><p>设 <span class="mx">$\gamma$</span> 是<strong>正向、简单</strong>的分段光滑闭曲线（逆时针、不自交），<span class="mx">$f, g$</span> 在 <span class="mx">$\gamma$</span> 及其内部全纯，且在 <span class="mx">$\gamma$</span> 上处处</p><div class="mx mx-d">$$|g(z)| &lt; |f(z)|.$$</div><p>则 <span class="mx">$f$</span> 与 <span class="mx">$f + g$</span> 在 <span class="mx">$\gamma$</span> 内部有同样多的零点（都按重数计）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hurwitz.html">Hurwitz 定理</a> <span class="an-en" lang="en">Hurwitz theorem</span> <code>thm.hurwitz</code>
+  <div class="an-stm"><p><strong>白话</strong>：一列都没有零点的全纯函数，如果在内闭一致收敛，那么极限函数要么恒等于零，要么也没有零点。</p><p>设 <span class="mx">$\Omega$</span> 是区域，<span class="mx">$f_k$</span> 在 <span class="mx">$\Omega$</span> 上全纯，且在 <span class="mx">$\Omega$</span> 的每个紧子集上一致收敛到 <span class="mx">$f$</span>。若每个 <span class="mx">$f_k$</span> 在 <span class="mx">$\Omega$</span> 上<strong>无零点</strong>，则极限 <span class="mx">$f$</span> 或者恒等于零，或者在 <span class="mx">$\Omega$</span> 上处处不为零。</p><p>等价的说法：若 <span class="mx">$f$</span> 不恒为零而 <span class="mx">$f(z_0) = 0$</span>，则对每个充分大的 <span class="mx">$k$</span>，<span class="mx">$f_k$</span> 在 <span class="mx">$z_0$</span> 的任意小邻域内都有零点。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f$</span> 不恒为零，且 <span class="mx">$f(z_0) = 0$</span>。只需在这个零点处导出矛盾。</p><p><strong>第一步：挖一个只含这个零点的小圆盘。</strong> 不恒为零的全纯函数零点是孤立的，取 <span class="mx">$r &gt; 0$</span> 使 <span class="mx">$\overline{B(z_0, r)} \subset \Omega$</span>，且 <span class="mx">$f$</span> 在 <span class="mx">$\overline{B(z_0, r)}$</span> 内只有 <span class="mx">$z_0$</span> 一个零点。令</p><div class="mx mx-d">$$m := \min_{|z - z_0| = r} |f(z)| &gt; 0$$</div><p>（圆周上无零点，连续函数在紧集上有正的最小值）。</p><p><strong>第二步：一致收敛让扰动变小。</strong> 在紧集 <span class="mx">$\overline{B(z_0, r)}$</span> 上 <span class="mx">$f_k \rightrightarrows f$</span>，故当 <span class="mx">$k$</span> 充分大时，对圆周上每一点</p><div class="mx mx-d">$$|f_k(z) - f(z)| \le \|f_k - f\|_{\infty} &lt; m \le |f(z)|.$$</div><p><strong>第三步：用 Rouché。</strong> 在圆周 <span class="mx">$|z - z_0| = r$</span> 上以 <span class="mx">$f$</span> 为主项、以 <span class="mx">$f_k - f$</span> 为扰动，Rouché 定理说 <span class="mx">$f$</span> 与 <span class="mx">$f + (f_k - f) = f_k$</span> 在这条圆周内部的零点数相同。</p><p><strong>第四步：矛盾。</strong> <span class="mx">$f$</span> 在里面至少有 <span class="mx">$z_0$</span> 这个零点，所以 <span class="mx">$f_k$</span> 在里面也至少有一个零点 —— 与「每个 <span class="mx">$f_k$</span> 处处无零点」矛盾。</p><p>故 <span class="mx">$f$</span> 不恒为零时<strong>没有</strong>任何零点；剩下的唯一可能是 <span class="mx">$f \equiv 0$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.hurwitz">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.hurwitz.html#e-imp.hurwitz">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.residue.html#proofs">留数与辐角原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.hurwitz.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

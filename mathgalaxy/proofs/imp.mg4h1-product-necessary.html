@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>无穷乘积收敛的必要条件 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：极限的四则运算与保序性 ⟹ 无穷乘积收敛的必要条件。记 Pn=∏j=1^n uj ， P0=1 ，且 Pn→ L≠0 。若某因子为零，则其后的部分积恒为零，矛盾。因此 un=Pn/Pn-1→1 。固定 k ，尾乘积的部分积为 Pm/Pk-1 ，故尾乘积存在且等于 L/Pk-1 ；当…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-product-necessary.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-product-necessary</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-product-necessary</code></p>
+  <h1>无穷乘积收敛的必要条件</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/thm.product-necessary.html">无穷乘积收敛的必要条件</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="an-en" lang="en">Arithmetic of limits and preservation of order</span> <code>prop.limit-arithmetic</code>
+  <div class="an-stm"><p>设 <span class="mx">$x_n \to x$</span>、<span class="mx">$y_n \to y$</span>（有限），<span class="mx">$c \in \mathbb{R}$</span>。则</p><ul><li><span class="mx">$x_n \pm y_n \to x \pm y$</span>，<span class="mx">$c\,x_n \to c\,x$</span>，<span class="mx">$x_n y_n \to xy$</span>；</li><li>若 <span class="mx">$y \ne 0$</span>，则当 <span class="mx">$n$</span> 充分大时 <span class="mx">$y_n \ne 0$</span>，且 <span class="mx">$x_n / y_n \to x / y$</span>；</li><li><span class="mx">$|x_n| \to |x|$</span>；</li><li><strong>保序性</strong>：若存在 <span class="mx">$N_0$</span> 使 <span class="mx">$n \ge N_0$</span> 时 <span class="mx">$x_n \le y_n$</span>，则 <span class="mx">$x \le y$</span>。</li></ul><p>函数版逐字照搬（把「存在 <span class="mx">$N$</span>」换成「存在 <span class="mx">$\delta$</span>」）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.product-necessary.html">无穷乘积收敛的必要条件</a> <span class="an-en" lang="en">Necessary conditions for convergence of infinite products</span> <code>thm.product-necessary</code>
+  <div class="an-stm"><p>若实无穷乘积 <span class="mx">$\prod_{n\ge1}u_n$</span> 收敛，则所有 <span class="mx">$u_n\ne0$</span>，<span class="mx">$u_n\to1$</span>，且 <span class="mx">$\lim_{k\to\infty}\prod_{n=k}^\infty u_n=1$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$P_n=\prod_{j=1}^n u_j$</span>，<span class="mx">$P_0=1$</span>，且 <span class="mx">$P_n\to L\ne0$</span>。若某因子为零，则其后的部分积恒为零，矛盾。因此 <span class="mx">$u_n=P_n/P_{n-1}\to1$</span>。固定 <span class="mx">$k$</span>，尾乘积的部分积为 <span class="mx">$P_m/P_{k-1}$</span>，故尾乘积存在且等于 <span class="mx">$L/P_{k-1}$</span>；当 <span class="mx">$k\to\infty$</span> 时趋于1。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-product-necessary">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.product-necessary.html#e-imp.mg4h1-product-necessary">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-product-necessary.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

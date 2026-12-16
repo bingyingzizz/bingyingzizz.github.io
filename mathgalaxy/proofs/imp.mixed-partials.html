@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一元中值定理用两次 混合偏导可交换 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lagrange 中值定理 + 偏导数 ⟹ 混合偏导相等。化归到 n = 2 ：只需证 ∂1∂2 f(a) = ∂2∂1 f(a) ，其中 a = (a1, a2) 。取 h, k 使小方块 [a1, a1+h] × [a2, a2+k] 落在假设的邻域里。定义二阶差分 Δ(h…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mixed-partials.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.mixed-partials</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mixed-partials</code></p>
+  <h1>一元中值定理用两次 <span class="mx">$\implies$</span> 混合偏导可交换</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">+</span> <a href="../nodes/def.partial-derivative.html">偏导数</a> <span class="op">⟹</span> <a href="../nodes/thm.mixed-partials.html">混合偏导相等</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="an-en" lang="en">Mean value theorem</span> <code>thm.mvt</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续、在 <span class="mx">$(a, b)$</span> 内可导。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f(b) - f(a) = f'(\xi)\,(b - a)$$</div><p>等价地 <span class="mx">$f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$</span>：<strong>平均变化率必在某点被瞬时变化率取到</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.partial-derivative.html">偏导数</a> <span class="an-en" lang="en">Partial Derivative</span> <code>def.partial-derivative</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 是开集，<span class="mx">$f : U \to \mathbb{R}^{m}$</span>，<span class="mx">$a \in U$</span>。<span class="mx">$f$</span> 在 <span class="mx">$a$</span> 处关于第 <span class="mx">$j$</span> 个变元的<strong>偏导数</strong>是（若该极限存在）</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mixed-partials.html">混合偏导相等</a> <span class="an-en" lang="en">Equality of Mixed Partial Derivatives</span> <code>thm.mixed-partials</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 的二阶偏导 <span class="mx">$\partial_i \partial_j f$</span> 与 <span class="mx">$\partial_j \partial_i f$</span> 都在 <span class="mx">$a$</span> 的某邻域里存在，且在 <span class="mx">$a$</span> 处连续。则</p><div class="mx mx-d">$$\partial_i \partial_j f(a) = \partial_j \partial_i f(a)$$</div><p>特别地，<span class="mx">$f \in C^{2}$</span> 时 <span class="mx">$H_f(a)$</span> 是对称矩阵。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>化归到 <span class="mx">$n = 2$</span>：只需证 <span class="mx">$\partial_1\partial_2 f(a) = \partial_2\partial_1 f(a)$</span>，其中 <span class="mx">$a = (a_1, a_2)$</span>。取 <span class="mx">$h, k$</span> 使小方块 <span class="mx">$[a_1, a_1+h] \times [a_2, a_2+k]$</span> 落在假设的邻域里。定义<strong>二阶差分</strong></p><div class="mx mx-d">$$\Delta(h, k) := f(a_1+h,\ a_2+k) - f(a_1+h,\ a_2) - f(a_1,\ a_2+k) + f(a_1,\ a_2)$$</div><p><strong>按第一种顺序</strong>：令 <span class="mx">$\varphi(x) := f(x,\ a_2+k) - f(x,\ a_2)$</span>。则 <span class="mx">$\Delta = \varphi(a_1+h) - \varphi(a_1)$</span>。对 <span class="mx">$\varphi$</span> 用一维中值定理，存在 <span class="mx">$\xi \in (a_1, a_1+h)$</span> 使</p><div class="mx mx-d">$$\Delta = h\,\varphi'(\xi) = h\bigl[ \partial_1 f(\xi,\ a_2+k) - \partial_1 f(\xi,\ a_2) \bigr]$$</div><p>再对 <span class="mx">$y \mapsto \partial_1 f(\xi, y)$</span> 用一次一维中值定理，存在 <span class="mx">$\eta \in (a_2, a_2+k)$</span> 使</p><div class="mx mx-d">$$\Delta = h\,k\ \partial_2\partial_1 f(\xi,\ \eta)$$</div><p><strong>按第二种顺序</strong>：对称地（令 <span class="mx">$\psi(y) := f(a_1+h, y) - f(a_1, y)$</span>）得到存在 <span class="mx">$\xi' \in (a_1, a_1+h)$</span>、<span class="mx">$\eta' \in (a_2, a_2+k)$</span> 使</p><div class="mx mx-d">$$\Delta = h\,k\ \partial_1\partial_2 f(\xi',\ \eta')$$</div><p><strong>取极限</strong>：两式相除 <span class="mx">$hk \ne 0$</span> 得</p><div class="mx mx-d">$$\partial_2\partial_1 f(\xi, \eta) = \partial_1\partial_2 f(\xi', \eta')$$</div><p>令 <span class="mx">$h, k \to 0$</span>：此时 <span class="mx">$\xi, \xi' \to a_1$</span>、<span class="mx">$\eta, \eta' \to a_2$</span>，由两个混合偏导<strong>在 <span class="mx">$a$</span> 处连续</strong>，两边分别趋于 <span class="mx">$\partial_2\partial_1 f(a)$</span> 与 <span class="mx">$\partial_1\partial_2 f(a)$</span>，故两者相等。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠ 连续性只用在最后一步（取极限）。这也解释了为什么去掉连续性就有反例 —— 中间那两个点 <span class="mx">$(\xi, \eta)$</span> 与 <span class="mx">$(\xi', \eta')$</span> <strong>不同</strong>，没有连续性就没法把两个不同的点上的值拉到一起。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mixed-partials">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.mixed-partials.html#e-imp.mixed-partials">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mixed-partials.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

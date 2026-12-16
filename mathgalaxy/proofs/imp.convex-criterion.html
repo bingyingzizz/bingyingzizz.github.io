@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中值定理 凸性的导数判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lagrange 中值定理 ⟹ 凸性的导数判据。记 R(x, y) := (f(x) - f(y))/(x - y) （ x ≠ y ）。凸性的定义等价于： R(x, y) 关于 x 递增（固定 y ）。 (i) 凸 ⟹ f' 递增。 由中值定理，对 x &lt; z 存在 ξ ∈ (x…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.convex-criterion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor</a><span class="sep">›</span><span aria-current="page">imp.convex-criterion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.convex-criterion</code></p>
+  <h1>中值定理 <span class="mx">$\implies$</span> 凸性的导数判据</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.convex-criterion.html">凸性的导数判据</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="an-en" lang="en">Mean value theorem</span> <code>thm.mvt</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续、在 <span class="mx">$(a, b)$</span> 内可导。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f(b) - f(a) = f'(\xi)\,(b - a)$$</div><p>等价地 <span class="mx">$f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$</span>：<strong>平均变化率必在某点被瞬时变化率取到</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.convex-criterion.html">凸性的导数判据</a> <span class="an-en" lang="en">Derivative criterion for convexity</span> <code>thm.convex-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区间 <span class="mx">$I$</span> 上可导。则 <span class="mx">$f$</span> 是凸函数，当且仅当 <span class="mx">$f'$</span> 在 <span class="mx">$I$</span> 上递增。</p><p>若 <span class="mx">$f$</span> 二阶可导，则 <span class="mx">$f$</span> 凸 <span class="mx">$\iff f''(x) \ge 0$</span> 对一切 <span class="mx">$x \in I$</span> 成立。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$R(x, y) := \dfrac{f(x) - f(y)}{x - y}$</span>（<span class="mx">$x \ne y$</span>）。凸性的定义等价于：<span class="mx">$R(x, y)$</span> 关于 <span class="mx">$x$</span> 递增（固定 <span class="mx">$y$</span>）。</p><p><strong>(i) 凸 <span class="mx">$\implies f'$</span> 递增。</strong> 由中值定理，对 <span class="mx">$x &lt; z$</span> 存在 <span class="mx">$\xi \in (x, z)$</span> 使 <span class="mx">$f' (\xi) = R(z, x)$</span>；把上式里的 <span class="mx">$y$</span> 分别取成 <span class="mx">$x$</span> 与 <span class="mx">$z$</span> 并比较，可得</p><div class="mx mx-d">$$f'(x) \le R(z, x) \le f'(z)$$</div><p>（左不等式对 <span class="mx">$h \to 0^{+}$</span> 取极限即得；右不等式同理。）故 <span class="mx">$f'$</span> 递增。</p><p><strong>(ii) <span class="mx">$f'$</span> 递增 <span class="mx">$\implies$</span> 凸。</strong> 给定 <span class="mx">$x &lt; z$</span> 与 <span class="mx">$t \in [0, 1]$</span>，记 <span class="mx">$w := (1 - t)x + tz$</span>。</p><p>对 <span class="mx">$[x, w]$</span> 与 <span class="mx">$[w, z]$</span> 各用一次中值定理，得两点 <span class="mx">$\xi_1 &lt; \xi_2$</span>，于是 <span class="mx">$f'(\xi_1) \le f'(\xi_2)$</span>，展开整理即得凸性不等式。</p><p><strong>(iii) <span class="mx">$f'' \ge 0 \iff f'$</span> 递增</strong>：这正是「导数符号 <span class="mx">$\implies$</span> 单调性」用在 <span class="mx">$f'$</span> 上。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整条链子是「凸性（几何）<span class="mx">$\iff$</span> 斜率单调（序）<span class="mx">$\iff f'$</span> 递增（分析）<span class="mx">$\iff f'' \ge 0$</span>（代数）」—— 每一段换的都是一件衣服。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.convex-criterion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.convex-criterion.html#e-imp.convex-criterion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.convex-criterion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

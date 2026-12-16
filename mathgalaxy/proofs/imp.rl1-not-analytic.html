@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>解析性要求 不是解析环 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：解析环 + 自由固态群是大乘积 ⟹ R_{ℓ¹} 不是解析环。若 A 是解析环，则对 extremally disconnected 的 S, T 与 i 0 ，由解析性取 C = A[T] 得 Ext^iA(A[S], A[T]) = H^i(S, A[T]) = 0, 因为 A…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.rl1-not-analytic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.analytic.html#proofs">解析环与固态模</a><span class="sep">›</span><span aria-current="page">imp.rl1-not-analytic</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.rl1-not-analytic</code></p>
+  <h1>解析性要求 <span class="mx">$\operatorname{Ext}^1 = 0$</span> <span class="mx">$\implies$</span> <span class="mx">$\mathbb{R}_{\ell^1}$</span> 不是解析环</h1>
+  <p class="pf-rel big"><a href="../nodes/def.analytic-ring.html">解析环</a> <span class="op">+</span> <a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <span class="op">⟹</span> <a href="../nodes/prop.rl1-not-analytic.html">R_{ℓ¹} 不是解析环</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.analytic-ring.html">解析环</a> <span class="an-en" lang="en">Analytic ring</span> <code>def.analytic-ring</code>
+  <div class="an-stm"><p>预解析环 <span class="mx">$\mathcal{A}$</span> 叫<strong>解析环</strong>，当且仅当：对任意复形</p><p class="more">…</p></div></li><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.free-solid-product.html">自由固态群是大乘积</a> <span class="an-en" lang="en">Free solid group as a large product</span> <code>cor.free-solid-product</code>
+  <div class="an-stm"><p>对任意 profinite 集 <span class="mx">$S$</span>，存在集合 <span class="mx">$I$</span>（<span class="mx">$\#I \le 2^{\#S}$</span>）与凝聚态阿贝尔群的同构</p><div class="mx mx-d">$$Z[S]^{\blacksquare} \cong \prod_{I} \mathbb{Z}.$$</div><p>其下垫阿贝尔群就是测度群 <span class="mx">$M(S,\mathbb{Z})$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.rl1-not-analytic.html">R_{ℓ¹} 不是解析环</a> <span class="an-en" lang="en">The l1-solidification is not an analytic ring</span> <code>prop.rl1-not-analytic</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathbb{R}_{\ell^1}$</span> 是如下预解析环：下垫凝聚态环为 <span class="mx">$\mathbb{R}$</span>，对 extremally disconnected 集 <span class="mx">$S$</span> 令</p><div class="mx mx-d">$$\mathbb{R}_{\ell^1}[S] := M_b(S, \mathbb{R})$$</div><p>为<strong>有界</strong> <span class="mx">$\mathbb{R}$</span> 值测度（拓扑对偶于 Banach 空间 <span class="mx">$C(S,\mathbb{R})$</span>），即 <span class="mx">$\ell^1$</span>-范数下补全出来的那一个（把「有限和」补成「可数绝对收敛和」）。则对无限 extremally disconnected 集 <span class="mx">$S$</span>，</p><div class="mx mx-d">$$\operatorname{Ext}^1_{\mathbb{R}}\bigl(\mathbb{R}_{\ell^1}[S],\ \mathbb{R}_{\ell^1}[S]\bigr) \ne 0.$$</div><p>因此 <span class="mx">$\mathbb{R}_{\ell^1}$</span> <strong>不是</strong>解析环。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$\mathcal{A}$</span> 是解析环，则对 extremally disconnected 的 <span class="mx">$S, T$</span> 与 <span class="mx">$i &gt; 0$</span>，由解析性取 <span class="mx">$C = \mathcal{A}[T]$</span> 得</p><div class="mx mx-d">$$\operatorname{Ext}^i_{\mathcal{A}}(\mathcal{A}[S], \mathcal{A}[T]) = H^i(S, \mathcal{A}[T]) = 0,$$</div><p>因为 <span class="mx">$\mathcal{A}[T]$</span> 是 <span class="mx">$\prod$</span> 形（见 <a class="pn-xlink" data-xlink="cor.free-solid-product" href="#" title="cor.free-solid-product">自由固态群是大乘积</a> 的相对版本），而 <span class="mx">$S$</span> 上常层的高次上同调消没。</p><p>但对 <span class="mx">$\mathbb{R}_{\ell^1}$</span>，Ribe 扩张定理给出无限 extremally disconnected <span class="mx">$S$</span> 上的非零类</p><div class="mx mx-d">$$0 \ne \operatorname{Ext}^1_{\mathbb{R}}(\mathbb{R}_{\ell^1}[S], \mathbb{R}_{\ell^1}[S]),$$</div><p>与解析性矛盾。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.rl1-not-analytic">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.rl1-not-analytic.html#e-imp.rl1-not-analytic">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.analytic.html#proofs">解析环与固态模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.rl1-not-analytic.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

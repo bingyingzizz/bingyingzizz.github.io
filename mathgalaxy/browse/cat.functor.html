@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>函子与自然变换（Functors and Natural Transformations）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="函子与自然变换 / Functors and Natural Transformations：17 个概念。造出「范畴之间的翻译」：函子 → 忠实 / 满 / 全忠实 → 自然变换 → 范畴等价。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cat.functor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#category">范畴论</a><span class="sep">›</span><span aria-current="page">函子与自然变换</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#B03A5B">
+  <p class="eyebrow">范畴论 · Category Theory · 星团 cluster</p>
+  <h1>函子与自然变换 <span lang="en">Functors and Natural Transformations</span></h1>
+  <p class="lede">造出「范畴之间的翻译」：函子 → 忠实 / 满 / 全忠实 → 自然变换 → 范畴等价。</p>
+  <p class="at-meta"><code>cat.functor</code> · 17 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=cat.functor">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.functor.html">函子</a><span class="an-en" lang="en">Functor</span><code>def.functor</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>从范畴 <span class="mx">$\mathcal{C}$</span> 到范畴 <span class="mx">$\mathcal{D}$</span> 的<strong>函子</strong> <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 由两部分组成：</p><ul><li>对象上的映射 <span class="mx">$X \mapsto F(X)$</span>；</li><li>态射上的映射 <span class="mx">$f \mapsto F(f)$</span>，把 <span class="mx">$f : X \to Y$</span> 送到 <span class="mx">$F(f) : F(X) \to F(Y)$</span>。</li></ul><p>要求它<strong>保持单位</strong>与<strong>保持复合</strong>：</p><div class="mx mx-d">$$F(1_X) = 1_{F(X)}, \qquad F(g \circ f) = F(g) \circ F(f)$$</div><p>（只要 <span class="mx">$g \circ f$</span> 有定义）。反方向的函子 <span class="mx">$F : \mathcal{C}^{\mathrm{op}} \to \mathcal{D}$</span> 叫<strong>反变函子</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.essentially-surjective">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.essentially-surjective.html">本质满</a><span class="an-en" lang="en">Essentially surjective</span><code>def.essentially-surjective</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 叫<strong>本质满</strong>，如果对 <span class="mx">$\mathcal{C}'$</span> 的每个对象 <span class="mx">$X'$</span>，都存在 <span class="mx">$\mathcal{C}$</span> 中的对象 <span class="mx">$X$</span> 使</p><div class="mx mx-d">$$F(X) \cong X'$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a></p>
+</li>
+<li class="an" id="def.ff-faithful">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a><span class="an-en" lang="en">Faithful, full and fully faithful functor</span><code>def.ff-faithful</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 对每一对对象 <span class="mx">$X, Y$</span> 给出一个映射</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(X, Y) \longrightarrow \operatorname{Hom}_{\mathcal{C}'}(F(X), F(Y)), \qquad f \mapsto F(f)$$</div><p>按这个映射的性质来命名：</p><ul><li><strong>忠实</strong>（faithful）：每个这样的映射都是单射；</li><li><strong>满</strong>（full）：每个这样的映射都是满射；</li><li><strong>全忠实</strong>（fully faithful）：每个这样的映射都是双射。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a></p>
+</li>
+<li class="an" id="def.forgetful-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.forgetful-functor.html">遗忘函子</a><span class="an-en" lang="en">Forgetful functor</span><code>def.forgetful-functor</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p><strong>遗忘函子</strong>通常指忘掉对象的部分结构、保留相应底层数据的函子。下列例子在态射上保留底层映射：</p><ul><li><span class="mx">$\mathbf{Top}\to\mathbf{Set}$</span>：忘掉拓扑；</li><li><span class="mx">$\mathbf{Grp}\to\mathbf{Set}$</span>：忘掉群运算与单位元；</li><li><span class="mx">$\mathbf{Vect}_K\to\mathbf{Set}$</span>：忘掉加法与数乘；</li><li><span class="mx">$\mathbf{Vect}_K\to\mathbf{Ab}$</span>：忘掉数乘，保留加法群。</li></ul><p>遗忘函子不是一个统一规定的单一函子。特别地，<span class="mx">$\mathbf{Set}$</span> 上的具体范畴带有一个到 <span class="mx">$\mathbf{Set}$</span> 的忠实函子。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="def.natural-transformation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.natural-transformation.html">自然变换</a><span class="an-en" lang="en">Natural transformation</span><code>def.natural-transformation</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F, G : \mathcal{C} \to \mathcal{D}$</span> 是两个函子。从 <span class="mx">$F$</span> 到 <span class="mx">$G$</span> 的<strong>自然变换</strong> <span class="mx">$\alpha : F \implies G$</span> 是一族态射</p><div class="mx mx-d">$$\alpha_X : F(X) \to G(X) \qquad (X \in \mathcal{C})$$</div><p>使得对每条 <span class="mx">$f : X \to Y$</span>，方块交换：</p><div class="mx mx-d">$$G(f) \circ \alpha_X = \alpha_Y \circ F(f)$$</div><p>每个 <span class="mx">$\alpha_X$</span> 都是同构时，<span class="mx">$\alpha$</span> 叫<strong>自然同构</strong>，记 <span class="mx">$F \cong G$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="prop.functor-preserves-iso">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.functor-preserves-iso.html">函子保同构</a><span class="an-en" lang="en">Functors preserve isomorphisms</span><code>prop.functor-preserves-iso</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 是函子，<span class="mx">$f : X \to Y$</span> 是 <span class="mx">$\mathcal{C}$</span> 中的同构，逆为 <span class="mx">$f^{-1} : Y \to X$</span>。则 <span class="mx">$F(f)$</span> 是同构，且</p><div class="mx mx-d">$$F(f)^{-1} = F\left(f^{-1}\right).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.functor.html">函子</a> <a class="pf" href="../proofs/imp.functor-preserves-iso.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.cat-equivalence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cat-equivalence.html">范畴等价</a><span class="an-en" lang="en">Equivalence of categories</span><code>def.cat-equivalence</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 叫<strong>范畴等价</strong>，如果存在函子 <span class="mx">$G : \mathcal{C}' \to \mathcal{C}$</span> 与自然同构</p><div class="mx mx-d">$$F \circ G \cong 1_{\mathcal{C}'}, \qquad G \circ F \cong 1_{\mathcal{C}}$$</div><p>这时记 <span class="mx">$\mathcal{C} \simeq \mathcal{C}'$</span>。</p><p>若把两个 <span class="mx">$\cong$</span> 加强成等号 <span class="mx">$F \circ G = 1_{\mathcal{C}'}$</span>、<span class="mx">$G \circ F = 1_{\mathcal{C}}$</span>，则叫<strong>范畴同构</strong>，记 <span class="mx">$\mathcal{C} \cong \mathcal{C}'$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> + <a href="../nodes/def.essentially-surjective.html">本质满</a> <a class="pf" href="../proofs/imp.equiv-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a></p>
+</li>
+<li class="an" id="prop.forgetful-faithful-not-full">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.forgetful-faithful-not-full.html">遗忘函子忠实但不满</a><span class="an-en" lang="en">Forgetful functors are faithful but not full</span><code>prop.forgetful-faithful-not-full</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>遗忘函子 <span class="mx">$\mathbf{Top} \to \mathbf{Set}$</span> 与 <span class="mx">$\mathbf{Ab} \to \mathbf{Set}$</span> 都是<strong>忠实但不满</strong>的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.forgetful-functor.html">遗忘函子</a> · <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.fully-faithful-injective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.fully-faithful-injective.html">全忠实函子本质单射</a><span class="an-en" lang="en">A fully faithful functor is essentially injective</span><code>prop.fully-faithful-injective</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> <strong>全忠实</strong>，则它<strong>本质单射</strong>：</p><div class="mx mx-d">$$F(X) \cong F(Y) \implies X \cong Y.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a></p>
+</li>
+<li class="an" id="prop.nat-iso-invariants">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.nat-iso-invariants.html">自然同构不改变函子的性质</a><span class="an-en" lang="en">Natural isomorphisms preserve the properties of functors</span><code>prop.nat-iso-invariants</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$F \cong F'$</span>，则 <span class="mx">$F$</span> 忠实（resp. 满、全忠实、本质满、是等价）<span class="mx">$\iff$</span> <span class="mx">$F'$</span> 也如此。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cat-equivalence.html">范畴等价</a></p>
+</li>
+<li class="an" id="thm.equivalence-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.equivalence-criterion.html">等价函子的判据</a><span class="an-en" lang="en">Criterion for an equivalence of categories</span><code>thm.equivalence-criterion</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 是<strong>范畴等价</strong> <span class="mx">$\iff$</span> <span class="mx">$F$</span> <strong>全忠实</strong>且<strong>本质满</strong>。</p><p>也就是说：<span class="mx">$F$</span> 有伪逆 <span class="mx">$\iff$</span> 它在每对 Hom 集上是双射，且像<strong>同构于</strong>每个对象。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> <a class="pf" href="../proofs/imp.ac-equiv-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cat-equivalence.html">范畴等价</a> · <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> · <a href="../nodes/def.essentially-surjective.html">本质满</a></p>
+</li>
+<li class="an" id="def.preserves-limit">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.preserves-limit.html">保极限的函子</a><span class="an-en" lang="en">Preserves limits</span><code>def.preserves-limit</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$D : I \to \mathcal{C}$</span> 是图、<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 是函子。<span class="mx">$F$</span> 诱导出锥之间的比较映射</p><div class="mx mx-d">$$F(\lim D) \longrightarrow \lim (F \circ D).$$</div><p>若这个比较映射对<strong>每个</strong>（相应型别的）图 <span class="mx">$D$</span> 都是同构，就说 <span class="mx">$F$</span> <strong>保极限</strong>（记 <span class="mx">$\lim D \cong \lim F \circ D$</span>）。对偶地：<strong>保余极限</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.functor.html">函子</a></p>
+</li>
+<li class="an" id="def.exact-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.exact-functor.html">正合函子</a><span class="an-en" lang="en">Exact functor</span><code>def.exact-functor</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F$</span> 叫<strong>左正合的</strong>（left exact），如果它保所有<strong>有限极限</strong>；叫<strong>右正合的</strong>（right exact），如果它保所有<strong>有限余极限</strong>；两者都对时叫<strong>正合的</strong>（exact）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.preserves-limit.html">保极限的函子</a></p>
+</li>
+<li class="an" id="def.hom-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.hom-functor.html">Hom 函子</a><span class="an-en" lang="en">Hom functor</span><code>def.hom-functor</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>固定 <span class="mx">$V\in\mathbf{Vect}_K$</span>。<strong>协变 Hom 函子</strong></p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="prop.preserves-fibered-products-mono">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.preserves-fibered-products-mono.html">保纤维积 ⟹ 保单态射</a><span class="an-en" lang="en">Preserving fibre products implies preserving monomorphisms</span><code>prop.preserves-fibered-products-mono</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F$</span> 若保<strong>纤维积</strong>（拉回），则 <span class="mx">$F$</span> 保<strong>单态射</strong>；对偶地，若保<strong>纤维余积</strong>（推出），则保<strong>满态射</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> · <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a></p>
+</li>
+<li class="an" id="prop.preserves-products-kernels">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.preserves-products-kernels.html">保积与核 ⟹ 保所有有限极限</a><span class="an-en" lang="en">Preserving products and kernels implies preserving all finite limits</span><code>prop.preserves-products-kernels</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F$</span> 若保<strong>所有有限积</strong>与<strong>所有核</strong>（等化子），则 <span class="mx">$F$</span> 保<strong>所有有限极限</strong>（即 <span class="mx">$F$</span> 左正合）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.preserves-limit.html">保极限的函子</a> + <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> + <a href="../nodes/def.exact-functor.html">正合函子</a> <a class="pf" href="../proofs/imp.preserves-products-kernels.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.preserves-limit.html">保极限的函子</a> · <a href="../nodes/def.exact-functor.html">正合函子</a></p>
+</li>
+<li class="an" id="def.dual-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dual-functor.html">对偶函子</a><span class="an-en" lang="en">Dual functor</span><code>def.dual-functor</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p><strong>对偶函子</strong> <span class="mx">$(-)^{\ast}:\mathbf{Vect}_K^{\mathrm{op}}\to\mathbf{Vect}_K$</span> 定义如下：</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.dual-map.html">对偶映射</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.equiv-criterion.html">imp.equiv-criterion</a> <span class="pf-rel"><a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="op">+</span> <a href="../nodes/def.essentially-surjective.html">本质满</a> <span class="op">⟹</span> <a href="../nodes/def.cat-equivalence.html">范畴等价</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.functor-preserves-iso.html">imp.functor-preserves-iso</a> <span class="pf-rel"><a href="../nodes/def.functor.html">函子</a> <span class="op">⟹</span> <a href="../nodes/prop.functor-preserves-iso.html">函子保同构</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ac-equiv-criterion.html">imp.ac-equiv-criterion</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟹</span> <a href="../nodes/thm.equivalence-criterion.html">等价函子的判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.preserves-products-kernels.html">imp.preserves-products-kernels</a> <span class="pf-rel"><a href="../nodes/def.preserves-limit.html">保极限的函子</a> <span class="op">+</span> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> <span class="op">+</span> <a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">⟹</span> <a href="../nodes/prop.preserves-products-kernels.html">保积与核 ⟹ 保所有有限极限</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cat.basic.html">← 范畴与图</a><a href="./">目录 Atlas</a><a href="cat.limit.html">图与极限 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

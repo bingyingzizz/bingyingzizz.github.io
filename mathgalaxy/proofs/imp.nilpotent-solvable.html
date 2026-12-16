@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>幂零群可解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：幂零群 ⟹ 可解群。设 γ0 = G 、 γi+1 = [G, γi] ，并设 G^(i) 是导列。对 i 归纳证明 γi ⊆ G^(i) 。 i = 0 ： γ0 = G = G^(0) 。若 γi ⊆ G^(i) ，则 γi+1 = [G, γi] ⊆ [G, G^(i)] =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nilpotent-solvable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.solvable.html#proofs">合成列与可解群</a><span class="sep">›</span><span aria-current="page">imp.nilpotent-solvable</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nilpotent-solvable</code></p>
+  <h1>幂零群可解</h1>
+  <p class="pf-rel big"><a href="../nodes/def.nilpotent-group.html">幂零群</a> <span class="op">⟹</span> <a href="../nodes/def.solvable-group.html">可解群</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.nilpotent-group.html">幂零群</a> <span class="an-en" lang="en">Nilpotent group</span> <code>def.nilpotent-group</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群。归纳定义<strong>下中心列</strong> <span class="mx">$\gamma_0 = G, \qquad \gamma_{i+1} = [G, \gamma_i] = \langle\, [g, x] : g \in G,\ x \in \gamma_i \,\rangle .$</span> 若存在 <span class="mx">$c \ge 0$</span> 使 <span class="mx">$\gamma_c = \{e\}$</span>，称 <span class="mx">$G$</span> 是<strong>幂零群</strong>；最小的这样的 <span class="mx">$c$</span> 叫 <span class="mx">$G$</span> 的<strong>幂零类</strong>。</p><p>等价地，<strong>上中心列</strong> <span class="mx">$Z_0 = \{e\}$</span>、<span class="mx">$Z_{i+1}/Z_i := Z(G/Z_i)$</span> 在有限步到达 <span class="mx">$G$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.solvable-group.html">可解群</a> <span class="an-en" lang="en">Solvable group</span> <code>def.solvable-group</code>
+  <div class="an-stm"><p>群 <span class="mx">$G$</span> 叫<strong>可解</strong>的，当且仅当存在正规链</p><div class="mx mx-d">$$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G
+$$</div><p>使每个商 <span class="mx">$G_i / G_{i-1}$</span> 都是<strong>阿贝尔群</strong>。</p><p><strong>等价刻画</strong>：令 <span class="mx">$G^{(0)} := G$</span>、<span class="mx">$G^{(k+1)} := [G^{(k)}, G^{(k)}]$</span>（换位子子群），得<strong>导出列</strong></p><div class="mx mx-d">$$G = G^{(0)} \trianglerighteq G^{(1)} \trianglerighteq G^{(2)} \trianglerighteq \cdots$$</div><p>则 <span class="mx">$G$</span> 可解 <span class="mx">$\iff$</span> 存在 <span class="mx">$n$</span> 使 <span class="mx">$G^{(n)} = \{e\}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\gamma_0 = G$</span>、<span class="mx">$\gamma_{i+1} = [G, \gamma_i]$</span>，并设 <span class="mx">$G^{(i)}$</span> 是导列。对 <span class="mx">$i$</span> 归纳证明 <span class="mx">$\gamma_i \subseteq G^{(i)}$</span>。</p><p><span class="mx">$i = 0$</span>：<span class="mx">$\gamma_0 = G = G^{(0)}$</span>。若 <span class="mx">$\gamma_i \subseteq G^{(i)}$</span>，则</p><div class="mx mx-d">$$\gamma_{i+1} = [G, \gamma_i] \subseteq [G, G^{(i)}] = G^{(i+1)} .$$</div><p>若 <span class="mx">$G$</span> 幂零，取 <span class="mx">$c$</span> 使 <span class="mx">$\gamma_c = \{e\}$</span>，则 <span class="mx">$G^{(c)} \supseteq \gamma_c = \{e\}$</span>，故 <span class="mx">$G^{(c)} = \{e\}$</span>，即 <span class="mx">$G$</span> 可解。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><span class="mx">$\gamma_i \subseteq G^{(i)}$</span> 是关键：下中心列夹在导列与 <span class="mx">$G$</span> 之间。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nilpotent-solvable">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.solvable-group.html#e-imp.nilpotent-solvable">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.solvable.html#proofs">合成列与可解群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nilpotent-solvable.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>递推定义 + 归纳原理 运算律 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：自然数的加法与乘法 + 归纳原理与递推定义 ⟹ 自然数的运算律。全部对某个变量归纳，用 def.nat-arith 的两条递推式。 ① 0 + n = n （对 n 归纳）： n = 0 时 0 + 0 = 0 ；设 0 + n = n ，则 0 + S(n) = S(0 + n)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nat-arith-laws.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.numbers.html#proofs">数系的构造</a><span class="sep">›</span><span aria-current="page">imp.nat-arith-laws</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nat-arith-laws</code></p>
+  <h1>递推定义 + 归纳原理 <span class="mx">$\implies$</span> 运算律</h1>
+  <p class="pf-rel big"><a href="../nodes/def.nat-arith.html">自然数的加法与乘法</a> <span class="op">+</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">⟹</span> <a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.nat-arith.html">自然数的加法与乘法</a> <span class="an-en" lang="en">Addition and multiplication of natural numbers</span> <code>def.nat-arith</code>
+  <div class="an-stm"><p>设 <span class="mx">$\omega = \mathbb{N}$</span>，<span class="mx">$S(n) := n \cup \{n\}$</span>，<span class="mx">$0 := \emptyset$</span>。用<strong>递推定义</strong>在 <span class="mx">$\omega$</span> 上定义两个运算。</p><p><strong>加法</strong>：对每个固定的 <span class="mx">$m$</span>，<span class="mx">$n \mapsto m + n$</span> 是满足下式的唯一 <span class="mx">$g : \omega \to \omega$</span>：</p><div class="mx mx-d">$$m + 0 := m, \qquad m + S(n) := S(m + n)$$</div><p><strong>乘法</strong>：同样地，</p><div class="mx mx-d">$$m \cdot 0 := 0, \qquad m \cdot S(n) := m \cdot n + m$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="an-en" lang="en">Induction and recursion</span> <code>thm.induction</code>
+  <div class="an-stm"><p>设 <span class="mx">$\omega$</span> 是最小归纳集（即 <span class="mx">$\mathbb{N}$</span>）。</p><p><strong>(i) 归纳原理</strong>：若 <span class="mx">$S \subseteq \omega$</span> 满足</p><div class="mx mx-d">$$\emptyset \in S, \qquad x \in S \implies x \cup \{x\} \in S$$</div><p>则 <span class="mx">$S = \omega$</span>。</p><p><strong>(ii) 递推定义</strong>：给定集合 <span class="mx">$A$</span>、元素 <span class="mx">$a_0 \in A$</span> 与函数 <span class="mx">$F : A \to A$</span>，存在<strong>唯一</strong>的函数 <span class="mx">$g : \omega \to A$</span> 使</p><div class="mx mx-d">$$g(\emptyset) = a_0, \qquad g(x \cup \{x\}) = F(g(x)) \quad \forall x \in \omega$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a> <span class="an-en" lang="en">Arithmetic laws for the natural numbers</span> <code>thm.nat-arith-laws</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{N} = \omega$</span> 上取 <a class="pn-xlink" data-xlink="def.nat-arith" href="#" title="def.nat-arith">自然数的加法与乘法</a> 定义的加法与乘法。则对一切 <span class="mx">$m, n, k \in \mathbb{N}$</span>：</p><div class="mx mx-d">$$0 + n = n, \qquad S(m) + n = S(m + n),$$</div><div class="mx mx-d">$$m + n = n + m, \qquad (m + n) + k = m + (n + k),$$</div><div class="mx mx-d">$$m \cdot 0 = 0, \qquad m \cdot n = n \cdot m, \qquad (m n) k = m (n k), \qquad m(n + k) = m n + m k,$$</div><p>以及<strong>消去律</strong></p><div class="mx mx-d">$$m + k = n + k \implies m = n.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>全部对某个变量归纳，用 <a class="pn-xlink" data-xlink="def.nat-arith" href="#" title="def.nat-arith">自然数的加法与乘法</a> 的两条递推式。</p><p><strong>① <span class="mx">$0 + n = n$</span></strong>（对 <span class="mx">$n$</span> 归纳）：<span class="mx">$n = 0$</span> 时 <span class="mx">$0 + 0 = 0$</span>；设 <span class="mx">$0 + n = n$</span>，则 <span class="mx">$0 + S(n) = S(0 + n) = S(n)$</span>。</p><p><strong>② <span class="mx">$S(m) + n = S(m + n)$</span></strong>（对 <span class="mx">$n$</span> 归纳）：<span class="mx">$n = 0$</span> 时两边都是 <span class="mx">$S(m)$</span>；归纳步 <span class="mx">$S(m) + S(n) = S(S(m) + n) = S(S(m+n)) = S(m + S(n))$</span>。</p><p><strong>③ 交换律 <span class="mx">$m + n = n + m$</span></strong>（对 <span class="mx">$n$</span> 归纳）：<span class="mx">$n = 0$</span> 时是 ①。归纳步：</p><div class="mx mx-d">$$m + S(n) = S(m + n) = S(n + m) = n + S(m) = S(n) + m,$$</div><p>最后一个等号用 ②（把 <span class="mx">$m$</span> 与 <span class="mx">$n$</span> 换位后再用一次）。</p><p><strong>④ 结合律</strong>：对 <span class="mx">$k$</span> 归纳，归纳步直接由 <span class="mx">$S$</span> 的定义。</p><p><strong>⑤ 乘法</strong>：先证 <span class="mx">$0 \cdot n = 0$</span> 与 <span class="mx">$S(m)\cdot n = m\cdot n + n$</span>（都对 <span class="mx">$n$</span> 归纳，用 ③④），再对 <span class="mx">$n$</span> 归纳得乘法交换律；</p><p>结合律与分配律同样对 <span class="mx">$k$</span> 归纳（分配律的归纳步是 <span class="mx">$m(n + S(k)) = m S(n+k) = m(n+k) + m$</span>）。</p><p><strong>⑥ 消去律</strong>（对 <span class="mx">$k$</span> 归纳）：<span class="mx">$k = 0$</span> 平凡；若 <span class="mx">$m + S(k) = n + S(k)$</span>，则 <span class="mx">$S(m+k) = S(n+k)$</span>，由 <span class="mx">$S$</span> 的单射得 <span class="mx">$m + k = n + k$</span>，再用归纳假设。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nat-arith-laws">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.nat-arith-laws.html#e-imp.nat-arith-laws">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.numbers.html#proofs">数系的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nat-arith-laws.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

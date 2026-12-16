@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy–Green 恒等式 Cauchy 定理（导数连续的情形） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy–Green 恒等式 + Cauchy–Riemann 方程 ⟹ Cauchy–Goursat 积分定理。已得的部分。 由 Cauchy–Green 恒等式，只要 f 在 Ω 上 C^1 且全纯，就有 oint∂Ω f = 2iiint fbar z = 0 。对简单闭…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.green-cauchy-thm.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论</a><span class="sep">›</span><span aria-current="page">imp.green-cauchy-thm</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.green-cauchy-thm</code></p>
+  <h1>Cauchy–Green 恒等式 <span class="mx">$\implies$</span> Cauchy 定理（导数连续的情形）</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.cauchy-green.html">Cauchy–Green 恒等式</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.cauchy-green.html">Cauchy–Green 恒等式</a> <span class="an-en" lang="en">Cauchy–Green Identity</span> <code>lem.cauchy-green</code>
+  <div class="an-stm"><p><strong>白话</strong>：沿闭曲线的复积分，可以换算成曲线内部面积上的一个二重积分，被积的正是 <span class="mx">$\partial f/\partial \bar z$</span> —— 于是「全纯 <span class="mx">$\implies$</span> 积分为零」变成了「被积函数是 <span class="mx">$0$</span>」。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="an-en" lang="en">Cauchy–Riemann Equations</span> <code>thm.cauchy-riemann</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$f = u + iv$</span> 复可微，当且仅当它实可微、且两个偏导满足一对很具体的方程 —— 「二维的极限条件」被两个一维方程完全替代。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="an-en" lang="en">Cauchy–Goursat Theorem</span> <code>thm.cauchy-goursat</code>
+  <div class="an-stm"><p><strong>白话</strong>：单连通区域上全纯的函数，沿任何闭曲线的积分都是 <span class="mx">$0$</span> —— 这是整个复分析的引擎。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>已得的部分。</strong> 由 Cauchy–Green 恒等式，只要 <span class="mx">$f$</span> 在 <span class="mx">$\overline{\Omega}$</span> 上 <span class="mx">$C^1$</span> 且全纯，就有 <span class="mx">$\oint_{\partial\Omega} f = 2i\iint f_{\bar z} = 0$</span>。对简单闭曲线围成的区域，这就是 Cauchy 定理。</p><p><strong>推广到一般闭曲线。</strong> 若 <span class="mx">$\gamma$</span> 是分段光滑闭曲线、<span class="mx">$f$</span> 在 <span class="mx">$\gamma$</span> 内部及 <span class="mx">$\gamma$</span> 上 <span class="mx">$C^1$</span> 且全纯，则 <span class="mx">$\gamma$</span> 围成的区域可以剖分成有限个简单闭曲线围成的区域（加辅助割线），逐个用上面的结论，割线上的积分两两抵消，仍得 <span class="mx">$\oint_\gamma f = 0$</span>。</p><p><strong>推广到多连通。</strong> 把 <span class="mx">$\gamma_0$</span> 与内圈 <span class="mx">$\gamma_1, \cdots, \gamma_n$</span> 用 <span class="mx">$n$</span> 条割线连起来，得到一条闭曲线的边界；在它上面积分为 <span class="mx">$0$</span>。</p><p>每条割线被走两次、方向相反，抵消后正是 <span class="mx">$\oint_{\gamma_0} f - \sum_k \oint_{\gamma_k} f = 0$</span>。</p><p><strong>这一步到此为止的地方。</strong> 上面每一句都用了「<span class="mx">$f \in C^1$</span>」，因为 Green 公式要求 <span class="mx">$P, Q$</span> 在闭包上连续可微。</p><p>全纯<strong>不</strong>蕴含 <span class="mx">$f'$</span> 连续（此刻还不知道），所以这条路线只证出了「额外假设 <span class="mx">$f'$</span> 连续」的版本。</p><p>去掉这个假设要另起一条路 —— 见 Goursat 三角形引理那条边。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.green-cauchy-thm">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.cauchy-goursat.html#e-imp.green-cauchy-thm">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.green-cauchy-thm.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

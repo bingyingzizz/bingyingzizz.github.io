@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复数的模与辐角 模长三角不等式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：复数 ℂ ⟹ 模长的三角不等式。设 S = ∑k=1^n zk 。 S = 0 时结论即 0 ≤ ∑ |zk| ，显然。 关键一步：把和转到实轴上。 取 θ 为 S 的一个辐角（即 S = |S| e^iθ ），两边乘 e^-iθ ： e^-iθ S = |S| 是非负实数，于是…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.complex-triangle.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">imp.complex-triangle</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.complex-triangle</code></p>
+  <h1>复数的模与辐角 <span class="mx">$\implies$</span> 模长三角不等式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.complex.html">复数 ℂ</a> <span class="op">⟹</span> <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.complex.html">复数 ℂ</a> <span class="an-en" lang="en">Complex numbers</span> <code>def.complex</code>
+  <div class="an-stm"><p><strong>复数系</strong> <span class="mx">$\mathbb{C} := \mathbb{R}^2$</span>，配以下运算：</p><div class="mx mx-d">$$(a, b) + (c, d) := (a + c, b + d), \qquad (a, b)(c, d) := (ac - bd, ad + bc)$$</div><p>记 <span class="mx">$i := (0, 1)$</span>，则每个复数唯一地写成 <span class="mx">$z = a + bi$</span>（<span class="mx">$a, b \in \mathbb{R}$</span>）。</p><p><span class="mx">$\bar{z} := a - bi$</span> 是<strong>共轭</strong>，<span class="mx">$|z| := \sqrt{a^2 + b^2}$</span> 是<strong>模</strong>；并且</p><div class="mx mx-d">$$|zw| = |z|\,|w|, \qquad z \bar{z} = |z|^2$$</div><p>于是每个 <span class="mx">$z \ne 0$</span> 都有逆 <span class="mx">$z^{-1} = \bar{z}/|z|^2$</span>：<span class="mx">$\mathbb{C}$</span> 是一个域。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <span class="an-en" lang="en">Triangle Inequality for Moduli</span> <code>prop.complex-triangle</code>
+  <div class="an-stm"><p><strong>白话</strong>：和的模不超过模的和；取等号的唯一情形是这些复数「方向一致」。</p><p>对任意 <span class="mx">$z_1, \cdots, z_n \in \mathbb{C}$</span>，</p><div class="mx mx-d">$$\left| \sum_{k=1}^{n} z_k \right| \le \sum_{k=1}^{n} |z_k|.$$</div><p>等号成立当且仅当：非零的那些 <span class="mx">$z_k$</span> 有<strong>相同的辐角</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$S = \sum_{k=1}^{n} z_k$</span>。<span class="mx">$S = 0$</span> 时结论即 <span class="mx">$0 \le \sum |z_k|$</span>，显然。</p><p><strong>关键一步：把和转到实轴上。</strong> 取 <span class="mx">$\theta$</span> 为 <span class="mx">$S$</span> 的一个辐角（即 <span class="mx">$S = |S| e^{i\theta}$</span>），两边乘 <span class="mx">$e^{-i\theta}$</span>：<span class="mx">$e^{-i\theta} S = |S|$</span> 是<strong>非负实数</strong>，于是</p><div class="mx mx-d">$$|S| = e^{-i\theta} S = \operatorname{Re}\left( e^{-i\theta} S \right) = \sum_{k=1}^{n} \operatorname{Re}\left( e^{-i\theta} z_k \right).$$</div><p><strong>逐项放缩。</strong> 对每个 <span class="mx">$k$</span> 有 <span class="mx">$\operatorname{Re} w \le |w|$</span>，故</p><div class="mx mx-d">$$|S| \le \sum_{k=1}^{n} \left| e^{-i\theta} z_k \right| = \sum_{k=1}^{n} |z_k|,$$</div><p>最后一步用到 <span class="mx">$|e^{-i\theta}| = 1$</span> 与模的乘法性 <span class="mx">$|zw| = |z||w|$</span>（这是 <span class="mx">$\mathbb{C}$</span> 的乘法定义直接给出的）。</p><p><strong>等号条件。</strong> 上面只用了两处不等号：<span class="mx">$\operatorname{Re} w \le |w|$</span>，以及逐项求和。两处同时取等，当且仅当每个 <span class="mx">$e^{-i\theta} z_k$</span> 都是<strong>非负实数</strong>，即全体非零 <span class="mx">$z_k$</span> 的辐角都等于 <span class="mx">$\theta$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.complex-triangle">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.complex-triangle.html#e-imp.complex-triangle">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.complex-triangle.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

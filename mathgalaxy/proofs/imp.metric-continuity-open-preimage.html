@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>度量连续 拓扑连续（开集原像开） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：度量空间的连续 ⟹ 连续映射。设 f : (X,d) → (Y,ρ) 在每点 ε - δ 连续， V ⊆ Y 开， x0 ∈ f^-1(V) 。 取 ε 0 使 BY(f(x0), ε) ⊆ V ； ε - δ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.metric-continuity-open-preimage.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">imp.metric-continuity-open-preimage</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.metric-continuity-open-preimage</code></p>
+  <h1>度量连续 <span class="mx">$\implies$</span> 拓扑连续（开集原像开）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">⟹</span> <a href="../nodes/def.continuous-map.html">连续映射</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="an-en" lang="en">Continuity between metric spaces</span> <code>def.metric-continuity</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, d)$</span>、<span class="mx">$(Y, \rho)$</span> 是度量空间，<span class="mx">$f : X \to Y$</span>，<span class="mx">$x_0 \in X$</span>。</p><p>称 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，若</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0\ \exists \delta &gt; 0:\quad d(x, x_0) &lt; \delta \implies \rho(f(x), f(x_0)) &lt; \varepsilon .$$</div><p>称 <span class="mx">$f$</span> 连续，若它在每点连续。等价地：每个开集 <span class="mx">$V \subseteq Y$</span> 的原像 <span class="mx">$f^{-1}(V)$</span> 是 <span class="mx">$X$</span> 的开集。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.continuous-map.html">连续映射</a> <span class="an-en" lang="en">Continuous map</span> <code>def.continuous-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是拓扑空间。映射 <span class="mx">$f : X \to Y$</span> <strong>连续</strong>，当且仅当<strong>每个开集的原像是开集</strong>：</p><div class="mx mx-d">$$V \in \mathcal{T}_Y \implies f^{-1}(V) \in \mathcal{T}_X$$</div><p>只需对某一组<strong>基</strong>（或子基）验证即可。</p><p>连续的复合仍连续：<span class="mx">$f$</span>、<span class="mx">$g$</span> 连续 <span class="mx">$\implies g \circ f$</span> 连续。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f : (X,d) \to (Y,\rho)$</span> 在每点 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 连续，<span class="mx">$V \subseteq Y$</span> 开，<span class="mx">$x_0 \in f^{-1}(V)$</span>。 取 <span class="mx">$\varepsilon &gt; 0$</span> 使 <span class="mx">$B_Y(f(x_0), \varepsilon) \subseteq V$</span>；<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 给 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$f(B_X(x_0, \delta)) \subseteq B_Y(f(x_0), \varepsilon)$</span>。 于是 <span class="mx">$B_X(x_0, \delta) \subseteq f^{-1}(V)$</span>，即 <span class="mx">$f^{-1}(V)$</span> 在 <span class="mx">$X$</span> 中开；按 <a class="pn-xlink" data-xlink="def.continuous-map" href="#" title="def.continuous-map">连续映射</a> 的定义 <span class="mx">$f$</span> 连续。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>源头是特例或更强的条件、目标是独立的一般定义，这条只作逻辑包含、不分层。反向（拓扑连续 <span class="mx">$\implies$</span> <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span>）同样直接：<span class="mx">$B_Y(f(x_0), \varepsilon)$</span> 开，原像开给 <span class="mx">$\delta$</span>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.metric-continuity-open-preimage">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.continuous-map.html#e-imp.metric-continuity-open-preimage">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.metric-continuity-open-preimage.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

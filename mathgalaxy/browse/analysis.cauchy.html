@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy 理论（Cauchy Theory）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="Cauchy 理论 / Cauchy Theory：16 个概念。一套把「全纯」变成「可积、可展开」的机器：Goursat 三角形引理 → Cauchy–Goursat → Cauchy 积分公式 → 高阶导数 → Cauchy 不等式 → Liouville → Morera；再用它造出 Taylor 与 La…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.cauchy.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#complex">复变函数</a><span class="sep">›</span><span aria-current="page">Cauchy 理论</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3E7FB8">
+  <p class="eyebrow">复变函数 · Complex Analysis · 星团 cluster</p>
+  <h1>Cauchy 理论 <span lang="en">Cauchy Theory</span></h1>
+  <p class="lede">一套把「全纯」变成「可积、可展开」的机器：Goursat 三角形引理 → Cauchy–Goursat → Cauchy 积分公式 → 高阶导数 → Cauchy 不等式 → Liouville → Morera；再用它造出 Taylor 与 Laurent 展开，由此得到零点的阶、唯一性定理、三类奇点与 Weierstrass 收敛定理。</p>
+  <p class="at-meta"><code>analysis.cauchy</code> · 16 个概念 concepts · 16 个证明页 proof pages ·
+    <a href="../#c=analysis.cauchy">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.laurent-series">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.laurent-series.html">Laurent 级数</a><span class="an-en" lang="en">Laurent Series</span><code>def.laurent-series</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：把幂级数放宽成「两边都有」的级数 —— 负幂次项负责描述函数在中心附近的爆炸，正幂次项负责描述它远处的行为。</p><p>设 <span class="mx">$0 \le r &lt; R \le +\infty$</span>，环域 <span class="mx">$A_{r,R}(a) := \{ z : r &lt; |z - a| &lt; R \}$</span>。形如</p><div class="mx mx-d">$$\sum_{n=-\infty}^{\infty} c_n (z - a)^n = \sum_{n=0}^{\infty} c_n (z - a)^n + \sum_{n=1}^{\infty} c_{-n}\,(z - a)^{-n}$$</div><p>且在 <span class="mx">$A_{r,R}(a)$</span> 内（在每个紧子集上）收敛的级数，称为<strong>以 <span class="mx">$a$</span> 为中心的 Laurent 级数</strong>。右端第一块叫<strong>正则部分</strong>，第二块（负幂次之和）叫<strong>主部</strong>（principal part）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power-series.html">幂级数</a></p>
+</li>
+<li class="an" id="lem.goursat-triangle">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.goursat-triangle.html">Goursat 三角形引理</a><span class="an-en" lang="en">Goursat's Triangle Lemma</span><code>lem.goursat-triangle</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：只要 <span class="mx">$f$</span> 在三角形内部和边界上全纯（别的一概不要求，连 <span class="mx">$f'$</span> 连续都不要），沿三角形边界的积分就是 <span class="mx">$0$</span>。这是 Cauchy 定理的「最小内核」。</p><p>设 <span class="mx">$T$</span> 是闭三角形，<span class="mx">$f$</span> 在包含 <span class="mx">$T$</span> 的某个开集上全纯。则</p><div class="mx mx-d">$$\int_{\partial T} f(z)\,\mathrm{d}z = 0.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.holomorphic.html">全纯函数</a> + <a href="../nodes/def.contour-integral.html">复围道积分</a> <a class="pf" href="../proofs/imp.goursat-triangle-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.holomorphic.html">全纯函数</a></p>
+</li>
+<li class="an" id="thm.morera">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.morera.html">Morera 定理</a><span class="an-en" lang="en">Morera's theorem</span><code>thm.morera</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：一个连续函数，只要沿每个闭三角形（等价地每个小矩形）的积分都是零，它就是全纯的 —— 这是 Cauchy 定理的逆命题。</p><p>设 <span class="mx">$\Omega \subset \mathbb{C}$</span> 是<strong>开集</strong>（不需要连通 —— 全纯性逐点检验，在每点的小圆盘上做 Morera 即可），<span class="mx">$f: \Omega \to \mathbb{C}$</span> <strong>连续</strong>。若对每个闭三角形 <span class="mx">$T \subset \Omega$</span> 都有</p><div class="mx mx-d">$$\oint_{\partial T} f(\zeta)\,\mathrm{d}\zeta = 0,$$</div><p>则 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯；并且 <span class="mx">$f'$</span> 也全纯，<span class="mx">$f$</span> 在每点都有 Taylor 展开。</p><p>把「闭三角形」换成「边平行于坐标轴的闭矩形」，结论不变（矩形沿一条对角线分成两个三角形）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.contour-integral.html">复围道积分</a> + <a href="../nodes/def.holomorphic.html">全纯函数</a> <a class="pf" href="../proofs/imp.morera.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.weierstrass-convergence">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a><span class="an-en" lang="en">Weierstrass convergence theorem</span><code>thm.weierstrass-convergence</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f_{k}$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯，且在每个紧集 <span class="mx">$K \subset \Omega$</span> 上一致收敛于 <span class="mx">$f$</span>。则</p><ol><li value="1"><span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯；</li><li value="2">对每个 <span class="mx">$m \ge 1$</span>，<span class="mx">$f_{k}^{(m)} \to f^{(m)}$</span> 在每个紧集上一致收敛。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.morera.html">Morera 定理</a> + <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <a class="pf" href="../proofs/e11.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.holomorphic.html">全纯函数</a> · <a href="../nodes/def.uniform-convergence.html">一致收敛</a></p>
+</li>
+<li class="an" id="def.entire-meromorphic">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.entire-meromorphic.html">整函数与亚纯函数</a><span class="an-en" lang="en">Entire and meromorphic functions</span><code>def.entire-meromorphic</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：整函数就是在整个复平面上处处全纯的函数；亚纯函数是「除了一堆孤立极点之外处处全纯」的函数，也就是局部上两个全纯函数的商。</p><p><strong>整函数</strong>：<span class="mx">$f$</span> 在 <span class="mx">$\mathbb{C}$</span> 上处处全纯。由 Liouville 定理，有界的整函数必为常数；非常数的整函数在 <span class="mx">$\infty$</span> 处有奇点（多项式是极点，<span class="mx">$e^{z}$</span> 是本性奇点）。</p><p><strong>亚纯函数</strong>：设 <span class="mx">$\Omega$</span> 是区域。若 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上除一个<strong>孤立</strong>点集 <span class="mx">$P$</span> 外全纯，且 <span class="mx">$P$</span> 的每一点都是 <span class="mx">$f$</span> 的极点，称 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上<strong>亚纯</strong>。</p><p>等价刻画：对每个 <span class="mx">$a \in \Omega$</span>，存在 <span class="mx">$a$</span> 的邻域 <span class="mx">$U$</span> 与 <span class="mx">$U$</span> 上的全纯函数 <span class="mx">$p, q$</span>（<span class="mx">$q \not\equiv 0$</span>），使 <span class="mx">$f = p/q$</span> 在 <span class="mx">$U$</span> 上成立。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.holomorphic.html">全纯函数</a> · <a href="../nodes/def.isolated-singularity.html">孤立奇点及其分类</a></p>
+</li>
+<li class="an" id="thm.cauchy-goursat">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a><span class="an-en" lang="en">Cauchy–Goursat Theorem</span><code>thm.cauchy-goursat</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：单连通区域上全纯的函数，沿任何闭曲线的积分都是 <span class="mx">$0$</span> —— 这是整个复分析的引擎。</p><p>设 <span class="mx">$\Omega$</span> 是<strong>单连通</strong>的平面区域，<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯，<span class="mx">$\gamma$</span> 是 <span class="mx">$\Omega$</span> 内分段光滑的闭曲线。则</p><div class="mx mx-d">$$\oint_\gamma f(z)\,\mathrm{d}z = 0.$$</div><p>多连通的情形：设 <span class="mx">$\gamma_0, \gamma_1, \cdots, \gamma_n$</span> 是 <span class="mx">$\Omega$</span> 内分段光滑的简单闭曲线，<span class="mx">$\gamma_1, \cdots, \gamma_n$</span> 各自在 <span class="mx">$\gamma_0$</span> 的内部且互不相交，<strong>全部取逆时针定向</strong>，<span class="mx">$f$</span> 在包含它们围成的<strong>闭区域</strong>的某个开集上全纯（只要求「区域上全纯」不够：曲线本身要落在定义域里）。则</p><div class="mx mx-d">$$\oint_{\gamma_0} f\,\mathrm{d}z = \sum_{k=1}^{n} \oint_{\gamma_k} f\,\mathrm{d}z.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.cauchy-green.html">Cauchy–Green 恒等式</a> + <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <a class="pf" href="../proofs/imp.green-cauchy-thm.html" title="证明 · proof">⊢</a> · <a href="../nodes/lem.goursat-triangle.html">Goursat 三角形引理</a> <a class="pf" href="../proofs/imp.goursat.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.contour-integral.html">复围道积分</a></p>
+</li>
+<li class="an" id="thm.cauchy-integral-formula">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a><span class="an-en" lang="en">Cauchy Integral Formula</span><code>thm.cauchy-integral-formula</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在内部一点的值，由它在边界上的值<strong>完全决定</strong> —— 内部的每一点都在「听」边界的话。</p><p>设 <span class="mx">$\Omega$</span> 是有界区域，边界 <span class="mx">$\partial\Omega$</span> 是分段光滑的简单闭曲线、取正向，<span class="mx">$f$</span> 在包含 <span class="mx">$\overline{\Omega}$</span> 的开集上全纯。则对任意 <span class="mx">$z \in \Omega$</span>，</p><div class="mx mx-d">$$f(z) = \frac{1}{2\pi i}\oint_{\partial\Omega} \frac{f(\zeta)}{\zeta - z}\,\mathrm{d}\zeta.$$</div><p>更一般地，若 <span class="mx">$\gamma$</span> 是区域内的<strong>简单</strong>闭曲线、<span class="mx">$f$</span> 在 <span class="mx">$\gamma$</span> 内部及 <span class="mx">$\gamma$</span> 上全纯，则上式对 <span class="mx">$\gamma$</span> 内部任一点 <span class="mx">$z$</span> 成立（一般闭曲线要写成 <span class="mx">$\operatorname{Ind}(\gamma, z)f(z) = \frac{1}{2\pi i}\oint_\gamma \frac{f(\zeta)}{\zeta - z}\,\mathrm{d}\zeta$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <a class="pf" href="../proofs/imp.cauchy-integral-formula.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.residue.html">留数定理</a> <a class="pf" href="../proofs/imp.derived-cif-from-residue.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.cauchy-higher-derivative">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-higher-derivative.html">高阶导数公式</a><span class="an-en" lang="en">Cauchy Integral Formula for Derivatives</span><code>thm.cauchy-higher-derivative</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数不但无穷次可微，而且每一阶导数都能用<strong>同一个</strong>边界积分写出来 —— 只把分母的幂次加一。</p><p>设定与 Cauchy 积分公式相同（<span class="mx">$f$</span> 在包含 <span class="mx">$\overline{\Omega}$</span> 的开集上全纯，<span class="mx">$\partial\Omega$</span> 分段光滑简单闭曲线正向）。则对 <span class="mx">$n = 0, 1, 2, \cdots$</span> 与 <span class="mx">$z \in \Omega$</span>，</p><div class="mx mx-d">$$f^{(n)}(z) = \frac{n!}{2\pi i}\oint_{\partial\Omega} \frac{f(\zeta)}{(\zeta - z)^{n+1}}\,\mathrm{d}\zeta.$$</div><p>特别地，<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上<strong>无穷次可微</strong>，且每一阶导数都全纯。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <a class="pf" href="../proofs/imp.higher-derivative.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.laurent">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.laurent.html">Laurent 展开定理</a><span class="an-en" lang="en">Laurent Expansion Theorem</span><code>thm.laurent</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：环域上的全纯函数一定能展成 Laurent 级数，而且系数由积分<strong>唯一</strong>确定。</p><p>设 <span class="mx">$f$</span> 在环域 <span class="mx">$A_{r,R}(a)$</span> 上全纯（<span class="mx">$0 \le r &lt; R \le +\infty$</span>）。则对每个 <span class="mx">$n \in \mathbb{Z}$</span>，取任意 <span class="mx">$\rho \in (r, R)$</span> 定义</p><div class="mx mx-d">$$c_n := \frac{1}{2\pi i}\oint_{|\zeta - a| = \rho} \frac{f(\zeta)}{(\zeta - a)^{n+1}}\,\mathrm{d}\zeta,$$</div><p>这个值与 <span class="mx">$\rho$</span> 的选取无关，且 <span class="mx">$f(z) = \displaystyle\sum_{n=-\infty}^{\infty} c_n (z - a)^n$</span> 在 <span class="mx">$A_{r,R}(a)$</span> 内成立（在每个紧子集上一致收敛）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> + <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <a class="pf" href="../proofs/imp.laurent.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.riemann-removable">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riemann-removable.html">Riemann 可去奇点定理</a><span class="an-en" lang="en">Riemann's Removable Singularity Theorem</span><code>thm.riemann-removable</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：如果 <span class="mx">$f$</span> 在 <span class="mx">$a$</span> 附近全纯，而且靠近 <span class="mx">$a$</span> 时「爆得比 <span class="mx">$1/|z - a|$</span> 慢」，那 <span class="mx">$a$</span> 这个洞可以补上，补完还是全纯。</p><p>设 <span class="mx">$f$</span> 在 <span class="mx">$B(a, r) \setminus \{a\}$</span> 上全纯，且</p><div class="mx mx-d">$$\lim_{z \to a} (z - a) f(z) = 0.$$</div><p>等价的说法是 <span class="mx">$f(z) = o(|z - a|^{-1})$</span>。</p><p>则 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>可去奇点</strong>：存在 <span class="mx">$f$</span> 在 <span class="mx">$B(a, r)$</span> 上的全纯延拓。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <a class="pf" href="../proofs/imp.removable.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.taylor-complex">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.taylor-complex.html">全纯函数的 Taylor 展开</a><span class="an-en" lang="en">Taylor Expansion of a Holomorphic Function</span><code>thm.taylor-complex</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在任意一点的附近都是一个幂级数 —— 也就是说，对复函数而言「可微」与「能写成幂级数」是同一件事。</p><p>设 <span class="mx">$f$</span> 在圆盘 <span class="mx">$B(a, R)$</span> 上全纯。则对 <span class="mx">$z \in B(a, R)$</span>，</p><div class="mx mx-d">$$f(z) = \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}\,(z - a)^n,$$</div><p>且右端在 <span class="mx">$B(a, R)$</span> 的任意紧子集上<strong>一致收敛</strong>。于是 <span class="mx">$f$</span> 在 <span class="mx">$B(a, R)$</span> 内<strong>解析</strong>（等于某个幂级数之和）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <a class="pf" href="../proofs/imp.complex-taylor.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power-series.html">幂级数</a></p>
+</li>
+<li class="an" id="prop.zero-isolated">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a><span class="an-en" lang="en">Isolated zeros and their order</span><code>prop.zero-isolated</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯、<span class="mx">$f(z_{0}) = 0$</span> 且 <span class="mx">$f$</span> 在 <span class="mx">$z_{0}$</span> 的每个邻域内都不恒为零。则存在<strong>唯一</strong>的整数 <span class="mx">$m \ge 1$</span> 与在 <span class="mx">$z_{0}$</span> 附近全纯的 <span class="mx">$g$</span>，使</p><div class="mx mx-d">$$f(z) = (z - z_{0})^{m}\, g(z), \qquad g(z_{0}) \ne 0.$$</div><p><span class="mx">$m$</span> 叫 <span class="mx">$z_{0}$</span> 处零点的<strong>阶</strong>。于是 <span class="mx">$z_{0}$</span> 是 <span class="mx">$f$</span> 的孤立零点，并且非零全纯函数的零点集在 <span class="mx">$\Omega$</span> 内<strong>没有聚点</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <a class="pf" href="../proofs/e8.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.casorati-weierstrass">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.casorati-weierstrass.html">Casorati–Weierstrass 定理</a><span class="an-en" lang="en">Casorati–Weierstrass</span><code>thm.casorati-weierstrass</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$z_{0}$</span> 是 <span class="mx">$f$</span> 的<strong>本性奇点</strong>（即 Laurent 展开的主部有无穷多项）。则对 <span class="mx">$z_{0}$</span> 的每个去心邻域 <span class="mx">$U = \{\, 0 &lt; |z - z_{0}| &lt; r \,\}$</span>，像集 <span class="mx">$f(U)$</span> 在 <span class="mx">$\mathbb{C}$</span> 中<strong>稠密</strong>：</p><div class="mx mx-d">$$\forall\, w \in \mathbb{C},\ \forall\, \varepsilon &gt; 0,\ \exists\, z \in U:\ |f(z) - w| &lt; \varepsilon.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.laurent.html">Laurent 展开定理</a> + <a href="../nodes/def.isolated-singularity.html">孤立奇点及其分类</a> + <a href="../nodes/thm.riemann-removable.html">Riemann 可去奇点定理</a> <a class="pf" href="../proofs/e10.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.cauchy-inequality">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a><span class="an-en" lang="en">Cauchy's Inequality</span><code>thm.cauchy-inequality</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$n$</span> 阶导数是一个半径 <span class="mx">$R$</span> 的圆周上的积分，所以它的模被「圆上 <span class="mx">$|f|$</span> 的最大值除以 <span class="mx">$R^n$</span>」卡住 —— 半径越大，导数估计越好。</p><p>设 <span class="mx">$f$</span> 在圆盘 <span class="mx">$B(z_0, R)$</span> 上全纯，记</p><div class="mx mx-d">$$M(R) := \sup_{z \in B(z_0, R)} |f(z)|.$$</div><p>则对每个 <span class="mx">$n = 0, 1, 2, \cdots$</span>，</p><div class="mx mx-d">$$\left| f^{(n)}(z_0) \right| \le \frac{n!}{R^n}\,M(R).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-higher-derivative.html">高阶导数公式</a> <a class="pf" href="../proofs/imp.cauchy-inequality.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.identity">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.identity.html">唯一性定理</a><span class="an-en" lang="en">Identity theorem</span><code>thm.identity</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在<strong>区域</strong> <span class="mx">$\Omega$</span> 上全纯。若集合</p><div class="mx mx-d">$$Z := \{\, z \in \Omega : f(z) = g(z) \,\}$$</div><p>在 <span class="mx">$\Omega$</span> 内有聚点，则 <span class="mx">$f \equiv g$</span>。等价地：若 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 的一个有聚点的子集上为零，则 <span class="mx">$f \equiv 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> <a class="pf" href="../proofs/e9.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.liouville">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.liouville.html">Liouville 定理</a><span class="an-en" lang="en">Liouville's Theorem</span><code>thm.liouville</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：在整个复平面上全纯、又有界的函数只能是常数 —— 复平面「太挤」了，容不下一个非常数的有界全纯函数。</p><p>若 <span class="mx">$f$</span> 在 <span class="mx">$\mathbb{C}$</span> 上全纯（这样的函数叫<strong>整函数</strong>），且存在常数 <span class="mx">$M$</span> 使</p><div class="mx mx-d">$$|f(z)| \le M, \qquad \forall z \in \mathbb{C},$$</div><p>则 <span class="mx">$f$</span> 是常数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <a class="pf" href="../proofs/imp.complex-liouville.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">16</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.green-cauchy-thm.html">imp.green-cauchy-thm</a> <span class="pf-rel"><a href="../nodes/lem.cauchy-green.html">Cauchy–Green 恒等式</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.goursat.html">imp.goursat</a> <span class="pf-rel"><a href="../nodes/lem.goursat-triangle.html">Goursat 三角形引理</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cauchy-integral-formula.html">imp.cauchy-integral-formula</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.higher-derivative.html">imp.higher-derivative</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-higher-derivative.html">高阶导数公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cauchy-inequality.html">imp.cauchy-inequality</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-higher-derivative.html">高阶导数公式</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.complex-liouville.html">imp.complex-liouville</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.liouville.html">Liouville 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.complex-taylor.html">imp.complex-taylor</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">⟹</span> <a href="../nodes/thm.taylor-complex.html">全纯函数的 Taylor 展开</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.laurent.html">imp.laurent</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="op">⟹</span> <a href="../nodes/thm.laurent.html">Laurent 展开定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.removable.html">imp.removable</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-removable.html">Riemann 可去奇点定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.goursat-triangle-proof.html">imp.goursat-triangle-proof</a> <span class="pf-rel"><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">+</span> <a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">⟹</span> <a href="../nodes/lem.goursat-triangle.html">Goursat 三角形引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.morera.html">imp.morera</a> <span class="pf-rel"><a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">+</span> <a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">⟹</span> <a href="../nodes/thm.morera.html">Morera 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-cif-from-residue.html">imp.derived-cif-from-residue</a> <span class="pf-rel"><a href="../nodes/thm.residue.html">留数定理</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e8.implication.html">e8.implication</a> <span class="pf-rel"><a href="../nodes/thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <span class="op">⟹</span> <a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e9.implication.html">e9.implication</a> <span class="pf-rel"><a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> <span class="op">⟹</span> <a href="../nodes/thm.identity.html">唯一性定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e10.implication.html">e10.implication</a> <span class="pf-rel"><a href="../nodes/thm.laurent.html">Laurent 展开定理</a> <span class="op">+</span> <a href="../nodes/def.isolated-singularity.html">孤立奇点及其分类</a> <span class="op">+</span> <a href="../nodes/thm.riemann-removable.html">Riemann 可去奇点定理</a> <span class="op">⟹</span> <a href="../nodes/thm.casorati-weierstrass.html">Casorati–Weierstrass 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/e11.implication.html">e11.implication</a> <span class="pf-rel"><a href="../nodes/thm.morera.html">Morera 定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="op">⟹</span> <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.complex.html">← 复变函数基础</a><a href="./">目录 Atlas</a><a href="analysis.residue.html">留数与辐角原理 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

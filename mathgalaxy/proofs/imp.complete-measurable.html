@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.complete-measurable · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：零集与完备 + 几乎处处 ⟹ 完备性 ⟺ 不破坏可测性。证明。 (⟹) 设 μ 完备。记 N := {f ≠ g} 、 μ(N) = 0 。对任意可测集 B ， g^-1(B) = (f^-1(B) ∩ N^c)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.complete-measurable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measurable.html#proofs">可测函数与收敛</a><span class="sep">›</span><span aria-current="page">imp.complete-measurable</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.complete-measurable</code></p>
+  <h1><a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">+</span> <a href="../nodes/def.ae.html">几乎处处</a> <span class="op">⟹</span> <a href="../nodes/prop.complete-measurable.html">完备性 ⟺ 不破坏可测性</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">+</span> <a href="../nodes/def.ae.html">几乎处处</a> <span class="op">⟹</span> <a href="../nodes/prop.complete-measurable.html">完备性 ⟺ 不破坏可测性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.null-set.html">零集与完备</a> <span class="an-en" lang="en">Null set</span> <code>def.null-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间，<span class="mx">$E \in \mathcal{M}$</span>。</p><p>若 <span class="mx">$\mu(E) = 0$</span>，则称 <span class="mx">$E$</span> 是 <strong><span class="mx">$\mu$</span>零集</strong>（<span class="mx">$\mu -null set$</span>）。</p><p>若<strong>零集的每个子集都可测</strong>：</p><div class="mx mx-d">$$\forall E \in \mathcal{M}, \forall F \subseteq E : \mu(E) = 0 \implies F \in \mathcal{M}$$</div><p>则称 <span class="mx">$\mu$</span>（或这个测度空间）<strong>完备</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ae.html">几乎处处</a> <span class="an-en" lang="en">Almost everywhere</span> <code>def.ae</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu)$</span> 是测度空间。称一个关于点 <span class="mx">$x$</span> 的命题 <span class="mx">$P(x)$</span> <strong>几乎处处成立</strong>（记 a.e.），当且仅当</p><div class="mx mx-d">$$\exists E \in \mathcal{M}:\ \mu(E) = 0\ \wedge \ \forall x \in X \setminus E,\ P(x) .$$</div><p>即：<strong>失败点集包含在某个可测零集中</strong>（它本身未必可测 —— 非完备空间里 Cantor 集的非 Borel 子集就是反例；完备化之后两者才等价）。</p><p>常见的用法：<span class="mx">$f = g$</span> a.e.（<span class="mx">$\{f \ne g\}$</span> 是零集）、<span class="mx">$f_n \to f$</span> a.e.（不收敛的点是零集）、<span class="mx">$F' = 0$</span> a.e.。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complete-measurable.html">完备性 ⟺ 不破坏可测性</a> <span class="an-en" lang="en">Completeness adds no measurable sets</span> <code>prop.complete-measurable</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间。则 <span class="mx">$\mu$</span> <strong>完备</strong>当且仅当下面两条都成立：</p><p><strong>(a)</strong> <span class="mx">$f$</span> 可测且 <span class="mx">$f = g$</span> <span class="mx">$\mu -\text{a.e.} \implies$</span> <span class="mx">$g$</span> 可测；</p><p><strong>(b)</strong> 每个 <span class="mx">$f_n$</span> 可测且 <span class="mx">$f_n \to f$</span> <span class="mx">$\mu -\text{a.e.} \implies$</span> <span class="mx">$f$</span> 可测。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong><span class="mx">$(\implies)$</span></strong> 设 <span class="mx">$\mu$</span> 完备。记 <span class="mx">$N := \{f \ne g\}$</span>、<span class="mx">$\mu(N) = 0$</span>。对任意可测集 <span class="mx">$B$</span>，</p><div class="mx mx-d">$$g^{-1}(B) = \bigl(f^{-1}(B) \cap N^{c}\bigr) \cup \bigl(g^{-1}(B) \cap N\bigr),$$</div><p>第一块可测（<span class="mx">$f$</span> 可测）；第二块是<strong>零集的子集</strong>，由完备性可测 ✓。故 <span class="mx">$g$</span> 可测。(b) 同理：<span class="mx">$f_{n} \to f$</span> a.e. 时把 <span class="mx">$f$</span> 在不收敛的零集上改写成 <span class="mx">$\limsup_{n} f_{n}$</span>，可测性不变，而它与 <span class="mx">$f$</span> 只差一个零集 ✓。 <strong><span class="mx">$(\Longleftarrow)$</span></strong> 设 (a) 成立。</p><p>取零集 <span class="mx">$E$</span>（<span class="mx">$\mu(E) = 0$</span>）与任意 <span class="mx">$F \subseteq E$</span>，令 <span class="mx">$f \equiv 0$</span>、<span class="mx">$g := \chi_{F}$</span>。</p><p>则 <span class="mx">$f$</span> 可测，且 <span class="mx">$\{f \ne g\} \subseteq E$</span> 是零集，即 <span class="mx">$f = g$</span> a.e.；</p><p>由 (a)，<span class="mx">$g$</span> 可测；</p><p>于是 <span class="mx">$F = g^{-1}(\{1\})$</span> 可测 ✓。</p><p>故每个零集的子集都可测，<strong><span class="mx">$\mu$</span> 完备</strong> ✓。</p><p>（用 (b) 也一样：取常列 <span class="mx">$f_{n} \equiv 0$</span>、<span class="mx">$f := \chi_{F}$</span>，<span class="mx">$f_{n} \to f$</span> a.e.，由 (b) 得 <span class="mx">$\chi_{F}$</span> 可测。）∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.complete-measurable">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.complete-measurable.html#e-imp.complete-measurable">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measurable.html#proofs">可测函数与收敛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.complete-measurable.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

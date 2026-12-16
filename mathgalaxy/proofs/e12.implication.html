@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对角线段 + 有限 ε-网 一致收敛子列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Bolzano–Weierstrass 定理 + 一致收敛 ⟹ Arzelà–Ascoli 定理。取可数稠密集 {x1, x2, …} ⊂ X （紧距离空间可分）。一致有界 ⟹ {fn(x1)} 有界，由 Bolzano–Weierstrass 取收敛子列；在这个子列里再取使 {f…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e12.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e12.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e12.implication</code></p>
+  <h1>对角线段 + 有限 ε-网 <span class="mx">$\implies$</span> 一致收敛子列</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="op">+</span> <a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">⟹</span> <a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="an-en" lang="en">Bolzano–Weierstrass theorem</span> <code>thm.bolzano-weierstrass</code>
+  <div class="an-stm"><p>每个有界实数列都有收敛子列。等价地：<span class="mx">$\mathbb{R}$</span> 的每个有界无限子集都有聚点。</p><p>在 <span class="mx">$\mathbb{R}^{n}$</span> 里逐坐标使用它，得到：<span class="mx">$\mathbb{R}^{n}$</span> 的有界列必有收敛子列。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="an-en" lang="en">Uniform convergence</span> <code>def.uniform-convergence</code>
+  <div class="an-stm"><p>沿用上面的记号。称 <span class="mx">$\{f_n\}$</span> <strong>一致收敛</strong>到 <span class="mx">$f$</span>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall n \ge N,\ \forall x \in X :\ |f_n(x) - f(x)| &lt; \varepsilon$$</div><p>记 <span class="mx">$f_n \rightrightarrows f$</span>。等价说法（用上确界）：</p><div class="mx mx-d">$$\sup_{x \in X} |f_n(x) - f(x)| \xrightarrow{\;n \to \infty\;} 0$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="an-en" lang="en">Arzelà–Ascoli theorem</span> <code>thm.arzela-ascoli</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧距离空间，<span class="mx">$\mathcal{F} \subset C(X)$</span>（连续函数，取一致范数）满足</p><ol><li value="1"><strong>一致有界</strong>：存在 <span class="mx">$M$</span> 使 <span class="mx">$|f(x)| \le M$</span> 对一切 <span class="mx">$f \in \mathcal{F}$</span>、<span class="mx">$x \in X$</span> 成立；</li><li value="2"><strong>等度连续</strong>：<span class="mx">$\forall \varepsilon &gt; 0$</span> 存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$d(x, y) &lt; \delta$</span> 时 <span class="mx">$|f(x) - f(y)| &lt; \varepsilon$</span> 对<strong>一切</strong> <span class="mx">$f \in \mathcal{F}$</span> 同时成立。</li></ol><p>则 <span class="mx">$\mathcal{F}$</span> 在 <span class="mx">$C(X)$</span> 中<strong>相对紧</strong>：<span class="mx">$\mathcal{F}$</span> 中每个序列都有在一致范数下收敛的子列。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取可数稠密集 <span class="mx">$\{x_{1}, x_{2}, \ldots\} \subset X$</span>（紧距离空间可分）。一致有界 <span class="mx">$\implies$</span> <span class="mx">$\{f_{n}(x_{1})\}$</span> 有界，由 Bolzano–Weierstrass 取收敛子列；在这个子列里再取使 <span class="mx">$\{f_{n}(x_{2})\}$</span> 收敛的子列；如此下去，取对角线 <span class="mx">$g_{k}$</span>，则 <span class="mx">$g_{k}(x_{j})$</span> 对每个 <span class="mx">$j$</span> 收敛。</p><p>给定 <span class="mx">$\varepsilon &gt; 0$</span>，等度连续性给出 <span class="mx">$\delta$</span>；用有限个 <span class="mx">$B(x_{j}, \delta)$</span>（<span class="mx">$j \le N$</span>）盖住 <span class="mx">$X$</span>。取 <span class="mx">$K$</span> 使 <span class="mx">$k, l \ge K$</span> 时 <span class="mx">$|g_{k}(x_{j}) - g_{l}(x_{j})| &lt; \varepsilon$</span>（<span class="mx">$j \le N$</span>）。对任意 <span class="mx">$x$</span> 取 <span class="mx">$j \le N$</span> 使 <span class="mx">$d(x, x_{j}) &lt; \delta$</span>，则</p><div class="mx mx-d">$$|g_{k}(x) - g_{l}(x)| \le |g_{k}(x) - g_{k}(x_{j})| + |g_{k}(x_{j}) - g_{l}(x_{j})| + |g_{l}(x_{j}) - g_{l}(x)| &lt; 3\varepsilon.$$</div><p>故 <span class="mx">$g_{k}$</span> 一致 Cauchy，收敛。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>等度连续性把「逐点收敛」升级成「一致收敛」—— 这正是全纯族免费得到的东西。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e12.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.arzela-ascoli.html#e-e12.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e12.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

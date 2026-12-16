@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一阶语言与公式（First-Order Languages and Formulas）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="一阶语言与公式 / First-Order Languages and Formulas：7 个概念。造出「公理写在哪门语言里」这件事本身：符号表 → 项与公式 → 代入 → 满足关系。ZFC 的两条公理模式用的就是它。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/logic.fol.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#logic">数理逻辑</a><span class="sep">›</span><span aria-current="page">一阶语言与公式</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#8A63E8">
+  <p class="eyebrow">数理逻辑 · Mathematical Logic · 星团 cluster</p>
+  <h1>一阶语言与公式 <span lang="en">First-Order Languages and Formulas</span></h1>
+  <p class="lede">造出「公理写在哪门语言里」这件事本身：符号表 → 项与公式 → 代入 → 满足关系。ZFC 的两条公理模式用的就是它。</p>
+  <p class="at-meta"><code>logic.fol</code> · 7 个概念 concepts · 2 个证明页 proof pages ·
+    <a href="../#c=logic.fol">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.first-order-language">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.first-order-language.html">一阶语言</a><span class="an-en" lang="en">First-order logic</span><code>def.first-order-language</code><span class="lay" title="依赖深度 dependency depth">L0</span></div>
+  <div class="an-stm"><p><strong>一阶语言</strong> <span class="mx">$\mathcal{L}$</span> 由一张<strong>符号表</strong>给定，符号分两类：</p><p class="more">…</p></div>
+  
+  
+  
+</li>
+<li class="an" id="def.formula">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.formula.html">公式</a><span class="an-en" lang="en">Well-formed formula</span><code>def.formula</code><span class="lay" title="依赖深度 dependency depth">L1</span></div>
+  <div class="an-stm"><p>（在给定的<strong>一阶语言</strong> <span class="mx">$\mathcal{L}$</span> 里）<strong>公式</strong>就是按语法规则 3 生成的表达式，即</p><div class="mx mx-d">$$\varphi ::= R(t_{1}, \ldots, t_{n}) \;\mid\; \neg \varphi \;\mid\; (\varphi \wedge \psi) \;\mid\; (\varphi \vee \psi) \;\mid\; (\varphi \to \psi) \;\mid\; \forall v_{i} \varphi \;\mid\; \exists v_{i} \varphi$$</div><p>其中 <span class="mx">$R$</span> 遍历 <span class="mx">$\mathcal{L}$</span> 的关系符号，<span class="mx">$t_{j}$</span> 遍历项（严格说这是一条<strong>归纳定义</strong>：公式全体是「含全部原子公式、并对上述运算封闭」的<strong>最小</strong>集合）。</p><p>变元在 <span class="mx">$\forall v_{i}$</span>、<span class="mx">$\exists v_{i}$</span> 的辖域内出现叫<strong>约束出现</strong>，否则叫<strong>自由出现</strong>；没有自由变元的公式叫<strong>语句</strong>（闭公式）。</p><p>公式的<strong>复杂度</strong>（连接词与量词的个数）可以做归纳 —— 这是「对公式作归纳」的依据。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <a class="pf" href="../proofs/imp.derived-formula-induction.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.first-order-language.html">一阶语言</a></p>
+</li>
+<li class="an" id="def.provability">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.provability.html">可证明性</a><span class="an-en" lang="en">Provability</span><code>def.provability</code><span class="lay" title="依赖深度 dependency depth">L2</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\Gamma$</span> 是一组公式（一个<strong>理论</strong>），<span class="mx">$\varphi$</span> 是公式。称 <span class="mx">$\varphi$</span> <strong>可由 <span class="mx">$\Gamma$</span> 证明</strong>，记作</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.formula.html">公式</a></p>
+</li>
+<li class="an" id="def.satisfaction">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.satisfaction.html">满足关系</a><span class="an-en" lang="en">Satisfaction</span><code>def.satisfaction</code><span class="lay" title="依赖深度 dependency depth">L2</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{L}$</span> 是<strong>一阶语言</strong>。<span class="mx">$\mathcal{L}$</span> 的一个<strong>结构</strong> <span class="mx">$\mathfrak{A}$</span> 指：一个非空集合 <span class="mx">$A$</span>（<strong>论域</strong>），连同每个常元符号、<span class="mx">$n$</span> 元函数符号、<span class="mx">$n$</span> 元关系符号在 <span class="mx">$A$</span> 上的<strong>解释</strong>。再给定一个<strong>赋值</strong> <span class="mx">$s$</span>（给每个变元指定 <span class="mx">$A$</span> 中一个元素）。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.first-order-language.html">一阶语言</a> · <a href="../nodes/def.formula.html">公式</a></p>
+</li>
+<li class="an" id="def.substitution">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.substitution.html">代入</a><span class="an-en" lang="en">Substitution</span><code>def.substitution</code><span class="lay" title="依赖深度 dependency depth">L2</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$x$</span> 是变元，<span class="mx">$t$</span> 是项，<span class="mx">$\varphi$</span> 是公式。把 <span class="mx">$\varphi$</span> 中 <span class="mx">$x$</span> 的<strong>自由出现</strong>全部换成 <span class="mx">$t$</span>，得到的公式记作</p><div class="mx mx-d">$$\varphi (x/t)$$</div><p>称为 <span class="mx">$t$</span> 对 <span class="mx">$x$</span> 的<strong>代入</strong>（约束出现不动 —— 它们被量词管着）。</p><p>⚠ 代入要求 <span class="mx">$t$</span> 对 <span class="mx">$\varphi$</span> 中的 <span class="mx">$x$</span> 是<strong>可代入的</strong>：<span class="mx">$t$</span> 里出现的变元不会在代入后被 <span class="mx">$\varphi$</span> 里的量词「抓走」。这叫<strong>变元捕获</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.formula.html">公式</a></p>
+</li>
+<li class="an" id="thm.completeness-first-order">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.completeness-first-order.html">完备性定理</a><span class="an-en" lang="en">Gödel completeness theorem</span><code>thm.completeness-first-order</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\Gamma$</span> 是一组公式，<span class="mx">$\varphi$</span> 是公式。则</p><div class="mx mx-d">$$\Gamma \vdash \varphi \iff \Gamma \vDash \varphi,$$</div><p>即：<strong>可证明</strong>与<strong>在所有模型中都真</strong>是同一件事。等价的形式：<span class="mx">$\Gamma$</span> 有模型 <span class="mx">$\iff$</span> <span class="mx">$\Gamma$</span> 一致。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.provability.html">可证明性</a> · <a href="../nodes/def.satisfaction.html">满足关系</a></p>
+</li>
+<li class="an" id="thm.compactness">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.compactness.html">紧致性定理</a><span class="an-en" lang="en">Compactness theorem</span><code>thm.compactness</code><span class="lay" title="依赖深度 dependency depth">L4</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\Gamma$</span> 是一组一阶公式。若 <span class="mx">$\Gamma$</span> 的<strong>每个有限子集</strong>都有模型，则 <span class="mx">$\Gamma$</span> 本身有模型。</p><p>等价说法：若 <span class="mx">$\Gamma \vDash \varphi$</span>，则存在<strong>有限</strong>的 <span class="mx">$\Gamma_{0} \subseteq \Gamma$</span> 使 <span class="mx">$\Gamma_{0} \vDash \varphi$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.completeness-first-order.html">完备性定理</a> <a class="pf" href="../proofs/imp.completeness-compactness.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.provability.html">可证明性</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">2</span></h2>
+<ul class="pf-list">
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-formula-induction.html">imp.derived-formula-induction</a> <span class="pf-rel"><a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">⟹</span> <a href="../nodes/def.formula.html">公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.completeness-compactness.html">imp.completeness-compactness</a> <span class="pf-rel"><a href="../nodes/thm.completeness-first-order.html">完备性定理</a> <span class="op">⟹</span> <a href="../nodes/thm.compactness.html">紧致性定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><span></span><a href="./">目录 Atlas</a><a href="set.zfc.html">ZFC 公理系统 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>张量–内 Hom 伴随 标量扩张 标量限制 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：张量与内同态的伴随 + 标量扩张 ⟹ 标量扩张与限制互为伴随。把 S 看成 (S, R) -双模。对左 R -模 M 、左 S -模 P ： 第一步（ S -线性 = 特定的 R -线性）： S ⊗R M 由纯张量生成，而 s ⊗ m = s(1 ⊗ m) ，所以 S -线性映射…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.scalar-extension-adjunction.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.module.html#proofs">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">imp.scalar-extension-adjunction</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.scalar-extension-adjunction</code></p>
+  <h1>张量–内 Hom 伴随 <span class="mx">$\implies$</span> 标量扩张 <span class="mx">$\dashv$</span> 标量限制</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <span class="op">+</span> <a href="../nodes/def.scalar-extension.html">标量扩张</a> <span class="op">⟹</span> <a href="../nodes/prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <span class="an-en" lang="en">Hom-Tensor Adjunction</span> <code>thm.hom-tensor-adjunction-mod</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>交换</strong>含幺环，<span class="mx">$M, N, P$</span> 是 <span class="mx">$R$</span>-模。则存在<strong>自然同构</strong></p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.scalar-extension.html">标量扩张</a> <span class="an-en" lang="en">Extension of Scalars</span> <code>def.scalar-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : R \to S$</span> 是含幺环同态，<span class="mx">$M$</span> 是左 <span class="mx">$R$</span>-模。把 <span class="mx">$S$</span> 看成 <span class="mx">$(S, R)$</span>-双模：</p><div class="mx mx-d">$$s \cdot s_{1} := s s_{1}, \qquad s_{1} \cdot r := s_{1} f(r).$$</div><p>则 <span class="mx">$S \otimes_{R} M$</span> 自然带左 <span class="mx">$S$</span>-模结构</p><div class="mx mx-d">$$s \cdot (s_{1} \otimes m) := (s s_{1}) \otimes m,$$</div><p>得到的函子</p><div class="mx mx-d">$$f_{!} = S \otimes_{R} - : R\text{-}\mathbf{Mod} \longrightarrow S\text{-}\mathbf{Mod}$$</div><p>叫<strong>标量扩张</strong>（extension of scalars）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a> <span class="an-en" lang="en">Extension–Restriction Adjunction</span> <code>prop.scalar-extension-adjunction</code>
+  <div class="an-stm"><p>对每个含幺环同态 <span class="mx">$f : R \to S$</span>，有伴随对</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>把 <span class="mx">$S$</span> 看成 <span class="mx">$(S, R)$</span>-双模。对左 <span class="mx">$R$</span>-模 <span class="mx">$M$</span>、左 <span class="mx">$S$</span>-模 <span class="mx">$P$</span>：</p><p><strong>第一步（<span class="mx">$S$</span>-线性 = 特定的 <span class="mx">$R$</span>-线性）</strong>：<span class="mx">$S \otimes_{R} M$</span> 由纯张量生成，而 <span class="mx">$s \otimes m = s(1 \otimes m)$</span>，所以 <span class="mx">$S$</span>-线性映射 <span class="mx">$g$</span> 被 <span class="mx">$m \mapsto g(1 \otimes m)$</span> 完全决定 ✓。</p><p><strong>第二步（反向构造）</strong>：给定 <span class="mx">$R$</span>-线性 <span class="mx">$\varphi : M \to P$</span>，<span class="mx">$(s, m) \mapsto s \varphi(m)$</span> 是平衡双加性的（<span class="mx">$s r$</span> 与 <span class="mx">$r$</span> 的搬动用 <span class="mx">$\varphi$</span> 的 <span class="mx">$R$</span>-线性），故由 <a class="pn-xlink" data-xlink="def.tensor-module" href="#" title="def.tensor-module">张量积</a> 的万有性质唯一给出 <span class="mx">$S$</span>-线性映射 <span class="mx">$S \otimes_{R} M \to P$</span> ✓。</p><p><strong>第三步（互逆与自然）</strong>：两个构造互为逆（在 <span class="mx">$1 \otimes m$</span> 上显然），公式无选取，故自然。于是</p><div class="mx mx-d">$$\operatorname{Hom}_{S}(S \otimes_{R} M, P) \;\cong\; \operatorname{Hom}_{R}(M, f_{\ast} P) .$$</div><p><strong>单位与余单位</strong>：把 <span class="mx">$\mathrm{id}$</span> 沿同构对来对去得 <span class="mx">$\eta_{M}(m) = 1 \otimes m$</span> 与 <span class="mx">$\varepsilon_{P}(s \otimes p) = s p$</span>；三角恒等式在纯张量与 <span class="mx">$M$</span> 的元素上验证，再线性延拓 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条与 <a class="pn-xlink" data-xlink="thm.hom-tensor-adjunction-mod" href="#" title="thm.hom-tensor-adjunction-mod">张量与内同态的伴随</a> 是同一条 curry 化的两种用法：那里把 <span class="mx">$N$</span> 当可变变元，这里把环同态 <span class="mx">$f$</span> 当参数。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.scalar-extension-adjunction">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.scalar-extension-adjunction.html#e-imp.scalar-extension-adjunction">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.module.html#proofs">模的张量积与标量限制 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.scalar-extension-adjunction.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

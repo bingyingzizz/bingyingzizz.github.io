@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Čech 函子做两次 层化 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Čech 函子 + Čech 函子的性质 ⟹ 层化。记 sharp := H ∘ H 。 落到层上。 对任意预层 T ， H(T) 是分离的；再对分离的 H(T) 用一次，得到的 H(H(T)) 是层（Čech 函子的性质 2）。所以 T^sharp 总是层。∎ 从层出发不动。 设…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.sheafification.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.sheaf.html#proofs">层与拓扑</a><span class="sep">›</span><span aria-current="page">imp.sheafification</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sheafification</code></p>
+  <h1>Čech 函子做两次 <span class="mx">$\implies$</span> 层化</h1>
+  <p class="pf-rel big"><a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="op">+</span> <a href="../nodes/prop.cech-properties.html">Čech 函子的性质</a> <span class="op">⟹</span> <a href="../nodes/thm.sheafification.html">层化</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="an-en" lang="en">Čech Functor</span> <code>def.cech-functor</code>
+  <div class="an-stm"><p>景 <span class="mx">$\mathcal{C}$</span> 上的 <strong>Čech 函子</strong> <span class="mx">$\widehat{H}$</span> 定义在预层上：</p><div class="mx mx-d">$$\widehat{H}(T)(X) \;:=\; \varinjlim_{R \in J(X)} \operatorname{Hom}(R, T)$$</div><p>（因为 <span class="mx">$J(X)$</span> 是滤子，这是一个<strong>滤过余极限</strong>。）由 <span class="mx">$h_{X} \in J(X)$</span> 与 <span class="mx">$\operatorname{Hom}(h_{X}, T) \cong T(X)$</span>，得到自然映射 <span class="mx">$T \to \widehat{H}(T)$</span>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cech-properties.html">Čech 函子的性质</a> <span class="an-en" lang="en">Properties of the Čech Functor</span> <code>prop.cech-properties</code>
+  <div class="an-stm"><ol><li value="1"><span class="mx">$\widehat{H}$</span> <strong>左正合</strong>（保有限极限）；</li><li value="2"><span class="mx">$T$</span> 是预层 <span class="mx">$\implies$</span> <span class="mx">$\widehat{H}(T)$</span> <strong>分离</strong>；<span class="mx">$T$</span> 分离 <span class="mx">$\implies$</span> <span class="mx">$\widehat{H}(T)$</span> 是<strong>层</strong>；</li><li value="3"><span class="mx">$T$</span> 是分离的（层）<span class="mx">$\iff$</span> <span class="mx">$T \to \widehat{H}(T)$</span> 是单态射（同构）。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.sheafification.html">层化</a> <span class="an-en" lang="en">Sheafification and the Sheaf Reflection</span> <code>thm.sheafification</code>
+  <div class="an-stm"><p>层范畴是预层范畴的<strong>反射子范畴</strong>，反射</p><div class="mx mx-d">$$\sharp : \widehat{\mathcal{C}} \longrightarrow \widehat{\mathcal{C}}, \qquad T \mapsto T^{\sharp}$$</div><p>叫 <strong>sheafification</strong>（层化）：对每个层 <span class="mx">$F$</span>，</p><div class="mx mx-d">$$\operatorname{Hom}_{\widehat{\mathcal{C}}}\bigl(T^{\sharp},\ F\bigr) \;\cong\; \operatorname{Hom}_{\widehat{\mathcal{C}}}\bigl(T,\ F\bigr)$$</div><p>并且它是<strong>幂等</strong>的：<span class="mx">$(T^{\sharp})^{\sharp} \cong T^{\sharp}$</span>。具体地，<span class="mx">$T^{\sharp}$</span> 取「对预层做两次 Čech 构造」。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$\sharp := \widehat{H} \circ \widehat{H}$</span>。</p><p><strong>落到层上。</strong> 对任意预层 <span class="mx">$T$</span>，<span class="mx">$\widehat{H}(T)$</span> 是<strong>分离</strong>的；再对分离的 <span class="mx">$\widehat{H}(T)$</span> 用一次，得到的 <span class="mx">$\widehat{H}(\widehat{H}(T))$</span> 是<strong>层</strong>（Čech 函子的性质 2）。所以 <span class="mx">$T^{\sharp}$</span> 总是层。∎</p><p><strong>从层出发不动。</strong> 设 <span class="mx">$F$</span> 是层。</p><p>由性质 3（<span class="mx">$F$</span> 是层 <span class="mx">$\iff F \to \widehat{H}(F)$</span> 是同构）得 <span class="mx">$\widehat{H}(F) \cong F$</span>，再做一次仍得到 <span class="mx">$F$</span>。</p><p>所以 <span class="mx">$\sharp$</span> 在层上是恒等 —— 这就是<strong>幂等性</strong> <span class="mx">$(T^{\sharp})^{\sharp} \cong T^{\sharp}$</span>。</p><p>∎</p><p><strong>伴随性。</strong> 要证 <span class="mx">$\operatorname{Hom}(T^{\sharp}, F) \cong \operatorname{Hom}(T, F)$</span>（<span class="mx">$F$</span> 是层）。</p><p>先证 <span class="mx">$\operatorname{Hom}(\widehat{H}(T), F) \cong \operatorname{Hom}(T, F)$</span>：由 <span class="mx">$\widehat{H}$</span> 的定义逐点展开，</p><div class="mx mx-d">$$\operatorname{Hom}\bigl(\widehat{H}(T), F\bigr)(X) \cong \operatorname{Hom}\bigl(\widehat{H}(T)(X), F(X)\bigr)$$</div><p>而 <span class="mx">$\widehat{H}(T)(X) = \varinjlim_{R} \operatorname{Hom}(R, T)$</span> 是滤过余极限，故</p><div class="mx mx-d">$$\operatorname{Hom}\bigl(\varinjlim_{R} \operatorname{Hom}(R, T),\ F(X)\bigr) \;\cong\; \varprojlim_{R} \operatorname{Hom}\bigl(\operatorname{Hom}(R, T),\ F(X)\bigr)$$</div><p>这里只差最后一步：要用「<span class="mx">$F$</span> 是层」把 <span class="mx">$\operatorname{Hom}(\operatorname{Hom}(R, T), F(X))$</span> 换回 <span class="mx">$T(X)$</span> 那一侧 —— 这一步是米田引理与层条件的联手（<span class="mx">$\operatorname{Hom}(h_{X}, F) \cong \operatorname{Hom}(R, F)$</span> 对 <span class="mx">$R \in J(X)$</span> 成立）。</p><p>逐项套回去即可。</p><p>于是 <span class="mx">$\operatorname{Hom}(\widehat{H}(T), F) \cong \operatorname{Hom}(T, F)$</span>，再对 <span class="mx">$\widehat{H}(T)$</span> 用一次（此时它是分离的、用到性质 3）就得到 <span class="mx">$\operatorname{Hom}(T^{\sharp}, F) \cong \operatorname{Hom}(T, F)$</span>。</p><p>∎</p><p><strong>反射子范畴。</strong> 以上合起来：<span class="mx">$\sharp$</span> 是左伴随、在层上取恒等、且每个对象都映到层里。按反射子范畴的判据，这就是「层范畴是预层范畴的反射子范畴，反射是 <span class="mx">$\sharp$</span>」。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>注意「做两次」不是凑出来的：<strong>第一次把预算层变成分离的，第二次才把分离的变成层</strong> —— 差的正是「分离」与「层」之间的那一步（性质 3）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sheafification">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.sheafification.html#e-imp.sheafification">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.sheaf.html#proofs">层与拓扑 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sheafification.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

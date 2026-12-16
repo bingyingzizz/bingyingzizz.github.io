@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.chaus-quotient-equiv · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧 Hausdorff 空间范畴 + 商拓扑 + 闭集与闭包 + Hausdorff 空间 ⟹ 紧 Hausdorff 上商映射的四种说法。证明（四步）。 (1) ⟹ (2)： π 是某对平行映射的余等化子（紧 Hausdorff 的商仍紧 Hausdorff），故是正则满态射。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.chaus-quotient-equiv.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.chaus.html#proofs">紧 Hausdorff 空间</a><span class="sep">›</span><span aria-current="page">imp.chaus-quotient-equiv</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.chaus-quotient-equiv</code></p>
+  <h1><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="op">+</span> <a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.chaus-quotient-equiv.html">紧 Hausdorff 上商映射的四种说法</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="op">+</span> <a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.chaus-quotient-equiv.html">紧 Hausdorff 上商映射的四种说法</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="an-en" lang="en">Compact Hausdorff</span> <code>def.chaus</code>
+  <div class="an-stm"><p><strong>紧 Hausdorff 空间</strong>是既紧又 Hausdorff 的拓扑空间。以它们为对象、连续映射为态射，得到范畴 <span class="mx">$\mathbf{CHaus}$</span>。含入函子记 <span class="mx">$\mathbf{CHaus} \hookrightarrow \mathbf{Top}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="an-en" lang="en">Quotient topology</span> <code>def.quotient-topology</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间，<span class="mx">$\pi : X \twoheadrightarrow Y$</span> 是满射。<span class="mx">$Y$</span> 上的<strong>商拓扑</strong>取</p><div class="mx mx-d">$$\mathcal{T}_{Y} := \{\, V \subseteq Y : \pi^{-1}(V) \in \mathcal{T} \,\}$$</div><p>这是使 <span class="mx">$\pi$</span> 连续的最细拓扑；带这个拓扑的 <span class="mx">$Y$</span> 叫 <span class="mx">$X$</span> 的<strong>商空间</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="an-en" lang="en">Closed set and closure</span> <code>def.closed-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间。</p><ul><li><span class="mx">$F \subseteq X$</span> 是<strong>闭集</strong>：<span class="mx">$X \setminus F$</span> 是开集；</li><li><span class="mx">$A \subseteq X$</span> 的<strong>闭包</strong> <span class="mx">$\overline{A}$</span>：一切包含 <span class="mx">$A$</span> 的闭集之交（最小的那个闭集）；</li><li><span class="mx">$A$</span> <strong>稠密</strong>：<span class="mx">$\overline{A} = X$</span>；</li><li><span class="mx">$x$</span> 的<strong>邻域</strong>：任何含 <span class="mx">$x$</span> 的开集（的包含者）。</li></ul><p>由 De Morgan 律，开集的三条公理翻译成闭集就是：<span class="mx">$\emptyset, X$</span> 闭；<strong>任意</strong>交闭；<strong>有限</strong>并闭。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="an-en" lang="en">Hausdorff</span> <code>def.hausdorff</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong>Hausdorff 空间</strong>（或 <strong><span class="mx">$T_{2}$</span> 空间</strong>），如果任意两个不同点都<strong>可以被开集分开</strong>：</p><div class="mx mx-d">$$\forall x \ne y \in X,\ \exists U \ni x,\ V \ni y\ \text{open}:\quad U \cap V = \emptyset$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.chaus-quotient-equiv.html">紧 Hausdorff 上商映射的四种说法</a> <span class="an-en" lang="en">Four characterisations of quotient maps of compact Hausdorff spaces</span> <code>prop.chaus-quotient-equiv</code>
+  <div class="an-stm"><p>设 <span class="mx">$\pi : S \to T$</span> 是<strong>紧 Hausdorff</strong> 空间之间的连续映射。以下四条等价：</p><ol><li value="1"><span class="mx">$\pi$</span> 是<strong>商映射</strong>；</li><li value="2"><span class="mx">$\pi$</span> 是<strong>正则满态射</strong>；</li><li value="3"><span class="mx">$\pi$</span> 是<strong>满态射</strong>；</li><li value="4"><span class="mx">$\pi$</span> 是<strong>满射</strong>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（四步）。</strong> <strong>(1) <span class="mx">$\implies$</span> (2)</strong>：<span class="mx">$\pi$</span> 是某对平行映射的余等化子（紧 Hausdorff 的商仍紧 Hausdorff），故是正则满态射。 <strong>(2) <span class="mx">$\implies$</span> (3)</strong>：正则满态射必是满态射。 <strong>(3) <span class="mx">$\implies$</span> (4)</strong>：设 <span class="mx">$\pi : S \to T$</span> 是满态射。<span class="mx">$S$</span> 紧 <span class="mx">$\implies$</span> <span class="mx">$\pi(S)$</span> 紧；<span class="mx">$T$</span> Hausdorff <span class="mx">$\implies$</span> <span class="mx">$\pi(S)$</span> 闭。若 <span class="mx">$\pi(S)\ne T$</span>，取 <span class="mx">$y\in T\setminus\pi(S)$</span>。令 <span class="mx">$Z=\{0,1\}$</span> 为 Sierpiński 空间（开集 <span class="mx">$\emptyset,\{1\},\{0,1\}$</span>）。定义 <span class="mx">$f:T\to Z$</span> 为 <span class="mx">$f(y)=0$</span>、<span class="mx">$f(T\setminus\{y\})=1$</span>；则 <span class="mx">$f$</span> 连续（<span class="mx">$f^{-1}(\{1\})=T\setminus\{y\}$</span> 开）。令 <span class="mx">$g:T\to Z$</span> 为常值 <span class="mx">$1$</span>。因 <span class="mx">$\pi(S)\subseteq T\setminus\{y\}$</span>，有 <span class="mx">$f\circ\pi=g\circ\pi$</span>，但 <span class="mx">$f\ne g$</span>，与 <span class="mx">$\pi$</span> 是满态射矛盾。故 <span class="mx">$\pi$</span> 满。 <strong>(4) <span class="mx">$\implies$</span> (1)</strong>：紧空间到 Hausdorff 空间的连续满射是商映射：若 <span class="mx">$F\subseteq T$</span> 且 <span class="mx">$\pi^{-1}(F)$</span> 闭，则 <span class="mx">$\pi^{-1}(F)$</span> 紧（闭子集），<span class="mx">$F=\pi(\pi^{-1}(F))$</span> 紧，Hausdorff 中紧集闭，故 <span class="mx">$F$</span> 闭；于是 <span class="mx">$T$</span> 的闭集恰为拉回闭的集合，即商拓扑。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.chaus-quotient-equiv">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.chaus-quotient-equiv.html#e-imp.chaus-quotient-equiv">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.chaus.html#proofs">紧 Hausdorff 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.chaus-quotient-equiv.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>佐恩引理 选择公理（路线 ） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Zorn 引理 ⟹ 选择公理。设 {Ai}i ∈ I 是一族非空集合。要对它造出一个选择函数。 ① 舞台：部分选择函数全体。令 （即： f 是函数，定义域含于 I ，且在每个 i 上取到 Ai 里的值） F = { f : dom f ⊆ I, ∀ i ∈ dom f, f(i)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.zorn-choice.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/order.choice.html#proofs">选择原理</a><span class="sep">›</span><span aria-current="page">imp.zorn-choice</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.zorn-choice</code></p>
+  <h1>佐恩引理 <span class="mx">$\implies$</span> 选择公理（路线 <span class="mx">$2\implies1$</span>）</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/ax.choice.html">选择公理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="an-en" lang="en">Zorn's Lemma</span> <code>lem.zorn</code>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<strong>非空</strong>偏序集。若 <span class="mx">$P$</span> 的每个链在 <span class="mx">$P$</span> 中都有上界，则 <span class="mx">$P$</span> 有<strong>极大元</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.choice.html">选择公理</a> <span class="an-en" lang="en">Axiom of choice</span> <code>ax.choice</code>
+  <div class="an-stm"><p>任意一族非空集合都可以「同时」各挑出一个元素。写成选择函数的形式：</p><p><span class="mx">$\operatorname{dom}$</span> 只对函数有定义，所以这句说的是「存在函数 <span class="mx">$f$</span>，<span class="mx">$\operatorname{dom} f = F$</span>，且每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$f(X) \in X$</span>」：</p><p><span class="mx">$\forall F [ ( \forall X \in F, X \ne \emptyset ) \to \exists f ( \operatorname{dom} f = F \wedge  \forall X \in F, f(X) \in X ) ]$</span></p><p>另一种常见形式（两两不交形式）：若 <span class="mx">$F$</span> 是两两不交的非空集合族，则存在集合 <span class="mx">$C$</span>，使对每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$\#(C \cap X) = 1$</span>。</p><p>选择函数 <span class="mx">$f$</span> 就是「同时挑元素」的工具；AC 断言这种同时挑选永远做得到。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\{A_i\}_{i \in I}$</span> 是一族非空集合。要对它造出一个选择函数。</p><p><strong>① 舞台：部分选择函数全体</strong>。令</p><p>（即：<span class="mx">$f$</span> 是函数，定义域含于 <span class="mx">$I$</span>，且在每个 <span class="mx">$i$</span> 上取到 <span class="mx">$A_i$</span> 里的值）</p><p><span class="mx">$\mathcal{F} = \{ f : \operatorname{dom} f \subseteq I, \forall i \in \operatorname{dom} f, f(i) \in A_i \}$</span></p><p>按包含关系 <span class="mx">$\subseteq$</span> 排序。<span class="mx">$\mathcal{F} \ne \emptyset$</span>（空函数在 <span class="mx">$\mathcal{F}$</span> 中），且 <span class="mx">$(\mathcal{F}, \subseteq )$</span> 是偏序集。</p><p><strong>② 每个链有上界</strong>：设 <span class="mx">$\mathcal{D} \subseteq \mathcal{F}$</span> 是 <span class="mx">$\subseteq$</span>链，令 <span class="mx">$f = \bigcup \mathcal{D}$</span>。</p><p><span class="mx">$f$</span> 是函数：若 <span class="mx">$(i, a), (i, a') \in f$</span>，则它们分别属于某个 <span class="mx">$f_{1}, f_{2} \in \mathcal{D}$</span>；<span class="mx">$\mathcal{D}$</span> 是链，不妨设 <span class="mx">$f_{1} \subseteq f_{2}$</span>，于是 <span class="mx">$(i, a), (i, a') \in f_{2}$</span>，而 <span class="mx">$f_{2}$</span> 是函数，故 <span class="mx">$a = a'$</span>。 <span class="mx">$f \in \mathcal{F}$</span>：<span class="mx">$\operatorname{dom} f = \bigcup _{g \in \mathcal{D}} \operatorname{dom} g \subseteq I$</span>，且对 <span class="mx">$i \in \operatorname{dom} f$</span> 有 <span class="mx">$f(i) \in A_i$</span>。 <span class="mx">$f$</span> 是 <span class="mx">$\mathcal{D}$</span> 的上界：<span class="mx">$f \supseteq g$</span> 对一切 <span class="mx">$g \in \mathcal{D}$</span> 成立。</p><p><strong>③ 用佐恩引理</strong>，取 <span class="mx">$(\mathcal{F}, \subseteq )$</span> 的极大元 <span class="mx">$f$</span>。</p><p><strong>④ 极大元必须「定义在全体 <span class="mx">$I$</span> 上」</strong>：若存在 <span class="mx">$i_{0} \in I \setminus \operatorname{dom} f$</span>，由 <span class="mx">$A_{i_{0}} \ne \emptyset$</span> 取 <span class="mx">$a \in A_{i_{0}}$</span>，则</p><div class="mx mx-d">$$f' = f \cup \{ (i_0, a) \}$$</div><p>仍是 <span class="mx">$\mathcal{F}$</span> 中的元素（<span class="mx">$i_{0} \notin \operatorname{dom} f$</span>，不破坏函数性），且 <span class="mx">$f \subset f'$</span> —— 与 <span class="mx">$f$</span> 的极大性矛盾。故 <span class="mx">$\operatorname{dom} f = I$</span>。</p><p><strong>⑤</strong> 于是 <span class="mx">$f : I \to \bigcup _{i \in I} A_i$</span> 且 <span class="mx">$f(i) \in A_i$</span> 对一切 <span class="mx">$i$</span> 成立，即 <span class="mx">$f$</span> 是这族集合的选择函数。由族的任意性，AC 成立。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「按包含序取极大元，再证明它已经没法再大」—— 这是用佐恩引理造存在性对象的典型手法。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.zorn-choice">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/ax.choice.html#e-imp.zorn-choice">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/order.choice.html#proofs">选择原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.zorn-choice.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

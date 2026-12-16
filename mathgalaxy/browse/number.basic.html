@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>整除与同余（Divisibility and Congruences）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="整除与同余 / Divisibility and Congruences：29 个概念。造出整数的算术：整除 → 带余除法 → 辗转相除与 gcd / Bézout → 素数 → 算术基本定理（唯一分解）→ 同余 → 剩余类环 → 中国剩余定理 → φ → Euler / Fermat / Wilson。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/number.basic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#number">数论</a><span class="sep">›</span><span aria-current="page">整除与同余</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#6E8B3D">
+  <p class="eyebrow">数论 · Number Theory · 星团 cluster</p>
+  <h1>整除与同余 <span lang="en">Divisibility and Congruences</span></h1>
+  <p class="lede">造出整数的算术：**整除** → 带余除法 → 辗转相除与 <span class="mx">$\gcd$</span> / Bézout → 素数 → 算术基本定理（唯一分解）→ 同余 → 剩余类环 → 中国剩余定理 → <span class="mx">$\varphi$</span> → Euler / Fermat / Wilson。</p>
+  <p class="at-meta"><code>number.basic</code> · 29 个概念 concepts · 17 个证明页 proof pages ·
+    <a href="../#c=number.basic">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.divides">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.divides.html">整除</a><span class="an-en" lang="en">Divisibility</span><code>def.divides</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span>。若存在 <span class="mx">$c \in \mathbb{Z}$</span> 使 <span class="mx">$b = ac$</span>，就说 <strong><span class="mx">$a$</span> 整除 <span class="mx">$b$</span></strong>，记 <span class="mx">$a \mid b$</span>；否则记 <span class="mx">$a \nmid b$</span>。</p><p>基本性质：<span class="mx">$a \mid b \implies a \mid bc$</span>；<span class="mx">$a \mid b$</span> 且 <span class="mx">$b \mid c$</span> <span class="mx">$\implies$</span> <span class="mx">$a \mid c$</span>；<span class="mx">$a \mid b$</span> 且 <span class="mx">$a \mid c$</span> <span class="mx">$\implies$</span> <span class="mx">$a \mid (mb + nc)$</span> 对一切 <span class="mx">$m, n \in \mathbb{Z}$</span>；</p><p>若 <span class="mx">$a, b \ne 0$</span>，则 <span class="mx">$a \mid b$</span> 且 <span class="mx">$b \mid a$</span> <span class="mx">$\iff$</span> <span class="mx">$a = \pm b$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.int.html">整数 ℤ</a></p>
+</li>
+<li class="an" id="def.congruence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.congruence.html">同余</a><span class="an-en" lang="en">Congruence modulo n</span><code>def.congruence</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n \ge 1$</span>。称 <span class="mx">$a$</span> 与 <span class="mx">$b$</span> <strong>模 <span class="mx">$n$</span> 同余</strong>，记 <span class="mx">$a \equiv b \pmod n$</span>，若 <span class="mx">$n \mid (a - b)$</span>。</p><p>同余是 <span class="mx">$\mathbb{Z}$</span> 上的等价关系，且与加法、乘法相容：由 <span class="mx">$a \equiv b$</span>、<span class="mx">$c \equiv d$</span> 可得 <span class="mx">$a + c \equiv b + d$</span> 与 <span class="mx">$ac \equiv bd$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.divides.html">整除</a></p>
+</li>
+<li class="an" id="def.gcd">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.gcd.html">最大公因数</a><span class="an-en" lang="en">Greatest common divisor</span><code>def.gcd</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span> 不全为零。<strong>最大公因数</strong> <span class="mx">$\gcd(a, b)$</span> 是同时整除 <span class="mx">$a$</span> 与 <span class="mx">$b$</span> 的正整数中最大的那个。</p><p>等价刻画（不预设存在性）：<span class="mx">$\gcd(a, b)$</span> 是集合 <span class="mx">$\{\, ua + vb : u, v \in \mathbb{Z} \,\}$</span> 中最小的正整数。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.divides.html">整除</a></p>
+</li>
+<li class="an" id="def.prime">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.prime.html">素数</a><span class="an-en" lang="en">Prime number</span><code>def.prime</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>大于 <span class="mx">$1$</span> 的整数 <span class="mx">$p$</span> 叫<strong>素数</strong>，若它的正因数只有 <span class="mx">$1$</span> 与 <span class="mx">$p$</span> 本身。大于 <span class="mx">$1$</span> 且不是素数的整数叫<strong>合数</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.divides.html">整除</a></p>
+</li>
+<li class="an" id="def.absolute-value">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.absolute-value.html">域上的绝对值</a><span class="an-en" lang="en">Absolute value on a field</span><code>def.absolute-value</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 为域。函数 <span class="mx">$|\cdot|:F\to\mathbb R_{\ge0}$</span> 称为绝对值，若 <span class="mx">$|x|=0\iff x=0$</span>，<span class="mx">$|xy|=|x||y|$</span>，且 <span class="mx">$|x+y|\le |x|+|y|$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field.html">域</a></p>
+</li>
+<li class="an" id="def.euler-phi">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.euler-phi.html">Euler 函数</a><span class="an-en" lang="en">Euler totient function</span><code>def.euler-phi</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$n \ge 1$</span>，<span class="mx">$\varphi(n)$</span> 是 <span class="mx">$1, 2, \cdots, n$</span> 中与 <span class="mx">$n$</span> 互素的整数个数：</p><div class="mx mx-d">$$\varphi(n) = \#\{\, 1 \le a \le n : \gcd(a, n) = 1 \,\} .$$</div><p>若 <span class="mx">$n = p_{1}^{e_{1}} \cdots p_{r}^{e_{r}}$</span>（<span class="mx">$p_{i}$</span> <strong>两两不同</strong>；<span class="mx">$n = 1$</span> 取空积），则</p><div class="mx mx-d">$$\varphi(n) = n \prod_{i=1}^{r} \left( 1 - \frac{1}{p_{i}} \right).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.gcd.html">最大公因数</a> · <a href="../nodes/def.prime.html">素数</a></p>
+</li>
+<li class="an" id="def.zmodn">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.zmodn.html">剩余类环</a><span class="an-en" lang="en">The ring of residue classes</span><code>def.zmodn</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>记 <span class="mx">$\mathbb{Z}/n\mathbb{Z} = \{[0], [1], \cdots, [n-1]\}$</span>，其中 <span class="mx">$[a]$</span> 是 <span class="mx">$a$</span> 所在的同余类，运算由代表元定义：</p><div class="mx mx-d">$$[a] + [b] := [a + b], \qquad [a]\,[b] := [ab] .$$</div><p>它是一个有单位元的交换环，叫<strong>剩余类环</strong>（模 <span class="mx">$n$</span> 的整数环）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.congruence.html">同余</a> · <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="cor.wilson">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.wilson.html">Wilson 定理</a><span class="an-en" lang="en">Wilson theorem</span><code>cor.wilson</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>整数 <span class="mx">$p \ge 2$</span>：<span class="mx">$p$</span> 是素数 <span class="mx">$\iff$</span> <span class="mx">$(p - 1)! \equiv -1 \pmod p$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.zmodn.html">剩余类环</a> <a class="pf" href="../proofs/imp.nt-wilson.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.prime.html">素数</a> · <a href="../nodes/def.congruence.html">同余</a></p>
+</li>
+<li class="an" id="def.nonarch-absolute-value">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.nonarch-absolute-value.html">非 Archimedes 绝对值</a><span class="an-en" lang="en">Non-Archimedean absolute value</span><code>def.nonarch-absolute-value</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>若域上的绝对值满足 <span class="mx">$|x+y|\le\max\{|x|,|y|\}$</span>，则称其为非 Archimedes 绝对值。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.absolute-value.html">域上的绝对值</a></p>
+</li>
+<li class="an" id="thm.euler-theorem">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.euler-theorem.html">Euler 定理</a><span class="an-en" lang="en">Euler theorem</span><code>thm.euler-theorem</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a, n \ge 1$</span> 且 <span class="mx">$\gcd(a, n) = 1$</span>。则</p><div class="mx mx-d">$$a^{\varphi(n)} \equiv 1 \pmod n .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <a class="pf" href="../proofs/imp.nt-lagrange-euler.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.euler-phi.html">Euler 函数</a> · <a href="../nodes/def.gcd.html">最大公因数</a> · <a href="../nodes/def.congruence.html">同余</a></p>
+</li>
+<li class="an" id="def.p-adic-valuation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.p-adic-valuation.html">有理数上的 p 进赋值</a><span class="an-en" lang="en">P-adic valuation on the rationals</span><code>def.p-adic-valuation</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>固定素数 <span class="mx">$p$</span>。定义 <span class="mx">$v_p(0)=+\infty$</span>；对于非零有理数 <span class="mx">$x=p^m a/b$</span>，其中 <span class="mx">$m\in\mathbb Z$</span>，<span class="mx">$a,b\in\mathbb Z$</span> 且 <span class="mx">$p\nmid ab$</span>，令 <span class="mx">$v_p(x)=m$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.prime.html">素数</a> · <a href="../nodes/def.rat.html">有理数 ℚ</a></p>
+</li>
+<li class="an" id="thm.fermat-little">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.fermat-little.html">Fermat 小定理</a><span class="an-en" lang="en">Fermat little theorem</span><code>thm.fermat-little</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是素数且 <span class="mx">$p \nmid a$</span>。则</p><div class="mx mx-d">$$a^{p-1} \equiv 1 \pmod p ,$$</div><p>从而对<strong>一切</strong>整数 <span class="mx">$a$</span> 有 <span class="mx">$a^{p} \equiv a \pmod p$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.euler-theorem.html">Euler 定理</a> <a class="pf" href="../proofs/imp.nt-euler-fermat.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.prime.html">素数</a> · <a href="../nodes/def.divides.html">整除</a> · <a href="../nodes/def.congruence.html">同余</a></p>
+</li>
+<li class="an" id="thm.int-division">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.int-division.html">整数的带余除法</a><span class="an-en" lang="en">Division with remainder for integers</span><code>thm.int-division</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span> 且 <span class="mx">$b \ne 0$</span>。则存在<strong>唯一</strong>的 <span class="mx">$q, r \in \mathbb{Z}$</span> 使</p><div class="mx mx-d">$$a = qb + r, \qquad 0 \le r &lt; |b| .$$</div><p><span class="mx">$q$</span> 叫<strong>商</strong>，<span class="mx">$r$</span> 叫<strong>余数</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.wellorder.html">良序集</a> <a class="pf" href="../proofs/dep.intdiv-wellorder.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.int.html">整数 ℤ</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="def.p-adic-absolute-value">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.p-adic-absolute-value.html">p 进绝对值</a><span class="an-en" lang="en">P-adic absolute value</span><code>def.p-adic-absolute-value</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>固定素数 <span class="mx">$p$</span>。对 <span class="mx">$x\in\mathbb Q$</span> 定义 <span class="mx">$|0|_p=0$</span>，且 <span class="mx">$x\ne0$</span> 时 <span class="mx">$|x|_p=p^{-v_p(x)}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-adic-valuation.html">有理数上的 p 进赋值</a> · <a href="../nodes/def.absolute-value.html">域上的绝对值</a></p>
+</li>
+<li class="an" id="thm.euclid-algorithm">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.euclid-algorithm.html">辗转相除法</a><span class="an-en" lang="en">Euclidean algorithm</span><code>thm.euclid-algorithm</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span> 不全为零。先取绝对值（<span class="mx">$a, b$</span> 可为负）；<span class="mx">$b = 0$</span> 时直接返回 <span class="mx">$|a|$</span>，否则置 <span class="mx">$r_{-1} = |a|$</span>、<span class="mx">$r_{0} = |b|$</span>，反复做带余除法</p><div class="mx mx-d">$$r_{i-1} = q_{i}\, r_{i} + r_{i+1}, \qquad 0 \le r_{i+1} &lt; r_{i} .$$</div><p>余数严格下降，故存在 <span class="mx">$n$</span> 使 <span class="mx">$r_{n+1} = 0$</span>；此时 <span class="mx">$r_{n} = \gcd(a, b)$</span>，且 <span class="mx">$r_{n}$</span> 可写成 <span class="mx">$u a + v b$</span>（<span class="mx">$u, v \in \mathbb{Z}$</span>）：把每步的余数逐次回代即得。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.int-division.html">整数的带余除法</a> <a class="pf" href="../proofs/imp.nt-division-euclid.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.gcd.html">最大公因数</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="thm.euclid-infinite-primes">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.euclid-infinite-primes.html">素数有无穷多个</a><span class="an-en" lang="en">There are infinitely many primes</span><code>thm.euclid-infinite-primes</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>素数有无穷多个。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.int-division.html">整数的带余除法</a> <a class="pf" href="../proofs/imp.nt-primes-infinite.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.prime.html">素数</a></p>
+</li>
+<li class="an" id="thm.fundamental-arithmetic">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a><span class="an-en" lang="en">Fundamental theorem of arithmetic</span><code>thm.fundamental-arithmetic</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>每个整数 <span class="mx">$n &gt; 1$</span> 都能唯一地写成</p><div class="mx mx-d">$$n = p_{1}^{e_{1}} p_{2}^{e_{2}} \cdots p_{r}^{e_{r}},$$</div><p>其中 <span class="mx">$p_{1} &lt; p_{2} &lt; \cdots &lt; p_{r}$</span> 是素数，<span class="mx">$e_{i} \in \mathbb{Z}_{\ge 1}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.int-division.html">整数的带余除法</a> <a class="pf" href="../proofs/imp.nt-fta.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.prime.html">素数</a></p>
+</li>
+<li class="an" id="lem.valuation-laws">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a><span class="an-en" lang="en">Laws of the p-adic valuation</span><code>lem.valuation-laws</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>对有理数 <span class="mx">$x,y$</span>，<span class="mx">$v_p(xy)=v_p(x)+v_p(y)$</span> 且 <span class="mx">$v_p(x+y)\ge\min\{v_p(x),v_p(y)\}$</span>，采用 <span class="mx">$+\infty$</span> 的通常约定。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <a class="pf" href="../proofs/imp.mg4h1-valuation-laws.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-adic-valuation.html">有理数上的 p 进赋值</a></p>
+</li>
+<li class="an" id="thm.bezout">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bezout.html">Bézout 恒等式</a><span class="an-en" lang="en">Bézout identity</span><code>thm.bezout</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a, b \in \mathbb{Z}$</span> 不全为零，<span class="mx">$d = \gcd(a, b)$</span>。则存在 <span class="mx">$u, v \in \mathbb{Z}$</span> 使</p><div class="mx mx-d">$$u a + v b = d .$$</div><p>更一般地，<span class="mx">$\{\, ua + vb : u, v \in \mathbb{Z} \,\} = d\,\mathbb{Z}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.euclid-algorithm.html">辗转相除法</a> <a class="pf" href="../proofs/imp.nt-euclid-bezout.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.gcd.html">最大公因数</a></p>
+</li>
+<li class="an" id="prop.p-adic-nonarch">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a><span class="an-en" lang="en">The p-adic absolute value is non-Archimedean</span><code>prop.p-adic-nonarch</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>有理数域上的 <span class="mx">$p$</span> 进绝对值 <span class="mx">$|\cdot|_p$</span> 是非 Archimedes 绝对值。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a> <a class="pf" href="../proofs/imp.mg4h1-p-adic-nonarch.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-adic-absolute-value.html">p 进绝对值</a> · <a href="../nodes/def.nonarch-absolute-value.html">非 Archimedes 绝对值</a> · <a href="../nodes/def.absolute-value.html">域上的绝对值</a></p>
+</li>
+<li class="an" id="thm.crt">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.crt.html">中国剩余定理</a><span class="an-en" lang="en">Chinese remainder theorem</span><code>thm.crt</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n_{1}, \cdots, n_{k}$</span> 两两互素，<span class="mx">$N = n_{1} \cdots n_{k}$</span>。则</p><div class="mx mx-d">$$\mathbb{Z}/N\mathbb{Z} \;\cong\; \mathbb{Z}/n_{1}\mathbb{Z} \times \cdots \times \mathbb{Z}/n_{k}\mathbb{Z}, \qquad [a] \longmapsto ([a], \cdots, [a])$$</div><p>是环同构。等价说法：同余方程组 <span class="mx">$x \equiv a_{i} \pmod{n_{i}}$</span>（<span class="mx">$i = 1, \cdots, k$</span>）对任意右端都有解，且解模 <span class="mx">$N$</span> 唯一。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <a class="pf" href="../proofs/imp.nt-crt.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.zmodn.html">剩余类环</a> · <a href="../nodes/def.gcd.html">最大公因数</a></p>
+</li>
+<li class="an" id="def.p-adic-field">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.p-adic-field.html">p 进数域</a><span class="an-en" lang="en">Field of p-adic numbers</span><code>def.p-adic-field</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>固定素数 <span class="mx">$p$</span>。<span class="mx">$\mathbb Q_p$</span> 是 <span class="mx">$\mathbb Q$</span> 关于距离 <span class="mx">$d_p(x,y)=|x-y|_p$</span> 的完备化。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a> · <a href="../nodes/def.complete.html">完备</a> · <a href="../nodes/def.metric-space.html">距离空间</a></p>
+</li>
+<li class="an" id="def.p-adic-integers">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.p-adic-integers.html">p 进整数环</a><span class="an-en" lang="en">P-adic integers</span><code>def.p-adic-integers</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>定义 <span class="mx">$\mathbb Z_p$</span> 为 <span class="mx">$\mathbb Z$</span> 在 <span class="mx">$\mathbb Q_p$</span> 中的闭包。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-adic-field.html">p 进数域</a> · <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.int.html">整数 ℤ</a></p>
+</li>
+<li class="an" id="thm.p-adic-completion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a><span class="an-en" lang="en">Field structure and absolute value on the p-adic completion</span><code>thm.p-adic-completion</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbb Q$</span> 关于 <span class="mx">$d_p(x,y)=|x-y|_p$</span> 的度量完备化具有唯一延拓有理数域运算的拓扑域结构，<span class="mx">$p$</span> 进绝对值延拓为乘法非 Archimedes 绝对值。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a> <a class="pf" href="../proofs/imp.mg4h1-p-adic-completion-support.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complete.html">完备</a> · <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.p-adic-field.html">p 进数域</a></p>
+</li>
+<li class="an" id="prop.p-adic-integer-ball">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.p-adic-integer-ball.html">p 进整数的单位闭球刻画</a><span class="an-en" lang="en">P-adic integers as the closed unit ball</span><code>prop.p-adic-integer-ball</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>对于延拓到 <span class="mx">$\mathbb Q_p$</span> 的 <span class="mx">$p$</span> 进绝对值，有 <span class="mx">$\mathbb Z_p=\{x\in\mathbb Q_p:|x|_p\le1\}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> + <a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <a class="pf" href="../proofs/imp.mg4h1-p-adic-integer-ball.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-adic-integers.html">p 进整数环</a> · <a href="../nodes/def.p-adic-field.html">p 进数域</a></p>
+</li>
+<li class="an" id="prop.p-adic-integers-ring">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a><span class="an-en" lang="en">The p-adic integers form a subring</span><code>prop.p-adic-integers-ring</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbb Z_p$</span> 是 <span class="mx">$\mathbb Q_p$</span> 的含幺子环，因而是整环。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <a class="pf" href="../proofs/imp.mg4h1-p-adic-integers-ring.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-adic-integers.html">p 进整数环</a> · <a href="../nodes/def.int-domain.html">整环</a></p>
+</li>
+<li class="an" id="thm.p-adic-compact">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.p-adic-compact.html">p 进整数环紧致</a><span class="an-en" lang="en">Compactness of the p-adic integers</span><code>thm.p-adic-compact</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>对于 <span class="mx">$p$</span> 进拓扑，<span class="mx">$\mathbb Z_p$</span> 是紧致空间。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> + <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> + <a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a> <a class="pf" href="../proofs/imp.mg4h1-p-adic-compact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-adic-integers.html">p 进整数环</a> · <a href="../nodes/def.p-adic-field.html">p 进数域</a></p>
+</li>
+<li class="an" id="cor.p-adic-fraction-field">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.p-adic-fraction-field.html">p 进整数环的分式域</a><span class="an-en" lang="en">Fraction field of the p-adic integers</span><code>cor.p-adic-fraction-field</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>自然嵌入 <span class="mx">$\mathbb Z_p\subseteq\mathbb Q_p$</span> 诱导 <span class="mx">$\operatorname{Frac}(\mathbb Z_p)\cong\mathbb Q_p$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.p-adic-integer-ball.html">p 进整数的单位闭球刻画</a> + <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> + <a href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a> + <a href="../nodes/def.field-of-fractions.html">分式域</a> <a class="pf" href="../proofs/imp.mg4h1-p-adic-fraction-field.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-adic-field.html">p 进数域</a> · <a href="../nodes/def.p-adic-integers.html">p 进整数环</a></p>
+</li>
+<li class="an" id="cor.p-adic-units">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.p-adic-units.html">p 进整数的单位</a><span class="an-en" lang="en">Units of the p-adic integers</span><code>cor.p-adic-units</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbb Z_p^\times=\{x\in\mathbb Q_p:|x|_p=1\}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.p-adic-integer-ball.html">p 进整数的单位闭球刻画</a> + <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> + <a href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a> <a class="pf" href="../proofs/imp.mg4h1-p-adic-units.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-adic-integers.html">p 进整数环</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">17</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-division-euclid.html">imp.nt-division-euclid</a> <span class="pf-rel"><a href="../nodes/thm.int-division.html">整数的带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.euclid-algorithm.html">辗转相除法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-euclid-bezout.html">imp.nt-euclid-bezout</a> <span class="pf-rel"><a href="../nodes/thm.euclid-algorithm.html">辗转相除法</a> <span class="op">⟹</span> <a href="../nodes/thm.bezout.html">Bézout 恒等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-primes-infinite.html">imp.nt-primes-infinite</a> <span class="pf-rel"><a href="../nodes/thm.int-division.html">整数的带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.euclid-infinite-primes.html">素数有无穷多个</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-fta.html">imp.nt-fta</a> <span class="pf-rel"><a href="../nodes/thm.int-division.html">整数的带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-crt.html">imp.nt-crt</a> <span class="pf-rel"><a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <span class="op">⟹</span> <a href="../nodes/thm.crt.html">中国剩余定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-lagrange-euler.html">imp.nt-lagrange-euler</a> <span class="pf-rel"><a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-theorem.html">Euler 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-euler-fermat.html">imp.nt-euler-fermat</a> <span class="pf-rel"><a href="../nodes/thm.euler-theorem.html">Euler 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.fermat-little.html">Fermat 小定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-wilson.html">imp.nt-wilson</a> <span class="pf-rel"><a href="../nodes/def.zmodn.html">剩余类环</a> <span class="op">⟹</span> <a href="../nodes/cor.wilson.html">Wilson 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.intdiv-wellorder.html">dep.intdiv-wellorder</a> <span class="pf-rel"><a href="../nodes/def.wellorder.html">良序集</a> <span class="op">⟹</span> <a href="../nodes/thm.int-division.html">整数的带余除法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-p-adic-fraction-field.html">imp.mg4h1-p-adic-fraction-field</a> <span class="pf-rel"><a href="../nodes/prop.p-adic-integer-ball.html">p 进整数的单位闭球刻画</a> <span class="op">+</span> <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="op">+</span> <a href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a> <span class="op">+</span> <a href="../nodes/def.field-of-fractions.html">分式域</a> <span class="op">⟹</span> <a href="../nodes/cor.p-adic-fraction-field.html">p 进整数环的分式域</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-p-adic-nonarch.html">imp.mg4h1-p-adic-nonarch</a> <span class="pf-rel"><a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a> <span class="op">⟹</span> <a href="../nodes/prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-valuation-laws.html">imp.mg4h1-valuation-laws</a> <span class="pf-rel"><a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="op">⟹</span> <a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-p-adic-integer-ball.html">imp.mg4h1-p-adic-integer-ball</a> <span class="pf-rel"><a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="op">+</span> <a href="../nodes/thm.bezout.html">Bézout 恒等式</a> <span class="op">⟹</span> <a href="../nodes/prop.p-adic-integer-ball.html">p 进整数的单位闭球刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-p-adic-units.html">imp.mg4h1-p-adic-units</a> <span class="pf-rel"><a href="../nodes/prop.p-adic-integer-ball.html">p 进整数的单位闭球刻画</a> <span class="op">+</span> <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="op">+</span> <a href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a> <span class="op">⟹</span> <a href="../nodes/cor.p-adic-units.html">p 进整数的单位</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-p-adic-compact.html">imp.mg4h1-p-adic-compact</a> <span class="pf-rel"><a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="op">+</span> <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="op">+</span> <a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a> <span class="op">⟹</span> <a href="../nodes/thm.p-adic-compact.html">p 进整数环紧致</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-p-adic-completion-support.html">imp.mg4h1-p-adic-completion-support</a> <span class="pf-rel"><a href="../nodes/prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a> <span class="op">⟹</span> <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-p-adic-integers-ring.html">imp.mg4h1-p-adic-integers-ring</a> <span class="pf-rel"><a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="op">⟹</span> <a href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="number.quadratic.html">← 二次剩余与原根</a><a href="./">目录 Atlas</a><span></span></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

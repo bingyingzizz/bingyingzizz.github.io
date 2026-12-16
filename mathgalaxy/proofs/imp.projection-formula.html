@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正交投影 + 标准正交基 最佳逼近与显式公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正交投影 + Gram–Schmidt 正交化 ⟹ 最佳逼近与投影公式。显式公式：设 (e1, …, ek) 是 U 的标准正交基，令 u := ∑i ⟨ ei, v⟩ ei ∈ U 。则对每个 j ， ⟨ ej, v - u⟩ = ⟨ ej, v⟩ - ∑i ⟨ ei, v⟩ ⟨…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.projection-formula.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.projection-formula</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.projection-formula</code></p>
+  <h1>正交投影 + 标准正交基 <span class="mx">$\implies$</span> 最佳逼近与显式公式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.orthogonal-projection.html">正交投影</a> <span class="op">+</span> <a href="../nodes/thm.gram-schmidt.html">Gram–Schmidt 正交化</a> <span class="op">⟹</span> <a href="../nodes/thm.projection-formula.html">最佳逼近与投影公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.orthogonal-projection.html">正交投影</a> <span class="an-en" lang="en">Orthogonal projection</span> <code>def.orthogonal-projection</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq V$</span> 是有限维子空间，<span class="mx">$V = U \oplus U^{\perp}$</span>。对 <span class="mx">$v \in V$</span> 唯一地写 <span class="mx">$v = u + w$</span>（<span class="mx">$u \in U$</span>、<span class="mx">$w \in U^{\perp}$</span>），定义</p><div class="mx mx-d">$$P_U(v) := u$$</div><p><span class="mx">$P_U : V \to V$</span> 叫<strong>正交投影</strong>（或正交投影算子）。它的性质：</p><ul><li><span class="mx">$P_U$</span> 线性，<span class="mx">$P_U^{2} = P_U$</span>（<strong>幂等</strong>），<span class="mx">$\ker P_U = U^{\perp}$</span>、<span class="mx">$\operatorname{im} P_U = U$</span>；</li><li><span class="mx">$P_U$</span> 是<strong>自伴</strong>的：<span class="mx">$\langle P_U u, v \rangle = \langle u, P_U v \rangle$</span>（见「伴随算子」）；</li><li><span class="mx">$v - P_U v \perp U$</span>。</li></ul></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.gram-schmidt.html">Gram–Schmidt 正交化</a> <span class="an-en" lang="en">Gram–Schmidt orthogonalisation</span> <code>thm.gram-schmidt</code>
+  <div class="an-stm"><p>设 <span class="mx">$(v_1, \ldots, v_k)$</span> 是内积空间 <span class="mx">$V$</span> 中线性无关的向量组。则存在标准正交组 <span class="mx">$(e_1, \ldots, e_k)$</span> 与上三角的可逆系数关系，使</p><div class="mx mx-d">$$\operatorname{span}(e_1, \ldots, e_j) = \operatorname{span}(v_1, \ldots, v_j), \qquad j = 1, \ldots, k$$</div><p>特别地：<strong>每个有限维内积空间都有标准正交基</strong>（任一基都可以被正交化）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.projection-formula.html">最佳逼近与投影公式</a> <span class="an-en" lang="en">Best approximation and the projection formula</span> <code>thm.projection-formula</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq V$</span> 是有限维子空间，<span class="mx">$v \in V$</span>。则</p><p><strong>(1) 最佳逼近性</strong>：<span class="mx">$\|v - P_U v\| \le \|v - u\|$</span> 对一切 <span class="mx">$u \in U$</span> 成立，等号仅当 <span class="mx">$u = P_U v$</span>；</p><p><strong>(2) 显式公式</strong>：若 <span class="mx">$(e_1, \ldots, e_k)$</span> 是 <span class="mx">$U$</span> 的标准正交基，则</p><div class="mx mx-d">$$P_U v = \sum_{j=1}^{k} \langle e_j, v \rangle\, e_j, \qquad \|v\|^{2} = \|P_U v\|^{2} + \|v - P_U v\|^{2} \ge \sum_{j=1}^{k} |\langle e_j, v \rangle|^{2}$$</div><p>（最后一条叫 <strong>Bessel 不等式</strong>。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>显式公式</strong>：设 <span class="mx">$(e_1, \ldots, e_k)$</span> 是 <span class="mx">$U$</span> 的标准正交基，令 <span class="mx">$u := \sum_i \langle e_i, v\rangle e_i \in U$</span>。则对每个 <span class="mx">$j$</span>，</p><div class="mx mx-d">$$\langle e_j, v - u\rangle = \langle e_j, v\rangle - \sum_i \langle e_i, v\rangle\,\langle e_j, e_i\rangle = \langle e_j, v\rangle - \langle e_j, v\rangle = 0$$</div><p>故 <span class="mx">$v - u \perp U$</span>，即 <span class="mx">$u = P_U v$</span>。</p><p><strong>最佳逼近</strong>：对任意 <span class="mx">$u' \in U$</span>，由 <span class="mx">$v - P_U v \perp U$</span> 与 <span class="mx">$P_U v - u' \in U$</span> 得（勾股定理）</p><div class="mx mx-d">$$\|v - u'\|^{2} = \|v - P_U v\|^{2} + \|P_U v - u'\|^{2} \ge \|v - P_U v\|^{2}$$</div><p>等号仅当 <span class="mx">$P_U v = u'$</span>。</p><p><strong>Bessel</strong>：把 <span class="mx">$v = P_U v + (v - P_U v)$</span> 用勾股定理，并注意 <span class="mx">$\|P_U v\|^{2} = \sum_i |\langle e_i, v\rangle|^{2}$</span>（对标准正交组合直接展开）。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明里「<span class="mx">$v - P_Uv \perp U$</span> 且 <span class="mx">$P_Uv - u' \in U$</span>」这两条是勾股定理能用的全部理由 —— 也是「正交投影」比一般射影好的地方。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.projection-formula">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.projection-formula.html#e-imp.projection-formula">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.projection-formula.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

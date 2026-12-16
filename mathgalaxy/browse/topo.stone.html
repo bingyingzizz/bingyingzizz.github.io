@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stone 与 Stonean（Stone and Stonean Spaces）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="Stone 与 Stonean / Stone and Stonean Spaces：16 个概念。造出「不连通的那一半紧 Hausdorff 空间」：全不连通 → Stone 空间 = 投射有限空间 → 极不连通的 Stonean 空间 → Gleason 定理与布尔环表示。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topo.stone.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">Stone 与 Stonean</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>Stone 与 Stonean <span lang="en">Stone and Stonean Spaces</span></h1>
+  <p class="lede">造出「不连通的那一半紧 Hausdorff 空间」：全不连通 → Stone 空间 = 投射有限空间 → 极不连通的 Stonean 空间 → Gleason 定理与布尔环表示。</p>
+  <p class="at-meta"><code>topo.stone</code> · 16 个概念 concepts · 5 个证明页 proof pages ·
+    <a href="../#c=topo.stone">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.totally-disconnected">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.totally-disconnected.html">完全不连通与极不连通</a><span class="an-en" lang="en">Totally disconnected space</span><code>def.totally-disconnected</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>完全不连通的</strong>，如果<strong>每个连通分量都是单点</strong>。</p><p>叫<strong>极不连通的</strong>（extremally disconnected），如果<strong>每个开集的闭包仍然开</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.connected.html">连通与连通分量</a></p>
+</li>
+<li class="an" id="def.boolean-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.boolean-ring.html">布尔环</a><span class="an-en" lang="en">Boolean ring</span><code>def.boolean-ring</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p><strong>布尔环</strong>是一个环 <span class="mx">$B$</span>，其中每个元素都<strong>幂等</strong>：</p><div class="mx mx-d">$$\forall x \in B,\qquad x^{2} = x.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="def.profinite">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.profinite.html">投射有限空间</a><span class="an-en" lang="en">Profinite space</span><code>def.profinite</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p><strong>投射有限空间</strong>是有限离散空间沿一个<strong>有向</strong>系统取极限得到的拓扑空间：</p><div class="mx mx-d">$$X \;=\; \varprojlim_{i \in I} X_{i},$$</div><p>其中每个 <span class="mx">$X_{i}$</span> 是<strong>有限离散</strong>空间、<span class="mx">$I$</span> 是<strong>有向</strong>集。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="def.profinite-integers">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.profinite-integers.html">profinite 整数 ℤ̂</a><span class="an-en" lang="en">Profinite integers</span><code>def.profinite-integers</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>把 <span class="mx">$\mathbb{Z}/n\mathbb{Z}$</span> 都看成离散紧空间，按 <span class="mx">$n \mid m$</span> 时的商映射 <span class="mx">$\mathbb{Z}/m \to \mathbb{Z}/n$</span> 取<strong>逆极限</strong>：</p><div class="mx mx-d">$$\hat{\mathbb{Z}} := \varprojlim_{n \ge 1} \mathbb{Z}/n\mathbb{Z} \;\subseteq\; \prod_{n \ge 1} \mathbb{Z}/n\mathbb{Z}.$$</div><p>右边是紧空间之积（Tychonoff），<span class="mx">$\hat{\mathbb{Z}}$</span> 是闭子集（「相容」条件），所以它带<strong>紧 Hausdorff 全不连通</strong>的拓扑 —— 一个 profinite 空间。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.profinite.html">投射有限空间</a></p>
+</li>
+<li class="an" id="prop.profinite-sets-spaces">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.profinite-sets-spaces.html">投射有限集即投射有限空间</a><span class="an-en" lang="en">Profinite sets are profinite spaces</span><code>prop.profinite-sets-spaces</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>有限集合范畴的 <strong>pro-对象</strong>所成范畴，与<strong>投射有限空间</strong>所成范畴<strong>等价</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.profinite.html">投射有限空间</a></p>
+</li>
+<li class="an" id="prop.totally-disconnected-subspace">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.totally-disconnected-subspace.html">全不连通对子空间封闭</a><span class="an-en" lang="en">Total disconnectedness passes to subspaces</span><code>prop.totally-disconnected-subspace</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p><strong>全不连通</strong>空间的<strong>子空间</strong>仍全不连通；同样地，闭开集限制到子空间上仍是闭开集。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.totally-disconnected.html">完全不连通与极不连通</a> · <a href="../nodes/def.subspace.html">子空间</a></p>
+</li>
+<li class="an" id="def.stone-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a><span class="an-en" lang="en">Stone space and Stonean space</span><code>def.stone-space</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><ul><li><span class="mx">$X$</span> <strong>全不连通</strong>（totally disconnected），如果其中每个连通分量都是单点；</li><li><span class="mx">$X$</span> <strong>极端不连通</strong>（extremally disconnected），如果任一开集的<strong>闭包仍是闭开集</strong>；</li><li><strong>Stone 空间</strong> = 全不连通的紧 Hausdorff 空间；</li><li><strong>Stonean 空间</strong> = 极端不连通的紧 Hausdorff 空间。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.connected.html">连通与连通分量</a> · <a href="../nodes/def.clopen.html">闭开集</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a></p>
+</li>
+<li class="an" id="prop.component-clopen">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.component-clopen.html">连通分量是闭开邻域之交</a><span class="an-en" lang="en">Components are intersections of clopen neighbourhoods</span><code>prop.component-clopen</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是紧 Hausdorff 空间，<span class="mx">$x \in S$</span>。则 <span class="mx">$x$</span> 的连通分量等于一切包含 <span class="mx">$x$</span> 的闭开集之交：</p><p><span class="mx">$C(x)$</span> 是<strong>所有包含 <span class="mx">$x$</span> 的闭开子集之交</strong>：</p><div class="mx mx-d">$$C(x) \;=\; \bigcap \{\, K \subseteq S : x \in K,\ K \text{ 闭开}\,\}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.connected.html">连通与连通分量</a> + <a href="../nodes/def.clopen.html">闭开集</a> + <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <a class="pf" href="../proofs/imp.component-clopen.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.connected.html">连通与连通分量</a> · <a href="../nodes/def.clopen.html">闭开集</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a></p>
+</li>
+<li class="an" id="prop.stone-clopen-refinement">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.stone-clopen-refinement.html">Stone 空间的闭开加细</a><span class="an-en" lang="en">Refinement by clopen sets in Stone spaces</span><code>prop.stone-clopen-refinement</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是 <strong>Stone</strong> 空间。则 <span class="mx">$S$</span> 的<strong>任何开覆盖都有有限的、两两不交的闭开加细</strong>：存在有限族 <span class="mx">$(C_{r})_{r \le m}$</span> 使</p><ul><li>每个 <span class="mx">$C_{r}$</span> <strong>闭开</strong>；</li><li><span class="mx">$r \ne s$</span> 时 <span class="mx">$C_{r} \cap C_{s} = \emptyset$</span>；</li><li><span class="mx">$\bigsqcup_{r} C_{r} = S$</span>。</li></ul><p>且每个 <span class="mx">$C_{r}$</span> 都含在覆盖的某一支之中。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> + <a href="../nodes/def.clopen.html">闭开集</a> <a class="pf" href="../proofs/imp.stone-clopen-refinement.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.clopen.html">闭开集</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+<li class="an" id="prop.stone-reflective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.stone-reflective.html">Stone 空间是紧 Hausdorff 空间的反射子范畴</a><span class="an-en" lang="en">Stone spaces are a reflective subcategory of compact Hausdorff spaces</span><code>prop.stone-reflective</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>Stone 空间构成的范畴是 <span class="mx">$\mathbf{CHaus}$</span> 的反射子范畴。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+<li class="an" id="prop.stonean-basic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.stonean-basic.html">极端不连通的基本性质</a><span class="an-en" lang="en">Basic properties of extremally disconnected spaces</span><code>prop.stonean-basic</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><strong>(a)</strong> 若 <span class="mx">$X$</span> 极端不连通，则任意两个不交开集 <span class="mx">$U, V$</span> 的闭包仍不交：<span class="mx">$\overline{U} \cap \overline{V} = \emptyset$</span>。</p><p><strong>(b)</strong> 极端不连通的 Hausdorff 空间是<strong>全不连通</strong>的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.clopen.html">闭开集</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+<li class="an" id="prop.td-reflective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.td-reflective.html">全不连通空间是反射子范畴</a><span class="an-en" lang="en">Totally disconnected spaces are a reflective subcategory</span><code>prop.td-reflective</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>全不连通空间构成的范畴是 <span class="mx">$\mathbf{Top}$</span> 的<strong>反射子范畴</strong>，反射是</p><div class="mx mx-d">$$\pi_{0} : \mathbf{Top} \longrightarrow \mathbf{Top}_{\mathrm{td}}, \qquad X \mapsto \pi_{0}(X)$$</div><p>并且 <span class="mx">$X \to \pi_{0}(X)$</span> 是同构 <span class="mx">$\iff$</span> <span class="mx">$X$</span> 全不连通。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> · <a href="../nodes/def.connected.html">连通与连通分量</a></p>
+</li>
+<li class="an" id="thm.boolean-stone">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.boolean-stone.html">Boolean 环与 Stone 空间等价</a><span class="an-en" lang="en">Stone representation</span><code>thm.boolean-stone</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathbf{BoolRing}$</span> 是<strong>含单位元</strong>的布尔环配上<strong>保单位</strong>的环同态（缺这一条，反等价不成立：<span class="mx">$\mathbb{F}_{2}$</span> 上允许零映射时，<span class="mx">$\operatorname{Spec}$</span> 会把两点粘成一点，还原出来是 <span class="mx">$4$</span> 元环）。在这个约定下，布尔环范畴与 Stone 空间范畴<strong>反等价</strong>：</p><div class="mx mx-d">$$\mathbf{BoolRing}^{\mathrm{op}}\;\simeq\;\mathbf{Stone}.$$</div><p>两个方向是</p><ul><li><span class="mx">$B \mapsto \operatorname{Spec}(B) := \operatorname{Hom}_{\mathbf{Rng}}(B,\ \mathbb{F}_{2})$</span>，配上 <span class="mx">$\mathbb{F}_{2}$</span>（取离散拓扑）上的<strong>乘积拓扑</strong>；</li><li><span class="mx">$S \mapsto \operatorname{Clopen}(S)$</span> —— <span class="mx">$S$</span> 的<strong>开闭子集</strong>全体，<strong>加法取对称差</strong>、<strong>乘法取交</strong>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.boolean-ring.html">布尔环</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+<li class="an" id="thm.gleason">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.gleason.html">Gleason 定理</a><span class="an-en" lang="en">Gleason</span><code>thm.gleason</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbf{CHaus}$</span> 中的<strong>投射对象恰好是 Stonean 空间</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> + <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> + <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <a class="pf" href="../proofs/imp.gleason.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+<li class="an" id="cor.stonean-retract">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.stonean-retract.html">Stonean 是收缩核</a><span class="an-en" lang="en">Retract</span><code>cor.stonean-retract</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>Stonean 空间恰好是自由紧 Hausdorff 空间的<strong>收缩核</strong>：存在连续映射 <span class="mx">$r : X \to A$</span> 使 <span class="mx">$r|_{A} = 1_{A}$</span>（这样的 <span class="mx">$A$</span> 叫 <span class="mx">$X$</span> 的收缩核）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.gleason.html">Gleason 定理</a> <a class="pf" href="../proofs/def-dep.gleason-retract.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.stone-profinite">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.stone-profinite.html">Stone ⟺ 投射有限</a><span class="an-en" lang="en">Stone duality</span><code>thm.stone-profinite</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>拓扑空间是 Stone 空间 <span class="mx">$\iff$</span> 它是投射有限空间。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> + <a href="../nodes/def.profinite.html">投射有限空间</a> + <a href="../nodes/prop.stone-reflective.html">Stone 空间是紧 Hausdorff 空间的反射子范畴</a> + <a href="../nodes/def.topology-base.html">基与子基</a> <a class="pf" href="../proofs/imp.stone-profinite.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.profinite.html">投射有限空间</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">5</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.component-clopen.html">imp.component-clopen</a> <span class="pf-rel"><a href="../nodes/def.connected.html">连通与连通分量</a> <span class="op">+</span> <a href="../nodes/def.clopen.html">闭开集</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.component-clopen.html">连通分量是闭开邻域之交</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.stone-profinite.html">imp.stone-profinite</a> <span class="pf-rel"><a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> <span class="op">+</span> <a href="../nodes/def.profinite.html">投射有限空间</a> <span class="op">+</span> <a href="../nodes/prop.stone-reflective.html">Stone 空间是紧 Hausdorff 空间的反射子范畴</a> <span class="op">+</span> <a href="../nodes/def.topology-base.html">基与子基</a> <span class="op">⟹</span> <a href="../nodes/thm.stone-profinite.html">Stone ⟺ 投射有限</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.gleason.html">imp.gleason</a> <span class="pf-rel"><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">⟹</span> <a href="../nodes/thm.gleason.html">Gleason 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.stone-clopen-refinement.html">imp.stone-clopen-refinement</a> <span class="pf-rel"><a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a> <span class="op">+</span> <a href="../nodes/def.clopen.html">闭开集</a> <span class="op">⟹</span> <a href="../nodes/prop.stone-clopen-refinement.html">Stone 空间的闭开加细</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/def-dep.gleason-retract.html">def-dep.gleason-retract</a> <span class="pf-rel"><a href="../nodes/thm.gleason.html">Gleason 定理</a> <span class="op">⟹</span> <a href="../nodes/cor.stonean-retract.html">Stonean 是收缩核</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topo.chaus.html">← 紧 Hausdorff 空间</a><a href="./">目录 Atlas</a><a href="topo.cg.html">紧生成空间与弱 Hausdorff →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

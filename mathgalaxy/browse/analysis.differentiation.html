@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>微分定理（Differentiation Theorems）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="微分定理 / Differentiation Theorems：14 个概念。造出「逐点求导」这套工具：覆盖引理 → 极大函数 → Lebesgue 微分定理 → RN 导数的点态公式。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.differentiation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis-measure">实变函数</a><span class="sep">›</span><span aria-current="page">微分定理</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1C86B0">
+  <p class="eyebrow">实变函数 · Functions of a Real Variable · 星团 cluster</p>
+  <h1>微分定理 <span lang="en">Differentiation Theorems</span></h1>
+  <p class="lede">造出「逐点求导」这套工具：覆盖引理 → 极大函数 → Lebesgue 微分定理 → RN 导数的点态公式。</p>
+  <p class="at-meta"><code>analysis.differentiation</code> · 14 个概念 concepts · 8 个证明页 proof pages ·
+    <a href="../#c=analysis.differentiation">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.shrinks-nicely">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.shrinks-nicely.html">可缩族</a><span class="an-en" lang="en">Shrinking</span><code>def.shrinks-nicely</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbb{R}^n$</span> 的一族 Borel 子集 <span class="mx">$\{E_r\}_{r &gt; 0}$</span> 叫<strong>可缩地趋于 <span class="mx">$x$</span></strong>，当且仅当</p><p><span class="mx">$\cdot$</span> <span class="mx">$E_r \subseteq B(x, r)$</span> 对每个 <span class="mx">$r$</span> 成立； <span class="mx">$\cdot$</span> 存在 <span class="mx">$\alpha &gt; 0$</span>，使 <span class="mx">$m(E_r) &gt; \alpha\cdot m(B(x, r))$</span> 对一切 <span class="mx">$r$</span> 成立。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.borel.html">Borel σ-代数</a> · <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="lem.covering">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.covering.html">覆盖引理</a><span class="an-en" lang="en">Covering lemma</span><code>lem.covering</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{E}$</span> 是一族 <span class="mx">$\mathbb{R}^{n}$</span> 中的开球，<span class="mx">$U = \bigcup\mathcal{E}$</span>。若 <span class="mx">$c &lt; m(U)$</span>，则存在 <span class="mx">$\mathcal{E}$</span> 中<strong>两两不交</strong>的球 <span class="mx">$B_1, \ldots , B_k$</span> 使</p><div class="mx mx-d">$$\sum_{j=1}^{k} m(B_j) &gt; 3^{-n} c$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.regular-measure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.regular-measure.html">正则 Borel 测度</a><span class="an-en" lang="en">Regular measure</span><code>def.regular-measure</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbb{R}^{n}$</span> 上的 Borel 测度 <span class="mx">$\nu$</span> 是<strong>正则的</strong>，当且仅当</p><p><span class="mx">$\cdot$</span> <span class="mx">$\nu(K) &lt; \infty$</span> 对每个紧集 <span class="mx">$K$</span> 成立； <span class="mx">$\cdot$</span> <span class="mx">$\nu(E) = \inf\{ \nu(U) : U \in \mathcal{T},\ E \subseteq U \}$</span> 对每个 <span class="mx">$E \in \mathfrak{B}_{\mathbb{R}^n}$</span> 成立（<strong>外正则</strong>）。</p><p>符号测度或复测度 <span class="mx">$\nu$</span> 叫正则 <span class="mx">$\iff$</span> <span class="mx">$|\nu|$</span> 正则。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.borel.html">Borel σ-代数</a> · <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.signed-measure.html">符号测度</a> · <a href="../nodes/def.complex-measure.html">复测度</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.locally-integrable">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.locally-integrable.html">局部可积</a><span class="an-en" lang="en">Locally integrable</span><code>def.locally-integrable</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>可测函数 <span class="mx">$f : \mathbb{R}^n \to \mathbb{C}$</span> 是<strong>局部可积的</strong>，当且仅当</p><p>对每个<strong>有界可测集</strong> <span class="mx">$K \subseteq \mathbb{R}^n$</span> 都有</p><div class="mx mx-d">$$\int_K |f(x)| dx &lt; \infty$$</div><p>局部可积函数全体记作 <span class="mx">$L^1_{loc}$</span>（或 <span class="mx">$L^1_{loc}(\mathbb{R}^n)$</span>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measurable-function.html">可测函数</a> · <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="def.average-operator">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.average-operator.html">平均算子 Aᵣ</a><span class="an-en" lang="en">Average operator</span><code>def.average-operator</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>，<span class="mx">$x \in \mathbb{R}^n$</span>，<span class="mx">$r &gt; 0$</span>。定义</p><div class="mx mx-d">$$A_r f(x) := \frac{1}{m(B(x, r))} \int_{B(x, r)} f(y) dy$$</div><p>即 <span class="mx">$f$</span> 在以 <span class="mx">$x$</span> 为心、<span class="mx">$r$</span> 为半径的球上的<strong>平均值</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <a class="pf" href="../proofs/imp.derived-average-limit.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-integrable.html">局部可积</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.lebesgue-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lebesgue-set.html">Lebesgue 集</a><span class="an-en" lang="en">Lebesgue point</span><code>def.lebesgue-set</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>。定义</p><div class="mx mx-d">$$L_f := \{ x : \lim_{r\to0} \frac{1}{m(B(x, r))} \int_{B(x, r)} |f(y) - f(x)| dy = 0 \}$$</div><p>称为 <span class="mx">$f$</span> 的 <strong>Lebesgue 集</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-integrable.html">局部可积</a> · <a href="../nodes/def.average-operator.html">平均算子 Aᵣ</a></p>
+</li>
+<li class="an" id="def.maximal-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.maximal-function.html">极大函数</a><span class="an-en" lang="en">Maximal function</span><code>def.maximal-function</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>。定义</p><div class="mx mx-d">$$Hf(x) := \sup_{r &gt; 0} \frac{1}{m(B(x, r))} \int_{B(x, r)} |f(y)| dy = \sup_{r &gt; 0} A_r |f|(x)$$</div><p>称为 <span class="mx">$f$</span> 的 <strong>Hardy–Littlewood 极大函数</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.average-operator.html">平均算子 Aᵣ</a> · <a href="../nodes/def.locally-integrable.html">局部可积</a></p>
+</li>
+<li class="an" id="lem.average-continuous">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.average-continuous.html">平均算子联合连续</a><span class="an-en" lang="en">The averaging operator is jointly continuous</span><code>lem.average-continuous</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>。则 <span class="mx">$A_r f(x)$</span> 作为 <span class="mx">$(r, x)$</span> 的函数是<strong>联合连续</strong>的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.dct.html">控制收敛定理</a> <a class="pf" href="../proofs/imp.dct-average-continuous.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.average-operator.html">平均算子 Aᵣ</a> · <a href="../nodes/def.locally-integrable.html">局部可积</a></p>
+</li>
+<li class="an" id="thm.maximal-theorem">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.maximal-theorem.html">极大定理</a><span class="an-en" lang="en">Maximal theorem</span><code>thm.maximal-theorem</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>存在常数 <span class="mx">$C &gt; 0$</span>（只依赖维数 <span class="mx">$n$</span>），使对一切 <span class="mx">$f \in L^1$</span> 与一切 <span class="mx">$\alpha &gt; 0$</span>：</p><div class="mx mx-d">$$m(\{x : Hf(x) &gt; \alpha\}) \le (C/\alpha)\cdot\int |f(x)| dx$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.covering.html">覆盖引理</a> + <a href="../nodes/def.maximal-function.html">极大函数</a> <a class="pf" href="../proofs/imp.maximal-theorem.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.maximal-function.html">极大函数</a></p>
+</li>
+<li class="an" id="prop.L1-signed">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.L1-signed.html">L¹(ν) 与全变差</a><span class="an-en" lang="en">L1 of a signed measure and total variation</span><code>prop.L1-signed</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是符号测度或复测度。</p><p><strong>(a)</strong> <span class="mx">$\nu \ll  |\nu|$</span>，并且</p><div class="mx mx-d">$$| d\nu / d|\nu| | = 1\quad  |\nu|-\text{a.e.}$$</div><p><strong>(b)</strong> 定义 <span class="mx">$L^1(\nu) := L^1(|\nu|)$</span>。若 <span class="mx">$f \in L^1(\nu)$</span>，则</p><div class="mx mx-d">$$| \int f d\nu | \le \int |f| d|\nu|$$</div><p><strong>(c)</strong> <span class="mx">$|\nu_1 + \nu_2| \le |\nu_1| + |\nu_2|$</span>（即全变差满足三角不等式）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> + <a href="../nodes/def.integrable.html">可积 / L¹</a> + <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <a class="pf" href="../proofs/imp.L1-signed.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> · <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="thm.lebesgue-differentiation">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a><span class="an-en" lang="en">Differentiation theorem</span><code>thm.lebesgue-differentiation</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>。则</p><div class="mx mx-d">$$\lim_{r\to0} A_r f(x) = f(x)\quad \text{for a.e. } x \in \mathbb{R}^n$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.maximal-theorem.html">极大定理</a> + <a href="../nodes/thm.approximation-L1.html">L¹ 里的逼近</a> + <a href="../nodes/lem.average-continuous.html">平均算子联合连续</a> <a class="pf" href="../proofs/imp.lebesgue-differentiation.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.lebesgue-set-full">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a><span class="an-en" lang="en">The Lebesgue set has full measure</span><code>thm.lebesgue-set-full</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$f \in L^1_{loc}$</span>，则</p><div class="mx mx-d">$$m(L_f^c) = 0$$</div><p>即：<strong>几乎每个点都是 Lebesgue 点</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <a class="pf" href="../proofs/imp.lebesgue-set.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lebesgue-set.html">Lebesgue 集</a></p>
+</li>
+<li class="an" id="thm.differentiation-general">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.differentiation-general.html">可缩族的微分定理</a><span class="an-en" lang="en">Lebesgue differentiation theorem for contractible families</span><code>thm.differentiation-general</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>，<span class="mx">$x \in L_f$</span>。则对<strong>每一个</strong>可缩地趋于 <span class="mx">$x$</span> 的族 <span class="mx">$\{E_r\}_{r&gt;0}$</span>：</p><div class="mx mx-d">$$\lim_{r\to0} \frac{1}{m(E_r)} \int_{E_r} |f(y) - f(x)| dy = 0, $$</div><div class="mx mx-d">$$\lim_{r\to0} \frac{1}{m(E_r)} \int_{E_r} f(y) dy = f(x)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a> + <a href="../nodes/def.shrinks-nicely.html">可缩族</a> <a class="pf" href="../proofs/imp.differentiation-general.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.shrinks-nicely.html">可缩族</a> · <a href="../nodes/def.lebesgue-set.html">Lebesgue 集</a></p>
+</li>
+<li class="an" id="thm.rn-pointwise">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.rn-pointwise.html">Radon–Nikodym 导数的点态公式</a><span class="an-en" lang="en">Pointwise formula for the Radon–Nikodym derivative</span><code>thm.rn-pointwise</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <span class="mx">$\mathbb{R}^{n}$</span> 上的<strong>正则</strong>符号/复 Borel 测度，<span class="mx">$d\nu = d\lambda + f\cdot dm$</span> 是它关于 Lebesgue 测度 <span class="mx">$m$</span> 的 Lebesgue–Radon–Nikodym 表示。</p><p>则对 <strong>m-a.e.</strong> 的 <span class="mx">$x \in \mathbb{R}^n$</span>，</p><div class="mx mx-d">$$\lim_{r\to0} \nu(E_r) / m(E_r) = f(x)$$</div><p>对<strong>每一个</strong>可缩地趋于 <span class="mx">$x$</span> 的族 <span class="mx">$\{E_r\}_{r&gt;0}$</span> 成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.differentiation-general.html">可缩族的微分定理</a> + <a href="../nodes/def.regular-measure.html">正则 Borel 测度</a> + <a href="../nodes/lem.covering.html">覆盖引理</a> <a class="pf" href="../proofs/imp.rn-pointwise.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.regular-measure.html">正则 Borel 测度</a> · <a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> · <a href="../nodes/def.locally-integrable.html">局部可积</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">8</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.maximal-theorem.html">imp.maximal-theorem</a> <span class="pf-rel"><a href="../nodes/lem.covering.html">覆盖引理</a> <span class="op">+</span> <a href="../nodes/def.maximal-function.html">极大函数</a> <span class="op">⟹</span> <a href="../nodes/thm.maximal-theorem.html">极大定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lebesgue-differentiation.html">imp.lebesgue-differentiation</a> <span class="pf-rel"><a href="../nodes/thm.maximal-theorem.html">极大定理</a> <span class="op">+</span> <a href="../nodes/thm.approximation-L1.html">L¹ 里的逼近</a> <span class="op">+</span> <a href="../nodes/lem.average-continuous.html">平均算子联合连续</a> <span class="op">⟹</span> <a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lebesgue-set.html">imp.lebesgue-set</a> <span class="pf-rel"><a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.differentiation-general.html">imp.differentiation-general</a> <span class="pf-rel"><a href="../nodes/thm.lebesgue-set-full.html">Lebesgue 集几乎处处</a> <span class="op">+</span> <a href="../nodes/def.shrinks-nicely.html">可缩族</a> <span class="op">⟹</span> <a href="../nodes/thm.differentiation-general.html">可缩族的微分定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rn-pointwise.html">imp.rn-pointwise</a> <span class="pf-rel"><a href="../nodes/thm.differentiation-general.html">可缩族的微分定理</a> <span class="op">+</span> <a href="../nodes/def.regular-measure.html">正则 Borel 测度</a> <span class="op">+</span> <a href="../nodes/lem.covering.html">覆盖引理</a> <span class="op">⟹</span> <a href="../nodes/thm.rn-pointwise.html">Radon–Nikodym 导数的点态公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dct-average-continuous.html">imp.dct-average-continuous</a> <span class="pf-rel"><a href="../nodes/thm.dct.html">控制收敛定理</a> <span class="op">⟹</span> <a href="../nodes/lem.average-continuous.html">平均算子联合连续</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-average-limit.html">imp.derived-average-limit</a> <span class="pf-rel"><a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <span class="op">⟹</span> <a href="../nodes/def.average-operator.html">平均算子 Aᵣ</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.L1-signed.html">imp.L1-signed</a> <span class="pf-rel"><a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> <span class="op">+</span> <a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.L1-signed.html">L¹(ν) 与全变差</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.signed.html">← 符号测度与分解</a><a href="./">目录 Atlas</a><a href="analysis.bv.html">有界变差与绝对连续 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

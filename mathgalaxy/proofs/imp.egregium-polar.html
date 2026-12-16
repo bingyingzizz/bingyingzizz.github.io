@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.egregium-polar · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Gauss 引理 + Gauss 曲率 ⟹ 绝妙定理。目标：把 K 写成只含唯一度量系数 G 的表达式。 ① 测地极坐标把 I 压到一个函数。 由高斯引理， I = dρ^2+G(ρ,θ) dθ^2 ，其中 E≡1 、 F≡0 。 于是所有 Γ 都可以用 G 显式写出： Γ^θρθ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.egregium-polar.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.egregium-polar</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.egregium-polar</code></p>
+  <h1><a href="../nodes/lem.gauss-lemma.html">Gauss 引理</a> <span class="op">+</span> <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="op">⟹</span> <a href="../nodes/thm.theorema-egregium.html">绝妙定理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/lem.gauss-lemma.html">Gauss 引理</a> <span class="op">+</span> <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="op">⟹</span> <a href="../nodes/thm.theorema-egregium.html">绝妙定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.gauss-lemma.html">Gauss 引理</a> <span class="an-en" lang="en">Gauss's Lemma</span> <code>lem.gauss-lemma</code>
+  <div class="an-stm"><p>设 <span class="mx">$p \in S$</span>、<span class="mx">$v \in \operatorname{Dom}(\exp_{p})$</span>、<span class="mx">$w \in T_{v}(T_{p}S)$</span>。则</p><div class="mx mx-d">$$\langle (\mathrm{d}\exp_{p})_{v}(v),\,(\mathrm{d}\exp_{p})_{v}(w)\rangle = \langle v,w\rangle .$$</div><p>也就是说：指数映射在径向方向上按弧长成比例（测地线按弧长参数化），而<strong>测地线与测地圆处处正交</strong>。写成测地极坐标就是</p><div class="mx mx-d">$$I = \mathrm{d}\rho^{2}+G(\rho,\theta)\,\mathrm{d}\theta^{2},\qquad \sqrt{G} = \rho+O(\rho^{3}).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="an-en" lang="en">Gaussian Curvature</span> <code>def.gauss-curvature</code>
+  <div class="an-stm"><p>白话：二维曲面上「曲率」其实只有<strong>一个数</strong>，这个数就是高斯曲率 <span class="mx">$K$</span>。这里用曲率张量的一个分量算出它，下一节点（绝妙定理）再说明它和 <span class="mx">$k_{1}k_{2}$</span> 是同一个数。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.theorema-egregium.html">绝妙定理</a> <span class="an-en" lang="en">Theorema Egregium</span> <code>thm.theorema-egregium</code>
+  <div class="an-stm"><p>高斯曲率 <span class="mx">$K$</span> 只依赖第一基本形式 <span class="mx">$I$</span>。准确地说：若 <span class="mx">$\varphi : S_{1}\to S_{2}$</span> 是局部等距，则</p><div class="mx mx-d">$$K_{1}(p) = K_{2}(\varphi(p))\qquad (p \in S_{1}).$$</div><p>等价地，<span class="mx">$K$</span> 可以只用 <span class="mx">$g_{ij}$</span> 及其一、二阶导数写成一条公式。</p><p>而 <span class="mx">$K$</span> 的原始定义 <span class="mx">$k_{1}k_{2}$</span> 用到第二基本形式（外在量）—— 所以这不是定义的推论，而是定理。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>目标：把 <span class="mx">$K$</span> 写成只含唯一度量系数 <span class="mx">$G$</span> 的表达式。</strong> <strong>① 测地极坐标把 <span class="mx">$I$</span> 压到一个函数。</strong> 由高斯引理，<span class="mx">$I = \mathrm{d}\rho^{2}+G(\rho,\theta)\,\mathrm{d}\theta^{2}$</span>，其中 <span class="mx">$E\equiv1$</span>、<span class="mx">$F\equiv0$</span>。</p><p>于是所有 <span class="mx">$\Gamma$</span> 都可以用 <span class="mx">$G$</span> 显式写出：<span class="mx">$\Gamma^{\theta}_{\rho\theta} = \frac{G_{\rho}}{2G}$</span>、<span class="mx">$\Gamma^{\rho}_{\theta\theta} = -\frac{G_{\rho}}{2}$</span>，其余为零。 <strong>② 直接算唯一独立分量。</strong> 代入 <span class="mx">$R^{\ell}_{ijk}$</span> 的公式，取 <span class="mx">$R_{1212}$</span>（<span class="mx">$1 = \rho$</span>，<span class="mx">$2 = \theta$</span>）：</p><div class="mx mx-d">$$R_{1212} = \frac{1}{2}\left(\partial_{\rho}\partial_{\rho}G\right)-g_{\theta\theta}\Gamma^{\theta}_{\rho\theta}\Gamma^{\theta}_{\theta\rho} = \frac{G_{\rho\rho}}{2}-\frac{G_{\rho}^{2}}{4G}.$$</div><p>（<span class="mx">$g_{11} = 1$</span>，<span class="mx">$\Gamma^{\rho}_{\rho\rho} = \Gamma^{\theta}_{\rho\rho} = 0$</span>，两个 <span class="mx">$\Gamma\Gamma$</span> 项在公式里是相减的。）再由 <span class="mx">$K = R_{1221}/\det(g) = -R_{1212}/G$</span> 得</p><div class="mx mx-d">$$K = -\frac{1}{G}\left(\frac{G_{\rho\rho}}{2}-\frac{G_{\rho}^{2}}{4G}\right) = -\frac{(\sqrt G)_{\rho\rho}}{\sqrt G}.$$</div><p>最后一步是恒等式 <span class="mx">$\frac{(\sqrt G)_{\rho\rho}}{\sqrt G} = \frac{G_{\rho\rho}}{2G}-\frac{G_{\rho}^{2}}{4G^{2}}$</span>。 <strong>③ 结论。</strong> 右端只有 <span class="mx">$G$</span>，而 <span class="mx">$G$</span> 是 <span class="mx">$I$</span> 的系数。所以 <span class="mx">$K$</span> 由 <span class="mx">$I$</span> 决定，绝妙定理成立。<span class="mx">$\blacksquare$</span> <strong>④ 副产品：小圆的读数。</strong> 把 <span class="mx">$\sqrt G = \rho-\frac{K(p)}{6}\rho^{3}+O(\rho^{5})$</span>（高斯引理那一条的展开）代回上式，两端逐阶相符 —— 这说明上面的公式是自洽的，也给出可操作的读数：<span class="mx">$K(p)$</span> 就是「半径 <span class="mx">$\rho$</span> 的测地圆比 <span class="mx">$2\pi\rho$</span> 短多少」的三阶速率。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.egregium-polar">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.theorema-egregium.html#e-imp.egregium-polar">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.egregium-polar.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

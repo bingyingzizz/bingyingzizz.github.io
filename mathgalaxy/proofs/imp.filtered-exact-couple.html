@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>长正合列打包成正合偶 与直接构造同一个谱序列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正合偶 + 正合偶给出谱序列 ⟹ 过滤复形给出正合偶。第一步：构造偶。 对每个 p 有复形的短正合列 0 → F^p+1K → F^pK → Gr^pK → 0 。取长正合列 ⋯ → H^n(F^p+1K) → H^n(F^pK) → H^n(Gr^pK) → H^n+1(F^p+…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.filtered-exact-couple.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.spectral.html#proofs">过滤与谱序列</a><span class="sep">›</span><span aria-current="page">imp.filtered-exact-couple</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.filtered-exact-couple</code></p>
+  <h1>长正合列打包成正合偶 <span class="mx">$\implies$</span> 与直接构造同一个谱序列</h1>
+  <p class="pf-rel big"><a href="../nodes/def.exact-couple.html">正合偶</a> <span class="op">+</span> <a href="../nodes/thm.exact-couple-spectral.html">正合偶给出谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.filtered-complex-exact-couple.html">过滤复形给出正合偶</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exact-couple.html">正合偶</a> <span class="an-en" lang="en">Exact couple</span> <code>def.exact-couple</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$D = \bigoplus D^{p,q}$</span>、<span class="mx">$E = \bigoplus E^{p,q}$</span> 是双分次对象。一个<strong>正合偶</strong>是三元组 <span class="mx">$(D, E, i, j, k)$</span>，由下面的「三角形」组成：</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.exact-couple-spectral.html">正合偶给出谱序列</a> <span class="an-en" lang="en">Exact couples give spectral sequences</span> <code>thm.exact-couple-spectral</code>
+  <div class="an-stm"><p>设 <span class="mx">$(D, E, i, j, k)$</span> 是双分次正合偶，<span class="mx">$i, j, k$</span> 的双次数分别是 <span class="mx">$(-1, 1)$</span>、<span class="mx">$(0, 0)$</span>、<span class="mx">$(1, 0)$</span>。令 <span class="mx">$E_{1} := E$</span>，并递推地取导出偶：<span class="mx">$E_{r+1} := H(E_{r}, d_{r})$</span>、<span class="mx">$d_{r} := j_{r} k_{r}$</span>。则：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.filtered-complex-exact-couple.html">过滤复形给出正合偶</a> <span class="an-en" lang="en">A filtered complex gives an exact couple</span> <code>prop.filtered-complex-exact-couple</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是带<strong>递降过滤</strong> <span class="mx">$F^{p}K$</span> 的复形（<span class="mx">$d$</span> 保过滤，即 <span class="mx">$d(F^{p}K^{n}) \subseteq F^{p}K^{n+1}$</span>）。对每个 <span class="mx">$p$</span> 有复形的短正合列</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：构造偶。</strong> 对每个 <span class="mx">$p$</span> 有复形的短正合列 <span class="mx">$0 \to F^{p+1}K \to F^{p}K \to \operatorname{Gr}^{p}K \to 0$</span>。取长正合列</p><div class="mx mx-d">$$\cdots \to H^{n}(F^{p+1}K) \xrightarrow{\ i\ } H^{n}(F^{p}K) \xrightarrow{\ j\ } H^{n}(\operatorname{Gr}^{p}K) \xrightarrow{\ k\ } H^{n+1}(F^{p+1}K) \to \cdots$$</div><p>并把 <span class="mx">$H^{p+q}$</span> 认成双次数 <span class="mx">$(p,q)$</span> 的分量：<span class="mx">$D_{1}^{p,q} := H^{p+q}(F^{p}K)$</span>、<span class="mx">$E_{1}^{p,q} := H^{p+q}(\operatorname{Gr}^{p}K)$</span>。于是</p><div class="mx mx-d">$$i : D_{1}^{p,q} \to D_{1}^{p-1,q+1} \ (\text{等价地 } D_{1}^{p+1,q-1} \to D_{1}^{p,q}), \qquad j : D_{1}^{p,q} \to E_{1}^{p,q}, \qquad k : E_{1}^{p,q} \to D_{1}^{p+1,q} .$$</div><p><strong>正合性</strong>：三角形的三处正合恰好就是长正合列中相邻三项的正合性（<span class="mx">$\operatorname{im} i = \ker j$</span> 是「<span class="mx">$F^{p+1} \to F^{p} \to \operatorname{Gr}^{p}$</span> 处正合」，<span class="mx">$\operatorname{im} j = \ker k$</span>、<span class="mx">$\operatorname{im} k = \ker i$</span> 同理）。</p><p>故这是一个正合偶。</p><p>∎</p><p><strong>第二步：由定理得谱序列。</strong> 由 <a class="pn-xlink" data-xlink="thm.exact-couple-spectral" href="#" title="thm.exact-couple-spectral">正合偶给出谱序列</a>，它给出谱序列，微分 <span class="mx">$d_{r} : E_{r}^{p,q} \to E_{r}^{p+r,q-r+1}$</span>。∎</p><p><strong>第三步：与直接构造逐页一致。</strong> 对 <span class="mx">$r$</span> 归纳证明</p><div class="mx mx-d">$$E_{r}^{p,q} = Z_{r}^{p,q}\big/ B_{r}^{p,q}, \qquad Z_{r}^{p,q} = F^{p}K^{p+q} \cap d^{-1}(F^{p+r}K^{p+q+1}), \qquad B_{r}^{p,q} = F^{p}K^{p+q} \cap d(F^{p-r+1}K^{p+q-1}) .$$</div><ul><li><span class="mx">$r = 1$</span>：<span class="mx">$Z_{1} = F^{p}K \cap d^{-1}(F^{p+1}K)$</span>、<span class="mx">$B_{1} = F^{p}K \cap d(F^{p}K)$</span>，商就是 <span class="mx">$H^{p+q}(\operatorname{Gr}^{p}K)$</span> —— 与第一步的 <span class="mx">$E_{1}$</span> 相同。✓</li><li><span class="mx">$r = 2$</span>：<span class="mx">$d_{1} = jk$</span> 就是「连接同态 + 落到 <span class="mx">$\operatorname{Gr}^{p+1}$</span>」，其核商掉 <span class="mx">$d_{1}$</span> 的像正好把 <span class="mx">$Z_{1}$</span> 放宽到 <span class="mx">$d^{-1}(F^{p+2}K)$</span> —— 即 <span class="mx">$Z_{2}/B_{2}$</span>。✓</li><li>归纳步：<span class="mx">$Z_{r+1}$</span> 比 <span class="mx">$Z_{r}$</span> 放宽一层（<span class="mx">$d$</span> 允许再跳一格）、<span class="mx">$B_{r+1}$</span> 比 <span class="mx">$B_{r}$</span> 放宽一层（前一步允许再远一格），而导出偶的三条公式代入后给出<strong>逐字相同</strong>的两个递推。这一步只用到 <span class="mx">$d^{2}=0$</span> 与核 / 余核的泛性质，无额外输入。∎</li></ul><p><strong>第四步：收敛。</strong> 过滤两侧有界时每格稳定，由 <a class="pn-xlink" data-xlink="thm.exact-couple-spectral" href="#" title="thm.exact-couple-spectral">正合偶给出谱序列</a> 得 <span class="mx">$E_{\infty}^{p,q} = D_{\infty}^{p,q}/D_{\infty}^{p+1,q-1}$</span>；</p><p>而 <span class="mx">$D_{\infty}^{p,q} = \bigcap_{r} \operatorname{im}\bigl(H^{p+q}(F^{p+r}K) \to H^{p+q}(F^{p}K)\bigr) = \operatorname{im}\bigl(H^{p+q}(F^{p}K) \to H^{p+q}(K)\bigr) = F^{p}H^{p+q}(K)$</span>（下有界时这个递降链在每格上稳定到一个偏序集里的极限，而 <span class="mx">$\bigcup_{p} F^{p}K = K$</span> 让它落在那条映射的像上）。</p><p>于是 <span class="mx">$E_{\infty}^{p,q} = F^{p}H^{p+q}/F^{p+1}H^{p+q} = \operatorname{Gr}^{p}H^{p+q}(K)$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两条路的差别只在「<span class="mx">$Z_{r}/B_{r}$</span> 的递推怎么打包」：直接构造把递推写在 <span class="mx">$E_{r}$</span> 上，正合偶把递推交给导出机制；两者给出的 <span class="mx">$E_{r}$</span> 与微分逐页相同。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.filtered-exact-couple">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.filtered-complex-exact-couple.html#e-imp.filtered-exact-couple">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.spectral.html#proofs">过滤与谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.filtered-exact-couple.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

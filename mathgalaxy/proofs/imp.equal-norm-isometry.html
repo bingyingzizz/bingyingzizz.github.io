@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>反射把等长向量互送 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：双线性型 + 二次型 + 等距与正交变换 ⟹ 等长向量由反射互达。若 x=y ，取恒等。以下设 x≠ y 。 情形 1： q(x-y)≠0 。 令 s(z)=z-(2β(z,x-y))/(q(x-y))(x-y) 。直接计算 q(s(z))=q(z) 、 β(s(z),s(w))=…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.equal-norm-isometry.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.multilinear.html#proofs">多重线性与张量</a><span class="sep">›</span><span aria-current="page">imp.equal-norm-isometry</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.equal-norm-isometry</code></p>
+  <h1>反射把等长向量互送</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bilinear-form.html">双线性型</a> <span class="op">+</span> <a href="../nodes/def.quadratic-form.html">二次型</a> <span class="op">+</span> <a href="../nodes/def.isometry.html">等距与正交变换</a> <span class="op">⟹</span> <a href="../nodes/lem.equal-norm-isometry.html">等长向量由反射互达</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bilinear-form.html">双线性型</a> <span class="an-en" lang="en">Bilinear form</span> <code>def.bilinear-form</code>
+  <div class="an-stm"><p>设 <span class="mx">$V, W, U$</span> 是 <span class="mx">$K$</span>-向量空间。映射 <span class="mx">$B : V \times W \to U$</span> 叫<strong>双线性</strong>的，当且仅当固定一个变元后，对另一个变元是线性的：</p><div class="mx mx-d">$$B(v + cv', w) = B(v, w) + c\,B(v', w), \qquad B(v, w + cw') = B(v, w) + c\,B(v, w')$$</div><p><span class="mx">$V = W$</span>、<span class="mx">$U = K$</span> 时叫 <span class="mx">$V$</span> 上的<strong>双线性型</strong>。记全体为 <span class="mx">$\operatorname{Bil}(V, W; U)$</span>，按逐点运算构成 <span class="mx">$K$</span>-向量空间。</p><p>特例：<strong>实</strong>内积（正定对称）、辛形式（非退化交错）、二次型的极化（对称）都是双线性型。⚠ <strong>复</strong>内积不是双线性型，而是 <strong>Hermite 半双线性</strong>（如 <span class="mx">$h(i,1)=-i$</span>）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quadratic-form.html">二次型</a> <span class="an-en" lang="en">Quadratic form</span> <code>def.quadratic-form</code>
+  <div class="an-stm"><p>设 <span class="mx">$A \in M_n(\mathbb{R})$</span> 对称。由它给出的函数</p><div class="mx mx-d">$$q(x) := x^{\mathsf{T}} A\, x = \sum_{i, j} a_{ij}\, x_i x_j \in \mathbb{R}, \qquad x \in \mathbb{R}^{n}$$</div><p>叫<strong>二次型</strong>（它是 <span class="mx">$x$</span> 的二次齐次函数）。称 <span class="mx">$q$</span>（或 <span class="mx">$A$</span>）：</p><ul><li><strong>正定</strong>：<span class="mx">$x \ne 0 \implies q(x) &gt; 0$</span>；</li><li><strong>半正定</strong>：<span class="mx">$x \ne 0 \implies q(x) \ge 0$</span>；</li><li><strong>负定</strong> / <strong>不定</strong> 同理定义。</li></ul><p>由谱定理，<span class="mx">$q$</span> 正定 <span class="mx">$\iff$</span> <span class="mx">$A$</span> 的所有特征值为正 <span class="mx">$\iff$</span> 存在可逆 <span class="mx">$P$</span> 使 <span class="mx">$A = P^{\mathsf{T}}P$</span>（即 <span class="mx">$A$</span> 与正定矩阵合同）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.isometry.html">等距与正交变换</a> <span class="an-en" lang="en">Isometry and orthogonal transformation</span> <code>def.isometry</code>
+  <div class="an-stm"><p>线性映射 <span class="mx">$T : V \to V$</span> 叫<strong>等距</strong>，当且仅当它保持内积（等价地保持范数）：</p><div class="mx mx-d">$$\langle Tv, Tw \rangle = \langle v, w \rangle \quad (\forall v, w) \qquad \iff \qquad \|Tv\| = \|v\| \quad (\forall v)$$</div><p>实数情形称<strong>正交变换</strong>，复数情形称<strong>酉变换</strong>；它们的矩阵分别叫正交矩阵（<span class="mx">$Q^{\mathsf{T}}Q = I$</span>）与酉矩阵（<span class="mx">$U^{\dagger}U = I$</span>）。</p><p>等距的等价刻画：<span class="mx">$T^{\ast}T = I$</span>（<span class="mx">$\iff T$</span> 可逆且 <span class="mx">$T^{\ast} = T^{-1}$</span>）。全体正交（酉）变换构成群 <span class="mx">$O(n)$</span>（<span class="mx">$U(n)$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.equal-norm-isometry.html">等长向量由反射互达</a> <span class="an-en" lang="en">Equal-norm vectors are related by a reflection</span> <code>lem.equal-norm-isometry</code>
+  <div class="an-stm"><p>设 <span class="mx">$N$</span> 是有限维非退化对称双线性空间，<span class="mx">$\operatorname{char}K\ne2$</span>，<span class="mx">$q$</span> 是其二次型。若 <span class="mx">$x,y\in N$</span> 满足 <span class="mx">$q(x)=q(y)\ne0$</span>，则存在 <span class="mx">$N$</span> 的等距 <span class="mx">$\rho$</span> 使 <span class="mx">$\rho(x)=y$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若 <span class="mx">$x=y$</span>，取恒等。以下设 <span class="mx">$x\ne y$</span>。</p><p><strong>情形 1：<span class="mx">$q(x-y)\ne0$</span>。</strong> 令 <span class="mx">$s(z)=z-\frac{2\beta(z,x-y)}{q(x-y)}(x-y)$</span>。直接计算 <span class="mx">$q(s(z))=q(z)$</span>、<span class="mx">$\beta(s(z),s(w))=\beta(z,w)$</span>，故 <span class="mx">$s$</span> 是等距，且 <span class="mx">$s(x-y)=-(x-y)$</span>。由极化恒等式 <span class="mx">$q(x-y)=2(q(x)-\beta(x,y))$</span>，得 <span class="mx">$s(x)=x-(x-y)=y$</span>。</p><p><strong>情形 2：<span class="mx">$q(x-y)=0$</span>。</strong> 此时 <span class="mx">$\beta(x,y)=q(x)\ne0$</span>，从而 <span class="mx">$q(x+y)=2(q(x)+\beta(x,y))=4q(x)\ne0$</span>。对 <span class="mx">$v=x+y$</span> 作反射 <span class="mx">$s_v$</span>：<span class="mx">$s_v(x)=x-\frac{2\beta(x,x+y)}{q(x+y)}(x+y)=x-(x+y)=-y$</span>。再复合中心反转 <span class="mx">$\iota(z)=-z$</span>（它显然保 <span class="mx">$\beta$</span>），得 <span class="mx">$\iota\circ s_v(x)=y$</span>。</p><p>两种情形都给出 <span class="mx">$N$</span> 的等距把 <span class="mx">$x$</span> 送到 <span class="mx">$y$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.equal-norm-isometry">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.equal-norm-isometry.html#e-imp.equal-norm-isometry">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.multilinear.html#proofs">多重线性与张量 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.equal-norm-isometry.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

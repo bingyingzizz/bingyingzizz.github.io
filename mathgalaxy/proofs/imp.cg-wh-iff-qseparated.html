@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cg-wh-iff-qseparated · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：弱 Hausdorff 空间 + 拟分离对象 + 紧生成空间 + 凝聚态集 ⟹ 紧生成：弱 Hausdorff ⟺ 拟分离。证明。 两个方向各用一条引理： ⟹ ： X 紧生成且弱 Hausdorff，则视为凝聚态集时拟分离 —— 这正是「弱 Hausdorff ⟹ 拟分离」那条纤维…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cg-wh-iff-qseparated.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp.cg-wh-iff-qseparated</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cg-wh-iff-qseparated</code></p>
+  <h1><a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.quasi-separated.html">拟分离对象</a> <span class="op">+</span> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">⟹</span> <a href="../nodes/prop.cg-wh-iff-qseparated.html">紧生成：弱 Hausdorff ⟺ 拟分离</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.quasi-separated.html">拟分离对象</a> <span class="op">+</span> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">⟹</span> <a href="../nodes/prop.cg-wh-iff-qseparated.html">紧生成：弱 Hausdorff ⟺ 拟分离</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="an-en" lang="en">Weak Hausdorff</span> <code>def.weak-hausdorff</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>弱 Hausdorff</strong> 的，如果对每个连续映射 <span class="mx">$f : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff），像 <span class="mx">$f(S)$</span> 都在 <span class="mx">$X$</span> 中<strong>闭</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quasi-separated.html">拟分离对象</a> <span class="an-en" lang="en">Quasi-separated</span> <code>def.quasi-separated</code>
+  <div class="an-stm"><p>拓扑斯 <span class="mx">$\mathcal{T}$</span> 的对象 <span class="mx">$X$</span> 叫<strong>拟分离的</strong>，如果任给 <span class="mx">$Y \to X$</span>、<span class="mx">$Z \to X$</span>（其中 <span class="mx">$Y, Z$</span> 都拟紧），纤维积</p><div class="mx mx-d">$$Y \times_{X} Z$$</div><p>仍然拟紧。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="an-en" lang="en">Compactly generated</span> <code>def.compactly-generated</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>紧生成的</strong>（也叫 <strong><span class="mx">$k$</span>-空间</strong>），如果它是紧 Hausdorff 空间的余极限。</p><p>等价地：<span class="mx">$X$</span> 的拓扑由「从紧 Hausdorff 空间进来的连续映射」完全决定 —— <span class="mx">$Y \subseteq X$</span> 是开（闭）集 <span class="mx">$\iff$</span> 对每个紧 Hausdorff 空间 <span class="mx">$S$</span> 与每个连续映射 <span class="mx">$f : S \to X$</span>，<span class="mx">$f^{-1}(Y)$</span> 在 <span class="mx">$S$</span> 中开（闭）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="an-en" lang="en">Condensed set</span> <code>def.condensed-set</code>
+  <div class="an-stm"><p><strong>凝聚态集</strong>是 <span class="mx">$\mathbf{CHaus}$</span> 上的（集合值）<strong>层</strong>。其范畴记</p><div class="mx mx-d">$$\mathrm{Cond} \;:=\; \widehat{\mathbf{CHaus}}$$</div><p>这里 <span class="mx">$\mathbf{CHaus}$</span> 配的是它的<strong>预标准拓扑</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cg-wh-iff-qseparated.html">紧生成：弱 Hausdorff ⟺ 拟分离</a> <span class="an-en" lang="en">Weak Hausdorff iff quasi-separated</span> <code>prop.cg-wh-iff-qseparated</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>紧生成</strong>空间。则 <span class="mx">$X$</span> 弱 Hausdorff <span class="mx">$\iff$</span> <span class="mx">$X$</span>（视为凝聚态集）拟分离。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 两个方向各用一条引理：</p><ul><li><strong><span class="mx">$\implies$</span></strong>：<span class="mx">$X$</span> 紧生成且弱 Hausdorff，则视为凝聚态集时拟分离 —— 这正是「弱 Hausdorff <span class="mx">$\implies$</span> 拟分离」那条纤维积引理。</li><li><strong><span class="mx">$\Longleftarrow$</span></strong>：<span class="mx">$X$</span> 紧生成且拟分离，则底空间 <span class="mx">$X(\bullet)$</span> 弱 Hausdorff；而 <span class="mx">$X$</span> 紧生成意味着 <span class="mx">$X(\bullet) \cong X$</span>（紧生成空间的 <span class="mx">$k$</span>-化就是它自己，且它在凝聚态世界里由 <span class="mx">$\underline{S} \mapsto \operatorname{Hom}(S, X)$</span> 决定），所以 <span class="mx">$X$</span> 本身弱 Hausdorff。</li></ul><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cg-wh-iff-qseparated">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cg-wh-iff-qseparated.html#e-imp.cg-wh-iff-qseparated">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cg-wh-iff-qseparated.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

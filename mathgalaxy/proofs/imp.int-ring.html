@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>商构造 + 的运算律 是整环 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：整数 ℤ + 自然数的运算律 ⟹ ℤ 是交换整环。良定义。 若 [a,b] = [a',b'] 、 [c,d] = [c',d'] （即 a + b' = a' + b 、 c + d' = c' + d ），则把两式相加并重排得 (a+c) + (b'+d') = (a'+c')…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.int-ring.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.numbers.html#proofs">数系的构造</a><span class="sep">›</span><span aria-current="page">imp.int-ring</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.int-ring</code></p>
+  <h1>商构造 + <span class="mx">$\mathbb{N}$</span> 的运算律 <span class="mx">$\implies$</span> <span class="mx">$\mathbb{Z}$</span> 是整环</h1>
+  <p class="pf-rel big"><a href="../nodes/def.int.html">整数 ℤ</a> <span class="op">+</span> <a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a> <span class="op">⟹</span> <a href="../nodes/thm.int-ring.html">ℤ 是交换整环</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.int.html">整数 ℤ</a> <span class="an-en" lang="en">Integers</span> <code>def.int</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{N} \times \mathbb{N}$</span> 上定义</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a> <span class="an-en" lang="en">Arithmetic laws for the natural numbers</span> <code>thm.nat-arith-laws</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{N} = \omega$</span> 上取 <a class="pn-xlink" data-xlink="def.nat-arith" href="#" title="def.nat-arith">自然数的加法与乘法</a> 定义的加法与乘法。则对一切 <span class="mx">$m, n, k \in \mathbb{N}$</span>：</p><div class="mx mx-d">$$0 + n = n, \qquad S(m) + n = S(m + n),$$</div><div class="mx mx-d">$$m + n = n + m, \qquad (m + n) + k = m + (n + k),$$</div><div class="mx mx-d">$$m \cdot 0 = 0, \qquad m \cdot n = n \cdot m, \qquad (m n) k = m (n k), \qquad m(n + k) = m n + m k,$$</div><p>以及<strong>消去律</strong></p><div class="mx mx-d">$$m + k = n + k \implies m = n.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.int-ring.html">ℤ 是交换整环</a> <span class="an-en" lang="en">Z is a commutative integral domain</span> <code>thm.int-ring</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{Z} = (\mathbb{N} \times \mathbb{N})/{\sim}$</span> 上取 <a class="pn-xlink" data-xlink="def.int" href="#" title="def.int">整数 ℤ</a> 定义的运算与序。则：</p><p><strong>(i)</strong> 两个运算<strong>良定义</strong>（与代表元的选取无关）；</p><p><strong>(ii)</strong> <span class="mx">$(\mathbb{Z}, +, \cdot)$</span> 是<strong>含幺交换环</strong>；</p><p><strong>(iii)</strong> <span class="mx">$\mathbb{Z}$</span> <strong>无零因子</strong>（是整环）：<span class="mx">$xy = 0 \implies x = 0$</span> 或 <span class="mx">$y = 0$</span>；</p><p><strong>(iv)</strong> <span class="mx">$\le$</span> 是全序，且与运算相容：<span class="mx">$x \le y \implies x + z \le y + z$</span>，<span class="mx">$x \le y,\ 0 \le z \implies xz \le yz$</span>；</p><p><strong>(v)</strong> <span class="mx">$n \mapsto [n, 0]$</span> 是 <span class="mx">$\mathbb{N}$</span> 到 <span class="mx">$\mathbb{Z}$</span> 的<strong>单射</strong>，保持加法、乘法与序。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>良定义。</strong> 若 <span class="mx">$[a,b] = [a',b']$</span>、<span class="mx">$[c,d] = [c',d']$</span>（即 <span class="mx">$a + b' = a' + b$</span>、<span class="mx">$c + d' = c' + d$</span>），则把两式相加并重排得 <span class="mx">$(a+c) + (b'+d') = (a'+c') + (b+d)$</span>，即加法良定义。</p><p>乘法要长一点：由 <span class="mx">$a + b' = a' + b$</span> 两边乘 <span class="mx">$c + d'$</span>、<span class="mx">$c + d' = c' + d$</span> 两边乘 <span class="mx">$a' + b$</span>，再比较两个展开式，用 <span class="mx">$\mathbb{N}$</span> 的分配律与消去律得 <span class="mx">$ac + bd + a'd' + b'c' = a'c' + b'd' + ad + bc$</span>，即 <span class="mx">$[ac+bd,\ ad+bc] = [a'c'+b'd',\ a'd'+b'c']$</span>。</p><p><strong>环公理。</strong> 逐条搬到代表元：结合、交换、分配都变成 <span class="mx">$\mathbb{N}$</span> 的对应等式（<a class="pn-xlink" data-xlink="thm.nat-arith-laws" href="#" title="thm.nat-arith-laws">自然数的运算律</a>）。零元是 <span class="mx">$[0,0]$</span>，幺元是 <span class="mx">$[1,0]$</span>，加法逆元是 <span class="mx">$-[a,b] = [b,a]$</span>（因 <span class="mx">$[a,b] + [b,a] = [a+b,\ a+b] = 0$</span>）。</p><p><strong>序。</strong> <span class="mx">$[a,b] \le [c,d] :\iff a + d \le b + c$</span> 与代表元无关（同上，两边加同一个量）；全序由 <span class="mx">$\mathbb{N}$</span> 的全序（三分）得到；相容性逐项验证。</p><p><strong>无零因子。</strong> 见节点说明里的 <span class="mx">$p q &gt; 0$</span> 论证：两个正元的积为正，故 <span class="mx">$xy = 0$</span> 迫使某个因子为 <span class="mx">$0$</span>。</p><p><strong>嵌入。</strong> <span class="mx">$n \mapsto [n,0]$</span> 显然单射，且 <span class="mx">$[m,0] + [n,0] = [m+n,0]$</span>、<span class="mx">$[m,0][n,0] = [mn,0]$</span>、<span class="mx">$[m,0] \le [n,0] \iff m \le n$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.int-ring">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.int-ring.html#e-imp.int-ring">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.numbers.html#proofs">数系的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.int-ring.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

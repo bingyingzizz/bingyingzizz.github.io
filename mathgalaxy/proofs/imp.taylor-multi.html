@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沿线段的中值定理迭代 多元 Taylor 公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：多元中值定理 ⟹ 多元 Taylor 公式。第一步：沿线段化归到一元。 令 γ(t) := a + th 、 φ(t) := f(γ(t)) ， t ∈ [0,1] 。用链式法则逐次求导可得 φ^(j)(t) = D^j f(a + th)underbrace(h, …, h)j…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.taylor-multi.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.taylor-multi</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.taylor-multi</code></p>
+  <h1>沿线段的中值定理迭代 <span class="mx">$\implies$</span> 多元 Taylor 公式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mean-value-multi.html">多元中值定理</a> <span class="an-en" lang="en">Mean Value Theorem in Several Variables</span> <code>thm.mean-value-multi</code>
+  <div class="an-stm"><p><strong>中值定理</strong>：设 <span class="mx">$f : U \to \mathbb{R}$</span> 在开集 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 上可微，<span class="mx">$a, a + h \in U$</span> 且线段 <span class="mx">$[a, a+h] \subset U$</span>。则存在 <span class="mx">$\theta \in (0, 1)$</span> 使</p><div class="mx mx-d">$$f(a + h) - f(a) = Df(a + \theta h)(h)$$</div><p><strong>中值不等式</strong>：若 <span class="mx">$f : U \to \mathbb{R}^{m}$</span> 可微，则</p><div class="mx mx-d">$$\|f(a + h) - f(a)\| \le \Bigl( \sup_{[a, a+h]} \|Df\| \Bigr) \|h\|$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> <span class="an-en" lang="en">Taylor Formula in Several Variables</span> <code>thm.taylor-multi</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 是 <span class="mx">$C^{k+1}$</span>，<span class="mx">$a \in U$</span>。则对 <span class="mx">$h$</span> 充分小，</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：沿线段化归到一元。</strong> 令 <span class="mx">$\gamma(t) := a + th$</span>、<span class="mx">$\varphi(t) := f(\gamma(t))$</span>，<span class="mx">$t \in [0,1]$</span>。用链式法则逐次求导可得</p><div class="mx mx-d">$$\varphi^{(j)}(t) = D^{j} f(a + th)\underbrace{(h, \ldots, h)}_{j \text{ 个}} \qquad (j \le k+1)$$</div><p>其中 <span class="mx">$D^{j}f$</span> 是 <span class="mx">$j$</span> 重线性型（<span class="mx">$j = 2$</span> 时即对称双线性型 <span class="mx">$D^{2}f(a)(h,h) = h^{\mathsf{T}} H_f(a) h$</span>）。</p><p><strong>第二步：一元 Taylor。</strong> 对 <span class="mx">$\varphi$</span> 在 <span class="mx">$[0,1]$</span> 上用带 Lagrange 余项的一元 Taylor 公式，存在 <span class="mx">$\theta \in (0,1)$</span> 使</p><div class="mx mx-d">$$\varphi(1) = \sum_{j=0}^{k} \frac{\varphi^{(j)}(0)}{j!} + \frac{\varphi^{(k+1)}(\theta)}{(k+1)!}$$</div><p><strong>第三步：展开成多重指标。</strong> 把 <span class="mx">$D^{j}f(a)(h, \ldots, h)$</span> 按多重指标展开：<span class="mx">$j$</span> 重线性型在 <span class="mx">$(h, \ldots, h)$</span> 上的取值是</p><div class="mx mx-d">$$\sum_{|\alpha| = j} \binom{j}{\alpha} D^{\alpha} f(a)\, h^{\alpha} = j! \sum_{|\alpha| = j} \frac{D^{\alpha} f(a)}{\alpha!} h^{\alpha}$$</div><p>代入第二步即得节点里写的形式（余项同样按 <span class="mx">$|\alpha| = k+1$</span> 展开）。</p><p><strong>第四步：估计余项。</strong> 余项每项含 <span class="mx">$k+1$</span> 个 <span class="mx">$h$</span> 的分量，且 <span class="mx">$D^{\alpha}f$</span> 在有界闭球上连续（故有界），于是 <span class="mx">$|R_k(h)| \le C\|h\|^{k+1} = O(\|h\|^{k+1})$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 关键在第 3 步：<strong><span class="mx">$j$</span> 重线性型与多重指标导数之间差一个组合系数 <span class="mx">$j!/\alpha!$</span></strong> —— 这个系数正是把「<span class="mx">$D^{j}f$</span> 是一个多线性型」翻译成「<span class="mx">$\sum_{|\alpha|\le k}\frac{D^{\alpha}f}{\alpha!}h^{\alpha}$</span>」的桥梁。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.taylor-multi">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.taylor-multi.html#e-imp.taylor-multi">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.taylor-multi.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

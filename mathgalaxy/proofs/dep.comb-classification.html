@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分类定理第二步由组合归类引理承载 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：曲面的组合分类引理 ⟹ 闭曲面分类定理。分类定理分三步：(1) Radó 三角剖分；(2) 任意三角剖分经有限步操作化成标准形；(3) 标准形上读不变量。第二步的精确陈述、允许的操作清单与不变量保持性都放在 lem.combinatorial-classification-surf…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.comb-classification.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.surfaces.html#proofs">曲面的地形</a><span class="sep">›</span><span aria-current="page">dep.comb-classification</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.comb-classification</code> · <span class="sk">skeleton</span></p>
+  <h1>分类定理第二步由组合归类引理承载</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.combinatorial-classification-surfaces.html">曲面的组合分类引理</a> <span class="op">⟹</span> <a href="../nodes/thm.classification-surfaces.html">闭曲面分类定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.combinatorial-classification-surfaces.html">曲面的组合分类引理</a> <span class="an-en" lang="en">Combinatorial classification lemma</span> <code>lem.combinatorial-classification-surfaces</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是有限的连通三角剖分闭曲面。则存在有限步「组合操作」，把 <span class="mx">$K$</span> 化成下列标准形之一：</p><p>• 可定向：<span class="mx">$4g$</span> 边形，边界词 <span class="mx">$a_{1}b_{1}a_{1}^{-1}b_{1}^{-1}\cdots a_{g}b_{g}a_{g}^{-1}b_{g}^{-1}$</span>（<span class="mx">$g\ge0$</span>）；</p><p>• 不可定向：<span class="mx">$2k$</span> 边形，边界词 <span class="mx">$c_{1}c_{1}\cdots c_{k}c_{k}$</span>（<span class="mx">$k\ge1$</span>）。</p><p>操作包括：沿一条边剪开再粘（切-粘）、<span class="mx">$2$</span>–<span class="mx">$2$</span> 翻边、删除单边三角形、顶点归约。标准形由（可定向性，<span class="mx">$\chi$</span>）唯一确定。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.classification-surfaces.html">闭曲面分类定理</a> <span class="an-en" lang="en">Classification of closed surfaces</span> <code>thm.classification-surfaces</code>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是<strong>闭曲面</strong>（<a class="pn-xlink" data-xlink="def.closed-surface" href="#" title="def.closed-surface">闭曲面</a>）。则 <span class="mx">$S$</span> 同胚于下列之一，且这些互不同胚：</p><ul><li><strong>球面</strong> <span class="mx">$S^{2}$</span>；</li><li><span class="mx">$g$</span> 个<strong>环面</strong>的连通和 <span class="mx">$T^{2}\#\cdots\# T^{2}$</span>（<span class="mx">$g \ge 1$</span>），这叫<strong>可定向</strong>闭曲面，亏格 <span class="mx">$g$</span>；</li><li><span class="mx">$k$</span> 个<strong>射影平面</strong>的连通和 <span class="mx">$\mathbb{RP}^{2}\#\cdots\# \mathbb{RP}^{2}$</span>（<span class="mx">$k \ge 1$</span>），这叫<strong>不可定向</strong>闭曲面，不可定向亏格 <span class="mx">$k$</span>。</li></ul><p>并且两族互不重合：可定向与不可定向的闭曲面（除球面外）永不<strong>同胚</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>分类定理分三步：(1) Radó 三角剖分；(2) 任意三角剖分经有限步操作化成标准形；(3) 标准形上读不变量。第二步的精确陈述、允许的操作清单与不变量保持性都放在 <a class="pn-xlink" data-xlink="lem.combinatorial-classification-surfaces" href="#" title="lem.combinatorial-classification-surfaces">曲面的组合分类引理</a> 里，定理的证明在此直接引用，不重复组合论证。该引理本身仍标 skeleton（缺口是归约操作的有限性与不变量保持），所以这条边记录的是「定理依赖引理」，不是「引理已证完」。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>分类定理第二步（组合归类）的精确陈述与证明缺口现在由本节点承载；分类定理的证明引用它，而不是把整段组合论证塞进注里。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.comb-classification">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.classification-surfaces.html#e-dep.comb-classification">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.surfaces.html#proofs">曲面的地形 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.comb-classification.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.ls-premeasure · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：预测度 + 基本类 ⟹ F 给出的预测度。证明。 记 A 为有限不交并 bigsqcupj=1^n(aj, bj] 全体， μ0(bigsqcupj(aj,bj]) := ∑j(F(bj)-F(aj)) 。 良定义：半开区间的不交并分解，本质上就是把端点排成一串 a1 &lt; b1 ≤…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ls-premeasure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.ls-premeasure</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ls-premeasure</code></p>
+  <h1><a href="../nodes/def.premeasure.html">预测度</a> <span class="op">+</span> <a href="../nodes/def.fundamental-class.html">基本类</a> <span class="op">⟹</span> <a href="../nodes/prop.ls-premeasure.html">F 给出的预测度</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.premeasure.html">预测度</a> <span class="op">+</span> <a href="../nodes/def.fundamental-class.html">基本类</a> <span class="op">⟹</span> <a href="../nodes/prop.ls-premeasure.html">F 给出的预测度</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.premeasure.html">预测度</a> <span class="an-en" lang="en">Premeasure</span> <code>def.premeasure</code>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{M}$</span> 只是一个<strong>环</strong>（不必是 <span class="mx">$\sigma$</span>代数），而 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> 仍满足测度的两条：</p><div class="mx mx-d">$$\mu(\emptyset) = 0, \quad E_j \cap E_k = \emptyset\ (j \ne k),\ \bigcup_j E_j \in \mathcal{M} \implies \mu\Bigl(\bigcup_j E_j\Bigr) = \sum_j \mu(E_j)$$</div><p>则称 <span class="mx">$\mu$</span> 是 <span class="mx">$\mathcal{M}$</span> 上的<strong>预测度</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.fundamental-class.html">基本类</a> <span class="an-en" lang="en">Fundamental class</span> <code>def.fundamental-class</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是集合，<span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span>。<span class="mx">$\mathfrak{A}$</span> 是 <span class="mx">$X$</span> 上的一个<strong>基本类</strong>，当且仅当</p><ul><li>对<strong>交</strong>封闭：<span class="mx">$A, B \in \mathfrak{A} \implies A \cap B \in \mathfrak{A}$</span></li><li>差可以拆开：<span class="mx">$A, B \in \mathfrak{A} \implies A \setminus B$</span> 是 <span class="mx">$\mathfrak{A}$</span> 中<strong>有限多个两两不交集合之并</strong></li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ls-premeasure.html">F 给出的预测度</a> <span class="an-en" lang="en">The premeasure given by a monotone function</span> <code>prop.ls-premeasure</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span> 是<strong>递增</strong>且<strong>右连续</strong>的函数。在半开区间的全体上定义</p><div class="mx mx-d">$$\mu_0( (a, b] ) = F(b) - F(a)$$</div><p>（并规定 <span class="mx">$\mu _{0}(\emptyset ) = 0$</span>，扩充到由这些区间做有限不交并得到的<strong>环</strong> <span class="mx">$\mathfrak{A}$</span> 上（它不含 <span class="mx">$\mathbb{R}$</span>、对补集不封闭 —— 是环不是代数）。）则 <span class="mx">$\mu _{0}$</span> 是 <span class="mx">$\mathfrak{A}$</span> 上的一个<strong>预测度</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记 <span class="mx">$\mathfrak{A}$</span> 为有限不交并 <span class="mx">$\bigsqcup_{j=1}^{n}(a_{j}, b_{j}]$</span> 全体，<span class="mx">$\mu_{0}\bigl(\bigsqcup_{j}(a_{j},b_{j}]\bigr) := \sum_{j}\bigl(F(b_{j})-F(a_{j})\bigr)$</span>。</p><ul><li><strong>良定义</strong>：半开区间的不交并分解，本质上就是把端点排成一串 <span class="mx">$a_{1} &lt; b_{1} \le a_{2} &lt; \cdots$</span>；把两种分解细化到公共细分，用 <span class="mx">$F$</span> 的值在端点上的 telescoping 求和即可看出 <span class="mx">$\mu_{0}$</span> 与分解无关 ✓；空并给 <span class="mx">$\mu_{0}(\emptyset) = 0$</span> ✓。</li><li><strong>有限可加</strong>：把两个不交并拼起来直接相加 ✓。</li><li><strong>可数可加（右连续在这里上场）</strong>：设 <span class="mx">$(a, b] = \bigsqcup_{j \ge 1}(a_{j}, b_{j}]$</span>。</li></ul><p><strong><span class="mx">$\ge$</span></strong>：对每个 <span class="mx">$n$</span> 有 <span class="mx">$(a,b] \supseteq \bigsqcup_{j \le n}(a_{j},b_{j}]$</span>，由递增性 <span class="mx">$F(b)-F(a) \ge \sum_{j \le n}\bigl(F(b_{j})-F(a_{j})\bigr)$</span>，令 <span class="mx">$n \to \infty$</span> ✓； <strong><span class="mx">$\le$</span></strong>：给 <span class="mx">$\varepsilon &gt; 0$</span>。</p><p><strong>右连续</strong>给每个 <span class="mx">$j$</span> 一个 <span class="mx">$c_{j} &gt; b_{j}$</span> 使 <span class="mx">$F(c_{j}) &lt; F(b_{j}) + \varepsilon 2^{-j}$</span>；</p><p>再用右连续取 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$F(a+\delta) &lt; F(a) + \varepsilon$</span>。</p><p>开区间族 <span class="mx">$\{(a_{j}, c_{j})\}$</span> 覆盖紧集 <span class="mx">$[a+\delta, b]$</span>，抽有限子覆盖并按端点排序相加，得</p><div class="mx mx-d">$$F(b) - F(a) \le 2\varepsilon + \sum_{j}\bigl(F(b_{j}) - F(a_{j})\bigr),$$</div><p>令 <span class="mx">$\varepsilon \to 0$</span> 即得 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ls-premeasure">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ls-premeasure.html#e-imp.ls-premeasure">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ls-premeasure.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

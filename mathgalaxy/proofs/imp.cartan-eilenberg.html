@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cartan-eilenberg · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：内射模 + 谱序列 + 双复形 + 阿贝尔范畴 ⟹ Cartan–Eilenberg 分解。构造上保证「行和列都是内射消解」—— 这正是 Cartan–Eilenberg 分解给出的东西。 「 H^p 那一层也是内射消解」是关键的额外要求：只要求每列是内射消解还不够（那样第二条谱序…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cartan-eilenberg.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.cartan-eilenberg</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cartan-eilenberg</code></p>
+  <h1><a href="../nodes/def.injective-module.html">内射模</a> <span class="op">+</span> <a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">+</span> <a href="../nodes/def.bicomplex.html">双复形</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/lem.cartan-eilenberg.html">Cartan–Eilenberg 分解</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.injective-module.html">内射模</a> <span class="op">+</span> <a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">+</span> <a href="../nodes/def.bicomplex.html">双复形</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/lem.cartan-eilenberg.html">Cartan–Eilenberg 分解</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.injective-module.html">内射模</a> <span class="an-en" lang="en">Injective Module</span> <code>def.injective-module</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环。左 <span class="mx">$R$</span>-模 <span class="mx">$I$</span> 叫<strong>内射的</strong>（injective），如果对每个单射 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$A \to I$</span>，都存在（一般<strong>不唯一</strong>）<span class="mx">$R$</span>-线性映射 <span class="mx">$B \to I$</span> 使下图交换：</p><div class="mx mx-d">$$\begin{array}{ccc} A &amp; \subseteq &amp; B \\[2pt] {\scriptstyle f}\downarrow &amp; &amp; \downarrow{\scriptstyle \exists\, \widetilde{f}} \\[2pt] I &amp; = &amp; I \end{array}$$</div><p>等价说法（对偶于投射对象）：函子 <span class="mx">$\operatorname{Hom}_{R}(-, I)$</span> 把单射送到<strong>满射</strong>，即它正合。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="an-en" lang="en">Spectral sequence</span> <code>def.spectral-sequence</code>
+  <div class="an-stm"><p><strong>谱序列</strong>由两部分组成：</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bicomplex.html">双复形</a> <span class="an-en" lang="en">Bicomplex</span> <code>def.bicomplex</code>
+  <div class="an-stm"><p>加法范畴里的<strong>双复形</strong>就是<strong>复形的复形</strong>：即 <span class="mx">$(\mathbb{Z}, \preceq)^{2}$</span> 上的图 <span class="mx">$(K^{p,q}, d^{p,q}, d'^{p,q})$</span>，使对一切 <span class="mx">$p, q$</span></p><div class="mx mx-d">$$d^{p+1,q} \circ d^{p,q} = 0, \qquad d'^{p,q+1} \circ d'^{p,q} = 0, \qquad d'^{p+1,q} \circ d^{p,q} = d^{p,q+1} \circ d'^{p,q}.$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="an-en" lang="en">Abelian category</span> <code>def.abelian-category</code>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.cartan-eilenberg.html">Cartan–Eilenberg 分解</a> <span class="an-en" lang="en">Cartan-Eilenberg</span> <code>lem.cartan-eilenberg</code>
+  <div class="an-stm"><p>设 <span class="mx">$K^{\bullet}$</span> 是阿贝尔范畴中的<strong>下有界</strong>复形。则存在下有界<strong>双复形</strong> <span class="mx">$I^{\bullet,\bullet}$</span>（即 <span class="mx">$I^{p,q} = 0$</span> 对 <span class="mx">$q &lt; 0$</span>）与复形态射 <span class="mx">$K^{\bullet} \to I^{\bullet,0}$</span>，使得</p><ul><li>每个 <span class="mx">$K^{p} \to I^{p,\bullet}$</span> 是<strong>内射消解</strong>；</li><li>每个 <span class="mx">$H^{p}(K^{\bullet}) \to H^{p}(I^{\bullet,\bullet})$</span> 也是<strong>内射消解</strong>。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>构造上保证「行和列都是内射消解」—— 这正是 Cartan–Eilenberg 分解给出的东西。</p><p><strong>「<span class="mx">$H^{p}$</span> 那一层也是内射消解」是关键的额外要求</strong>：只要求每列是内射消解还不够（那样第二条谱序列会退化）；要求上同调层也是内射消解，才能让两条过滤都读到完整信息。</p><p>⭐ <strong>用在哪</strong>：推导「两个导出函子的复合 = 谱序列」（Grothendieck 谱序列）、以及导出范畴里「有界下有界复形可以换成分解」的标准论证，都要先有这条。</p><p><strong>构造（归纳 + 马蹄引理）。</strong> 记 <span class="mx">$Z^{p} := \ker d^{p}$</span>、<span class="mx">$B^{p} := \operatorname{im} d^{p-1}$</span>，于是每个 <span class="mx">$p$</span> 有两条短正合列</p><div class="mx mx-d">$$0 \to Z^{p} \to K^{p} \to B^{p+1} \to 0, \qquad 0 \to B^{p} \to Z^{p} \to H^{p}(K^{\bullet}) \to 0 .$$</div><ul><li>对<strong>大序数/整个复形同时</strong>取内射消解：先取 <span class="mx">$K^{p}$</span> 的内射消解 <span class="mx">$I^{p,\bullet}$</span>，再用<strong>马蹄引理</strong>（horseshoe lemma）把它与 <span class="mx">$B^{p+1}$</span>、<span class="mx">$Z^{p}$</span> 的消解拼起来 —— 因为 <span class="mx">$B^{p+1}$</span> 与 <span class="mx">$Z^{p}$</span> 的消解可以从 <span class="mx">$K^{p}$</span> 的消解里「切」出来；</li><li>两条正合列各用一次马蹄引理，就能保证<strong>同时</strong>满足两个要求：每个 <span class="mx">$K^{p} \to I^{p,\bullet}$</span> 是内射消解，且每个 <span class="mx">$H^{p}(K^{\bullet}) \to H^{p}(I^{\bullet,\bullet})$</span> 也是内射消解（后者靠第二条正合列与「分次内射」的逐层内射性）；</li><li>下有界：从最小的 <span class="mx">$p$</span> 起递推，<span class="mx">$q &lt; 0$</span> 的层取 <span class="mx">$0$</span>。</li></ul><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cartan-eilenberg">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.cartan-eilenberg.html#e-imp.cartan-eilenberg">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cartan-eilenberg.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

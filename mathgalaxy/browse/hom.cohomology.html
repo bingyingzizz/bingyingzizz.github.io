@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同调与正合列（Homology and Exact Sequences）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="同调与正合列 / Homology and Exact Sequences：8 个概念。造出「把复形读成不变量」这件事：同调 → 上同调函子 → 长正合列 → 拟同构与零调 → 内射对象。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.cohomology.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">同调与正合列</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>同调与正合列 <span lang="en">Homology and Exact Sequences</span></h1>
+  <p class="lede">造出「把复形读成不变量」这件事：同调 → 上同调函子 → 长正合列 → 拟同构与零调 → 内射对象。</p>
+  <p class="at-meta"><code>hom.cohomology</code> · 8 个概念 concepts · 3 个证明页 proof pages ·
+    <a href="../#c=hom.cohomology">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.cohomology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cohomology.html">同调</a><span class="an-en" lang="en">Cohomology</span><code>def.cohomology</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$K$</span> 是 <span class="mx">$\mathcal{A}$</span> 中的上链复形。<span class="mx">$K$</span> 的<strong>第 <span class="mx">$n$</span> 阶同调</strong>是</p><div class="mx mx-d">$$H^{n}(K) \;:=\; Z^{n}(K) \big/ B^{n}(K) \;=\; \ker d^{n} \big/ \operatorname{im} d^{n-1}$$</div><p>其中 <span class="mx">$Z^{n}(K) := \ker d^{n}$</span> 是<strong>上闭链</strong>群、<span class="mx">$B^{n}(K) := \operatorname{im} d^{n-1}$</span> 是<strong>上边缘</strong>群（见 <a class="pn-xlink" data-xlink="def.cycle" href="#" title="def.cycle">闭链</a>、<a class="pn-xlink" data-xlink="def.boundary" href="#" title="def.boundary">边缘</a>）；由 <span class="mx">$d^{2} = 0$</span> 得 <span class="mx">$B^{n} \subseteq Z^{n}$</span>，商才有意义。</p><p>链复形 <span class="mx">$K_{n}$</span> 的第 <span class="mx">$n$</span> 阶同调取它在 <span class="mx">$\mathcal{A}^{\mathrm{op}}$</span> 中的 <span class="mx">$(1-n)$</span> 阶上同调。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.cycle.html">闭链</a> · <a href="../nodes/def.boundary.html">边缘</a> · <a href="../nodes/def.cochain-complex.html">上链复形</a> · <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a></p>
+</li>
+<li class="an" id="def.cohomological-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cohomological-functor.html">上同调函子</a><span class="an-en" lang="en">Cohomological functor</span><code>def.cohomological-functor</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是加法范畴、<span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴。函子 <span class="mx">$F : \mathbf{K}(\mathcal{C}) \to \mathcal{A}$</span> 叫<strong>上同调函子</strong>，如果对每个导出三角 <span class="mx">$K \to L \to M \to K[1]$</span>，序列</p><div class="mx mx-d">$$FK \longrightarrow FL \longrightarrow FM$$</div><p>正合。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cohomology.html">同调</a> · <a href="../nodes/def.distinguished-triangle.html">导出三角</a></p>
+</li>
+<li class="an" id="def.cohomology-class">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cohomology-class.html">上同调类</a><span class="an-en" lang="en">Cohomology Class</span><code>def.cohomology-class</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：同调群 <span class="mx">$H^{n} = Z^{n}/B^{n}$</span> 的<strong>元素</strong>。它是同调代数里真正被搬运、被比较的对象 —— 定理说得再好，最后总是落在一句「这两个上同调类相等」。</p><p>设 <span class="mx">$K$</span> 是复形。对闭链 <span class="mx">$z \in Z^{n}(K)$</span>，它在商里的像</p><div class="mx mx-d">$$[z] := z + B^{n}(K) \in H^{n}(K)$$</div><p>叫 <span class="mx">$z$</span> 的<strong>上同调类</strong>（cohomology class），<span class="mx">$z$</span> 叫它的<strong>代表</strong>（representative）。</p><p><strong>相等判据</strong>：<span class="mx">$[z] = [z']$</span> <span class="mx">$\iff$</span> <span class="mx">$z - z' \in B^{n}(K)$</span>，即两者相差一个<strong>上边缘</strong>。特别地</p><div class="mx mx-d">$$[z] = 0 \iff z \ \text{是上边缘} .$$</div><p>所以「<span class="mx">$H^{n} = 0$</span>」这句话的完整意思是：<strong>每个闭链都恰当</strong>（每个上同调类都是零类）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cohomology.html">同调</a> · <a href="../nodes/def.cycle.html">闭链</a> · <a href="../nodes/def.boundary.html">边缘</a></p>
+</li>
+<li class="an" id="def.quasi-iso">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quasi-iso.html">拟同构</a><span class="an-en" lang="en">Quasi-isomorphism</span><code>def.quasi-iso</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>复形态射 <span class="mx">$f : K \to L$</span> 叫<strong>拟同构</strong>，如果对每个 <span class="mx">$n$</span>，<span class="mx">$H^{n}(f)$</span> 都是同构。复形 <span class="mx">$K$</span> 叫<strong>零调的</strong>，如果 <span class="mx">$H^{n}(K) = 0$</span> 对所有 <span class="mx">$n$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cohomology.html">同调</a></p>
+</li>
+<li class="an" id="prop.cohomology-exact-sequence">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cohomology-exact-sequence.html">同调的短正合列</a><span class="an-en" lang="en">Short exact sequence in cohomology</span><code>prop.cohomology-exact-sequence</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是复形。则对每个 <span class="mx">$k$</span> 有正合列</p><div class="mx mx-d">$$0 \longrightarrow H^{k}(K) \longrightarrow \operatorname{coker} d^{k-1} \longrightarrow \ker d^{k+1} \longrightarrow H^{k+1}(K) \longrightarrow 0$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.cochain-complex.html">上链复形</a> + <a href="../nodes/def.cohomology.html">同调</a> + <a href="../nodes/def.image.html">像 / 余像</a> <a class="pf" href="../proofs/imp.cohomology-exact-sequence.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a></p>
+</li>
+<li class="an" id="prop.injective-criterion">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.injective-criterion.html">内射对象的判据</a><span class="an-en" lang="en">Injective criterion</span><code>prop.injective-criterion</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$I \in \mathcal{A}$</span>。下列等价：</p><ol><li value="1"><span class="mx">$I$</span> 是<strong>内射对象</strong>；</li><li value="2">每个单态射 <span class="mx">$I \rightarrowtail M$</span> 都有<strong>收缩</strong> <span class="mx">$M \to I$</span>；</li><li value="3">函子 <span class="mx">$\operatorname{Hom}_{\mathcal{A}}(-, I)$</span> <strong>正合</strong>；</li><li value="4">每个短正合列 <span class="mx">$0 \to I \to M \to M'' \to 0$</span> 都<strong>分裂</strong>。</li></ol><p>进一步：若 <span class="mx">$0 \to M' \to M \to M'' \to 0$</span> 正合且 <span class="mx">$M'$</span> 内射，则</p><p><span class="mx">$M$</span> <strong>内射</strong> <span class="mx">$\iff M\prime\prime$</span> <strong>内射</strong></p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> + <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> + <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> + <a href="../nodes/def.adjoint.html">伴随函子</a> + <a href="../nodes/thm.snake-lemma.html">蛇引理</a> + <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <a class="pf" href="../proofs/imp.injective-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> · <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> · <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="def.resolution">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.resolution.html">消解</a><span class="an-en" lang="en">Resolution</span><code>def.resolution</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : K^{\bullet} \to L^{\bullet}$</span> 是复形之间的<strong>拟同构</strong>，就说 <span class="mx">$L^{\bullet}$</span> 是 <span class="mx">$K^{\bullet}$</span> 的一个<strong>右消解</strong>（right resolution，也叫 replacement）；若每个 <span class="mx">$L^{n}$</span> 都是<strong>内射</strong>对象，就叫<strong>内射消解</strong>。</p><p>把箭头反过来（即到 <span class="mx">$\mathcal{A}^{\mathrm{op}}$</span> 里去取同样的定义），得到<strong>左消解</strong>；若每个 <span class="mx">$L^{n}$</span> 都是<strong>投射</strong>对象，就叫<strong>投射消解</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quasi-iso.html">拟同构</a> · <a href="../nodes/def.right-derived-functor.html">右导出函子</a></p>
+</li>
+<li class="an" id="thm.long-exact">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.long-exact.html">长正合列</a><span class="an-en" lang="en">Long exact sequence</span><code>thm.long-exact</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$0 \to K \to L \to M \to 0$</span> 是复形的短正合列。则存在<strong>长正合列</strong></p><div class="mx mx-d">$$\cdots \to H^{n}(K) \to H^{n}(L) \to H^{n}(M) \xrightarrow{\ \delta\ } H^{n+1}(K) \to \cdots$$</div><p>其中 <span class="mx">$\delta$</span> 叫<strong>连接同态</strong>。</p><p>推论：<span class="mx">$H^{n} : \mathbf{K}(\mathcal{A}) \to \mathcal{A}$</span> 是<strong>上同调函子</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.distinguished-triangle.html">导出三角</a> + <a href="../nodes/def.cohomology.html">同调</a> + <a href="../nodes/prop.triangle-rotation.html">三角的旋转与延拓</a> <a class="pf" href="../proofs/imp.long-exact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cohomological-functor.html">上同调函子</a> · <a href="../nodes/def.cohomology.html">同调</a> · <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">3</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.long-exact.html">imp.long-exact</a> <span class="pf-rel"><a href="../nodes/def.distinguished-triangle.html">导出三角</a> <span class="op">+</span> <a href="../nodes/def.cohomology.html">同调</a> <span class="op">+</span> <a href="../nodes/prop.triangle-rotation.html">三角的旋转与延拓</a> <span class="op">⟹</span> <a href="../nodes/thm.long-exact.html">长正合列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.injective-criterion.html">imp.injective-criterion</a> <span class="pf-rel"><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">+</span> <a href="../nodes/thm.snake-lemma.html">蛇引理</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">⟹</span> <a href="../nodes/prop.injective-criterion.html">内射对象的判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cohomology-exact-sequence.html">imp.cohomology-exact-sequence</a> <span class="pf-rel"><a href="../nodes/def.cochain-complex.html">上链复形</a> <span class="op">+</span> <a href="../nodes/def.cohomology.html">同调</a> <span class="op">+</span> <a href="../nodes/def.image.html">像 / 余像</a> <span class="op">⟹</span> <a href="../nodes/prop.cohomology-exact-sequence.html">同调的短正合列</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="hom.complex.html">← 复形与导出三角</a><a href="./">目录 Atlas</a><a href="hom.spectral.html">过滤与谱序列 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

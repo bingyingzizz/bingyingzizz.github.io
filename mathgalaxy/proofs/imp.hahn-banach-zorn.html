@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zorn 引理：把延拓推到整个空间 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Zorn 引理 ⟹ Hahn–Banach 定理。考虑所有「 g 定义在子空间 N⊇ M 上、线性、 g|M=f 、 g≤ p 于 N 」的 g ，按延拓关系排序。任一全序子族的并仍是同类对象（定义域取并，线性与 g≤ p 逐点验证），故由 lem.zorn 取得极大元 F 。若…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.hahn-banach-zorn.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.hahn-banach-zorn</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.hahn-banach-zorn</code></p>
+  <h1>Zorn 引理：把延拓推到整个空间</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.hahn-banach.html">Hahn–Banach 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="an-en" lang="en">Zorn's Lemma</span> <code>lem.zorn</code>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<strong>非空</strong>偏序集。若 <span class="mx">$P$</span> 的每个链在 <span class="mx">$P$</span> 中都有上界，则 <span class="mx">$P$</span> 有<strong>极大元</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hahn-banach.html">Hahn–Banach 定理</a> <span class="an-en" lang="en">Hahn–Banach</span> <code>thm.hahn-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>实</strong>向量空间，<span class="mx">$p : X \to \mathbb{R}$</span> 是<strong>次线性</strong>的（<span class="mx">$p(x + y) \le p(x) + p(y)$</span>，且 <span class="mx">$p(tx) = t\,p(x)$</span> 对 <span class="mx">$t \ge 0$</span>），<span class="mx">$M \subseteq X$</span> 是子空间，<span class="mx">$f : M \to \mathbb{R}$</span> 线性且满足 <span class="mx">$f \le p$</span> 于 <span class="mx">$M$</span>。则存在线性 <span class="mx">$F : X \to \mathbb{R}$</span> 使 <span class="mx">$F|_M = f$</span> 且 <span class="mx">$F \le p$</span>。</p><p><strong>保范延拓（推论）</strong>：设 <span class="mx">$X$</span> 是赋范空间，<span class="mx">$M \subseteq X$</span> 子空间，<span class="mx">$\varphi \in M^{*}$</span>。则存在 <span class="mx">$\Phi \in X^{*}$</span> 使 <span class="mx">$\Phi|_M = \varphi$</span> 且 <span class="mx">$\|\Phi\| = \|\varphi\|$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>考虑所有「<span class="mx">$g$</span> 定义在子空间 <span class="mx">$N\supseteq M$</span> 上、线性、<span class="mx">$g|_{M}=f$</span>、<span class="mx">$g\le p$</span> 于 <span class="mx">$N$</span>」的 <span class="mx">$g$</span>，按延拓关系排序。任一全序子族的并仍是同类对象（定义域取并，线性与 <span class="mx">$g\le p$</span> 逐点验证），故由 <a class="pn-xlink" data-xlink="lem.zorn" href="#" title="lem.zorn">Zorn 引理</a> 取得极大元 <span class="mx">$F$</span>。若 <span class="mx">$\operatorname{dom}F\ne X$</span>，取 <span class="mx">$x_{0}\notin\operatorname{dom}F$</span>，用一维延拓引理把 <span class="mx">$F$</span> 再延一步，与极大性矛盾；故 <span class="mx">$F$</span> 定义在整个 <span class="mx">$X$</span> 上且 <span class="mx">$F\le p$</span>。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.hahn-banach-zorn">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.hahn-banach.html#e-imp.hahn-banach-zorn">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.hahn-banach-zorn.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

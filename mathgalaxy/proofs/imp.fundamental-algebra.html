@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最值定理 + 复数的 次方根 + 因式定理 代数基本定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：最值定理 + 因式定理与根 ⟹ 代数基本定理。设 p(z) = an z^n + ⋯ + a0 ， n ≥ 1 ， an ≠ 0 。 在某个闭圆盘上取到最小模：由 |p(z)| ≥ |an||z|^n - ∑k &lt; n |ak||z|^k ，当 |z| → ∞ 时 |p(z)| →…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fundamental-algebra.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解</a><span class="sep">›</span><span aria-current="page">imp.fundamental-algebra</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fundamental-algebra</code></p>
+  <h1>最值定理 + 复数的 <span class="mx">$k$</span> 次方根 + 因式定理 <span class="mx">$\implies$</span> 代数基本定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.evt.html">最值定理</a> <span class="op">+</span> <a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <span class="op">⟹</span> <a href="../nodes/thm.fundamental-algebra.html">代数基本定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.evt.html">最值定理</a> <span class="an-en" lang="en">Extreme value theorem</span> <code>thm.evt</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>非空</strong>的紧度量空间，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> <strong>取到</strong>最大值与最小值：存在 <span class="mx">$x_{\min}, x_{\max} \in X$</span>，使对一切 <span class="mx">$x \in X$</span> 有</p><div class="mx mx-d">$$f(x_{\min}) \le f(x) \le f(x_{\max})$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <span class="an-en" lang="en">Factor theorem and roots</span> <code>thm.factor-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in K[x]$</span>、<span class="mx">$a \in K$</span>。则</p><div class="mx mx-d">$$f(a) = 0 \iff (x - a) \text{ divides } f \ \text{ in } K[x]$$</div><p>即：存在 <span class="mx">$h \in K[x]$</span> 使 <span class="mx">$f = (x - a)\,h$</span>。此时称 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>根</strong>（零点）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fundamental-algebra.html">代数基本定理</a> <span class="an-en" lang="en">Fundamental theorem of algebra</span> <code>thm.fundamental-algebra</code>
+  <div class="an-stm"><p>每个次数 <span class="mx">$\ge 1$</span> 的复系数多项式 <span class="mx">$p \in \mathbb{C}[z]$</span> 都有复根。等价地：</p><ul><li><span class="mx">$\mathbb{C}$</span> 是<strong>代数闭域</strong>：<span class="mx">$\mathbb{C}[z]$</span> 中不可约多项式恰好是那些一次多项式；</li><li>每个 <span class="mx">$p \ne 0$</span> 都可以唯一地写成</li></ul><div class="mx mx-d">$$p(z) = c\,(z - z_1)^{e_1} \cdots (z - z_m)^{e_m}, \qquad c \in \mathbb{C}^{\times}$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$p(z) = a_n z^{n} + \cdots + a_0$</span>，<span class="mx">$n \ge 1$</span>，<span class="mx">$a_n \ne 0$</span>。</p><ol><li value="1"><strong>在某个闭圆盘上取到最小模</strong>：由 <span class="mx">$|p(z)| \ge |a_n||z|^{n} - \sum_{k &lt; n} |a_k||z|^{k}$</span>，当 <span class="mx">$|z| \to \infty$</span> 时 <span class="mx">$|p(z)| \to +\infty$</span>；</li></ol><p>特别地存在 <span class="mx">$R$</span> 使 <span class="mx">$|z| &gt; R$</span> 时 <span class="mx">$|p(z)| &gt; |p(0)|$</span>。</p><p>于是 <span class="mx">$z \mapsto |p(z)|$</span> 在紧集 <span class="mx">$\{|z| \le R\}$</span> 上取到最小值（<strong>最值定理</strong>，用到 <span class="mx">$\mathbb{R}$</span> 的完备性 + 紧性），而它在盘外不可能更小。</p><p>记最小值点为 <span class="mx">$z_0$</span>，<span class="mx">$m := |p(z_0)|$</span>。</p><ol><li value="2"><strong>若 <span class="mx">$m &gt; 0$</span> 则矛盾</strong>：记 <span class="mx">$w := z - z_0$</span>，把 <span class="mx">$p$</span> 在 <span class="mx">$z_0$</span> 处展开成 <span class="mx">$w$</span> 的多项式：</li></ol><div class="mx mx-d">$$p(z_0 + w) = p(z_0) + c_k w^{k} + O(w^{k+1}), \qquad c_k \ne 0, \ k \ge 1$$</div><p>（<span class="mx">$k$</span> 是第一个非零项的阶。）取 <span class="mx">$w = t\,\zeta$</span>，其中 <span class="mx">$\zeta$</span> 是 <span class="mx">$-p(z_0)/c_k$</span> 的一个 <span class="mx">$k$</span> 次方根、<span class="mx">$t &gt; 0$</span> 很小。由<strong>复数开 <span class="mx">$k$</span> 次方</strong>，这样的 <span class="mx">$\zeta$</span> 总存在。于是 <span class="mx">$c_k w^{k} = c_k t^{k}\zeta^{k} = -t^{k}p(z_0)$</span>，代回展开式得</p><div class="mx mx-d">$$p(z_0 + t\zeta) = p(z_0)(1 - t^{k}) + O(t^{k+1}) .$$</div><p>取模方（<span class="mx">$0 &lt; t &lt; 1$</span> 时 <span class="mx">$|1 - t^{k}| = 1 - t^{k}$</span>）：</p><div class="mx mx-d">$$|p(z_0 + t\zeta)|^{2} = |p(z_0)|^{2}\bigl( 1 - 2t^{k} + O(t^{k+1}) \bigr) &lt; |p(z_0)|^{2}$$</div><p>对充分小的 <span class="mx">$t$</span> 成立（<span class="mx">$m = |p(z_0)| &gt; 0$</span>，故 <span class="mx">$-2t^{k}m^{2}$</span> 压过 <span class="mx">$O(t^{k+1})$</span>），与 <span class="mx">$z_0$</span> 的最小性矛盾。</p><ol><li value="3">故 <span class="mx">$m = 0$</span>，即 <span class="mx">$p(z_0) = 0$</span>：<span class="mx">$p$</span> 有根。</li><li value="4"><strong>归纳得完全分解</strong>：由因式定理 <span class="mx">$p = (z - z_0) p_1$</span>，<span class="mx">$\deg p_1 = n - 1$</span>，对 <span class="mx">$p_1$</span> 重复第 1–3 步，<span class="mx">$n$</span> 步之后 <span class="mx">$p$</span> 分解成 <span class="mx">$n$</span> 个一次因子之积（常数因子提到最前）。</li><li value="5"><strong>唯一性</strong>：由 <span class="mx">$K[x]$</span> 是唯一分解整环（同一次序与常数因子之外唯一），也由「根的个数不超过次数」直接得到。∎</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整个证明里<strong>分析用在哪</strong>：第 1 步（紧集上连续函数取最小）与第 2 步的 <span class="mx">$O(t^{k+1})$</span> 估计。代数只负责第 4、5 步。这也解释了它为什么既不是纯代数定理、又比一般的分析定理「硬」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fundamental-algebra">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.fundamental-algebra.html#e-imp.fundamental-algebra">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fundamental-algebra.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

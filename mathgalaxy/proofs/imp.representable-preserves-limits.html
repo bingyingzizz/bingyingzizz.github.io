@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.representable-preserves-limits · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：表示函子 + 极限 + 预层范畴 + 集合范畴 ⟹ 可表函子保所有极限。证明。 先证 h^X = Hom(X, -) 保极限。取 D : I → C ，链式： HomC(X, lim D) ≅ HomC^I(underline{0}, h^X ∘ D) ≅ lim (h^X ∘ D…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.representable-preserves-limits.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.yoneda.html#proofs">预层与米田</a><span class="sep">›</span><span aria-current="page">imp.representable-preserves-limits</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.representable-preserves-limits</code></p>
+  <h1><a href="../nodes/def.representable.html">表示函子</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.presheaf-cat.html">预层范畴</a> <span class="op">+</span> <a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.representable-preserves-limits.html">可表函子保所有极限</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.representable.html">表示函子</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.presheaf-cat.html">预层范畴</a> <span class="op">+</span> <a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.representable-preserves-limits.html">可表函子保所有极限</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.representable.html">表示函子</a> <span class="an-en" lang="en">Representable functor</span> <code>def.representable</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 是函子。</p><p><strong>（一）万有元素。</strong> 对象 <span class="mx">$X \in \mathcal{C}$</span> 连同一个元素 <span class="mx">$s \in F(X)$</span> 叫对 <span class="mx">$F$</span> <strong>万有</strong>，如果</p><div class="mx mx-d">$$\forall Y \in \mathcal{C},\ \forall t \in F(Y),\ \exists! \, f : X \to Y,\qquad F(f)(s) = t$$</div><p>这时也说 <span class="mx">$F$</span> 被 <span class="mx">$(X, s)$</span> <strong>表示</strong>。</p><p><strong>（二）可表示。</strong> 若 <span class="mx">$F \cong \operatorname{Hom}_{\mathcal{C}}(X, -)$</span>，就说 <span class="mx">$F$</span> 被 <span class="mx">$X$</span> <strong>表示</strong>，<span class="mx">$X$</span> 叫 <span class="mx">$F$</span> 的<strong>表示对象</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.limit.html">极限</a> <span class="an-en" lang="en">Limit and colimit</span> <code>def.limit</code>
+  <div class="an-stm"><p>图 <span class="mx">$D : I \to \mathcal{C}$</span> 的<strong>极限</strong>是对 <span class="mx">$D$</span> 上的锥具有泛性质的那一个：锥 <span class="mx">$(\lim D,\ p_i)$</span> 使得对任意锥 <span class="mx">$(Y,\ g_i)$</span>，存在<strong>唯一</strong>的态射 <span class="mx">$g : Y \to \lim D$</span> 使</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.presheaf-cat.html">预层范畴</a> <span class="an-en" lang="en">Presheaf category</span> <code>def.presheaf-cat</code>
+  <div class="an-stm"><p><span class="mx">$\mathcal{C}$</span> 上全体预层以自然变换为态射，组成范畴</p><div class="mx mx-d">$$\widehat{\mathcal{C}} := \operatorname{Hom}(\mathcal{C}^{\mathrm{op}}, \mathbf{Set})$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.category-of-sets.html">集合范畴</a> <span class="an-en" lang="en">Category of sets</span> <code>def.category-of-sets</code>
+  <div class="an-stm"><p><strong>集合范畴</strong> <span class="mx">$\mathbf{Set}$</span>：对象是集合，态射是函数，复合是映射复合，单位是恒等映射。 <span class="mx">$\mathbf{Set}$</span> 中积是笛卡尔积 <span class="mx">$X\times Y$</span>（投影为坐标映射），终对象是单点集，等化子是 <span class="mx">$\{x:f(x)=g(x)\}$</span>，拉回是纤维积 <span class="mx">$X\times_Z Y$</span>；余积是不交并 <span class="mx">$X\sqcup Y$</span>，始对象是空集，余等化子是商 <span class="mx">$Y/\sim$</span>（由 <span class="mx">$f(x)\sim g(x)$</span> 生成），推出是粘合。它是遗忘函子的标准靶。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.representable-preserves-limits.html">可表函子保所有极限</a> <span class="an-en" lang="en">Representable functors preserve limits</span> <code>prop.representable-preserves-limits</code>
+  <div class="an-stm"><p>若 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> <strong>可表</strong>，即 <span class="mx">$F \cong \operatorname{Hom}_{\mathcal{C}}(X, -)$</span>，则 <span class="mx">$F$</span> <strong>保所有极限</strong>：对任何图 <span class="mx">$D : I \to \mathcal{C}$</span>（只要 <span class="mx">$\lim D$</span> 存在），</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}\bigl(X,\ \lim D\bigr) \;\cong\; \lim \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ D(-)\bigr).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 先证 <span class="mx">$h^{X} = \operatorname{Hom}(X, -)$</span> 保极限。取 <span class="mx">$D : I \to \mathcal{C}$</span>，链式：</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}\bigl(X,\ \lim D\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}^{I}}\bigl(\underline{\{0\}},\ h^{X} \circ D\bigr) \;\cong\; \lim \bigl(h^{X} \circ D\bigr).$$</div><p>第一式是<strong>极限的定义</strong>（<span class="mx">$\lim D$</span> 表示锥函子：<span class="mx">$\operatorname{Hom}(\Delta Y, D) \cong \operatorname{Hom}(Y, \lim D)$</span>，取 <span class="mx">$Y = X$</span>）；</p><p>第二式是「函子范畴里的极限逐点算」。</p><p>这里 <span class="mx">$\underline{\{0\}}$</span> 是 <span class="mx">$\mathbf{Set}^{I}$</span> 的终对象（取值恒为单点的常函子）；<span class="mx">$h^{X}\circ D$</span> 也取值在 <span class="mx">$\mathbf{Set}$</span>，故 <span class="mx">$\operatorname{Hom}_{\mathbf{Set}^{I}}$</span> 合法。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.representable-preserves-limits">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.representable-preserves-limits.html#e-imp.representable-preserves-limits">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.yoneda.html#proofs">预层与米田 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.representable-preserves-limits.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

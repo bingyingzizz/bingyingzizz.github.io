@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>二次剩余与原根（Quadratic Residues and Primitive Roots）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="二次剩余与原根 / Quadratic Residues and Primitive Roots：12 个概念。解 x² ≡ a（模 p）的整套机器：二次剩余 → Legendre 符号 → Euler 判别法 → Gauss 引理 → 二次互反律 → Jacobi 符号（便宜但会撒谎）→ 模 n 的阶 → 原根…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/number.quadratic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#number">数论</a><span class="sep">›</span><span aria-current="page">二次剩余与原根</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#6E8B3D">
+  <p class="eyebrow">数论 · Number Theory · 星团 cluster</p>
+  <h1>二次剩余与原根 <span lang="en">Quadratic Residues and Primitive Roots</span></h1>
+  <p class="lede">解 x² ≡ a（模 p）的整套机器：二次剩余 → Legendre 符号 → Euler 判别法 → Gauss 引理 → 二次互反律 → Jacobi 符号（便宜但会撒谎）→ 模 n 的阶 → 原根（乘法群循环）→ 离散对数。</p>
+  <p class="at-meta"><code>number.quadratic</code> · 12 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=number.quadratic">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.order-mod-n">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.order-mod-n.html">模 n 的阶</a><span class="an-en" lang="en">Multiplicative order modulo n</span><code>def.order-mod-n</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gcd(a, n) = 1$</span>。使</p><div class="mx mx-d">$$a^{k} \equiv 1 \pmod n$$</div><p>成立的最小正整数 <span class="mx">$k$</span> 叫 <span class="mx">$a$</span> 模 <span class="mx">$n$</span> 的<strong>阶</strong>，记 <span class="mx">$\operatorname{ord}_{n}(a)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.gcd.html">最大公因数</a> · <a href="../nodes/def.congruence.html">同余</a></p>
+</li>
+<li class="an" id="def.quadratic-residue">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.quadratic-residue.html">二次剩余</a><span class="an-en" lang="en">Quadratic residue</span><code>def.quadratic-residue</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是奇素数，<span class="mx">$p \nmid a$</span>。若同余方程</p><div class="mx mx-d">$$x^{2} \equiv a \pmod p$$</div><p>有解，称 <span class="mx">$a$</span> 是模 <span class="mx">$p$</span> 的<strong>二次剩余</strong>；否则称<strong>二次非剩余</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.congruence.html">同余</a> · <a href="../nodes/def.prime.html">素数</a> · <a href="../nodes/def.divides.html">整除</a></p>
+</li>
+<li class="an" id="def.legendre-symbol">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.legendre-symbol.html">Legendre 符号</a><span class="an-en" lang="en">Legendre symbol</span><code>def.legendre-symbol</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是奇素数，<span class="mx">$p \nmid a$</span>。定义</p><p><span class="mx">$\left(\frac{a}{p}\right)$</span> 只取值 <span class="mx">$\pm 1$</span>：</p><ul><li><span class="mx">$a$</span> <strong>是模 <span class="mx">$p$</span> 的二次剩余</strong>（即 <span class="mx">$a \equiv x^{2} \pmod p$</span> 有解 <span class="mx">$x \not\equiv 0$</span>）时取 <span class="mx">$1$</span>；</li><li><span class="mx">$a$</span> <strong>是二次非剩余</strong>时取 <span class="mx">$-1$</span>。</li></ul><p>补充规定 <span class="mx">$\left(\frac{a}{p}\right) = 0$</span> 当 <span class="mx">$p \mid a$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quadratic-residue.html">二次剩余</a> · <a href="../nodes/def.prime.html">素数</a> · <a href="../nodes/def.congruence.html">同余</a> · <a href="../nodes/def.divides.html">整除</a></p>
+</li>
+<li class="an" id="def.primitive-root">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.primitive-root.html">原根</a><span class="an-en" lang="en">Primitive root</span><code>def.primitive-root</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gcd(g, n) = 1$</span>。若</p><div class="mx mx-d">$$\operatorname{ord}_{n}(g) = \varphi(n) ,$$</div><p>即 <span class="mx">$g$</span> 在 <span class="mx">$(\mathbb{Z}/n\mathbb{Z})^{\times}$</span> 里的阶等于群的阶，称 <span class="mx">$g$</span> 是模 <span class="mx">$n$</span> 的<strong>原根</strong>。</p><p>等价说法：<span class="mx">$\{[g]^{0}, [g]^{1}, \cdots, [g]^{\varphi(n)-1}\}$</span> 遍历整个单位群；即 <span class="mx">$(\mathbb{Z}/n\mathbb{Z})^{\times}$</span> 是循环群、<span class="mx">$g$</span> 是它的生成元。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.order-mod-n.html">模 n 的阶</a> · <a href="../nodes/def.cyclic-group.html">循环群</a> · <a href="../nodes/def.gcd.html">最大公因数</a> · <a href="../nodes/def.euler-phi.html">Euler 函数</a> · <a href="../nodes/def.zmodn.html">剩余类环</a></p>
+</li>
+<li class="an" id="thm.order-divides-phi">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.order-divides-phi.html">阶整除 Euler 函数</a><span class="an-en" lang="en">The order divides the totient</span><code>thm.order-divides-phi</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gcd(a, n) = 1$</span>。则 <span class="mx">$\operatorname{ord}_{n}(a) \mid \varphi(n)$</span>；特别地 <span class="mx">$a^{\varphi(n)} \equiv 1 \pmod n$</span>（Euler 定理）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <a class="pf" href="../proofs/imp.nt-order-phi.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.order-mod-n.html">模 n 的阶</a> · <a href="../nodes/def.euler-phi.html">Euler 函数</a> · <a href="../nodes/def.gcd.html">最大公因数</a></p>
+</li>
+<li class="an" id="def.discrete-log">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.discrete-log.html">离散对数</a><span class="an-en" lang="en">Discrete logarithm</span><code>def.discrete-log</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$g$</span> 是模 <span class="mx">$n$</span> 的原根，<span class="mx">$\gcd(a, n) = 1$</span>。把 <span class="mx">$a$</span> 写成</p><div class="mx mx-d">$$a \equiv g^{k} \pmod n, \qquad 0 \le k &lt; \varphi(n) ,$$</div><p>这个唯一的 <span class="mx">$k$</span> 叫 <span class="mx">$a$</span> 的<strong>离散对数</strong>，记 <span class="mx">$k = \log_{g} a$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.primitive-root.html">原根</a> · <a href="../nodes/def.gcd.html">最大公因数</a> · <a href="../nodes/def.euler-phi.html">Euler 函数</a> · <a href="../nodes/def.congruence.html">同余</a></p>
+</li>
+<li class="an" id="def.jacobi-symbol">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.jacobi-symbol.html">Jacobi 符号</a><span class="an-en" lang="en">Jacobi symbol</span><code>def.jacobi-symbol</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n = q_{1}^{e_{1}}\cdots q_{r}^{e_{r}}$</span> 是正奇数（<span class="mx">$q_{i}$</span> 为奇素数），<span class="mx">$a \in \mathbb{Z}$</span>。定义</p><div class="mx mx-d">$$\left(\frac{a}{n}\right) := \prod_{i=1}^{r}\left(\frac{a}{q_{i}}\right)^{e_{i}} .$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.legendre-symbol.html">Legendre 符号</a> · <a href="../nodes/def.prime.html">素数</a></p>
+</li>
+<li class="an" id="thm.euler-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.euler-criterion.html">Euler 判别法</a><span class="an-en" lang="en">Euler criterion</span><code>thm.euler-criterion</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是奇素数，<span class="mx">$p \nmid a$</span>。则</p><div class="mx mx-d">$$\left(\frac{a}{p}\right) \equiv a^{\frac{p-1}{2}} \pmod p .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.order-mod-n.html">模 n 的阶</a> <a class="pf" href="../proofs/imp.nt-euler-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.legendre-symbol.html">Legendre 符号</a> · <a href="../nodes/def.prime.html">素数</a> · <a href="../nodes/def.congruence.html">同余</a></p>
+</li>
+<li class="an" id="thm.primitive-root-exists">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.primitive-root-exists.html">模素数有原根</a><span class="an-en" lang="en">A primitive root exists modulo a prime</span><code>thm.primitive-root-exists</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是素数。则单位群 <span class="mx">$\mathbb{F}_{p}^{\times} = (\mathbb{Z}/p\mathbb{Z})^{\times}$</span> 是 <span class="mx">$p-1$</span> 阶循环群；它的生成元叫模 <span class="mx">$p$</span> 的<strong>原根</strong>，共有 <span class="mx">$\varphi(p-1)$</span> 个。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.order-divides-phi.html">阶整除 Euler 函数</a> <a class="pf" href="../proofs/imp.nt-primitive-root.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.prime.html">素数</a> · <a href="../nodes/def.zmodn.html">剩余类环</a> · <a href="../nodes/def.euler-phi.html">Euler 函数</a> · <a href="../nodes/def.cyclic-group.html">循环群</a> · <a href="../nodes/def.primitive-root.html">原根</a></p>
+</li>
+<li class="an" id="lem.gauss-qr">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.gauss-qr.html">Gauss 引理（二次剩余）</a><span class="an-en" lang="en">Gauss lemma on quadratic residues</span><code>lem.gauss-qr</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是奇素数，<span class="mx">$p \nmid a$</span>。考虑 <span class="mx">$a, 2a, \cdots, \frac{p-1}{2}a$</span>，把它们各自换成模 <span class="mx">$p$</span> 的最小正剩余（落在 <span class="mx">$1, \cdots, p-1$</span>），设其中有 <span class="mx">$\mu$</span> 个大于 <span class="mx">$\frac{p}{2}$</span>。则</p><div class="mx mx-d">$$\left(\frac{a}{p}\right) = (-1)^{\mu} .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.euler-criterion.html">Euler 判别法</a> <a class="pf" href="../proofs/imp.nt-gauss-qr.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.legendre-symbol.html">Legendre 符号</a> · <a href="../nodes/def.prime.html">素数</a> · <a href="../nodes/def.congruence.html">同余</a></p>
+</li>
+<li class="an" id="thm.jacobi-laws">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.jacobi-laws.html">Jacobi 符号的计算法则</a><span class="an-en" lang="en">Computing with the Jacobi symbol</span><code>thm.jacobi-laws</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$m, n$</span> 是正奇数，<span class="mx">$a, b \in \mathbb{Z}$</span>。则（前两个式子是<strong>定义</strong>，无需互素；<strong>互反律（第三个）要 <span class="mx">$\gcd(m,n) = 1$</span></strong> —— 取 <span class="mx">$m = n = 3$</span>：左端 <span class="mx">$0\cdot 0 = 0$</span>，右端 <span class="mx">$(-1)^{1} = -1$</span>）</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.jacobi-symbol.html">Jacobi 符号</a> + <a href="../nodes/def.legendre-symbol.html">Legendre 符号</a> + <a href="../nodes/thm.quadratic-reciprocity.html">二次互反律</a> <a class="pf" href="../proofs/imp.jacobi-laws-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.jacobi-symbol.html">Jacobi 符号</a> · <a href="../nodes/def.gcd.html">最大公因数</a></p>
+</li>
+<li class="an" id="thm.quadratic-reciprocity">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.quadratic-reciprocity.html">二次互反律</a><span class="an-en" lang="en">Law of quadratic reciprocity</span><code>thm.quadratic-reciprocity</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 是两个不同的奇素数。则</p><div class="mx mx-d">$$\left(\frac{p}{q}\right)\left(\frac{q}{p}\right) = (-1)^{\frac{p-1}{2}\cdot\frac{q-1}{2}} .$$</div><p>等价说法：<span class="mx">$p, q$</span> 中至少有一个 <span class="mx">$\equiv 1 \pmod 4$</span> 时 <span class="mx">$\left(\frac{p}{q}\right) = \left(\frac{q}{p}\right)$</span>；两个都 <span class="mx">$\equiv 3 \pmod 4$</span> 时两者相反。补充公式：</p><div class="mx mx-d">$$\left(\frac{-1}{p}\right) = (-1)^{\frac{p-1}{2}}, \qquad \left(\frac{2}{p}\right) = (-1)^{\frac{p^{2}-1}{8}} .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.gauss-qr.html">Gauss 引理（二次剩余）</a> <a class="pf" href="../proofs/imp.gauss-qr-quadratic-reciprocity.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.legendre-symbol.html">Legendre 符号</a> · <a href="../nodes/def.prime.html">素数</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-euler-criterion.html">imp.nt-euler-criterion</a> <span class="pf-rel"><a href="../nodes/def.order-mod-n.html">模 n 的阶</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-criterion.html">Euler 判别法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-gauss-qr.html">imp.nt-gauss-qr</a> <span class="pf-rel"><a href="../nodes/thm.euler-criterion.html">Euler 判别法</a> <span class="op">⟹</span> <a href="../nodes/lem.gauss-qr.html">Gauss 引理（二次剩余）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-order-phi.html">imp.nt-order-phi</a> <span class="pf-rel"><a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.order-divides-phi.html">阶整除 Euler 函数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-primitive-root.html">imp.nt-primitive-root</a> <span class="pf-rel"><a href="../nodes/thm.order-divides-phi.html">阶整除 Euler 函数</a> <span class="op">⟹</span> <a href="../nodes/thm.primitive-root-exists.html">模素数有原根</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.gauss-qr-quadratic-reciprocity.html">imp.gauss-qr-quadratic-reciprocity</a> <span class="pf-rel"><a href="../nodes/lem.gauss-qr.html">Gauss 引理（二次剩余）</a> <span class="op">⟹</span> <a href="../nodes/thm.quadratic-reciprocity.html">二次互反律</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.jacobi-laws-proof.html">imp.jacobi-laws-proof</a> <span class="pf-rel"><a href="../nodes/def.jacobi-symbol.html">Jacobi 符号</a> <span class="op">+</span> <a href="../nodes/def.legendre-symbol.html">Legendre 符号</a> <span class="op">+</span> <a href="../nodes/thm.quadratic-reciprocity.html">二次互反律</a> <span class="op">⟹</span> <a href="../nodes/thm.jacobi-laws.html">Jacobi 符号的计算法则</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="number.functions.html">← 数论函数与素数分布</a><a href="./">目录 Atlas</a><a href="number.basic.html">整除与同余 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

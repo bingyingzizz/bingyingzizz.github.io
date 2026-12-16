@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bolzano–Weierstrass + 紧的三个等价刻画 Heine–Borel · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Bolzano–Weierstrass 定理 + 紧的三个等价刻画 ⟹ 有界闭 ⟺ 紧（ℝⁿ）。按「序列紧」来用「紧的三个等价刻画」：在度量空间里 K 紧 ⟺ K 列紧。 ( ⟸ ) 设 K ⊆ ℝ^n 有界且闭。 取 K 中任一数列 {xk} 。 它作为 ℝ^n 中的数列有界，由…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.bw-heineborel.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画</a><span class="sep">›</span><span aria-current="page">imp.bw-heineborel</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.bw-heineborel</code></p>
+  <h1>Bolzano–Weierstrass + 紧的三个等价刻画 <span class="mx">$\implies$</span> Heine–Borel</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="op">+</span> <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="op">⟹</span> <a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="an-en" lang="en">Bolzano–Weierstrass theorem</span> <code>thm.bolzano-weierstrass</code>
+  <div class="an-stm"><p>每个有界实数列都有收敛子列。等价地：<span class="mx">$\mathbb{R}$</span> 的每个有界无限子集都有聚点。</p><p>在 <span class="mx">$\mathbb{R}^{n}$</span> 里逐坐标使用它，得到：<span class="mx">$\mathbb{R}^{n}$</span> 的有界列必有收敛子列。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="an-en" lang="en">Heine-Borel</span> <code>thm.metric-compact-equiv</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是距离空间，度量记作 <span class="mx">$d$</span>。则以下三条<strong>彼此等价</strong>：</p><ul><li>(a) <span class="mx">$X$</span> <strong>紧</strong>：每个开覆盖有有限子覆盖；</li><li>(b) <span class="mx">$X$</span> <strong>列紧</strong>：每个序列都有收敛（于 <span class="mx">$X$</span> 中）的子列；</li><li>(c) <span class="mx">$X$</span> <strong>完备且全有界</strong>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.heine-borel.html">有界闭 ⟺ 紧（ℝⁿ）</a> <span class="an-en" lang="en">Closed and bounded iff compact in Rn</span> <code>cor.heine-borel</code>
+  <div class="an-stm"><p>设 <span class="mx">$K \subseteq \mathbb{R}^{n}$</span>，按 Euclidean 距离看成一个度量空间。则 <span class="mx">$K$</span> 是紧空间，当且仅当 <span class="mx">$K$</span> 有界且闭。</p><p>（「紧」取「每个开覆盖都有有限子覆盖」，或等价的「每个数列都有收敛到 <span class="mx">$K$</span> 内一点的子列」。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>按「序列紧」来用「紧的三个等价刻画」：在度量空间里 <span class="mx">$K$</span> 紧 <span class="mx">$\iff K$</span> 列紧。</p><p><strong>(<span class="mx">$\Longleftarrow$</span>)</strong> 设 <span class="mx">$K \subseteq \mathbb{R}^{n}$</span> 有界且闭。</p><p>取 <span class="mx">$K$</span> 中任一数列 <span class="mx">$\{x_k\}$</span>。</p><p>它作为 <span class="mx">$\mathbb{R}^{n}$</span> 中的数列有界，由 Bolzano–Weierstrass 的 <span class="mx">$\mathbb{R}^{n}$</span> 版本有子列收敛到某点 <span class="mx">$x$</span>。</p><p><span class="mx">$K$</span> 闭，故 <span class="mx">$x \in K$</span>。</p><p>于是 <span class="mx">$K$</span> 列紧，从而紧。</p><p><strong>(<span class="mx">$\implies$</span>)</strong> 设 <span class="mx">$K$</span> 紧。紧集在度量空间里总是闭的（见「紧子集是闭的」）。若有界性不成立，则对每个 <span class="mx">$k$</span> 可取 <span class="mx">$x_k \in K \setminus B(0, k)$</span>，这样的数列没有任何收敛子列（<span class="mx">$|x_k| \to \infty$</span>），与列紧矛盾。故 <span class="mx">$K$</span> 有界。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两条前提缺一不可：<span class="mx">$\mathbb{R}^{n}$</span> 的<strong>完备性</strong>（Bolzano–Weierstrass）给出「有界 <span class="mx">$\implies$</span> 有子列收敛」，度量空间的<strong>一般事实</strong>给出「紧 <span class="mx">$\iff$</span> 列紧」与「紧 <span class="mx">$\implies$</span> 闭」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bw-heineborel">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.heine-borel.html#e-imp.bw-heineborel">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bw-heineborel.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限整环是域 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：整环 + 域 ⟹ 有限整环是域。取 a≠0 。乘法映射 R→ R, x↦ ax 因无零因子而单射。有限集合上的单射为满射，故存在 b∈ R 使 ab=1 。所以每个非零元素可逆。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-finite-domain-field.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-finite-domain-field</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-finite-domain-field</code></p>
+  <h1>有限整环是域</h1>
+  <p class="pf-rel big"><a href="../nodes/def.int-domain.html">整环</a> <span class="op">+</span> <a href="../nodes/def.field.html">域</a> <span class="op">⟹</span> <a href="../nodes/lem.finite-domain-field.html">有限整环是域</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.int-domain.html">整环</a> <span class="an-en" lang="en">Integral domain</span> <code>def.int-domain</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换、含幺、且 <span class="mx">$A \ne \{0\}$</span> 的环。若 <span class="mx">$ab = 0$</span> 只可能 <span class="mx">$a = 0$</span> 或 <span class="mx">$b = 0$</span>，就称 <span class="mx">$A$</span> 是<strong>整环</strong>（<span class="mx">$A$</span> 没有零因子）。</p><p>等价说法（消去律）：对 <span class="mx">$a \ne 0$</span>，<span class="mx">$ab = ac$</span> <span class="mx">$\implies$</span> <span class="mx">$b = c$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.field.html">域</a> <span class="an-en" lang="en">Field</span> <code>def.field</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是一个<strong>集合</strong>，<span class="mx">$+$</span> 与 <span class="mx">$\cdot$</span> 是 <span class="mx">$F$</span> 上的两个<strong>二元运算</strong>（即两个函数 <span class="mx">$F \times F \to F$</span>）。称 <span class="mx">$(F, +, \cdot)$</span> 是一个<strong>域</strong>，当且仅当：</p><ul><li><span class="mx">$(F, +)$</span> 是<strong>阿贝尔群</strong>；</li><li><span class="mx">$(F \setminus \{0\}, \cdot)$</span> 是<strong>阿贝尔群</strong>（这里 <span class="mx">$0$</span> 是加法群的单位元）；</li><li><strong>分配律</strong> <span class="mx">$a (b + c) = ab + ac$</span> 对一切 <span class="mx">$a, b, c \in F$</span> 成立。</li></ul><p>一句话：<strong>加减乘除（除以非零元）都封闭，且满足结合、交换、分配律</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.finite-domain-field.html">有限整环是域</a> <span class="an-en" lang="en">Finite integral domains are fields</span> <code>lem.finite-domain-field</code>
+  <div class="an-stm"><p>任意有限整环均为域。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$a\ne0$</span>。乘法映射 <span class="mx">$R\to R,\ x\mapsto ax$</span> 因无零因子而单射。有限集合上的单射为满射，故存在 <span class="mx">$b\in R$</span> 使 <span class="mx">$ab=1$</span>。所以每个非零元素可逆。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-finite-domain-field">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.finite-domain-field.html#e-imp.mg4h1-finite-domain-field">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-finite-domain-field.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

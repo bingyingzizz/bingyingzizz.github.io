@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>层化的泛性质把「是不是覆盖」翻译成层论条件 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：层化 ⟹ 覆盖筛的四条等价。把 R↪ hX 与 hX→underlineX=widetildehX 合成后，要延拓出 u:widetildeR→underlineX ——「存在且唯一」用的正是层化函子 widetilde(-) 作为「层范畴含入」的左伴随的泛性质，即 thm.she…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/def-dep.sieveequiv-sheafification.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.sheaf.html#proofs">层与拓扑</a><span class="sep">›</span><span aria-current="page">def-dep.sieveequiv-sheafification</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>def-dep.sieveequiv-sheafification</code></p>
+  <h1>层化的泛性质把「是不是覆盖」翻译成层论条件</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.sheafification.html">层化</a> <span class="op">⟹</span> <a href="../nodes/prop.sieve-covering-equivalent.html">覆盖筛的四条等价</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.sheafification.html">层化</a> <span class="an-en" lang="en">Sheafification and the Sheaf Reflection</span> <code>thm.sheafification</code>
+  <div class="an-stm"><p>层范畴是预层范畴的<strong>反射子范畴</strong>，反射</p><div class="mx mx-d">$$\sharp : \widehat{\mathcal{C}} \longrightarrow \widehat{\mathcal{C}}, \qquad T \mapsto T^{\sharp}$$</div><p>叫 <strong>sheafification</strong>（层化）：对每个层 <span class="mx">$F$</span>，</p><div class="mx mx-d">$$\operatorname{Hom}_{\widehat{\mathcal{C}}}\bigl(T^{\sharp},\ F\bigr) \;\cong\; \operatorname{Hom}_{\widehat{\mathcal{C}}}\bigl(T,\ F\bigr)$$</div><p>并且它是<strong>幂等</strong>的：<span class="mx">$(T^{\sharp})^{\sharp} \cong T^{\sharp}$</span>。具体地，<span class="mx">$T^{\sharp}$</span> 取「对预层做两次 Čech 构造」。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sieve-covering-equivalent.html">覆盖筛的四条等价</a> <span class="an-en" lang="en">Equivalent Characterizations of Covering Sieves</span> <code>prop.sieve-covering-equivalent</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是景，<span class="mx">$X \in \mathcal{C}$</span>，<span class="mx">$R$</span> 是 <span class="mx">$X$</span> 上的一个<strong>筛</strong>。则下列四条等价：</p><ol><li value="1"><span class="mx">$R \in J(X)$</span>（即 <span class="mx">$R$</span> 是 <span class="mx">$X$</span> 上的<strong>覆盖筛</strong>）；</li><li value="2"><span class="mx">$\widetilde{R} \simeq \underline{X}$</span>；</li><li value="3"><span class="mx">$\underline{X} \simeq \varinjlim_{Y \in \mathcal{C}/R} \underline{Y}$</span>；</li><li value="4"><span class="mx">$\coprod_{Y \in \mathcal{C}/R} \underline{Y} \longrightarrow \underline{X}$</span> 是<strong>满态射</strong>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>把 <span class="mx">$R\hookrightarrow h_{X}$</span> 与 <span class="mx">$h_{X}\to\underline{X}=\widetilde{h_{X}}$</span> 合成后，要延拓出 <span class="mx">$u:\widetilde{R}\to\underline{X}$</span> ——「存在且唯一」用的正是层化函子 <span class="mx">$\widetilde{(-)}$</span> 作为「层范畴含入」的左伴随的泛性质，即 <a class="pn-xlink" data-xlink="thm.sheafification" href="#" title="thm.sheafification">层化</a>。</p><p>反方向的 <span class="mx">$v:\underline{X}\to\widetilde{R}$</span> 同样由该泛性质（层的粘合公理下的唯一延拓）给出。</p><p>两条复合与恒等号的比较也全依赖延拓的唯一性；换成别的层化构造，这一步的「唯一」就不成立。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>记号 <span class="mx">$\widetilde{(-)}$</span> 是<strong>层化</strong>；证明靠的是它的泛性质。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=def-dep.sieveequiv-sheafification">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.sieve-covering-equivalent.html#e-def-dep.sieveequiv-sheafification">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.sheaf.html#proofs">层与拓扑 的全部推导 · all derivations in this cluster</a> · 
+  <a href="def-dep.sieveequiv-sheafification.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

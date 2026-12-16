@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.ind-reflective · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Ind-对象 + 反射子范畴 ⟹ C 是 Ind(C) 的反射子范畴。证明。 记嵌入为 i : C ↪ Ind(C) ，它把 X 看成常图的形式余极限。 反射函子取 F(varinjlimiXi) := varinjlimiXi （在 C 里真实存在的那个，由假设存在； Ind 里…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ind-reflective.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.limit.html#proofs">图与极限</a><span class="sep">›</span><span aria-current="page">imp.ind-reflective</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ind-reflective</code></p>
+  <h1><a href="../nodes/def.ind-object.html">Ind-对象</a> <span class="op">+</span> <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.ind-reflective.html">C 是 Ind(C) 的反射子范畴</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.ind-object.html">Ind-对象</a> <span class="op">+</span> <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.ind-reflective.html">C 是 Ind(C) 的反射子范畴</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ind-object.html">Ind-对象</a> <span class="an-en" lang="en">Ind-object</span> <code>def.ind-object</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 的一个 <strong>Ind-对象</strong>「<span class="mx">$\varinjlim_{i \in I} X_{i}$</span>」是一个<strong>滤过图</strong> <span class="mx">$(X_{i})_{i \in I}$</span>。它们组成范畴 <span class="mx">$\operatorname{Ind}(\mathcal{C})$</span>，其 Hom 为</p><div class="mx mx-d">$$\operatorname{Hom}_{\operatorname{Ind}(\mathcal{C})}\Bigl(\text{“}\varinjlim_{i \in I} X_{i}\text{”},\ \text{“}\varinjlim_{j \in J} Y_{j}\text{”}\Bigr) \;=\; \varprojlim_{i \in I}\ \varinjlim_{j \in J}\ \operatorname{Hom}_{\mathcal{C}}(X_{i}, Y_{j}).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> <span class="an-en" lang="en">Reflective subcategory</span> <code>def.reflective-subcategory</code>
+  <div class="an-stm"><p>满子范畴 <span class="mx">$\mathcal{C}' \subseteq \mathcal{C}$</span> 叫<strong>反射的</strong>，如果含入函子 <span class="mx">$\mathcal{C}' \hookrightarrow \mathcal{C}$</span> 有左伴随；这个左伴随叫<strong>反射</strong>。对偶的说法是<strong>余反射的</strong>。</p><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 是反射 <span class="mx">$\iff$</span></p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}\bigl(F(X),\ X'\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ X'\bigr) \qquad (X' \in \mathcal{C}')$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ind-reflective.html">C 是 Ind(C) 的反射子范畴</a> <span class="an-en" lang="en">C is a reflective subcategory of Ind(C)</span> <code>prop.ind-reflective</code>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{C}$</span> 有滤过余极限，则 <span class="mx">$\mathcal{C}$</span> 是 <span class="mx">$\operatorname{Ind}(\mathcal{C})$</span> 的<strong>反射子范畴</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记嵌入为 <span class="mx">$i : \mathcal{C} \hookrightarrow \operatorname{Ind}(\mathcal{C})$</span>，它把 <span class="mx">$X$</span> 看成常图的形式余极限。</p><ul><li><strong>反射函子</strong>取 <span class="mx">$F\bigl(\varinjlim_{i}X_{i}\bigr) := \varinjlim_{i}X_{i}$</span>（在 <span class="mx">$\mathcal{C}$</span> 里真实存在的那个，由假设存在；<span class="mx">$\operatorname{Ind}$</span> 里形式余极限的表示在同构意义下唯一，故良定义）✓。</li><li><strong>伴随</strong>：对 <span class="mx">$X \in \mathcal{C}$</span> 与形式余极限 <span class="mx">$\varinjlim_{j}Y_{j}$</span>，<span class="mx">$\operatorname{Ind}$</span> 里的 Hom 由余极限定义，而 <span class="mx">$X$</span> 是<strong>紧</strong>的（在 <span class="mx">$\mathcal{C}$</span> 里可表示），故</li></ul><div class="mx mx-d">$$\operatorname{Hom}_{\operatorname{Ind}}\bigl(X, \varinjlim_{j}Y_{j}\bigr) \;=\; \varinjlim_{j}\operatorname{Hom}_{\mathcal{C}}(X, Y_{j}) \;=\; \operatorname{Hom}_{\mathcal{C}}\bigl(X, \varinjlim_{j}Y_{j}\bigr) \;=\; \operatorname{Hom}_{\mathcal{C}}\bigl(X, F(\varinjlim_{j}Y_{j})\bigr),$$</div><p>对 <span class="mx">$X$</span> 自然 —— 即 <span class="mx">$i \dashv F$</span>（等价地 <span class="mx">$F$</span> 是反射）✓。</p><ul><li><strong>余单位是同构</strong>：<span class="mx">$\varepsilon : F\,i(X) = X \to X$</span> 就是恒等 ✓；对一般的 <span class="mx">$\varinjlim Y_{j}$</span>，<span class="mx">$\varepsilon: F(\varinjlim Y_{j}) \to \varinjlim Y_{j}$</span> 也是同构（把表示换到 <span class="mx">$\mathcal{C}$</span> 里）✓。</li></ul><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ind-reflective">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ind-reflective.html#e-imp.ind-reflective">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.limit.html#proofs">图与极限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ind-reflective.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

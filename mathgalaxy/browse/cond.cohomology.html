@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>凝聚态导出函子（Condensed Derived Functors）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="凝聚态导出函子 / Condensed Derived Functors：11 个概念。造出「拿什么算 RHom 」：半范数 / Banach 阿贝尔群 → K -有界正合（凝聚态的「可数极限意义上的正合」）→ K -有界正合在完备化与滤过余极限下保持 → 相邻两条 K -有界推出正合 → 实 Banach 在紧…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cond.cohomology.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#condensed">凝聚态数学</a><span class="sep">›</span><span aria-current="page">凝聚态导出函子</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1F8A70">
+  <p class="eyebrow">凝聚态数学 · Condensed Mathematics · 星团 cluster</p>
+  <h1>凝聚态导出函子 <span lang="en">Condensed Derived Functors</span></h1>
+  <p class="lede">造出「拿什么算 <span class="mx">$\operatorname{RHom}$</span>」：半范数 / Banach 阿贝尔群 → **<span class="mx">$K$</span>-有界正合**（凝聚态的「可数极限意义上的正合」）→ <span class="mx">$K$</span>-有界正合在完备化与滤过余极限下保持 → 相邻两条 <span class="mx">$K$</span>-有界推出正合 → 实 Banach 在紧 Hausdorff 上零调（整个理论的地基）→ Banach 值 Tietze 延拓。⚠️ 2026-11-02 拆团：Breen–Deligne 谱序列拆到「Breen–Deligne 谱序列」，逐类计算拆到「导出 Hom 的具体计算」。</p>
+  <p class="at-meta"><code>cond.cohomology</code> · 11 个概念 concepts · 5 个证明页 proof pages ·
+    <a href="../#c=cond.cohomology">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.semi-normed-ab-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a><span class="an-en" lang="en">Semi-normed abelian group</span><code>def.semi-normed-ab-group</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p><strong>半范数阿贝尔群</strong>是一个阿贝尔群 <span class="mx">$M$</span> 配上函数 <span class="mx">$\|\cdot\| : M \to \mathbb{R}_{\ge 0}$</span>，满足</p><ul><li><span class="mx">$\|0\| = 0$</span>；</li><li><span class="mx">$\|s + t\| \le \|s\| + \|t\|$</span>（三角不等式）；</li><li><span class="mx">$\|-s\| = \|s\|$</span>（对称性）。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.k-bounded-exact">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.k-bounded-exact.html">K-有界正合</a><span class="an-en" lang="en">K-bounded exact</span><code>def.k-bounded-exact</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是半范数阿贝尔群的复形，微分 <span class="mx">$d^n:M^n\to M^{n-1}$</span> 为有界群同态，<span class="mx">$K\ge0$</span>。称复形在 <span class="mx">$M^n$</span> 处 <span class="mx">$K$</span>-有界正合，若</p><div class="mx mx-d">$$\forall s\in M^n,\ \forall\varepsilon&gt;0,\ \exists s'\in M^{n+1}:\quad\|s-d^{n+1}s'\|\le K\|d^ns\|+\varepsilon.$$</div><p>若每处均成立，则称其 <span class="mx">$K$</span>-有界零调。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> · <a href="../nodes/def.cochain-complex.html">上链复形</a></p>
+</li>
+<li class="an" id="def.banach-ab-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a><span class="an-en" lang="en">Banach abelian group</span><code>def.banach-ab-group</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>Banach 阿贝尔群</strong>是半范数阿贝尔群 <span class="mx">$M$</span>，且满足</p><ul><li><span class="mx">$\|s\| = 0 \implies s = 0$</span>（<strong>分离性</strong>，即半范数其实是范数）；</li><li><span class="mx">$M$</span> 对范数导出的度量<strong>完备</strong>。</li></ul><p>任一半范数阿贝尔群 <span class="mx">$M$</span> 都有 <strong>Banach 化</strong>：先 Hausdorff 化、再完备化，</p><div class="mx mx-d">$$M \longmapsto \widehat{M/M_{0}},\qquad M_{0} = \{\, s : \|s\| = 0 \,\}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> · <a href="../nodes/def.complete.html">完备</a></p>
+</li>
+<li class="an" id="prop.k-bounded-exact-filtered-colimit">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.k-bounded-exact-filtered-colimit.html">K-有界正合沿滤过余极限保持</a><span class="an-en" lang="en">K-Bounded Exactness Is Stable under Filtered Colimits</span><code>prop.k-bounded-exact-filtered-colimit</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet} = \varinjlim_{k} M^{\bullet}_{k}$</span> 是半范数阿贝尔群复形的<strong>滤过余极限</strong>，且转移映射都是<strong>等距</strong>的。</p><p>若每个 <span class="mx">$M^{\bullet}_{k}$</span> 在 <span class="mx">$M^{n}_{k}$</span> 处 <span class="mx">$K$</span>-有界正合，则 <span class="mx">$M^{\bullet}$</span> 在 <span class="mx">$M^{n}$</span> 处 <span class="mx">$K$</span>-有界正合。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> + <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <a class="pf" href="../proofs/imp.k-bounded-exact-filtered-colimit.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> · <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a></p>
+</li>
+<li class="an" id="cor.k-acyclic-acyclic">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.k-acyclic-acyclic.html">K-有界零调 推出 零调</a><span class="an-en" lang="en">K-Bounded Acyclicity Implies Acyclicity</span><code>cor.k-acyclic-acyclic</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>若 Banach 阿贝尔群复形 <span class="mx">$M^{\bullet}$</span> 是 <span class="mx">$K$</span>-有界零调的（对某个 <span class="mx">$K$</span>），则它（通常意义下）零调。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> · <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a></p>
+</li>
+<li class="an" id="lem.k-bounded-completion">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.k-bounded-completion.html">K-有界正合在完备化下不变</a><span class="an-en" lang="en">K-bounded completion</span><code>lem.k-bounded-completion</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是有界微分的半范数阿贝尔群复形，<span class="mx">$K\ge0$</span>，<span class="mx">$\widehat M^{\bullet}$</span> 是逐项 Hausdorff 化再完备化、微分连续延拓所得的复形。则在 <span class="mx">$M^n$</span> 处 <span class="mx">$K$</span>-有界正合，当且仅当在 <span class="mx">$\widehat M^n$</span> 处 <span class="mx">$K$</span>-有界正合。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> + <a href="../nodes/def.complete.html">完备</a> + <a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> <a class="pf" href="../proofs/imp.k-bounded-completion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a> · <a href="../nodes/def.k-bounded-exact.html">K-有界正合</a></p>
+</li>
+<li class="an" id="prop.continuous-functions-normed">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.continuous-functions-normed.html">连续函数空间的范数</a><span class="an-en" lang="en">Continuous Functions Form a Normed Banach Group</span><code>prop.continuous-functions-normed</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是<strong>紧 Hausdorff</strong> 空间，<span class="mx">$M$</span> 是（半）范数阿贝尔群（相应地 Banach 阿贝尔群）。则</p><ol><li value="1">连续同态 <span class="mx">$C(S, M) := \operatorname{Hom}_{\mathrm{top}}(S, M)$</span> 配以</li></ol><div class="mx mx-d">$$\|f\| := \sup_{x \in S}\|f(x)\|$$</div><p>是（半）范数阿贝尔群（相应地 Banach 阿贝尔群）；</p><ol><li value="2">若 <span class="mx">$S$</span> 还是 <strong>Stone</strong> 空间，则 <span class="mx">$C(S, M^{\mathrm{disc}})$</span> 在 <span class="mx">$C(S, M)$</span> 中<strong>稠密</strong>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a> + <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <a class="pf" href="../proofs/imp.continuous-functions-normed.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a> · <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a></p>
+</li>
+<li class="an" id="prop.k-bounded-implies-exact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.k-bounded-implies-exact.html">相邻两条 K-有界 推出 正合</a><span class="an-en" lang="en">K-Bounded Exactness Implies Exactness</span><code>prop.k-bounded-implies-exact</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是 <strong>Banach</strong> 阿贝尔群复形。若它在 <span class="mx">$M^{n-1}$</span> 与 <span class="mx">$M^{n}$</span> 两处都 <span class="mx">$K$</span>-有界正合，<strong>且 <span class="mx">$\operatorname{im} d^{n+1}$</span> 是 <span class="mx">$M^{n}$</span> 的闭子空间</strong>（即 <span class="mx">$d^{n+1}$</span> 有闭值域），则它在 <span class="mx">$M^{n}$</span> 处（通常意义下）<strong>正合</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> · <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a></p>
+</li>
+<li class="an" id="prop.banach-stone-acyclic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.banach-stone-acyclic.html">Banach 在 Stone 上零调</a><span class="an-en" lang="en">Banach Groups Are Acyclic on Stone Spaces</span><code>prop.banach-stone-acyclic</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 Banach 阿贝尔群，<span class="mx">$S$</span> 是 Stone 空间。则对一切 <span class="mx">$n &gt; 0$</span></p><div class="mx mx-d">$$H^{n}_{\mathrm{cond}}(S,\ M) = 0.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a> · <a href="../nodes/def.stone-space.html">全不连通与 Stone 空间</a></p>
+</li>
+<li class="an" id="thm.real-banach-chaus-acyclic">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.real-banach-chaus-acyclic.html">实 Banach 在紧 Hausdorff 上零调</a><span class="an-en" lang="en">Real Banach Spaces Are Acyclic on Compact Hausdorff Spaces</span><code>thm.real-banach-chaus-acyclic</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是<strong>实 Banach 空间</strong>，<span class="mx">$S$</span> 是<strong>紧 Hausdorff</strong> 空间。则对一切 <span class="mx">$n &gt; 0$</span></p><div class="mx mx-d">$$H^{n}_{\mathrm{cond}}(S,\ V) = 0.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> + <a href="../nodes/def.cech-complex.html">Čech 复形</a> + <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> + <a href="../nodes/def.banach-space.html">Banach 空间</a> <a class="pf" href="../proofs/imp.real-banach-chaus-acyclic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> · <a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a></p>
+</li>
+<li class="an" id="thm.tietze-banach">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.tietze-banach.html">Tietze 延拓（Banach 值）</a><span class="an-en" lang="en">Tietze</span><code>thm.tietze-banach</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正规</strong>拓扑空间，<span class="mx">$K \subseteq X$</span> 是<strong>紧</strong>子集，<span class="mx">$V$</span> 是<strong>实 Banach 空间</strong>。则限制映射</p><div class="mx mx-d">$$C(X,\ V) \twoheadrightarrow C(K,\ V)$$</div><p>是<strong>满</strong>的：每个连续映射 <span class="mx">$K \to V$</span> 都能延拓到 <span class="mx">$X$</span> 上。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.paracompact.html">仿紧空间</a> + <a href="../nodes/def.banach-space.html">Banach 空间</a> + <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> + <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <a class="pf" href="../proofs/imp.tietze-banach.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a> · <a href="../nodes/def.normal-space.html">正规空间</a> · <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.continuous-map.html">连续映射</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">5</span></h2>
+<ul class="pf-list">
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.continuous-functions-normed.html">imp.continuous-functions-normed</a> <span class="pf-rel"><a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-functions-normed.html">连续函数空间的范数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.k-bounded-exact-filtered-colimit.html">imp.k-bounded-exact-filtered-colimit</a> <span class="pf-rel"><a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> <span class="op">+</span> <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.k-bounded-exact-filtered-colimit.html">K-有界正合沿滤过余极限保持</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.k-bounded-completion.html">imp.k-bounded-completion</a> <span class="pf-rel"><a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.complete.html">完备</a> <span class="op">+</span> <a href="../nodes/def.k-bounded-exact.html">K-有界正合</a> <span class="op">⟹</span> <a href="../nodes/lem.k-bounded-completion.html">K-有界正合在完备化下不变</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tietze-banach.html">imp.tietze-banach</a> <span class="pf-rel"><a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">⟹</span> <a href="../nodes/thm.tietze-banach.html">Tietze 延拓（Banach 值）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.real-banach-chaus-acyclic.html">imp.real-banach-chaus-acyclic</a> <span class="pf-rel"><a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">⟹</span> <a href="../nodes/thm.real-banach-chaus-acyclic.html">实 Banach 在紧 Hausdorff 上零调</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cond.topo.html">← 拓扑阿贝尔群</a><a href="./">目录 Atlas</a><a href="cond.ss.html">Breen–Deligne 谱序列 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

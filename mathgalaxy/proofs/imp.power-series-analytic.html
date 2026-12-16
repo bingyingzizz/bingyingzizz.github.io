@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>M-判别法 + 导数交换 幂级数可逐项求导 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：导数与极限交换 + Weierstrass 判别法 + 收敛半径 ⟹ 幂级数的逐项运算。设 r &lt; R ，取 r &lt; ρ &lt; R 。 在 [x0 - r, x0 + r] 上一致收敛： |an (x - x0)^n| ≤ |an| ρ^n ，而 ∑ |an| ρ^n 收敛（因为 ρ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.power-series-analytic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">imp.power-series-analytic</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.power-series-analytic</code></p>
+  <h1>M-判别法 + 导数交换 <span class="mx">$\implies$</span> 幂级数可逐项求导</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.uniform-limit-derivative.html">导数与极限交换</a> <span class="op">+</span> <a href="../nodes/prop.weierstrass-m-test.html">Weierstrass 判别法</a> <span class="op">+</span> <a href="../nodes/thm.convergence-radius.html">收敛半径</a> <span class="op">⟹</span> <a href="../nodes/thm.power-series-analytic.html">幂级数的逐项运算</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.uniform-limit-derivative.html">导数与极限交换</a> <span class="an-en" lang="en">Interchange of derivative and uniform limit</span> <code>thm.uniform-limit-derivative</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_n$</span> 在 <span class="mx">$[a, b]$</span> 上可导、<span class="mx">$f_n'$</span> 都连续，且</p><ul><li><span class="mx">$f_n' \rightrightarrows g$</span>（<strong>导数</strong>一致收敛），</li><li>至少有一个点 <span class="mx">$x_0$</span> 处 <span class="mx">$f_n(x_0)$</span> 收敛。</li></ul><p>则 <span class="mx">$f_n$</span> 一致收敛到某 <span class="mx">$f$</span>，<span class="mx">$f$</span> 可导，且</p><div class="mx mx-d">$$f' = g$$</div><p>也就是求导与取极限可以交换：<span class="mx">$\bigl( \lim_n f_n \bigr)' = \lim_n f_n'$</span>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.weierstrass-m-test.html">Weierstrass 判别法</a> <span class="an-en" lang="en">Weierstrass M-test</span> <code>prop.weierstrass-m-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_n : X \to \mathbb{R}$</span> 满足 <span class="mx">$|f_n(x)| \le M_n$</span> 对一切 <span class="mx">$x \in X$</span> 成立，且<strong>正项级数</strong> <span class="mx">$\sum M_n$</span> 收敛。则函数项级数</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} f_n(x)$$</div><p>在 <span class="mx">$X$</span> 上<strong>一致收敛</strong>（并且绝对收敛）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.convergence-radius.html">收敛半径</a> <span class="an-en" lang="en">Radius of convergence</span> <code>thm.convergence-radius</code>
+  <div class="an-stm"><p>设 <span class="mx">$\sum a_n (x - x_0)^{n}$</span> 是幂级数，令（约定 <span class="mx">$1/0 = +\infty$</span>、<span class="mx">$1/{+\infty} = 0$</span>）</p><div class="mx mx-d">$$R := \frac{1}{\limsup_{n \to \infty} \sqrt[n]{|a_n|}}$$</div><p>则：<span class="mx">$|x - x_0| &lt; R$</span> 时级数<strong>绝对收敛</strong>；<span class="mx">$|x - x_0| &gt; R$</span> 时级数<strong>发散</strong>；<span class="mx">$|x - x_0| = R$</span> 时<strong>无结论</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.power-series-analytic.html">幂级数的逐项运算</a> <span class="an-en" lang="en">Termwise operations on power series</span> <code>thm.power-series-analytic</code>
+  <div class="an-stm"><p>设 <span class="mx">$f(x) := \sum_{n=0}^{\infty} a_n (x - x_0)^{n}$</span> 的收敛半径为 <span class="mx">$R &gt; 0$</span>。则：</p><ul><li>在 <span class="mx">$|x - x_0| &lt; R$</span> 内 <span class="mx">$f$</span> 连续，而且在每个 <span class="mx">$[x_0 - r, x_0 + r]$</span>（<span class="mx">$r &lt; R$</span>）上<strong>一致收敛</strong>；</li><li><span class="mx">$f$</span> 在 <span class="mx">$|x - x_0| &lt; R$</span> 内可导，且<strong>逐项求导</strong>给出导数，收敛半径仍是 <span class="mx">$R$</span>：</li></ul><div class="mx mx-d">$$f'(x) = \sum_{n=1}^{\infty} n\, a_n (x - x_0)^{n-1}$$</div><ul><li>同理可以<strong>逐项积分</strong>，收敛半径仍是 <span class="mx">$R$</span>。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$r &lt; R$</span>，取 <span class="mx">$r &lt; \rho &lt; R$</span>。</p><ol><li value="1"><strong>在 <span class="mx">$[x_0 - r, x_0 + r]$</span> 上一致收敛</strong>：<span class="mx">$|a_n (x - x_0)^{n}| \le |a_n| \rho^{n}$</span>，而 <span class="mx">$\sum |a_n| \rho^{n}$</span> 收敛（因为 <span class="mx">$\rho &lt; R$</span>），由 Weierstrass 判别法一致收敛。</li></ol><p>再由「一致收敛保连续」，<span class="mx">$f$</span> 在每个这样的区间上连续，从而在 <span class="mx">$|x - x_0| &lt; R$</span> 内连续。</p><ol><li value="2"><strong>逐项求导后的级数</strong>：<span class="mx">$\sum n a_n (x - x_0)^{n-1}$</span> 的收敛半径是</li></ol><div class="mx mx-d">$$\frac{1}{\limsup \sqrt[n]{n|a_n|}} = \frac{1}{\limsup \sqrt[n]{|a_n|}} = R$$</div><p>（因为 <span class="mx">$\sqrt[n]{n} \to 1$</span>。）于是它在 <span class="mx">$[x_0 - r, x_0 + r]$</span> 上也一致收敛（同样用 M-判别法）。</p><ol><li value="3"><strong>交换求导与极限</strong>：对部分和 <span class="mx">$S_N$</span>（多项式）用「导数与极限可交换」：<span class="mx">$S_N' \rightrightarrows$</span> 逐项求导级数，且 <span class="mx">$S_N(x_0) = a_0$</span> 收敛，故 <span class="mx">$f$</span> 可导且 <span class="mx">$f' = \sum n a_n (x - x_0)^{n-1}$</span>。</li><li value="4">逐项积分的结论对 <span class="mx">$f$</span> 的部分和用「极限与积分可交换」同理。∎</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 2 步是整条定理的关键：<strong>求导不改变收敛半径</strong>。若半径会缩，反复求导就会把收敛域吃光，<span class="mx">$C^{\infty}$</span> 的结论也就无从谈起。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.power-series-analytic">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.power-series-analytic.html#e-imp.power-series-analytic">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.power-series-analytic.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

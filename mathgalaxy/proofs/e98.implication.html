@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对称点是反演 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：分式线性变换 + 保角性 ⟹ 关于圆的对称点。由 def.mobius， z ↦ a + R^2/(z - a) 是「平移 + 反演 + 伸缩」的复合，其中 z ↦ 1/bar z 是共轭再取倒数，属于反全纯的分式映射。 保角性的对照：prop.conformal-iff 说全纯…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e98.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e98.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e98.implication</code></p>
+  <h1>对称点是反演：<span class="mx">$z^{*} = a + R^{2}/\overline{(z - a)}$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">+</span> <a href="../nodes/prop.conformal-iff.html">保角性</a> <span class="op">⟹</span> <a href="../nodes/def.symmetric-point.html">关于圆的对称点</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="an-en" lang="en">Möbius Transformation</span> <code>def.mobius</code>
+  <div class="an-stm"><p><strong>白话</strong>：分式线性变换是复球面上最「刚性」的一类全纯双射 —— 它把圆（含直线）送到圆，并且保持交比不变。</p><p>形如</p><div class="mx mx-d">$$f(z) = \frac{az + b}{cz + d}, \qquad a, b, c, d \in \mathbb{C},\ ad - bc \ne 0$$</div><p>的映射称为<strong>分式线性变换</strong>（Möbius 变换）。</p><p>它延拓成 Riemann 球面 <span class="mx">$\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$</span> 到自身的双射：<span class="mx">$c \ne 0$</span> 时 <span class="mx">$f(-d/c) = \infty$</span>、<span class="mx">$f(\infty) = a/c$</span>；</p><p><span class="mx">$c = 0$</span> 时 <span class="mx">$f(\infty) = \infty$</span>。</p><p>逆映射仍是分式线性变换：</p><div class="mx mx-d">$$f^{-1}(w) = \frac{dw - b}{-cw + a}.$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.conformal-iff.html">保角性</a> <span class="an-en" lang="en">Nonvanishing Derivative and Conformality</span> <code>prop.conformal-iff</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在导数不为零的地方「保角」—— 两条曲线在那里相交的角度，像里还是同样的角度；反过来，实可微又保角的映射一定是全纯的。</p><p><strong>(i)</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 的邻域内全纯且 <span class="mx">$f'(z_0) \ne 0$</span>。则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 处<strong>保角</strong>：任意两条过 <span class="mx">$z_0$</span> 且<strong>在 <span class="mx">$z_0$</span> 处速度非零</strong>的光滑曲线，其像曲线在 <span class="mx">$f(z_0)$</span> 处的夹角与原来<strong>大小相同、方向相同</strong>。（⚠「速度非零」不能省：<span class="mx">$\gamma_{1}(t) = t^{2}$</span>、<span class="mx">$\gamma_{2}(t) = i t^{2}$</span> 在 <span class="mx">$t = 0$</span> 处切向不存在，夹角无从谈起。）</p><p><strong>(ii)</strong> 反之，若 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 实可微、在 <span class="mx">$z_0$</span> 处保角（保向），则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 满足 Cauchy–Riemann 方程，从而复可微。</p><p>因此<strong>共形映射 = 全纯且导数处处非零</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.symmetric-point.html">关于圆的对称点</a> <span class="an-en" lang="en">Symmetric point with respect to a circle</span> <code>def.symmetric-point</code>
+  <div class="an-stm"><p>设圆 <span class="mx">$C$</span> 的圆心为 <span class="mx">$a$</span>、半径为 <span class="mx">$R$</span>。称 <span class="mx">$z$</span> 与 <span class="mx">$z^{*}$</span> <strong>关于 <span class="mx">$C$</span> 对称</strong>，如果</p><div class="mx mx-d">$$(z - a)(\overline{z^{*}} - \bar a) = R^{2},$$</div><p>并且 <span class="mx">$\arg(z - a) = \arg(z^{*} - a)$</span>（即 <span class="mx">$a, z, z^{*}$</span> 三点共线且同向）。</p><p>（等价地：<span class="mx">$z^{*}$</span> 在射线 <span class="mx">$a + t(z - a)$</span>（<span class="mx">$t &gt; 0$</span>）上，且 <span class="mx">$|z - a|\,|z^{*} - a| = R^{2}$</span>。）</p><p>关于<strong>直线</strong> <span class="mx">$L$</span> 的对称就是通常的镜像；把 <span class="mx">$L$</span> 看成过 <span class="mx">$\infty$</span> 的圆，两种情形可以合成一句：「<span class="mx">$z, z^{*}$</span> 关于圆 <span class="mx">$C$</span> 对称 <span class="mx">$\iff$</span> 每个过 <span class="mx">$z, z^{*}$</span> 的圆都与 <span class="mx">$C$</span> 正交」。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.mobius" href="#" title="def.mobius">分式线性变换</a>，<span class="mx">$z \mapsto a + R^{2}/\overline{(z - a)}$</span> 是「平移 + 反演 + 伸缩」的复合，其中 <span class="mx">$z \mapsto 1/\bar z$</span> 是共轭再取倒数，属于反全纯的分式映射。</p><p><strong>保角性的对照</strong>：<a class="pn-xlink" data-xlink="prop.conformal-iff" href="#" title="prop.conformal-iff">保角性</a> 说全纯 + 导数非零 = 保角且保定向；而反演是<strong>反全纯</strong>的，保角但<strong>反定向</strong>。对称点正是在这个反全纯映射下与 <span class="mx">$z$</span> 配对，所以「关于圆对称」与「关于直线镜像」是同一件事的两种外观（直线 = 过 <span class="mx">$\infty$</span> 的圆）。</p><p><strong>验算</strong>：<span class="mx">$|z - a|\,|z^{*} - a| = |z - a| \cdot R^{2}/|z - a| = R^{2}$</span>，且 <span class="mx">$z^{*} - a$</span> 与 <span class="mx">$z - a$</span> 同向（因为取了共轭再取倒数只改模长不改方向）。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>对称 <span class="mx">$\ne$</span> 到圆心等距；对称是反演，距离的<strong>乘积</strong>固定。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e98.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.symmetric-point.html#e-e98.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e98.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

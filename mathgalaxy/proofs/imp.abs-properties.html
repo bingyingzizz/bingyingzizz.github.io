@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>绝对值的定义 运算性质 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：绝对值 |x| ⟹ 绝对值的运算性质。以下都按 x ≥ 0 与 x &lt; 0 分情形，用 |x| = max{x, -x} 。 (i) 两种情形下 |x| 分别是 x 或 -x ，都 ≥ 0 ； |x| = 0 迫使 x = 0 。 |-x| ：若 x ≥ 0 则 -x ≤ 0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.abs-properties.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式</a><span class="sep">›</span><span aria-current="page">imp.abs-properties</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.abs-properties</code></p>
+  <h1>绝对值的定义 <span class="mx">$\implies$</span> 运算性质</h1>
+  <p class="pf-rel big"><a href="../nodes/def.abs.html">绝对值 |x|</a> <span class="op">⟹</span> <a href="../nodes/prop.abs-properties.html">绝对值的运算性质</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abs.html">绝对值 |x|</a> <span class="an-en" lang="en">Absolute value</span> <code>def.abs</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<strong>有序域</strong>（<span class="mx">$\mathbb{Q}$</span> 与 <span class="mx">$\mathbb{R}$</span> 都是），<span class="mx">$x \in K$</span>。定义</p><div class="mx mx-d">$$|x| := \begin{cases} x, &amp; x \ge 0 \\ -x, &amp; x &lt; 0 \end{cases} \qquad\text{i.e.}\qquad |x| = \max\{x, -x\}$$</div><p>于是 <span class="mx">$|x| \ge 0$</span> 恒成立，且 <span class="mx">$|x| = 0 \iff x = 0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.abs-properties.html">绝对值的运算性质</a> <span class="an-en" lang="en">Properties of the absolute value</span> <code>prop.abs-properties</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是有序域，<span class="mx">$x, y \in K$</span>，<span class="mx">$c \ge 0$</span>。则</p><p><strong>(i)</strong> <span class="mx">$|x| \ge 0$</span>，<span class="mx">$|x| = 0 \iff x = 0$</span>，<span class="mx">$|-x| = |x|$</span>，<span class="mx">$-|x| \le x \le |x|$</span>；</p><p><strong>(ii)</strong> <span class="mx">$|xy| = |x|\,|y|$</span>，且 <span class="mx">$y \ne 0 \implies \left|\dfrac{x}{y}\right| = \dfrac{|x|}{|y|}$</span>；</p><p><strong>(iii)</strong> <span class="mx">$|x|^{2} = x^{2}$</span>；</p><p><strong>(iv)</strong> <span class="mx">$|x| \le c \iff -c \le x \le c$</span>；<span class="mx">$|x| &lt; c \iff -c &lt; x &lt; c$</span>；</p><p><strong>(v)</strong> <span class="mx">$|x| &gt; c \iff x &gt; c \ \vee\ x &lt; -c$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>以下都按 <span class="mx">$x \ge 0$</span> 与 <span class="mx">$x &lt; 0$</span> 分情形，用 <span class="mx">$|x| = \max\{x, -x\}$</span>。</p><p><strong>(i)</strong> 两种情形下 <span class="mx">$|x|$</span> 分别是 <span class="mx">$x$</span> 或 <span class="mx">$-x$</span>，都 <span class="mx">$\ge 0$</span>；<span class="mx">$|x| = 0$</span> 迫使 <span class="mx">$x = 0$</span>。</p><p><span class="mx">$|-x|$</span>：若 <span class="mx">$x \ge 0$</span> 则 <span class="mx">$-x \le 0$</span>，<span class="mx">$|-x| = -(-x) = x = |x|$</span>；</p><p>另一情形对称。</p><p><span class="mx">$-|x| \le x \le |x|$</span> 由 <span class="mx">$x \le \max\{x,-x\}$</span> 与 <span class="mx">$-x \le \max\{x,-x\}$</span> 直接读出。</p><p><strong>(ii)</strong> 四种符号组合分别验证：<span class="mx">$x, y \ge 0$</span> 时 <span class="mx">$xy \ge 0$</span>，<span class="mx">$|xy| = xy = |x||y|$</span>；<span class="mx">$x \ge 0 &gt; y$</span> 时 <span class="mx">$xy \le 0$</span>，<span class="mx">$|xy| = -xy = x \cdot (-y) = |x||y|$</span>；</p><p>其余两种对称。</p><p>商由 <span class="mx">$|x| = |y| \cdot |x/y|$</span> 与 <span class="mx">$|y| &gt; 0$</span> 两边除以 <span class="mx">$|y|$</span> 得到。</p><p><strong>(iii)</strong> 两种情形都有 <span class="mx">$|x|^{2} = x^{2}$</span>（<span class="mx">$(-x)^{2} = x^{2}$</span>）。</p><p><strong>(iv)</strong> 若 <span class="mx">$|x| \le c$</span>，由 (i) 的 <span class="mx">$-|x| \le x \le |x|$</span> 得 <span class="mx">$-c \le x \le c$</span>。反之若 <span class="mx">$-c \le x \le c$</span>：<span class="mx">$x \ge 0$</span> 时 <span class="mx">$|x| = x \le c$</span>；<span class="mx">$x &lt; 0$</span> 时 <span class="mx">$|x| = -x \le c$</span>。严格版同理。</p><p><strong>(v)</strong> <span class="mx">$|x| &gt; c$</span> 即「并非 <span class="mx">$|x| \le c$</span>」，由 (iv) 的等价取反得 <span class="mx">$x &gt; c$</span> 或 <span class="mx">$x &lt; -c$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.abs-properties">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.abs-properties.html#e-imp.abs-properties">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.abs-properties.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

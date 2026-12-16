@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.ext-is-rhom · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：扩展群 Ext + 内 Hom ⟹ Ext 就是导出 Hom。证明。 右边 Ext^n(M, K^bullet) = HomD(M, K^bullet[n]) ，左边用内射消解算。 先化到 K^bullet 本身…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ext-is-rhom.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.ext-is-rhom</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.ext-is-rhom</code></p>
+  <h1><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">⟹</span> <a href="../nodes/prop.ext-is-rhom.html">Ext 就是导出 Hom</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="op">⟹</span> <a href="../nodes/prop.ext-is-rhom.html">Ext 就是导出 Hom</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="an-en" lang="en">Extension group</span> <code>def.ext</code>
+  <div class="an-stm"><p><span class="mx">$L^{\bullet}$</span> 被 <span class="mx">$K^{\bullet}$</span> 的<strong>第 <span class="mx">$n$</span> 个扩展群</strong>是</p><div class="mx mx-d">$$\operatorname{Ext}^{n}(K^{\bullet}, L^{\bullet}) := \operatorname{Hom}_{D(\mathcal{A})}\bigl(K^{\bullet},\ L^{\bullet}[n]\bigr).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.internal-hom.html">内 Hom</a> <span class="an-en" lang="en">Internal hom</span> <code>def.internal-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯，<span class="mx">$X \in \mathcal{T}$</span>、<span class="mx">$M \in \mathcal{T}(\mathbf{Ab})$</span>。则</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ext-is-rhom.html">Ext 就是导出 Hom</a> <span class="an-en" lang="en">Ext Is Derived Hom</span> <code>prop.ext-is-rhom</code>
+  <div class="an-stm"><p>若 <span class="mx">$M \in \mathcal{A}$</span>、<span class="mx">$K^{\bullet} \in C^{+}(\mathcal{A})$</span>，则 <span class="mx">$R^{n}\operatorname{Hom}(M, K^{\bullet}) = \operatorname{Ext}^{n}(M, K^{\bullet})$</span>（对偶地 <span class="mx">$R^{n}\operatorname{Hom}(-, N)$</span> 给出另一边的 <span class="mx">$\operatorname{Ext}$</span>）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 右边 <span class="mx">$\operatorname{Ext}^{n}(M, K^{\bullet}) = \operatorname{Hom}_{D}(M, K^{\bullet}[n])$</span>，左边用内射消解算。</p><p>先化到 <span class="mx">$K^{\bullet}$</span> <strong>本身就是内射复形</strong>的情形（一般情形取内射消解 <span class="mx">$K^{\bullet} \to I^{\bullet}$</span>，两边都对它不变）。</p><p>于是由「上有界内射复形里 Hom 就是导出 Hom」</p><div class="mx mx-d">$$\operatorname{Ext}^{n}(M, I^{\bullet}) = \operatorname{Hom}_{D}(M, I^{\bullet}[n]) = \operatorname{Hom}_{\mathbf{K}}(M, I^{\bullet}[n]) = H^{0}\bigl(\operatorname{Hom}(M, I^{\bullet}[n])\bigr) = H^{n}\bigl(\operatorname{Hom}(M, I^{\bullet})\bigr),$$</div><p>而最右边正是 <span class="mx">$R^{n}\operatorname{Hom}(M, I^{\bullet})$</span>（内射复形上 <span class="mx">$R\operatorname{Hom} = \operatorname{Hom}$</span>）。 <strong>最后那步 <span class="mx">$\operatorname{Hom}_{\mathbf{K}} = H^{0}(\operatorname{Hom})$</span> 要交代一句</strong>：</p><ul><li><span class="mx">$\operatorname{Hom}_{C}(M, I^{\bullet}) = Z^{0}\bigl(\operatorname{Hom}(M, I^{\bullet})\bigr)$</span> —— 链映射就是「<span class="mx">$f : M \to I^{0}$</span> 且 <span class="mx">$d^{0} f = 0$</span>」，即 <span class="mx">$0$</span>-闭上链；</li><li><span class="mx">$f$</span> 同伦于零 <span class="mx">$\iff$</span> <span class="mx">$f = d^{0} \circ s$</span>（<span class="mx">$M$</span> 集中在 <span class="mx">$0$</span> 次，同伦只剩一项），即 <span class="mx">$f \in B^{0}$</span>。</li></ul><p>两句话一比即得。</p><p>（「上有界内射复形里 <span class="mx">$\operatorname{Hom}$</span> 等于导出 <span class="mx">$\operatorname{Hom}$</span>」本图未单列节点，上面的 <span class="mx">$Z^{0}/B^{0}$</span> 交代已使其自足。）∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ext-is-rhom">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ext-is-rhom.html#e-imp.ext-is-rhom">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ext-is-rhom.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单位正交 Frenet–Serret 公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：曲率与挠率 + 弧长 ⟹ Frenet–Serret 公式。全程弧长参数， ⟨ T,T⟩ = ⟨ N,N⟩ = ⟨ B,B⟩ = 1 ，两两正交。 (1) T' = κ N 。 由 ⟨ T,T⟩ = 1 得 ⟨ T',T⟩ = 0 ，即 T'⊥ T ； 而 N 的定义就是 T' 的…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-frenet.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程</a><span class="sep">›</span><span aria-current="page">imp.tu-frenet</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-frenet</code></p>
+  <h1>单位正交 <span class="mx">$\implies$</span> Frenet–Serret 公式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.frenet-frame.html">曲率与挠率</a> <span class="op">+</span> <a href="../nodes/def.arc-length.html">弧长</a> <span class="op">⟹</span> <a href="../nodes/thm.frenet-serret.html">Frenet–Serret 公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.frenet-frame.html">曲率与挠率</a> <span class="an-en" lang="en">Frenet Frame, Curvature and Torsion</span> <code>def.frenet-frame</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：沿曲线架一副跟着转的正交标架，把「弯」与「扭」各压缩成一个数 —— 这是曲线的活动标架法。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.arc-length.html">弧长</a> <span class="an-en" lang="en">Arc Length</span> <code>def.arc-length</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给曲线装一把尺 —— 把速度的模长一路累加得到长度，再用长度当参数，把曲线改写成匀速的。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.frenet-serret.html">Frenet–Serret 公式</a> <span class="an-en" lang="en">Frenet–Serret Formulas</span> <code>thm.frenet-serret</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma$</span> 是弧长参数化的 <span class="mx">$C^{3}$</span> 正则曲线，<span class="mx">$\kappa&gt;0$</span>。则</p><div class="mx mx-d">$$T' = \kappa N,\qquad N' = -\kappa T+\tau B,\qquad B' = -\tau N .$$</div><p>写成矩阵就是</p><div class="mx mx-d">$$\begin{pmatrix} T' \\ N' \\ B' \end{pmatrix} = \begin{pmatrix} 0 &amp; \kappa &amp; 0 \\ -\kappa &amp; 0 &amp; \tau \\ 0 &amp; -\tau &amp; 0 \end{pmatrix}\begin{pmatrix} T \\ N \\ B \end{pmatrix}.$$</div><p>系数矩阵反称 —— 这正是「标架始终是正交标架」的无穷小写法。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>全程弧长参数，<span class="mx">$\langle T,T\rangle = \langle N,N\rangle = \langle B,B\rangle = 1$</span>，两两正交。</p><p><strong>(1) <span class="mx">$T' = \kappa N$</span>。</strong> 由 <span class="mx">$\langle T,T\rangle = 1$</span> 得 <span class="mx">$\langle T',T\rangle = 0$</span>，即 <span class="mx">$T'\perp T$</span>；</p><p>而 <span class="mx">$N$</span> 的定义就是 <span class="mx">$T'$</span> 的方向（<span class="mx">$N := T'/\kappa$</span>，<span class="mx">$\kappa = \lVert T'\rVert$</span>），故 <span class="mx">$T' = \lVert T'\rVert N = \kappa N$</span>。</p><p><strong>(2) <span class="mx">$B' = -\tau N$</span>。</strong> <span class="mx">$\langle B,B\rangle = 1$</span> 给 <span class="mx">$B'\perp B$</span>；又 <span class="mx">$\langle B,T\rangle = 0$</span> 给</p><div class="mx mx-d">$$0 = \langle B',T\rangle+\langle B,T'\rangle = \langle B',T\rangle+\kappa\langle B,N\rangle = \langle B',T\rangle ,$$</div><p>故 <span class="mx">$B'$</span> 与 <span class="mx">$T$</span> 也正交。三维里同时垂直于 <span class="mx">$T$</span> 与 <span class="mx">$B$</span> 的方向只有 <span class="mx">$\pm N$</span>，于是 <span class="mx">$B' = \langle B',N\rangle N = -\tau N$</span>，最后一步是 <span class="mx">$\tau$</span> 的定义。</p><p><strong>(3) <span class="mx">$N' = -\kappa T+\tau B$</span>。</strong> <span class="mx">$\langle N,N\rangle = 1$</span> 给 <span class="mx">$N'\perp N$</span>，所以 <span class="mx">$N'$</span> 落在 <span class="mx">$\{T,B\}$</span> 张成的平面里，只需两个系数：</p><div class="mx mx-d">$$\langle N',T\rangle = -\langle N,T'\rangle = -\kappa\langle N,N\rangle = -\kappa ,\qquad \langle N',B\rangle = -\langle N,B'\rangle = \tau\langle N,N\rangle = \tau .$$</div><p>于是 <span class="mx">$N' = -\kappa T+\tau B$</span>。∎</p><p>⭐ 三条的证明只用了「标架单位正交」这一件事 —— 与曲面情形 <span class="mx">$e_{i}$</span> 的反称性证明（<code>imp.dg-antisym</code>）是同一段计算。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-frenet">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.frenet-serret.html#e-imp.tu-frenet">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.frame.html#proofs">活动标架与结构方程 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-frenet.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

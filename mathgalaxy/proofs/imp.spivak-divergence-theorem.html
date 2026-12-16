@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对 用 Stokes 散度定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：散度 + 边界的符号约定 + Stokes 定理 ⟹ 散度定理。（1）造一个 (n-1) -形式。 令 ω := ιXdV 。 按散度的等价定义（Cartan 公式那一版）， dω = (divX) dV 。 ω 在 M 上光滑，故可限制到 ∂ M 。 （2）用 Stokes。 M…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.spivak-divergence-theorem.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">imp.spivak-divergence-theorem</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.spivak-divergence-theorem</code></p>
+  <h1>对 <span class="mx">$\iota_{X}\mathrm{d}V$</span> 用 Stokes <span class="mx">$\implies$</span> 散度定理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.divergence.html">散度</a> <span class="op">+</span> <a href="../nodes/prop.boundary-sign-convention.html">边界的符号约定</a> <span class="op">+</span> <a href="../nodes/thm.stokes.html">Stokes 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.divergence-theorem.html">散度定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.divergence.html">散度</a> <span class="an-en" lang="en">Divergence</span> <code>def.divergence</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：散度回答「一点附近向量场往外冒得多快」。定义成「沿 <span class="mx">$X$</span> 推着走时体积形式的变化率」—— 不用坐标，而且一写下来就得到散度定理。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.boundary-sign-convention.html">边界的符号约定</a> <span class="an-en" lang="en">Sign Convention for Boundaries</span> <code>prop.boundary-sign-convention</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把两个「边界」对齐 —— 一个是方块上按坐标编号定出来的代数边界 <span class="mx">$\partial c$</span>，一个是带边流形上按「外法向在前」定出来的几何边界。它们相差的正是那串符号 <span class="mx">$(-1)^{i+\alpha}$</span>。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.stokes.html">Stokes 定理</a> <span class="an-en" lang="en">Stokes' Theorem</span> <code>thm.stokes</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把微积分基本定理升到任意维 —— 边界上的积分等于内部外微分的积分，一个公式吃掉 Green、Gauss–Ostrogradsky 与 Kelvin–Stokes。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.divergence-theorem.html">散度定理</a> <span class="an-en" lang="en">Divergence Theorem</span> <code>thm.divergence-theorem</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：散度在整块流形上积起来，等于流量从边界漏出去的通量。这是 Gauss 公式在任意维数、任意黎曼流形上的样子，也是「散度 = 源密度」这句口号的正式版本。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（1）造一个 <span class="mx">$(n-1)$</span>-形式。</strong> 令 <span class="mx">$\omega := \iota_{X}\mathrm{d}V$</span>。</p><p>按散度的等价定义（Cartan 公式那一版），<span class="mx">$\mathrm{d}\omega = (\operatorname{div}X)\,\mathrm{d}V$</span>。</p><p><span class="mx">$\omega$</span> 在 <span class="mx">$M$</span> 上光滑，故可限制到 <span class="mx">$\partial M$</span>。</p><p><strong>（2）用 Stokes。</strong> <span class="mx">$M$</span> 紧致、定向、带边，由 <a class="pn-xlink" data-xlink="thm.stokes" href="#" title="thm.stokes">Stokes 定理</a></p><div class="mx mx-d">$$\int_{M}(\operatorname{div}X)\,\mathrm{d}V = \int_{M}\mathrm{d}\omega = \int_{\partial M}\omega .$$</div><p><strong>（3）认出边界上的 <span class="mx">$\omega$</span>。</strong> 取 <span class="mx">$p\in\partial M$</span> 与 <span class="mx">$T_{p}\partial M$</span> 的一组正向基 <span class="mx">$(v_{1},\ldots,v_{n-1})$</span>。</p><p>按诱导定向（外法向在前，见 <a class="pn-xlink" data-xlink="prop.boundary-sign-convention" href="#" title="prop.boundary-sign-convention">边界的符号约定</a>），<span class="mx">$(N,v_{1},\ldots,v_{n-1})$</span> 是 <span class="mx">$T_{p}M$</span> 的正向标准正交基，故 <span class="mx">$\mathrm{d}V(N,v_{1},\ldots,v_{n-1}) = 1$</span>。</p><p>写 <span class="mx">$X = \langle X,N\rangle N+X^{\top}$</span>，其中 <span class="mx">$X^{\top}\in T_{p}\partial M$</span>。</p><p>于是</p><div class="mx mx-d">$$\omega(v_{1},\ldots,v_{n-1}) = \mathrm{d}V(X,v_{1},\ldots,v_{n-1}) = \langle X,N\rangle\,\mathrm{d}V(N,v_{1},\ldots,v_{n-1})+\mathrm{d}V(X^{\top},v_{1},\ldots,v_{n-1}) .$$</div><p>第二项为零：写 <span class="mx">$X^{\top} = \sum_{j}a_{j}v_{j}$</span>，则它等于 <span class="mx">$\sum_{j}a_{j}\mathrm{d}V(v_{j},v_{1},\ldots,v_{n-1})$</span>，每一项都有两个相同的槽（<span class="mx">$v_{j}$</span> 出现两次），交错性给出零。</p><p>所以 <span class="mx">$\omega(v_{1},\ldots,v_{n-1}) = \langle X,N\rangle$</span>，即 <span class="mx">$\omega|_{\partial M} = \langle X,N\rangle\,\mathrm{d}A$</span>。</p><p><strong>（4）合并。</strong> 代入 (2) 得 <span class="mx">$\int_{M}(\operatorname{div}X)\mathrm{d}V = \int_{\partial M}\langle X,N\rangle\,\mathrm{d}A$</span>。∎</p><p>⭐ 两个约定各出一半的力：诱导定向让 <span class="mx">$(N,v_{1},\ldots,v_{n-1})$</span> 成为正向基（否则第一步就少一个号），外法向让 <span class="mx">$N$</span> 与 <span class="mx">$\mathrm{d}V$</span> 的配对恰好给出 <span class="mx">$\langle X,N\rangle$</span>（否则第二项不消失）。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.spivak-divergence-theorem">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.divergence-theorem.html#e-imp.spivak-divergence-theorem">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.spivak-divergence-theorem.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

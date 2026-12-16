@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>张量保正合 整环上平坦即无挠 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：平坦的等价说法 + 平坦模 ⟹ 平坦模无挠。取 0 ≠ r ∈ R 。 R 是整环， r 不是零因子，故 R → R 的核为零，即 0 ⟶ R → R 正合。 M 平坦，把这一列张量掉，得 0 ⟶ M → M 正合 —— 即乘 r 在 M 上单射，这正是无挠 ✓。 主理想整环上的反…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.flat-torsionfree.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.flat.html#proofs">平坦模</a><span class="sep">›</span><span aria-current="page">imp.flat-torsionfree</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.flat-torsionfree</code></p>
+  <h1>张量保正合 <span class="mx">$\implies$</span> 整环上平坦即无挠</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a> <span class="op">+</span> <a href="../nodes/def.flat-module.html">平坦模</a> <span class="op">⟹</span> <a href="../nodes/prop.flat-domain-torsionfree.html">平坦模无挠</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.flat-equivalences.html">平坦的等价说法</a> <span class="an-en" lang="en">Equivalent Characterizations of Flatness</span> <code>prop.flat-equivalences</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是交换含幺环，<span class="mx">$N$</span> 是 <span class="mx">$R$</span>-模。下列等价：</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.flat-module.html">平坦模</a> <span class="an-en" lang="en">Flat Module</span> <code>def.flat-module</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是环、<span class="mx">$F$</span> 是<strong>右</strong> <span class="mx">$R$</span>-模。<span class="mx">$F$</span> 叫<strong>平坦的</strong>（flat），如果函子</p><div class="mx mx-d">$$F \otimes_{R} - : R\text{-}\mathbf{Mod} \longrightarrow \mathbf{Ab}$$</div><p>是<strong>正合</strong>的。展开成一条要求：对每条短正合列 <span class="mx">$0 \to M_{1} \to M \to M_{2} \to 0$</span>，张量后</p><div class="mx mx-d">$$0 \to F\otimes_{R} M_{1} \to F\otimes_{R} M \to F\otimes_{R} M_{2} \to 0$$</div><p>仍正合。（右端自动满，因为 <span class="mx">$\otimes$</span> 右正合；所以真正的要求只有「保住单射」。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.flat-domain-torsionfree.html">平坦模无挠</a> <span class="an-en" lang="en">Flatness and Torsion-Freeness over a Domain</span> <code>prop.flat-domain-torsionfree</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>整环</strong>，<span class="mx">$M$</span> 是平坦 <span class="mx">$R$</span>-模。则 <span class="mx">$M$</span> <strong>无挠</strong>：对 <span class="mx">$r \ne 0$</span> 与 <span class="mx">$m \in M$</span>，<span class="mx">$r m = 0$</span> 蕴含 <span class="mx">$m = 0$</span>。等价地，乘 <span class="mx">$r$</span> 的映射 <span class="mx">$M \xrightarrow{\;\cdot r\;} M$</span> 单射。</p><p>反之，若 <span class="mx">$R$</span> 是<strong>主理想整环</strong>，则无挠 <span class="mx">$\iff$</span> 平坦。一般整环上「无挠」严格弱于「平坦」。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 <span class="mx">$0 \ne r \in R$</span>。<span class="mx">$R$</span> 是整环，<span class="mx">$r$</span> 不是零因子，故 <span class="mx">$R \xrightarrow{\;\cdot r\;} R$</span> 的核为零，即</p><div class="mx mx-d">$$0 \longrightarrow R \xrightarrow{\;\cdot r\;} R$$</div><p>正合。<span class="mx">$M$</span> 平坦，把这一列张量掉，得</p><div class="mx mx-d">$$0 \longrightarrow M \xrightarrow{\;\cdot r\;} M$$</div><p>正合 —— 即乘 <span class="mx">$r$</span> 在 <span class="mx">$M$</span> 上单射，这正是无挠 ✓。</p><p><strong>主理想整环上的反向</strong>：无挠模的每个有限生成子模是自由模（PID 上有限生成无挠即自由）；<span class="mx">$M$</span> 是这些子模的滤过余极限；自由模平坦，而平坦模的滤过余极限平坦（<span class="mx">$(-)\otimes$</span> 保滤过余极限，单射性在滤过余极限下封闭），故 <span class="mx">$M$</span> 平坦 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>反例（一般整环上）：<span class="mx">$R = k[x, y]$</span> 的理想 <span class="mx">$I = (x, y)$</span> 无挠但不平坦 —— <span class="mx">$x \otimes y - y \otimes x \ne 0$</span> 而它的像是 <span class="mx">$xy - yx = 0$</span>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.flat-torsionfree">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.flat-domain-torsionfree.html#e-imp.flat-torsionfree">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.flat.html#proofs">平坦模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.flat-torsionfree.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

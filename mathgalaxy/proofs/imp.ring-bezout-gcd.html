@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bézout 整环 gcd 整环：gcd 由线性组合直接给出 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Bézout 整环 ⟹ gcd 整环。设 A 是 Bézout 整环。取 a, b ∈ A ，则理想 (a, b) 是主理想，写 (a, b) = (d) 。 由 a ∈ (d) 、 b ∈ (d) 得 d mi…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ring-bezout-gcd.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.ring-bezout-gcd</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.ring-bezout-gcd</code></p>
+  <h1>Bézout 整环 <span class="mx">$\implies$</span> gcd 整环：gcd 由线性组合直接给出</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bezout-domain.html">Bézout 整环</a> <span class="op">⟹</span> <a href="../nodes/def.gcd-domain.html">gcd 整环</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bezout-domain.html">Bézout 整环</a> <span class="an-en" lang="en">Bézout domain</span> <code>def.bezout-domain</code>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫 <strong>Bézout 整环</strong>，若每个<strong>有限生成</strong>理想都是主理想 —— 等价地：任意 <span class="mx">$a, b \in A$</span> 存在 <span class="mx">$d, u, v$</span> 使</p><div class="mx mx-d">$$u a + v b = d = \gcd(a, b) .$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.gcd-domain.html">gcd 整环</a> <span class="an-en" lang="en">GCD domain</span> <code>def.gcd-domain</code>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫 <strong>gcd 整环</strong>，若任意 <span class="mx">$a, b \in A$</span> 都有<strong>最大公因子</strong>：存在 <span class="mx">$d$</span> 使</p><div class="mx mx-d">$$d \mid a,\quad d \mid b,$$</div><p>并且<strong>任何同时整除 <span class="mx">$a, b$</span> 的 <span class="mx">$c$</span> 都整除 <span class="mx">$d$</span></strong>。</p><p>注意「最大」是<strong>整除意义下的最大下界</strong>，不是大小比较 —— 整环上没有全序。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$A$</span> 是 Bézout 整环。取 <span class="mx">$a, b \in A$</span>，则理想 <span class="mx">$(a, b)$</span> 是主理想，写 <span class="mx">$(a, b) = (d)$</span>。</p><p>由 <span class="mx">$a \in (d)$</span>、<span class="mx">$b \in (d)$</span> 得 <span class="mx">$d \mid a$</span>、<span class="mx">$d \mid b$</span>；由 <span class="mx">$d \in (a, b)$</span> 得存在 <span class="mx">$u, v$</span> 使 <span class="mx">$d = ua + vb$</span>。</p><p>若 <span class="mx">$c \mid a$</span>、<span class="mx">$c \mid b$</span>，则 <span class="mx">$c \mid ua + vb = d$</span>。所以 <span class="mx">$d$</span> 是被一切公因子整除的公因子 —— 即 <span class="mx">$\gcd(a,b)$</span>。故 <span class="mx">$A$</span> 是 gcd 整环。</p><p>（这也说明 Bézout 整环里 Euclid 引理可以直接搬：<span class="mx">$p \mid ab$</span> 时取 <span class="mx">$(p, a) = (d)$</span> 论证，与 PID 的证明一字不差。）</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>源头是特例或更强的条件、目标是独立的一般定义，这条只作逻辑包含、不分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ring-bezout-gcd">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.gcd-domain.html#e-imp.ring-bezout-gcd">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ring-bezout-gcd.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>只剩 的尾巴 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：ψ 与 θ 的分组恒等式 + Чебышёв 估计 ⟹ ψ 与 θ 的差是 o(x)。由 lem.psi-theta-sum， ψ(x)-θ(x)=∑k≥2θ(x^1/k) 。每项非负，且 x^1/k≤√(x) 、项数 ≤log2x ，故 0≤ψ(x)-θ(x)≤(log2x) θ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pnt-lemma2.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.pnt-lemma2</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pnt-lemma2</code></p>
+  <h1>只剩 <span class="mx">$k\ge2$</span> 的尾巴：<span class="mx">$O(\sqrt{x}\log x)$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a> <span class="op">+</span> <a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="op">⟹</span> <a href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a> <span class="an-en" lang="en">Chebyshev psi–theta relation</span> <code>lem.psi-theta-sum</code>
+  <div class="an-stm"><p>对 <span class="mx">$x\ge1$</span>，<span class="mx">$\psi(x)=\sum_{k\ge1}\theta\bigl(x^{1/k}\bigr)$</span>。和式有限：<span class="mx">$p^{k}\le x$</span> 迫使 <span class="mx">$k\le\log_{2}x$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="an-en" lang="en">Chebyshev estimate</span> <code>thm.chebyshev-estimate</code>
+  <div class="an-stm"><p>存在常数 <span class="mx">$0 &lt; c_{1} &lt; c_{2}$</span> 使对一切 <span class="mx">$x \ge 2$</span>，</p><div class="mx mx-d">$$c_{1}\,\frac{x}{\log x} &lt; \pi(x) &lt; c_{2}\,\frac{x}{\log x} .$$</div><p>（<span class="mx">$\pi(x) \asymp x/\log x$</span>；初等证明给出的常数例如 <span class="mx">$0.28$</span> 与 <span class="mx">$6$</span>。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a> <span class="an-en" lang="en">Psi minus theta is little-o of x</span> <code>lem.psi-theta-asymptotic</code>
+  <div class="an-stm"><p><span class="mx">$\psi(x)-\theta(x)=O(\sqrt{x}\log x)=o(x)$</span>。因此 <span class="mx">$\psi(x)\sim x\iff\theta(x)\sim x$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="lem.psi-theta-sum" href="#" title="lem.psi-theta-sum">ψ 与 θ 的分组恒等式</a>，<span class="mx">$\psi(x)-\theta(x)=\sum_{k\ge2}\theta(x^{1/k})$</span>。每项非负，且 <span class="mx">$x^{1/k}\le\sqrt{x}$</span>、项数 <span class="mx">$\le\log_{2}x$</span>，故</p><div class="mx mx-d">$$0\le\psi(x)-\theta(x)\le(\log_{2}x)\,\theta(\sqrt{x})\le(\log_{2}x)\,\sqrt{x}\,\log x=o(x),$$</div><p>最后一步用 <span class="mx">$\theta(y)=\sum_{p\le y}\log p\le\pi(y)\log y\le y\log y$</span>。于是 <span class="mx">$\psi=\theta+o(x)$</span>，两者相差 <span class="mx">$o(x)$</span>，渐近等价性相同。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pnt-lemma2">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.psi-theta-asymptotic.html#e-imp.pnt-lemma2">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pnt-lemma2.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

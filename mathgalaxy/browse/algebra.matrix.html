@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>矩阵与行列式（Matrices and Determinants）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="矩阵与行列式 / Matrices and Determinants：21 个概念。造出「把线性映射写成数字阵列」的整套工具：矩阵 → 选定基后的线性映射 ⟷ 矩阵 → 基变换与相似 → 初等变换与秩 → 线性方程组的解结构 → 行列式（交错多重线性的唯一刻画）→ 乘性 → Laplace 展开与 Cramer…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.matrix.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">矩阵与行列式</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>矩阵与行列式 <span lang="en">Matrices and Determinants</span></h1>
+  <p class="lede">造出「把线性映射写成数字阵列」的整套工具：矩阵 → 选定基后的线性映射 ⟷ 矩阵 → 基变换与相似 → 初等变换与秩 → 线性方程组的解结构 → **行列式**（交错多重线性的唯一刻画）→ 乘性 → Laplace 展开与 Cramer 法则。</p>
+  <p class="at-meta"><code>algebra.matrix</code> · 21 个概念 concepts · 12 个证明页 proof pages ·
+    <a href="../#c=algebra.matrix">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.matrix">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.matrix.html">矩阵</a><span class="an-en" lang="en">Matrix</span><code>def.matrix</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$m, n \ge 1$</span>。一个 <span class="mx">$m \times n$</span> 的<strong>矩阵</strong>是 <span class="mx">$K$</span> 中元素排成的长方形阵列</p><div class="mx mx-d">$$A = (a_{ij}) = \begin{pmatrix} a_{11} &amp; \cdots &amp; a_{1n} \\ \vdots &amp; &amp; \vdots \\ a_{m1} &amp; \cdots &amp; a_{mn} \end{pmatrix}, \qquad a_{ij} \in K$$</div><p>（<span class="mx">$i$</span> 是行指标、<span class="mx">$j$</span> 是列指标，都从 <span class="mx">$1$</span> 数起。）全体 <span class="mx">$m \times n$</span> 矩阵记 <span class="mx">$M_{m \times n}(K)$</span>，方阵记 <span class="mx">$M_n(K) := M_{n \times n}(K)$</span>。</p><p><span class="mx">$A$</span> 的第 <span class="mx">$j$</span> <strong>列</strong>是 <span class="mx">$K^{m}$</span> 中的列向量，第 <span class="mx">$i$</span> <strong>行</strong>是 <span class="mx">$K^{n}$</span> 中的行向量。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vs.html">线性无关与基</a></p>
+</li>
+<li class="an" id="def.multilinear-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.multilinear-form.html">多重线性型</a><span class="an-en" lang="en">Multilinear form</span><code>def.multilinear-form</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间。映射 <span class="mx">$f : V^{n} := V \times \cdots \times V \to K$</span> 叫 <strong><span class="mx">$n$</span> 重线性型</strong>，当且仅当固定任意 <span class="mx">$n - 1$</span> 个变元后，剩下的那个变元是线性的：对每个 <span class="mx">$i$</span>，</p><div class="mx mx-d">$$f(\ldots, v_i + c\,w_i, \ldots) = f(\ldots, v_i, \ldots) + c\, f(\ldots, w_i, \ldots)$$</div><p>全体 <span class="mx">$n$</span> 重线性型记 <span class="mx">$\operatorname{Mult}_n(V; K)$</span>，它按逐点运算成为 <span class="mx">$K$</span>-向量空间。</p><p><span class="mx">$n = 2$</span> 时叫<strong>双线性型</strong>；固定一组基后，<span class="mx">$n$</span> 重线性型与「<span class="mx">$n$</span> 维数组 <span class="mx">$(f(e_{i_1}, \ldots, e_{i_n}))$</span>」一一对应。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.tensor-universal-property.html">张量积的万有性质</a> <a class="pf" href="../proofs/imp.derived-multilinear-tensor-dual.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vs.html">线性无关与基</a></p>
+</li>
+<li class="an" id="def.alternating-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.alternating-form.html">交错型</a><span class="an-en" lang="en">Alternating form</span><code>def.alternating-form</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : V^{n} \to K$</span> 是多重线性型。</p><ul><li><span class="mx">$f$</span> 叫<strong>对称的</strong>，当且仅当对任意置换 <span class="mx">$\sigma$</span> 有 <span class="mx">$f(v_{\sigma(1)}, \ldots, v_{\sigma(n)}) = f(v_1, \ldots, v_n)$</span>；</li><li><span class="mx">$f$</span> 叫<strong>交错的</strong>，当且仅当任有两个变元相等时 <span class="mx">$f = 0$</span>；</li><li><span class="mx">$f$</span> 叫<strong>反称的</strong>，当且仅当 <span class="mx">$f(v_{\sigma(1)}, \ldots) = \operatorname{sgn}(\sigma)\, f(v_1, \ldots)$</span>。</li></ul><p>在域的特征 <span class="mx">$\ne 2$</span> 时，<strong>交错 <span class="mx">$\iff$</span> 反称</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.multilinear-form.html">多重线性型</a></p>
+</li>
+<li class="an" id="def.elementary-matrix">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a><span class="an-en" lang="en">Elementary operations and elementary matrices</span><code>def.elementary-matrix</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p><strong>初等行变换</strong>指下列三种操作：</p><ul><li>把第 <span class="mx">$i$</span> 行与第 <span class="mx">$j$</span> 行<strong>互换</strong>；</li><li>把第 <span class="mx">$i$</span> 行乘以非零常数 <span class="mx">$c$</span>；</li><li>把第 <span class="mx">$j$</span> 行的 <span class="mx">$c$</span> 倍<strong>加到</strong>第 <span class="mx">$i$</span> 行上（<strong>要求 <span class="mx">$i \ne j$</span></strong>；<span class="mx">$i = j$</span>、<span class="mx">$c = -1$</span> 会得到不可逆的 <span class="mx">$\operatorname{diag}(0, 1)$</span>）。</li></ul><p>对单位矩阵 <span class="mx">$I_n$</span> 做一次上述操作得到的矩阵叫<strong>初等矩阵</strong>（记 <span class="mx">$E$</span>）。关键性质是：<strong>对 <span class="mx">$A$</span> 做一次初等行变换，等于在左边乘上相应的初等矩阵</strong>，即把 <span class="mx">$A$</span> 换成 <span class="mx">$EA$</span>。</p><p>每个初等矩阵都<strong>可逆</strong>，且逆仍是初等矩阵（同类型的）：互换的逆是自己、乘 <span class="mx">$c$</span> 的逆是乘 <span class="mx">$c^{-1}$</span>、加 <span class="mx">$c$</span> 倍的逆是加 <span class="mx">$-c$</span> 倍。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix.html">矩阵</a></p>
+</li>
+<li class="an" id="def.matrix-operations">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.matrix-operations.html">矩阵的加法与乘法</a><span class="an-en" lang="en">Addition and multiplication of matrices</span><code>def.matrix-operations</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A = (a_{ij})$</span>、<span class="mx">$B = (b_{ij})$</span> 同型（都是 <span class="mx">$m \times n$</span>）。</p><p><strong>加法与数乘</strong>（逐分量）：</p><div class="mx mx-d">$$(A + B)_{ij} := a_{ij} + b_{ij}, \qquad (cA)_{ij} := c\,a_{ij}$$</div><p><strong>乘法</strong>：设 <span class="mx">$A \in M_{m \times n}(K)$</span>、<span class="mx">$B \in M_{n \times p}(K)$</span>，则 <span class="mx">$AB \in M_{m \times p}(K)$</span> 定义为</p><div class="mx mx-d">$$(AB)_{ij} := \sum_{k=1}^{n} a_{ik} b_{kj}$$</div><p>（<span class="mx">$A$</span> 的列数必须等于 <span class="mx">$B$</span> 的行数，否则不定义。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix.html">矩阵</a></p>
+</li>
+<li class="an" id="thm.matrix-linear-map">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a><span class="an-en" lang="en">Linear maps and matrices</span><code>thm.matrix-linear-map</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 有有序基 <span class="mx">$\mathcal{B} = (v_1, \ldots, v_n)$</span>、<span class="mx">$W$</span> 有有序基 <span class="mx">$\mathcal{C} = (w_1, \ldots, w_m)$</span>，都是有限维 <span class="mx">$K$</span>-向量空间。</p><p>称 <span class="mx">$m \times n$</span> 矩阵 <span class="mx">$[T]_{\mathcal{B}}^{\mathcal{C}}$</span> 为 <span class="mx">$T$</span> 在这两组基下的<strong>矩阵</strong>，其中第 <span class="mx">$j$</span> 列是 <span class="mx">$T(v_j)$</span> 在 <span class="mx">$\mathcal{C}$</span> 下的坐标。</p><p>于是映射 <span class="mx">$T \mapsto [T]_{\mathcal{B}}^{\mathcal{C}}$</span> 是 <span class="mx">$K$</span>-向量空间的同构</p><div class="mx mx-d">$$\operatorname{Hom}_K(V, W) \;\cong\; M_{m \times n}(K)$$</div><p>并且<strong>复合对应乘法</strong>：若 <span class="mx">$T : V \to W$</span>、<span class="mx">$S : W \to U$</span>，则</p><div class="mx mx-d">$$[S \circ T]_{\mathcal{B}}^{\mathcal{E}} = [S]_{\mathcal{C}}^{\mathcal{E}}\; [T]_{\mathcal{B}}^{\mathcal{C}}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.coordinate.html">坐标</a> + <a href="../nodes/def.linear-map.html">线性映射</a> + <a href="../nodes/def.matrix.html">矩阵</a> <a class="pf" href="../proofs/imp.matrix-linear-map.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="def.invertible-matrix">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.invertible-matrix.html">可逆矩阵</a><span class="an-en" lang="en">Invertible matrix</span><code>def.invertible-matrix</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>方阵 <span class="mx">$A \in M_n(K)$</span> 叫<strong>可逆</strong>，当且仅当存在 <span class="mx">$B \in M_n(K)$</span> 使</p><div class="mx mx-d">$$AB = BA = I_n$$</div><p>此时 <span class="mx">$B$</span> 唯一，记 <span class="mx">$A^{-1}$</span>。全体可逆 <span class="mx">$n$</span> 阶矩阵在乘法下构成群，记</p><div class="mx mx-d">$$\operatorname{GL}_n(K) := \{\, A \in M_n(K) : A \text{ is invertible} \,\}$$</div><p>叫<strong>一般线性群</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix-operations.html">矩阵的加法与乘法</a></p>
+</li>
+<li class="an" id="def.row-echelon-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.row-echelon-form.html">行阶梯形与行简化阶梯形</a><span class="an-en" lang="en">Row echelon form</span><code>def.row-echelon-form</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R \in M_{m \times n}(K)$</span>。若</p><ul><li>所有零行都排在非零行之下；</li><li>每个非零行的首个非零元（称为<strong>主元</strong>）所在的列，严格在上一行主元的右侧，</li></ul><p>则称 <span class="mx">$R$</span> 为<strong>行阶梯形</strong>（row echelon form）。若进一步每个主元都等于 <span class="mx">$1$</span>、且主元所在列的其他元素全为 <span class="mx">$0$</span>，则称 <span class="mx">$R$</span> 为<strong>行简化阶梯形</strong>（reduced row echelon form，RREF）。</p><p><strong>定理（消元法）</strong>：任何 <span class="mx">$A \in M_{m \times n}(K)$</span> 都能经过有限次初等行变换化为行简化阶梯形，而且这个行简化阶梯形是<strong>唯一</strong>的。主元的个数等于 <span class="mx">$\operatorname{rank} A$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix.html">矩阵</a> · <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a></p>
+</li>
+<li class="an" id="thm.change-of-basis">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.change-of-basis.html">基变换与相似</a><span class="an-en" lang="en">Change of basis and similarity</span><code>thm.change-of-basis</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 线性，<span class="mx">$\mathcal{B}, \mathcal{B}'$</span> 是 <span class="mx">$V$</span> 的两组有序基。</p><p>记 <span class="mx">$P := [\mathrm{id}]_{\mathcal{B}'}^{\mathcal{B}}$</span>（<strong>过渡矩阵</strong>，第 <span class="mx">$j$</span> 列是 <span class="mx">$\mathcal{B}'$</span> 的第 <span class="mx">$j$</span> 个向量在 <span class="mx">$\mathcal{B}$</span> 下的坐标）。</p><p>则 <span class="mx">$P$</span> 可逆，且</p><div class="mx mx-d">$$[T]_{\mathcal{B}'} = P^{-1}\,[T]_{\mathcal{B}}\,P$$</div><p>此时称两个矩阵<strong>相似</strong>（记 <span class="mx">$A \sim B$</span>）。相似是一个等价关系。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <a class="pf" href="../proofs/imp.change-of-basis.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.det-exists-unique">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.det-exists-unique.html">行列式的存在唯一性</a><span class="an-en" lang="en">Existence and uniqueness of the determinant</span><code>thm.det-exists-unique</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\dim_K V = n$</span>。则存在<strong>唯一</strong>的函数</p><div class="mx mx-d">$$D : V^{n} \longrightarrow K$$</div><p>满足：</p><p><strong>(i) 多重线性</strong>：对每个变元分别线性；</p><p><strong>(ii) 交错</strong>：任两个变元相等时取值为 <span class="mx">$0$</span>；</p><p><strong>(iii) 规范化</strong>：<span class="mx">$D(e_1, \ldots, e_n) = 1$</span>（<span class="mx">$(e_i)$</span> 是任一固定的有序基）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.multilinear-form.html">多重线性型</a> + <a href="../nodes/def.alternating-form.html">交错型</a> <a class="pf" href="../proofs/imp.det-exists-unique.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.matrix-ring">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.matrix-ring.html">M_n(K) 是环</a><span class="an-en" lang="en">The matrix ring</span><code>thm.matrix-ring</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$M_n(K)$</span> 上定义逐分量加法与矩阵乘法。则</p><ul><li><span class="mx">$(M_n(K), +)$</span> 是阿贝尔群（零元是零矩阵）；</li><li>乘法结合、对加法双向分配、有单位元 <span class="mx">$I_n$</span>（对角为 <span class="mx">$1$</span>、其余为 <span class="mx">$0$</span>）；</li><li>于是 <span class="mx">$M_n(K)$</span> 是<strong>环</strong>，而且是 <span class="mx">$K$</span>-代数（加法与数乘使它成为 <span class="mx">$K$</span>-向量空间，乘法与之相容）。</li></ul><p>⚠ 乘法<strong>不交换</strong>（<span class="mx">$n \ge 2$</span> 时），所以它是非交换环。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.matrix-operations.html">矩阵的加法与乘法</a> + <a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <a class="pf" href="../proofs/imp.matrix-ring.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="def.column-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.column-space.html">列空间</a><span class="an-en" lang="en">Column space of a matrix</span><code>def.column-space</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A \in M_{m \times n}(K)$</span>，列向量为 <span class="mx">$c_1, \ldots, c_n \in K^{m}$</span>。它们张成的子空间</p><p><span class="mx">$\operatorname{Col}(A) := \operatorname{span}\{c_1, \ldots, c_n\} = \{\, A x : x \in K^{n} \,\} \subseteq K^{m}$</span></p><p>称为 <span class="mx">$A$</span> 的<strong>列空间</strong>，即线性映射 <span class="mx">$T_A : K^{n} \to K^{m}$</span>、<span class="mx">$T_A(x) = Ax$</span> 的<strong>像</strong>。其维数称为<strong>列秩</strong>，等于 <span class="mx">$\operatorname{rank} A$</span>。</p><p><strong>方程组的可解性</strong>：<span class="mx">$b \in \operatorname{Col}(A)$</span> 当且仅当 <span class="mx">$Ax = b$</span> 有解。把 <span class="mx">$A$</span> 化成行简化阶梯形后，主元所在的列（即 <span class="mx">$A$</span> 的主元列）给出 <span class="mx">$\operatorname{Col}(A)$</span> 的一组基。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix.html">矩阵</a> · <a href="../nodes/def.linear-map.html">线性映射</a> · <a href="../nodes/def.rank.html">秩</a></p>
+</li>
+<li class="an" id="def.determinant">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.determinant.html">行列式</a><span class="an-en" lang="en">Determinant</span><code>def.determinant</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$A = (a_{ij}) \in M_n(K)$</span>，定义<strong>行列式</strong></p><div class="mx mx-d">$$\det A := \sum_{\sigma \in S_n} \operatorname{sgn}(\sigma)\ \prod_{i=1}^{n} a_{i,\sigma(i)}$$</div><p>（<span class="mx">$S_n$</span> 是 <span class="mx">$n$</span> 次对称群、<span class="mx">$\operatorname{sgn}$</span> 是置换的符号；共 <span class="mx">$n!$</span> 项。）</p><p>把 <span class="mx">$A$</span> 的列看成 <span class="mx">$V = K^{n}$</span> 中的向量，则 <span class="mx">$\det$</span> 就是「行列式的存在唯一性」里那个唯一的 <span class="mx">$D$</span>。</p><p>基本性质：<span class="mx">$\det I_n = 1$</span>；交换两列变号；有两列相同则为 <span class="mx">$0$</span>；<span class="mx">$\det A^{\mathsf{T}} = \det A$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.change-of-variables-manifold.html">流形上的换元公式</a> <a class="pf" href="../proofs/imp.derived-det-volume.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.alternating-form.html">交错型</a> · <a href="../nodes/thm.det-exists-unique.html">行列式的存在唯一性</a></p>
+</li>
+<li class="an" id="def.equivalent-matrices">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.equivalent-matrices.html">相抵矩阵（等价矩阵）</a><span class="an-en" lang="en">Equivalent matrices</span><code>def.equivalent-matrices</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A, B \in M_{m \times n}(K)$</span>。若存在可逆矩阵 <span class="mx">$P \in GL_m(K)$</span> 与 <span class="mx">$Q \in GL_n(K)$</span> 使</p><div class="mx mx-d">$$B = P A Q,$$</div><p>则称 <span class="mx">$A$</span> 与 <span class="mx">$B$</span> <strong>相抵</strong>（也叫<strong>等价</strong>）。这等价于：<span class="mx">$A$</span> 能经过有限次初等行变换与初等列变换化成 <span class="mx">$B$</span>。</p><p>相抵是 <span class="mx">$M_{m \times n}(K)$</span> 上的<strong>等价关系</strong>，而且允许 <span class="mx">$m \ne n$</span>。在域 <span class="mx">$K$</span> 上，相抵类由秩完全分类：每个 <span class="mx">$A$</span> 都相抵于唯一的标准形</p><div class="mx mx-d">$$\operatorname{diag}(I_r, 0), \qquad r = \operatorname{rank} A.$$</div><p>相抵比<strong>相似</strong>（<span class="mx">$B = P^{-1} A P$</span>）与<strong>合同</strong>（<span class="mx">$B = P^{T} A P$</span>）都弱：后两者只对同阶方阵陈述，且各自保留更多不变量。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a> · <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a> · <a href="../nodes/def.rank.html">秩</a></p>
+</li>
+<li class="an" id="def.row-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.row-space.html">行空间</a><span class="an-en" lang="en">Row space of a matrix</span><code>def.row-space</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A \in M_{m \times n}(K)$</span>，其 <span class="mx">$m$</span> 个行向量为 <span class="mx">$a_1, \ldots, a_m \in K^{n}$</span>。它们张成的子空间</p><p><span class="mx">$\operatorname{Row}(A) := \operatorname{span}\{a_1, \ldots, a_m\} \subseteq K^{n}$</span></p><p>称为 <span class="mx">$A$</span> 的<strong>行空间</strong>，其维数称为<strong>行秩</strong>。等价地，<span class="mx">$\operatorname{Row}(A) = \operatorname{Col}(A^{\mathsf T})$</span>，即 <span class="mx">$A^{\mathsf T}$</span> 的列空间。</p><p><strong>初等行变换不改变行空间</strong>：左乘可逆矩阵只是换掉行向量的一组基（行变换把各行换成它们的可逆线性组合），所以行等价矩阵有同一个行空间。因此行阶梯形的非零行给出 <span class="mx">$\operatorname{Row}(A)$</span> 的一组基。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix.html">矩阵</a> · <a href="../nodes/def.rank.html">秩</a> · <a href="../nodes/def.transpose.html">转置</a></p>
+</li>
+<li class="an" id="thm.rank-row-col">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.rank-row-col.html">行秩 = 列秩</a><span class="an-en" lang="en">Row rank equals column rank</span><code>thm.rank-row-col</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A \in M_{m \times n}(K)$</span>。把 <span class="mx">$A$</span> 的 <span class="mx">$m$</span> 个行向量看成 <span class="mx">$K^{n}$</span> 中的向量，其张成的子空间的维数叫<strong>行秩</strong>；同理定义<strong>列秩</strong>（<span class="mx">$A$</span> 的 <span class="mx">$n$</span> 个列向量在 <span class="mx">$K^{m}$</span> 中张成的维数）。则</p><p>行秩 <span class="mx">$=$</span> 列秩 <span class="mx">$= \operatorname{rank} A$</span>，即</p><div class="mx mx-d">$$\operatorname{rank}_{\text{row}} A = \operatorname{rank}_{\text{col}} A = \operatorname{rank} A$$</div><p>其中 <span class="mx">$\operatorname{rank} A$</span> 是线性映射 <span class="mx">$x \mapsto Ax$</span> 的秩（见「秩」）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> + <a href="../nodes/def.rank.html">秩</a> <a class="pf" href="../proofs/imp.rank-row-col.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rank.html">秩</a></p>
+</li>
+<li class="an" id="prop.det-laplace">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.det-laplace.html">Laplace 展开</a><span class="an-en" lang="en">Laplace expansion</span><code>prop.det-laplace</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A = (a_{ij}) \in M_n(K)$</span>，记 <span class="mx">$A_{ij}$</span> 为划掉第 <span class="mx">$i$</span> 行与第 <span class="mx">$j$</span> 列后得到的 <span class="mx">$(n-1)$</span> 阶矩阵，<span class="mx">$M_{ij} := \det A_{ij}$</span>（<strong>余子式</strong>），<span class="mx">$C_{ij} := (-1)^{i+j} M_{ij}$</span>（<strong>代数余子式</strong>）。则对每个固定的 <span class="mx">$i$</span>：</p><div class="mx mx-d">$$\det A = \sum_{j=1}^{n} a_{ij}\, C_{ij}$$</div><p>（<strong>按第 <span class="mx">$i$</span> 行展开</strong>；按列同理。）并且「错位展开」给出零：<span class="mx">$\sum_j a_{kj} C_{ij} = 0$</span>（<span class="mx">$k \ne i$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.determinant.html">行列式</a> + <a href="../nodes/thm.det-exists-unique.html">行列式的存在唯一性</a> <a class="pf" href="../proofs/imp.det-laplace.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.det-multiplicative">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.det-multiplicative.html">行列式的乘性</a><span class="an-en" lang="en">Multiplicativity of the determinant</span><code>thm.det-multiplicative</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$A, B \in M_n(K)$</span>：</p><div class="mx mx-d">$$\det(AB) = \det A \cdot \det B, \qquad \det A^{\mathsf{T}} = \det A, \qquad \det(cA) = c^{n} \det A$$</div><p>于是 <span class="mx">$A$</span> 可逆时 <span class="mx">$\det(A^{-1}) = (\det A)^{-1}$</span>；反过来 <span class="mx">$A$</span> 可逆 <span class="mx">$\iff \det A \ne 0$</span>。</p><p>（这一条与「<span class="mx">$\det$</span> 是乘法同态」互为逆否：<span class="mx">$\det A = 0$</span> <span class="mx">$\iff$</span> <span class="mx">$A$</span> 不可逆。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.det-exists-unique.html">行列式的存在唯一性</a> + <a href="../nodes/def.determinant.html">行列式</a> <a class="pf" href="../proofs/imp.det-multiplicative.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.linear-system-solutions">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.linear-system-solutions.html">线性方程组的解结构</a><span class="an-en" lang="en">Structure of the solutions of a linear system</span><code>thm.linear-system-solutions</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A \in M_{m \times n}(K)$</span>、<span class="mx">$b \in K^{m}$</span>，考虑方程组 <span class="mx">$Ax = b$</span>。</p><ul><li><strong>有解</strong> <span class="mx">$\iff$</span> <span class="mx">$\operatorname{rank} A = \operatorname{rank}(A \mid b)$</span>（把 <span class="mx">$b$</span> 添成第 <span class="mx">$n+1$</span> 列）；</li><li>有解时，解集是<strong>仿射子空间</strong></li></ul><div class="mx mx-d">$$x_0 + \ker A = \{\, x_0 + u : u \in \ker A \,\}$$</div><p>其中 <span class="mx">$x_0$</span> 是任一特解；于是解空间的维数是 <span class="mx">$n - \operatorname{rank} A$</span>；</p><ul><li>齐次方程组 <span class="mx">$Ax = 0$</span> 的解空间就是 <span class="mx">$\ker A$</span>，维数 <span class="mx">$= n - \operatorname{rank} A$</span>；</li><li>特别地：<span class="mx">$m = n$</span> 且 <span class="mx">$\det A \ne 0$</span> 时解<strong>唯一</strong>，<span class="mx">$x = A^{-1}b$</span>。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a> + <a href="../nodes/def.kernel-image-vs.html">核与像</a> <a class="pf" href="../proofs/imp.linear-system-solutions.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rank.html">秩</a></p>
+</li>
+<li class="an" id="thm.smith-normal-form">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.smith-normal-form.html">Smith 标准形</a><span class="an-en" lang="en">Smith normal form</span><code>thm.smith-normal-form</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是主理想整环，<span class="mx">$A \in M_{m \times n}(R)$</span>。则存在可逆矩阵 <span class="mx">$P \in \operatorname{GL}_{m}(R)$</span>、<span class="mx">$Q \in \operatorname{GL}_{n}(R)$</span>，使</p><p><span class="mx">$P A Q = \operatorname{diag}(d_1, d_2, \ldots, d_r, 0, \ldots, 0),$</span></p><p>其中 <span class="mx">$d_i \ne 0$</span>，且 <span class="mx">$d_1 \mid d_2 \mid \cdots \mid d_r$</span>。这些 <span class="mx">$d_i$</span> 在相差单位的意义下由 <span class="mx">$A$</span> 唯一确定，称为 <span class="mx">$A$</span> 的<strong>不变因子</strong>（invariant factors）。</p><p>等价地，<span class="mx">$d_1 \cdots d_k$</span> 等于 <span class="mx">$A$</span> 的全部 <span class="mx">$k$</span> 阶子式的最大公因子（<strong>行列式因子</strong>），这给出唯一性的具体算法。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.pid.html">主理想整环</a> + <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a> + <a href="../nodes/def.equivalent-matrices.html">相抵矩阵（等价矩阵）</a> <a class="pf" href="../proofs/imp.smith-normal-form.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pid.html">主理想整环</a> · <a href="../nodes/def.matrix.html">矩阵</a> · <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a> · <a href="../nodes/def.equivalent-matrices.html">相抵矩阵（等价矩阵）</a></p>
+</li>
+<li class="an" id="thm.cramer">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cramer.html">Cramer 法则</a><span class="an-en" lang="en">Cramer's rule</span><code>thm.cramer</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A \in M_n(K)$</span> 且 <span class="mx">$\det A \ne 0$</span>，<span class="mx">$b \in K^{n}$</span>。则方程组 <span class="mx">$Ax = b$</span> 有唯一解，且</p><div class="mx mx-d">$$x_j = \frac{\det A_j}{\det A}, \qquad j = 1, \ldots, n$$</div><p>其中 <span class="mx">$A_j$</span> 是把 <span class="mx">$A$</span> 的第 <span class="mx">$j$</span> 列换成 <span class="mx">$b$</span> 得到的矩阵。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.determinant.html">行列式</a> + <a href="../nodes/prop.det-laplace.html">Laplace 展开</a> + <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a> <a class="pf" href="../proofs/imp.cramer.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">12</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.matrix-ring.html">imp.matrix-ring</a> <span class="pf-rel"><a href="../nodes/def.matrix-operations.html">矩阵的加法与乘法</a> <span class="op">+</span> <a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="op">⟹</span> <a href="../nodes/thm.matrix-ring.html">M_n(K) 是环</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.matrix-linear-map.html">imp.matrix-linear-map</a> <span class="pf-rel"><a href="../nodes/def.coordinate.html">坐标</a> <span class="op">+</span> <a href="../nodes/def.linear-map.html">线性映射</a> <span class="op">+</span> <a href="../nodes/def.matrix.html">矩阵</a> <span class="op">⟹</span> <a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.change-of-basis.html">imp.change-of-basis</a> <span class="pf-rel"><a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="op">⟹</span> <a href="../nodes/thm.change-of-basis.html">基变换与相似</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rank-row-col.html">imp.rank-row-col</a> <span class="pf-rel"><a href="../nodes/thm.matrix-linear-map.html">线性映射 ⟷ 矩阵</a> <span class="op">+</span> <a href="../nodes/def.rank.html">秩</a> <span class="op">⟹</span> <a href="../nodes/thm.rank-row-col.html">行秩 = 列秩</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.linear-system-solutions.html">imp.linear-system-solutions</a> <span class="pf-rel"><a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a> <span class="op">+</span> <a href="../nodes/def.kernel-image-vs.html">核与像</a> <span class="op">⟹</span> <a href="../nodes/thm.linear-system-solutions.html">线性方程组的解结构</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.det-exists-unique.html">imp.det-exists-unique</a> <span class="pf-rel"><a href="../nodes/def.multilinear-form.html">多重线性型</a> <span class="op">+</span> <a href="../nodes/def.alternating-form.html">交错型</a> <span class="op">⟹</span> <a href="../nodes/thm.det-exists-unique.html">行列式的存在唯一性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.det-multiplicative.html">imp.det-multiplicative</a> <span class="pf-rel"><a href="../nodes/thm.det-exists-unique.html">行列式的存在唯一性</a> <span class="op">+</span> <a href="../nodes/def.determinant.html">行列式</a> <span class="op">⟹</span> <a href="../nodes/thm.det-multiplicative.html">行列式的乘性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.det-laplace.html">imp.det-laplace</a> <span class="pf-rel"><a href="../nodes/def.determinant.html">行列式</a> <span class="op">+</span> <a href="../nodes/thm.det-exists-unique.html">行列式的存在唯一性</a> <span class="op">⟹</span> <a href="../nodes/prop.det-laplace.html">Laplace 展开</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cramer.html">imp.cramer</a> <span class="pf-rel"><a href="../nodes/def.determinant.html">行列式</a> <span class="op">+</span> <a href="../nodes/prop.det-laplace.html">Laplace 展开</a> <span class="op">+</span> <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a> <span class="op">⟹</span> <a href="../nodes/thm.cramer.html">Cramer 法则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.smith-normal-form.html">imp.smith-normal-form</a> <span class="pf-rel"><a href="../nodes/def.pid.html">主理想整环</a> <span class="op">+</span> <a href="../nodes/def.elementary-matrix.html">初等变换与初等矩阵</a> <span class="op">+</span> <a href="../nodes/def.equivalent-matrices.html">相抵矩阵（等价矩阵）</a> <span class="op">⟹</span> <a href="../nodes/thm.smith-normal-form.html">Smith 标准形</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-det-volume.html">imp.derived-det-volume</a> <span class="pf-rel"><a href="../nodes/thm.change-of-variables-manifold.html">流形上的换元公式</a> <span class="op">⟹</span> <a href="../nodes/def.determinant.html">行列式</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-multilinear-tensor-dual.html">imp.derived-multilinear-tensor-dual</a> <span class="pf-rel"><a href="../nodes/thm.tensor-universal-property.html">张量积的万有性质</a> <span class="op">⟹</span> <a href="../nodes/def.multilinear-form.html">多重线性型</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.solvable.html">← 合成列与可解群</a><a href="./">目录 Atlas</a><a href="algebra.polynomial.html">多项式与因式分解 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

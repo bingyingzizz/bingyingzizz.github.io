@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>p 进整数环紧致 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：p 进完备化的域结构及绝对值延拓 + 紧的三个等价刻画 + p 进赋值的基本性质 ⟹ p 进整数环紧致。由定义 mathbb Zp 为完备度量空间 mathbb Qp 的闭子集，故完备。给定 ε0 ，取 k 使 p^-k&lt;ε 。整数稠密性给每个 x∈mathbb Zp 一个整数 a…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-p-adic-compact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-p-adic-compact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-p-adic-compact</code></p>
+  <h1>p 进整数环紧致</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="op">+</span> <a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="op">+</span> <a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a> <span class="op">⟹</span> <a href="../nodes/thm.p-adic-compact.html">p 进整数环紧致</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="an-en" lang="en">Field structure and absolute value on the p-adic completion</span> <code>thm.p-adic-completion</code>
+  <div class="an-stm"><p><span class="mx">$\mathbb Q$</span> 关于 <span class="mx">$d_p(x,y)=|x-y|_p$</span> 的度量完备化具有唯一延拓有理数域运算的拓扑域结构，<span class="mx">$p$</span> 进绝对值延拓为乘法非 Archimedes 绝对值。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.metric-compact-equiv.html">紧的三个等价刻画</a> <span class="an-en" lang="en">Heine-Borel</span> <code>thm.metric-compact-equiv</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是距离空间，度量记作 <span class="mx">$d$</span>。则以下三条<strong>彼此等价</strong>：</p><ul><li>(a) <span class="mx">$X$</span> <strong>紧</strong>：每个开覆盖有有限子覆盖；</li><li>(b) <span class="mx">$X$</span> <strong>列紧</strong>：每个序列都有收敛（于 <span class="mx">$X$</span> 中）的子列；</li><li>(c) <span class="mx">$X$</span> <strong>完备且全有界</strong>。</li></ul></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.valuation-laws.html">p 进赋值的基本性质</a> <span class="an-en" lang="en">Laws of the p-adic valuation</span> <code>lem.valuation-laws</code>
+  <div class="an-stm"><p>对有理数 <span class="mx">$x,y$</span>，<span class="mx">$v_p(xy)=v_p(x)+v_p(y)$</span> 且 <span class="mx">$v_p(x+y)\ge\min\{v_p(x),v_p(y)\}$</span>，采用 <span class="mx">$+\infty$</span> 的通常约定。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.p-adic-compact.html">p 进整数环紧致</a> <span class="an-en" lang="en">Compactness of the p-adic integers</span> <code>thm.p-adic-compact</code>
+  <div class="an-stm"><p>对于 <span class="mx">$p$</span> 进拓扑，<span class="mx">$\mathbb Z_p$</span> 是紧致空间。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由定义 <span class="mx">$\mathbb Z_p$</span> 为完备度量空间 <span class="mx">$\mathbb Q_p$</span> 的闭子集，故完备。给定 <span class="mx">$\varepsilon&gt;0$</span>，取 <span class="mx">$k$</span> 使 <span class="mx">$p^{-k}&lt;\varepsilon$</span>。整数稠密性给每个 <span class="mx">$x\in\mathbb Z_p$</span> 一个整数 <span class="mx">$a$</span> 使 <span class="mx">$|x-a|_p\le p^{-k}$</span>；令 <span class="mx">$b\in\{0,\ldots,p^k-1\}$</span> 为 <span class="mx">$a$</span> 模 <span class="mx">$p^k$</span> 的代表，则 <span class="mx">$|a-b|_p\le p^{-k}$</span>。强三角得 <span class="mx">$|x-b|_p&lt;\varepsilon$</span>。有限个 <span class="mx">$\varepsilon$</span> 球覆盖，故全有界。完备且全有界的度量空间紧致。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-p-adic-compact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.p-adic-compact.html#e-imp.mg4h1-p-adic-compact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-p-adic-compact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

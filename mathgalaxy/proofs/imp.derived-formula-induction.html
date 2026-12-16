@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>归纳原理保证可以对公式作归纳 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：归纳原理与递推定义 ⟹ 公式。公式全体是「含全部原子公式、并对连接词与量词封闭」的最小集合。给公式 φ 定义复杂度 c(φ) ：原子公式的复杂度为 0 ，每次套一个连接词或一个量词就加 1 ；它是 ℕ 的元素。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-formula-induction.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/logic.fol.html#proofs">一阶语言与公式</a><span class="sep">›</span><span aria-current="page">imp.derived-formula-induction</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-formula-induction</code></p>
+  <h1>归纳原理保证可以对公式作归纳</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">⟹</span> <a href="../nodes/def.formula.html">公式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="an-en" lang="en">Induction and recursion</span> <code>thm.induction</code>
+  <div class="an-stm"><p>设 <span class="mx">$\omega$</span> 是最小归纳集（即 <span class="mx">$\mathbb{N}$</span>）。</p><p><strong>(i) 归纳原理</strong>：若 <span class="mx">$S \subseteq \omega$</span> 满足</p><div class="mx mx-d">$$\emptyset \in S, \qquad x \in S \implies x \cup \{x\} \in S$$</div><p>则 <span class="mx">$S = \omega$</span>。</p><p><strong>(ii) 递推定义</strong>：给定集合 <span class="mx">$A$</span>、元素 <span class="mx">$a_0 \in A$</span> 与函数 <span class="mx">$F : A \to A$</span>，存在<strong>唯一</strong>的函数 <span class="mx">$g : \omega \to A$</span> 使</p><div class="mx mx-d">$$g(\emptyset) = a_0, \qquad g(x \cup \{x\}) = F(g(x)) \quad \forall x \in \omega$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.formula.html">公式</a> <span class="an-en" lang="en">Well-formed formula</span> <code>def.formula</code>
+  <div class="an-stm"><p>（在给定的<strong>一阶语言</strong> <span class="mx">$\mathcal{L}$</span> 里）<strong>公式</strong>就是按语法规则 3 生成的表达式，即</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>公式全体是「含全部原子公式、并对连接词与量词封闭」的<strong>最小</strong>集合。给公式 <span class="mx">$\varphi$</span> 定义<strong>复杂度</strong> <span class="mx">$c(\varphi)$</span>：原子公式的复杂度为 <span class="mx">$0$</span>，每次套一个连接词或一个量词就加 <span class="mx">$1$</span>；它是 <span class="mx">$\mathbb{N}$</span> 的元素。</p><p>设性质 <span class="mx">$P$</span> 满足：原子公式有 <span class="mx">$P$</span>；且 <span class="mx">$\varphi$</span> 有 <span class="mx">$P$</span> 时 <span class="mx">$\neg\varphi$</span> 有 <span class="mx">$P$</span>，<span class="mx">$\varphi,\psi$</span> 都有 <span class="mx">$P$</span> 时 <span class="mx">$(\varphi\wedge\psi)$</span> 等有 <span class="mx">$P$</span>，<span class="mx">$\varphi$</span> 有 <span class="mx">$P$</span> 时 <span class="mx">$\forall v_{i}\varphi$</span>、<span class="mx">$\exists v_{i}\varphi$</span> 有 <span class="mx">$P$</span>。</p><p><strong>令 <span class="mx">$S$</span> 是那些 <span class="mx">$n \in \mathbb{N}$</span> 的集合，要求「所有复杂度不超过 <span class="mx">$n$</span> 的公式都有 <span class="mx">$P$</span>」。</strong> 则 <span class="mx">$0 \in S$</span>（原子公式只有这一档）；而若 <span class="mx">$n \in S$</span>，任取复杂度为 <span class="mx">$n+1$</span> 的公式，它是某个（或某两个）复杂度不超过 <span class="mx">$n$</span> 的公式套一次运算得到的，由归纳假设与上面的封闭性它有 <span class="mx">$P$</span>，故 <span class="mx">$n+1 \in S$</span>。</p><p>由归纳原理 <span class="mx">$S = \mathbb{N}$</span>，即每个公式都有 <span class="mx">$P$</span>。这就是「对公式的复杂度作归纳」的合法性 —— 也是「公式是元数学对象」这一说的技术内容。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>所以「归纳定义 = 最小集合」与「复杂度归纳」是同一件事的两面：最小性给证明模板，<span class="mx">$\mathbb{N}$</span> 上的归纳原理给它的合法性。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-formula-induction">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.formula.html#e-imp.derived-formula-induction">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/logic.fol.html#proofs">一阶语言与公式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-formula-induction.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

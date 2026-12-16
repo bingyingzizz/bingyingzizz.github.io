@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>确界原理 + 连续的定义 介值定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：ℝ 是完备有序域 + 连续（ε-δ 判据） ⟹ 介值定理。不妨设 f(a) &lt; c &lt; f(b) 。令 S := { x ∈ [a, b] : f(x) ≤ c } a ∈ S ， b ∉ S ，所以 S 非空且有上界 b 。由确界原理， ξ := sup S 存在，且 ξ ∈ […">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ivt.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.continuity.html#proofs">连续与紧性</a><span class="sep">›</span><span aria-current="page">imp.ivt</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ivt</code></p>
+  <h1>确界原理 + 连续的定义 <span class="mx">$\implies$</span> 介值定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">⟹</span> <a href="../nodes/thm.ivt.html">介值定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="an-en" lang="en">Least upper bound property</span> <code>thm.real-ordered-field</code>
+  <div class="an-stm"><p>上面构造出来的 <span class="mx">$(\mathbb{R}, +, \cdot, \le)$</span> 满足三组性质：</p><p><strong>(i) 域公理</strong>：<span class="mx">$(\mathbb{R}, +, \cdot)$</span> 是域 —— 加减乘除（除以非零元）都封闭，且有结合、交换、分配律；</p><p><strong>(ii) 序公理</strong>：<span class="mx">$\le$</span> 是全序，且与运算相容：</p><div class="mx mx-d">$$a \le b \implies a + c \le b + c, \qquad a \le b,\ 0 \le c \implies ac \le bc$$</div><p><strong>(iii) 完备性（确界原理）</strong>：<span class="mx">$\mathbb{R}$</span> 的<strong>每个非空有上界的子集都有上确界</strong>。</p><p>此外 <span class="mx">$\mathbb{Q}$</span> 的嵌入像在 <span class="mx">$\mathbb{R}$</span> 中<strong>稠密</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="an-en" lang="en">Continuous</span> <code>def.continuous</code>
+  <div class="an-stm"><p><strong>定理（<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 判据）</strong>：下面这个条件不是定义，而是度量连续性的判据；定义见 <a class="pn-xlink" data-xlink="def.metric-continuity" href="#" title="def.metric-continuity">度量空间的连续</a>，<span class="mx">$\mathbb{R}$</span> 上的度量见 <a class="pn-xlink" data-xlink="def.real-metric-space" href="#" title="def.real-metric-space">实数的度量</a>。 <span class="mx">$f : \mathbb{R} \to \mathbb{R}$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，当且仅当</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ivt.html">介值定理</a> <span class="an-en" lang="en">Intermediate value theorem</span> <code>thm.ivt</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，<span class="mx">$c$</span> 是介于 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> 之间的<strong>任意</strong>实数。则存在 <span class="mx">$\xi \in [a, b]$</span> 使</p><div class="mx mx-d">$$f(\xi) = c$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>不妨设 <span class="mx">$f(a) &lt; c &lt; f(b)$</span>。令</p><div class="mx mx-d">$$S := \{ x \in [a, b] : f(x) \le c \}$$</div><ol><li value="1"><span class="mx">$a \in S$</span>，<span class="mx">$b \notin S$</span>，所以 <span class="mx">$S$</span> 非空且有上界 <span class="mx">$b$</span>。由确界原理，<span class="mx">$\xi := \sup S$</span> 存在，且 <span class="mx">$\xi \in [a, b]$</span>。</li><li value="2"><strong><span class="mx">$f(\xi) \le c$</span></strong>：由上确界的定义，存在 <span class="mx">$s_n \in S$</span> 且 <span class="mx">$s_n \to \xi$</span>；<span class="mx">$f$</span> 连续给出 <span class="mx">$f(s_n) \to f(\xi)$</span>，而 <span class="mx">$f(s_n) \le c$</span>，由保序性得 <span class="mx">$f(\xi) \le c$</span>。</li><li value="3"><strong><span class="mx">$f(\xi) \ge c$</span></strong>：若 <span class="mx">$f(\xi) &lt; c$</span>，取 <span class="mx">$\eta := (c - f(\xi)) / 2 &gt; 0$</span> 在连续性里，得到 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$|x - \xi| &lt; \delta$</span> 时 <span class="mx">$f(x) &lt; c$</span>。</li></ol><p>于是 <span class="mx">$x := \min\{\xi + \delta / 2,\ b\}$</span> 满足 <span class="mx">$f(x) &lt; c$</span>，即 <span class="mx">$x \in S$</span>；</p><p>但 <span class="mx">$x &gt; \xi$</span> 与 <span class="mx">$\xi = \sup S$</span> 矛盾（当 <span class="mx">$\xi = b$</span> 时第 2 步已给出 <span class="mx">$f(b) \le c$</span>，而 <span class="mx">$f(b) &gt; c$</span>，矛盾）。</p><ol><li value="4">两步合起来：<span class="mx">$f(\xi) = c$</span>。∎</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明里 <span class="mx">$S$</span> 取了「<span class="mx">$f \le c$</span>」而不是「<span class="mx">$f &lt; c$</span>」：这样第 2 步可以直接用保序性，不必先证「取到上确界的点仍在 <span class="mx">$S$</span> 里」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ivt">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.ivt.html#e-imp.ivt">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.continuity.html#proofs">连续与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ivt.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

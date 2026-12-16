@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全纯 + 最大模原理 Schwarz 引理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：全纯函数 + 最大模原理 ⟹ Schwarz 引理。第一步：把因子 z 剥掉。 f(0) = 0 且 f 全纯，故 f 的 Taylor 展开没有常数项， f(z) = z g(z) ，其中 g(z) := begincases (f(z))/(z), &amp; z ≠ 0, f'(0)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.schwarz.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">imp.schwarz</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.schwarz</code></p>
+  <h1>全纯 + 最大模原理 <span class="mx">$\implies$</span> Schwarz 引理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">+</span> <a href="../nodes/thm.max-modulus.html">最大模原理</a> <span class="op">⟹</span> <a href="../nodes/lem.schwarz.html">Schwarz 引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="an-en" lang="en">Holomorphic Function</span> <code>def.holomorphic</code>
+  <div class="an-stm"><p><strong>白话</strong>：复可微就是「差商在复意义下收敛」—— <span class="mx">$h$</span> 可以从<strong>任何方向、任何方式</strong>趋于 <span class="mx">$0$</span>，但差商必须落到同一个复数。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.max-modulus.html">最大模原理</a> <span class="an-en" lang="en">Maximum Modulus Principle</span> <code>thm.max-modulus</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数的模，不可能在区域内部取到最大值 —— 除非它是常数。最大值只可能出现在边界上。</p><p>设 <span class="mx">$\Omega$</span> 是平面区域（连通开集），<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯。则或者 <span class="mx">$f$</span> 是常数，或者</p><div class="mx mx-d">$$|f(z)| &lt; \|f\|_{\Omega} := \sup_{\zeta \in \Omega} |f(\zeta)|, \qquad \forall z \in \Omega.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.schwarz.html">Schwarz 引理</a> <span class="an-en" lang="en">Schwarz lemma</span> <code>lem.schwarz</code>
+  <div class="an-stm"><p><strong>白话</strong>：把单位圆盘映到自身、并且固定原点的全纯映射，一定被 <span class="mx">$z \mapsto z$</span> 压住：像点比原像更靠近圆心。</p><p>设 <span class="mx">$\mathbb{D} = \{\, z : |z| &lt; 1 \,\}$</span>，<span class="mx">$f: \mathbb{D} \to \mathbb{D}$</span> 全纯且 <span class="mx">$f(0) = 0$</span>。则</p><p>(1) <span class="mx">$|f(z)| \le |z|$</span> 对一切 <span class="mx">$z \in \mathbb{D}$</span> 成立；</p><p>(2) <span class="mx">$|f'(0)| \le 1$</span>；</p><p>(3) 若存在 <span class="mx">$z_0 \ne 0$</span> 使 <span class="mx">$|f(z_0)| = |z_0|$</span>，或者 <span class="mx">$|f'(0)| = 1$</span>，则 <span class="mx">$f$</span> 是旋转 <span class="mx">$f(z) = e^{i\theta} z$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：把因子 <span class="mx">$z$</span> 剥掉。</strong> <span class="mx">$f(0) = 0$</span> 且 <span class="mx">$f$</span> 全纯，故 <span class="mx">$f$</span> 的 Taylor 展开没有常数项，<span class="mx">$f(z) = z\,g(z)$</span>，其中</p><div class="mx mx-d">$$g(z) := \begin{cases} \dfrac{f(z)}{z}, &amp; z \ne 0, \\ f'(0), &amp; z = 0 \end{cases}$$</div><p>在 <span class="mx">$\mathbb{D}$</span> 上全纯（<span class="mx">$0$</span> 处是<strong>可去</strong>奇点，补上 <span class="mx">$f'(0)$</span> 即可）。</p><p><strong>第二步：在圆周 <span class="mx">$|z| = r$</span> 上用最大模原理。</strong> 对 <span class="mx">$0 &lt; r &lt; 1$</span>，<span class="mx">$|z| = r$</span> 时 <span class="mx">$|g(z)| = |f(z)|/r \le 1/r$</span>（因为 <span class="mx">$|f| \le 1$</span>）。最大模原理给出</p><div class="mx mx-d">$$|g(z)| \le \frac{1}{r} \qquad (|z| \le r).$$</div><p><strong>第三步：令 <span class="mx">$r \to 1$</span>。</strong> 固定 <span class="mx">$z \in \mathbb{D}$</span>，取 <span class="mx">$r &gt; |z|$</span> 并令 <span class="mx">$r \to 1$</span>，得 <span class="mx">$|g(z)| \le 1$</span>，即</p><div class="mx mx-d">$$|f(z)| \le |z| \qquad (z \in \mathbb{D}), \qquad |f'(0)| = |g(0)| \le 1.$$</div><p><strong>第四步：等号。</strong> 若存在 <span class="mx">$z_0 \in \mathbb{D}$</span> 使 <span class="mx">$|g(z_0)| = 1$</span>（<span class="mx">$|f(z_0)| = |z_0|$</span> 时），或 <span class="mx">$|g(0)| = 1$</span>（<span class="mx">$|f'(0)| = 1$</span> 时），最大模原理说 <span class="mx">$g$</span> 是常数 <span class="mx">$c$</span> 且 <span class="mx">$|c| = 1$</span>，即 <span class="mx">$f(z) = e^{i\theta} z$</span>。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>要点是「<span class="mx">$f(0) = 0$</span> 时 <span class="mx">$f/z$</span> 仍全纯」—— 这全靠可去奇点那一侧：<span class="mx">$f$</span> 的 Taylor 展开从 <span class="mx">$z^1$</span> 起，除以 <span class="mx">$z$</span> 之后还是幂级数。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.schwarz">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.schwarz.html#e-imp.schwarz">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.schwarz.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

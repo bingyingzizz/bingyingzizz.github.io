@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>开覆盖是覆盖 预层是层 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：开覆盖给出覆盖 ⟹ Hom 预层是层。开覆盖 U = ⋃i Ui 给出覆盖 ∐i underlineUi → underlineU ✓，而拓扑斯里的对象对每个覆盖筛都满足下降（层条件就是「 Hom(-, Y) 把覆盖筛变成等化子」）✓，于是截面沿开覆盖的等化子条件成立，即 U ↦…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.opencov-hompresheaf.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp-link.opencov-hompresheaf</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.opencov-hompresheaf</code></p>
+  <h1>开覆盖是覆盖 <span class="mx">$\implies$</span> <span class="mx">$\operatorname{Hom}$</span> 预层是层</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.open-covering-covering.html">开覆盖给出覆盖</a> <span class="op">⟹</span> <a href="../nodes/prop.hom-presheaf-sheaf.html">Hom 预层是层</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.open-covering-covering.html">开覆盖给出覆盖</a> <span class="an-en" lang="en">Open Coverings Are Coverings</span> <code>prop.open-covering-covering</code>
+  <div class="an-stm"><p>若 <span class="mx">$X = \bigcup_{i \in I} X_{i}$</span> 是拓扑空间 <span class="mx">$X$</span> 的<strong>开覆盖</strong>（<span class="mx">$X_i$</span> 开），则把每个 <span class="mx">$X_i$</span> 看成凝聚态集时，<span class="mx">$(X_{i} \to X)_{i \in I}$</span> 是 <span class="mx">$X$</span> 在 <span class="mx">$\mathrm{Cond}$</span> 中的一个<strong>覆盖</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.hom-presheaf-sheaf.html">Hom 预层是层</a> <span class="an-en" lang="en">The Hom Presheaf Is a Sheaf</span> <code>prop.hom-presheaf-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$Y \to X$</span> 是凝聚态集之间的态射（即 <span class="mx">$Y \in \mathrm{Cond}/X$</span>）。则预层</p><div class="mx mx-d">$$U \;\longmapsto\; Y(U) := \operatorname{Hom}_{/X}\bigl(\underline{U},\ Y\bigr)$$</div><p>其中 <span class="mx">$U \subseteq X$</span> 取遍<strong>开集</strong>。</p><p>是 <span class="mx">$X$</span> 上的一个<strong>层</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>开覆盖 <span class="mx">$U = \bigcup_i U_{i}$</span> 给出覆盖 <span class="mx">$\coprod_i \underline{U_{i}} \to \underline{U}$</span> ✓，而拓扑斯里的对象对每个覆盖筛都满足下降（层条件就是「<span class="mx">$\operatorname{Hom}(-, Y)$</span> 把覆盖筛变成等化子」）✓，于是截面沿开覆盖的等化子条件成立，即 <span class="mx">$U \mapsto Y(U)$</span> 是层 ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.opencov-hompresheaf">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.hom-presheaf-sheaf.html#e-imp-link.opencov-hompresheaf">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.opencov-hompresheaf.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同样的 构造，换到 Banach 空间 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：隐函数定理 + 逆映射定理（Banach 版） ⟹ 隐函数定理（Banach 版）。与有限维版本（imp.implicit-function）逐步对应。 第一步： Φ 仍是 C^1 。 Φ(x, y) := (x, F0(x, y)) 是 E × F → E × G 的 C^1 映…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.implicit-function-banach.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.implicit-function-banach</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.implicit-function-banach</code></p>
+  <h1>同样的 <span class="mx">$\Phi(x,y) = (x, F_0(x,y))$</span> 构造，换到 Banach 空间</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="op">+</span> <a href="../nodes/thm.inverse-function-banach.html">逆映射定理（Banach 版）</a> <span class="op">⟹</span> <a href="../nodes/thm.implicit-function-banach.html">隐函数定理（Banach 版）</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="an-en" lang="en">Implicit Function Theorem</span> <code>thm.implicit-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n} \times \mathbb{R}^{m}$</span> 开，<span class="mx">$F : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$(a, b) \in U$</span> 满足 <span class="mx">$F(a, b) = 0$</span>，且 <span class="mx">$D_y F(a, b)$</span> <strong>可逆</strong>：</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.inverse-function-banach.html">逆映射定理（Banach 版）</a> <span class="an-en" lang="en">Inverse Function Theorem in Banach Spaces</span> <code>thm.inverse-function-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是 <strong>Banach 空间</strong>，<span class="mx">$U \subseteq E$</span> 开，<span class="mx">$f : U \to F$</span> 是 <span class="mx">$C^{1}$</span>（Fréchet 意义：全微分 <span class="mx">$Df(x) \in \mathcal{L}(E, F)$</span> 存在且连续），<span class="mx">$a \in U$</span> 且 <span class="mx">$Df(a)$</span> <strong>是拓扑线性同构</strong>（有界且逆有界）：</p><div class="mx mx-d">$$Df(a) : E \to F \quad \text{topological linear isomorphism}$$</div><p>则存在 <span class="mx">$a$</span> 的邻域 <span class="mx">$V$</span> 与 <span class="mx">$f(a)$</span> 的邻域 <span class="mx">$W$</span>，使 <span class="mx">$f|_{V} : V \to W$</span> 是同胚，逆映射 <span class="mx">$g$</span> 是 <span class="mx">$C^{1}$</span>，且 <span class="mx">$Dg(y) = (Df(g(y)))^{-1}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.implicit-function-banach.html">隐函数定理（Banach 版）</a> <span class="an-en" lang="en">Implicit Function Theorem in Banach Spaces</span> <code>thm.implicit-function-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$E, F, G$</span> 是 Banach 空间，<span class="mx">$U \subseteq E \times F$</span> 开，<span class="mx">$F_0 : U \to G$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$(a, b) \in U$</span> 满足 <span class="mx">$F_0(a, b) = 0$</span> 且偏导</p><p>而 <span class="mx">$D_y F_0(a, b) : F \to G$</span> 是<strong>拓扑线性同构</strong>。</p><p>则存在 <span class="mx">$a$</span> 的邻域 <span class="mx">$V \subseteq E$</span> 与唯一的 <span class="mx">$C^{1}$</span> 映射 <span class="mx">$g : V \to F$</span> 使 <span class="mx">$g(a) = b$</span>、<span class="mx">$F_0(x, g(x)) = 0$</span>，且</p><div class="mx mx-d">$$Dg(x) = -\bigl( D_y F_0(x, g(x)) \bigr)^{-1} D_x F_0(x, g(x))$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>与有限维版本（<code>imp.implicit-function</code>）逐步对应。</p><p><strong>第一步：<span class="mx">$\Phi$</span> 仍是 <span class="mx">$C^{1}$</span>。</strong> <span class="mx">$\Phi(x, y) := (x, F_0(x, y))$</span> 是 <span class="mx">$E \times F \to E \times G$</span> 的 <span class="mx">$C^{1}$</span> 映射（两个分量都是 <span class="mx">$C^{1}$</span>）。</p><p><strong>第二步：<span class="mx">$D\Phi(a,b)$</span> 是拓扑同构。</strong> 块矩阵 <span class="mx">$\begin{pmatrix} I_E &amp; 0 \\ D_xF_0 &amp; D_yF_0 \end{pmatrix}$</span> 与它的逆</p><div class="mx mx-d">$$\begin{pmatrix} I_E &amp; 0 \\ -(D_yF_0)^{-1}D_xF_0 &amp; (D_yF_0)^{-1} \end{pmatrix}$$</div><p>都是良定义且有界的（<span class="mx">$D_yF_0$</span> 拓扑同构 <span class="mx">$\implies$</span> 逆有界；块上三角的有界性由范数估计直接给出）。故 <span class="mx">$D\Phi(a,b)$</span> 拓扑同构。</p><p><strong>第三步：用 Banach 版逆映射定理</strong>（<a class="pn-xlink" data-xlink="thm.inverse-function-banach" href="#" title="thm.inverse-function-banach">逆映射定理（Banach 版）</a>）得到局部逆 <span class="mx">$\Theta$</span>，它同样保持第一个分量不变，取 <span class="mx">$g(x) := \theta(x, 0)$</span> 即得。</p><p><strong>第四步：<span class="mx">$Dg$</span> 的公式</strong>由对 <span class="mx">$F_0(x, g(x)) = 0$</span> 求导得到，与有限维一致。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 这条边存在的价值：它说明<strong>隐函数定理的证明思想与空间无关</strong> —— 唯一随空间改变的是「可逆」的含义（有限维：逆自动有界；无限维：必须假设拓扑同构）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.implicit-function-banach">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.implicit-function-banach.html#e-imp.implicit-function-banach">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.implicit-function-banach.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

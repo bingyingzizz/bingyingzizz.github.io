@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>矩阵乘法 = 复合，纯量倍数 = 同一个变换 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：分式线性变换 ⟹ 分式线性变换成群。分式线性变换与矩阵 beginpmatrix a &amp; b c &amp; dendpmatrix 一一对应到纯量倍数：若 (a,b,c,d) = λ(a',b',c',d') ，两边的分式恒等。 复合对应乘法：直接代入 T1(T2(z)) 得到的分式，其…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e100.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">e100.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e100.implication</code></p>
+  <h1>矩阵乘法 = 复合，纯量倍数 = 同一个变换</h1>
+  <p class="pf-rel big"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/prop.mobius-group.html">分式线性变换成群</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="an-en" lang="en">Möbius Transformation</span> <code>def.mobius</code>
+  <div class="an-stm"><p><strong>白话</strong>：分式线性变换是复球面上最「刚性」的一类全纯双射 —— 它把圆（含直线）送到圆，并且保持交比不变。</p><p>形如</p><div class="mx mx-d">$$f(z) = \frac{az + b}{cz + d}, \qquad a, b, c, d \in \mathbb{C},\ ad - bc \ne 0$$</div><p>的映射称为<strong>分式线性变换</strong>（Möbius 变换）。</p><p>它延拓成 Riemann 球面 <span class="mx">$\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$</span> 到自身的双射：<span class="mx">$c \ne 0$</span> 时 <span class="mx">$f(-d/c) = \infty$</span>、<span class="mx">$f(\infty) = a/c$</span>；</p><p><span class="mx">$c = 0$</span> 时 <span class="mx">$f(\infty) = \infty$</span>。</p><p>逆映射仍是分式线性变换：</p><div class="mx mx-d">$$f^{-1}(w) = \frac{dw - b}{-cw + a}.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.mobius-group.html">分式线性变换成群</a> <span class="an-en" lang="en">Möbius transformations form a group</span> <code>prop.mobius-group</code>
+  <div class="an-stm"><p>所有分式线性变换在复合下构成一个群，记作 <span class="mx">$\operatorname{PGL}(2, \mathbb{C})$</span>，它同构于 <span class="mx">$2 \times 2$</span> 复矩阵群模去非零纯量：</p><p>并且它<strong>恰好</strong>是扩充平面 <span class="mx">$\widehat{\mathbb{C}}$</span> 的全纯自同构群：每个双全纯 <span class="mx">$\widehat{\mathbb{C}} \to \widehat{\mathbb{C}}$</span> 都是分式线性的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>分式线性变换与矩阵 <span class="mx">$\begin{pmatrix} a &amp; b\\ c &amp; d\end{pmatrix}$</span> 一一对应到纯量倍数：若 <span class="mx">$(a,b,c,d) = \lambda(a',b',c',d')$</span>，两边的分式恒等。</p><p><strong>复合对应乘法</strong>：直接代入 <span class="mx">$T_{1}(T_{2}(z))$</span> 得到的分式，其系数矩阵正是两个矩阵之积。<strong>逆</strong>：逆变换的矩阵是逆矩阵（差一个行列式纯量）。故 <span class="mx">$\operatorname{PGL}(2,\mathbb{C})$</span> 成群。</p><p><strong>自同构只有这些</strong>：若 <span class="mx">$\varphi$</span> 是 <span class="mx">$\widehat{\mathbb{C}}$</span> 的双全纯自同构且 <span class="mx">$\varphi(\infty) = \infty$</span>，则 <span class="mx">$\varphi$</span> 是整函数且单射，由 Liouville 型论证（Liouville 定理）知它是 <span class="mx">$az + b$</span>；一般情形先复合 <span class="mx">$z \mapsto 1/(z - z_{0})$</span> 归结之。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>群结构解释了「三点定变换」：等号左边的群在扩充平面上是 3-可迁的。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e100.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.mobius-group.html#e-e100.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e100.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

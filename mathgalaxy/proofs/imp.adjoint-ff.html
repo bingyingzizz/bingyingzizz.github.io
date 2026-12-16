@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单位同构 左伴随全忠实 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单位与余单位 + 忠实 / 满 / 全忠实 ⟹ 全忠实与单位。设 F ⊣ G 。对 X, Y ∈ C ，串起伴随的同构： HomC(X, Y) → HomD(F(X), F(Y)) xrightarrow ΦX, F(Y) HomC(X, G F(Y)) 第二个箭头是双射，且复合把…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.adjoint-ff.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp.adjoint-ff</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.adjoint-ff</code></p>
+  <h1>单位同构 <span class="mx">$\implies$</span> 左伴随全忠实</h1>
+  <p class="pf-rel big"><a href="../nodes/def.adjunction-unit.html">单位与余单位</a> <span class="op">+</span> <a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="op">⟹</span> <a href="../nodes/prop.adjoint-full-faithful.html">全忠实与单位</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.adjunction-unit.html">单位与余单位</a> <span class="an-en" lang="en">Unit and Counit of an Adjunction</span> <code>def.adjunction-unit</code>
+  <div class="an-stm"><p>设 <span class="mx">$F \dashv G$</span>，记那个自然同构为</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="an-en" lang="en">Faithful, full and fully faithful functor</span> <code>def.ff-faithful</code>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 对每一对对象 <span class="mx">$X, Y$</span> 给出一个映射</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(X, Y) \longrightarrow \operatorname{Hom}_{\mathcal{C}'}(F(X), F(Y)), \qquad f \mapsto F(f)$$</div><p>按这个映射的性质来命名：</p><ul><li><strong>忠实</strong>（faithful）：每个这样的映射都是单射；</li><li><strong>满</strong>（full）：每个这样的映射都是满射；</li><li><strong>全忠实</strong>（fully faithful）：每个这样的映射都是双射。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.adjoint-full-faithful.html">全忠实与单位</a> <span class="an-en" lang="en">Fully faithful iff the unit is an isomorphism</span> <code>prop.adjoint-full-faithful</code>
+  <div class="an-stm"><p>设 <span class="mx">$F \dashv G$</span>，单位 <span class="mx">$\eta$</span>、余单位 <span class="mx">$\varepsilon$</span>。则 <span class="mx">$F$</span> <strong>全忠实</strong> <span class="mx">$\iff$</span> <span class="mx">$\eta$</span> 是同构；<span class="mx">$G$</span> <strong>全忠实</strong> <span class="mx">$\iff$</span> <span class="mx">$\varepsilon$</span> 是同构。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$F \dashv G$</span>。对 <span class="mx">$X, Y \in \mathcal{C}$</span>，串起伴随的同构：</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(X, Y) \xrightarrow{\ F\ } \operatorname{Hom}_{\mathcal{D}}\bigl(F(X), F(Y)\bigr) \xrightarrow{\ \Phi_{X, F(Y)}\ } \operatorname{Hom}_{\mathcal{C}}\bigl(X, G F(Y)\bigr)$$</div><p>第二个箭头是双射，且复合把 <span class="mx">$f$</span> 送到 <span class="mx">$G F(f) \circ \eta_{X}$</span>（这是 <span class="mx">$\Phi$</span> 的显式公式）。所以第一个箭头（即 <span class="mx">$F$</span> 在 Hom 集上的作用）是双射当且仅当</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(X, Y) \xrightarrow{\ \eta_{X} \ \circ\, -\ } \operatorname{Hom}_{\mathcal{C}}\bigl(X, G F(Y)\bigr)$$</div><p>是双射，当且仅当 <span class="mx">$\eta_{X}$</span> 是同构（取 <span class="mx">$Y$</span> 使 <span class="mx">$GF(Y)$</span> 覆盖所需的目标即可）。</p><p><span class="mx">$X$</span> 任意，所以 <span class="mx">$F$</span> 全忠实 <span class="mx">$\iff$</span> 每个 <span class="mx">$\eta_{X}$</span> 是同构，即 <span class="mx">$\eta$</span> 是自然同构。∎</p><p>对偶地（把整个论证在 <span class="mx">$\mathcal{C}^{\mathrm{op}} \to \mathcal{D}^{\mathrm{op}}$</span> 上重做，或直接交换 <span class="mx">$F, G$</span> 与 <span class="mx">$\eta, \varepsilon$</span> 的角色）得到 <span class="mx">$G$</span> 全忠实 <span class="mx">$\iff \varepsilon$</span> 是同构。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>把「函子在 Hom 集上双双是双射」这件事，换成了「一个自然变换处处可逆」—— 后者的检查量小得多。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.adjoint-ff">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.adjoint-full-faithful.html#e-imp.adjoint-ff">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.adjoint-ff.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

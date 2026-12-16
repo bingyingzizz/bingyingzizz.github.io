@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hilbert 空间（Hilbert Spaces）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="Hilbert 空间 / Hilbert Spaces：21 个概念。范数来自内积的那一类：平行四边形法则把它挑出来 → 凸闭集上有投影 → H^≅overline H （Riesz）→ 伴随算子 → 正交基与 ell^2 。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/fa.hilbert.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#functional-analysis">泛函分析</a><span class="sep">›</span><span aria-current="page">Hilbert 空间</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#2C7FA8">
+  <p class="eyebrow">泛函分析 · Functional Analysis · 星团 cluster</p>
+  <h1>Hilbert 空间 <span lang="en">Hilbert Spaces</span></h1>
+  <p class="lede">范数来自内积的那一类：平行四边形法则把它挑出来 → 凸闭集上有投影 → <span class="mx">$H^*\cong\overline H$</span>（Riesz）→ 伴随算子 → 正交基与 <span class="mx">$\ell^2$</span>。</p>
+  <p class="at-meta"><code>fa.hilbert</code> · 21 个概念 concepts · 13 个证明页 proof pages ·
+    <a href="../#c=fa.hilbert">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.convex-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.convex-set.html">凸集</a><span class="an-en" lang="en">Convex set</span><code>def.convex-set</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是实向量空间，<span class="mx">$C \subseteq V$</span>。称 <span class="mx">$C$</span> 为<strong>凸集</strong>，若 对任意 <span class="mx">$x, y \in C$</span>、<span class="mx">$t \in [0,1]$</span>，</p><div class="mx mx-d">$$(1-t)x + ty \in C.$$</div><p>等价地：<span class="mx">$C$</span> 包含任意两点之间的整条线段。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-space.html">向量空间</a></p>
+</li>
+<li class="an" id="def.star-shaped-at-point">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.star-shaped-at-point.html">关于一点的星形集</a><span class="an-en" lang="en">Star-shaped about a point</span><code>def.star-shaped-at-point</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是实向量空间，<span class="mx">$C \subseteq V$</span>，<span class="mx">$x_{0} \in V$</span>。称 <span class="mx">$C$</span> <strong>关于 <span class="mx">$x_{0}$</span> 星形</strong>，若 <span class="mx">$x_{0} \in C$</span> 且对每个 <span class="mx">$y \in C$</span>、<span class="mx">$t \in [0,1]$</span>，</p><div class="mx mx-d">$$(1-t)x_{0} + t y \in C.$$</div><p>等价地：<span class="mx">$x_{0} \in C$</span>，且 <span class="mx">$C$</span> 包含从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$C$</span> 中任一点的整条线段。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-space.html">向量空间</a></p>
+</li>
+<li class="an" id="def.convex-combination">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.convex-combination.html">凸组合</a><span class="an-en" lang="en">Convex combination</span><code>def.convex-combination</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是实向量空间，<span class="mx">$x_{1}, \ldots, x_{n} \in V$</span>。若 <span class="mx">$\lambda_{i} \ge 0$</span> 且 <span class="mx">$\sum_{i=1}^{n} \lambda_{i} = 1$</span>，称</p><p><span class="mx">$\sum_{i=1}^{n} \lambda_{i} x_{i}$</span></p><p>为这些点的一个<strong>凸组合</strong>。等价地，凸组合就是「先取线段、再反复取线段」得到的点；<span class="mx">$n=2$</span> 时就是两点间的线段。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.convex-set.html">凸集</a></p>
+</li>
+<li class="an" id="def.star-shaped">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.star-shaped.html">星形集</a><span class="an-en" lang="en">Star-shaped set</span><code>def.star-shaped</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是实向量空间，<span class="mx">$S \subseteq V$</span>。称 <span class="mx">$S$</span> 为<strong>星形集</strong>，若存在 <span class="mx">$x_{0} \in S$</span>，使对每个 <span class="mx">$x \in S$</span> 与 <span class="mx">$t \in [0,1]$</span>，</p><div class="mx mx-d">$$(1-t)x_{0} + t x \in S.$$</div><p>这样的 <span class="mx">$x_{0}$</span> 叫 <span class="mx">$S$</span> 的一个<strong>星点</strong>（star center）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.star-shaped-at-point.html">关于一点的星形集</a></p>
+</li>
+<li class="an" id="def.convex-hull">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.convex-hull.html">凸包</a><span class="an-en" lang="en">Convex hull</span><code>def.convex-hull</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S \subseteq V$</span>。<span class="mx">$S$</span> 的<strong>凸包</strong>定义为</p><p><span class="mx">$\operatorname{conv}(S) := \bigcap\{ C : C \supseteq S,\ C \text{ 凸} \}.$</span></p><p>等价地，<span class="mx">$\operatorname{conv}(S)$</span> 恰是 <span class="mx">$S$</span> 中点的所有有限凸组合之集；<span class="mx">$S=\emptyset$</span> 时为空集。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.convex-set.html">凸集</a> · <a href="../nodes/def.convex-combination.html">凸组合</a></p>
+</li>
+<li class="an" id="thm.convex-star-shaped-every-point">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.convex-star-shaped-every-point.html">凸集在每一点处星形</a><span class="an-en" lang="en">Convex sets are star-shaped at every point</span><code>thm.convex-star-shaped-every-point</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是实向量空间，<span class="mx">$C \subseteq V$</span> 是凸集。则对每个 <span class="mx">$x_{0} \in C$</span>，<span class="mx">$C$</span> 关于 <span class="mx">$x_{0}$</span> 星形。</p><p>特别地，非空凸集是星形集。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.convex-set.html">凸集</a> + <a href="../nodes/def.star-shaped-at-point.html">关于一点的星形集</a> <a class="pf" href="../proofs/imp.convex-star-shaped-every-point.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.star-shaped.html">星形集</a></p>
+</li>
+<li class="an" id="def.orthonormal-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.orthonormal-set.html">正交基</a><span class="an-en" lang="en">Orthonormal set and orthonormal basis</span><code>def.orthonormal-set</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{f_i\}_{i \in I} \subseteq H$</span>。</p><ul><li><strong>正交</strong>：<span class="mx">$f_i \perp f_j$</span>（<span class="mx">$i \ne j$</span>）；</li><li><strong>标准正交</strong>：正交 + <span class="mx">$\|f_i\| = 1$</span>；</li><li><strong>完备</strong>：<span class="mx">$\overline{\operatorname{span}\{f_i\}} = H$</span>；</li><li><strong>正交基</strong>：标准正交 + 完备。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.orthogonality.html">正交</a></p>
+</li>
+<li class="an" id="thm.polarization">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.polarization.html">极化恒等式</a><span class="an-en" lang="en">Polarization identity</span><code>thm.polarization</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>在实内积空间：</p><div class="mx mx-d">$$\langle x, y\rangle = \tfrac{1}{4}\bigl( \|x + y\|^2 - \|x - y\|^2 \bigr) .$$</div><p>在复内积空间：</p><div class="mx mx-d">$$\langle x, y\rangle = \tfrac{1}{4}\sum_{k=0}^{3} i^k \,\| x + i^k y \|^2 .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.inner-product.html">内积</a> + <a href="../nodes/def.induced-norm.html">诱导范数与距离</a> + <a href="../nodes/def.norm.html">范数</a> <a class="pf" href="../proofs/imp.polarization-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.induced-norm.html">诱导范数与距离</a></p>
+</li>
+<li class="an" id="def.hilbert-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.hilbert-space.html">Hilbert 空间</a><span class="an-en" lang="en">Hilbert space</span><code>def.hilbert-space</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(H, \langle\cdot, \cdot\rangle)$</span> 是 <span class="mx">$\mathbb{K}$</span> 上的内积空间（<strong>对第一变元线性，对第二变元共轭线性</strong>），配范数 <span class="mx">$\|x\| := \sqrt{\langle x, x\rangle}$</span>。</p><p>若 <span class="mx">$(H, \|\cdot\|)$</span> 完备，则叫 <strong>Hilbert 空间</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.inner-product.html">内积</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="thm.bessel-parseval">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bessel-parseval.html">Bessel 与 Parseval</a><span class="an-en" lang="en">Bessel inequality and Parseval identity</span><code>thm.bessel-parseval</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{e_i\}_{i \in I}$</span> 标准正交。则对每个 <span class="mx">$x \in H$</span>，</p><p><strong>Bessel</strong>：<span class="mx">$\displaystyle \|x\|^2 \ge \sum_{i \in I} |\langle x, e_i\rangle|^2$</span>；</p><p>且下列等价：</p><ol><li value="1"><span class="mx">$\{e_i\}$</span> 是正交基；</li><li value="2">对每个 <span class="mx">$x$</span> 取等号（<strong>Parseval</strong>）：<span class="mx">$\|x\|^2 = \sum_i |\langle x, e_i\rangle|^2$</span>；</li><li value="3">对每个 <span class="mx">$x$</span>：<span class="mx">$x = \sum_{i \in I} \langle x, e_i\rangle\, e_i$</span>（按范数收敛）。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.orthonormal-set.html">正交基</a></p>
+</li>
+<li class="an" id="thm.parallelogram-inner-product">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.parallelogram-inner-product.html">平行四边形法则</a><span class="an-en" lang="en">Parallelogram law characterises inner products</span><code>thm.parallelogram-inner-product</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>赋范空间 <span class="mx">$E$</span> 的范数来自某个内积 <span class="mx">$\iff$</span> 它对一切 <span class="mx">$x, y$</span> 满足<strong>平行四边形法则</strong></p><div class="mx mx-d">$$\|x + y\|^2 + \|x - y\|^2 = 2\|x\|^2 + 2\|y\|^2 .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.polarization.html">极化恒等式</a> <a class="pf" href="../proofs/imp.fa-polarization-parallelogram.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.hilbert-uniformly-convex">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.hilbert-uniformly-convex.html">Hilbert 空间一致凸</a><span class="an-en" lang="en">Hilbert spaces are uniformly convex</span><code>thm.hilbert-uniformly-convex</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间。则 <span class="mx">$H$</span> <strong>一致凸</strong>：对每个 <span class="mx">$\varepsilon \in (0, 2]$</span>，取</p><div class="mx mx-d">$$\delta = 1 - \sqrt{1 - \varepsilon^{2}/4} &gt; 0 ,$$</div><p>则当 <span class="mx">$\|x\| = \|y\| = 1$</span>、<span class="mx">$\|x - y\| \ge \varepsilon$</span> 时，<span class="mx">$\left\|\frac{x + y}{2}\right\| \le 1 - \delta$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hilbert-space.html">Hilbert 空间</a> · <a href="../nodes/def.uniformly-convex.html">一致凸</a></p>
+</li>
+<li class="an" id="thm.projection-convex">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.projection-convex.html">凸闭集的最近点</a><span class="an-en" lang="en">Nearest point in a closed convex set</span><code>thm.projection-convex</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$C \subseteq H$</span> 非空、<strong>凸</strong>、<strong>闭</strong>。则</p><ol><li value="1">每个 <span class="mx">$x \in H$</span> 有<strong>唯一</strong>的 <span class="mx">$y = P_C(x) \in C$</span> 使 <span class="mx">$\|x - y\| = d(x, C)$</span>；</li><li value="2"><span class="mx">$y = P_C(x) \iff \operatorname{Re}\langle x - y, z - y\rangle \le 0$</span> 对一切 <span class="mx">$z \in C$</span>；</li><li value="3"><span class="mx">$\|P_C(x) - P_C(x')\| \le \|x - x'\|$</span>（非扩张）；</li><li value="4"><span class="mx">$P_C \circ P_C = P_C$</span>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.hilbert-space.html">Hilbert 空间</a> + <a href="../nodes/def.convex-set.html">凸集</a> + <a href="../nodes/def.closed-set.html">闭集与闭包</a> + <a href="../nodes/def.inner-product.html">内积</a> + <a href="../nodes/def.norm.html">范数</a> <a class="pf" href="../proofs/imp.projection-convex.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.convex-set.html">凸集</a> · <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.hilbert-space.html">Hilbert 空间</a></p>
+</li>
+<li class="an" id="thm.separable-hilbert-is-l2">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.separable-hilbert-is-l2.html">可分 Hilbert 空间等距于 ℓ²</a><span class="an-en" lang="en">Separable Hilbert spaces are l2</span><code>thm.separable-hilbert-is-l2</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$\dim H = \#I$</span>（Hilbert 维数）。则 <span class="mx">$H$</span> 等距同构于 <span class="mx">$\ell^2(I)$</span>。特别地，无穷维可分 Hilbert 空间都等距同构于 <span class="mx">$\ell^2(\mathbb{N})$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.bessel-parseval.html">Bessel 与 Parseval</a> <a class="pf" href="../proofs/imp.fa-bessel-l2.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ell2-space.html">ℓ²(I)</a> · <a href="../nodes/def.hilbert-space.html">Hilbert 空间</a></p>
+</li>
+<li class="an" id="def.partial-isometry">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.partial-isometry.html">部分等距</a><span class="an-en" lang="en">Partial isometry</span><code>def.partial-isometry</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$u \in B(H)$</span>。称 <span class="mx">$u$</span> 是<strong>部分等距</strong>（partial isometry），若 <span class="mx">$u^*u$</span> 是正交投影（记 <span class="mx">$P = u^*u$</span>）。</p><p>此时 <span class="mx">$u$</span> 在 <span class="mx">$(\ker u)^\perp$</span> 上是等距，且 <span class="mx">$u\,u^*$</span> 也是正交投影。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.unitary-operator.html">酉算子</a> <a class="pf" href="../proofs/imp.fa-unitary-partial.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-operator.html">有界线性算子</a> · <a href="../nodes/def.orthogonal-projection.html">正交投影</a></p>
+</li>
+<li class="an" id="thm.projection-subspace">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a><span class="an-en" lang="en">Orthogonal projection onto a closed subspace</span><code>thm.projection-subspace</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$E \subseteq H$</span> 是<strong>闭</strong>子空间。则</p><ol><li value="1"><span class="mx">$y = P_E(x) \iff y \in E$</span> 且 <span class="mx">$x - y \in E^\perp$</span>；</li><li value="2"><span class="mx">$P_E$</span> 线性，且 <span class="mx">$\|P_E\| \le 1$</span>（<span class="mx">$E \ne 0$</span> 时为 <span class="mx">$1$</span>）；</li><li value="3">正交分解 <span class="mx">$H = E \oplus E^\perp$</span>，且 <span class="mx">$\|x\|^2 = \|x - P_E x\|^2 + \|P_E x\|^2$</span>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.projection-convex.html">凸闭集的最近点</a> <a class="pf" href="../proofs/imp.fa-projconvex-subspace.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.hilbert-space.html">Hilbert 空间</a> · <a href="../nodes/def.orthogonal-complement.html">正交补</a> · <a href="../nodes/def.orthogonal-projection.html">正交投影</a></p>
+</li>
+<li class="an" id="def.unitary-operator">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.unitary-operator.html">酉算子</a><span class="an-en" lang="en">Unitary operator</span><code>def.unitary-operator</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$u \in B(H)$</span>。称 <span class="mx">$u$</span> 是<strong>酉算子</strong>（unitary），若</p><div class="mx mx-d">$$u\,u^* = u^*\,u = I .$$</div><p>等价地：<span class="mx">$u$</span> 是保内积的满射，或 <span class="mx">$u^* = u^{-1}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.unitary-matrix.html">酉矩阵与正交矩阵</a></p>
+</li>
+<li class="an" id="thm.orthonormal-basis-exists">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.orthonormal-basis-exists.html">正交基存在</a><span class="an-en" lang="en">Every Hilbert space has an orthonormal basis</span><code>thm.orthonormal-basis-exists</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>每个 Hilbert 空间都含一组正交基。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a> <a class="pf" href="../proofs/imp.fa-orthbasis.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.riesz-hilbert">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riesz-hilbert.html">Riesz 表示（Hilbert）</a><span class="an-en" lang="en">Riesz representation theorem for Hilbert spaces</span><code>thm.riesz-hilbert</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$\varphi \in H^*$</span>。则存在<strong>唯一</strong>的 <span class="mx">$y \in H$</span> 使</p><div class="mx mx-d">$$\varphi(x) = \langle x, y\rangle \qquad \forall x \in H , \qquad \text{且} \ \|y\| = \|\varphi\| .$$</div><p>于是 <span class="mx">$y \mapsto \langle \cdot, y\rangle$</span> 是 <span class="mx">$H \to H^*$</span> 的等距同构（复情形为共轭线性）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.riesz-perfect-pairing.html">Riesz 表示的配对版</a> <a class="pf" href="../proofs/imp.riesz-hilbert-pink.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a> <a class="pf" href="../proofs/imp.fa-projsubspace-riesz.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hilbert-space.html">Hilbert 空间</a> · <a href="../nodes/def.dual-banach.html">连续对偶空间</a> · <a href="../nodes/def.perfect-pairing.html">完美配对</a></p>
+</li>
+<li class="an" id="thm.adjoint-hilbert">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.adjoint-hilbert.html">伴随算子</a><span class="an-en" lang="en">Adjoint operator on Hilbert spaces</span><code>thm.adjoint-hilbert</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$H, K$</span> 是 Hilbert 空间，<span class="mx">$u \in B(H, K)$</span>。则存在<strong>唯一</strong>的 <span class="mx">$u^* \in B(K, H)$</span> 使</p><div class="mx mx-d">$$\langle u^*(x), y\rangle_H = \langle x, \, u(y)\rangle_K \qquad (x \in K,\ y \in H) ,$$</div><p>且 <span class="mx">$\|u^*\| = \|u\|$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.riesz-hilbert.html">Riesz 表示（Hilbert）</a> <a class="pf" href="../proofs/imp.fa-riesz-adjoint.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.operator-adjoint.html">伴随算子</a></p>
+</li>
+<li class="an" id="thm.lax-milgram">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lax-milgram.html">Lax–Milgram 定理</a><span class="an-en" lang="en">Lax–Milgram theorem</span><code>thm.lax-milgram</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$L : H \times H \to \mathbb{K}$</span> 满足：</p><ol><li value="1"><strong>半双线性</strong>：<span class="mx">$L$</span> 对第一变量线性，对第二变量共轭线性（与本图内积约定一致）；</li><li value="2"><strong>有界</strong>：存在 <span class="mx">$M &gt; 0$</span> 使 <span class="mx">$|L(x, y)| \le M \|x\| \, \|y\|$</span> 对一切 <span class="mx">$x, y \in H$</span> 成立；</li><li value="3"><strong>强制（coercive）</strong>：存在 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$|L(x, x)| \ge \delta \|x\|^{2}$</span> 对一切 <span class="mx">$x \in H$</span> 成立。</li></ol><p>则存在唯一的 <span class="mx">$A \in B(H)$</span> 使</p><div class="mx mx-d">$$L(x, y) = \langle x, A y \rangle \qquad (x, y \in H),$$</div><p>且 <span class="mx">$\|A\| \le M$</span>。在 (3) 下 <span class="mx">$A$</span> 还可逆、<span class="mx">$A^{-1} \in B(H)$</span>，并且</p><div class="mx mx-d">$$\|A^{-1}\| \le \frac{1}{\delta} .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.riesz-hilbert.html">Riesz 表示（Hilbert）</a> <a class="pf" href="../proofs/imp.fa-riesz-laxmilgram.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.closed-graph.html">闭图像定理</a> <a class="pf" href="../proofs/imp.fa-closedgraph-laxmilgram.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hilbert-space.html">Hilbert 空间</a> · <a href="../nodes/def.bounded-operator.html">有界线性算子</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">13</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.convex-star-shaped-every-point.html">imp.convex-star-shaped-every-point</a> <span class="pf-rel"><a href="../nodes/def.convex-set.html">凸集</a> <span class="op">+</span> <a href="../nodes/def.star-shaped-at-point.html">关于一点的星形集</a> <span class="op">⟹</span> <a href="../nodes/thm.convex-star-shaped-every-point.html">凸集在每一点处星形</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-riesz-laxmilgram.html">imp.fa-riesz-laxmilgram</a> <span class="pf-rel"><a href="../nodes/thm.riesz-hilbert.html">Riesz 表示（Hilbert）</a> <span class="op">⟹</span> <a href="../nodes/thm.lax-milgram.html">Lax–Milgram 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-closedgraph-laxmilgram.html">imp.fa-closedgraph-laxmilgram</a> <span class="pf-rel"><a href="../nodes/thm.closed-graph.html">闭图像定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lax-milgram.html">Lax–Milgram 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.fa-unitary-partial.html">imp.fa-unitary-partial</a> <span class="pf-rel"><a href="../nodes/def.unitary-operator.html">酉算子</a> <span class="op">⟹</span> <a href="../nodes/def.partial-isometry.html">部分等距</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.riesz-hilbert-pink.html">imp.riesz-hilbert-pink</a> <span class="pf-rel"><a href="../nodes/thm.riesz-perfect-pairing.html">Riesz 表示的配对版</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-hilbert.html">Riesz 表示（Hilbert）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.polarization-proof.html">imp.polarization-proof</a> <span class="pf-rel"><a href="../nodes/def.inner-product.html">内积</a> <span class="op">+</span> <a href="../nodes/def.induced-norm.html">诱导范数与距离</a> <span class="op">+</span> <a href="../nodes/def.norm.html">范数</a> <span class="op">⟹</span> <a href="../nodes/thm.polarization.html">极化恒等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-polarization-parallelogram.html">imp.fa-polarization-parallelogram</a> <span class="pf-rel"><a href="../nodes/thm.polarization.html">极化恒等式</a> <span class="op">⟹</span> <a href="../nodes/thm.parallelogram-inner-product.html">平行四边形法则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-projconvex-subspace.html">imp.fa-projconvex-subspace</a> <span class="pf-rel"><a href="../nodes/thm.projection-convex.html">凸闭集的最近点</a> <span class="op">⟹</span> <a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-projsubspace-riesz.html">imp.fa-projsubspace-riesz</a> <span class="pf-rel"><a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-hilbert.html">Riesz 表示（Hilbert）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-riesz-adjoint.html">imp.fa-riesz-adjoint</a> <span class="pf-rel"><a href="../nodes/thm.riesz-hilbert.html">Riesz 表示（Hilbert）</a> <span class="op">⟹</span> <a href="../nodes/thm.adjoint-hilbert.html">伴随算子</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-orthbasis.html">imp.fa-orthbasis</a> <span class="pf-rel"><a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a> <span class="op">⟹</span> <a href="../nodes/thm.orthonormal-basis-exists.html">正交基存在</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-bessel-l2.html">imp.fa-bessel-l2</a> <span class="pf-rel"><a href="../nodes/thm.bessel-parseval.html">Bessel 与 Parseval</a> <span class="op">⟹</span> <a href="../nodes/thm.separable-hilbert-is-l2.html">可分 Hilbert 空间等距于 ℓ²</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.projection-convex.html">imp.projection-convex</a> <span class="pf-rel"><a href="../nodes/def.hilbert-space.html">Hilbert 空间</a> <span class="op">+</span> <a href="../nodes/def.convex-set.html">凸集</a> <span class="op">+</span> <a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.inner-product.html">内积</a> <span class="op">+</span> <a href="../nodes/def.norm.html">范数</a> <span class="op">⟹</span> <a href="../nodes/thm.projection-convex.html">凸闭集的最近点</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="fa.norm.html">← 赋范空间与有界算子</a><a href="./">目录 Atlas</a><a href="fa.ck.html">C(K) 与 Stone–Weierstrass →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

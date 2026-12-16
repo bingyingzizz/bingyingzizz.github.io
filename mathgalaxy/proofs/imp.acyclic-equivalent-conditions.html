@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.acyclic-equivalent-conditions · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：无环层 + Cartan–Leray 谱序列 ⟹ 无环性的四条等价说法。路线（骨架，未完成）。 (1) ⟺ (2)：若 H^n(M) 取预层 X↦ H^n(X,M) 的定义，则这是定义展开；否则需层化比较，未展开…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.acyclic-equivalent-conditions.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.acyclic-equivalent-conditions</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.acyclic-equivalent-conditions</code> · <span class="sk">skeleton</span></p>
+  <h1><a href="../nodes/def.acyclic-sheaf.html">无环层</a> <span class="op">+</span> <a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.acyclic-equivalent-conditions.html">无环性的四条等价说法</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.acyclic-sheaf.html">无环层</a> <span class="op">+</span> <a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.acyclic-equivalent-conditions.html">无环性的四条等价说法</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.acyclic-sheaf.html">无环层</a> <span class="an-en" lang="en">Acyclic sheaf</span> <code>def.acyclic-sheaf</code>
+  <div class="an-stm"><p>景 <span class="mx">$\mathcal{C}$</span> 上的阿贝尔层 <span class="mx">$M$</span> 叫<strong>无环的</strong>，如果 <span class="mx">$H^{n}(M) = 0$</span> 对一切 <span class="mx">$n \ne 0$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <span class="an-en" lang="en">Cartan-Leray</span> <code>thm.cartan-leray</code>
+  <div class="an-stm"><p>若 <span class="mx">$\mathfrak{X}$</span> 是 <span class="mx">$X$</span> 的一个<strong>覆盖</strong>、<span class="mx">$M$</span> 是阿贝尔层，则存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{2} := \check{H}^{p}\bigl(\mathfrak{X},\ H^{q}(M)\bigr) \;\Longrightarrow\; H^{p+q}(X, M).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.acyclic-equivalent-conditions.html">无环性的四条等价说法</a> <span class="an-en" lang="en">Equivalent Conditions for Acyclicity</span> <code>prop.acyclic-equivalent-conditions</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的阿贝尔层。以下四条等价：</p><ol><li value="1"><span class="mx">$M$</span> <strong>无环</strong>：<span class="mx">$H^{n}(M) = 0$</span>（<span class="mx">$n \ne 0$</span>）；</li><li value="2">对每个 <span class="mx">$X \in \mathcal{C}$</span>：<span class="mx">$H^{n}(X, M) = 0$</span>（<span class="mx">$n \ne 0$</span>）；</li><li value="3">对每个覆盖族 <span class="mx">$\mathfrak{X}$</span>：<span class="mx">$\check{H}^{n}(\mathfrak{X}, M) = 0$</span>（<span class="mx">$n \ne 0$</span>）；</li><li value="4">对每个 <span class="mx">$X \in \mathcal{C}$</span>：<span class="mx">$\check{H}^{n}(X, M) = 0$</span>（<span class="mx">$n \ne 0$</span>）。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>路线（骨架，未完成）。</strong> <strong>(1) <span class="mx">$\iff$</span> (2)</strong>：若 <span class="mx">$H^{n}(M)$</span> 取预层 <span class="mx">$X\mapsto H^{n}(X,M)$</span> 的定义，则这是定义展开；否则需层化比较，未展开。 <strong>(1) <span class="mx">$\implies$</span> (3)</strong>：对固定覆盖用 Cartan–Leray 谱序列 <span class="mx">$E^{p,q}_{2}=\check{H}^{p}(\mathfrak{X},H^{q}(M))\implies H^{p+q}(X,M)$</span>；<span class="mx">$H^{q}(M)=0$</span>（<span class="mx">$q&gt;0$</span>）使 <span class="mx">$q&gt;0$</span> 的行全零，<span class="mx">$H^{p+q}=0$</span>（<span class="mx">$p+q&gt;0$</span>）给出 <span class="mx">$\check{H}^{n}(\mathfrak{X},M)=0$</span>。⚠️ 谱序列收敛所需的覆盖/纤维积假设（仿紧或好覆盖）本图未逐条核，这是缺口。 <strong>(3) <span class="mx">$\implies$</span> (4)</strong>：<span class="mx">$\check{H}^{n}(X,-)$</span> 按定义是沿覆盖加细的滤过余极限；每项为零故余极限为零。 <strong>(4) <span class="mx">$\implies$</span> (2)</strong>：需反向消去同一谱序列（类可能在加细后消失，不能仅由余极限为零反推），本图未给出该消去论证，这是第二个缺口。 <strong>结论</strong>：四条无条件等价在本图仍为骨架；缺口 = Cartan–Leray 比较的适用假设 + 反向消去。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>骨架：Čech 与导出上同调的比较（Cartan–Leray 谱序列，层 22）以及 (4) 推出 (2) 的反向消去未逐步展开；目标注已列缺口，本条只给路线，不作为已证等价。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.acyclic-equivalent-conditions">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.acyclic-equivalent-conditions.html#e-imp.acyclic-equivalent-conditions">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.acyclic-equivalent-conditions.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

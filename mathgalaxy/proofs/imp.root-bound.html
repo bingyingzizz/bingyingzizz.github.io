@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>因式定理 根的个数不超过次数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：因式定理与根 ⟹ 根的个数不超过次数。对 n = deg f 归纳，同时证明「可提出重数」的精确形式。 存在性：若 f 在 K 中没有根，取 m = 0 、 h = f 即可。 否则取一个根 a1 ，由因式定理 f = (x - a1) f1 ，其中 deg f1 = n - 1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.root-bound.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解</a><span class="sep">›</span><span aria-current="page">imp.root-bound</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.root-bound</code></p>
+  <h1>因式定理 <span class="mx">$\implies$</span> 根的个数不超过次数</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <span class="op">⟹</span> <a href="../nodes/prop.root-bound.html">根的个数不超过次数</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.factor-theorem.html">因式定理与根</a> <span class="an-en" lang="en">Factor theorem and roots</span> <code>thm.factor-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in K[x]$</span>、<span class="mx">$a \in K$</span>。则</p><div class="mx mx-d">$$f(a) = 0 \iff (x - a) \text{ divides } f \ \text{ in } K[x]$$</div><p>即：存在 <span class="mx">$h \in K[x]$</span> 使 <span class="mx">$f = (x - a)\,h$</span>。此时称 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>根</strong>（零点）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.root-bound.html">根的个数不超过次数</a> <span class="an-en" lang="en">A polynomial has at most as many roots as its degree</span> <code>prop.root-bound</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in K[x]$</span> 是非零多项式，<span class="mx">$\deg f = n$</span>。则 <span class="mx">$f$</span> 在 <span class="mx">$K$</span> 中至多有 <span class="mx">$n$</span> 个根（互不相同的根）。</p><p>更精确地（用<strong>重数</strong>）：存在 <span class="mx">$a_1, \ldots, a_m \in K$</span>（互异）与正整数 <span class="mx">$e_1, \ldots, e_m$</span> 使</p><div class="mx mx-d">$$f = (x - a_1)^{e_1} \cdots (x - a_m)^{e_m}\, h, \qquad h(a_i) \ne 0 \ \text{for all } i$$</div><p>此时 <span class="mx">$e_1 + \cdots + e_m \le n$</span>（<span class="mx">$e_i$</span> 叫根 <span class="mx">$a_i$</span> 的<strong>重数</strong>）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对 <span class="mx">$n = \deg f$</span> 归纳，同时证明「可提出重数」的精确形式。</p><p><strong>存在性</strong>：若 <span class="mx">$f$</span> 在 <span class="mx">$K$</span> 中没有根，取 <span class="mx">$m = 0$</span>、<span class="mx">$h = f$</span> 即可。</p><p>否则取一个根 <span class="mx">$a_1$</span>，由因式定理 <span class="mx">$f = (x - a_1) f_1$</span>，其中 <span class="mx">$\deg f_1 = n - 1$</span>。</p><p>对 <span class="mx">$f_1$</span> 归纳，得 <span class="mx">$f_1 = (x - a_2)^{e_2} \cdots h$</span>；</p><p>再把 <span class="mx">$a_1$</span> 的重数补足（若 <span class="mx">$f_1$</span> 也以 <span class="mx">$a_1$</span> 为根则继续除）。</p><p><strong>次数估计</strong>：每一步除法都让次数降 1，而左边总次数是 <span class="mx">$n$</span>，所以 <span class="mx">$e_1 + \cdots + e_m \le n$</span>。特别地互异根的个数 <span class="mx">$m \le n$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>归纳的写法要注意：<strong>重数是一步步除出来的</strong>，不是先取互异根再数次数 —— 后者会漏掉「同一个根出现多次」的情形。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.root-bound">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.root-bound.html#e-imp.root-bound">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.polynomial.html#proofs">多项式与因式分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.root-bound.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>阿基米德性质 与取整 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Archimedes 性质 ⟹ Archimedes 的 ε 形式与取整。(i) 给定 ε 0 。 由阿基米德性质（用于 x = 1/ε ）存在 n ∈ ℕ 使 n 1/ε 。 这样的 n ≥ 1 ； 两边除以 nε 0 得 1/n &lt; ε 。 (ii) 存在性。 由阿基米德性质取…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.archimedean-epsilon.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式</a><span class="sep">›</span><span aria-current="page">imp.archimedean-epsilon</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.archimedean-epsilon</code></p>
+  <h1>阿基米德性质 <span class="mx">$\implies$</span> <span class="mx">$1/n &lt; \varepsilon$</span> 与取整</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="op">⟹</span> <a href="../nodes/cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="an-en" lang="en">Archimedean</span> <code>lem.archimedean</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是一个<strong>完备有序域</strong>（比如 <span class="mx">$\mathbb{R}$</span>）。则：</p><p><strong>(i) 阿基米德性质</strong>：自然数在 <span class="mx">$K$</span> 中没有上界 ——</p><div class="mx mx-d">$$\forall x \in K,\ \exists n \in \mathbb{N} : n &gt; x$$</div><p><strong>(ii) <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中稠密</strong>：任意两个元素之间都夹着一个有理数 ——</p><div class="mx mx-d">$$\forall x, y \in K,\ x &lt; y \implies \exists q \in \mathbb{Q} : x &lt; q &lt; y$$</div><p>（这里的 <span class="mx">$\mathbb{Q}$</span> 指 <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中的嵌入像：<span class="mx">$1$</span> 在 <span class="mx">$K$</span> 中生成 <span class="mx">$\mathbb{Z}$</span>，再取分式得到 <span class="mx">$\mathbb{Q}$</span>。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a> <span class="an-en" lang="en">The Archimedean property in epsilon form</span> <code>cor.archimedean-epsilon</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是完备有序域（如 <span class="mx">$\mathbb{R}$</span>）。</p><p><strong>(i)</strong> 对每个 <span class="mx">$\varepsilon &gt; 0$</span> 存在 <span class="mx">$n \ge 1$</span> 使 <span class="mx">$1/n &lt; \varepsilon$</span>；等价地，那些 <span class="mx">$1/n$</span> 的下确界是零：</p><div class="mx mx-d">$$\frac{1}{n} &lt; \varepsilon; \qquad \inf\left\{ \frac{1}{n} : n \ge 1 \right\} = 0.$$</div><p><strong>(ii)</strong> 对每个 <span class="mx">$x \in K$</span> 存在<strong>唯一</strong>的整数 <span class="mx">$n$</span> 使</p><div class="mx mx-d">$$n \le x &lt; n + 1.$$</div><p>记 <span class="mx">$n = \lfloor x \rfloor$</span>，叫 <span class="mx">$x$</span> 的<strong>整数部分</strong>（取整函数）；<span class="mx">$\{x\} := x - \lfloor x \rfloor \in [0, 1)$</span> 叫<strong>小数部分</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(i)</strong> 给定 <span class="mx">$\varepsilon &gt; 0$</span>。</p><p>由阿基米德性质（用于 <span class="mx">$x = 1/\varepsilon$</span>）存在 <span class="mx">$n \in \mathbb{N}$</span> 使 <span class="mx">$n &gt; 1/\varepsilon$</span>。</p><p>这样的 <span class="mx">$n \ge 1$</span>；</p><p>两边除以 <span class="mx">$n\varepsilon &gt; 0$</span> 得 <span class="mx">$1/n &lt; \varepsilon$</span>。</p><p><strong>(ii) 存在性。</strong> 由阿基米德性质取 <span class="mx">$N \in \mathbb{N}$</span> 使 <span class="mx">$N &gt; |x|$</span>，则 <span class="mx">$-N &lt; x &lt; N$</span>。令</p><div class="mx mx-d">$$S := \{ m \in \mathbb{Z} : m \le x \}.$$</div><p><span class="mx">$S$</span> 非空（<span class="mx">$-N \in S$</span>）且有上界 <span class="mx">$x$</span>。<span class="mx">$\mathbb{Z}$</span> 的每个非空有上界子集有最大元（<span class="mx">$\mathbb{N}$</span> 的良序性向上搬一层），取 <span class="mx">$n := \max S$</span>。则 <span class="mx">$n \le x$</span>；又 <span class="mx">$n + 1 \notin S$</span>，即 <span class="mx">$n + 1 &gt; x$</span>。</p><p><strong>唯一性。</strong> 若 <span class="mx">$n \le x &lt; n+1$</span> 且 <span class="mx">$m \le x &lt; m+1$</span>，设 <span class="mx">$n &lt; m$</span>。则 <span class="mx">$m \ge n+1 &gt; x$</span>，与 <span class="mx">$m \le x$</span> 矛盾；<span class="mx">$m &lt; n$</span> 对称。故 <span class="mx">$n = m$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.archimedean-epsilon">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.archimedean-epsilon.html#e-imp.archimedean-epsilon">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.archimedean-epsilon.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

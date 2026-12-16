@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>佐恩引理 Hausdorff 极大原理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="等价（equivalence）：Zorn 引理 ⟹ Hausdorff 极大原理。设 (P, ≼ ) 是偏序集， C0 ⊆ P 是链。令 C = { C ⊆ P : C 是链 } 按包含关系 ⊆ 排序。给定 C0 时改用 C0 = { C ∈ C : C ⊇ C0 } ，它非空（ C0 ∈ C0 ）。 C0 中每…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/eq.zorn-hausdorff.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/order.choice.html#proofs">选择原理</a><span class="sep">›</span><span aria-current="page">eq.zorn-hausdorff</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="equivalence">
+  <p class="eyebrow"><span class="kb">等价</span> <span lang="en">equivalence</span> · <code>eq.zorn-hausdorff</code></p>
+  <h1>佐恩引理 <span class="mx">$\iff$</span> Hausdorff 极大原理</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟺</span> <a href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a></p>
+  
+</header>
+<section class="sec"><h2>两端 · The two sides</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="an-en" lang="en">Zorn's Lemma</span> <code>lem.zorn</code>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<strong>非空</strong>偏序集。若 <span class="mx">$P$</span> 的每个链在 <span class="mx">$P$</span> 中都有上界，则 <span class="mx">$P$</span> 有<strong>极大元</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a> <span class="an-en" lang="en">Hausdorff maximal principle</span> <code>thm.hausdorff</code>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是偏序集，<span class="mx">$C_{0} \subseteq P$</span> 是链。则存在 <span class="mx">$P$</span> 的<strong>极大链</strong> <span class="mx">$M$</span> 使 <span class="mx">$C_{0} \subseteq M$</span>。</p><p>其中「极大链」指在包含关系 <span class="mx">$\subseteq$</span> 下极大的链：若 <span class="mx">$M \subseteq M' \subseteq P$</span> 且 <span class="mx">$M'$</span> 也是链，则 <span class="mx">$M' = M$</span>。</p><p>取 <span class="mx">$C_{0} = \emptyset$</span> 即得：<strong>每个非空偏序集都有极大链。</strong></p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><h3 class="proof-label">佐恩引理 ⇒ Hausdorff 极大原理（路线 2⟹3）</h3><p>设 <span class="mx">$(P, \preceq )$</span> 是偏序集，<span class="mx">$C_{0} \subseteq P$</span> 是链。令</p><div class="mx mx-d">$$\mathcal{C} = \{ C \subseteq P : C\text{ 是链} \}$$</div><p>按包含关系 <span class="mx">$\subseteq$</span> 排序。给定 <span class="mx">$C_{0}$</span> 时改用 <span class="mx">$\mathcal{C}_{0} = \{ C \in \mathcal{C} : C \supseteq C_{0} \}$</span>，它非空（<span class="mx">$C_{0} \in \mathcal{C}_{0}$</span>）。</p><ol><li value="1"><strong><span class="mx">$\mathcal{C}_{0}$</span> 中每个链有上界</strong>：设 <span class="mx">$\mathcal{D} \subseteq \mathcal{C}_{0}$</span> 是（<span class="mx">$\subseteq$</span>）链，即 <span class="mx">$\mathcal{D}$</span> 是一族两两可比较的链。</li></ol><p>令 <span class="mx">$U = \bigcup \mathcal{D}$</span>。</p><p>任取 <span class="mx">$x, y \in U$</span>，则有 <span class="mx">$D_{1}, D_{2} \in \mathcal{D}$</span> 使 <span class="mx">$x \in D_{1}$</span>、<span class="mx">$y \in D_{2}$</span>；</p><p>因 <span class="mx">$\mathcal{D}$</span> 是链，不妨设 <span class="mx">$D_{1} \subseteq D_{2}$</span>，于是 <span class="mx">$x, y \in D_{2}$</span>，而 <span class="mx">$D_{2}$</span> 是链，故 <span class="mx">$x$</span> 与 <span class="mx">$y$</span> 可比。</p><p>所以 <span class="mx">$U$</span> 是链。</p><p>又每个 <span class="mx">$D \in \mathcal{D}$</span> 都 <span class="mx">$\supseteq C_{0}$</span>，故 <span class="mx">$U \supseteq C_{0}$</span>，即 <span class="mx">$U \in \mathcal{C}_{0}$</span>，它是 <span class="mx">$\mathcal{D}$</span> 的上界。</p><ol><li value="2">由佐恩引理，<span class="mx">$\mathcal{C}_{0}$</span> 有极大元 <span class="mx">$M$</span>。<span class="mx">$M$</span> 是包含 <span class="mx">$C_{0}$</span> 的链，且不能再变大，即 <span class="mx">$M$</span> 是包含 <span class="mx">$C_{0}$</span> 的极大链。∎</li></ol></div><div class="proof"><h3 class="proof-label">Hausdorff 极大原理 ⇒ 佐恩引理（路线 3⟹2）</h3><p>设 <span class="mx">$(P, \preceq )$</span> 是非空偏序集，且 <span class="mx">$P$</span> 的每个链都有上界。</p><ol><li value="1">由 Hausdorff 极大原理（取 <span class="mx">$C_{0} = \emptyset$</span>），<span class="mx">$P$</span> 存在极大链 <span class="mx">$M$</span>。</li><li value="2">M 是链，故由题设有上界 <span class="mx">$u \in P$</span>。</li><li value="3"><strong>断言 <span class="mx">$u$</span> 是极大元</strong>：若不然，存在 <span class="mx">$v \in P$</span> 使 <span class="mx">$u \prec v$</span>。</li></ol><p>则 <span class="mx">$M \cup \{v\}$</span> 仍是链——任取 <span class="mx">$m \in M$</span>，由 <span class="mx">$m \preceq u \prec v$</span> 及传递性得 <span class="mx">$m \preceq v$</span>，故 <span class="mx">$m$</span> 与 <span class="mx">$v$</span> 可比。</p><p>于是 <span class="mx">$M \subset M \cup \{v\}$</span> 是一个更大的链，与 <span class="mx">$M$</span> 的极大性矛盾。</p><p>故 <span class="mx">$u$</span> 是 <span class="mx">$P$</span> 的极大元。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=eq.zorn-hausdorff">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.hausdorff.html#e-eq.zorn-hausdorff">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/order.choice.html#proofs">选择原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="eq.zorn-hausdorff.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

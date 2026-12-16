@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>dep.darb-snf · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：辛标准形定理 ⟹ Darboux 定理。Moser 论证的第一步是在每点取辛基把 ωp 化为 ω0 —— 这正是 thm.symplectic-normal-form（线性标准形）的内容；有了处处等于 ω0 的参照形式，才能写 ωt 并用同伦公式（imp.darboux）走到 ω0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.darb-snf.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.symplectic.html#proofs">辛流形与 Hamilton 力学</a><span class="sep">›</span><span aria-current="page">dep.darb-snf</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.darb-snf</code></p>
+  <h1><a href="../nodes/thm.symplectic-normal-form.html">辛标准形定理</a> <span class="op">⟹</span> <a href="../nodes/thm.darboux.html">Darboux 定理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.symplectic-normal-form.html">辛标准形定理</a> <span class="op">⟹</span> <a href="../nodes/thm.darboux.html">Darboux 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.symplectic-normal-form.html">辛标准形定理</a> <span class="an-en" lang="en">Symplectic Normal Form Theorem</span> <code>thm.symplectic-normal-form</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：辛空间的「分类定理」—— 比对称型的情形简单得多：<strong>所有</strong> <span class="mx">$2n$</span> 维辛空间都同构，没有不变量可谈。</p><p>设 <span class="mx">$(V, \omega)$</span> 是有限维辛空间。则</p><ol><li value="1"><span class="mx">$\dim V$</span> 必为<strong>偶数</strong>，记 <span class="mx">$\dim V = 2n$</span>；</li><li value="2"><span class="mx">$V$</span> 存在<strong>辛基</strong>，即存在基使 <span class="mx">$\omega$</span> 的矩阵为 <span class="mx">$J_{0}$</span>；</li><li value="3">因此任意两个同维数的辛空间都<strong>等距同构</strong>（保持 <span class="mx">$\omega$</span> 的线性同构）。</li></ol><p><strong>与对称型的对照</strong>：实对称型由惯性指数 <span class="mx">$(p, q)$</span> 分类（Sylvester 惯性定律），非退化情形按 <span class="mx">$p + q = n$</span> 共 <strong><span class="mx">$n+1$</span></strong> 类（允许退化则是 <span class="mx">$(n+1)(n+2)/2$</span> 类）；辛形式只有<strong>一个</strong>不变量 —— 维数。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.darboux.html">Darboux 定理</a> <span class="an-en" lang="en">Darboux’s Theorem</span> <code>thm.darboux</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：辛几何的「没有局部不变量」定理。每一点附近都能找到坐标使 <span class="mx">$\omega$</span> 变成 <span class="mx">$\omega_{0}$</span> —— 所以辛流形的全部信息都在<strong>整体</strong>。</p><p>设 <span class="mx">$(M^{2n}, \omega)$</span> 是辛流形，<span class="mx">$p \in M$</span>。则存在 <span class="mx">$p$</span> 的坐标邻域与坐标 <span class="mx">$(q_{1}, \ldots, q_{n}, p_{1}, \ldots, p_{n})$</span> 使</p><div class="mx mx-d">$$\omega = \sum_{i=1}^{n} dq_{i} \wedge dp_{i}$$</div><p>在该邻域上成立。这组坐标叫 <strong>Darboux 坐标</strong>（正则坐标）。</p><p><strong>与 Riemann 几何的尖锐对照</strong>：Riemann 度量<strong>一般做不到</strong>这一点 —— 曲率是局部不变量，只有<strong>曲率恒为零</strong>（平坦）的度量才能局部化成 <span class="mx">$\delta_{ij}$</span>。而辛形式<strong>永远</strong>能。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>Moser 论证的第一步是在每点取辛基把 <span class="mx">$\omega_{p}$</span> 化为 <span class="mx">$\omega_{0}$</span> —— 这正是 <a class="pn-xlink" data-xlink="thm.symplectic-normal-form" href="#" title="thm.symplectic-normal-form">辛标准形定理</a>（线性标准形）的内容；有了处处等于 <span class="mx">$\omega_{0}$</span> 的参照形式，才能写 <span class="mx">$\omega_{t}$</span> 并用同伦公式（<code>imp.darboux</code>）走到 <span class="mx">$\omega_{0}$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明的第一步是逐点用线性标准形定理找辛基。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.darb-snf">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.darboux.html#e-dep.darb-snf">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.symplectic.html#proofs">辛流形与 Hamilton 力学 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.darb-snf.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

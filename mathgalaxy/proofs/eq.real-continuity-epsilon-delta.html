@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>度量连续 - 判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="等价（equivalence）：度量空间的连续 ⟹ 连续（ε-δ 判据）。在 (ℝ, d) 、 d(x, y) = |x - y| 中， d(x, x0) &lt; δ 就是 |x - x0| &lt; δ ， d(f(x), f(x0)) &lt; ε 就是 |f(x) - f(x0)| &lt; ε 。 把 def.metric-c…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/eq.real-continuity-epsilon-delta.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real.html#proofs">实数与极限</a><span class="sep">›</span><span aria-current="page">eq.real-continuity-epsilon-delta</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="equivalence">
+  <p class="eyebrow"><span class="kb">等价</span> <span lang="en">equivalence</span> · <code>eq.real-continuity-epsilon-delta</code></p>
+  <h1>度量连续 <span class="mx">$\iff$</span> <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 判据</h1>
+  <p class="pf-rel big"><a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="op">⟺</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a></p>
+  
+</header>
+<section class="sec"><h2>两端 · The two sides</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-continuity.html">度量空间的连续</a> <span class="an-en" lang="en">Continuity between metric spaces</span> <code>def.metric-continuity</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, d)$</span>、<span class="mx">$(Y, \rho)$</span> 是度量空间，<span class="mx">$f : X \to Y$</span>，<span class="mx">$x_0 \in X$</span>。</p><p>称 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，若</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0\ \exists \delta &gt; 0:\quad d(x, x_0) &lt; \delta \implies \rho(f(x), f(x_0)) &lt; \varepsilon .$$</div><p>称 <span class="mx">$f$</span> 连续，若它在每点连续。等价地：每个开集 <span class="mx">$V \subseteq Y$</span> 的原像 <span class="mx">$f^{-1}(V)$</span> 是 <span class="mx">$X$</span> 的开集。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="an-en" lang="en">Continuous</span> <code>def.continuous</code>
+  <div class="an-stm"><p><strong>定理（<span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 判据）</strong>：下面这个条件不是定义，而是度量连续性的判据；定义见 <a class="pn-xlink" data-xlink="def.metric-continuity" href="#" title="def.metric-continuity">度量空间的连续</a>，<span class="mx">$\mathbb{R}$</span> 上的度量见 <a class="pn-xlink" data-xlink="def.real-metric-space" href="#" title="def.real-metric-space">实数的度量</a>。 <span class="mx">$f : \mathbb{R} \to \mathbb{R}$</span> 在 <span class="mx">$x_0$</span> <strong>连续</strong>，当且仅当</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><h3 class="proof-label">度量连续 ⇒ ε-δ</h3><p>在 <span class="mx">$(\mathbb{R}, d)$</span>、<span class="mx">$d(x, y) = |x - y|$</span> 中，<span class="mx">$d(x, x_0) &lt; \delta$</span> 就是 <span class="mx">$|x - x_0| &lt; \delta$</span>，<span class="mx">$d(f(x), f(x_0)) &lt; \varepsilon$</span> 就是 <span class="mx">$|f(x) - f(x_0)| &lt; \varepsilon$</span>。 把 <a class="pn-xlink" data-xlink="def.metric-continuity" href="#" title="def.metric-continuity">度量空间的连续</a> 的定义逐字代入即得 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 式。<span class="mx">$\blacksquare$</span></p></div><div class="proof"><h3 class="proof-label">ε-δ ⇒ 度量连续</h3><p>反之，若 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span> 式成立，则取度量定义中的 <span class="mx">$\delta$</span> 为同一个 <span class="mx">$\delta$</span>，即满足 <a class="pn-xlink" data-xlink="def.metric-continuity" href="#" title="def.metric-continuity">度量空间的连续</a> 的每点连续定义。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两个方向都只是把 <span class="mx">$|\cdot|$</span> 改写成度量 <span class="mx">$d$</span>，没有实质数学内容；但它把「<span class="mx">$\mathbb{R}$</span> 上的 <span class="mx">$\varepsilon$</span>-<span class="mx">$\delta$</span>」与「一般度量空间的连续性」正式接上。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=eq.real-continuity-epsilon-delta">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.continuous.html#e-eq.real-continuity-epsilon-delta">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real.html#proofs">实数与极限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="eq.real-continuity-epsilon-delta.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

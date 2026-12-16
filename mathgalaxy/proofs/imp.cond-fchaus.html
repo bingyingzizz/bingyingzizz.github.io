@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cond-fchaus · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有限紧 Hausdorff 空间上层的判据 + 有限紧 Hausdorff 空间上的预拓扑 + 自由表示 ⟹ 凝聚态集就是有限紧 Hausdorff 空间上的层。使用层的比较引理（稠密满子景版本）。自由紧 Hausdorff 空间的满子范畴带诱导拓扑，每个紧 Hausdorff 空…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cond-fchaus.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp.cond-fchaus</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cond-fchaus</code></p>
+  <h1><span class="mx">$\mathrm{Cond} \simeq \widehat{\mathbf{FCHaus}}$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/prop.fchaus-sheaf.html">有限紧 Hausdorff 空间上层的判据</a> <span class="op">+</span> <a href="../nodes/prop.fchaus-pretopology.html">有限紧 Hausdorff 空间上的预拓扑</a> <span class="op">+</span> <a href="../nodes/def.free-presentation.html">自由表示</a> <span class="op">⟹</span> <a href="../nodes/thm.cond-equiv-fchaus.html">凝聚态集就是有限紧 Hausdorff 空间上的层</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.fchaus-sheaf.html">有限紧 Hausdorff 空间上层的判据</a> <span class="an-en" lang="en">Sheaves on Finite Compact Hausdorff Spaces</span> <code>prop.fchaus-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是 <span class="mx">$\mathbf{FCHaus}$</span> 上的集合预层。则 <span class="mx">$X$</span> 是层 <span class="mx">$\iff$</span> <span class="mx">$X$</span> <strong>保有限积</strong>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.fchaus-pretopology.html">有限紧 Hausdorff 空间上的预拓扑</a> <span class="an-en" lang="en">Pretopology on Finite Compact Hausdorff Spaces</span> <code>prop.fchaus-pretopology</code>
+  <div class="an-stm"><p>记 <span class="mx">$\mathbf{FCHaus}$</span> 为<strong>自由紧 Hausdorff 空间</strong>（即 <span class="mx">$\beta I$</span>）构成的满子范畴。</p><p><span class="mx">$\mathbf{FCHaus}$</span> 中的对象都是 <span class="mx">$\mathrm{Cond}$</span> 的<strong>投射对象</strong>，满射 <span class="mx">$S \to S'$</span> 总有截面 —— 于是<strong>有限不交并给出 <span class="mx">$\mathbf{FCHaus}$</span> 上的一个预拓扑</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.free-presentation.html">自由表示</a> <span class="an-en" lang="en">Free presentation</span> <code>def.free-presentation</code>
+  <div class="an-stm"><p>紧 Hausdorff 空间之间的连续满射 <span class="mx">$F \twoheadrightarrow S$</span> 叫 <span class="mx">$S$</span> 的<strong>自由表示</strong>，如果</p><ol><li value="1"><span class="mx">$F$</span> 是自由紧 Hausdorff 空间；</li><li value="2"><span class="mx">$F \to S$</span> 是满态射；</li><li value="3">令 <span class="mx">$R := F \times_{S} F$</span>，则 <span class="mx">$F \to R$</span> 是满态射。</li></ol><p>此时 <span class="mx">$S \cong \operatorname{coker}(R \rightrightarrows F)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cond-equiv-fchaus.html">凝聚态集就是有限紧 Hausdorff 空间上的层</a> <span class="an-en" lang="en">Condensed Sets Are Sheaves on Finite Compact Hausdorff Spaces</span> <code>thm.cond-equiv-fchaus</code>
+  <div class="an-stm"><p><span class="mx">$\mathbf{CHaus}$</span> 上的层与 <span class="mx">$\mathbf{FCHaus}$</span> 上的层是<strong>同一个范畴</strong>：</p><div class="mx mx-d">$$\mathrm{Cond} \;\simeq\; \widehat{\mathbf{FCHaus}}$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>使用层的比较引理（稠密满子景版本）。自由紧 Hausdorff 空间的满子范畴带诱导拓扑，每个紧 Hausdorff 空间都有来自自由对象的满射覆盖。覆盖的拉回以及覆盖之间的相容关系都可再由自由对象覆盖，故满子景是稠密的，满足比较引理的假设。限制函子因此给出层范畴等价。具体地，选自由满射 <span class="mx">$P\to S$</span> 与 <span class="mx">$Q\to P\times_S P$</span>，延拓值是两条投影诱导的 <span class="mx">$X(P)\rightrightarrows X(Q)$</span> 的等化子；它不是沿自由表示取滤过余极限。对于 Stonean 满子景也应用相同的比较引理。此证明调用一般景比较引理作为标准外部定理。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>换到 <span class="mx">$\mathbf{FCHaus}$</span> 上的好处是：那里的满射<strong>都有截面</strong>，于是「层」退化成最朴素的一条 —— <strong>保有限积</strong>。这是凝聚态数学里最常用的工作定义。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cond-fchaus">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.cond-equiv-fchaus.html#e-imp.cond-fchaus">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cond-fchaus.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

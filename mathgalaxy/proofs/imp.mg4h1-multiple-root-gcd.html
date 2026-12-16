@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>重根的最大公因式判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：带余除法 ⟹ 重根的最大公因式判据。在分裂域 L 中，写 f=(X-a)^m g 且 g(a)≠0 。若 m≥2 则 f^′(a)=0 ；若 m=1 则 f^′(a)=g(a)≠0 。故重根等价于 f,f^′ 在 L 中有共同根。若 F[X] 中 gcd 为1，则 Bézout 恒…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-multiple-root-gcd.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.galois.html#proofs">Galois 理论</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-multiple-root-gcd</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-multiple-root-gcd</code></p>
+  <h1>重根的最大公因式判据</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="op">⟹</span> <a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="an-en" lang="en">Division with remainder</span> <code>thm.division-algorithm</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$f, g \in K[x]$</span>，<span class="mx">$g \ne 0$</span>。则存在<strong>唯一</strong>的 <span class="mx">$q, r \in K[x]$</span> 使</p><div class="mx mx-d">$$f = q\,g + r, \qquad \deg r &lt; \deg g$$</div><p>（<span class="mx">$r$</span> 叫<strong>余式</strong>，<span class="mx">$q$</span> 叫<strong>商</strong>；允许 <span class="mx">$r = 0$</span>。）</p><p>于是 <span class="mx">$K[x]$</span> 是<strong>欧几里得整环</strong>：存在「次数」这个满足 <span class="mx">$\deg r &lt; \deg g$</span> 的欧几里得函数。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.multiple-root-gcd.html">重根的最大公因式判据</a> <span class="an-en" lang="en">Repeated-root criterion via the greatest common divisor</span> <code>thm.multiple-root-gcd</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 为域且 <span class="mx">$0\ne f\in F[X]$</span>。则 <span class="mx">$f$</span> 在分裂域中有重根当且仅当 <span class="mx">$\gcd(f,f^{\prime})\ne1$</span>，其中最大公因式取首一形式。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>在分裂域 <span class="mx">$L$</span> 中，写 <span class="mx">$f=(X-a)^m g$</span> 且 <span class="mx">$g(a)\ne0$</span>。若 <span class="mx">$m\ge2$</span> 则 <span class="mx">$f^{\prime}(a)=0$</span>；若 <span class="mx">$m=1$</span> 则 <span class="mx">$f^{\prime}(a)=g(a)\ne0$</span>。故重根等价于 <span class="mx">$f,f^{\prime}$</span> 在 <span class="mx">$L$</span> 中有共同根。若 <span class="mx">$F[X]$</span> 中 gcd 为1，则 Bézout 恒等式在 <span class="mx">$L$</span> 中仍成立，不能有共同根。反之 gcd 非常数且整除 <span class="mx">$f$</span>，故在 <span class="mx">$L$</span> 中有根，且也是 <span class="mx">$f^{\prime}$</span> 的根。非零常数的 gcd 为1。 所用 Bézout 恒等式可直接由带余除法得到：理想 <span class="mx">$(f,f^{\prime})$</span> 非零，取其中次数最小的非零首一多项式 <span class="mx">$d$</span>，任一理想元素除以 <span class="mx">$d$</span> 的余式仍在理想中，只能为零，故该理想为 <span class="mx">$(d)$</span>。于是 <span class="mx">$d$</span> 是首一 gcd，且 <span class="mx">$d=uf+vf^{\prime}$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-multiple-root-gcd">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.multiple-root-gcd.html#e-imp.mg4h1-multiple-root-gcd">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.galois.html#proofs">Galois 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-multiple-root-gcd.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

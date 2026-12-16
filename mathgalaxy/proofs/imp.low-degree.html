@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>标准复形的低次项 低次正合列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：标准消解 + 不变量函子 ⟹ 低次正合列。第一行。 由上链复形的显式公式， δ^0 : M → C^1(G, M) 是 m ↦ (g ↦ g m - m) ，故 kerδ^0 = M^G （ δ^0m = 0 ⟺ 每个 g 都固定 m ）。 而 Z^1 = kerδ^1 、 B^1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.low-degree.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.group.html#proofs">群上同调</a><span class="sep">›</span><span aria-current="page">imp.low-degree</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.low-degree</code></p>
+  <h1>标准复形的低次项 <span class="mx">$\implies$</span> 低次正合列</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bar-resolution.html">标准消解</a> <span class="op">+</span> <a href="../nodes/def.invariant-functor.html">不变量函子</a> <span class="op">⟹</span> <a href="../nodes/prop.low-degree-exact.html">低次正合列</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bar-resolution.html">标准消解</a> <span class="an-en" lang="en">Bar Resolution</span> <code>def.bar-resolution</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是有 <span class="mx">$1$</span> 的交换环、<span class="mx">$G$</span> 是群，<span class="mx">$R$</span> 带平凡 <span class="mx">$G$</span>-作用。<strong>标准消解</strong>（bar resolution）是 <span class="mx">$R$</span> 的一个自由 <span class="mx">$R[G]$</span>-模消解</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.invariant-functor.html">不变量函子</a> <span class="an-en" lang="en">Invariant Functor</span> <code>def.invariant-functor</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模。对 <span class="mx">$g \in G$</span> 记 <span class="mx">$g - 1 : M \to M$</span> 为 <span class="mx">$R$</span>-线性映射 <span class="mx">$m \mapsto g \cdot m - m$</span>。<span class="mx">$M$</span> 的<strong>不变量子模</strong>是</p><div class="mx mx-d">$$M^{G} := \bigcap_{g \in G} \ker\bigl(g - 1\bigr) \;\subseteq\; M .$$</div><p><span class="mx">$M \mapsto M^{G}$</span>、<span class="mx">$f \mapsto f|_{M^{G}}$</span> 构成<strong>不变量函子</strong></p><div class="mx mx-d">$$(-)^{G} : R[G]\text{-}\mathbf{Mod} \longrightarrow R\text{-}\mathbf{Mod} .$$</div><p>它自然同构于 <span class="mx">$\operatorname{Hom}_{R[G]}(R, -)$</span>（<span class="mx">$R$</span> 带平凡 <span class="mx">$G$</span>-作用），因而<strong>左正合</strong>，但一般不右正合。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.low-degree-exact.html">低次正合列</a> <span class="an-en" lang="en">Low-Degree Exact Sequence</span> <code>prop.low-degree-exact</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模。标准上链复形的低次项给出正合列</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一行。</strong> 由上链复形的显式公式，<span class="mx">$\delta^{0} : M \to C^{1}(G, M)$</span> 是 <span class="mx">$m \mapsto (g \mapsto g m - m)$</span>，故 <span class="mx">$\ker\delta^{0} = M^{G}$</span>（<span class="mx">$\delta^{0}m = 0$</span> <span class="mx">$\iff$</span> 每个 <span class="mx">$g$</span> 都固定 <span class="mx">$m$</span>）。</p><p>而 <span class="mx">$Z^{1} = \ker\delta^{1}$</span>、<span class="mx">$B^{1} = \operatorname{im}\delta^{0}$</span>，于是</p><div class="mx mx-d">$$0 \to \ker\delta^{0} \to M \xrightarrow{\ \delta^{0}\ } \ker\delta^{1} \to \ker\delta^{1}\big/\operatorname{im}\delta^{0} \to 0$$</div><p>正合：第一段是 <span class="mx">$\ker$</span> 的定义；第二段的核恰是 <span class="mx">$\operatorname{im}\delta^{0}$</span>（把 <span class="mx">$\delta^{0}$</span> 的靶从 <span class="mx">$C^{1}$</span> 缩到 <span class="mx">$\ker\delta^{1}$</span>，像不变，因为 <span class="mx">$\delta^{1}\delta^{0} = 0$</span>）；</p><p>第三段是商映射。</p><p>把 <span class="mx">$\ker\delta^{0}$</span>、<span class="mx">$\ker\delta^{1}$</span>、右边那一项分别认成 <span class="mx">$M^{G}$</span>、<span class="mx">$Z^{1}$</span>、<span class="mx">$H^{1}$</span> 即得题述第一行。</p><p>∎</p><p><strong>作用平凡的情形。</strong> 若 <span class="mx">$g\cdot m = m$</span> 对一切 <span class="mx">$g$</span>，则 <span class="mx">$\delta^{0}m$</span> 是零函数，所以 <span class="mx">$\delta^{0} = 0$</span>：于是 <span class="mx">$M^{G} = \ker\delta^{0} = M$</span>、<span class="mx">$B^{1} = 0$</span>，而 <span class="mx">$Z^{1} = \{c : c(g_{1}g_{2}) = c(g_{1}) + c(g_{2})\} = \operatorname{Hom}(G, M)$</span>。</p><p>第一行塌成 <span class="mx">$0 \to M \to M \to \operatorname{Hom}(G,M) \to H^{1} \to 0$</span>，读出 <span class="mx">$H^{1} = \operatorname{Hom}(G, M)$</span>。</p><p>∎</p><p><strong>第二行。</strong> <span class="mx">$0 \to A \to B \to C \to 0$</span> 是 <span class="mx">$G$</span>-模的短正合列，取右导出函子（<span class="mx">$R^{0} = (-)^{G}$</span>、<span class="mx">$R^{n} = H^{n}$</span>）得长正合列</p><div class="mx mx-d">$$0 \to A^{G} \to B^{G} \to C^{G} \xrightarrow{\ \partial\ } H^{1}(G, A) \to H^{1}(G, B) \to H^{1}(G, C) \to H^{2}(G, A) \to \cdots ,$$</div><p>截取前六项就是题述那一行。存在性用标准事实：<span class="mx">$(-)^{G}$</span> 左正合、其右导出函子给长正合列（由导出范畴里「短正合列给出导出三角」+ 共调函子得到）。∎</p><p><strong>连接同态 <span class="mx">$\partial$</span> 是什么。</strong> 它就是「把 <span class="mx">$c \in C^{G}$</span> 沿 <span class="mx">$B \to C$</span> 局部提升成 <span class="mx">$b$</span>，再量 <span class="mx">$g b - b$</span> 落在 <span class="mx">$A$</span> 里的那一项」—— 与经典的蛇引理连接同态完全一致，只是这里换成了 <span class="mx">$(-)^{G}$</span> 的导出版本。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>低次正合列不是新定理，它就是标准复形第 <span class="mx">$0$</span>、<span class="mx">$1$</span> 项的正合性加上右导出函子的长正合列。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.low-degree">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.low-degree-exact.html#e-imp.low-degree">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.group.html#proofs">群上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.low-degree.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

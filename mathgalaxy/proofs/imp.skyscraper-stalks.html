@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>天际线层的定义 它的茎 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：天际线层 ⟹ 天际线层的茎。第一步：写清截面。 由定义， (ix,A)(U) 在 x ∈ U 时是 A 、否则是 0 ；限制映射在 x ∈ U ⊆ V 时是 idA 、其余是零。 第二步：取茎。 茎是沿 y 的开邻域取滤过余极限： (ix,A)y = varinjlimU ni y…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.skyscraper-stalks.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.skyscraper-stalks</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.skyscraper-stalks</code></p>
+  <h1>天际线层的定义 <span class="mx">$\implies$</span> 它的茎</h1>
+  <p class="pf-rel big"><a href="../nodes/def.skyscraper-sheaf.html">天际线层</a> <span class="op">⟹</span> <a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.skyscraper-sheaf.html">天际线层</a> <span class="an-en" lang="en">Skyscraper Sheaf</span> <code>def.skyscraper-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群，<span class="mx">$i_{x} : \{x\} \hookrightarrow X$</span> 是含入。<strong><span class="mx">$x$</span> 处取值 <span class="mx">$A$</span> 的天际线层</strong>（skyscraper sheaf）是推前层</p><div class="mx mx-d">$$i_{x,*}A : \quad U \;\longmapsto\; \begin{cases} A, &amp; x \in U, \\ 0, &amp; x \notin U . \end{cases}$$</div><p>限制映射：<span class="mx">$x \in U \subseteq V$</span> 时是 <span class="mx">$\mathrm{id}_{A}$</span>，其余情形是零映射。等价地，<span class="mx">$i_{x,*}A$</span> 是把 <span class="mx">$A$</span> <strong>架在单点</strong> <span class="mx">$x$</span> 上、别处一点也不留的层。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a> <span class="an-en" lang="en">Stalks of a Skyscraper Sheaf</span> <code>prop.skyscraper-stalks</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群。则天际线层 <span class="mx">$i_{x,*}A$</span> 在 <span class="mx">$y \in X$</span> 处的茎是</p><div class="mx mx-d">$$(i_{x,*}A)_{y} \;=\; \begin{cases} A, &amp; y \in \overline{\{x\}}, \\ 0, &amp; y \notin \overline{\{x\}} . \end{cases}$$</div><p>特别地 <span class="mx">$(i_{x,*}A)_{x} = A$</span>；若 <span class="mx">$X$</span> 是 <span class="mx">$T_{1}$</span> 空间（Hausdorff 就够），则 <span class="mx">$y \ne x$</span> 时 <span class="mx">$(i_{x,*}A)_{y} = 0$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：写清截面。</strong> 由定义，<span class="mx">$(i_{x,*}A)(U)$</span> 在 <span class="mx">$x \in U$</span> 时是 <span class="mx">$A$</span>、否则是 <span class="mx">$0$</span>；限制映射在 <span class="mx">$x \in U \subseteq V$</span> 时是 <span class="mx">$\mathrm{id}_{A}$</span>、其余是零。</p><p><strong>第二步：取茎。</strong> 茎是沿 <span class="mx">$y$</span> 的开邻域取滤过余极限：</p><div class="mx mx-d">$$(i_{x,*}A)_{y} = \varinjlim_{U \ni y}\ (i_{x,*}A)(U) .$$</div><p><strong>第三步：<span class="mx">$y \in \overline{\{x\}}$</span> 的情形。</strong> 闭包的刻画给出：每个开邻域 <span class="mx">$U \ni y$</span> 都满足 <span class="mx">$U \cap \{x\} \ne \emptyset$</span>，即 <span class="mx">$x \in U$</span>。</p><p>于是这个滤过系统里<strong>每一项</strong>都是 <span class="mx">$A$</span>，而相邻两个邻域之间的过渡映射都是 <span class="mx">$\mathrm{id}_{A}$</span> —— 常图（constant diagram）的余极限就是 <span class="mx">$A$</span>。</p><p><strong>第四步：<span class="mx">$y \notin \overline{\{x\}}$</span> 的情形。</strong> 此时存在开邻域 <span class="mx">$U_{0} \ni y$</span> 使 <span class="mx">$x \notin U_{0}$</span>。</p><p>考虑 <span class="mx">$\{U \ni y : U \subseteq U_{0}\}$</span> —— 它是原系统的一个<strong>共尾</strong>子系统（任给 <span class="mx">$U \ni y$</span>，取 <span class="mx">$U \cap U_{0}$</span>）。</p><p>这个子系统里每一项都是 <span class="mx">$0$</span>，故余极限是 <span class="mx">$0$</span>。</p><p><strong>第五步：特化。</strong> <span class="mx">$y = x$</span> 时 <span class="mx">$x \in \overline{\{x\}}$</span> 恒成立，故 <span class="mx">$(i_{x,*}A)_{x} = A$</span>。</p><p>若 <span class="mx">$X$</span> 是 <span class="mx">$T_{1}$</span>，则 <span class="mx">$\overline{\{x\}} = \{x\}$</span>，于是 <span class="mx">$y \ne x$</span> 时 <span class="mx">$y \notin \overline{\{x\}}$</span>、茎为 <span class="mx">$0$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「天际线」只在闭包上立得住：<span class="mx">$T_{1}$</span> 空间上是一个点，一般空间上可能是一整条闭包。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.skyscraper-stalks">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.skyscraper-stalks.html#e-imp.skyscraper-stalks">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.skyscraper-stalks.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

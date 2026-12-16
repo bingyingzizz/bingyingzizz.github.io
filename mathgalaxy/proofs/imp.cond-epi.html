@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>满态射在自由空间上逐点检验 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：层 + 自由紧 Haus 是投射对象 + 紧 Haus 是自由的商 ⟹ 凝聚态集满态射的判据。约定： Cond 是 CHaus 上的层，覆盖取有限联合满射族。 p:X→ Y 表示凝聚态集的态射。 引理（满 = 局部可提升） 在层范畴中， p 满 ⟺ 每个 y∈ Y(S) 都有覆盖…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cond-epi.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp.cond-epi</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cond-epi</code></p>
+  <h1>满态射在自由空间上逐点检验</h1>
+  <p class="pf-rel big"><a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/prop.free-projective.html">自由紧 Haus 是投射对象</a> <span class="op">+</span> <a href="../nodes/prop.chaus-quotient-of-free.html">紧 Haus 是自由的商</a> <span class="op">⟹</span> <a href="../nodes/prop.cond-epi.html">凝聚态集满态射的判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sheaf.html">层</a> <span class="an-en" lang="en">Sheaf</span> <code>def.sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是景，<span class="mx">$F : \mathcal{C}^{\mathrm{op}} \to \mathbf{Set}$</span> 是预层。</p><ul><li><span class="mx">$F$</span> 叫<strong>分离的</strong>，如果对每个 <span class="mx">$X$</span> 与每个 <span class="mx">$R \in J(X)$</span>，限制映射</li></ul><div class="mx mx-d">$$\operatorname{Hom}(h_{X}, F) \longrightarrow \operatorname{Hom}(R, F)$$</div><p>是<strong>单射</strong>；</p><ul><li><span class="mx">$F$</span> 叫<strong>层</strong>，如果这个映射是<strong>双射</strong>。</li></ul></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.free-projective.html">自由紧 Haus 是投射对象</a> <span class="an-en" lang="en">Free compact Hausdorff spaces are projective</span> <code>prop.free-projective</code>
+  <div class="an-stm"><p>自由紧 Hausdorff 空间是 <span class="mx">$\mathbf{CHaus}$</span> 中的投射对象。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.chaus-quotient-of-free.html">紧 Haus 是自由的商</a> <span class="an-en" lang="en">Compact Hausdorff spaces are quotients of free ones</span> <code>prop.chaus-quotient-of-free</code>
+  <div class="an-stm"><p>每个紧 Hausdorff 空间 <span class="mx">$S$</span> 都是某个自由紧 Hausdorff 空间的<strong>连续满像</strong>：取 <span class="mx">$S$</span> 上的离散拓扑，则</p><div class="mx mx-d">$$F := \beta\, S^{\mathrm{disc}} \longrightarrow S$$</div><p>是连续满射。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cond-epi.html">凝聚态集满态射的判据</a> <span class="an-en" lang="en">Epimorphisms of Condensed Sets</span> <code>prop.cond-epi</code>
+  <div class="an-stm"><p>凝聚态集的态射 <span class="mx">$X \to Y$</span> 是满态射 <span class="mx">$\iff$</span> 对每个<strong>自由</strong>紧 Hausdorff 空间 <span class="mx">$F$</span>，<span class="mx">$X(F) \to Y(F)$</span> 是满射。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>约定</strong>：<span class="mx">$\mathrm{Cond}$</span> 是 <span class="mx">$\mathbf{CHaus}$</span> 上的层，覆盖取有限联合满射族。<span class="mx">$p:X\to Y$</span> 表示凝聚态集的态射。</p><p><strong>引理（满 = 局部可提升）</strong> 在层范畴中，<span class="mx">$p$</span> 满 <span class="mx">$\iff$</span> 每个 <span class="mx">$y\in Y(S)$</span> 都有覆盖 <span class="mx">$\{S_i\to S\}$</span> 与 <span class="mx">$x_i\in X(S_i)$</span> 使 <span class="mx">$p(x_i)=y|_{S_i}$</span>。(<span class="mx">$\Leftarrow$</span>) 用层的局部性：若 <span class="mx">$g p=h p$</span>，则逐块 <span class="mx">$g(y)=h(y)$</span>。(<span class="mx">$\implies$</span>) 取 <span class="mx">$\operatorname{Im}(p)$</span> 为「局部可提升的 <span class="mx">$y$</span>」所成预层的层化；<span class="mx">$p$</span> 经 <span class="mx">$X\to\operatorname{Im}(p)\hookrightarrow Y$</span> 分解，第二支是单的；<span class="mx">$p$</span> 满迫使它满，而拓扑斯中单 + 满为同构，故 <span class="mx">$\operatorname{Im}(p)=Y$</span>。</p><p><strong>(<span class="mx">$\Leftarrow$</span>)</strong> 设每个自由 <span class="mx">$F$</span> 上 <span class="mx">$X(F)\to Y(F)$</span> 满。取 <span class="mx">$y\in Y(S)$</span>，由 <a class="pn-xlink" data-xlink="prop.chaus-quotient-of-free" href="#" title="prop.chaus-quotient-of-free">紧 Haus 是自由的商</a> 取满射 <span class="mx">$q:\beta I\to S$</span>。假设给 <span class="mx">$x\in X(\beta I)$</span> 使 <span class="mx">$p(x)=q^{*}(y)$</span>；则 <span class="mx">$q$</span> 是覆盖、<span class="mx">$x$</span> 是 <span class="mx">$y$</span> 的提升，引理给出 <span class="mx">$p$</span> 满。</p><p><strong>(<span class="mx">$\implies$</span>)</strong> 设 <span class="mx">$p$</span> 满，取 <span class="mx">$F=\beta I$</span> 与 <span class="mx">$y\in Y(F)$</span>。引理给有限覆盖 <span class="mx">$\{u_i:F_i\to F\}$</span> 与 <span class="mx">$x_i\in X(F_i)$</span>。令 <span class="mx">$U=\coprod_i F_i$</span>，<span class="mx">$q:U\to F$</span> 为联合映射（满）。把 <span class="mx">$x_i$</span> 拼成 <span class="mx">$x\in X(U)\cong\prod_i X(F_i)$</span>，则 <span class="mx">$p(x)=q^{*}(y)$</span>。由 <a class="pn-xlink" data-xlink="prop.free-projective" href="#" title="prop.free-projective">自由紧 Haus 是投射对象</a>，<span class="mx">$\beta I$</span> 在 <span class="mx">$\mathbf{CHaus}$</span> 中对满射投射，故 <span class="mx">$q$</span> 有截面 <span class="mx">$s:F\to U$</span>。令 <span class="mx">$x_F=s^{*}(x)\in X(F)$</span>，则 <span class="mx">$p(x_F)=s^{*}q^{*}(y)=y$</span>。于是 <span class="mx">$X(F)\to Y(F)$</span> 满。∎</p><p><strong>注意</strong>：不能把 <span class="mx">$X(\coprod_i F_i)$</span> 直接当成 <span class="mx">$X(F)$</span> —— 覆盖的联合映射一般不是同构，它只满。缺的那一步正是自由空间的投射性（引理 2），不是「有限不交并等于原空间」。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「满 = 局部满 = 局部可提升」是层论里的通用逻辑；而自由紧 Hausdorff 空间在 <span class="mx">$\mathbf{CHaus}$</span> 中投射，所以有限覆盖上的提升可以沿截面拉回成整个 <span class="mx">$F$</span> 上的提升 —— 这就是为什么探针只需要自由对象。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cond-epi">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cond-epi.html#e-imp.cond-epi">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cond-epi.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

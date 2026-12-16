@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>对 用逆映射定理 隐函数定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：逆映射定理 ⟹ 隐函数定理。第一步：造 Φ 。 令 Φ : U → ℝ^n × ℝ^m, Φ(x, y) := ( x, F(x, y) ) 则 Φ 是 C^1 ， Φ(a, b) = (a, 0) 。 第二步： DΦ(a,b) 可逆。 写成块矩阵（按 x 与 y 分块）： DΦ(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.implicit-function.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.implicit-function</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.implicit-function</code></p>
+  <h1>对 <span class="mx">$\Phi(x,y) = (x, F(x,y))$</span> 用逆映射定理 <span class="mx">$\implies$</span> 隐函数定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="op">⟹</span> <a href="../nodes/thm.implicit-function.html">隐函数定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="an-en" lang="en">Inverse Function Theorem</span> <code>thm.inverse-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{n}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$a \in U$</span> 且 <span class="mx">$Df(a)$</span> <strong>可逆</strong>。</p><p>则存在 <span class="mx">$a$</span> 的开邻域 <span class="mx">$V \subseteq U$</span> 与 <span class="mx">$f(a)$</span> 的开邻域 <span class="mx">$W$</span>，使限制 <span class="mx">$f\bigl|_{V}$</span> 是 <span class="mx">$V \to W$</span> 的<strong>双射</strong>，</p><div class="mx mx-d">$$f\bigl|_{V} : V \to W \quad \text{bijective},$$</div><p>且其逆 <span class="mx">$g := (f\bigl|_{V})^{-1} : W \to V$</span> 也是 <span class="mx">$C^{1}$</span>，并且对一切 <span class="mx">$y \in W$</span></p><div class="mx mx-d">$$Dg(y) = \bigl( Df(g(y)) \bigr)^{-1}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="an-en" lang="en">Implicit Function Theorem</span> <code>thm.implicit-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n} \times \mathbb{R}^{m}$</span> 开，<span class="mx">$F : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$(a, b) \in U$</span> 满足 <span class="mx">$F(a, b) = 0$</span>，且 <span class="mx">$D_y F(a, b)$</span> <strong>可逆</strong>：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：造 <span class="mx">$\Phi$</span>。</strong> 令</p><div class="mx mx-d">$$\Phi : U \to \mathbb{R}^{n} \times \mathbb{R}^{m}, \qquad \Phi(x, y) := \bigl( x,\ F(x, y) \bigr)$$</div><p>则 <span class="mx">$\Phi$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$\Phi(a, b) = (a, 0)$</span>。</p><p><strong>第二步：<span class="mx">$D\Phi(a,b)$</span> 可逆。</strong> 写成块矩阵（按 <span class="mx">$x$</span> 与 <span class="mx">$y$</span> 分块）：</p><div class="mx mx-d">$$D\Phi(a, b) = \begin{pmatrix} I_n &amp; 0 \\ D_x F(a,b) &amp; D_y F(a,b) \end{pmatrix}$$</div><p>这是块上三角矩阵，故 <span class="mx">$\det D\Phi(a,b) = \det D_y F(a,b) \ne 0$</span>。</p><p><strong>第三步：用逆映射定理。</strong> 存在 <span class="mx">$(a, b)$</span> 的邻域 <span class="mx">$\widetilde U$</span> 与 <span class="mx">$(a, 0)$</span> 的邻域 <span class="mx">$\widetilde W$</span>，使 <span class="mx">$\Phi|_{\widetilde U} : \widetilde U \to \widetilde W$</span> 是 <span class="mx">$C^{1}$</span> 双射，逆记 <span class="mx">$\Theta$</span>，且 <span class="mx">$D\Theta = (D\Phi)^{-1}$</span>。</p><p><strong>第四步：逆必须有形状 <span class="mx">$\Theta(x, z) = (x, \theta(x, z))$</span>。</strong> 因为 <span class="mx">$\Phi$</span> 保持第一个分量不变（第一坐标就是 <span class="mx">$x$</span>），故 <span class="mx">$\Theta$</span> 也保持第一分量不变。</p><p><strong>第五步：取 <span class="mx">$g(x) := \theta(x, 0)$</span>。</strong> 由 <span class="mx">$\Phi \circ \Theta = \mathrm{id}$</span> 得 <span class="mx">$F\bigl(x,\ \theta(x, 0)\bigr) = 0$</span>，且 <span class="mx">$\Theta(a, 0) = (a, b)$</span> 给出 <span class="mx">$g(a) = b$</span>。</p><p>存在 <span class="mx">$a$</span> 的开邻域 <span class="mx">$V$</span> 使 <span class="mx">$(x, 0) \in \widetilde W$</span>（<span class="mx">$\widetilde W$</span> 开）。</p><p><span class="mx">$g$</span> 是 <span class="mx">$C^{1}$</span> 的复合，故 <span class="mx">$C^{1}$</span>。</p><p><strong>第六步：唯一性与 <span class="mx">$Dg$</span> 的公式。</strong> 若 <span class="mx">$\widehat g$</span> 也在 <span class="mx">$V$</span> 上满足 <span class="mx">$\widehat g(a) = b$</span>、<span class="mx">$F(x, \widehat g(x)) = 0$</span>，则 <span class="mx">$(x, \widehat g(x))$</span> 是 <span class="mx">$(x, 0)$</span> 在 <span class="mx">$\Phi$</span> 下的原像，由 <span class="mx">$\Phi$</span> 在 <span class="mx">$\widetilde U$</span> 上单射得 <span class="mx">$\widehat g = g$</span>。</p><p>最后对 <span class="mx">$F(x, g(x)) = 0$</span> 两边求导并用链式法则：<span class="mx">$D_xF + D_yF \cdot Dg = 0$</span>，解出 <span class="mx">$Dg = -(D_yF)^{-1} D_xF$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 整条证明里<strong>没有任何新的分析技巧</strong> —— 全部内容都打包在 <span class="mx">$\Phi$</span> 这个构造里。这就是「隐函数定理 = 逆映射定理的换装」的确切含义：同一件事换个写法，条件也随之翻译（<span class="mx">$D\Phi$</span> 可逆 <span class="mx">$\iff$</span> <span class="mx">$D_yF$</span> 可逆）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.implicit-function">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.implicit-function.html#e-imp.implicit-function">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.implicit-function.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

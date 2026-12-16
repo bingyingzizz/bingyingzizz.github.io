@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carathéodory 延拓 + Urysohn 夹逼 + 单点紧化 Riesz 表示（依赖登记） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Carathéodory 定理 + Урысон 引理 + 一点紧化 ⟹ Riesz–Markov 表示。这条边只登记依赖，不证结论。 三者合起来才够，任何一条单独都推不出 Λ(f) = ∫ f dμ ： def.one-point-compactification（单点紧化）：X…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.riesz-markov-inputs.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.riesz-markov-inputs</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.riesz-markov-inputs</code></p>
+  <h1>Carathéodory 延拓 + Urysohn 夹逼 + 单点紧化 <span class="mx">$\Longrightarrow$</span> Riesz 表示（依赖登记）</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="op">+</span> <a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="op">+</span> <a href="../nodes/def.one-point-compactification.html">一点紧化</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-markov.html">Riesz–Markov 表示</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="an-en" lang="en">Carathéodory's extension theorem</span> <code>thm.caratheodory</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的外测度，<span class="mx">$\mathcal{M}$</span> 是全体 <span class="mx">$\mu^{*}$</span>-可测集。则</p><ol><li value="1"><strong><span class="mx">$\mathcal{M}$</span> 是一个 <span class="mx">$\sigma$</span>代数</strong>；</li><li value="2"><strong><span class="mx">$\mu^*|_\mathcal{M}$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的一个测度</strong>（即 <span class="mx">$\mu^{*}$</span> 在 <span class="mx">$\mathcal{M}$</span> 上真的可加）；</li><li value="3">这个测度是<strong>完备</strong>的。</li></ol></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="an-en" lang="en">Urysohn</span> <code>lem.urysohn</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。则 <span class="mx">$X$</span> <strong>正规</strong> <span class="mx">$\iff$</span> 对任意两个不交闭集 <span class="mx">$A, B \subseteq X$</span>，存在连续函数</p><div class="mx mx-d">$$f : X \longrightarrow [0, 1], \qquad f|_{A} \equiv 0, \qquad f|_{B} \equiv 1.$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.one-point-compactification.html">一点紧化</a> <span class="an-en" lang="en">One-Point Compactification</span> <code>def.one-point-compactification</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：最省的一点补法 —— 加<strong>一个</strong>点 <span class="mx">$\infty$</span>，让每个跑向无穷的序列都收敛到它。<span class="mx">$\mathbb{R}^{n}$</span> 变成 <span class="mx">$S^{n}$</span>、<span class="mx">$\mathbb{C}$</span> 变成 Riemann 球面，都是这个构造。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.riesz-markov.html">Riesz–Markov 表示</a> <span class="an-en" lang="en">Riesz–Markov representation theorem</span> <code>thm.riesz-markov</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是局部紧 Hausdorff 空间，<span class="mx">$C_{c}(X)$</span> 配 sup 范数（连续、紧支的实值函数）。则每个<strong>正</strong>线性泛函 <span class="mx">$\Lambda : C_{c}(X) \to \mathbb{R}$</span> 都唯一地写成</p><div class="mx mx-d">$$\Lambda(f) = \int_{X} f \,\mathrm{d}\mu,$$</div><p>其中 <span class="mx">$\mu$</span> 是 <span class="mx">$X$</span> 上的一个<strong>Radon 测度</strong>（定义见 def.radon-measure），且 <span class="mx">$\lVert\Lambda\rVert = \mu(X)$</span>（<span class="mx">$X$</span> 紧时就是 <span class="mx">$\mu(X)$</span>；<span class="mx">$X$</span> 不紧时两端都可以是 <span class="mx">$+\infty$</span>）。一般（不必正）的泛函要<strong>先假设有界</strong>（对 <span class="mx">$\sup$</span> 范数连续）才对应对符号测度之差；无界泛函（如在 <span class="mx">$[0,1]$</span> 上取 <span class="mx">$\Lambda(x^{n}) = n$</span> 再作基延拓）不能由有限符号测度表示。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>这条边只登记依赖，不证结论。</strong> 三者合起来才够，任何一条单独都推不出 <span class="mx">$\Lambda(f) = \int f \,d\mu$</span>：</p><ol><li value="1"><a class="pn-xlink" data-xlink="def.one-point-compactification" href="#" title="def.one-point-compactification">一点紧化</a>（单点紧化）：<code>X</code> 局部紧 Hausdorff <span class="mx">$\implies$</span> <code>X^{+}</code> 紧 Hausdorff <span class="mx">$\implies$</span> 正规，于是可以在 <code>X^{+}</code> 里对闭集用 Urysohn 造夹逼函数 <code>\varphi</code>；</li><li value="2"><a class="pn-xlink" data-xlink="lem.urysohn" href="#" title="lem.urysohn">Урысон 引理</a>（Urysohn 引理）：引理 2 的次可加性、紧集上有限性、上下界与唯一性，每一步都靠它造 <code>\varphi \in C_{c}(X)</code>（<code>\varphi = 1</code> 于 <code>K</code>、支集落在指定的相对紧开集里）；</li><li value="3"><a class="pn-xlink" data-xlink="thm.caratheodory" href="#" title="thm.caratheodory">Carathéodory 定理</a>（Carathéodory 延拓）：第 ③ 步把造好的外测度 <code>\mu^{*}</code> 限制到 Borel 集上得到 Radon 测度。</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠ 依赖登记边：这三条只是证明链的三块输入，单独都不构成蕴含；表示引理本身的上下界与唯一性在节点注第 ④ 步。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.riesz-markov-inputs">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.riesz-markov.html#e-imp.riesz-markov-inputs">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.riesz-markov-inputs.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

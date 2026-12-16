@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模的张量积与标量限制（Tensor Products and Scalar Restriction）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="模的张量积与标量限制 / Tensor Products and Scalar Restriction：13 个概念。把「换环」这件事做成一套装置： M ⊗R N 的构造与万有性质 → Hom -张量伴随 → 标量限制与标量扩张的伴随对 → 交换环上的对称性与结合律。后面平坦、Tor、基变换全站在这里。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.module.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">模的张量积与标量限制</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>模的张量积与标量限制 <span lang="en">Tensor Products and Scalar Restriction</span></h1>
+  <p class="lede">把「换环」这件事做成一套装置：<span class="mx">$M \otimes_R N$</span> 的构造与万有性质 → <span class="mx">$\operatorname{Hom}$</span>-张量伴随 → 标量限制与标量扩张的伴随对 → 交换环上的对称性与结合律。后面平坦、Tor、基变换全站在这里。</p>
+  <p class="at-meta"><code>hom.module</code> · 13 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=hom.module">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.annihilator-element">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.annihilator-element.html">模元素的零化子</a><span class="an-en" lang="en">Annihilator of a module element</span><code>def.annihilator-element</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为含幺环，<span class="mx">$M$</span> 为左 <span class="mx">$R$</span>-模，<span class="mx">$m\in M$</span>。定义 <span class="mx">$\operatorname{Ann}_R(m)=\{r\in R:rm=0\}$</span>，称为 <span class="mx">$m$</span> 的零化子。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a></p>
+</li>
+<li class="an" id="def.torsion-element">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.torsion-element.html">挠元</a><span class="an-en" lang="en">Torsion element of a module</span><code>def.torsion-element</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为交换整环，<span class="mx">$M$</span> 为 <span class="mx">$R$</span>-模。若存在非零 <span class="mx">$r\in R$</span> 使 <span class="mx">$rm=0$</span>，则称 <span class="mx">$m\in M$</span> 为挠元。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.int-domain.html">整环</a></p>
+</li>
+<li class="an" id="prop.annihilator-element-ideal">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.annihilator-element-ideal.html">元素的零化子是左理想</a><span class="an-en" lang="en">The annihilator of an element is a left ideal</span><code>prop.annihilator-element-ideal</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为含幺环，<span class="mx">$M$</span> 为左 <span class="mx">$R$</span>-模，<span class="mx">$m\in M$</span>。则 <span class="mx">$\operatorname{Ann}_R(m)$</span> 是 <span class="mx">$R$</span> 的左理想。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.module.html">模</a> + <a href="../nodes/def.ideal.html">理想</a> <a class="pf" href="../proofs/imp.mg4h1-annihilator-element-ideal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.annihilator-element.html">模元素的零化子</a></p>
+</li>
+<li class="an" id="def.scalar-restriction">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.scalar-restriction.html">标量限制</a><span class="an-en" lang="en">Restriction of Scalars</span><code>def.scalar-restriction</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : R \to S$</span> 是含幺环同态（<span class="mx">$f(1) = 1$</span>）。给定左 <span class="mx">$S$</span>-模 <span class="mx">$P$</span>，定义左 <span class="mx">$R$</span>-模 <span class="mx">$f_{\ast} P$</span>：<strong>加法群完全不变</strong>，作用改为</p><div class="mx mx-d">$$r \cdot p := f(r)\, p .$$</div><p>这叫 <span class="mx">$P$</span> 沿 <span class="mx">$f$</span> 的<strong>标量限制</strong>（restriction of scalars）。态射上取恒等（<span class="mx">$S$</span>-线性映射当然是 <span class="mx">$R$</span>-线性的），得到函子</p><div class="mx mx-d">$$f_{\ast} : S\text{-}\mathbf{Mod} \longrightarrow R\text{-}\mathbf{Mod}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.ring-hom.html">环同态</a> · <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="def.tensor-module">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tensor-module.html">张量积</a><span class="an-en" lang="en">Tensor Product of Modules</span><code>def.tensor-module</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$M$</span> 是右 <span class="mx">$R$</span>-模、<span class="mx">$N$</span> 是左 <span class="mx">$R$</span>-模。取以 <span class="mx">$M \times N$</span> 为基的自由阿贝尔群 <span class="mx">$F := \mathbb{Z}^{(M \times N)}$</span>，令 <span class="mx">$K \subseteq F$</span> 是由形如</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.bilinear-form.html">双线性型</a></p>
+</li>
+<li class="an" id="def.scalar-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.scalar-extension.html">标量扩张</a><span class="an-en" lang="en">Extension of Scalars</span><code>def.scalar-extension</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : R \to S$</span> 是含幺环同态，<span class="mx">$M$</span> 是左 <span class="mx">$R$</span>-模。把 <span class="mx">$S$</span> 看成 <span class="mx">$(S, R)$</span>-双模：</p><div class="mx mx-d">$$s \cdot s_{1} := s s_{1}, \qquad s_{1} \cdot r := s_{1} f(r).$$</div><p>则 <span class="mx">$S \otimes_{R} M$</span> 自然带左 <span class="mx">$S$</span>-模结构</p><div class="mx mx-d">$$s \cdot (s_{1} \otimes m) := (s s_{1}) \otimes m,$$</div><p>得到的函子</p><div class="mx mx-d">$$f_{!} = S \otimes_{R} - : R\text{-}\mathbf{Mod} \longrightarrow S\text{-}\mathbf{Mod}$$</div><p>叫<strong>标量扩张</strong>（extension of scalars）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-module.html">张量积</a></p>
+</li>
+<li class="an" id="def.simple-module">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simple-module.html">单模</a><span class="an-en" lang="en">Simple module</span><code>def.simple-module</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为含幺环，<span class="mx">$M$</span> 为含幺左 <span class="mx">$R$</span>-模。若 <span class="mx">$M\ne0$</span> 且其仅有子模 <span class="mx">$0$</span> 与 <span class="mx">$M$</span>，则称 <span class="mx">$M$</span> 为单模。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.submodule.html">子模</a></p>
+</li>
+<li class="an" id="prop.tensor-functor-properties">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.tensor-functor-properties.html">张量积的函子性质</a><span class="an-en" lang="en">Functoriality of the Tensor Product</span><code>prop.tensor-functor-properties</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>张量积是一个<strong>双函子</strong> <span class="mx">$\otimes_{R} : \mathbf{Mod}\text{-}R \times R\text{-}\mathbf{Mod} \to \mathbf{Ab}$</span>，并且：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.tensor-module.html">张量积</a> <a class="pf" href="../proofs/imp.tensor-functor-properties.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.tensor-module.html">张量积</a></p>
+</li>
+<li class="an" id="cor.tensor-quotient">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.tensor-quotient.html">商环与模的张量积</a><span class="an-en" lang="en">Tensor product with a quotient ring</span><code>cor.tensor-quotient</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为含幺交换环，<span class="mx">$I$</span> 为理想，<span class="mx">$M$</span> 为 <span class="mx">$R$</span>-模。记 <span class="mx">$IM$</span> 为所有有限和 <span class="mx">$\sum_j i_jm_j$</span> 构成的子模。存在关于 <span class="mx">$M$</span> 自然的 <span class="mx">$R$</span>-模同构 <span class="mx">$(R/I)\otimes_R M\cong M/IM$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.tensor-module.html">张量积</a> <a class="pf" href="../proofs/imp.mg4h1-tensor-quotient.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-module.html">商模</a> · <a href="../nodes/def.ideal.html">理想</a> · <a href="../nodes/def.module.html">模</a></p>
+</li>
+<li class="an" id="def.semisimple-module">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.semisimple-module.html">半单模</a><span class="an-en" lang="en">Semisimple module</span><code>def.semisimple-module</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 为含幺环，<span class="mx">$M$</span> 为含幺左 <span class="mx">$R$</span>-模。若 <span class="mx">$M$</span> 是其所有单子模之和，则称 <span class="mx">$M$</span> 为半单模（允许零模）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simple-module.html">单模</a> · <a href="../nodes/def.submodule.html">子模</a> · <a href="../nodes/def.module.html">模</a></p>
+</li>
+<li class="an" id="thm.hom-tensor-adjunction-mod">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a><span class="an-en" lang="en">Hom-Tensor Adjunction</span><code>thm.hom-tensor-adjunction-mod</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>交换</strong>含幺环，<span class="mx">$M, N, P$</span> 是 <span class="mx">$R$</span>-模。则存在<strong>自然同构</strong></p><div class="mx mx-d">$$\operatorname{Hom}_{R}\bigl(M \otimes_{R} N,\ P\bigr) \;\cong\; \operatorname{Hom}_{R}\bigl(M,\ \operatorname{Hom}_{R}(N, P)\bigr), \qquad f \longmapsto \bigl(m \mapsto (n \mapsto f(m \otimes n))\bigr),$$</div><p>即函子 <span class="mx">$(-) \otimes_{R} N$</span>（值域是 <span class="mx">$\mathbf{Ab}$</span>）的左伴随是 <span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(N, -)$</span>（带 <span class="mx">$R$</span>-作用）；下面那个 <span class="mx">$R$</span>-线性版本要求 <span class="mx">$N$</span> 是 <span class="mx">$(R,R)$</span>-<strong>双模</strong>：</p><div class="mx mx-d">$$(-) \otimes_{R} N \;\dashv\; \operatorname{Hom}_{R}(N, -).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.module-tensor-universal.html">张量积对双线性映射万有</a> + <a href="../nodes/def.tensor-module.html">张量积</a> <a class="pf" href="../proofs/imp.hom-tensor-adjunction-mod.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.scalar-extension-adjunction">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a><span class="an-en" lang="en">Extension–Restriction Adjunction</span><code>prop.scalar-extension-adjunction</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>对每个含幺环同态 <span class="mx">$f : R \to S$</span>，有伴随对</p><div class="mx mx-d">$$S \otimes_{R} - \;\dashv\; f_{\ast} : R\text{-}\mathbf{Mod} \rightleftarrows S\text{-}\mathbf{Mod},$$</div><p>即对每个左 <span class="mx">$R$</span>-模 <span class="mx">$M$</span> 与左 <span class="mx">$S$</span>-模 <span class="mx">$P$</span> 有自然同构</p><div class="mx mx-d">$$\operatorname{Hom}_{S}\bigl(S \otimes_{R} M,\ P\bigr) \;\cong\; \operatorname{Hom}_{R}\bigl(M,\ f_{\ast} P\bigr), \qquad g \longmapsto \bigl(m \mapsto g(1 \otimes m)\bigr).$$</div><p>单位 <span class="mx">$\eta_{M} : M \to f_{\ast}(S \otimes_{R} M)$</span>、<span class="mx">$m \mapsto 1 \otimes m$</span>；余单位 <span class="mx">$\varepsilon_{P} : S \otimes_{R} f_{\ast} P \to P$</span>、<span class="mx">$s \otimes p \mapsto s p$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> + <a href="../nodes/def.scalar-extension.html">标量扩张</a> <a class="pf" href="../proofs/imp.scalar-extension-adjunction.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-module.html">张量积</a></p>
+</li>
+<li class="an" id="prop.scalar-extension-coproduct">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.scalar-extension-coproduct.html">纤维余积与基变换</a><span class="an-en" lang="en">Fiber Coproduct and Base Change</span><code>prop.scalar-extension-coproduct</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是交换环，<span class="mx">$f : R \to S$</span>、<span class="mx">$g : R \to T$</span> 是交换 <span class="mx">$R$</span>-代数。则：</p><ol><li value="1"><span class="mx">$S \otimes_{R} T$</span> 是 <span class="mx">$R$</span>-代数范畴中「<span class="mx">$S \leftarrow R \to T$</span>」的<strong>推出</strong>（纤维余积）：任何一对 <span class="mx">$R$</span>-代数同态 <span class="mx">$S \to U$</span>、<span class="mx">$T \to U$</span> 都唯一地通过 <span class="mx">$S \otimes_{R} T$</span> 分解；</li><li value="2"><strong>基变换</strong>：对 <span class="mx">$S$</span>-模 <span class="mx">$M$</span>，有自然同构</li></ol><div class="mx mx-d">$$T \otimes_{R} M \;\cong\; (S \otimes_{R} T) \otimes_{S} M,$$</div><p>即「先沿 <span class="mx">$R \to S$</span> 扩张、再沿 <span class="mx">$R \to T$</span> 换环」与「沿 <span class="mx">$R \to S \otimes_{R} T$</span> 一步扩张」一致；</p><ol><li value="3">对 <span class="mx">$S$</span>-模 <span class="mx">$M$</span>、<span class="mx">$T$</span>-模 <span class="mx">$N$</span>，<span class="mx">$M \otimes_{R} N$</span> 自然带 <span class="mx">$S \otimes_{R} T$</span>-模结构</li></ol><div class="mx mx-d">$$(s \otimes t) \cdot (m \otimes n) := s m \otimes t n .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a> <a class="pf" href="../proofs/imp.scalar-extension-coproduct.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tensor-functor-properties.html">imp.tensor-functor-properties</a> <span class="pf-rel"><a href="../nodes/def.tensor-module.html">张量积</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-functor-properties.html">张量积的函子性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.hom-tensor-adjunction-mod.html">imp.hom-tensor-adjunction-mod</a> <span class="pf-rel"><a href="../nodes/prop.module-tensor-universal.html">张量积对双线性映射万有</a> <span class="op">+</span> <a href="../nodes/def.tensor-module.html">张量积</a> <span class="op">⟹</span> <a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.scalar-extension-adjunction.html">imp.scalar-extension-adjunction</a> <span class="pf-rel"><a href="../nodes/thm.hom-tensor-adjunction-mod.html">张量与内同态的伴随</a> <span class="op">+</span> <a href="../nodes/def.scalar-extension.html">标量扩张</a> <span class="op">⟹</span> <a href="../nodes/prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.scalar-extension-coproduct.html">imp.scalar-extension-coproduct</a> <span class="pf-rel"><a href="../nodes/prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a> <span class="op">⟹</span> <a href="../nodes/prop.scalar-extension-coproduct.html">纤维余积与基变换</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-tensor-quotient.html">imp.mg4h1-tensor-quotient</a> <span class="pf-rel"><a href="../nodes/def.tensor-module.html">张量积</a> <span class="op">⟹</span> <a href="../nodes/cor.tensor-quotient.html">商环与模的张量积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-annihilator-element-ideal.html">imp.mg4h1-annihilator-element-ideal</a> <span class="pf-rel"><a href="../nodes/def.module.html">模</a> <span class="op">+</span> <a href="../nodes/def.ideal.html">理想</a> <span class="op">⟹</span> <a href="../nodes/prop.annihilator-element-ideal.html">元素的零化子是左理想</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analytic.dual.html">← 相干对偶</a><a href="./">目录 Atlas</a><a href="hom.flat.html">平坦模 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

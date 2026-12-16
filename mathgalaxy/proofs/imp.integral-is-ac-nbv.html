@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.integral-is-ac-nbv · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：规范有界变差函数 + 可积 / L¹ ⟹ 积分得到的函数绝对连续且规范有界变差。证明。 (1) 设 f ∈ L^1(m) 、 F(x) := ∫-∞^x f(t) dt 。 F ∈ NBV ： F 右连续（ x downarrow x0 时 fχ(-∞,x] → fχ(-∞,x0]…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.integral-is-ac-nbv.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">imp.integral-is-ac-nbv</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.integral-is-ac-nbv</code></p>
+  <h1><a href="../nodes/def.nbv.html">规范有界变差函数</a> <span class="op">+</span> <a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">⟹</span> <a href="../nodes/cor.integral-is-ac-nbv.html">积分得到的函数绝对连续且规范有界变差</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.nbv.html">规范有界变差函数</a> <span class="op">+</span> <a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">⟹</span> <a href="../nodes/cor.integral-is-ac-nbv.html">积分得到的函数绝对连续且规范有界变差</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.nbv.html">规范有界变差函数</a> <span class="an-en" lang="en">Normalised function of bounded variation</span> <code>def.nbv</code>
+  <div class="an-stm"><p><strong>规范有界变差函数</strong>指右连续、且在 <span class="mx">$-\infty$</span> 处取零的 <span class="mx">$BV$</span> 函数：</p><p><span class="mx">$NBV := \{ F \in BV : F$</span> <strong>右连续</strong>，且 <span class="mx">$F(-\infty) = 0 \}$</span></p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="an-en" lang="en">Integrable</span> <code>def.integrable</code>
+  <div class="an-stm"><p>实值可测 <span class="mx">$f$</span> <strong>可积</strong>，当且仅当 <span class="mx">$\int f^+ &lt; \infty$</span> 且 <span class="mx">$\int f^- &lt; \infty$</span>。等价地，<span class="mx">$f$</span> 可积当且仅当 <span class="mx">$|f|$</span> 的积分有限：</p><p><span class="mx">$f$</span> <strong>可积</strong> <span class="mx">$\iff \int |f| d\mu &lt; \infty$</span></p><p>复值可测 <span class="mx">$f$</span> 可积，当且仅当 <span class="mx">$\int |f| d\mu &lt; \infty$</span>。可积函数全体记作 <span class="mx">$L^1$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.integral-is-ac-nbv.html">积分得到的函数绝对连续且规范有界变差</a> <span class="an-en" lang="en">The integral of a function is absolutely continuous and of bounded variation</span> <code>cor.integral-is-ac-nbv</code>
+  <div class="an-stm"><p><strong>(1)</strong> 若 <span class="mx">$f \in L^1(m)$</span>，则</p><div class="mx mx-d">$$F(x) := \int_{-\infty}^{x} f(t) dt$$</div><p>属于 <span class="mx">$AC \cap NBV$</span>。</p><p><strong>(2)</strong> 反之，若 <span class="mx">$F \in NBV$</span> 且绝对连续，则 <span class="mx">$F' \in L^1(m)$</span> 且</p><div class="mx mx-d">$$F(x) = \int_{-\infty}^{x} F'(t) dt$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong>(1)</strong> 设 <span class="mx">$f \in L^{1}(m)$</span>、<span class="mx">$F(x) := \int_{-\infty}^{x} f(t)\,\mathrm{d}t$</span>。</p><ul><li><strong><span class="mx">$F \in NBV$</span></strong>：<span class="mx">$F$</span> 右连续（<span class="mx">$x \downarrow x_{0}$</span> 时 <span class="mx">$f\chi_{(-\infty,x]} \to f\chi_{(-\infty,x_{0}]}$</span> 逐点且被 <span class="mx">$|f|$</span> 控制，用控制收敛定理）✓；</li></ul><p><span class="mx">$F(-\infty) = 0$</span> ✓；</p><p>对任意划分 <span class="mx">$\sum|F(x_{j})-F(x_{j-1})| \le \int_{a}^{b}|f| &lt; \infty$</span>，故 <span class="mx">$T_{F} &lt; \infty$</span> ✓。</p><ul><li><strong><span class="mx">$F \in AC$</span></strong>：给 <span class="mx">$\varepsilon &gt; 0$</span>。</li></ul><p>由 <span class="mx">$|f| \in L^{1}$</span> 的绝对连续性取 <span class="mx">$\delta &gt; 0$</span> 使 <span class="mx">$m(E) &lt; \delta \implies \int_{E}|f| &lt; \varepsilon$</span>；</p><p>于是对两两不交的区间族 <span class="mx">$\bigsqcup(a_{j}, b_{j})$</span> 且 <span class="mx">$\sum(b_{j}-a_{j}) &lt; \delta$</span>，</p><div class="mx mx-d">$$\sum_{j}|F(b_{j}) - F(a_{j})| \le \sum_{j}\int_{a_{j}}^{b_{j}}|f| = \int_{\bigcup(a_{j},b_{j})}|f| &lt; \varepsilon \;✓$$</div><p><strong>(2)</strong> 反之设 <span class="mx">$F \in NBV \cap AC$</span>。</p><p><span class="mx">$F$</span> 有界变差 <span class="mx">$\implies$</span> <span class="mx">$F$</span> 可测、a.e. 可导、<span class="mx">$F' \in L^{1}(m)$</span>，且有 Lebesgue 分解 <span class="mx">$dF = F'\,\mathrm{d}m + dF_{s}$</span>（<span class="mx">$F_{s} \perp m$</span>，由 <span class="mx">$F$</span> 的测度部分给出）；</p><p>而<strong>绝对连续恰好等价于「测度部分没有奇异部分」</strong>，即 <span class="mx">$F_{s} = 0$</span> ✓。</p><p>于是 <span class="mx">$F(x) = \int_{-\infty}^{x}F'\,\mathrm{d}m$</span> ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.integral-is-ac-nbv">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.integral-is-ac-nbv.html#e-imp.integral-is-ac-nbv">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.integral-is-ac-nbv.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bessel/Parseval 可分 Hilbert · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Bessel 与 Parseval ⟹ 可分 Hilbert 空间等距于 ℓ²。取正交基 {ei} （上一条），定义 U(x) := (⟨ x, ei⟩)i 。Bessel 保证 U(x) ∈ ell^2 ，Parseval（完备性）保证 |U(x)|2 = |x| ，故 U 是等…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-bessel-l2.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.hilbert.html#proofs">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">imp.fa-bessel-l2</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-bessel-l2</code></p>
+  <h1>Bessel/Parseval <span class="mx">$\implies$</span> 可分 Hilbert <span class="mx">$\cong \ell^2$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.bessel-parseval.html">Bessel 与 Parseval</a> <span class="op">⟹</span> <a href="../nodes/thm.separable-hilbert-is-l2.html">可分 Hilbert 空间等距于 ℓ²</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bessel-parseval.html">Bessel 与 Parseval</a> <span class="an-en" lang="en">Bessel inequality and Parseval identity</span> <code>thm.bessel-parseval</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{e_i\}_{i \in I}$</span> 标准正交。则对每个 <span class="mx">$x \in H$</span>，</p><p><strong>Bessel</strong>：<span class="mx">$\displaystyle \|x\|^2 \ge \sum_{i \in I} |\langle x, e_i\rangle|^2$</span>；</p><p>且下列等价：</p><ol><li value="1"><span class="mx">$\{e_i\}$</span> 是正交基；</li><li value="2">对每个 <span class="mx">$x$</span> 取等号（<strong>Parseval</strong>）：<span class="mx">$\|x\|^2 = \sum_i |\langle x, e_i\rangle|^2$</span>；</li><li value="3">对每个 <span class="mx">$x$</span>：<span class="mx">$x = \sum_{i \in I} \langle x, e_i\rangle\, e_i$</span>（按范数收敛）。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.separable-hilbert-is-l2.html">可分 Hilbert 空间等距于 ℓ²</a> <span class="an-en" lang="en">Separable Hilbert spaces are l2</span> <code>thm.separable-hilbert-is-l2</code>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$\dim H = \#I$</span>（Hilbert 维数）。则 <span class="mx">$H$</span> 等距同构于 <span class="mx">$\ell^2(I)$</span>。特别地，无穷维可分 Hilbert 空间都等距同构于 <span class="mx">$\ell^2(\mathbb{N})$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取正交基 <span class="mx">$\{e_i\}$</span>（上一条），定义 <span class="mx">$U(x) := (\langle x, e_i\rangle)_i$</span>。Bessel 保证 <span class="mx">$U(x) \in \ell^2$</span>，Parseval（完备性）保证 <span class="mx">$\|U(x)\|_2 = \|x\|$</span>，故 <span class="mx">$U$</span> 是等距。 满射：给 <span class="mx">$(\lambda_i) \in \ell^2$</span>，令 <span class="mx">$s_J := \sum_{i \in J}\lambda_i e_i$</span>；由 <span class="mx">$\|s_J - s_{J'}\|^2 = \sum_{J \triangle J'}|\lambda_i|^2 \to 0$</span> 知它是 Cauchy 列，<span class="mx">$H$</span> 完备故收敛到某 <span class="mx">$x$</span>，且 <span class="mx">$\langle x, e_i\rangle = \lambda_i$</span>。 可分时正交基可数（不可数正交基给出不可数个两两距离 <span class="mx">$\sqrt2$</span> 的点），故 <span class="mx">$H \cong \ell^2(\mathbb{N})$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>三个工具各司其职：Zorn 给基、Bessel 给「入 <span class="mx">$\ell^2$</span>」、Parseval 给「保范」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-bessel-l2">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.separable-hilbert-is-l2.html#e-imp.fa-bessel-l2">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.hilbert.html#proofs">Hilbert 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-bessel-l2.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

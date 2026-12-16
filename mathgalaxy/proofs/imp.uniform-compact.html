@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>列紧性 + 一致连续的定义 Cantor 定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Bolzano–Weierstrass 定理 + 一致连续 ⟹ 紧集上连续 ⟹ 一致连续。反证。设 f 在紧度量空间 X 上连续但不一致连续。则存在 ε0 0 ，使对每个 δ 0 都能找到两点距离小于 δ 、函数值却相差至少 ε0 ： 即：对每个 n 都能在 X 中取到两点，同时满…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.uniform-compact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.continuity.html#proofs">连续与紧性</a><span class="sep">›</span><span aria-current="page">imp.uniform-compact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.uniform-compact</code></p>
+  <h1>列紧性 + 一致连续的定义 <span class="mx">$\implies$</span> Cantor 定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="op">+</span> <a href="../nodes/def.uniform-continuity.html">一致连续</a> <span class="op">⟹</span> <a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="an-en" lang="en">Bolzano–Weierstrass theorem</span> <code>thm.bolzano-weierstrass</code>
+  <div class="an-stm"><p>每个有界实数列都有收敛子列。等价地：<span class="mx">$\mathbb{R}$</span> 的每个有界无限子集都有聚点。</p><p>在 <span class="mx">$\mathbb{R}^{n}$</span> 里逐坐标使用它，得到：<span class="mx">$\mathbb{R}^{n}$</span> 的有界列必有收敛子列。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.uniform-continuity.html">一致连续</a> <span class="an-en" lang="en">Uniform continuity</span> <code>def.uniform-continuity</code>
+  <div class="an-stm"><p>设 <span class="mx">$X \subseteq \mathbb{R}$</span>，<span class="mx">$f : X \to \mathbb{R}$</span>。称 <span class="mx">$f$</span> <strong>一致连续</strong>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists \delta &gt; 0,\ \forall x, x' \in X :\ |x - x'| &lt; \delta \implies |f(x) - f(x')| &lt; \varepsilon$$</div><p>与「连续」的唯一差别是量词的<strong>顺序</strong>：这里 <span class="mx">$\delta$</span> 出现在 <span class="mx">$\forall x$</span> 之前，所以同一个 <span class="mx">$\delta$</span> 要对 <span class="mx">$X$</span> 上所有点同时管用。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> <span class="an-en" lang="en">Continuous on a compact set implies uniformly continuous</span> <code>thm.uniform-continuity-compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧度量空间，<span class="mx">$f : X \to \mathbb{R}$</span> 连续。则 <span class="mx">$f$</span> 在 <span class="mx">$X$</span> 上<strong>一致连续</strong>。</p><p>特别地：闭区间 <span class="mx">$[a, b]$</span> 上的连续函数一致连续。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>反证。设 <span class="mx">$f$</span> 在紧度量空间 <span class="mx">$X$</span> 上连续但不一致连续。则存在 <span class="mx">$\varepsilon_0 &gt; 0$</span>，使对每个 <span class="mx">$\delta &gt; 0$</span> 都能找到两点距离小于 <span class="mx">$\delta$</span>、函数值却相差至少 <span class="mx">$\varepsilon_0$</span>：</p><p>即：对每个 <span class="mx">$n$</span> 都能在 <span class="mx">$X$</span> 中取到两点，同时满足下面两个条件 ——</p><div class="mx mx-d">$$d(x_n, x_n') &lt; \frac{1}{n}, \qquad |f(x_n) - f(x_n')| \ge \varepsilon_0$$</div><ol><li value="1"><span class="mx">$X$</span> 紧 <span class="mx">$\implies$</span> 列紧，故 <span class="mx">$\{x_n\}$</span> 有子列 <span class="mx">$x_{n_k} \to x^{*} \in X$</span>。</li><li value="2">由 <span class="mx">$d(x_{n_k}, x_{n_k}') &lt; 1/n_k \to 0$</span> 与三角不等式，<span class="mx">$x_{n_k}' \to x^{*}$</span> 也成立。</li><li value="3"><span class="mx">$f$</span> 在 <span class="mx">$x^{*}$</span> 连续，所以 <span class="mx">$f(x_{n_k}) \to f(x^{*})$</span> 且 <span class="mx">$f(x_{n_k}') \to f(x^{*})$</span>。</li><li value="4">于是 <span class="mx">$|f(x_{n_k}) - f(x_{n_k}')| \le |f(x_{n_k}) - f(x^{*})| + |f(x^{*}) - f(x_{n_k}')| \to 0$</span>，与它恒 <span class="mx">$\ge \varepsilon_0$</span> 矛盾。∎</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这个证明的骨架是「把一致性失败翻译成两列点」，这正是紧性最擅长处理的形式 —— 同样的套路在「紧集上连续函数取到最值」「紧算子」里反复出现。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.uniform-compact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.uniform-continuity-compact.html#e-imp.uniform-compact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.continuity.html#proofs">连续与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.uniform-compact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

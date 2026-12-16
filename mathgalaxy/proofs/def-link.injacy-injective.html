@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内射判据把「无环」接回内射性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：内射对象的判据 ⟹ 内射与零调的等价。Ext^1(A,I) = 0 对一切 A 成立，是内射性的同调刻画。 prop.injective-criterion 正是这条判据；(3) ⟹ (1) 把它用在 I 上，得到 I 内射。 另一侧（内射 ⟹ 无环）由长正合列立刻得到。∎">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/def-link.injacy-injective.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">def-link.injacy-injective</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>def-link.injacy-injective</code></p>
+  <h1>内射判据把「无环」接回内射性</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.injective-criterion.html">内射对象的判据</a> <span class="op">⟹</span> <a href="../nodes/prop.injective-iff-acyclic.html">内射与零调的等价</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.injective-criterion.html">内射对象的判据</a> <span class="an-en" lang="en">Injective criterion</span> <code>prop.injective-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$I \in \mathcal{A}$</span>。下列等价：</p><ol><li value="1"><span class="mx">$I$</span> 是<strong>内射对象</strong>；</li><li value="2">每个单态射 <span class="mx">$I \rightarrowtail M$</span> 都有<strong>收缩</strong> <span class="mx">$M \to I$</span>；</li><li value="3">函子 <span class="mx">$\operatorname{Hom}_{\mathcal{A}}(-, I)$</span> <strong>正合</strong>；</li><li value="4">每个短正合列 <span class="mx">$0 \to I \to M \to M'' \to 0$</span> 都<strong>分裂</strong>。</li></ol><p>进一步：若 <span class="mx">$0 \to M' \to M \to M'' \to 0$</span> 正合且 <span class="mx">$M'$</span> 内射，则</p><p><span class="mx">$M$</span> <strong>内射</strong> <span class="mx">$\iff M\prime\prime$</span> <strong>内射</strong></p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.injective-iff-acyclic.html">内射与零调的等价</a> <span class="an-en" lang="en">Injective Objects Are Exactly the Acyclic Ones</span> <code>prop.injective-iff-acyclic</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$I \in \mathcal{A}$</span>。则下列等价：</p><ol><li value="1"><span class="mx">$I$</span> 是<strong>内射</strong>对象；</li><li value="2"><span class="mx">$I$</span> 对<strong>一切左正合</strong>加法函子 <span class="mx">$F : \mathcal{A} \to \mathcal{A}'$</span> 都是 <span class="mx">$F$</span>-零调的；</li><li value="3"><span class="mx">$I$</span> 对一切形如 <span class="mx">$F = \operatorname{Hom}_{\mathcal{A}}(M, -)$</span> 的左正合函子都是 <span class="mx">$F$</span>-零调的。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$\operatorname{Ext}^{1}(A,I) = 0$</span> 对一切 <span class="mx">$A$</span> 成立，是内射性的同调刻画。 <a class="pn-xlink" data-xlink="prop.injective-criterion" href="#" title="prop.injective-criterion">内射对象的判据</a> 正是这条判据；(3) <span class="mx">$\implies$</span> (1) 把它用在 <span class="mx">$I$</span> 上，得到 <span class="mx">$I$</span> 内射。 另一侧（内射 <span class="mx">$\implies$</span> 无环）由长正合列立刻得到。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><span class="mx">$(3) \implies (1)$</span> 用的是内射对象的判据（<span class="mx">$\operatorname{Ext}^{1}(-,I) = 0$</span>）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=def-link.injacy-injective">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.injective-iff-acyclic.html#e-def-link.injacy-injective">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="def-link.injacy-injective.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

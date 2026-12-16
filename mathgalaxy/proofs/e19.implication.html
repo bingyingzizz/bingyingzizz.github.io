@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>法向—偏移参数化 + Borsuk–Ulam 同一个平面平分三块 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Borsuk–Ulam 定理（二维） ⟹ 火腿三明治定理。平面写作 P(u, t) = { x : ⟨ x, u⟩ = t } ， u ∈ S^2 ， t ∈ ℝ 。 对固定 u ： t ↦ vol(Ai ∩ {⟨ x, u⟩ ≤ t}) 连续、单调、从 0 到 vol(Ai)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e19.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.topology-app.html#proofs">复分析的拓扑应用</a><span class="sep">›</span><span aria-current="page">e19.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e19.implication</code></p>
+  <h1>法向—偏移参数化 + Borsuk–Ulam <span class="mx">$\implies$</span> 同一个平面平分三块</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.borsuk-ulam.html">Borsuk–Ulam 定理（二维）</a> <span class="op">⟹</span> <a href="../nodes/thm.ham-sandwich.html">火腿三明治定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.borsuk-ulam.html">Borsuk–Ulam 定理（二维）</a> <span class="an-en" lang="en">Borsuk–Ulam theorem in dimension two</span> <code>thm.borsuk-ulam</code>
+  <div class="an-stm"><p>对每个连续映射 <span class="mx">$f : S^{2} \to \mathbb{R}^{2}$</span>，存在 <span class="mx">$x \in S^{2}$</span> 使</p><div class="mx mx-d">$$f(x) = f(-x).$$</div><p>等价说法：不存在连续奇映射（<span class="mx">$g(-x) = -g(x)$</span>）<span class="mx">$g : S^{2} \to S^{1}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ham-sandwich.html">火腿三明治定理</a> <span class="an-en" lang="en">Ham sandwich theorem</span> <code>thm.ham-sandwich</code>
+  <div class="an-stm"><p>设 <span class="mx">$A_{1}, A_{2}, A_{3} \subset \mathbb{R}^{3}$</span> 是<strong>有界可测</strong>集（三块「火腿、奶酪、面包」）。则存在一个平面 <span class="mx">$P$</span>，使每个 <span class="mx">$A_{i}$</span> 的体积被 <span class="mx">$P$</span> 两侧<strong>平分</strong>：</p><div class="mx mx-d">$$\operatorname{vol}\left(A_{i} \cap P^{+}\right) = \operatorname{vol}\left(A_{i} \cap P^{-}\right)$$</div><p>对 <span class="mx">$i = 1, 2, 3$</span> 同时成立。</p><p>一般地：<span class="mx">$\mathbb{R}^{n}$</span> 中任意 <span class="mx">$n$</span> 块有界可测集可被一个超平面同时平分。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>平面写作 <span class="mx">$P(u, t) = \{\, x : \langle x, u\rangle = t \,\}$</span>，<span class="mx">$u \in S^{2}$</span>，<span class="mx">$t \in \mathbb{R}$</span>。</p><p><strong>对固定 <span class="mx">$u$</span></strong>：<span class="mx">$t \mapsto \operatorname{vol}(A_{i} \cap \{\langle x, u\rangle \le t\})$</span> 连续、单调、从 <span class="mx">$0$</span> 到 <span class="mx">$\operatorname{vol}(A_{i})$</span>，故存在（不唯一时取最小的）<span class="mx">$t_{i}(u)$</span> 使两侧体积相等。又 <span class="mx">$t_{i}(-u) = -t_{i}(u)$</span>：法向反向时「正侧」互换，而平分平面本身不变。</p><p><strong>取差</strong>：<span class="mx">$F(u) := (t_{1}(u) - t_{3}(u),\ t_{2}(u) - t_{3}(u))$</span> 连续，且 <span class="mx">$F(-u) = -F(u)$</span>（奇）。由 <strong>Borsuk–Ulam</strong>（<a class="pn-xlink" data-xlink="thm.borsuk-ulam" href="#" title="thm.borsuk-ulam">Borsuk–Ulam 定理（二维）</a>），存在 <span class="mx">$u$</span> 使 <span class="mx">$F(u) = F(-u) = -F(u)$</span>，故 <span class="mx">$F(u) = 0$</span>，即 <span class="mx">$t_{1}(u) = t_{2}(u) = t_{3}(u)$</span>。同一个平面 <span class="mx">$P(u, t_{1}(u))$</span> 平分三块。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整条链的终点：从「数零点」一路推到「切三明治」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e19.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.ham-sandwich.html#e-e19.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.topology-app.html#proofs">复分析的拓扑应用 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e19.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

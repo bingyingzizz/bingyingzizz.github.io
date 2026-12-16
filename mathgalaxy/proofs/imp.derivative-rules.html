@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>导数定义 + 极限四则运算 求导法则 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：导数 + 极限的四则运算与保序性 + 可导 ⟹ 连续 ⟹ 求导法则。线性。 差商 (f pm g)(x) - (f pm g)(x0) 拆成两个差商之和，取极限。 乘积。 加一项减一项： ((fg)(x) - (fg)(x0))/(x - x0) = (f(x) - f(x0))/…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derivative-rules.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor</a><span class="sep">›</span><span aria-current="page">imp.derivative-rules</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.derivative-rules</code></p>
+  <h1>导数定义 + 极限四则运算 <span class="mx">$\implies$</span> 求导法则</h1>
+  <p class="pf-rel big"><a href="../nodes/def.derivative.html">导数</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">+</span> <a href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> <span class="op">⟹</span> <a href="../nodes/thm.derivative-rules.html">求导法则</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.derivative.html">导数</a> <span class="an-en" lang="en">Derivative</span> <code>def.derivative</code>
+  <div class="an-stm"><p><span class="mx">$F : (a, b) \to \mathbb{C}$</span> 在 <span class="mx">$x_0 \in (a, b)$</span> <strong>可导</strong>，当且仅当极限</p><div class="mx mx-d">$$F'(x_0) := \lim_{h \to 0} \frac{F(x_0 + h) - F(x_0)}{h}$$</div><p>存在（有限）。这个数叫 <span class="mx">$F$</span> 在 <span class="mx">$x_0$</span> 的<strong>导数</strong>。</p><p>在 <span class="mx">$(a, b)$</span> 上处处可导，就得到一个函数 <span class="mx">$F'$</span>；称 <span class="mx">$F$</span> <strong>可导</strong>。</p><p>若不要求极限存在而允许 <span class="mx">$\pm\infty$</span>，得到的是<strong>广义导数</strong>，单调函数的导数理论要用它。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="an-en" lang="en">Arithmetic of limits and preservation of order</span> <code>prop.limit-arithmetic</code>
+  <div class="an-stm"><p>设 <span class="mx">$x_n \to x$</span>、<span class="mx">$y_n \to y$</span>（有限），<span class="mx">$c \in \mathbb{R}$</span>。则</p><ul><li><span class="mx">$x_n \pm y_n \to x \pm y$</span>，<span class="mx">$c\,x_n \to c\,x$</span>，<span class="mx">$x_n y_n \to xy$</span>；</li><li>若 <span class="mx">$y \ne 0$</span>，则当 <span class="mx">$n$</span> 充分大时 <span class="mx">$y_n \ne 0$</span>，且 <span class="mx">$x_n / y_n \to x / y$</span>；</li><li><span class="mx">$|x_n| \to |x|$</span>；</li><li><strong>保序性</strong>：若存在 <span class="mx">$N_0$</span> 使 <span class="mx">$n \ge N_0$</span> 时 <span class="mx">$x_n \le y_n$</span>，则 <span class="mx">$x \le y$</span>。</li></ul><p>函数版逐字照搬（把「存在 <span class="mx">$N$</span>」换成「存在 <span class="mx">$\delta$</span>」）。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> <span class="an-en" lang="en">Differentiable implies continuous</span> <code>prop.differentiable-implies-continuous</code>
+  <div class="an-stm"><p>若 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 可导，则 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 连续。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.derivative-rules.html">求导法则</a> <span class="an-en" lang="en">Rules for differentiation</span> <code>thm.derivative-rules</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 可导、<span class="mx">$g$</span> 在 <span class="mx">$f(x_0)$</span> 可导（下面前四条只需 <span class="mx">$f, g$</span> 各自在 <span class="mx">$x_0$</span> 可导），<span class="mx">$c \in \mathbb{R}$</span>。则</p><div class="mx mx-d">$$(f \pm g)'(x_0) = f'(x_0) \pm g'(x_0), \qquad (cf)'(x_0) = c\,f'(x_0),$$</div><div class="mx mx-d">$$(fg)'(x_0) = f'(x_0)\,g(x_0) + f(x_0)\,g'(x_0),$$</div><div class="mx mx-d">$$\left(\frac{f}{g}\right)'(x_0) = \frac{f'(x_0)\,g(x_0) - f(x_0)\,g'(x_0)}{g(x_0)^{2}} \quad (g(x_0) \ne 0),$$</div><div class="mx mx-d">$$(g \circ f)'(x_0) = g'(f(x_0))\,f'(x_0).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>线性。</strong> 差商 <span class="mx">$(f \pm g)(x) - (f \pm g)(x_0)$</span> 拆成两个差商之和，取极限。</p><p><strong>乘积。</strong> 加一项减一项：</p><div class="mx mx-d">$$\frac{(fg)(x) - (fg)(x_0)}{x - x_0} = \frac{f(x) - f(x_0)}{x - x_0}\,g(x) + f(x_0)\,\frac{g(x) - g(x_0)}{x - x_0}.$$</div><p>第一项：差商 <span class="mx">$\to f'(x_0)$</span>，<span class="mx">$g(x) \to g(x_0)$</span>（可导 <span class="mx">$\implies$</span> 连续），乘积 <span class="mx">$\to f'(x_0)g(x_0)$</span>。第二项 <span class="mx">$\to f(x_0)g'(x_0)$</span>。</p><p><strong>倒数。</strong> 对 <span class="mx">$g(x_0) \ne 0$</span>，<span class="mx">$x$</span> 靠近 <span class="mx">$x_0$</span> 时 <span class="mx">$g(x) \ne 0$</span>，且</p><div class="mx mx-d">$$\frac{1}{g(x)} - \frac{1}{g(x_0)} = -\frac{g(x) - g(x_0)}{g(x)\,g(x_0)},$$</div><p>除以 <span class="mx">$x - x_0$</span> 后两个因子分别趋于 <span class="mx">$g'(x_0)$</span> 与 <span class="mx">$-1/g(x_0)^{2}$</span>。商法则再由乘积法则合成。</p><p><strong>链式。</strong> 记 <span class="mx">$y_0 = f(x_0)$</span>。由 <span class="mx">$g$</span> 在 <span class="mx">$y_0$</span> 可导，存在函数 <span class="mx">$\varepsilon$</span> 使 <span class="mx">$\varepsilon(y) \to 0$</span>（<span class="mx">$y \to y_0$</span>）且</p><div class="mx mx-d">$$g(y) - g(y_0) = \bigl(g'(y_0) + \varepsilon(y)\bigr)(y - y_0).$$</div><p>取 <span class="mx">$y = f(x)$</span>、<span class="mx">$y_0 = f(x_0)$</span>，除以 <span class="mx">$x - x_0$</span>：</p><div class="mx mx-d">$$\frac{g(f(x)) - g(f(x_0))}{x - x_0} = \bigl(g'(f(x_0)) + \varepsilon(f(x))\bigr)\,\frac{f(x) - f(x_0)}{x - x_0}.$$</div><p>因 <span class="mx">$f$</span> 连续，<span class="mx">$x \to x_0$</span> 时 <span class="mx">$f(x) \to f(x_0)$</span>，故 <span class="mx">$\varepsilon(f(x)) \to 0$</span>；第二个因子 <span class="mx">$\to f'(x_0)$</span>。取极限得 <span class="mx">$(g \circ f)'(x_0) = g'(f(x_0))f'(x_0)$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derivative-rules">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.derivative-rules.html#e-imp.derivative-rules">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derivative-rules.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

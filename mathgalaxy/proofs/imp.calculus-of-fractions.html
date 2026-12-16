@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.calculus-of-fractions · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：局部化 + 单态射 / 满态射 / 同构 ⟹ 分式演算下的局部化。证明（Gabriel–Zisman 的构造，逐条用掉三个条件）。 设 W 容许右分式演算。 分式与等价：一个分式是 X ← X' → Y （ w ∈ W ）；两个分式等价，如果存在 X''→X' 、 X''→X' 使…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.calculus-of-fractions.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.basic.html#proofs">范畴与图</a><span class="sep">›</span><span aria-current="page">imp.calculus-of-fractions</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.calculus-of-fractions</code></p>
+  <h1><a href="../nodes/def.localization.html">局部化</a> <span class="op">+</span> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> <span class="op">⟹</span> <a href="../nodes/prop.calculus-of-fractions.html">分式演算下的局部化</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.localization.html">局部化</a> <span class="op">+</span> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> <span class="op">⟹</span> <a href="../nodes/prop.calculus-of-fractions.html">分式演算下的局部化</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.localization.html">局部化</a> <span class="an-en" lang="en">Localization</span> <code>def.localization</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是范畴，<span class="mx">$W$</span> 是 <span class="mx">$\mathcal{C}$</span> 中一族态射（想「当成同构」的那些）。</p><p><span class="mx">$\mathcal{C}$</span> 关于 <span class="mx">$W$</span> 的<strong>局部化</strong> <span class="mx">$\mathrm{ho}(\mathcal{C})$</span> 是这样一个范畴，连同函子 <span class="mx">$\gamma : \mathcal{C} \to \mathrm{ho}(\mathcal{C})$</span>：</p><ol><li value="1">对每个 <span class="mx">$w \in W$</span>，<span class="mx">$\gamma(w)$</span> 是同构；</li><li value="2"><strong>泛性质</strong>：对任何函子 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 使每个 <span class="mx">$w \in W$</span> 的像都是同构，存在唯一的 <span class="mx">$\overline{F} : \mathrm{ho}(\mathcal{C}) \to \mathcal{D}$</span> 使 <span class="mx">$\overline{F} \circ \gamma = F$</span>。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> <span class="an-en" lang="en">Monomorphism, epimorphism and isomorphism</span> <code>def.mono</code>
+  <div class="an-stm"><p>态射 <span class="mx">$i : Y \to X$</span> 叫<strong>单态射</strong>（mono），如果对任意对象 <span class="mx">$Z$</span> 与任意 <span class="mx">$f, g : Z \to Y$</span>，</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.calculus-of-fractions.html">分式演算下的局部化</a> <span class="an-en" lang="en">Calculus of fractions</span> <code>prop.calculus-of-fractions</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是小范畴、<span class="mx">$W$</span> 是其中一族态射。称 <span class="mx">$W$</span> <strong>容许右分式演算</strong>，如果：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（Gabriel–Zisman 的构造，逐条用掉三个条件）。</strong> 设 <span class="mx">$W$</span> 容许右分式演算。</p><ul><li><strong>分式与等价</strong>：一个分式是  <span class="mx">$X \xleftarrow{\ w\ } X' \xrightarrow{\ f\ } Y$</span>（<span class="mx">$w \in W$</span>）；两个分式等价，如果存在 <span class="mx">$X''\xrightarrow{v}X'$</span>、<span class="mx">$X''\xrightarrow{v'}X'$</span> 使 <span class="mx">$w v = w' v'$</span>（<span class="mx">$\in W$</span>）且 <span class="mx">$f v = f' v'$</span> ✓。</li><li><strong>等价关系</strong>：自反、对称显然；传递性用 <strong>Ore 条件 2</strong> 把两次比较拉到同一个 <span class="mx">$X''$</span> 上，再用 <strong>消去条件 3</strong> 处理剩下的差异 ✓。</li><li><strong>复合</strong>：两个分式的复合要「通分」——把 <span class="mx">$f_{1}$</span> 与 <span class="mx">$w_{2}$</span> 按 <strong>条件 2</strong> 摆成一个方块，得到一个公共的 <span class="mx">$Z$</span>，于是复合仍是单分式；换代表元不改变复合类（同样靠 2、3）✓。</li><li><strong>范畴</strong>：恒等取 <span class="mx">$1_{X}$</span>（<span class="mx">$X \xleftarrow{1}X\xrightarrow{1}X$</span>，条件 1 给出 <span class="mx">$1 \in W$</span>）；结合律由构造直接验（三条条件保证「通分」的结果与顺序无关）✓。</li><li><strong>泛性质</strong>：记得到的范畴为 <span class="mx">$\operatorname{Frac}_{W}(\mathcal{C})$</span>，函子 <span class="mx">$\mathcal{C}\to\operatorname{Frac}_{W}(\mathcal{C})$</span> 把每个 <span class="mx">$w\in W$</span> 变成同构（<span class="mx">$w$</span> 的逆就是分式 <span class="mx">$X \xleftarrow{w}X'\xrightarrow{1}X'$</span>）✓；</li></ul><p>任何把 <span class="mx">$W$</span> 变成同构的函子 <span class="mx">$H$</span> 都用 <span class="mx">$H(f)H(w)^{-1}$</span> 唯一分解 ✓。 于是 <span class="mx">$\operatorname{Frac}_{W}(\mathcal{C}) \simeq \mathcal{C}[W^{-1}] = \mathrm{ho}(\mathcal{C})$</span>，且 <span class="mx">$\operatorname{Hom}$</span> 就是分式的商集 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.calculus-of-fractions">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.calculus-of-fractions.html#e-imp.calculus-of-fractions">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.basic.html#proofs">范畴与图 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.calculus-of-fractions.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有限阶情形：漏两个值 无零点的整函数 常数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Hadamard 分解定理 + Liouville 定理 ⟹ Picard 小定理。（只证有限阶情形；一般情形见节点正文的外部输入说明。） 设 f 有限阶且不取 a ≠ b 。令 g := (f - a)/(f - b) ，则 g 是整函数、不取 0 与 1 ，且阶与 f 相同。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e30.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.entire.html#proofs">解析延拓与整函数</a><span class="sep">›</span><span aria-current="page">e30.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e30.implication</code></p>
+  <h1>有限阶情形：漏两个值 <span class="mx">$\implies$</span> 无零点的整函数 <span class="mx">$\implies$</span> 常数</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.hadamard-factorization.html">Hadamard 分解定理</a> <span class="op">+</span> <a href="../nodes/thm.liouville.html">Liouville 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.picard-little.html">Picard 小定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hadamard-factorization.html">Hadamard 分解定理</a> <span class="an-en" lang="en">Hadamard factorization theorem</span> <code>thm.hadamard-factorization</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 是<strong>有限阶</strong> <span class="mx">$\rho$</span> 的整函数，零点为 <span class="mx">$\{a_{n}\}$</span>（按重数计）。则</p><div class="mx mx-d">$$f(z) = z^{m} e^{P(z)} \prod_{n} E_{p}\left(\frac{z}{a_{n}}\right),$$</div><p>其中 <span class="mx">$P$</span> 是次数 <span class="mx">$\le \rho$</span> 的多项式，而 <span class="mx">$p \le \rho$</span> 是<strong>统一</strong>取定的整数（不再像 Weierstrass 那样逐个选）。</p><p>特别地：<span class="mx">$\rho &lt; 1$</span> 时 <span class="mx">$p = 0$</span>，故 <span class="mx">$\sum |a_{n}|^{-1} &lt; \infty$</span>（这不表示零点有限：<span class="mx">$\prod_{n}(1 - z/n^{2})$</span> 的阶为 <span class="mx">$\frac{1}{2}$</span>、仍有无穷多零点）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.liouville.html">Liouville 定理</a> <span class="an-en" lang="en">Liouville's Theorem</span> <code>thm.liouville</code>
+  <div class="an-stm"><p><strong>白话</strong>：在整个复平面上全纯、又有界的函数只能是常数 —— 复平面「太挤」了，容不下一个非常数的有界全纯函数。</p><p>若 <span class="mx">$f$</span> 在 <span class="mx">$\mathbb{C}$</span> 上全纯（这样的函数叫<strong>整函数</strong>），且存在常数 <span class="mx">$M$</span> 使</p><div class="mx mx-d">$$|f(z)| \le M, \qquad \forall z \in \mathbb{C},$$</div><p>则 <span class="mx">$f$</span> 是常数。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.picard-little.html">Picard 小定理</a> <span class="an-en" lang="en">Little Picard theorem</span> <code>thm.picard-little</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 是整函数且<strong>不是常数</strong>。则 <span class="mx">$f$</span> 取遍 <span class="mx">$\mathbb{C}$</span> 中除<strong>至多一个</strong>点以外的所有值。</p><p>即：存在至多一个 <span class="mx">$w_{0} \in \mathbb{C}$</span>，使得方程 <span class="mx">$f(z) = w$</span> 对每个 <span class="mx">$w \ne w_{0}$</span> 都有解。</p><p>例：<span class="mx">$e^{z}$</span> 漏掉 <span class="mx">$0$</span>（且 <span class="mx">$0$</span> 确实取不到），一个不多不少。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>（<strong>只证有限阶情形</strong>；一般情形见节点正文的外部输入说明。）</p><p>设 <span class="mx">$f$</span> 有限阶且不取 <span class="mx">$a \ne b$</span>。令 <span class="mx">$g := (f - a)/(f - b)$</span>，则 <span class="mx">$g$</span> 是整函数、不取 <span class="mx">$0$</span> 与 <span class="mx">$1$</span>，且阶与 <span class="mx">$f$</span> 相同。</p><p>由 <a class="pn-xlink" data-xlink="thm.hadamard-factorization" href="#" title="thm.hadamard-factorization">Hadamard 分解定理</a> 且 <span class="mx">$g$</span> 无零点，<span class="mx">$g = e^{P}$</span>，<span class="mx">$P$</span> 为多项式。若 <span class="mx">$P$</span> 非常数，则 <span class="mx">$e^{P}$</span> 取遍 <span class="mx">$\mathbb{C}\setminus\{0\}$</span>（Picard 小定理的这一步用「<span class="mx">$P$</span> 是多项式、在无穷远处本性」，也可由 <span class="mx">$P$</span> 的像无界且开直接看出），于是 <span class="mx">$g$</span> 取到 <span class="mx">$1$</span>，矛盾。</p><p>故 <span class="mx">$P$</span> 为常数，<span class="mx">$g$</span> 为常数，<span class="mx">$f$</span> 为常数 —— 与假设矛盾。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条证明只覆盖有限阶；一般情形需要 Bloch / 模函数，已如实标注。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e30.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.picard-little.html#e-e30.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.entire.html#proofs">解析延拓与整函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e30.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

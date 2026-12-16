@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>道路拼接的四条算律 是群 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：道路拼接 + 群 ⟹ π₁ 是群。把 lem.path-product 的四条 (1)–(4) 逐条对上 def.group 的公理： 良定义：第 (1) 条说 α ≃p α^′ 、 β ≃p β^′ ⟹ α ast β ≃p α^′ ast β^′ ，故 [α]·[β] 不依赖代…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pi1-group.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">imp.pi1-group</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pi1-group</code></p>
+  <h1>道路拼接的四条算律 <span class="mx">$\implies$</span> <span class="mx">$\pi_{1}$</span> 是群</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.path-product.html">道路拼接</a> <span class="op">+</span> <a href="../nodes/def.group.html">群</a> <span class="op">⟹</span> <a href="../nodes/prop.pi1-group.html">π₁ 是群</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.path-product.html">道路拼接</a> <span class="an-en" lang="en">Concatenation of paths</span> <code>lem.path-product</code>
+  <div class="an-stm"><p>设 <span class="mx">$\alpha$</span> 是从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x_{1}$</span> 的道路、<span class="mx">$\beta$</span> 是从 <span class="mx">$x_{1}$</span> 到 <span class="mx">$x_{2}$</span> 的道路。它们的<strong>拼接</strong>是「先走 <span class="mx">$\alpha$</span>，再走 <span class="mx">$\beta$</span>，各用一半时间」：</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group.html">群</a> <span class="an-en" lang="en">Group</span> <code>def.group</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是<strong>集合</strong>，<span class="mx">$\cdot$</span> 是 <span class="mx">$G$</span> 上的<strong>二元运算</strong>（即函数 <span class="mx">$G \times G \to G$</span>，<span class="mx">$(a, b) \mapsto a \cdot b$</span>）。称 <span class="mx">$(G, \cdot)$</span> 是一个<strong>群</strong>，当且仅当：</p><ul><li><strong>结合律</strong>：<span class="mx">$(a b) c = a (b c)$</span> 对一切 <span class="mx">$a, b, c \in G$</span> 成立；</li><li><strong>单位元</strong>：存在 <span class="mx">$e \in G$</span> 使 <span class="mx">$e a = a e = a$</span> 对一切 <span class="mx">$a$</span> 成立；</li><li><strong>逆元</strong>：对每个 <span class="mx">$a \in G$</span> 存在 <span class="mx">$a^{-1} \in G$</span> 使 <span class="mx">$a a^{-1} = a^{-1} a = e$</span>。</li></ul><p>交换群单列为 <a class="pn-xlink" data-xlink="def.abelian-group" href="#" title="def.abelian-group">阿贝尔群</a>；本节点只保留群公理。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pi1-group.html">π₁ 是群</a> <span class="an-en" lang="en">Π₁ is a group</span> <code>prop.pi1-group</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x_{0} \in X$</span>。在闭道路的同伦类之集 <span class="mx">$\pi_{1}(X, x_{0})$</span>（<a class="pn-xlink" data-xlink="def.fundamental-group" href="#" title="def.fundamental-group">基本群</a>）上定义</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>把 <a class="pn-xlink" data-xlink="lem.path-product" href="#" title="lem.path-product">道路拼接</a> 的四条 (1)–(4) 逐条对上 <a class="pn-xlink" data-xlink="def.group" href="#" title="def.group">群</a> 的公理：</p><p><strong>良定义</strong>：第 (1) 条说 <span class="mx">$\alpha \simeq_{p} \alpha^{\prime}$</span>、<span class="mx">$\beta \simeq_{p} \beta^{\prime}$</span> <span class="mx">$\implies$</span> <span class="mx">$\alpha \ast \beta \simeq_{p} \alpha^{\prime} \ast \beta^{\prime}$</span>，故 <span class="mx">$[\alpha]\cdot[\beta]$</span> 不依赖代表元； <strong>结合律</strong>：第 (2) 条 <span class="mx">$(\alpha \ast \beta) \ast \gamma \simeq_{p} \alpha \ast (\beta \ast \gamma)$</span>，取类即得； <strong>单位元</strong>：第 (3) 条 <span class="mx">$e_{x_{0}} \ast \alpha \simeq_{p} \alpha \simeq_{p} \alpha \ast e_{x_{0}}$</span>，故 <span class="mx">$[e_{x_{0}}]$</span> 是双边单位； <strong>逆元</strong>：第 (4) 条 <span class="mx">$\alpha \ast \overline{\alpha} \simeq_{p} e_{x_{0}} \simeq_{p} \overline{\alpha} \ast \alpha$</span>，故 <span class="mx">$[\overline{\alpha}]$</span> 是双边逆。</p><p>四条合起来正是 <a class="pn-xlink" data-xlink="def.group" href="#" title="def.group">群</a> 要求的「集合 + 满足公理的运算」。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条边只做「对表」：不重证道路拼接的四条（在 <a class="pn-xlink" data-xlink="lem.path-product" href="#" title="lem.path-product">道路拼接</a>），也不重述群公理（在 <a class="pn-xlink" data-xlink="def.group" href="#" title="def.group">群</a>）。它存在的意义是让「<span class="mx">$\pi_{1}$</span> 是群」在图上有承重墙，而不是靠定义里一句话带过。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pi1-group">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.pi1-group.html#e-imp.pi1-group">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pi1-group.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

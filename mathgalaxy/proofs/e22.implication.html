@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>幂级数当载体、唯一性定理当粘合剂 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：全纯函数的 Taylor 展开 + 唯一性定理 ⟹ 解析延拓。延拓的每一步都是「在一个新圆盘上取一个幂级数，它在与旧圆盘的重叠处与旧的相等」。 载体：由 thm.taylor-complex，每个全纯函数在每点的邻域内等于它的 Taylor 级数，所以「元素」完全由（圆心 + 系数…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e22.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.entire.html#proofs">解析延拓与整函数</a><span class="sep">›</span><span aria-current="page">e22.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e22.implication</code></p>
+  <h1>幂级数当载体、唯一性定理当粘合剂</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <span class="op">+</span> <a href="../nodes/thm.identity.html">唯一性定理</a> <span class="op">⟹</span> <a href="../nodes/def.analytic-continuation.html">解析延拓</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <span class="an-en" lang="en">Taylor Expansion of a Holomorphic Function</span> <code>thm.taylor-complex</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在任意一点的附近都是一个幂级数 —— 也就是说，对复函数而言「可微」与「能写成幂级数」是同一件事。</p><p>设 <span class="mx">$f$</span> 在圆盘 <span class="mx">$B(a, R)$</span> 上全纯。则对 <span class="mx">$z \in B(a, R)$</span>，</p><div class="mx mx-d">$$f(z) = \sum_{n=0}^{\infty} \frac{f^{(n)}(a)}{n!}\,(z - a)^n,$$</div><p>且右端在 <span class="mx">$B(a, R)$</span> 的任意紧子集上<strong>一致收敛</strong>。于是 <span class="mx">$f$</span> 在 <span class="mx">$B(a, R)$</span> 内<strong>解析</strong>（等于某个幂级数之和）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.identity.html">唯一性定理</a> <span class="an-en" lang="en">Identity theorem</span> <code>thm.identity</code>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在<strong>区域</strong> <span class="mx">$\Omega$</span> 上全纯。若集合</p><div class="mx mx-d">$$Z := \{\, z \in \Omega : f(z) = g(z) \,\}$$</div><p>在 <span class="mx">$\Omega$</span> 内有聚点，则 <span class="mx">$f \equiv g$</span>。等价地：若 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 的一个有聚点的子集上为零，则 <span class="mx">$f \equiv 0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.analytic-continuation.html">解析延拓</a> <span class="an-en" lang="en">Analytical continuation</span> <code>def.analytic-continuation</code>
+  <div class="an-stm"><p><strong>函数元素</strong>是一个二元组 <span class="mx">$(f, D)$</span>：<span class="mx">$D$</span> 是开圆盘，<span class="mx">$f$</span> 在 <span class="mx">$D$</span> 上全纯。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>延拓的每一步都是「在一个新圆盘上取一个幂级数，它在与旧圆盘的重叠处与旧的相等」。</p><p><strong>载体</strong>：由 <a class="pn-xlink" data-xlink="thm.taylor-complex" href="#" title="thm.taylor-complex">全纯函数的 Taylor 展开</a>，每个全纯函数在每点的邻域内等于它的 Taylor 级数，所以「元素」完全由（圆心 + 系数列）决定，延拓可以纯代数地做。</p><p><strong>粘合</strong>：两个元素在重叠处相等，由 <a class="pn-xlink" data-xlink="thm.identity" href="#" title="thm.identity">唯一性定理</a> 它们在整个重叠圆盘上相等 —— 唯一性定理保证「延拓的值不因写在哪个圆盘里而不同」。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>延拓这件事之所以定义得干净，全靠这两条：级数给出「可计算的形式」，唯一性给出「一致」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e22.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.analytic-continuation.html#e-e22.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.entire.html#proofs">解析延拓与整函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e22.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

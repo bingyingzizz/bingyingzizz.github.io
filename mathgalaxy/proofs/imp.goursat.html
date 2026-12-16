@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>三角形上的积分为零 任意闭曲线上的积分为零 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Goursat 三角形引理 ⟹ Cauchy–Goursat 积分定理。三角形推出多边形。 设 P 是由折线围成的简单多边形，内部含于 Ω 。把 P 三角剖分，每条对角线被两个三角形共用、方向相反，于是 oint∂ P f = ∑j oint∂ Tj f = 0 （每个三角形由引理…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.goursat.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论</a><span class="sep">›</span><span aria-current="page">imp.goursat</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.goursat</code></p>
+  <h1>三角形上的积分为零 <span class="mx">$\implies$</span> 任意闭曲线上的积分为零</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.goursat-triangle.html">Goursat 三角形引理</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.goursat-triangle.html">Goursat 三角形引理</a> <span class="an-en" lang="en">Goursat's Triangle Lemma</span> <code>lem.goursat-triangle</code>
+  <div class="an-stm"><p><strong>白话</strong>：只要 <span class="mx">$f$</span> 在三角形内部和边界上全纯（别的一概不要求，连 <span class="mx">$f'$</span> 连续都不要），沿三角形边界的积分就是 <span class="mx">$0$</span>。这是 Cauchy 定理的「最小内核」。</p><p>设 <span class="mx">$T$</span> 是闭三角形，<span class="mx">$f$</span> 在包含 <span class="mx">$T$</span> 的某个开集上全纯。则</p><div class="mx mx-d">$$\int_{\partial T} f(z)\,\mathrm{d}z = 0.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="an-en" lang="en">Cauchy–Goursat Theorem</span> <code>thm.cauchy-goursat</code>
+  <div class="an-stm"><p><strong>白话</strong>：单连通区域上全纯的函数，沿任何闭曲线的积分都是 <span class="mx">$0$</span> —— 这是整个复分析的引擎。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>三角形推出多边形。</strong> 设 <span class="mx">$P$</span> 是由折线围成的简单多边形，内部含于 <span class="mx">$\Omega$</span>。把 <span class="mx">$P$</span> 三角剖分，每条对角线被两个三角形共用、方向相反，于是 <span class="mx">$\oint_{\partial P} f = \sum_j \oint_{\partial T_j} f = 0$</span>（每个三角形由引理为零）。</p><p><strong>多边形推出一股闭曲线。</strong> 设 <span class="mx">$\gamma$</span> 分段光滑闭曲线。</p><p>任给 <span class="mx">$\varepsilon &gt; 0$</span>：<span class="mx">$\gamma$</span> 的像 <span class="mx">$K$</span> 是紧集，<span class="mx">$f$</span> 在 <span class="mx">$K$</span> 的某个邻域上一致连续。</p><p>取足够细的内接多边形 <span class="mx">$P$</span> 逼近 <span class="mx">$\gamma$</span>，使折线上的积分与 <span class="mx">$\gamma$</span> 上的积分之差小于 <span class="mx">$\varepsilon$</span>（按参数分割，每小段用 <span class="mx">$f$</span> 的近似常值代替，误差由一致连续性控制）。</p><p>故 <span class="mx">$|\oint_\gamma f| \le \varepsilon$</span> 对一切 <span class="mx">$\varepsilon$</span> 成立，得 <span class="mx">$\oint_\gamma f = 0$</span>。</p><p><strong>单连通用在哪里。</strong> 上面每一步都要求「<span class="mx">$\gamma$</span> 围成的内部在 <span class="mx">$\Omega$</span> 内」—— 这正是「<span class="mx">$\Omega$</span> 内每条闭曲线都同伦于一点」的等价表述。否则某个三角形可能跨出 <span class="mx">$\Omega$</span>，引理用不上（<span class="mx">$1/z$</span> 在 <span class="mx">$\mathbb{C} \setminus \{0\}$</span> 上就是这种情况）。</p><p><strong>多连通版。</strong> 把外边界与各内圈用割线连成一条闭曲线（见上一条边），在它上面用刚证的单连通结论。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.goursat">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.cauchy-goursat.html#e-imp.goursat">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.cauchy.html#proofs">Cauchy 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.goursat.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

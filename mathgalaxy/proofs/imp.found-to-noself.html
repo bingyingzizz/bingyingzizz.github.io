@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正则公理 + 配对公理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：正则公理 + 配对公理 ⟹ 无自属集合。反设存在集合 A 使 A ∈ A 。由配对公理取 a = b = A ，得单点集 {A}。 由外延公理 {A} ≠ ∅ （它含有 A ）。对 {A} 用正则公理：存在 x ∈ {A} 使 x ∩ { A } = ∅ 而 {A} 只有唯一的元素…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.found-to-noself.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.zfc.html#proofs">ZFC 公理系统</a><span class="sep">›</span><span aria-current="page">imp.found-to-noself</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.found-to-noself</code></p>
+  <h1>正则公理 + 配对公理 <span class="mx">$\implies A \notin A$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/ax.found.html">正则公理</a> <span class="op">+</span> <a href="../nodes/ax.pair.html">配对公理</a> <span class="op">⟹</span> <a href="../nodes/thm.noself.html">无自属集合</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.found.html">正则公理</a> <span class="an-en" lang="en">Foundation</span> <code>ax.found</code>
+  <div class="an-stm"><p>每个非空集合都有「<span class="mx">$\in$</span>极小元」：</p><div class="mx mx-d">$$\forall A [ A \ne \emptyset \to \exists x ( x \in A \wedge  x \cap A = \emptyset ) ]$$</div><p>等价说法：<span class="mx">$\in$</span> 是良基关系，不存在无穷递减链</p><div class="mx mx-d">$$x_0 \ni  x_1 \ni  x_2 \ni  \cdots$$</div></div></li><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.pair.html">配对公理</a> <span class="an-en" lang="en">Axiom of pairing</span> <code>ax.pair</code>
+  <div class="an-stm"><p>任给两个集合，可以打包成「只含这两个元素的集合」：</p><div class="mx mx-d">$$\forall a \forall b \exists A \forall x [ x \in A \leftrightarrow  ( x = a \vee  x = b ) ]$$</div><p>由外延公理 <span class="mx">$A$</span> 唯一，记作 { a, b }（无序对）。取 <span class="mx">$a = b$</span> 即得单点集 { a }。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.noself.html">无自属集合</a> <span class="an-en" lang="en">No set is an element of itself</span> <code>thm.noself</code>
+  <div class="an-stm"><div class="mx mx-d">$$\forall A ( A \notin A )$$</div><p>更一般地，正则公理排除了任何有限的 <span class="mx">$\in$</span>循环：</p><div class="mx mx-d">$$A_0 \ni  A_1 \ni  \cdots \ni  A_n = A_0$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>反设存在集合 <span class="mx">$A$</span> 使 <span class="mx">$A \in A$</span>。由配对公理取 <span class="mx">$a = b = A$</span>，得单点集 {A}。</p><p>由外延公理 <span class="mx">$\{A\} \ne \emptyset$</span>（它含有 <span class="mx">$A$</span>）。对 {A} 用正则公理：存在 <span class="mx">$x \in \{A\}$</span> 使</p><div class="mx mx-d">$$x \cap \{ A \} = \emptyset$$</div><p>而 {A} 只有唯一的元素，故 <span class="mx">$x = A$</span>。于是 <span class="mx">$A \cap \{A\} = \emptyset$</span>。</p><p>但由假设 <span class="mx">$A \in A$</span> 且 <span class="mx">$A \in \{A\}$</span>，所以 <span class="mx">$A \in A \cap \{A\}$</span>，与 <span class="mx">$A \cap \{A\} = \emptyset$</span> 矛盾。故 <span class="mx">$A \notin A$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>把同样的论证用在任意有限 <span class="mx">$\in$</span>循环 <span class="mx">$A_{0} \ni A_{1} \ni \cdots \ni A_{n} = A_{0}$</span> 上，取集合 <span class="mx">$\{A_{0}$</span> …<span class="mx">$A_{n-1}\}$</span>（可由配对公理反复构造），也能得到矛盾。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.found-to-noself">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.noself.html#e-imp.found-to-noself">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.zfc.html#proofs">ZFC 公理系统 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.found-to-noself.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

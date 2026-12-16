@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>短正合列 长正合列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：导出三角 + 同调 + 三角的旋转与延拓 ⟹ 长正合列。设 0 → K → L → M → 0 是复形的短正合列。 第一步：短正合列给出导出三角。 考虑 f 的映射锥的含入 L → M(f) 。由 g ∘ f = 0 与短正合列的泛性质，有一条自然映射 M(f) ⟶ M, (k^n…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.long-exact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.cohomology.html#proofs">同调与正合列</a><span class="sep">›</span><span aria-current="page">imp.long-exact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.long-exact</code></p>
+  <h1>短正合列 <span class="mx">$\implies$</span> 长正合列</h1>
+  <p class="pf-rel big"><a href="../nodes/def.distinguished-triangle.html">导出三角</a> <span class="op">+</span> <a href="../nodes/def.cohomology.html">同调</a> <span class="op">+</span> <a href="../nodes/prop.triangle-rotation.html">三角的旋转与延拓</a> <span class="op">⟹</span> <a href="../nodes/thm.long-exact.html">长正合列</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.distinguished-triangle.html">导出三角</a> <span class="an-en" lang="en">Distinguished Triangle</span> <code>def.distinguished-triangle</code>
+  <div class="an-stm"><p><span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中的<strong>导出三角</strong>是形状为</p><div class="mx mx-d">$$K \longrightarrow L \longrightarrow M \longrightarrow K[1]$$</div><p>的图。它叫<strong>导出的</strong>，如果它在 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中同构于某个映射锥三角</p><div class="mx mx-d">$$K \xrightarrow{\ f\ } L \longrightarrow M(f) \longrightarrow K[1]$$</div><p>三角之间的<strong>态射</strong>是一族映射 <span class="mx">$(u, v, w, u[1])$</span>，使所有方块交换。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cohomology.html">同调</a> <span class="an-en" lang="en">Cohomology</span> <code>def.cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$K$</span> 是 <span class="mx">$\mathcal{A}$</span> 中的上链复形。<span class="mx">$K$</span> 的<strong>第 <span class="mx">$n$</span> 阶同调</strong>是</p><div class="mx mx-d">$$H^{n}(K) \;:=\; Z^{n}(K) \big/ B^{n}(K) \;=\; \ker d^{n} \big/ \operatorname{im} d^{n-1}$$</div><p>其中 <span class="mx">$Z^{n}(K) := \ker d^{n}$</span> 是<strong>上闭链</strong>群、<span class="mx">$B^{n}(K) := \operatorname{im} d^{n-1}$</span> 是<strong>上边缘</strong>群（见 <a class="pn-xlink" data-xlink="def.cycle" href="#" title="def.cycle">闭链</a>、<a class="pn-xlink" data-xlink="def.boundary" href="#" title="def.boundary">边缘</a>）；由 <span class="mx">$d^{2} = 0$</span> 得 <span class="mx">$B^{n} \subseteq Z^{n}$</span>，商才有意义。</p><p>链复形 <span class="mx">$K_{n}$</span> 的第 <span class="mx">$n$</span> 阶同调取它在 <span class="mx">$\mathcal{A}^{\mathrm{op}}$</span> 中的 <span class="mx">$(1-n)$</span> 阶上同调。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.triangle-rotation.html">三角的旋转与延拓</a> <span class="an-en" lang="en">Rotation</span> <code>prop.triangle-rotation</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中：</p><ol><li value="1"><span class="mx">$K \xrightarrow{\ 1\ } K \to 0 \to K[1]$</span> 是导出三角；</li><li value="2"><strong>旋转</strong>：<span class="mx">$K \xrightarrow{\ f\ } L \xrightarrow{\ g\ } M \xrightarrow{\ h\ } K[1]$</span> 导出 <span class="mx">$\iff$</span> 旋转后的 <span class="mx">$L \xrightarrow{\ g\ } M \xrightarrow{\ h\ } K[1] \xrightarrow{\ -f[1]\ } L[1]$</span> 导出；</li></ol><ol><li value="3">任意 <span class="mx">$f : K \to L$</span> 都能（<strong>不唯一</strong>地）嵌入一个导出三角；</li><li value="4">导出三角之间的态射可以（<strong>不唯一</strong>地）延拓。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.long-exact.html">长正合列</a> <span class="an-en" lang="en">Long exact sequence</span> <code>thm.long-exact</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$0 \to K \to L \to M \to 0$</span> 是复形的短正合列。则存在<strong>长正合列</strong></p><div class="mx mx-d">$$\cdots \to H^{n}(K) \to H^{n}(L) \to H^{n}(M) \xrightarrow{\ \delta\ } H^{n+1}(K) \to \cdots$$</div><p>其中 <span class="mx">$\delta$</span> 叫<strong>连接同态</strong>。</p><p>推论：<span class="mx">$H^{n} : \mathbf{K}(\mathcal{A}) \to \mathcal{A}$</span> 是<strong>上同调函子</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$0 \to K \xrightarrow{\ f\ } L \xrightarrow{\ g\ } M \to 0$</span> 是复形的短正合列。</p><p><strong>第一步：短正合列给出导出三角。</strong> 考虑 <span class="mx">$f$</span> 的映射锥的含入 <span class="mx">$L \to M(f)$</span>。由 <span class="mx">$g \circ f = 0$</span> 与短正合列的泛性质，有一条自然映射</p><div class="mx mx-d">$$M(f) \longrightarrow M, \qquad (k^{n+1}, l^{n}) \mapsto g^{n}(l^{n})$$</div><p>它是复形态射（与微分交换，因为 <span class="mx">$g \circ d_{L} = d_{M} \circ g$</span> 且 <span class="mx">$g \circ f = 0$</span>）。由短正合列上逐项的正合性（五引理），这条映射是<strong>拟同构</strong>，于是三角</p><div class="mx mx-d">$$K \xrightarrow{\ f\ } L \xrightarrow{\ g\ } M \xrightarrow{\ \delta\ } K[1]$$</div><p>在 <span class="mx">$\mathbf{K}(\mathcal{A})$</span> 中是<strong>导出的</strong>。∎</p><p><strong>第二步：旋转并取同调。</strong> 把上一步的三角反复旋转，得到一族导出三角</p><div class="mx mx-d">$$K[n] \to L[n] \to M[n] \to K[n+1], \qquad (n \in \mathbb{Z})$$</div><p>对每个这样的三角作用同调函子 <span class="mx">$H^{0}$</span>：因为 <span class="mx">$H^{0}$</span> 是上同调函子，序列</p><div class="mx mx-d">$$H^{0}(K[n]) \to H^{0}(L[n]) \to H^{0}(M[n])$$</div><p>正合，而 <span class="mx">$H^{0}(K[n]) = H^{n}(K)$</span>（位移的性质）。把这些正合的三项片段在连接同态 <span class="mx">$\delta$</span> 处首尾相接，就得到长正合列</p><div class="mx mx-d">$$\cdots \to H^{n}(K) \to H^{n}(L) \to H^{n}(M) \xrightarrow{\ \delta\ } H^{n+1}(K) \to \cdots$$</div><p>∎</p><p><strong>连接同态 <span class="mx">$\delta$</span> 是从哪来的。</strong> 它就是三角里的第三条腿 <span class="mx">$M \to K[1]$</span> 取同调之后的样子：一个 <span class="mx">$H^{n}(M) \to H^{n+1}(K)$</span> 的映射，把「<span class="mx">$M$</span> 里的元素」送上「<span class="mx">$K$</span> 的下一个同调」。它之所以存在，唯一的原因就是<strong>映射锥给了第三条腿</strong> —— 短正合列本身只给出前两条腿。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>经典证明用蛇引理，这里用映射锥 + 旋转。两条路都通，但后者的好处是：<strong>连接同态是什么</strong>这件事，一眼就能看出来。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.long-exact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.long-exact.html#e-imp.long-exact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.cohomology.html#proofs">同调与正合列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.long-exact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

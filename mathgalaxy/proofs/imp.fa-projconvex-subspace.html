@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>凸闭集投影 闭子空间的正交投影 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：凸闭集的最近点 ⟹ 闭子空间的正交投影。闭子空间是凸闭集，故 PE 存在唯一，变分不等式给 Re⟨ x - PE x, z - PE x⟩ ≤ 0 （ z ∈ E ）。 把 z 换成 PE x pm z （ z ∈ E ）得 Re⟨ x - PE x, z⟩ = 0 ；再换成 iz…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-projconvex-subspace.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.hilbert.html#proofs">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">imp.fa-projconvex-subspace</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-projconvex-subspace</code></p>
+  <h1>凸闭集投影 <span class="mx">$\implies$</span> 闭子空间的正交投影</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.projection-convex.html">凸闭集的最近点</a> <span class="op">⟹</span> <a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.projection-convex.html">凸闭集的最近点</a> <span class="an-en" lang="en">Nearest point in a closed convex set</span> <code>thm.projection-convex</code>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$C \subseteq H$</span> 非空、<strong>凸</strong>、<strong>闭</strong>。则</p><ol><li value="1">每个 <span class="mx">$x \in H$</span> 有<strong>唯一</strong>的 <span class="mx">$y = P_C(x) \in C$</span> 使 <span class="mx">$\|x - y\| = d(x, C)$</span>；</li><li value="2"><span class="mx">$y = P_C(x) \iff \operatorname{Re}\langle x - y, z - y\rangle \le 0$</span> 对一切 <span class="mx">$z \in C$</span>；</li><li value="3"><span class="mx">$\|P_C(x) - P_C(x')\| \le \|x - x'\|$</span>（非扩张）；</li><li value="4"><span class="mx">$P_C \circ P_C = P_C$</span>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.projection-subspace.html">闭子空间的正交投影</a> <span class="an-en" lang="en">Orthogonal projection onto a closed subspace</span> <code>thm.projection-subspace</code>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$E \subseteq H$</span> 是<strong>闭</strong>子空间。则</p><ol><li value="1"><span class="mx">$y = P_E(x) \iff y \in E$</span> 且 <span class="mx">$x - y \in E^\perp$</span>；</li><li value="2"><span class="mx">$P_E$</span> 线性，且 <span class="mx">$\|P_E\| \le 1$</span>（<span class="mx">$E \ne 0$</span> 时为 <span class="mx">$1$</span>）；</li><li value="3">正交分解 <span class="mx">$H = E \oplus E^\perp$</span>，且 <span class="mx">$\|x\|^2 = \|x - P_E x\|^2 + \|P_E x\|^2$</span>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>闭子空间是凸闭集，故 <span class="mx">$P_E$</span> 存在唯一，变分不等式给 <span class="mx">$\operatorname{Re}\langle x - P_E x, z - P_E x\rangle \le 0$</span>（<span class="mx">$z \in E$</span>）。 把 <span class="mx">$z$</span> 换成 <span class="mx">$P_E x \pm z$</span>（<span class="mx">$z \in E$</span>）得 <span class="mx">$\operatorname{Re}\langle x - P_E x, z\rangle = 0$</span>；再换成 <span class="mx">$iz$</span> 得虚部也为零。故 <span class="mx">$x - P_E x \perp E$</span>。 线性：<span class="mx">$\alpha x_1 + \beta x_2 - \alpha P x_1 - \beta P x_2 \perp E$</span>，而 <span class="mx">$\alpha P x_1 + \beta P x_2 \in E$</span>，由唯一性即得。</p><p>界：<span class="mx">$\|x\|^2 = \|x - P_E x\|^2 + \|P_E x\|^2$</span>。</p><p>分解：<span class="mx">$x \in E + E^\perp$</span>，且两者交为零。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这一步把「变分不等式」翻译成「正交」，也是 Riesz 表示的唯一工具。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-projconvex-subspace">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.projection-subspace.html#e-imp.fa-projconvex-subspace">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.hilbert.html#proofs">Hilbert 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-projconvex-subspace.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

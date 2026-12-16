@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cond-limits-colimits · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：凝聚态集 + 极限 ⟹ Cond 的极限与余极限。证明极限那一半。 层范畴 Cond 是预层范畴 CHaus 的反射满子范畴，含入函子 i 有左伴随（层化）。右伴随保极限，所以 i 保极限： Cond 里的极限就…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cond-limits-colimits.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp.cond-limits-colimits</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.cond-limits-colimits</code> · <span class="sk">skeleton</span></p>
+  <h1><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">⟹</span> <a href="../nodes/prop.cond-limits-colimits.html">Cond 的极限与余极限</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">⟹</span> <a href="../nodes/prop.cond-limits-colimits.html">Cond 的极限与余极限</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="an-en" lang="en">Condensed set</span> <code>def.condensed-set</code>
+  <div class="an-stm"><p><strong>凝聚态集</strong>是 <span class="mx">$\mathbf{CHaus}$</span> 上的（集合值）<strong>层</strong>。其范畴记</p><div class="mx mx-d">$$\mathrm{Cond} \;:=\; \widehat{\mathbf{CHaus}}$$</div><p>这里 <span class="mx">$\mathbf{CHaus}$</span> 配的是它的<strong>预标准拓扑</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.limit.html">极限</a> <span class="an-en" lang="en">Limit and colimit</span> <code>def.limit</code>
+  <div class="an-stm"><p>图 <span class="mx">$D : I \to \mathcal{C}$</span> 的<strong>极限</strong>是对 <span class="mx">$D$</span> 上的锥具有泛性质的那一个：锥 <span class="mx">$(\lim D,\ p_i)$</span> 使得对任意锥 <span class="mx">$(Y,\ g_i)$</span>，存在<strong>唯一</strong>的态射 <span class="mx">$g : Y \to \lim D$</span> 使</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cond-limits-colimits.html">Cond 的极限与余极限</a> <span class="an-en" lang="en">Limits and Colimits of Condensed Sets</span> <code>prop.cond-limits-colimits</code>
+  <div class="an-stm"><p><span class="mx">$\mathrm{Cond}$</span> 有所有（小）极限与余极限。<strong>极限逐点计算</strong>：对每个紧 Hausdorff 空间 <span class="mx">$S$</span>，</p><div class="mx mx-d">$$\Bigl(\varprojlim_{i} X_{i}\Bigr)(S) = \varprojlim_{i} X_{i}(S).$$</div><p><strong>余极限不能这样算</strong> —— 它是「先在预层里逐点取余极限、再<strong>层化</strong>」：</p><div class="mx mx-d">$$\Bigl(\varinjlim_{i} X_{i}\Bigr)(S) = \Bigl(\operatorname{sh}\bigl(S^{\prime} \mapsto \varinjlim_{i} X_{i}(S^{\prime})\bigr)\Bigr)(S).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明极限那一半。</strong> 层范畴 <span class="mx">$\mathrm{Cond}$</span> 是预层范畴 <span class="mx">$\widehat{\mathbf{CHaus}}$</span> 的<strong>反射</strong>满子范畴，含入函子 <span class="mx">$i$</span> 有左伴随（层化）。右伴随保极限，所以 <span class="mx">$i$</span> 保极限：<span class="mx">$\mathrm{Cond}$</span> 里的极限就是预层里的极限；而预层里的极限是<strong>逐点</strong>算的。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>只证「极限逐点计算」这一半；余极限需先层化，反例见 notes，未在本边展开。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cond-limits-colimits">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cond-limits-colimits.html#e-imp.cond-limits-colimits">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cond-limits-colimits.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

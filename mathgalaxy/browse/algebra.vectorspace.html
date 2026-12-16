@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>向量空间与基（Bases of Vector Spaces）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="向量空间与基 / Bases of Vector Spaces：8 个概念。造出线性代数的地基：线性无关 / 张成 → 基 → 维数（任意两组基等势）。 span S = ⋂ {W ⊇ S} 这个「取一切之交」的模板与 σ -代数的生成是同一招。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.vectorspace.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">向量空间与基</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>向量空间与基 <span lang="en">Bases of Vector Spaces</span></h1>
+  <p class="lede">造出线性代数的地基：线性无关 / 张成 → 基 → 维数（任意两组基等势）。<span class="mx">$\operatorname{span} S = \bigcap \{W \supseteq S\}$</span> 这个「取一切之交」的模板与 <span class="mx">$\sigma$</span>-代数的生成是同一招。</p>
+  <p class="at-meta"><code>algebra.vectorspace</code> · 8 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=algebra.vectorspace">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.vector-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.vector-space.html">向量空间</a><span class="an-en" lang="en">Vector space</span><code>def.vector-space</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<strong>域</strong>。<span class="mx">$K$</span> 上的<strong>向量空间</strong>（也叫<strong>线性空间</strong>）是一个集合 <span class="mx">$V$</span>，配两种运算</p><div class="mx mx-d">$$\text{加法}: V \times V \to V,\qquad \text{标量乘法}: K \times V \to V,$$</div><p>使得 <span class="mx">$(V, +)$</span> 是<strong>阿贝尔群</strong>，并且对一切 <span class="mx">$a, b \in K$</span>、<span class="mx">$u, v \in V$</span>：</p><ul><li><span class="mx">$a(u + v) = au + av$</span>（标量对向量和的分配律）；</li><li><span class="mx">$(a + b)v = av + bv$</span>（向量对标量和的分配律）；</li><li><span class="mx">$(ab)v = a(bv)$</span>（标量乘法的结合）；</li><li><span class="mx">$1 \cdot v = v$</span>（单位律）。</li></ul><p><span class="mx">$V$</span> 的零元记 <span class="mx">$0$</span>，<span class="mx">$v$</span> 的加法逆元记 <span class="mx">$-v$</span>；<span class="mx">$V$</span> 的元素叫<strong>向量</strong>，<span class="mx">$K$</span> 的元素叫<strong>标量</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.module.html">模</a></p>
+</li>
+<li class="an" id="def.vs">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.vs.html">线性无关与基</a><span class="an-en" lang="en">Basis</span><code>def.vs</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$V$</span> 是 <span class="mx">$K$</span> 上的向量空间，<span class="mx">$S \subseteq V$</span>。</p><ul><li><strong><span class="mx">$S$</span> 线性无关</strong>：<span class="mx">$S$</span> 的每个有限子集都线性无关，即不存在不全为零的 <span class="mx">$c_{1}$</span>…<span class="mx">$c_{n} \in K$</span> 使 <span class="mx">$c_{1}v_{1} + \cdots + c_{n}v_{n} = 0$</span>。</li><li><strong><span class="mx">$S$</span> 生成 <span class="mx">$V$</span></strong>：<span class="mx">$V$</span> 中每个向量都是 <span class="mx">$S$</span> 中有限多个向量的线性组合。</li><li><strong><span class="mx">$S$</span> 是 <span class="mx">$V$</span> 的基</strong>：<span class="mx">$S$</span> 既线性无关又生成 <span class="mx">$V$</span>。</li></ul><p>注意线性无关性是<strong>逐有限子集</strong>定义的性质——这正是它「具有有限特征」的原因。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.field.html">域</a> · <a href="../nodes/def.vector-space.html">向量空间</a> · <a href="../nodes/def.group-order.html">群的阶与元素的阶</a> · <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/def.finchar.html">有限特征</a></p>
+</li>
+<li class="an" id="def.coordinate">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.coordinate.html">坐标</a><span class="an-en" lang="en">Coordinates</span><code>def.coordinate</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{B} = (v_1, \ldots, v_n)$</span> 是 <span class="mx">$V$</span> 的<strong>有序</strong>基（顺序算进去）。由「基」的定义，每个 <span class="mx">$v \in V$</span> 都能<strong>唯一</strong>地写成</p><div class="mx mx-d">$$v = c_1 v_1 + \cdots + c_n v_n, \qquad c_i \in K$$</div><p>把系数排成列</p><div class="mx mx-d">$$[v]_{\mathcal{B}} := \begin{pmatrix} c_1 \\ \vdots \\ c_n \end{pmatrix} \in K^{n}$$</div><p>叫 <span class="mx">$v$</span> 在基 <span class="mx">$\mathcal{B}$</span> 下的<strong>坐标</strong>。于是</p><div class="mx mx-d">$$v \mapsto [v]_{\mathcal{B}}$$</div><p>是 <span class="mx">$V \to K^{n}$</span> 的双射，而且是线性的（保持加法与数乘）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vs.html">线性无关与基</a></p>
+</li>
+<li class="an" id="def.subspace">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.subspace.html">子空间</a><span class="an-en" lang="en">Subspace</span><code>def.subspace</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是域 <span class="mx">$K$</span> 上的向量空间。<span class="mx">$U \subseteq V$</span> 叫 <span class="mx">$V$</span> 的<strong>（线性）子空间</strong>，当且仅当</p><ul><li><span class="mx">$0 \in U$</span>；</li><li><span class="mx">$U$</span> 对加法封闭：<span class="mx">$u, v \in U \implies u + v \in U$</span>；</li><li><span class="mx">$U$</span> 对标量乘法封闭：<span class="mx">$u \in U$</span>、<span class="mx">$c \in K \implies cu \in U$</span>。</li></ul><p>等价地：<span class="mx">$U$</span> 配上 <span class="mx">$V$</span> 限制过来的运算，自己就是一个 <span class="mx">$K$</span>-向量空间。</p><p>子空间之间的<strong>包含关系</strong>按集合包含定义，任意多个子空间的<strong>交</strong>仍是子空间（加法与数乘逐条验证即可）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vs.html">线性无关与基</a> · <a href="../nodes/def.vector-space.html">向量空间</a></p>
+</li>
+<li class="an" id="thm.steinitz">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.steinitz.html">Steinitz 交换引理</a><span class="an-en" lang="en">Steinitz exchange lemma</span><code>thm.steinitz</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间，<span class="mx">$S = (v_1, \ldots, v_n)$</span> 线性无关，<span class="mx">$T = (w_1, \ldots, w_m)$</span> 生成 <span class="mx">$V$</span>。则</p><ul><li><span class="mx">$n \le m$</span>；</li><li>可以从 <span class="mx">$T$</span> 中<strong>删去</strong> <span class="mx">$n$</span> 个向量、换入 <span class="mx">$S$</span> 的全部向量，得到的 <span class="mx">$m$</span> 个向量仍生成 <span class="mx">$V$</span>。特别地，<span class="mx">$V$</span> 有一组基，其元素取自 <span class="mx">$T \cup S$</span> 且含 <span class="mx">$S$</span>。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.vs.html">线性无关与基</a> <a class="pf" href="../proofs/imp.steinitz.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.vsbasis">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.vsbasis.html">每个向量空间有基</a><span class="an-en" lang="en">Every vector space has a basis</span><code>thm.vsbasis</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是域 <span class="mx">$K$</span> 上的向量空间。则</p><p><span class="mx">$V$</span> 有基；</p><ul><li>更精确地：<span class="mx">$V$</span> 的任一线性无关子集都能扩充成 <span class="mx">$V$</span> 的一个基，任一生成集都含有一个基。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.zorn.html">Zorn 引理</a> <a class="pf" href="../proofs/imp.zorn-to-basis.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-space.html">向量空间</a> · <a href="../nodes/def.vs.html">线性无关与基</a></p>
+</li>
+<li class="an" id="prop.subspace-criterion">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.subspace-criterion.html">子空间判据</a><span class="an-en" lang="en">Criterion for a subspace</span><code>prop.subspace-criterion</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p><strong>(合并版)</strong> 非空子集 <span class="mx">$U \subseteq V$</span> 是子空间，当且仅当对一切 <span class="mx">$u, v \in U$</span> 与 <span class="mx">$c \in K$</span> 有 <span class="mx">$cu + v \in U$</span>。</p><p><strong>(阶梯版)</strong> 若 <span class="mx">$U_1 \subseteq U_2 \subseteq U_3 \subseteq \cdots$</span> 是一列子空间（递增链），则 <span class="mx">$\bigcup_n U_n$</span> 也是子空间。</p><p><strong>(生成版)</strong> 记 <span class="mx">$\mathcal{U}$</span> 为「包含 <span class="mx">$S$</span> 的一切子空间」之族。任意子集 <span class="mx">$S \subseteq V$</span> 的<strong>张成</strong>是</p><div class="mx mx-d">$$\operatorname{span} S := \bigcap \mathcal{U} = \bigcap \{ U : S \subseteq U \subseteq V,\ U \text{ is a subspace} \}$$</div><p>是包含 <span class="mx">$S$</span> 的最小子空间，并且等于 <span class="mx">$S$</span> 中元素的<strong>有限</strong>线性组合全体。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.subspace.html">子空间</a> <a class="pf" href="../proofs/imp.subspace-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subspace.html">子空间</a></p>
+</li>
+<li class="an" id="thm.dimension">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.dimension.html">维数良定义</a><span class="an-en" lang="en">Dimension is well defined</span><code>thm.dimension</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间，<span class="mx">$\mathcal{B}$</span> 与 <span class="mx">$\mathcal{B}'$</span> 是 <span class="mx">$V$</span> 的两组基。则 <span class="mx">$\mathcal{B}$</span> 与 <span class="mx">$\mathcal{B}'$</span> <strong>等势</strong>（有双射）。</p><p>于是可以无矛盾地定义 <span class="mx">$V$</span> 的<strong>维数</strong></p><div class="mx mx-d">$$\dim_K V := \#\mathcal{B}$$</div><p>（<span class="mx">$V = \{0\}$</span> 时约定 <span class="mx">$\dim V = 0$</span>；没有有限基时称 <span class="mx">$V$</span> 是<strong>无限维</strong>的。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.steinitz.html">Steinitz 交换引理</a> <a class="pf" href="../proofs/imp.dimension.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-space.html">向量空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.zorn-to-basis.html">imp.zorn-to-basis</a> <span class="pf-rel"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.vsbasis.html">每个向量空间有基</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.subspace-criterion.html">imp.subspace-criterion</a> <span class="pf-rel"><a href="../nodes/def.subspace.html">子空间</a> <span class="op">⟹</span> <a href="../nodes/prop.subspace-criterion.html">子空间判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.steinitz.html">imp.steinitz</a> <span class="pf-rel"><a href="../nodes/def.vs.html">线性无关与基</a> <span class="op">⟹</span> <a href="../nodes/thm.steinitz.html">Steinitz 交换引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dimension.html">imp.dimension</a> <span class="pf-rel"><a href="../nodes/thm.steinitz.html">Steinitz 交换引理</a> <span class="op">⟹</span> <a href="../nodes/thm.dimension.html">维数良定义</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.structures.html">← 代数结构</a><a href="./">目录 Atlas</a><a href="algebra.spectral.html">特征值与 Jordan 型 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

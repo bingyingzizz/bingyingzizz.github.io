@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hölder + 有界性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Hölder 不等式 + 对偶配对 φ_g ⟹ 有界 ⟹ g ∈ L^q。Step 1：有限支可测的 f 也满足 |∫ fg| ≤ M(g) 。 设 f 有限支可测、 |f|p = 1 。取有限支简单函数列 {fn} → f a.e.，且 |fn| ≤ |f| 、 |fn| ≤ |…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.bounded-gives-lq.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.lp.html#proofs">L^p 空间</a><span class="sep">›</span><span aria-current="page">imp.bounded-gives-lq</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.bounded-gives-lq</code></p>
+  <h1>Hölder + 有界性 <span class="mx">$\implies$</span> <span class="mx">$g \in L^q$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="op">+</span> <a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> <span class="op">⟹</span> <a href="../nodes/prop.bounded-functional-gives-lq.html">有界 ⟹ g ∈ L^q</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="an-en" lang="en">Hölder</span> <code>thm.holder</code>
+  <div class="an-stm"><p>设 <span class="mx">$1 &lt; p &lt; \infty$</span>，<span class="mx">$q$</span> 是 <span class="mx">$p$</span> 的<strong>共轭指数</strong>：<span class="mx">$\dfrac{1}{p} + \dfrac{1}{q} = 1$</span>。则对可测 <span class="mx">$f, g$</span>：</p><div class="mx mx-d">$$\|fg\|_1 \le \|f\|_p \, \|g\|_q$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> <span class="an-en" lang="en">Dual pairing</span> <code>def.duality-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 共轭，<span class="mx">$g \in L^q$</span>。定义 <span class="mx">$L^p$</span> 上的线性泛函</p><div class="mx mx-d">$$\varphi_g(f) := \int f g \, d\mu$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.bounded-functional-gives-lq.html">有界 ⟹ g ∈ L^q</a> <span class="an-en" lang="en">Bounded functionals on Lp land in Lq</span> <code>prop.bounded-functional-gives-lq</code>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p \le \infty$</span>，<span class="mx">$q$</span> 是它的<strong>共轭指数</strong>（<span class="mx">$1/p + 1/q = 1$</span>，约定 <span class="mx">$p=1$</span> 时 <span class="mx">$q=\infty$</span>、<span class="mx">$p=\infty$</span> 时 <span class="mx">$q=1$</span>）。设 <span class="mx">$g$</span> 在 <span class="mx">$(X, \mathcal{M})$</span> 上可测，且对<strong>每个有限支集的简单函数</strong> <span class="mx">$f$</span> 都有 <span class="mx">$fg \in L^{1}$</span>。记</p><div class="mx mx-d">$$M(g) := \sup \left\{ \, \left| \int fg \right| : f \in \Sigma,\ \|f\|_p = 1 \,\right\}$$</div><p>（<span class="mx">$\Sigma$</span> <span class="mx">$=$</span> 有限支集简单函数全体。）若 <span class="mx">$M(g) &lt; \infty$</span>，且</p><ul><li><span class="mx">$\{x : g(x) \ne 0\}$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong> 的，<strong>或</strong></li><li><span class="mx">$\mu$</span> 是<strong>半有限</strong>的，</li></ul><p>则 <span class="mx">$g \in L^q$</span>，且 <span class="mx">$M(g) = \|g\|_q$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>Step 1：有限支可测的 <span class="mx">$f$</span> 也满足 <span class="mx">$|\int fg| \le M(g)$</span>。</strong></p><p>设 <span class="mx">$f$</span> 有限支可测、<span class="mx">$\|f\|_p = 1$</span>。取<strong>有限支简单函数列</strong> <span class="mx">$\{f_n\} \to f$</span> a.e.，且 <span class="mx">$|f_n| \le |f|$</span>、<span class="mx">$|f_n| \le \|f\|_\infty \chi_E$</span>（<span class="mx">$E$</span> 是 <span class="mx">$f$</span> 的支集，有限测度）。由 <strong>DCT</strong>，</p><div class="mx mx-d">$$\left| \int fg \right| = \lim_n \left| \int f_n g \right| \le M(g)$$</div><p><strong>Step 2：<span class="mx">$q &lt; \infty$</span>。</strong> 不妨设 <span class="mx">$g \ne 0$</span>，且设 <span class="mx">$\{g \ne 0\}$</span> <span class="mx">$\sigma$</span>有限（<span class="mx">$\mu$</span> 半有限时这一点自动成立）。</p><p>先说明<strong>必须</strong>有 <span class="mx">$\mu(\{|g| &gt; \varepsilon\}) &lt; \infty$</span>（对一切 <span class="mx">$\varepsilon &gt; 0$</span>）：否则设 <span class="mx">$E_\varepsilon = \{|g| &gt; \varepsilon\}$</span> 测度无穷，对任意 <span class="mx">$C$</span> 取 <span class="mx">$B \subseteq E_\varepsilon$</span> 使 <span class="mx">$C &lt; \mu(B) &lt; \infty$</span>，令</p><div class="mx mx-d">$$f = \mu(B)^{-1/q} \chi_B \operatorname{sgn} g, \qquad \|f\|_p = 1$$</div><p>则 <span class="mx">$\left| \int fg \right| = \mu(B)^{-1/q} \int_B |g| &gt; \varepsilon \, \mu(B)^{1/p} &gt; \varepsilon C^{1/p}$</span>，令 <span class="mx">$C \to \infty$</span> 就与 <span class="mx">$M(g) &lt; \infty$</span> 矛盾。</p><p>于是可取 <span class="mx">$\{E_n\} \uparrow \{g \ne 0\}$</span>，<span class="mx">$\mu(E_n) &lt; \infty$</span>；再取简单 <span class="mx">$\varphi_n \to g$</span>、<span class="mx">$|\varphi_n| \le |g|$</span>，令 <span class="mx">$g_n := \varphi_n \chi_{E_n}$</span>，则 <span class="mx">$g_n \to g$</span>、<span class="mx">$|g_n| \le |g|$</span>、且 <span class="mx">$g_n$</span> 在 <span class="mx">$E_n^c$</span> 外为零。</p><p>令</p><div class="mx mx-d">$$f_n := \frac{|g_n|^{q-1} \operatorname{sgn} g_n}{\|g_n\|_q^{\,q-1}}, \qquad \|f_n\|_p = 1$$</div><p>则 <span class="mx">$f_n$</span> 有限支，由 Step 1 可用。于是</p><div class="mx mx-d">$$\|g\|_q \le \lim_n \|g_n\|_q = \lim_n \int f_n g_n \le \lim_n \int |f_n g| = \lim_n \int f_n g \le M(g)$$</div><p>（第一个不等号由 Fatou，第二个是 <span class="mx">$f_n g_n = |g_n|^q$</span>，中间那个等号用的仍是符号 <span class="mx">$\operatorname{sgn}$</span> 的消失。）故 <span class="mx">$\|g\|_q \le M(g) &lt; \infty$</span>，<span class="mx">$g \in L^q$</span>；反向不等式 <span class="mx">$M(g) \le \|g\|_q$</span> 由 Hölder。</p><p><strong>Step 3：<span class="mx">$q = \infty$</span>。</strong> 对 <span class="mx">$\varepsilon &gt; 0$</span> 令 <span class="mx">$A = \{|g(x)| \ge M_\infty(g) + \varepsilon\}$</span>。</p><p>若 <span class="mx">$\mu(A) &gt; 0$</span>，由半有限性或 <span class="mx">$A \subseteq \{g \ne 0\}$</span> 的 <span class="mx">$\sigma$</span>有限性取 <span class="mx">$B \subseteq A$</span>、<span class="mx">$0 &lt; \mu(B) &lt; \infty$</span>，令 <span class="mx">$f = \mu(B)^{-1} \chi_B \operatorname{sgn} g$</span>，则 <span class="mx">$\|f\|_1 = 1$</span> 而 <span class="mx">$\int fg \ge M_\infty(g) + \varepsilon$</span> —— 矛盾。</p><p>故 <span class="mx">$\mu(A) = 0$</span>，即 <span class="mx">$\|g\|_\infty \le M_\infty(g)$</span>；</p><p>反方向由 Hölder。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bounded-gives-lq">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.bounded-functional-gives-lq.html#e-imp.bounded-gives-lq">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.lp.html#proofs">L^p 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bounded-gives-lq.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

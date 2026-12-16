@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L^p 空间（L^p Spaces）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="L^p 空间 / L^p Spaces：18 个概念。造出函数空间本身：Hölder / Minkowski → Banach 完备 → 空间之间的包含 → 对偶 (L^p) ≅ L^q。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.lp.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis-measure">实变函数</a><span class="sep">›</span><span aria-current="page">L^p 空间</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1C86B0">
+  <p class="eyebrow">实变函数 · Functions of a Real Variable · 星团 cluster</p>
+  <h1>L^p 空间 <span lang="en">L^p Spaces</span></h1>
+  <p class="lede">造出函数空间本身：Hölder / Minkowski → Banach 完备 → 空间之间的包含 → 对偶 (L^p)* ≅ L^q。</p>
+  <p class="at-meta"><code>analysis.lp</code> · 18 个概念 concepts · 12 个证明页 proof pages ·
+    <a href="../#c=analysis.lp">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.conjugate-exponents">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.conjugate-exponents.html">共轭指数</a><span class="an-en" lang="en">Conjugate exponents</span><code>def.conjugate-exponents</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p \le \infty$</span>。称 <span class="mx">$q$</span> 是 <span class="mx">$p$</span> 的<strong>共轭指数</strong>，当且仅当</p><div class="mx mx-d">$$\frac{1}{p} + \frac{1}{q} = 1$$</div><p>（约定 <span class="mx">$1/\infty = 0$</span>，于是 <span class="mx">$p = 1$</span> 对应 <span class="mx">$q = \infty$</span>，<span class="mx">$p = \infty$</span> 对应 <span class="mx">$q = 1$</span>。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.extended-real.html">扩充实数 [−∞,+∞]</a></p>
+</li>
+<li class="an" id="def.essential-sup">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.essential-sup.html">本性上界与 L^∞</a><span class="an-en" lang="en">Essential supremum</span><code>def.essential-sup</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>定义</p><div class="mx mx-d">$$\|f\|_\infty := \inf \{\, a \ge 0 : \mu(\{\, |f| &gt; a \,\}) = 0 \,\}$$</div><p>（把 <span class="mx">$f$</span> 在零集上的取值完全忽略之后，它的「真正」上界。）这个下确界<strong>是可以取到的</strong>：对 <span class="mx">$a = \|f\|_\infty$</span> 本身就有 <span class="mx">$\mu(\{|f| &gt; a\}) = 0$</span>。</p><p>对<strong>可测</strong>函数 <span class="mx">$f : X \to \mathbb{C}$</span>（可测性的定义见「可测函数」）令</p><div class="mx mx-d">$$L^\infty(X, \mathcal{M}, \mu) := \{\, f : X \to \mathbb{C} : \|f\|_\infty &lt; \infty \,\}
+$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a> · <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.null-set.html">零集与完备</a> · <a href="../nodes/def.measurable-function.html">可测函数</a></p>
+</li>
+<li class="an" id="lem.young-inequality">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.young-inequality.html">Young 不等式</a><span class="an-en" lang="en">Young</span><code>lem.young-inequality</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a \ge 0$</span>，<span class="mx">$b \ge 0$</span>，<span class="mx">$0 &lt; \lambda &lt; 1$</span>。则</p><div class="mx mx-d">$$a^{\lambda} b^{1-\lambda} \le \lambda a + (1-\lambda) b$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.real-power.html">有理指数与实数指数幂</a> · <a href="../nodes/def.conjugate-exponents.html">共轭指数</a></p>
+</li>
+<li class="an" id="def.lp-norm">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lp-norm.html">L^p 范数</a><span class="an-en" lang="en">Lp norm</span><code>def.lp-norm</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>固定测度空间 <span class="mx">$(X, \mathcal{M}, \mu)$</span>。对可测 <span class="mx">$f$</span> 与 <span class="mx">$0 &lt; p &lt; \infty$</span> 定义<strong>准范数</strong></p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a> · <a href="../nodes/def.measurable-function.html">可测函数</a> · <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.integral-nonneg.html">非负函数的积分</a> · <a href="../nodes/def.norm.html">范数</a></p>
+</li>
+<li class="an" id="def.duality-map">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.duality-map.html">对偶配对 φ_g</a><span class="an-en" lang="en">Dual pairing</span><code>def.duality-map</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 共轭，<span class="mx">$g \in L^q$</span>。定义 <span class="mx">$L^p$</span> 上的线性泛函</p><div class="mx mx-d">$$\varphi_g(f) := \int f g \, d\mu$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a> · <a href="../nodes/def.conjugate-exponents.html">共轭指数</a> · <a href="../nodes/def.integral-complex.html">复函数的积分</a> · <a href="../nodes/def.essential-sup.html">本性上界与 L^∞</a></p>
+</li>
+<li class="an" id="prop.dense-simple-compact-support">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.dense-simple-compact-support.html">紧支简单函数稠密</a><span class="an-en" lang="en">Dense</span><code>prop.dense-simple-compact-support</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p &lt; \infty$</span>。<strong>有限测度支撑的简单函数</strong>在 <span class="mx">$L^p$</span> 中稠密（<span class="mx">$p = \infty$</span> 时不成立；一般测度空间没有「紧支」这个概念 —— 要保留「紧支」得假设 <span class="mx">$X$</span> 局部紧、<span class="mx">$\mu$</span> 是 Radon 测度）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.simple-function.html">简单函数</a> + <a href="../nodes/def.lp-norm.html">L^p 范数</a> <a class="pf" href="../proofs/imp.dense-simple-compact-support.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simple-function.html">简单函数</a> · <a href="../nodes/def.lp-norm.html">L^p 范数</a></p>
+</li>
+<li class="an" id="prop.ell-p-inclusion">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ell-p-inclusion.html">ℓ^p 包含于 ℓ^q</a><span class="an-en" lang="en">Inclusions between little-lp spaces</span><code>prop.ell-p-inclusion</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$0 &lt; p &lt; q \le \infty$</span>，<span class="mx">$A$</span> 是任意指标集。则</p><div class="mx mx-d">$$\ell^p(A) \subseteq \ell^q(A), \qquad \|f\|_q \le \|f\|_p$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a></p>
+</li>
+<li class="an" id="prop.lp-inter-lr-in-lq">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.lp-inter-lr-in-lq.html">L^p 与 L^r 的交包含于 L^q</a><span class="an-en" lang="en">The intersection of Lp and Lr lies in Lq</span><code>prop.lp-inter-lr-in-lq</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$0 &lt; p &lt; q &lt; r \le \infty$</span>。若 <span class="mx">$f \in L^p \cap L^r$</span>，则 <span class="mx">$f \in L^q$</span>，且</p><div class="mx mx-d">$$\|f\|_q \le \|f\|_p^{\lambda} \, \|f\|_r^{1-\lambda}$$</div><p>其中 <span class="mx">$\lambda \in (0,1)$</span> 由下式确定：</p><div class="mx mx-d">$$\frac{1}{q} = \frac{\lambda}{p} + \frac{1-\lambda}{r} \qquad \iff \qquad \lambda = \frac{\,q^{-1} - r^{-1}\,}{p^{-1} - r^{-1}}$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a> · <a href="../nodes/def.essential-sup.html">本性上界与 L^∞</a></p>
+</li>
+<li class="an" id="prop.lq-in-lp-plus-lr">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.lq-in-lp-plus-lr.html">L^q 落在 L^p + L^r 里</a><span class="an-en" lang="en">Lq is contained in Lp plus Lr</span><code>prop.lq-in-lp-plus-lr</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$0 &lt; p &lt; q &lt; r \le \infty$</span>。则</p><div class="mx mx-d">$$L^q \subseteq L^p + L^r$$</div><p>（右边理解为 <span class="mx">$\{ g + h : g \in L^p,\ h \in L^r \}$</span>。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a> + <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <a class="pf" href="../proofs/imp.lq-in-lp-plus-lr.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a></p>
+</li>
+<li class="an" id="thm.holder">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.holder.html">Hölder 不等式</a><span class="an-en" lang="en">Hölder</span><code>thm.holder</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$1 &lt; p &lt; \infty$</span>，<span class="mx">$q$</span> 是 <span class="mx">$p$</span> 的<strong>共轭指数</strong>：<span class="mx">$\dfrac{1}{p} + \dfrac{1}{q} = 1$</span>。则对可测 <span class="mx">$f, g$</span>：</p><div class="mx mx-d">$$\|fg\|_1 \le \|f\|_p \, \|g\|_q$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.young-inequality.html">Young 不等式</a> <a class="pf" href="../proofs/imp.holder.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a> · <a href="../nodes/def.conjugate-exponents.html">共轭指数</a></p>
+</li>
+<li class="an" id="prop.bounded-functional-gives-lq">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.bounded-functional-gives-lq.html">有界 ⟹ g ∈ L^q</a><span class="an-en" lang="en">Bounded functionals on Lp land in Lq</span><code>prop.bounded-functional-gives-lq</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p \le \infty$</span>，<span class="mx">$q$</span> 是它的<strong>共轭指数</strong>（<span class="mx">$1/p + 1/q = 1$</span>，约定 <span class="mx">$p=1$</span> 时 <span class="mx">$q=\infty$</span>、<span class="mx">$p=\infty$</span> 时 <span class="mx">$q=1$</span>）。设 <span class="mx">$g$</span> 在 <span class="mx">$(X, \mathcal{M})$</span> 上可测，且对<strong>每个有限支集的简单函数</strong> <span class="mx">$f$</span> 都有 <span class="mx">$fg \in L^{1}$</span>。记</p><div class="mx mx-d">$$M(g) := \sup \left\{ \, \left| \int fg \right| : f \in \Sigma,\ \|f\|_p = 1 \,\right\}$$</div><p>（<span class="mx">$\Sigma$</span> <span class="mx">$=$</span> 有限支集简单函数全体。）若 <span class="mx">$M(g) &lt; \infty$</span>，且</p><ul><li><span class="mx">$\{x : g(x) \ne 0\}$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong> 的，<strong>或</strong></li><li><span class="mx">$\mu$</span> 是<strong>半有限</strong>的，</li></ul><p>则 <span class="mx">$g \in L^q$</span>，且 <span class="mx">$M(g) = \|g\|_q$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.holder.html">Hölder 不等式</a> + <a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> <a class="pf" href="../proofs/imp.bounded-gives-lq.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.duality-map.html">对偶配对 φ_g</a></p>
+</li>
+<li class="an" id="prop.duality-isometry">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.duality-isometry.html">对偶等距：范数相等</a><span class="an-en" lang="en">Isometry</span><code>prop.duality-isometry</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 共轭。则</p><ul><li>若 <span class="mx">$1 \le q &lt; \infty$</span>，<span class="mx">$g \in L^q$</span>，就有 <span class="mx">$\|\varphi_g\| = \|g\|_q$</span>；</li><li>若 <span class="mx">$\mu$</span> 是<strong>半有限</strong>的，<span class="mx">$q = \infty$</span> 时同样成立。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> + <a href="../nodes/def.conjugate-exponents.html">共轭指数</a> <a class="pf" href="../proofs/imp.duality-isometry.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> · <a href="../nodes/def.conjugate-exponents.html">共轭指数</a></p>
+</li>
+<li class="an" id="prop.lp-inclusion-finite">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.lp-inclusion-finite.html">有限测度时方向反过来</a><span class="an-en" lang="en">On finite measure spaces the inclusion is reversed</span><code>prop.lp-inclusion-finite</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mu(X) &lt; \infty$</span>，<span class="mx">$0 &lt; p &lt; q \le \infty$</span>。则</p><div class="mx mx-d">$$L^q(\mu) \subseteq L^p(\mu), \qquad \|f\|_p \le \|f\|_q \, \mu(X)^{\,(1/p) - (1/q)}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a> + <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> + <a href="../nodes/thm.holder.html">Hölder 不等式</a> <a class="pf" href="../proofs/imp.lp-inclusion-finite.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a> · <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a></p>
+</li>
+<li class="an" id="thm.linf-properties">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.linf-properties.html">L^∞ 的性质</a><span class="an-en" lang="en">Properties of L-infinity</span><code>thm.linf-properties</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p><strong>(a)</strong> <span class="mx">$\|fg\|_\infty \le \|f\|_\infty \|g\|_\infty$</span>。若 <span class="mx">$f \in L^1$</span>、<span class="mx">$g \in L^\infty$</span>，则</p><div class="mx mx-d">$$\|fg\|_1 = \|f\|_1 \|g\|_\infty \iff |g(x)| = \|g\|_\infty \text{ a.e. on } \{f \ne 0\}$$</div><p><strong>(b)</strong> <span class="mx">$\|\cdot\|_\infty$</span> 是 <span class="mx">$L^\infty$</span> 上的<strong>范数</strong>。</p><p><strong>(c)</strong> <span class="mx">$\|f_n - f\|_\infty \to 0 \iff$</span> 存在 <span class="mx">$E \in \mathcal{M}$</span>、<span class="mx">$\mu(E^c) = 0$</span>，使 <span class="mx">$f_n \to f$</span> <strong>在 <span class="mx">$E$</span> 上一致收敛</strong>。</p><p><strong>(d)</strong> <span class="mx">$L^\infty$</span> 是 <strong>Banach 空间</strong>。</p><p><strong>(e)</strong> 简单函数在 <span class="mx">$L^\infty$</span> 中<strong>稠密</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.essential-sup.html">本性上界与 L^∞</a> + <a href="../nodes/def.integrable.html">可积 / L¹</a> + <a href="../nodes/def.simple-function.html">简单函数</a> + <a href="../nodes/def.uniform-convergence.html">一致收敛</a> <a class="pf" href="../proofs/imp.linf-properties.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.essential-sup.html">本性上界与 L^∞</a> · <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="thm.minkowski">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.minkowski.html">Minkowski 不等式</a><span class="an-en" lang="en">Minkowski</span><code>thm.minkowski</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p &lt; \infty$</span>。则对 <span class="mx">$f, g \in L^p$</span>：</p><div class="mx mx-d">$$\|f + g\|_p \le \|f\|_p + \|g\|_p$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.holder.html">Hölder 不等式</a> <a class="pf" href="../proofs/imp.minkowski.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a></p>
+</li>
+<li class="an" id="thm.lp-banach">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lp-banach.html">L^p 是 Banach 空间</a><span class="an-en" lang="en">Banach</span><code>thm.lp-banach</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$1 \le p &lt; \infty$</span>。则 <span class="mx">$L^p(X, \mathcal{M}, \mu)$</span> 关于范数 <span class="mx">$\|\cdot\|_p$</span> 是<strong>完备</strong>的，即它是一个 <strong>Banach 空间</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.minkowski.html">Minkowski 不等式</a> + <a href="../nodes/thm.mct.html">单调收敛定理</a> + <a href="../nodes/thm.dct.html">控制收敛定理</a> <a class="pf" href="../proofs/imp.lp-banach.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a> · <a href="../nodes/def.norm.html">范数</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="thm.riesz-representation-lp">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riesz-representation-lp.html">Riesz 表示定理</a><span class="an-en" lang="en">Riesz representation theorem for Lp</span><code>thm.riesz-representation-lp</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$1 &lt; p &lt; \infty$</span>，<span class="mx">$q$</span> 是共轭指数。则对每个 <span class="mx">$\Phi \in (L^p)^*$</span>，存在<strong>唯一</strong>（a.e.）的 <span class="mx">$g \in L^q$</span> 使</p><div class="mx mx-d">$$\Phi(f) = \int f g \, d\mu \qquad \forall f \in L^p
+$$</div><p>于是映射 <span class="mx">$g \mapsto \varphi_g$</span> 是 <span class="mx">$L^q$</span> 到 <span class="mx">$(L^p)^*$</span> 的<strong>等距同构</strong>：</p><div class="mx mx-d">$$(L^p)^* \cong L^q$$</div><p>特别地，<span class="mx">$p = 2$</span> 时 <span class="mx">$L^2$</span> 自对偶。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.bounded-functional-gives-lq.html">有界 ⟹ g ∈ L^q</a> + <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> + <a href="../nodes/prop.duality-isometry.html">对偶等距：范数相等</a> <a class="pf" href="../proofs/imp.riesz-lp.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.riesz-perfect-pairing.html">Riesz 表示的配对版</a> <a class="pf" href="../proofs/imp.riesz-lp-pink.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.conjugate-exponents.html">共轭指数</a> · <a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> · <a href="../nodes/def.perfect-pairing.html">完美配对</a></p>
+</li>
+<li class="an" id="cor.lp-reflexive">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.lp-reflexive.html">L^p 自反</a><span class="an-en" lang="en">Reflexive</span><code>cor.lp-reflexive</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$1 &lt; p &lt; \infty$</span>。则</p><div class="mx mx-d">$$L^p \cong (L^p)^{**}$$</div><p>即 <span class="mx">$L^p$</span> 是<strong>自反</strong>的 Banach 空间。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a> + <a href="../nodes/def.reflexive-space.html">自反空间</a> + <a href="../nodes/thm.riesz-representation-lp.html">Riesz 表示定理</a> <a class="pf" href="../proofs/imp.lp-reflexive.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lp-norm.html">L^p 范数</a> · <a href="../nodes/def.reflexive-space.html">自反空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">12</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.holder.html">imp.holder</a> <span class="pf-rel"><a href="../nodes/lem.young-inequality.html">Young 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.holder.html">Hölder 不等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.minkowski.html">imp.minkowski</a> <span class="pf-rel"><a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.minkowski.html">Minkowski 不等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lp-banach.html">imp.lp-banach</a> <span class="pf-rel"><a href="../nodes/thm.minkowski.html">Minkowski 不等式</a> <span class="op">+</span> <a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">+</span> <a href="../nodes/thm.dct.html">控制收敛定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lp-banach.html">L^p 是 Banach 空间</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bounded-gives-lq.html">imp.bounded-gives-lq</a> <span class="pf-rel"><a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="op">+</span> <a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> <span class="op">⟹</span> <a href="../nodes/prop.bounded-functional-gives-lq.html">有界 ⟹ g ∈ L^q</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.riesz-lp.html">imp.riesz-lp</a> <span class="pf-rel"><a href="../nodes/prop.bounded-functional-gives-lq.html">有界 ⟹ g ∈ L^q</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">+</span> <a href="../nodes/prop.duality-isometry.html">对偶等距：范数相等</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-representation-lp.html">Riesz 表示定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.riesz-lp-pink.html">imp.riesz-lp-pink</a> <span class="pf-rel"><a href="../nodes/thm.riesz-perfect-pairing.html">Riesz 表示的配对版</a> <span class="op">⟹</span> <a href="../nodes/thm.riesz-representation-lp.html">Riesz 表示定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lp-reflexive.html">imp.lp-reflexive</a> <span class="pf-rel"><a href="../nodes/def.lp-norm.html">L^p 范数</a> <span class="op">+</span> <a href="../nodes/def.reflexive-space.html">自反空间</a> <span class="op">+</span> <a href="../nodes/thm.riesz-representation-lp.html">Riesz 表示定理</a> <span class="op">⟹</span> <a href="../nodes/cor.lp-reflexive.html">L^p 自反</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.dense-simple-compact-support.html">imp.dense-simple-compact-support</a> <span class="pf-rel"><a href="../nodes/def.simple-function.html">简单函数</a> <span class="op">+</span> <a href="../nodes/def.lp-norm.html">L^p 范数</a> <span class="op">⟹</span> <a href="../nodes/prop.dense-simple-compact-support.html">紧支简单函数稠密</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.duality-isometry.html">imp.duality-isometry</a> <span class="pf-rel"><a href="../nodes/def.duality-map.html">对偶配对 φ_g</a> <span class="op">+</span> <a href="../nodes/def.conjugate-exponents.html">共轭指数</a> <span class="op">⟹</span> <a href="../nodes/prop.duality-isometry.html">对偶等距：范数相等</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lp-inclusion-finite.html">imp.lp-inclusion-finite</a> <span class="pf-rel"><a href="../nodes/def.lp-norm.html">L^p 范数</a> <span class="op">+</span> <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <span class="op">+</span> <a href="../nodes/thm.holder.html">Hölder 不等式</a> <span class="op">⟹</span> <a href="../nodes/prop.lp-inclusion-finite.html">有限测度时方向反过来</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lq-in-lp-plus-lr.html">imp.lq-in-lp-plus-lr</a> <span class="pf-rel"><a href="../nodes/def.lp-norm.html">L^p 范数</a> <span class="op">+</span> <a href="../nodes/def.measure-space.html">有限 / σ-有限 / 半有限</a> <span class="op">⟹</span> <a href="../nodes/prop.lq-in-lp-plus-lr.html">L^q 落在 L^p + L^r 里</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.linf-properties.html">imp.linf-properties</a> <span class="pf-rel"><a href="../nodes/def.essential-sup.html">本性上界与 L^∞</a> <span class="op">+</span> <a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">+</span> <a href="../nodes/def.simple-function.html">简单函数</a> <span class="op">+</span> <a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">⟹</span> <a href="../nodes/thm.linf-properties.html">L^∞ 的性质</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.bv.html">← 有界变差与绝对连续</a><a href="./">目录 Atlas</a><a href="fa.norm.html">赋范空间与有界算子 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

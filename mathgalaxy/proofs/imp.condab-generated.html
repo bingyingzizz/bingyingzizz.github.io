@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.condab-generated · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：凝聚态阿贝尔群 + 生成元集 + 投射 / 内射对象 + Stonean 给出有限表现投射对象 ⟹ CondAb 由有限表现投射对象生成。证明。 生成： Cond 由 {hF} （ F 自由紧 Hausdorff…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.condab-generated.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.ab.html#proofs">凝聚态阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.condab-generated</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.condab-generated</code></p>
+  <h1><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.generator.html">生成元集</a> <span class="op">+</span> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/lem.stonean-projective.html">Stonean 给出有限表现投射对象</a> <span class="op">⟹</span> <a href="../nodes/prop.condab-generated.html">CondAb 由有限表现投射对象生成</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.generator.html">生成元集</a> <span class="op">+</span> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">+</span> <a href="../nodes/lem.stonean-projective.html">Stonean 给出有限表现投射对象</a> <span class="op">⟹</span> <a href="../nodes/prop.condab-generated.html">CondAb 由有限表现投射对象生成</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-abelian-group.html">凝聚态阿贝尔群</a> <span class="an-en" lang="en">Condensed abelian group</span> <code>def.condensed-abelian-group</code>
+  <div class="an-stm"><p><strong>凝聚态阿贝尔群</strong>就是 <span class="mx">$\mathrm{Cond}$</span> 上的<strong>阿贝尔层</strong>。四种说法给出同一个范畴：</p><div class="mx mx-d">$$\mathrm{Ab}(\mathrm{Cond}) \;\simeq\; \mathrm{Cond}(\mathrm{Ab}) \;\simeq\; \widehat{\mathbf{CHaus}}(\mathrm{Ab}) \;\simeq\; \widehat{\mathbf{FCHaus}}(\mathrm{Ab})$$</div><p>记作 <span class="mx">$\mathrm{CondAb}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.generator.html">生成元集</a> <span class="an-en" lang="en">Generator</span> <code>def.generator</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 的一个集合 <span class="mx">$S \subseteq \mathcal{C}$</span> 叫<strong>生成元集</strong>，如果函子</p><div class="mx mx-d">$$\prod_{a \in S} h_{a} : \mathcal{C} \longrightarrow \mathbf{Set}^{S}, \qquad X \mapsto \bigl(\operatorname{Hom}_{\mathcal{C}}(a, X)\bigr)_{a \in S}$$</div><p>是<strong>忠实</strong>的。等价地：只要 <span class="mx">$f \ne g : X \to Y$</span>，就存在 <span class="mx">$a \in S$</span> 与 <span class="mx">$g_{0} : a \to X$</span> 使 <span class="mx">$f \circ g_{0} \ne g \circ g_{0}$</span>。<span class="mx">$S = \{G\}$</span> 时，<span class="mx">$G$</span> 叫<strong>生成元</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="an-en" lang="en">Projective and Injective Objects</span> <code>def.projective-object</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 中对象 <span class="mx">$P$</span> 叫<strong>投射的</strong>，如果函子 <span class="mx">$h_{P} = \operatorname{Hom}_{\mathcal{C}}(P, -)$</span> <strong>保持满态射</strong>。对偶地，<span class="mx">$I$</span> 叫<strong>内射的</strong>，如果 <span class="mx">$h^{I}$</span> 把单态射送到满态射。</p><p>展开成提升条件就是：对每个满态射 <span class="mx">$A \twoheadrightarrow B$</span> 与每个 <span class="mx">$P \to B$</span>，都存在提升 <span class="mx">$P \to A$</span> 使三角形交换：</p><div class="mx mx-d">$$\begin{array}{ccc} &amp; P &amp; \\ \swarrow &amp; \downarrow &amp; \searrow \\ A &amp; \twoheadrightarrow &amp; B \end{array}$$</div><p>对偶地，<span class="mx">$I$</span> 内射说的是每个 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$A \to I$</span> 都能延拓成 <span class="mx">$B \to I$</span>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.stonean-projective.html">Stonean 给出有限表现投射对象</a> <span class="an-en" lang="en">Stonean spaces give finitely presented projective objects</span> <code>lem.stonean-projective</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是<strong>自由紧 Hausdorff 空间</strong>（更一般地，<strong>Stonean 空间</strong>）。则自由凝聚态阿贝尔群 <span class="mx">$\mathbb{Z}\cdot F$</span> 是<strong>有限表现</strong>的<strong>投射</strong>凝聚态阿贝尔群。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.condab-generated.html">CondAb 由有限表现投射对象生成</a> <span class="an-en" lang="en">CondAb is generated by finitely presented projective objects</span> <code>prop.condab-generated</code>
+  <div class="an-stm"><p><span class="mx">$\mathrm{CondAb}$</span> 由<strong>有限表现的投射</strong>凝聚态阿贝尔群生成。特别地，它有足够多的投射对象。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong></p><ul><li><strong>生成</strong>：<span class="mx">$\mathrm{Cond}$</span> 由 <span class="mx">$\{h_{F}\}$</span>（<span class="mx">$F$</span> 自由紧 Hausdorff）生成；而一般地「若 <span class="mx">$\{X_{i}\}$</span> 生成 <span class="mx">$\mathcal{C}$</span>，则 <span class="mx">$\{\mathbb{Z}\cdot X_{i}\}$</span> 生成 <span class="mx">$\mathrm{Ab}(\mathcal{C})$</span>」（用自由阿贝尔群对象的泛性质：两个态射若在所有 <span class="mx">$\mathbb{Z}\cdot X_{i}$</span> 上相同则相同）。</li></ul><p>于是 <span class="mx">$\{\mathbb{Z}\cdot F\}$</span> 生成 <span class="mx">$\mathrm{CondAb}$</span> ✓；</p><ul><li>而每个 <span class="mx">$\mathbb{Z}\cdot F$</span> 由<strong>上一条</strong>是有限表现的投射对象 ✓；</li><li><strong>足够多投射对象</strong>：任给 <span class="mx">$M$</span>，由「生成」存在满态射 <span class="mx">$\bigoplus_{i} \mathbb{Z}\cdot F_{i} \twoheadrightarrow M$</span>，而投射对象的<strong>余积</strong>仍是投射对象 ✓ —— 所以每个 <span class="mx">$M$</span> 都是某个投射对象的商。∎</li></ul></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.condab-generated">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.condab-generated.html#e-imp.condab-generated">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.ab.html#proofs">凝聚态阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.condab-generated.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

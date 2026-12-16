@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.continuous-functions-normed · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Banach 阿贝尔群 + 半范数阿贝尔群 ⟹ 连续函数空间的范数。证明。 1. sup 有限：连续函数在紧空间上有界（ f(S) 紧，而范数球的半径有限）✓；三条半范数公理由 M 的半范数逐点验证、再取上确界…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.continuous-functions-normed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.cohomology.html#proofs">凝聚态导出函子</a><span class="sep">›</span><span aria-current="page">imp.continuous-functions-normed</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.continuous-functions-normed</code></p>
+  <h1><a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-functions-normed.html">连续函数空间的范数</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a> <span class="op">+</span> <a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/prop.continuous-functions-normed.html">连续函数空间的范数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.banach-ab-group.html">Banach 阿贝尔群</a> <span class="an-en" lang="en">Banach abelian group</span> <code>def.banach-ab-group</code>
+  <div class="an-stm"><p><strong>Banach 阿贝尔群</strong>是半范数阿贝尔群 <span class="mx">$M$</span>，且满足</p><ul><li><span class="mx">$\|s\| = 0 \implies s = 0$</span>（<strong>分离性</strong>，即半范数其实是范数）；</li><li><span class="mx">$M$</span> 对范数导出的度量<strong>完备</strong>。</li></ul><p>任一半范数阿贝尔群 <span class="mx">$M$</span> 都有 <strong>Banach 化</strong>：先 Hausdorff 化、再完备化，</p><div class="mx mx-d">$$M \longmapsto \widehat{M/M_{0}},\qquad M_{0} = \{\, s : \|s\| = 0 \,\}.$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.semi-normed-ab-group.html">半范数阿贝尔群</a> <span class="an-en" lang="en">Semi-normed abelian group</span> <code>def.semi-normed-ab-group</code>
+  <div class="an-stm"><p><strong>半范数阿贝尔群</strong>是一个阿贝尔群 <span class="mx">$M$</span> 配上函数 <span class="mx">$\|\cdot\| : M \to \mathbb{R}_{\ge 0}$</span>，满足</p><ul><li><span class="mx">$\|0\| = 0$</span>；</li><li><span class="mx">$\|s + t\| \le \|s\| + \|t\|$</span>（三角不等式）；</li><li><span class="mx">$\|-s\| = \|s\|$</span>（对称性）。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.continuous-functions-normed.html">连续函数空间的范数</a> <span class="an-en" lang="en">Continuous Functions Form a Normed Banach Group</span> <code>prop.continuous-functions-normed</code>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是<strong>紧 Hausdorff</strong> 空间，<span class="mx">$M$</span> 是（半）范数阿贝尔群（相应地 Banach 阿贝尔群）。则</p><ol><li value="1">连续同态 <span class="mx">$C(S, M) := \operatorname{Hom}_{\mathrm{top}}(S, M)$</span> 配以</li></ol><div class="mx mx-d">$$\|f\| := \sup_{x \in S}\|f(x)\|$$</div><p>是（半）范数阿贝尔群（相应地 Banach 阿贝尔群）；</p><ol><li value="2">若 <span class="mx">$S$</span> 还是 <strong>Stone</strong> 空间，则 <span class="mx">$C(S, M^{\mathrm{disc}})$</span> 在 <span class="mx">$C(S, M)$</span> 中<strong>稠密</strong>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong>1.</strong> <span class="mx">$\sup$</span> 有限：连续函数在紧空间上有界（<span class="mx">$f(S)$</span> 紧，而范数球的半径有限）✓；三条半范数公理由 <span class="mx">$M$</span> 的半范数逐点验证、再取上确界 ✓；<span class="mx">$\|f\| = 0 \implies f = 0$</span> 当且仅当 <span class="mx">$M$</span> 是 Hausdorff 的（即范数而非半范数）✓。 <strong>完备性</strong>：设 <span class="mx">$(f_{j})$</span> 是 <span class="mx">$\|\cdot\|$</span> 下的 Cauchy 列，则每个 <span class="mx">$x$</span> 处 <span class="mx">$(f_{j}(x))$</span> 是 Cauchy 列，由 <span class="mx">$M$</span> 完备有极限 <span class="mx">$f(x)$</span> ✓；</p><p>Cauchy 列是<strong>一致</strong>Cauchy 的（<span class="mx">$\|f_{j}-f_{k}\| &lt; \varepsilon$</span> 对每个 <span class="mx">$x$</span> 成立），故 <span class="mx">$f_{j} \to f$</span> <strong>一致</strong>，一致极限保持连续性 ✓，于是 <span class="mx">$M$</span> 完备时 <span class="mx">$C(S,M)$</span> 完备 ✓。 <strong>2.</strong> 给 <span class="mx">$f \in C(S, M)$</span> 与 <span class="mx">$\varepsilon &gt; 0$</span>。开覆盖</p><div class="mx mx-d">$$S = \bigcup_{m \in M} f^{-1}\bigl(B(m, \varepsilon/2)\bigr)$$</div><p>由 <span class="mx">$S$</span> 是 Stone 空间，它有<strong>有限的、两两不交的闭开加细</strong> <span class="mx">$S = \bigsqcup_{r} S_{r}$</span>（Stone 空间上任何开覆盖都有这样的加细）✓。</p><p>在每个 <span class="mx">$S_{r}$</span> 上任取 <span class="mx">$m_{r}$</span> 使 <span class="mx">$S_{r} \subseteq f^{-1}(B(m_{r},\varepsilon/2))$</span> ✓，令 <span class="mx">$g := m_{r}$</span> 在 <span class="mx">$S_{r}$</span> 上。</p><p>则 <span class="mx">$g$</span> <strong>局部常值</strong>，即映入离散群 <span class="mx">$M^{\mathrm{disc}}$</span> 的连续函数 ✓，且逐点 <span class="mx">$\|f - g\| \le \varepsilon/2$</span> ✓，故 <span class="mx">$\|f-g\| \le \varepsilon/2 &lt; \varepsilon$</span> ✓。</p><p>于是 <span class="mx">$C(S,M^{\mathrm{disc}})$</span> 稠密 ✓。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.continuous-functions-normed">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.continuous-functions-normed.html#e-imp.continuous-functions-normed">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.cohomology.html#proofs">凝聚态导出函子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.continuous-functions-normed.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

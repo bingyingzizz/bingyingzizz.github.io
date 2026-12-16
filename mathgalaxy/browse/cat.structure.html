@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单满、子对象与像（Monos, Epis, Subobjects and Images）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="单满、子对象与像 / Monos, Epis, Subobjects and Images：10 个概念。造出「用箭头替代元素」这套语言：可消性（单 / 满）→ 子对象 → 像与余像 → 泛元素。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cat.structure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#category">范畴论</a><span class="sep">›</span><span aria-current="page">单满、子对象与像</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#B03A5B">
+  <p class="eyebrow">范畴论 · Category Theory · 星团 cluster</p>
+  <h1>单满、子对象与像 <span lang="en">Monos, Epis, Subobjects and Images</span></h1>
+  <p class="lede">造出「用箭头替代元素」这套语言：可消性（单 / 满）→ 子对象 → 像与余像 → 泛元素。</p>
+  <p class="at-meta"><code>cat.structure</code> · 10 个概念 concepts · 0 个证明页 proof pages ·
+    <a href="../#c=cat.structure">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.power-object">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.power-object.html">幂对象</a><span class="an-en" lang="en">Power object</span><code>def.power-object</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 有有限积，<span class="mx">$X, Y \in \mathcal{C}$</span>。若存在对象 <span class="mx">$Y^{X}$</span> 与态射 <span class="mx">$\operatorname{ev} : Y^{X} \times X \to Y$</span>，使得对任意 <span class="mx">$Z$</span> 与任意 <span class="mx">$f : Z \times X \to Y$</span>，存在<strong>唯一</strong>的 <span class="mx">$\tilde f : Z \to Y^{X}$</span> 使</p><div class="mx mx-d">$$\operatorname{ev} \circ (\tilde f \times \operatorname{id}_{X}) = f,$$</div><p>就说 <span class="mx">$Y^{X}$</span> 是 <span class="mx">$Y$</span> 对 <span class="mx">$X$</span> 的<strong>幂对象</strong>（exponential object），<span class="mx">$\operatorname{ev}$</span> 叫<strong>求值映射</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="def.elements-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.elements-category.html">元素范畴</a><span class="an-en" lang="en">Category of elements</span><code>def.elements-category</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathbf{Set}$</span> 的<strong>元素范畴</strong> <span class="mx">$\operatorname{el}(F)$</span> 以</p><div class="mx mx-d">$$\bigl\{(Y, t) : Y \in \mathcal{C},\ t \in F(Y)\bigr\}$$</div><p>为对象，从 <span class="mx">$(Y, t)$</span> 到 <span class="mx">$(Z, u)$</span> 的态射取使 <span class="mx">$F(f)(t) = u$</span> 的 <span class="mx">$f : Y \to Z$</span>。</p><p>称 <span class="mx">$(X, s)$</span> 是 <span class="mx">$F$</span> 的<strong>泛元素</strong>，如果它是 <span class="mx">$\operatorname{el}(F)$</span> 的始对象。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.cone.html">锥</a></p>
+</li>
+<li class="an" id="def.mono">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a><span class="an-en" lang="en">Monomorphism, epimorphism and isomorphism</span><code>def.mono</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>态射 <span class="mx">$i : Y \to X$</span> 叫<strong>单态射</strong>（mono），如果对任意对象 <span class="mx">$Z$</span> 与任意 <span class="mx">$f, g : Z \to Y$</span>，</p><div class="mx mx-d">$$i \circ f = i \circ g \;\Longrightarrow\; f = g$$</div><p>（左可消）。等价地：方块 <span class="mx">$Y \to Y \times_X Y$</span> 是笛卡尔的，即 <span class="mx">$Y \cong Y \times_X Y$</span>，其中 <span class="mx">$Y \times_X Y$</span> 是沿 <span class="mx">$i$</span> 的两个拉回。把箭头全部反向，得到<strong>满态射</strong>（epi，右可消）。</p><p><strong>同构</strong>是另一个概念：<span class="mx">$f : X \to Y$</span> 叫<strong>同构</strong>（isomorphism），如果存在 <span class="mx">$g : Y \to X$</span> 使</p><div class="mx mx-d">$$g \circ f = 1_{X}, \qquad f \circ g = 1_{Y}$$</div><p>这时 <span class="mx">$g$</span> 叫 <span class="mx">$f$</span> 的<strong>逆</strong>，记作 <span class="mx">$f^{-1}$</span>；它由 <span class="mx">$f$</span> 唯一确定。 若一个范畴里每个既单又满的态射都是同构，称它为<strong>平衡范畴</strong>（balanced category）；<span class="mx">$\mathbf{Set}$</span>、<span class="mx">$\mathbf{Ab}$</span> 是平衡的，<span class="mx">$\mathbf{Ring}$</span> 不是。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> · <a href="../nodes/def.section-retraction.html">截面与收缩</a></p>
+</li>
+<li class="an" id="def.regular-monomorphism">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.regular-monomorphism.html">正则单态射</a><span class="an-en" lang="en">Regular monomorphism</span><code>def.regular-monomorphism</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>态射 <span class="mx">$i : Y \to X$</span> 叫<strong>正则单态射</strong>，如果它是某对平行态射 <span class="mx">$f, g : X \rightrightarrows Z$</span> 的<strong>等化子</strong>（见 <a class="pn-xlink" data-xlink="def.equalizer" href="#" title="def.equalizer">等化子 / 余等化子</a>）：</p><div class="mx mx-d">$$i = \ker(f, g) \;:\; Y \longrightarrow X .$$</div><p>若范畴有零对象（如 <span class="mx">$\mathbf{Ab}$</span>），这等价于「<span class="mx">$i$</span> 是某个态射的核」：<span class="mx">$\ker(f) = \ker(f, 0)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> · <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a></p>
+</li>
+<li class="an" id="def.subobject">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.subobject.html">子对象</a><span class="an-en" lang="en">Subobject</span><code>def.subobject</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>把单态射 <span class="mx">$Y \rightarrowtail X$</span> 看作 <span class="mx">$X$</span> 的一个<strong>子对象</strong>，记 <span class="mx">$Y \subseteq X$</span>。子对象的<strong>交</strong>与沿态射的<strong>原像</strong>分别见 <a class="pn-xlink" data-xlink="def.intersection-subobject" href="#" title="def.intersection-subobject">子对象的交</a> 与 <a class="pn-xlink" data-xlink="def.preimage-subobject" href="#" title="def.preimage-subobject">子对象的原像</a>；下面把两种构造一并写出作为总览，细节以那两个节点为准。</p><div class="mx mx-d">$$Y \cap Z := Y \times_{X} Z, \qquad f^{-1}(Y) := Y \times_{X} X'$$</div><p>（对 <span class="mx">$Y, Z \subseteq X$</span> 与任意 <span class="mx">$f : X' \to X$</span>；存在时才有定义）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a></p>
+</li>
+<li class="an" id="prop.slice-fully-faithful-mono">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.slice-fully-faithful-mono.html">单态射的切片刻画</a><span class="an-en" lang="en">Slice characterisation of monomorphisms</span><code>prop.slice-fully-faithful-mono</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>态射 <span class="mx">$f : Y \to X$</span> 是<strong>单态射</strong> <span class="mx">$\iff$</span> 沿 <span class="mx">$f$</span> 的切片函子</p><div class="mx mx-d">$$\mathcal{C}/Y \longrightarrow \mathcal{C}/X, \qquad (A \to Y) \longmapsto (A \to Y \to X)$$</div><p>是<strong>全忠实</strong>的。对偶地：<span class="mx">$f$</span> 是满态射 <span class="mx">$\iff$</span> <span class="mx">$X\backslash\mathcal{C} \to Y\backslash\mathcal{C}$</span> 全忠实。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> · <a href="../nodes/def.slice-category.html">切片范畴</a></p>
+</li>
+<li class="an" id="def.image">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.image.html">像 / 余像</a><span class="an-en" lang="en">Image and coimage</span><code>def.image</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>态射 <span class="mx">$f : X \to Y$</span> 的<strong>像</strong> <span class="mx">$\operatorname{im} f$</span> 是 <span class="mx">$Y$</span> 的一个子对象，它在一切分解 <span class="mx">$f : X \to I \rightarrowtail Y$</span> 组成的范畴中是<strong>始对象</strong>（即：任何别的分解都唯一地穿过它）。</p><p>对偶地，<span class="mx">$\operatorname{coim} f$</span> 是分解 <span class="mx">$X \twoheadrightarrow I \to Y$</span> 的余泛对象。</p><p>总有一个态射</p><div class="mx mx-d">$$\operatorname{coim} f \longrightarrow \operatorname{im} f$$</div><p>它是同构时，称 <span class="mx">$f$</span> 是<strong>严格的</strong>（strict）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subobject.html">子对象</a> · <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a></p>
+</li>
+<li class="an" id="def.intersection-subobject">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.intersection-subobject.html">子对象的交</a><span class="an-en" lang="en">Intersection of subobjects</span><code>def.intersection-subobject</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$Y \rightarrowtail X$</span>、<span class="mx">$Z \rightarrowtail X$</span> 是 <span class="mx">$X$</span> 的两个<strong>子对象</strong>（单态射的同构类，见 <a class="pn-xlink" data-xlink="def.subobject" href="#" title="def.subobject">子对象</a>）。它们的<strong>交</strong>是纤维积</p><div class="mx mx-d">$$Y \cap Z := Y \times_{X} Z \;\longrightarrow\; X ,$$</div><p>连同到 <span class="mx">$X$</span> 的投影（若纤维积存在）。它在「同时包含于 <span class="mx">$Y$</span> 与 <span class="mx">$Z$</span> 的子对象」中泛：任何同时分解过两条单态射的 <span class="mx">$T \to X$</span> 都唯一地分解过 <span class="mx">$Y \cap Z \to X$</span>。</p><p>在 <span class="mx">$\mathbf{Set}$</span> 中，交就是集合交 <span class="mx">$Y \cap Z$</span>；沿态射的原像见 <a class="pn-xlink" data-xlink="def.preimage-subobject" href="#" title="def.preimage-subobject">子对象的原像</a>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> · <a href="../nodes/def.subobject.html">子对象</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="def.preimage-subobject">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.preimage-subobject.html">子对象的原像</a><span class="an-en" lang="en">Preimage of a subobject</span><code>def.preimage-subobject</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : X^{\prime} \to X$</span> 是态射，<span class="mx">$Y \rightarrowtail X$</span> 是 <span class="mx">$X$</span> 的子对象（见 <a class="pn-xlink" data-xlink="def.subobject" href="#" title="def.subobject">子对象</a>）。<span class="mx">$Y$</span> 沿 <span class="mx">$f$</span> 的<strong>原像</strong>是纤维积</p><div class="mx mx-d">$$f^{-1}(Y) := Y \times_{X} X^{\prime} \;\longrightarrow\; X^{\prime} ,$$</div><p>连同到 <span class="mx">$X^{\prime}$</span> 的投影（若纤维积存在）。它满足泛性：对任意 <span class="mx">$g : T \to X^{\prime}$</span>，若 <span class="mx">$f \circ g$</span> 分解过 <span class="mx">$Y \rightarrowtail X$</span>，则 <span class="mx">$g$</span> 唯一地分解过 <span class="mx">$f^{-1}(Y) \to X^{\prime}$</span>。</p><p>在 <span class="mx">$\mathbf{Set}$</span> 中，<span class="mx">$f^{-1}(Y) = \{\, x \in X^{\prime} : f(x) \in Y \,\}$</span>，即通常的集合原像。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subobject.html">子对象</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="def.strict-morphism">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.strict-morphism.html">严格态射</a><span class="an-en" lang="en">Strict morphism</span><code>def.strict-morphism</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>态射 <span class="mx">$f : X \to Y$</span> 叫<strong>严格的</strong>（strict），如果它在<strong>余像</strong>上的分解 <span class="mx">$X \twoheadrightarrow \operatorname{coim} f \to \operatorname{im} f \hookrightarrow Y$</span> 中间那一步是<strong>同构</strong> —— 即「余像与像之间的自然映射」可逆。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.image.html">像 / 余像</a> · <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a></p>
+</li>
+</ol>
+
+<nav class="at-pn"><a href="cat.limit.html">← 图与极限</a><a href="./">目录 Atlas</a><a href="cat.algebra.html">范畴里的代数结构 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

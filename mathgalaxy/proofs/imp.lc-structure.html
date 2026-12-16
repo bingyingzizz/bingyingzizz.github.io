@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.lc-structure · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：局部紧空间 + Hausdorff 空间 + 紧 ⟹ 局部紧阿贝尔群结构定理。证明（标准路线）。 连通部分： M^0 （单位元的连通分支）是闭子群。 M^0 是连通局部紧阿贝尔群，而这一类群恰好形如 ℝ^n× K （ K 紧连通阿贝尔群）—— 这一步是经典理论（用「无小子群」/Li…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lc-structure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.topo.html#proofs">拓扑阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.lc-structure</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lc-structure</code></p>
+  <h1><a href="../nodes/def.locally-compact-space.html">局部紧空间</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/thm.lc-structure.html">局部紧阿贝尔群结构定理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.locally-compact-space.html">局部紧空间</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/thm.lc-structure.html">局部紧阿贝尔群结构定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.locally-compact-space.html">局部紧空间</a> <span class="an-en" lang="en">Locally compact space</span> <code>def.locally-compact-space</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>局部紧的</strong>，如果<strong>每个点都有紧邻域</strong>：对每个 <span class="mx">$x \in X$</span>，存在紧集 <span class="mx">$K$</span> 使</p><div class="mx mx-d">$$x \in \mathring{K}$$</div><p>这里<strong>不要求</strong> <span class="mx">$X$</span> 是 Hausdorff 的。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="an-en" lang="en">Hausdorff</span> <code>def.hausdorff</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong>Hausdorff 空间</strong>（或 <strong><span class="mx">$T_{2}$</span> 空间</strong>），如果任意两个不同点都<strong>可以被开集分开</strong>：</p><div class="mx mx-d">$$\forall x \ne y \in X,\ \exists U \ni x,\ V \ni y\ \text{open}:\quad U \cap V = \emptyset$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact.html">紧</a> <span class="an-en" lang="en">Compact</span> <code>def.compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>拓扑空间</strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong>开覆盖</strong>都有有限子覆盖：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p>子集 <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配子空间拓扑后是紧空间。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lc-structure.html">局部紧阿贝尔群结构定理</a> <span class="an-en" lang="en">Structure theorem for locally compact abelian groups</span> <code>thm.lc-structure</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>局部紧 Hausdorff 阿贝尔群</strong>。则 <span class="mx">$M$</span> 含有一个<strong>开</strong>子群，它同构于</p><div class="mx mx-d">$$V \oplus K,$$</div><p>其中 <span class="mx">$V$</span> 是<strong>有限维实向量空间</strong>（看作加法群）、<span class="mx">$K$</span> 是<strong>紧 Hausdorff 阿贝尔群</strong>。</p><p>等价地说：存在正合列</p><div class="mx mx-d">$$0 \longrightarrow V \oplus K \longrightarrow M \longrightarrow D \longrightarrow 0,$$</div><p>其中 <span class="mx">$D$</span> 是<strong>离散</strong>阿贝尔群。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（标准路线）。</strong></p><ol><li value="1"><strong>连通部分</strong>：<span class="mx">$M^{0}$</span>（单位元的连通分支）是闭子群。<span class="mx">$M^0$</span> 是<strong>连通局部紧阿贝尔群</strong>，而这一类群恰好形如 <span class="mx">$\mathbb{R}^{n}\times K$</span>（<span class="mx">$K$</span> 紧连通阿贝尔群）—— 这一步是经典理论（用「无小子群」/Lie 理论把 <span class="mx">$M^{0}$</span> 的紧子群部分与向量群部分分开）。</li><li value="2"><strong>全不连通商</strong>：<span class="mx">$M/M^{0}$</span> 是<strong>全不连通</strong>的局部紧 Hausdorff 群；这类群必有<strong>开紧子群</strong>（取单位元的紧邻域并取它生成的子群的闭包）。</li><li value="3"><strong>拼起来</strong>：取 <span class="mx">$M_{1}$</span> 为某个开紧子群的原像，则 <span class="mx">$M_{1}$</span> 开、<span class="mx">$M_{1}/M^{0}$</span> 紧。于是 <span class="mx">$M_{1}$</span> 是紧群 <span class="mx">$K$</span> 被 <span class="mx">$\mathbb{R}^{n}$</span> 扩张：<span class="mx">$0 \to K \to M_{1} \to \mathbb{R}^{n} \to 0$</span>。</li><li value="4"><strong>扩张分裂</strong>：<span class="mx">$\mathbb{R}^{n}$</span> 是<strong>向量群</strong>，而「紧群被向量群扩张必分裂」（对紧方向取平均 / 用局部截面 + 紧性把它整体化），故 <span class="mx">$M_{1} \cong \mathbb{R}^{n}\times K$</span> ✓。</li><li value="5"><strong>余商离散</strong>：<span class="mx">$M_{1}$</span> 开 <span class="mx">$\implies$</span> <span class="mx">$D := M/M_{1}$</span> 带商拓扑是<strong>离散</strong>的 ✓，于是 <span class="mx">$0\to V\oplus K\to M\to D\to 0$</span> 正合。</li></ol><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lc-structure">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lc-structure.html#e-imp.lc-structure">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.topo.html#proofs">拓扑阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lc-structure.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

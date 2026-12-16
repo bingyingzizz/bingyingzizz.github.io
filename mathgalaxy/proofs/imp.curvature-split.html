@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.curvature-split · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：测地曲率 ⟹ 曲率分解。正交基。 |dotγ| = 1 给出 ⟨ ddotγ,dotγ⟩ = (1)/(2)(d)/(ds)|dotγ|^2 = 0 ，所以 ddotγ 落在 dotγ 的正交补里。 n 是 S 的单位法向因而 n⊥dotγ ； n×dotγ 与两者都正交且是单位向…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.curvature-split.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.curvature-split</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.curvature-split</code></p>
+  <h1><a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <span class="op">⟹</span> <a href="../nodes/prop.curvature-split.html">曲率分解</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <span class="op">⟹</span> <a href="../nodes/prop.curvature-split.html">曲率分解</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <span class="an-en" lang="en">Geodesic Curvature</span> <code>def.geodesic-curvature</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma$</span> 是 <span class="mx">$S$</span> 上按弧长参数化的曲线，<span class="mx">$n$</span> 是 <span class="mx">$S$</span> 的单位法向。<strong>测地曲率向量</strong>与<strong>测地曲率</strong>分别是</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.curvature-split.html">曲率分解</a> <span class="an-en" lang="en">Splitting of the Curvature of a Curve</span> <code>prop.curvature-split</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma$</span> 是 <span class="mx">$S$</span> 上按弧长参数化的曲线，<span class="mx">$n$</span> 是 <span class="mx">$S$</span> 的单位法向，<span class="mx">$\kappa$</span>、<span class="mx">$\kappa_{n}$</span>、<span class="mx">$k_{g}$</span> 分别是它在 <span class="mx">$\mathbb{R}^{3}$</span> 中的曲率、关于 <span class="mx">$n$</span> 的法曲率和测地曲率。</p><p>则 <span class="mx">$\{n,\,n\times\dot\gamma\}$</span> 是 <span class="mx">$\dot\gamma$</span> 的正交补的一组单位正交基，且</p><div class="mx mx-d">$$\ddot\gamma = \kappa_{n}n+k_{g}\,(n\times\dot\gamma),\qquad \kappa^{2} = k_{g}^{2}+\kappa_{n}^{2},$$</div><p>其中 <span class="mx">$\kappa_{n} = \mathrm{II}(\dot\gamma,\dot\gamma) = -\langle \dot\gamma,\mathrm{d}n(\dot\gamma)\rangle$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>正交基。</strong> <span class="mx">$|\dot\gamma| = 1$</span> 给出 <span class="mx">$\langle \ddot\gamma,\dot\gamma\rangle = \frac{1}{2}\frac{\mathrm{d}}{\mathrm{d}s}|\dot\gamma|^{2} = 0$</span>，所以 <span class="mx">$\ddot\gamma$</span> 落在 <span class="mx">$\dot\gamma$</span> 的正交补里。</p><p><span class="mx">$n$</span> 是 <span class="mx">$S$</span> 的单位法向因而 <span class="mx">$n\perp\dot\gamma$</span>；</p><p><span class="mx">$n\times\dot\gamma$</span> 与两者都正交且是单位向量。</p><p>于是 <span class="mx">$\{n,\,n\times\dot\gamma\}$</span> 是 <span class="mx">$T_{\gamma}S$</span> 中 <span class="mx">$\dot\gamma^{\perp}$</span> 的一组单位正交基（这里 <span class="mx">$\dot\gamma^{\perp}$</span> 指 <span class="mx">$\mathbb{R}^{3}$</span> 中与 <span class="mx">$\dot\gamma$</span> 正交的二维空间）。 <strong>分解。</strong> 因此</p><div class="mx mx-d">$$\ddot\gamma = \langle \ddot\gamma,n\rangle n+\langle \ddot\gamma,n\times\dot\gamma\rangle\,(n\times\dot\gamma) = \kappa_{n}n+k_{g}\,(n\times\dot\gamma).$$</div><p>两个系数：第一个就是法曲率 <span class="mx">$\kappa_{n} = \langle \ddot\gamma,n\rangle$</span>，而 <span class="mx">$\langle \ddot\gamma,n\rangle = -\langle \dot\gamma,\mathrm{d}n(\dot\gamma)\rangle = \mathrm{II}(\dot\gamma,\dot\gamma)$</span> 由 <span class="mx">$\langle \dot\gamma,n\rangle\equiv0$</span> 求导得到；</p><p>第二个正是测地曲率的定义。 <strong>取模长。</strong> 两项正交，故</p><div class="mx mx-d">$$\kappa^{2} = |\ddot\gamma|^{2} = \kappa_{n}^{2}+k_{g}^{2}. \quad\blacksquare$$</div></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.curvature-split">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.curvature-split.html#e-imp.curvature-split">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.curvature-split.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

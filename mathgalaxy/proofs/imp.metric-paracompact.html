@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.metric-paracompact · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：距离空间 ⟹ 仿紧空间。骨架（Stone 定理：距离空间都仿紧；完整证明属一般拓扑的标准定理，这里给结构与关键构造）。 设 (X, d) 是距离空间， U 是开覆盖。分三步： 第 1 步（造 σ -离散加细）：对…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.metric-paracompact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解</a><span class="sep">›</span><span aria-current="page">imp.metric-paracompact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.metric-paracompact</code> · <span class="sk">skeleton</span></p>
+  <h1><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/def.paracompact.html">仿紧空间</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/def.paracompact.html">仿紧空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-space.html">距离空间</a> <span class="an-en" lang="en">Metric space</span> <code>def.metric-space</code>
+  <div class="an-stm"><p><strong>距离空间</strong>是一对 (X, d)：<span class="mx">$X$</span> 是集合，<span class="mx">$d : X \times X \to [0, +\infty )$</span> 是 <span class="mx">$X$</span> 上的<strong>距离</strong>，满足</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.paracompact.html">仿紧空间</a> <span class="an-en" lang="en">Paracompact Space</span> <code>def.paracompact</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>仿紧的</strong>，如果它的<strong>每个开覆盖都有局部有限的开加细</strong>：对每个开覆盖 <span class="mx">$\mathcal{U}$</span>，都存在开覆盖 <span class="mx">$\mathcal{V}$</span>，使</p><div class="mx mx-d">$$\mathcal{V}\ \text{refines}\ \mathcal{U}\quad\text{and}\quad \mathcal{V}\ \text{is locally finite}.$$</div><p>⚠️ <strong>约定</strong>：本图<strong>不</strong>把 Hausdorff 并进「仿紧」的定义（有些书并进去）。需要分离性时一律显式写「仿紧 Hausdorff」。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>骨架</strong>（Stone 定理：距离空间都仿紧；完整证明属一般拓扑的标准定理，这里给结构与关键构造）。</p><p>设 <span class="mx">$(X, d)$</span> 是距离空间，<span class="mx">$\mathcal{U}$</span> 是开覆盖。分三步：</p><p><strong>第 1 步（造 <span class="mx">$\sigma$</span>-离散加细）</strong>：对每个 <span class="mx">$n \ge 1$</span>，取极大的「<span class="mx">$2^{-n}$</span>-分离」子集 <span class="mx">$S_{n} \subseteq X$</span>（任意两点距离 <span class="mx">$\ge 2^{-n}$</span>；用 Zorn 引理或超限递归取极大）。由极大性，球族</p><div class="mx mx-d">$$\mathcal{B}_{n} := \bigl\{\, B(s, 2^{-n}) : s \in S_{n} \,\bigr\}$$</div><p>覆盖 <span class="mx">$X$</span>（否则可再加一点，与极大性矛盾）。</p><p><strong>半径要减半</strong>：中心相距 <span class="mx">$\ge 2^{-n}$</span> 只保证<strong>半径 <span class="mx">$2^{-n-1}$</span></strong> 的球两两不交（两球交于 <span class="mx">$z$</span> 会给出 <span class="mx">$d(x,y) \le d(x,z)+d(z,y) &lt; 2\cdot 2^{-n-1} = 2^{-n}$</span>，矛盾）；半径 <span class="mx">$2^{-n}$</span> 那族只负责<strong>覆盖</strong>。下面说的「离散族」指的都是减半后的 <span class="mx">$\bigl\{, B(s,2^{-n-1}):s\in S_{n},\bigr\}$</span>；</p><p><span class="mx">$\bigcup_{n}\mathcal{B}_{n}$</span> 是 <span class="mx">$\sigma$</span>-离散族。</p><p><strong>第 2 步（<span class="mx">$\sigma$</span>-离散 <span class="mx">$\implies$</span> 局部有限）</strong>：对一个固定点 <span class="mx">$x$</span>，<span class="mx">$B(x, 2^{-n})$</span> 只与 <span class="mx">$S_{n}$</span> 中有限多个点相交（它们两两相距 <span class="mx">$\ge 2^{-n}$</span>，而都落在 <span class="mx">$B(x, 2^{-n+1})$</span> 里 —— 直径有限的距离空间里这样的点最多有限多个）。</p><p>于是 <span class="mx">$x$</span> 的一个邻域只碰到 <span class="mx">$\mathcal{B}_{n}$</span> 中有限多个成员 ✓。</p><p><strong>第 3 步（贴回覆盖）</strong>：把 <span class="mx">$\mathcal{B}_{n}$</span> 的每个球 <span class="mx">$B(s, 2^{-n})$</span> 换成「<span class="mx">$s$</span> 所在的某个 <span class="mx">$U \in \mathcal{U}$</span>」，并对 <span class="mx">$n$</span> 用 <span class="mx">$\sigma$</span>-离散 <span class="mx">$\implies$</span> 由 Stone 的加细定理（<span class="mx">$\sigma$</span>-离散族可加细进任意开覆盖）得到 <span class="mx">$\mathcal{U}$</span> 的局部有限开加细。</p><p>于是 <span class="mx">$X$</span> 仿紧 ✓。</p><p>∎</p><p>⛔ <strong>这条不能靠「度量 <span class="mx">$\implies$</span> 正规」绕过去</strong>：正规<strong>不</strong>蕴含仿紧（Sorgenfrey 直线正规、仿紧，但存在正规而不仿紧的空间）。所以度量 <span class="mx">$\implies$</span> 仿紧是一条<strong>独立</strong>的定理，不是分离公理的推论。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>骨架：只给 Stone 定理的三步构造，局部有限加细的逐项验证未展开；与 <code>imp.metric-paracompact-b5</code> 是同一概念的两条并行骨架。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.metric-paracompact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.paracompact.html#e-imp.metric-paracompact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.paracompact.html#proofs">仿紧与单位分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.metric-paracompact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

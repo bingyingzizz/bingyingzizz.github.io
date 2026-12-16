@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>p 进整数的单位 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：p 进整数的单位闭球刻画 + p 进完备化的域结构及绝对值延拓 + p 进整数构成子环 ⟹ p 进整数的单位。由闭单位球判据，若 x 为 mathbb Zp 单位，则 |x|p,|x^-1|p≤1 ，且两者乘积为1，故 |x|p=1 。若 |x|p=1 ，则 x≠0 ，且 |x^-…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-p-adic-units.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-p-adic-units</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-p-adic-units</code></p>
+  <h1>p 进整数的单位</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.p-adic-integer-ball.html">p 进整数的单位闭球刻画</a> <span class="op">+</span> <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="op">+</span> <a href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a> <span class="op">⟹</span> <a href="../nodes/cor.p-adic-units.html">p 进整数的单位</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.p-adic-integer-ball.html">p 进整数的单位闭球刻画</a> <span class="an-en" lang="en">P-adic integers as the closed unit ball</span> <code>prop.p-adic-integer-ball</code>
+  <div class="an-stm"><p>对于延拓到 <span class="mx">$\mathbb Q_p$</span> 的 <span class="mx">$p$</span> 进绝对值，有 <span class="mx">$\mathbb Z_p=\{x\in\mathbb Q_p:|x|_p\le1\}$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="an-en" lang="en">Field structure and absolute value on the p-adic completion</span> <code>thm.p-adic-completion</code>
+  <div class="an-stm"><p><span class="mx">$\mathbb Q$</span> 关于 <span class="mx">$d_p(x,y)=|x-y|_p$</span> 的度量完备化具有唯一延拓有理数域运算的拓扑域结构，<span class="mx">$p$</span> 进绝对值延拓为乘法非 Archimedes 绝对值。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.p-adic-integers-ring.html">p 进整数构成子环</a> <span class="an-en" lang="en">The p-adic integers form a subring</span> <code>prop.p-adic-integers-ring</code>
+  <div class="an-stm"><p><span class="mx">$\mathbb Z_p$</span> 是 <span class="mx">$\mathbb Q_p$</span> 的含幺子环，因而是整环。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.p-adic-units.html">p 进整数的单位</a> <span class="an-en" lang="en">Units of the p-adic integers</span> <code>cor.p-adic-units</code>
+  <div class="an-stm"><p><span class="mx">$\mathbb Z_p^\times=\{x\in\mathbb Q_p:|x|_p=1\}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由闭单位球判据，若 <span class="mx">$x$</span> 为 <span class="mx">$\mathbb Z_p$</span> 单位，则 <span class="mx">$|x|_p,|x^{-1}|_p\le1$</span>，且两者乘积为1，故 <span class="mx">$|x|_p=1$</span>。若 <span class="mx">$|x|_p=1$</span>，则 <span class="mx">$x\ne0$</span>，且 <span class="mx">$|x^{-1}|_p=1$</span>，所以两者均在 <span class="mx">$\mathbb Z_p$</span> 中，<span class="mx">$x$</span> 为单位。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-p-adic-units">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.p-adic-units.html#e-imp.mg4h1-p-adic-units">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-p-adic-units.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

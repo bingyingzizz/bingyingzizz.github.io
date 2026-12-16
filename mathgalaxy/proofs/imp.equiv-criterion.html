@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全忠实 本质满 范畴等价 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：忠实 / 满 / 全忠实 + 本质满 ⟹ 范畴等价。（ ⟸ ） 设 F : C → C' 全忠实且本质满，要造出 G 与自然同构。 本质满给出：对每个 X' ∈ C' 都能挑一个 A ∈ C 与同构 ηX' : F(A) → X' 。用选择公理把这些选择一次做完，定义 G(X')…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.equiv-criterion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.functor.html#proofs">函子与自然变换</a><span class="sep">›</span><span aria-current="page">imp.equiv-criterion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.equiv-criterion</code></p>
+  <h1>全忠实 <span class="mx">$+$</span> 本质满 <span class="mx">$\implies$</span> 范畴等价</h1>
+  <p class="pf-rel big"><a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="op">+</span> <a href="../nodes/def.essentially-surjective.html">本质满</a> <span class="op">⟹</span> <a href="../nodes/def.cat-equivalence.html">范畴等价</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ff-faithful.html">忠实 / 满 / 全忠实</a> <span class="an-en" lang="en">Faithful, full and fully faithful functor</span> <code>def.ff-faithful</code>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 对每一对对象 <span class="mx">$X, Y$</span> 给出一个映射</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(X, Y) \longrightarrow \operatorname{Hom}_{\mathcal{C}'}(F(X), F(Y)), \qquad f \mapsto F(f)$$</div><p>按这个映射的性质来命名：</p><ul><li><strong>忠实</strong>（faithful）：每个这样的映射都是单射；</li><li><strong>满</strong>（full）：每个这样的映射都是满射；</li><li><strong>全忠实</strong>（fully faithful）：每个这样的映射都是双射。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.essentially-surjective.html">本质满</a> <span class="an-en" lang="en">Essentially surjective</span> <code>def.essentially-surjective</code>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 叫<strong>本质满</strong>，如果对 <span class="mx">$\mathcal{C}'$</span> 的每个对象 <span class="mx">$X'$</span>，都存在 <span class="mx">$\mathcal{C}$</span> 中的对象 <span class="mx">$X$</span> 使</p><div class="mx mx-d">$$F(X) \cong X'$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cat-equivalence.html">范畴等价</a> <span class="an-en" lang="en">Equivalence of categories</span> <code>def.cat-equivalence</code>
+  <div class="an-stm"><p>函子 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 叫<strong>范畴等价</strong>，如果存在函子 <span class="mx">$G : \mathcal{C}' \to \mathcal{C}$</span> 与自然同构</p><div class="mx mx-d">$$F \circ G \cong 1_{\mathcal{C}'}, \qquad G \circ F \cong 1_{\mathcal{C}}$$</div><p>这时记 <span class="mx">$\mathcal{C} \simeq \mathcal{C}'$</span>。</p><p>若把两个 <span class="mx">$\cong$</span> 加强成等号 <span class="mx">$F \circ G = 1_{\mathcal{C}'}$</span>、<span class="mx">$G \circ F = 1_{\mathcal{C}}$</span>，则叫<strong>范畴同构</strong>，记 <span class="mx">$\mathcal{C} \cong \mathcal{C}'$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（<span class="mx">$\Longleftarrow$</span>）</strong> 设 <span class="mx">$F : \mathcal{C} \to \mathcal{C}'$</span> 全忠实且本质满，要造出 <span class="mx">$G$</span> 与自然同构。</p><p>本质满给出：对每个 <span class="mx">$X' \in \mathcal{C}'$</span> 都能挑一个 <span class="mx">$A \in \mathcal{C}$</span> 与同构 <span class="mx">$\eta_{X'} : F(A) \to X'$</span>。用选择公理把这些选择一次做完，定义 <span class="mx">$G(X') = A$</span>。</p><p>再定义 <span class="mx">$G$</span> 在态射上的作用。给定 <span class="mx">$f' : X' \to Y'$</span>，先把它拉回到 <span class="mx">$G(X')$</span> 与 <span class="mx">$G(Y')$</span> 之间：</p><div class="mx mx-d">$$g = \eta_{Y'}^{-1} \circ f' \circ \eta_{X'} : F(G(X')) \to F(G(Y'))$$</div><p>由 <span class="mx">$F$</span> 全忠实，<span class="mx">$\operatorname{Hom}(G(X'), G(Y')) \to \operatorname{Hom}(F G(X'), F G(Y'))$</span> 是双射，所以存在<strong>唯一</strong>的 <span class="mx">$G(f')$</span> 使 <span class="mx">$F(G(f')) = g$</span>。</p><p>这个唯一性是关键：它让 <span class="mx">$G$</span> 自动保持复合与单位（两边都取 <span class="mx">$F$</span> 之后相等，再用忠实性拉回来）。</p><p>于是 <span class="mx">$G$</span> 是函子，且 <span class="mx">$\eta : F \circ G \implies 1_{\mathcal{C}'}$</span> 是自然同构。</p><p>另一半 <span class="mx">$G \circ F \cong 1_{\mathcal{C}}$</span> 同法：令 <span class="mx">$\theta = F^{-1}(\eta_{F(\cdot)})$</span>，交换性由 <span class="mx">$F$</span> 保持复合、而 <span class="mx">$F^{-1}$</span> 也跟着保持交换图逐块验证。∎</p><p><strong>（<span class="mx">$\Longrightarrow$</span>）</strong> 设 <span class="mx">$F$</span> 是等价，取 <span class="mx">$G$</span> 与自然同构 <span class="mx">$\beta : G \circ F \implies 1_{\mathcal{C}}$</span>。</p><p><strong>忠实</strong>：设 <span class="mx">$f, g : A \to B$</span> 且 <span class="mx">$F(f) = F(g)$</span>。<span class="mx">$\beta$</span> 的自然是说下面两个方块交换：</p><div class="mx mx-d">$$\beta_B \circ G F(f) = f \circ \beta_A, \qquad \beta_B \circ G F(g) = g \circ \beta_A$$</div><p>左边两式相等（因为 <span class="mx">$F(f) = F(g)$</span>），于是 <span class="mx">$f \circ \beta_A = g \circ \beta_A$</span>；<span class="mx">$\beta_A$</span> 可逆，两边右乘 <span class="mx">$\beta_A^{-1}$</span> 得 <span class="mx">$f = g$</span>。</p><p><strong>满</strong>：设 <span class="mx">$h : F(A) \to F(B)$</span>。先把 <span class="mx">$h$</span> 沿 <span class="mx">$G$</span> 送过去，再用 <span class="mx">$\beta$</span> 接回来，得到 <span class="mx">$\mathcal{C}$</span> 中的态射</p><div class="mx mx-d">$$f = \beta_B \circ G(h) \circ \beta_A^{-1} : A \to B$$</div><p>由 <span class="mx">$\beta$</span> 的交换性，<span class="mx">$G F(f) = G(h)$</span>；再用 <span class="mx">$F$</span> 保持复合，把两边送回 <span class="mx">$F(A) \to F(B)$</span>：<span class="mx">$F(f) = h$</span>。</p><p><strong>本质满</strong>见「定义」处的注解：等价的两个范畴之间对象差一个同构，这正是 <span class="mx">$F$</span> 本质满。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条把「范畴等价」这件看起来要靠造函子的事，换成了两个<strong>可以逐点检查</strong>的条件：Hom 集上双射 + 对象层差一个同构。实际用的时候几乎都走这一条。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.equiv-criterion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.cat-equivalence.html#e-imp.equiv-criterion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.functor.html#proofs">函子与自然变换 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.equiv-criterion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

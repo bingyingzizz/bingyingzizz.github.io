@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>零集 完备化 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：零集与完备 ⟹ 完备化定理。设 (X, M, μ ) 是测度空间， M = { E ∪ F : E ∈ M, F ⊆ N 对某个零集 N }。 ① M 是 σ 代数。 含 X （ X ∈ M ）。 对可数并： ⋃ (Ej ∪ Fj) = (⋃ Ej) ∪ (⋃ Fj) ，而 ⋃ F…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.completion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.completion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.completion</code></p>
+  <h1>零集 <span class="mx">$\implies$</span> 完备化</h1>
+  <p class="pf-rel big"><a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">⟹</span> <a href="../nodes/thm.completion.html">完备化定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.null-set.html">零集与完备</a> <span class="an-en" lang="en">Null set</span> <code>def.null-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间，<span class="mx">$E \in \mathcal{M}$</span>。</p><p>若 <span class="mx">$\mu(E) = 0$</span>，则称 <span class="mx">$E$</span> 是 <strong><span class="mx">$\mu$</span>零集</strong>（<span class="mx">$\mu -null set$</span>）。</p><p>若<strong>零集的每个子集都可测</strong>：</p><div class="mx mx-d">$$\forall E \in \mathcal{M}, \forall F \subseteq E : \mu(E) = 0 \implies F \in \mathcal{M}$$</div><p>则称 <span class="mx">$\mu$</span>（或这个测度空间）<strong>完备</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.completion.html">完备化定理</a> <span class="an-en" lang="en">Completion</span> <code>thm.completion</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间。令</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间，<span class="mx">$\bar{\mathcal{M}} = \{ E \cup F : E \in \mathcal{M}, F \subseteq N$</span> 对某个零集 N }。</p><p><strong>① <span class="mx">$\bar{\mathcal{M}}$</span> 是 <span class="mx">$\sigma$</span>代数。</strong> 含 <span class="mx">$X$</span>（<span class="mx">$X \in \mathcal{M}$</span>）。</p><p>对可数并：<span class="mx">$\bigcup (E_{j} \cup F_{j}) = (\bigcup E_{j}) \cup (\bigcup F_{j})$</span>，而 <span class="mx">$\bigcup F_{j} \subseteq \bigcup N_{j}$</span> 是零集。</p><p>对补：<span class="mx">$E \cup F$</span> 的补是</p><div class="mx mx-d">$$(E \cup F)^c = (E^c \cap N^c) \cup (E^c \cap N \setminus F)$$</div><p>第一块属于 <span class="mx">$\mathcal{M}$</span>，第二块含在零集 <span class="mx">$N$</span> 里，故属于 <span class="mx">$\bar{\mathcal{M}}$</span> 的形状。</p><p><strong>② <span class="mx">$\bar{\mu}$</span> 良定义。</strong> 设 <span class="mx">$E_{1} \cup F_{1} = E_{2} \cup F_{2}$</span> 且 <span class="mx">$F_{i} \subseteq N_{i}$</span>（零集）。</p><p>由 <span class="mx">$E_{1} \subseteq E_{2} \cup N_{2}$</span> 得 <span class="mx">$\mu (E_{1}) \le \mu (E_{2}) + 0$</span>，反向同理，故 <span class="mx">$\mu (E_{1}) = \mu (E_{2})$</span>。</p><p><strong>③ <span class="mx">$\bar{\mu}$</span> 是测度。</strong> 把 <span class="mx">$\mathcal{N}$</span> 中集合的子集归入「零的一部分」后，可数可加性与 <span class="mx">$\mu$</span> 上的逐一对应（<span class="mx">$E_{j}$</span> 部分可数可加、<span class="mx">$F_{j}$</span> 部分含于零集）。</p><p><strong>④ 完备。</strong> 若 <span class="mx">$\bar{\mu}(E \cup F) = 0$</span>，则 <span class="mx">$\mu (E) = 0$</span>，于是 <span class="mx">$E \cup F \subseteq E \cup N$</span> 是零集的子集 —— 按 <span class="mx">$\bar{\mathcal{M}}$</span> 的定义它当然还在 <span class="mx">$\bar{\mathcal{M}}$</span> 里，即：<strong><span class="mx">$\bar{\mathcal{M}}$</span> 中每个零集的子集都可测</strong>。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.completion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.completion.html#e-imp.completion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.completion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

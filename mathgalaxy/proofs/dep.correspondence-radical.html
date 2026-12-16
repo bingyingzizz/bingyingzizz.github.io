@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>dep.correspondence-radical · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：伽罗瓦基本定理 + 可解性对子群与商群封闭 ⟹ 根式可解 与 伽罗瓦群可解。设 G=Gal(K/F) 。① 根式塔 F=F0⊂⋯⊂ Fm=E （ αi^ni∈ Fi-1 ）经伽罗瓦对应 E↦Gal(K/E) 给出群链 G=G0⊃⋯⊃ Gm=1 ，且 Gi-1/Gi≅Gal(Fi/F…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.correspondence-radical.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.galois.html#proofs">Galois 理论</a><span class="sep">›</span><span aria-current="page">dep.correspondence-radical</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.correspondence-radical</code></p>
+  <h1><a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a> <span class="op">+</span> <a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> <span class="op">⟹</span> <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a> <span class="op">+</span> <a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> <span class="op">⟹</span> <a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.galois-correspondence.html">伽罗瓦基本定理</a> <span class="an-en" lang="en">Fundamental theorem of Galois theory</span> <code>thm.galois-correspondence</code>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 是<strong>有限伽罗瓦扩张</strong>，<span class="mx">$G = \operatorname{Gal}(K/F)$</span>。则</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.solvable-quotients.html">可解性对子群与商群封闭</a> <span class="an-en" lang="en">Solvability passes to subgroups and quotients</span> <code>thm.solvable-quotients</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群。</p><p><strong>（a）子群</strong>：若 <span class="mx">$G$</span> 可解、<span class="mx">$H \le G$</span>，则 <span class="mx">$H$</span> 可解。</p><p><strong>（b）商群</strong>：若 <span class="mx">$G$</span> 可解、<span class="mx">$N \trianglelefteq G$</span>，则 <span class="mx">$G/N$</span> 可解。</p><p><strong>（c）扩张</strong>：若 <span class="mx">$N \trianglelefteq G$</span>，<span class="mx">$N$</span> 可解且 <span class="mx">$G/N$</span> 可解，则 <span class="mx">$G$</span> 可解。</p><p>（(a)(b) 说的是「可解性向下传」，(c) 说的是「可解性沿正规扩张向上传」。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.radical-solvable.html">根式可解 与 伽罗瓦群可解</a> <span class="an-en" lang="en">Solvable by radicals</span> <code>thm.radical-solvable</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是<strong>特征 0</strong> 的域，<span class="mx">$f \in F[x]$</span> 非零，<span class="mx">$K$</span> 是 <span class="mx">$f$</span> 的分裂域。则</p><p><span class="mx">$f$</span> 的根可以用<strong>根式</strong>（四则运算与开 <span class="mx">$n$</span> 次方）从 <span class="mx">$F$</span> 的元素表示出来 <span class="mx">$\iff$</span> <span class="mx">$\operatorname{Gal}(K/F)$</span> 是<strong>可解群</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$G=\operatorname{Gal}(K/F)$</span>。① 根式塔 <span class="mx">$F=F_{0}\subset\cdots\subset F_{m}=E$</span>（<span class="mx">$\alpha_{i}^{n_{i}}\in F_{i-1}$</span>）经伽罗瓦对应 <span class="mx">$E\mapsto\operatorname{Gal}(K/E)$</span> 给出群链 <span class="mx">$G=G_{0}\supset\cdots\supset G_{m}=1$</span>，且 <span class="mx">$G_{i-1}/G_{i}\cong\operatorname{Gal}(F_{i}/F_{i-1})$</span> 循环；② 于是 <span class="mx">$G$</span> 有交换商组成的正规列，由可解群对商封闭（<a class="pn-xlink" data-xlink="thm.solvable-quotients" href="#" title="thm.solvable-quotients">可解性对子群与商群封闭</a>）得 <span class="mx">$G$</span> 可解。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「根式塔 <span class="mx">$\leftrightarrow$</span> 群塔」的翻译<strong>全靠基本定理</strong>：每添加一次开方对应一个循环扩张，域塔对应子群链、正规性对应正规子群，于是域的可解性变成群的可解性。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.correspondence-radical">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.radical-solvable.html#e-dep.correspondence-radical">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.galois.html#proofs">Galois 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.correspondence-radical.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

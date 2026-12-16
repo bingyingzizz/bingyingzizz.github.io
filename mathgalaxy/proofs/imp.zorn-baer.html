@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zorn 引理：Baer 判据的极大延拓 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Zorn 引理 ⟹ 内射的理想判据。设 R 是含幺环、 I 是左 R -模，且满足 Baer 条件：对每个左理想 J ⊆ R 与每个 R -线性映射 h : J → I ，存在 x ∈ I 使 h(r) = rx 对一切 r ∈ J 成立。要证 I 内射。 第一步：化归。 按定义…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.zorn-baer.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.injective.html#proofs">内射模与可除群</a><span class="sep">›</span><span aria-current="page">imp.zorn-baer</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.zorn-baer</code></p>
+  <h1>Zorn 引理：Baer 判据的极大延拓</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.baer-criterion.html">内射的理想判据</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="an-en" lang="en">Zorn's Lemma</span> <code>lem.zorn</code>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<strong>非空</strong>偏序集。若 <span class="mx">$P$</span> 的每个链在 <span class="mx">$P$</span> 中都有上界，则 <span class="mx">$P$</span> 有<strong>极大元</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> <span class="an-en" lang="en">Baer's Criterion</span> <code>thm.baer-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模。则 <span class="mx">$I$</span> <strong>内射</strong>当且仅当：对每个<strong>左理想</strong> <span class="mx">$J \subseteq R$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$f : J \to I$</span>，都存在 <span class="mx">$x \in I$</span> 使</p><div class="mx mx-d">$$f(a) = a x \qquad (\forall a \in J),$$</div><p>即 <span class="mx">$f$</span> 总能延拓成 <span class="mx">$R \to I$</span>、<span class="mx">$1 \mapsto x$</span>。</p><p>也就是说：检验内射性时，「<span class="mx">$A \rightarrowtail B$</span>」可以只取「理想含入 <span class="mx">$J \rightarrowtail R$</span>」。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$R$</span> 是含幺环、<span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模，且满足 <strong>Baer 条件</strong>：对每个左理想 <span class="mx">$J \subseteq R$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$h : J \to I$</span>，存在 <span class="mx">$x \in I$</span> 使 <span class="mx">$h(r) = rx$</span> 对一切 <span class="mx">$r \in J$</span> 成立。要证 <span class="mx">$I$</span> 内射。</p><p><strong>第一步：化归。</strong> 按定义，<span class="mx">$I$</span> 内射 <span class="mx">$\iff$</span> 对每个单射 <span class="mx">$A \hookrightarrow B$</span> 与每个 <span class="mx">$R$</span>-线性 <span class="mx">$f : A \to I$</span>，存在 <span class="mx">$R$</span>-线性 <span class="mx">$f_{1} : B \to I$</span> 使 <span class="mx">$f_{1}|_{A} = f$</span>。所以只需对任意包含 <span class="mx">$A \subseteq B$</span> 与任意 <span class="mx">$f : A \to I$</span> 造出到 <span class="mx">$B$</span> 的延拓。</p><p><strong>第二步：Zorn 取极大延拓。</strong> 令</p><div class="mx mx-d">$$\mathcal{S} := \{\, (C, g) : A \subseteq C \subseteq B,\ g : C \to I\ \text{是 } R\text{-线性映射且 } g|_{A} = f \,\},$$</div><p>按 <span class="mx">$(C, g) \le (C', g') \iff C \subseteq C'$</span> 且 <span class="mx">$g'|_{C} = g$</span> 排序。<span class="mx">$\mathcal{S} \ne \emptyset$</span>（含 <span class="mx">$(A, f)$</span>）。任一链 <span class="mx">$\{(C_{\alpha}, g_{\alpha})\}$</span> 有上界：令 <span class="mx">$C^{*} := \bigcup_{\alpha} C_{\alpha}$</span>、<span class="mx">$g^{*}(c) := g_{\alpha}(c)$</span>（<span class="mx">$c \in C_{\alpha}$</span>）。良定义：若 <span class="mx">$c \in C_{\alpha} \cap C_{\beta}$</span>，链中必有 <span class="mx">$C_{\alpha} \subseteq C_{\beta}$</span> 或反之，而两个延拓在交集上一致。<span class="mx">$g^{*}$</span> 是 <span class="mx">$R$</span>-线性的（运算落在链中某个成员上验证），且 <span class="mx">$g^{*}|_{A} = f$</span>，故 <span class="mx">$(C^{*}, g^{*})$</span> 是上界。由 <strong>Zorn 引理</strong> 取极大元 <span class="mx">$(A_{0}, f_{0})$</span>。</p><p><strong>第三步：极大元定义在整个 <span class="mx">$B$</span> 上。</strong> 反设 <span class="mx">$A_{0} \ne B$</span>，取 <span class="mx">$b \in B \setminus A_{0}$</span>，令</p><div class="mx mx-d">$$J := \{\, r \in R : rb \in A_{0} \,\}, \qquad h : J \to I,\quad h(r) := f_{0}(rb).$$</div><p><span class="mx">$J$</span> 是左理想：<span class="mx">$0 \in J$</span>；<span class="mx">$r, r' \in J$</span> 时 <span class="mx">$(r - r')b = rb - r'b \in A_{0}$</span>；<span class="mx">$s \in R$</span> 时 <span class="mx">$(sr)b = s(rb) \in A_{0}$</span>。<span class="mx">$h$</span> 良定义（<span class="mx">$rb \in A_{0}$</span>）且 <span class="mx">$R$</span>-线性：<span class="mx">$h(r + r') = h(r) + h(r')$</span>、<span class="mx">$h(sr) = f_{0}(srb) = s f_{0}(rb) = s h(r)$</span>。</p><p><strong>第四步：用 Baer 条件跳一步。</strong> 由假设，存在 <span class="mx">$x \in I$</span> 使 <span class="mx">$h(r) = rx$</span>（<span class="mx">$\forall r \in J$</span>）。令 <span class="mx">$A_{1} := A_{0} + Rb = \{\, a + rb : a \in A_{0},\ r \in R \,\}$</span>（<span class="mx">$B$</span> 的 <span class="mx">$R$</span>-子模），定义</p><div class="mx mx-d">$$f_{1} : A_{1} \to I,\qquad f_{1}(a + rb) := f_{0}(a) + rx.$$</div><p><strong>良定义</strong>：若 <span class="mx">$a + rb = a' + r'b$</span>，则 <span class="mx">$(r - r')b = a' - a \in A_{0}$</span>，故 <span class="mx">$r - r' \in J$</span>，于是</p><div class="mx mx-d">$$rx - r'x = (r - r')x = h(r - r') = f_{0}((r - r')b) = f_{0}(a' - a) = f_{0}(a') - f_{0}(a),$$</div><p>即 <span class="mx">$f_{0}(a) + rx = f_{0}(a') + r'x$</span> ✓。<strong><span class="mx">$R$</span>-线性</strong>：<span class="mx">$f_{1}(s(a + rb)) = f_{0}(sa) + (sr)x = s f_{0}(a) + s(rx) = s f_{1}(a + rb)$</span>，加法同理 ✓。又 <span class="mx">$f_{1}|_{A_{0}} = f_{0}$</span>（取 <span class="mx">$r = 0$</span>），故 <span class="mx">$(A_{1}, f_{1}) \in \mathcal{S}$</span> 严格大于 <span class="mx">$(A_{0}, f_{0})$</span> —— 与极大性矛盾。</p><p>所以 <span class="mx">$A_{0} = B$</span>，<span class="mx">$f_{0}$</span> 就是 <span class="mx">$f$</span> 到 <span class="mx">$B$</span> 的延拓。由于 <span class="mx">$A \hookrightarrow B$</span> 与 <span class="mx">$f$</span> 任意，<span class="mx">$I$</span> 内射 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.zorn-baer">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.baer-criterion.html#e-imp.zorn-baer">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.injective.html#proofs">内射模与可除群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.zorn-baer.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

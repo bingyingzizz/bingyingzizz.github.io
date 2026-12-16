@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stolz–Cesàro 定理的证明（ 与 ） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：数列极限 ⟹ Stolz–Cesàro 定理。0/0 型：设 yn0 、 yndownarrow0 、 xn→0 ，且 Δ xn/Δ yn→ L （ Δ un=un+1-un ， Δ yn&lt;0 ）。对 Nn 有 (xn)/(yn)=frac∑k=n^N-1Δ xk+xN∑k=n^N…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.stolz-cesaro.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real.html#proofs">实数与极限</a><span class="sep">›</span><span aria-current="page">imp.stolz-cesaro</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.stolz-cesaro</code></p>
+  <h1>Stolz–Cesàro 定理的证明（<span class="mx">$0/0$</span> 与 <span class="mx">$\infty/\infty$</span>）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.sequence-limit.html">数列极限</a> <span class="op">⟹</span> <a href="../nodes/thm.stolz-cesaro.html">Stolz–Cesàro 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sequence-limit.html">数列极限</a> <span class="an-en" lang="en">Limit of a sequence</span> <code>def.sequence-limit</code>
+  <div class="an-stm"><p>数列 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span> <strong>收敛到</strong> <span class="mx">$x$</span>（记 <span class="mx">$x_n \to x$</span> 或 <span class="mx">$\lim_{n \to \infty} x_n = x$</span>），当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0, \exists N, \forall n \ge N : |x_n - x| &lt; \varepsilon$$</div><p>即：不管给出多小的 <span class="mx">$\varepsilon$</span>，从某一项之后，所有项都落在 <span class="mx">$x$</span> 的 <span class="mx">$\varepsilon$</span> 邻域里。</p><p>不收敛的数列叫<strong>发散</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.stolz-cesaro.html">Stolz–Cesàro 定理</a> <span class="an-en" lang="en">Stolz–Cesàro theorem</span> <code>thm.stolz-cesaro</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{x_n\}$</span>、<span class="mx">$\{y_n\}$</span> 是实数列，<span class="mx">$y_n$</span> 严格单调。</p><ul><li><strong><span class="mx">$0/0$</span> 型</strong>：若 <span class="mx">$x_n \to 0$</span>、<span class="mx">$y_n \to 0$</span>，且</li></ul><div class="mx mx-d">$$\lim_{n \to \infty} \frac{x_{n+1} - x_n}{y_{n+1} - y_n} = L,$$</div><p>则 <span class="mx">$\dfrac{x_n}{y_n} \to L$</span>。</p><ul><li><strong><span class="mx">$*/\infty$</span> 型</strong>：若 <span class="mx">$y_n$</span> 严格递增且 <span class="mx">$y_n \to +\infty$</span>，同样条件成立时 <span class="mx">$\dfrac{x_n}{y_n} \to L$</span>。</li></ul><p>这里 <span class="mx">$L$</span> 可以是有限实数，也可以是 <span class="mx">$\pm\infty$</span>（按扩展实数理解）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><span class="mx">$0/0$</span> 型</strong>：设 <span class="mx">$y_n&gt;0$</span>、<span class="mx">$y_n\downarrow0$</span>、<span class="mx">$x_n\to0$</span>，且 <span class="mx">$\Delta x_n/\Delta y_n\to L$</span>（<span class="mx">$\Delta u_n=u_{n+1}-u_n$</span>，<span class="mx">$\Delta y_n&lt;0$</span>）。对 <span class="mx">$N&gt;n$</span> 有</p><div class="mx mx-d">$$\frac{x_n}{y_n}=\frac{\sum_{k=n}^{N-1}\Delta x_k+x_N}{\sum_{k=n}^{N-1}\Delta y_k+y_N}.$$</div><p>令 <span class="mx">$N\to\infty$</span>，<span class="mx">$x_N,y_N\to0$</span>，得 <span class="mx">$x_n/y_n=\sum_{k\ge n}\Delta x_k\big/\sum_{k\ge n}\Delta y_k$</span>，右端是以 <span class="mx">$-\Delta y_k$</span> 为权的加权平均。当 <span class="mx">$n\to\infty$</span> 时权重总质量 <span class="mx">$\sum_{k\ge n}-\Delta y_k=y_n\to0$</span>，且每一项 <span class="mx">$\Delta x_k/\Delta y_k\to L$</span>，故加权平均 <span class="mx">$\to L$</span>，即 <span class="mx">$x_n/y_n\to L$</span>。 <strong><span class="mx">$\infty/\infty$</span> 型</strong>：设 <span class="mx">$y_n\uparrow+\infty$</span>，<span class="mx">$\Delta x_n/\Delta y_n\to L$</span>（<span class="mx">$\Delta y_n&gt;0$</span>）。取 <span class="mx">$\varepsilon&gt;0$</span>，存在 <span class="mx">$N$</span>，当 <span class="mx">$k\ge N$</span> 时 <span class="mx">$(L-\varepsilon)\Delta y_k\le\Delta x_k\le(L+\varepsilon)\Delta y_k$</span>。对 <span class="mx">$m&gt;n\ge N$</span> 求和得</p><div class="mx mx-d">$$(L-\varepsilon)(y_m-y_n)\le x_m-x_n\le(L+\varepsilon)(y_m-y_n),$$</div><p>除以 <span class="mx">$y_m$</span> 并令 <span class="mx">$m\to\infty$</span>，得 <span class="mx">$L-\varepsilon\le\liminf x_m/y_m\le\limsup x_m/y_m\le L+\varepsilon$</span>；令 <span class="mx">$\varepsilon\to0$</span> 即得。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.stolz-cesaro">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.stolz-cesaro.html#e-imp.stolz-cesaro">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real.html#proofs">实数与极限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.stolz-cesaro.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

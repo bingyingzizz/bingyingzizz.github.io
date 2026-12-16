@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>加法与阿贝尔范畴（Additive and Abelian Categories）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="加法与阿贝尔范畴 / Additive and Abelian Categories：32 个概念。造出做同调代数的场地：预加法 / 加法范畴 → 预阿贝尔 → 阿贝尔范畴 → AB 公理 → Grothendieck 范畴。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.ab.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">加法与阿贝尔范畴</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>加法与阿贝尔范畴 <span lang="en">Additive and Abelian Categories</span></h1>
+  <p class="lede">造出做同调代数的场地：预加法 / 加法范畴 → 预阿贝尔 → 阿贝尔范畴 → AB 公理 → Grothendieck 范畴。</p>
+  <p class="at-meta"><code>hom.ab</code> · 32 个概念 concepts · 18 个证明页 proof pages ·
+    <a href="../#c=hom.ab">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.additive-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.additive-functor.html">加法函子</a><span class="an-en" lang="en">Additive functor</span><code>def.additive-functor</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是两个<strong>预加性范畴</strong>。函子 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 叫<strong>加法函子</strong>，如果对每对 <span class="mx">$M, N \in \mathcal{C}$</span>，映射</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(M, N) \longrightarrow \operatorname{Hom}_{\mathcal{D}}(F(M), F(N)), \qquad f \longmapsto F(f)$$</div><p>是<strong>阿贝尔群同态</strong>（即保加法、保 <span class="mx">$0$</span>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.pre-additive-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pre-additive-category.html">预加法范畴</a><span class="an-en" lang="en">Pre-additive category</span><code>def.pre-additive-category</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p><strong>预加法范畴</strong>（也叫 <span class="mx">$\mathbf{Ab}$</span>-范畴）是这样一个范畴 <span class="mx">$\mathcal{C}$</span>：对每对对象 <span class="mx">$M, N$</span>，态射集 <span class="mx">$\operatorname{Hom}_{\mathcal{C}}(M, N)$</span> 带有<strong>阿贝尔群</strong>结构，并且复合映射</p><div class="mx mx-d">$$\operatorname{Hom}(M, N) \times \operatorname{Hom}(N, P) \longrightarrow \operatorname{Hom}(M, P)$$</div><p>是<strong>双线性</strong>的（固定一个变量时，对另一个变量加性）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="def.additive-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.additive-category.html">加法范畴</a><span class="an-en" lang="en">Additive category</span><code>def.additive-category</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p><strong>加法范畴</strong>是满足以下两条的预加法范畴：</p><ol><li value="1">有<strong>零对象</strong>（<span class="mx">$\operatorname{End}(M) = 1$</span>，即 <span class="mx">$1_{M} = 0_{M}$</span> 的对象，见 <a class="pn-xlink" data-xlink="def.zero-object" href="#" title="def.zero-object">零对象与直和</a>）；</li><li value="2">任意两个对象有<strong>直和</strong> <span class="mx">$M = M_{1} \oplus M_{2}$</span>：存在态射 <span class="mx">$p_{k} : M \to M_{k}$</span>、<span class="mx">$i_{k} : M_{k} \to M$</span> 使 <span class="mx">$p_{1} i_{1} = 1_{M_{1}}$</span>、<span class="mx">$p_{2} i_{2} = 1_{M_{2}}$</span>、<span class="mx">$i_{1} p_{1} + i_{2} p_{2} = 1_{M}$</span>。</li></ol><p>等价地：加法范畴是「有限积与有限余积都存在、且二者重合（双积）」的预加法范畴。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pre-additive-category.html">预加法范畴</a> · <a href="../nodes/def.zero-object.html">零对象与直和</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a></p>
+</li>
+<li class="an" id="def.split-exact">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.split-exact.html">分裂短正合列</a><span class="an-en" lang="en">Split short exact sequence</span><code>def.split-exact</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>短正合列</p><div class="mx mx-d">$$0 \longrightarrow M_{1} \xrightarrow{\;i_{1}\;} M \xrightarrow{\;i_{2}\;} M_{2} \longrightarrow 0$$</div><p>叫<strong>分裂的</strong>，如果它同构于</p><div class="mx mx-d">$$0 \longrightarrow M_{1} \xrightarrow{\;\mathrm{pr}_{1}\;} M_{1} \oplus M_{2} \xrightarrow{\;\mathrm{pr}_{2}\;} M_{2} \longrightarrow 0$$</div><p>（即 <span class="mx">$i_{1}$</span> 是到直和第一个分量的含入、<span class="mx">$i_{2}$</span> 是到第二个分量的投影）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.biproduct-is-product.html">直和就是积</a> <a class="pf" href="../proofs/imp.derived-split-exact-biproduct.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.zero-object.html">零对象与直和</a></p>
+</li>
+<li class="an" id="def.enough-projectives">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.enough-projectives.html">足够多投射对象</a><span class="an-en" lang="en">Enough projectives</span><code>def.enough-projectives</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> <strong>有足够多的投射对象</strong>，如果对每个 <span class="mx">$X \in \mathcal{C}$</span>，都存在投射对象 <span class="mx">$P$</span> 与<strong>满态射</strong></p><div class="mx mx-d">$$P \twoheadrightarrow X.$$</div><p>对偶地：<strong>有足够多的内射对象</strong>，如果每个 <span class="mx">$X$</span> 都能<strong>单射</strong>进某个内射对象 <span class="mx">$X \hookrightarrow I$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.projective-object.html">投射 / 内射对象</a></p>
+</li>
+<li class="an" id="def.kernel-cokernel">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.kernel-cokernel.html">核与余核</a><span class="an-en" lang="en">Kernel and Cokernel</span><code>def.kernel-cokernel</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是（预）加法范畴，<span class="mx">$f : M \to N$</span>。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> · <a href="../nodes/def.zero-object.html">零对象与直和</a> · <a href="../nodes/def.additive-category.html">加法范畴</a></p>
+</li>
+<li class="an" id="prop.ab-limits-forgetful">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ab-limits-forgetful.html">Ab(C) 的极限</a><span class="an-en" lang="en">Limits in Categories of Abelian Group Objects</span><code>prop.ab-limits-forgetful</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{C}$</span> 有所有极限，则 <span class="mx">$\mathrm{Ab}(\mathcal{C})$</span> 也有所有极限，并且<strong>遗忘函子</strong> <span class="mx">$\mathrm{Ab}(\mathcal{C}) \to \mathcal{C}$</span> 保它们。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group.html">群</a> + <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.functor.html">函子</a> + <a href="../nodes/def.additive-category.html">加法范畴</a> <a class="pf" href="../proofs/imp.ab-limits-forgetful.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-object.html">群对象与阿贝尔群对象</a> · <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="prop.additive-iff-preserves-biproduct">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.additive-iff-preserves-biproduct.html">加法函子的刻画</a><span class="an-en" lang="en">Additive Functors Preserve Zero Objects and Biproducts</span><code>prop.additive-iff-preserves-biproduct</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是加法范畴，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 是函子。则三者等价：</p><p><span class="mx">$F$</span> <strong>加法</strong> <span class="mx">$\iff$</span> <span class="mx">$F$</span> <strong>保零对象与所有直和</strong> <span class="mx">$\iff$</span> <span class="mx">$F$</span> <strong>保所有有限积</strong> <span class="mx">$\iff$</span> <span class="mx">$F$</span> <strong>保所有有限余积</strong></p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.additive-functor.html">加法函子</a> + <a href="../nodes/def.zero-object.html">零对象与直和</a> + <a href="../nodes/def.additive-category.html">加法范畴</a> <a class="pf" href="../proofs/imp.additive-iff-preserves-biproduct.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.additive-functor.html">加法函子</a> · <a href="../nodes/def.zero-object.html">零对象与直和</a> · <a href="../nodes/def.additive-category.html">加法范畴</a></p>
+</li>
+<li class="an" id="prop.adjoint-additive">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.adjoint-additive.html">伴随函子都加法</a><span class="an-en" lang="en">Adjoints between Additive Categories Are Additive</span><code>prop.adjoint-additive</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是加法范畴，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 左伴随 <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span>（记 <span class="mx">$F \dashv G$</span>）。则 <span class="mx">$F$</span> 与 <span class="mx">$G$</span> <strong>都加法</strong>，并且伴随的双射</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}(FM, N) \;\cong\; \operatorname{Hom}_{\mathcal{C}}(M, GN)$$</div><p>是<strong>阿贝尔群</strong>的同构（对 <span class="mx">$M$</span>、<span class="mx">$N$</span> 都自然）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.adjoint.html">伴随函子</a> + <a href="../nodes/def.additive-functor.html">加法函子</a> + <a href="../nodes/def.additive-category.html">加法范畴</a> <a class="pf" href="../proofs/imp.adjoint-additive.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.additive-functor.html">加法函子</a> · <a href="../nodes/def.additive-category.html">加法范畴</a></p>
+</li>
+<li class="an" id="prop.projective-coproduct">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.projective-coproduct.html">投射对象的余积投射</a><span class="an-en" lang="en">Coproducts of Projectives Are Projective</span><code>prop.projective-coproduct</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>投射对象的<strong>余积</strong>还是投射的；对偶地，内射对象的<strong>积</strong>还是内射的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <a class="pf" href="../proofs/imp.projective-coproduct.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a></p>
+</li>
+<li class="an" id="def.pre-abelian-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pre-abelian-category.html">预阿贝尔范畴</a><span class="an-en" lang="en">Pre-abelian category</span><code>def.pre-abelian-category</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p><strong>预阿贝尔范畴</strong>是每个态射都有<strong>核</strong>与<strong>余核</strong>的加法范畴（核与余核的定义见 <a class="pn-xlink" data-xlink="def.kernel-cokernel" href="#" title="def.kernel-cokernel">核与余核</a>）。</p><p>等价地：预阿贝尔范畴是「所有有限极限与所有有限余极限都存在」的加法范畴。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.additive-category.html">加法范畴</a> · <a href="../nodes/def.kernel-cokernel.html">核与余核</a></p>
+</li>
+<li class="an" id="def.abelian-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.abelian-category.html">阿贝尔范畴</a><span class="an-en" lang="en">Abelian category</span><code>def.abelian-category</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pre-abelian-category.html">预阿贝尔范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> · <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> · <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> · <a href="../nodes/def.image.html">像 / 余像</a> · <a href="../nodes/def.cochain-complex.html">上链复形</a></p>
+</li>
+<li class="an" id="def.ab-axioms">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a><span class="an-en" lang="en">Grothendieck's AB Axioms</span><code>def.ab-axioms</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>采用本库的 AB 公理编号：AB1 为预阿贝尔，AB2 为阿贝尔；AB3 为 AB2 且有所有小余极限；AB4 为 AB3 且任意小余积正合；AB5 为 AB4 且滤过余极限正合。带星号者取相应对偶。</p><p>AB6 为 AB5 且有小积，并要求：对每个小指标集 <span class="mx">$J$</span>、各自的小滤过范畴 <span class="mx">$I_j$</span> 及函子 <span class="mx">$M_j:I_j\to\mathcal C$</span>，自然映射</p><div class="mx mx-d">$$\varinjlim_{(i_j)_j\in\prod_j I_j}\prod_{j\in J}M_j(i_j)\longrightarrow\prod_{j\in J}\varinjlim_{i_j\in I_j}M_j(i_j)$$</div><p>是同构。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/prop.filtered-exact.html">滤过余极限正合</a></p>
+</li>
+<li class="an" id="def.exact-sequence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.exact-sequence.html">一般正合列</a><span class="an-en" lang="en">Exact sequence</span><code>def.exact-sequence</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设</p><div class="mx mx-d">$$\cdots \longrightarrow M^{n-1} \xrightarrow{\ d^{n-1}\ } M^{n} \xrightarrow{\ d^{n}\ } M^{n+1} \longrightarrow \cdots$$</div><p>是阿贝尔范畴中的复形（<span class="mx">$d^{n} \circ d^{n-1} = 0$</span>）。称它在 <span class="mx">$M^{n}$</span> 处<strong>正合</strong>，如果</p><div class="mx mx-d">$$\operatorname{im}(d^{n-1}) = \ker(d^{n}).$$</div><p>处处正合的复形叫<strong>正合列</strong>。特别地，<strong>短正合列</strong></p><div class="mx mx-d">$$0 \longrightarrow M' \xrightarrow{\ f\ } M \xrightarrow{\ g\ } M'' \longrightarrow 0$$</div><p>意思是：<span class="mx">$f$</span> 是单态射、<span class="mx">$g$</span> 是满态射，且 <span class="mx">$\operatorname{im}(f) = \ker(g)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.cochain-complex.html">上链复形</a> · <a href="../nodes/def.image.html">像 / 余像</a></p>
+</li>
+<li class="an" id="prop.biproduct-is-product">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.biproduct-is-product.html">直和就是积</a><span class="an-en" lang="en">Biproducts Are Products and Coproducts</span><code>prop.biproduct-is-product</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是预加性范畴，<span class="mx">$M, M_{1}, M_{2} \in \mathcal{C}$</span>。</p><p><span class="mx">$M$</span> <strong>是 <span class="mx">$M_{1}, M_{2}$</span> 的直和</strong> <span class="mx">$\iff$</span> <span class="mx">$(M, p_{1}, p_{2})$</span> <strong>是 <span class="mx">$M_{1}, M_{2}$</span> 的积</strong></p><p>其中「直和」指存在 <span class="mx">$p_{k} : M \to M_{k}$</span>、<span class="mx">$i_{k} : M_{k} \to M$</span> 使</p><div class="mx mx-d">$$p_{1}i_{1} = 1_{M_{1}}, \qquad p_{2}i_{2} = 1_{M_{2}}, \qquad i_{1}p_{1} + i_{2}p_{2} = 1_{M}.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> + <a href="../nodes/def.product.html">积 / 余积</a> <a class="pf" href="../proofs/imp.biproduct-is-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.product.html">积 / 余积</a></p>
+</li>
+<li class="an" id="prop.generator-coproduct-epi">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.generator-coproduct-epi.html">生成元的余积刻画</a><span class="an-en" lang="en">Generators via Coproduct Epimorphisms</span><code>prop.generator-coproduct-epi</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是有余积的阿贝尔范畴、<span class="mx">$G \in \mathcal{C}$</span>。则</p><p><span class="mx">$G$</span> <strong>是生成元</strong> <span class="mx">$\iff$</span> 对每个 <span class="mx">$M \in \mathcal{C}$</span> 都存在指标集 <span class="mx">$I$</span> 与满态射</p><div class="mx mx-d">$$G^{(I)} \twoheadrightarrow M.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.generator.html">生成元集</a> + <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <a class="pf" href="../proofs/imp.generator-coproduct-epi.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.generator.html">生成元集</a> · <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a></p>
+</li>
+<li class="an" id="prop.hom-enrichment-unique">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.hom-enrichment-unique.html">预加性结构唯一</a><span class="an-en" lang="en">Uniqueness of the Abelian Group Structure on Hom</span><code>prop.hom-enrichment-unique</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是<strong>加法范畴</strong>。则使复合双线性、并与直和结构相容的 <span class="mx">$\operatorname{Hom}_{\mathcal{C}}(M,N)$</span> 的阿贝尔群结构是<strong>唯一</strong>的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> + <a href="../nodes/def.zero-object.html">零对象与直和</a> <a class="pf" href="../proofs/imp.hom-enrichment-unique.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.zero-object.html">零对象与直和</a></p>
+</li>
+<li class="an" id="prop.image-kernel-cokernel">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.image-kernel-cokernel.html">像就是余核的核</a><span class="an-en" lang="en">The Image Is the Kernel of the Cokernel</span><code>prop.image-kernel-cokernel</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是阿贝尔范畴，<span class="mx">$f : M \to N$</span>。则</p><div class="mx mx-d">$$\operatorname{im} f \;=\; \ker\bigl(N \longrightarrow \operatorname{coker} f\bigr), \qquad \operatorname{coim} f \;=\; \operatorname{coker}\bigl(\ker f \longrightarrow M\bigr).$$</div><p>特别地典范态射 <span class="mx">$\operatorname{coim} f \to \operatorname{im} f$</span> 是同构 —— <strong>阿贝尔范畴里每个态射都是严格的</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.image.html">像 / 余像</a> + <a href="../nodes/def.kernel-cokernel.html">核与余核</a> + <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <a class="pf" href="../proofs/imp.image-kernel-cokernel.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.image.html">像 / 余像</a> · <a href="../nodes/def.kernel-cokernel.html">核与余核</a> · <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a></p>
+</li>
+<li class="an" id="prop.left-exact-criterion">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.left-exact-criterion.html">左正合性的判据</a><span class="an-en" lang="en">Criterion for Left Exactness</span><code>prop.left-exact-criterion</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是阿贝尔范畴，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 是函子。则</p><p><span class="mx">$F$</span> <strong>左正合</strong> <span class="mx">$\iff$</span> <span class="mx">$F$</span> <strong>加法，且把左正合列送到左正合列</strong></p><p>对偶地：<span class="mx">$F$</span> 右正合 <span class="mx">$\iff$</span> <span class="mx">$F$</span> 加法，且把右正合列送到右正合列。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.exact-functor.html">正合函子</a> + <a href="../nodes/def.additive-functor.html">加法函子</a> + <a href="../nodes/def.preserves-limit.html">保极限的函子</a> + <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <a class="pf" href="../proofs/imp.left-exact-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exact-functor.html">正合函子</a> · <a href="../nodes/def.additive-functor.html">加法函子</a> · <a href="../nodes/def.preserves-limit.html">保极限的函子</a> · <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a></p>
+</li>
+<li class="an" id="prop.zero-object-final-criterion">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.zero-object-final-criterion.html">零对象与终对象</a><span class="an-en" lang="en">Zero, Terminal and Initial Objects in Preabelian Categories</span><code>prop.zero-object-final-criterion</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是<strong>预加性范畴</strong>，<span class="mx">$M \in \mathcal{C}$</span>。则</p><p><span class="mx">$M$</span> <strong>是零对象</strong> <span class="mx">$\iff$</span> <span class="mx">$M$</span> <strong>是终对象</strong> <span class="mx">$\iff$</span> <span class="mx">$M$</span> <strong>是始对象</strong></p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> + <a href="../nodes/def.zero-object.html">零对象与直和</a> + <a href="../nodes/def.additive-category.html">加法范畴</a> <a class="pf" href="../proofs/imp.zero-object-final-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.zero-object.html">零对象与直和</a></p>
+</li>
+<li class="an" id="thm.freyd-mitchell">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.freyd-mitchell.html">Freyd–Mitchell 嵌入定理</a><span class="an-en" lang="en">Freyd–Mitchell Embedding Theorem</span><code>thm.freyd-mitchell</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{C}$</span> 是<strong>小</strong>阿贝尔范畴，则存在一个环 <span class="mx">$A$</span> 与一个<strong>全忠实</strong>的<strong>正合</strong>函子</p><div class="mx mx-d">$$\mathcal{C} \longrightarrow A\text{-}\mathbf{Mod}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.module.html">模</a></p>
+</li>
+<li class="an" id="thm.snake-lemma">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/thm.snake-lemma.html">蛇引理</a><span class="an-en" lang="en">Snake lemma</span><code>thm.snake-lemma</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，下面这张交换图的两行都正合：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> + <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> + <a href="../nodes/def.image.html">像 / 余像</a> <a class="pf" href="../proofs/imp.snake-lemma.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a></p>
+</li>
+<li class="an" id="def.grothendieck-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.grothendieck-category.html">Grothendieck 范畴</a><span class="an-en" lang="en">Grothendieck category</span><code>def.grothendieck-category</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><strong>Grothendieck 范畴</strong>是带<strong>生成元</strong>的 <strong>AB5</strong> 范畴（AB5 即：有所有余极限，且滤过余极限正合）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.generator.html">生成元集</a> · <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a></p>
+</li>
+<li class="an" id="prop.ab-axioms-examples">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/prop.ab-axioms-examples.html">AB 公理的例子表</a><span class="an-en" lang="en">Examples of AB Axioms</span><code>prop.ab-axioms-examples</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><ul><li><span class="mx">$\mathbf{Ab}$</span>：AB6 与 AB4*。</li><li><span class="mx">$\mathbf{AbTop}$</span>：预阿贝尔但非阿贝尔。</li><li><span class="mx">$\mathbf{AbCHaus}$</span>：由 Pontryagin 对偶反等价于 <span class="mx">$\mathbf{Ab}$</span>，所以是阿贝尔范畴，满足 AB6* 与 AB4。</li><li>小范畴 <span class="mx">$\mathcal C$</span> 上的阿贝尔群预层：AB6 与 AB4*。</li><li>Grothendieck 拓扑斯 <span class="mx">$\mathcal T$</span> 上的阿贝尔群：至少 AB5 与 AB3*。</li><li>固定小景上的 <span class="mx">$\mathrm{CondAb}$</span>：AB6 与 AB4*。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.topo-ab-group.html">拓扑阿贝尔群</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a></p>
+</li>
+<li class="an" id="prop.ab6">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ab6.html">AB6：滤过余极限与积交换</a><span class="an-en" lang="en">AB6: Filtered Colimits Commute with Products</span><code>prop.ab6</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbf{Ab}$</span>（以及 <span class="mx">$A\text{-}\mathbf{Mod}$</span>）里<strong>一族滤过余极限与积交换</strong>，这就是 Grothendieck 的 <strong>AB6</strong> 公理：对任意指标族 <span class="mx">$J$</span>、<strong>各自</strong>的滤过范畴 <span class="mx">$I_{j}$</span>（<span class="mx">$j \in J$</span>）与函子 <span class="mx">$M_{j} : I_{j} \to \mathbf{Ab}$</span>，自然映射</p><div class="mx mx-d">$$\varinjlim_{(i_{j})_{j} \in \prod_{j} I_{j}} \ \prod_{j \in J} M_{j}(i_{j}) \longrightarrow \prod_{j \in J} \varinjlim_{i_{j} \in I_{j}} M_{j}(i_{j})$$</div><p>是同构。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> + <a href="../nodes/def.filtered-category.html">滤过范畴</a> + <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a> <a class="pf" href="../proofs/imp.ab6.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.filtered-category.html">滤过范畴</a> · <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a></p>
+</li>
+<li class="an" id="prop.exact-at-points">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.exact-at-points.html">正合就是逐点正合</a><span class="an-en" lang="en">Exactness Is Pointwise Exactness</span><code>prop.exact-at-points</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$0 \to M' \xrightarrow{\ i\ } M \xrightarrow{\ p\ } M'' \to 0$</span> 是阿贝尔范畴里的列。则</p><ul><li><strong>短正合</strong> <span class="mx">$\iff$</span> 在 <span class="mx">$M'$</span>、<span class="mx">$M$</span>、<span class="mx">$M''$</span> <strong>三处都正合</strong>；</li><li><strong>左正合</strong> <span class="mx">$\iff$</span> 在 <span class="mx">$M'$</span>、<span class="mx">$M$</span> 处正合；</li><li><strong>右正合</strong> <span class="mx">$\iff$</span> 在 <span class="mx">$M$</span>、<span class="mx">$M''$</span> 处正合。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.exact-sequence.html">一般正合列</a> + <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <a class="pf" href="../proofs/imp.exact-at-points.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exact-sequence.html">一般正合列</a> · <a href="../nodes/def.kernel-cokernel.html">核与余核</a></p>
+</li>
+<li class="an" id="prop.exact-sequence-subcategory">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.exact-sequence-subcategory.html">正合列构成子范畴</a><span class="an-en" lang="en">Exact Sequences Form a Subcategory</span><code>prop.exact-sequence-subcategory</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是阿贝尔范畴，<span class="mx">$\mathcal{C}^{3}$</span> 是<strong>可复合的态射对</strong>构成的范畴（对象是 <span class="mx">$M' \to M \to M''$</span>，态射是三个分量相容的比较映射）。则左正合列、右正合列、短正合列各自构成 <span class="mx">$\mathcal{C}^{3}$</span> 的一个<strong>加法子范畴</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.exact-sequence.html">一般正合列</a> + <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <a class="pf" href="../proofs/imp.exact-sequence-subcategory.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exact-sequence.html">一般正合列</a> · <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a></p>
+</li>
+<li class="an" id="prop.mitchell-exactness">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.mitchell-exactness.html">嵌入定理的细化</a><span class="an-en" lang="en">Refinement of the Embedding Theorem</span><code>prop.mitchell-exactness</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是<strong>小阿贝尔</strong>范畴，<span class="mx">$E : \mathcal{C} \to A\text{-}\mathbf{Mod}$</span> 是 Freyd–Mitchell 嵌入（全忠实、正合）。则</p><ol><li value="1"><span class="mx">$E$</span> <strong>正合</strong>：保有限极限与有限余极限，把核、余核、像与短正合列原样搬过去；</li><li value="2"><span class="mx">$E$</span> <strong>反射</strong>投射与内射对象：若 <span class="mx">$EP$</span> 在 <span class="mx">$A\text{-}\mathbf{Mod}$</span> 里投射，则 <span class="mx">$P$</span> 在 <span class="mx">$\mathcal{C}$</span> 里投射（内射同理：<span class="mx">$EI$</span> 内射 <span class="mx">$\implies$</span> <span class="mx">$I$</span> 内射）；</li><li value="3">于是第 2 点直接给出<strong>充分条件</strong>：要认定 <span class="mx">$P$</span> 在 <span class="mx">$\mathcal{C}$</span> 里投射（或 <span class="mx">$I$</span> 内射），只需验 <span class="mx">$EP$</span> 在 <span class="mx">$A\text{-}\mathbf{Mod}$</span> 里投射（<span class="mx">$EI$</span> 内射）—— 那边有元素、有直和项、有显式的自由模，判起来容易得多。</li></ol><p>这是「追元素」最常用的那一步的精确形式：<strong>难点在 <span class="mx">$\mathcal{C}$</span>，验算放在 <span class="mx">$A\text{-}\mathbf{Mod}$</span></strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.freyd-mitchell.html">Freyd–Mitchell 嵌入定理</a> <a class="pf" href="../proofs/imp-link.fm-mitchell.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a></p>
+</li>
+<li class="an" id="prop.subcat-additive">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.subcat-additive.html">子范畴继承加法与阿贝尔性</a><span class="an-en" lang="en">Subcategories Inherit Additivity and Abelianness</span><code>prop.subcat-additive</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \hookrightarrow \mathcal{D}$</span> 是<strong>全忠实</strong>函子，<span class="mx">$\mathcal{D}$</span> 加法（resp. 阿贝尔）。若 <span class="mx">$F$</span> 有<strong>伴随或余伴随</strong>（resp. 且 <span class="mx">$F$</span> 正合），则 <span class="mx">$\mathcal{C}$</span> 也是<strong>加法</strong>（resp. <strong>阿贝尔</strong>）范畴。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.adjoint-additive.html">伴随函子都加法</a> + <a href="../nodes/prop.image-kernel-cokernel.html">像就是余核的核</a> <a class="pf" href="../proofs/imp-link.adjadd-subcatadd.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a></p>
+</li>
+<li class="an" id="thm.five-lemma">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/thm.five-lemma.html">五引理</a><span class="an-en" lang="en">Five lemma</span><code>thm.five-lemma</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，下面这张交换图的两行都正合：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> + <a href="../nodes/def.image.html">像 / 余像</a> + <a href="../nodes/def.exact-sequence.html">一般正合列</a> <a class="pf" href="../proofs/imp.five-lemma.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.image.html">像 / 余像</a></p>
+</li>
+<li class="an" id="prop.ab5-implications">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ab5-implications.html">AB5 与 AB3*/AB4* 的关系</a><span class="an-en" lang="en">Implications among the AB Axioms</span><code>prop.ab5-implications</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><ol><li value="1"><strong>Grothendieck 范畴自动满足 AB3*</strong>（有所有极限）—— 即 AB5 加上生成元，就免费得到 AB3*；</li><li value="2">除零范畴 <span class="mx">$\{0\}$</span> 外，<strong>没有范畴能同时满足 AB5 与 AB5*</strong>；</li><li value="3">拓扑斯上的 <span class="mx">$\mathbf{Ab}(\mathcal{T})$</span> 满足 <strong>AB5 与 AB3*</strong>，但<strong>一般并不满足 AB6 或 AB4*</strong>。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> · <a href="../nodes/def.module-category.html">模范畴</a> · <a href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a> · <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a> · <a href="../nodes/def.grothendieck-category.html">Grothendieck 范畴</a></p>
+</li>
+<li class="an" id="prop.grothendieck-enough-injectives">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.grothendieck-enough-injectives.html">Grothendieck 范畴有足够多内射</a><span class="an-en" lang="en">Enough injectives</span><code>prop.grothendieck-enough-injectives</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>任意 <strong>Grothendieck 范畴</strong>（即带生成元的 AB5 范畴）都有<strong>足够多的内射对象</strong>：</p><p>每个对象 <span class="mx">$M$</span> 都能嵌入一个内射对象，等价地，每个对象都有内射消解</p><div class="mx mx-d">$$0 \longrightarrow M \longrightarrow I^{0} \longrightarrow I^{1} \longrightarrow \cdots$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.grothendieck-category.html">Grothendieck 范畴</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">18</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.adjadd-subcatadd.html">imp-link.adjadd-subcatadd</a> <span class="pf-rel"><a href="../nodes/prop.adjoint-additive.html">伴随函子都加法</a> <span class="op">+</span> <a href="../nodes/prop.image-kernel-cokernel.html">像就是余核的核</a> <span class="op">⟹</span> <a href="../nodes/prop.subcat-additive.html">子范畴继承加法与阿贝尔性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.fm-mitchell.html">imp-link.fm-mitchell</a> <span class="pf-rel"><a href="../nodes/thm.freyd-mitchell.html">Freyd–Mitchell 嵌入定理</a> <span class="op">⟹</span> <a href="../nodes/prop.mitchell-exactness.html">嵌入定理的细化</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-split-exact-biproduct.html">imp.derived-split-exact-biproduct</a> <span class="pf-rel"><a href="../nodes/prop.biproduct-is-product.html">直和就是积</a> <span class="op">⟹</span> <a href="../nodes/def.split-exact.html">分裂短正合列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.five-lemma.html">imp.five-lemma</a> <span class="pf-rel"><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.image.html">像 / 余像</a> <span class="op">+</span> <a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">⟹</span> <a href="../nodes/thm.five-lemma.html">五引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.snake-lemma.html">imp.snake-lemma</a> <span class="pf-rel"><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a> <span class="op">+</span> <a href="../nodes/def.image.html">像 / 余像</a> <span class="op">⟹</span> <a href="../nodes/thm.snake-lemma.html">蛇引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ab6.html">imp.ab6</a> <span class="pf-rel"><a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> <span class="op">+</span> <a href="../nodes/def.filtered-category.html">滤过范畴</a> <span class="op">+</span> <a href="../nodes/def.ab-axioms.html">Grothendieck 的 AB 公理</a> <span class="op">⟹</span> <a href="../nodes/prop.ab6.html">AB6：滤过余极限与积交换</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.additive-iff-preserves-biproduct.html">imp.additive-iff-preserves-biproduct</a> <span class="pf-rel"><a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.zero-object.html">零对象与直和</a> <span class="op">+</span> <a href="../nodes/def.additive-category.html">加法范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.additive-iff-preserves-biproduct.html">加法函子的刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.adjoint-additive.html">imp.adjoint-additive</a> <span class="pf-rel"><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">+</span> <a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.additive-category.html">加法范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.adjoint-additive.html">伴随函子都加法</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.biproduct-is-product.html">imp.biproduct-is-product</a> <span class="pf-rel"><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.product.html">积 / 余积</a> <span class="op">⟹</span> <a href="../nodes/prop.biproduct-is-product.html">直和就是积</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.exact-at-points.html">imp.exact-at-points</a> <span class="pf-rel"><a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">+</span> <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="op">⟹</span> <a href="../nodes/prop.exact-at-points.html">正合就是逐点正合</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.exact-sequence-subcategory.html">imp.exact-sequence-subcategory</a> <span class="pf-rel"><a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.exact-sequence-subcategory.html">正合列构成子范畴</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.generator-coproduct-epi.html">imp.generator-coproduct-epi</a> <span class="pf-rel"><a href="../nodes/def.generator.html">生成元集</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.generator-coproduct-epi.html">生成元的余积刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.hom-enrichment-unique.html">imp.hom-enrichment-unique</a> <span class="pf-rel"><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.zero-object.html">零对象与直和</a> <span class="op">⟹</span> <a href="../nodes/prop.hom-enrichment-unique.html">预加性结构唯一</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.image-kernel-cokernel.html">imp.image-kernel-cokernel</a> <span class="pf-rel"><a href="../nodes/def.image.html">像 / 余像</a> <span class="op">+</span> <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.image-kernel-cokernel.html">像就是余核的核</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.left-exact-criterion.html">imp.left-exact-criterion</a> <span class="pf-rel"><a href="../nodes/def.exact-functor.html">正合函子</a> <span class="op">+</span> <a href="../nodes/def.additive-functor.html">加法函子</a> <span class="op">+</span> <a href="../nodes/def.preserves-limit.html">保极限的函子</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.left-exact-criterion.html">左正合性的判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.projective-coproduct.html">imp.projective-coproduct</a> <span class="pf-rel"><a href="../nodes/def.projective-object.html">投射 / 内射对象</a> <span class="op">⟹</span> <a href="../nodes/prop.projective-coproduct.html">投射对象的余积投射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.zero-object-final-criterion.html">imp.zero-object-final-criterion</a> <span class="pf-rel"><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.zero-object.html">零对象与直和</a> <span class="op">+</span> <a href="../nodes/def.additive-category.html">加法范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.zero-object-final-criterion.html">零对象与终对象</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ab-limits-forgetful.html">imp.ab-limits-forgetful</a> <span class="pf-rel"><a href="../nodes/def.group.html">群</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.functor.html">函子</a> <span class="op">+</span> <a href="../nodes/def.additive-category.html">加法范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.ab-limits-forgetful.html">Ab(C) 的极限</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cat.topos.html">← 拓扑斯</a><a href="./">目录 Atlas</a><a href="hom.complex.html">复形与导出三角 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

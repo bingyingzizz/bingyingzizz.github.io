@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>解析环映射 base change · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：解析环 + 解析环的例子 ⟹ 解析环的 base change。(i) 由映射 f : A → B 的定义，每个 B[S] 作为 A -模都在 Mod^condA 里； 而这些 B[S] 是 Mod^condB 的紧投射生成元，故整个 Mod^condB 都落进 Mod^condA…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.analytic-base-change.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.analytic.html#proofs">解析环与固态模</a><span class="sep">›</span><span aria-current="page">imp.analytic-base-change</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.analytic-base-change</code></p>
+  <h1>解析环映射 <span class="mx">$\implies$</span> base change</h1>
+  <p class="pf-rel big"><a href="../nodes/def.analytic-ring.html">解析环</a> <span class="op">+</span> <a href="../nodes/prop.analytic-examples.html">解析环的例子</a> <span class="op">⟹</span> <a href="../nodes/prop.analytic-base-change.html">解析环的 base change</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.analytic-ring.html">解析环</a> <span class="an-en" lang="en">Analytic ring</span> <code>def.analytic-ring</code>
+  <div class="an-stm"><p>预解析环 <span class="mx">$\mathcal{A}$</span> 叫<strong>解析环</strong>，当且仅当：对任意复形</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.analytic-examples.html">解析环的例子</a> <span class="an-en" lang="en">Examples of analytic rings</span> <code>prop.analytic-examples</code>
+  <div class="an-stm"><p>下列预解析环是解析环：</p><p><strong>(i)</strong> <span class="mx">$\mathbb{Z}_{p,\blacksquare}$</span>（<span class="mx">$p$</span>-进固态环）；</p><p><strong>(ii)</strong> 对任意离散环 <span class="mx">$A$</span>，<span class="mx">$(A, \mathbb{Z})_\blacksquare$</span>，其自由模为</p><div class="mx mx-d">$$(A,\mathbb{Z})_\blacksquare[S] = Z[S]^{\blacksquare} \otimes_{\mathbb{Z}} A.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.analytic-base-change.html">解析环的 base change</a> <span class="an-en" lang="en">Base change for analytic rings</span> <code>prop.analytic-base-change</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : \mathcal{A} \to \mathcal{B}$</span> 是解析环之间的映射（即凝聚态环映射，且每个 <span class="mx">$\mathcal{B}[S]$</span> 作为 <span class="mx">$A$</span>-模落在 <span class="mx">$\operatorname{Mod}^{\mathrm{cond}}_{\mathcal{A}}$</span> 里）。则：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(i)</strong> 由映射 <span class="mx">$f : \mathcal{A} \to \mathcal{B}$</span> 的定义，每个 <span class="mx">$\mathcal{B}[S]$</span> 作为 <span class="mx">$A$</span>-模都在 <span class="mx">$\operatorname{Mod}^{\mathrm{cond}}_{\mathcal{A}}$</span> 里；</p><p>而这些 <span class="mx">$\mathcal{B}[S]$</span> 是 <span class="mx">$\operatorname{Mod}^{\mathrm{cond}}_{\mathcal{B}}$</span> 的紧投射生成元，故整个 <span class="mx">$\operatorname{Mod}^{\mathrm{cond}}_{\mathcal{B}}$</span> 都落进 <span class="mx">$\operatorname{Mod}^{\mathrm{cond}}_{\mathcal{A}}$</span>。</p><p><strong>(ii)</strong> 检验 <span class="mx">$C \in D(\operatorname{Mod}^{\mathrm{cond}}_{\mathcal{B}})$</span> 作为 <span class="mx">$A$</span>-模是否在 <span class="mx">$D(\operatorname{Mod}^{\mathrm{cond}}_{\mathcal{A}})$</span> 里：由 (ii) 的判据只需看上同调，归约到 (i)。</p><p>得到的函子保余极限、把 <span class="mx">$A[S]$</span> 送到 <span class="mx">$\mathcal{B}[S]$</span>，故是左导出。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.analytic-base-change">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.analytic-base-change.html#e-imp.analytic-base-change">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.analytic.html#proofs">解析环与固态模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.analytic-base-change.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

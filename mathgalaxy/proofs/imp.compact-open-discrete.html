@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.compact-open-discrete · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：紧开拓扑 ⟹ 离散时函数空间是积。证明。 比较两边的基本开集。 X 离散时，紧 Hausdorff 的 g : S → X 的像 g(S) 是有限集（紧 ⟹ 有限，因为 X 上只有离散拓扑，紧子集有限）。于是紧开…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.compact-open-discrete.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff</a><span class="sep">›</span><span aria-current="page">imp.compact-open-discrete</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.compact-open-discrete</code></p>
+  <h1><a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.compact-open-discrete.html">离散时函数空间是积</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.compact-open-discrete.html">离散时函数空间是积</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <span class="an-en" lang="en">Compact-open topology</span> <code>def.compact-open-topology</code>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y \in \mathbf{Top}$</span>。对每个连续映射 <span class="mx">$g : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff）与每个开集 <span class="mx">$V \subseteq Y$</span>，令</p><div class="mx mx-d">$$W_{S,V} := \{\, f : X \to Y \;\mid\; \operatorname{Im}(f \circ g) \subseteq V \,\}.$$</div><p><span class="mx">$C(X, Y)$</span>（也就是 <span class="mx">$\operatorname{Hom}_{\mathbf{Top}}(X, Y)$</span>）上的<strong>紧开拓扑</strong>是由全体 <span class="mx">$W_{S,V}$</span> 生成的拓扑。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.compact-open-discrete.html">离散时函数空间是积</a> <span class="an-en" lang="en">Function Spaces on Discrete Spaces</span> <code>prop.compact-open-discrete</code>
+  <div class="an-stm"><p>若 <span class="mx">$X$</span> 是<strong>离散</strong>空间，则 <span class="mx">$C(X, Y) \cong Y^{X}$</span>（右边取<strong>积拓扑</strong>）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 比较两边的基本开集。</p><ul><li><span class="mx">$X$</span> 离散时，紧 Hausdorff 的 <span class="mx">$g : S \to X$</span> 的像 <span class="mx">$g(S)$</span> 是<strong>有限</strong>集（紧 <span class="mx">$\implies$</span> 有限，因为 <span class="mx">$X$</span> 上只有离散拓扑，紧子集有限）。于是紧开拓扑的生成元是</li></ul><div class="mx mx-d">$$W_{S,V} = \{\, f : X\to Y \;\mid\; f\bigl(g(S)\bigr)\subseteq V \,\} = \bigcap_{x \in F} \{\, f : f(x)\in V \,\},\qquad F := g(S)\ \text{有限};$$</div><ul><li>而 <span class="mx">$\{f : f(x) \in V\}$</span> 正是<strong>积拓扑</strong>（<span class="mx">$Y^{X} = \prod_{x\in X} Y$</span>）下的基本开集（只有 <span class="mx">$x$</span> 那个坐标被限制）。所以两边由同一族基本开集生成，恒等映射是同胚。∎</li></ul></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.compact-open-discrete">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.compact-open-discrete.html#e-imp.compact-open-discrete">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.compact-open-discrete.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单生成代数扩张的次数公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：代数元与极小多项式 + 不可约多项式 + 带余除法 + 素理想与极大理想 ⟹ 单生成代数扩张的次数公式。求值同态 F[X]→ F[α] 的核为 (m) 。由极小性 m 不可约，故 F[X]/(m) 是域，因而像 F[α] 已为域，等于 F(α) 。Euclid 除法给每个商类唯一的…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-simple-algebraic-degree-support.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.galois.html#proofs">Galois 理论</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-simple-algebraic-degree-support</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-simple-algebraic-degree-support</code></p>
+  <h1>单生成代数扩张的次数公式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> <span class="op">+</span> <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <span class="op">+</span> <a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="op">+</span> <a href="../nodes/prop.prime-ideal.html">素理想与极大理想</a> <span class="op">⟹</span> <a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.algebraic-element.html">代数元与极小多项式</a> <span class="an-en" lang="en">Algebraic element</span> <code>def.algebraic-element</code>
+  <div class="an-stm"><p>设 <span class="mx">$K/F$</span> 是域扩张，<span class="mx">$\alpha \in K$</span>。称 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上<strong>代数</strong>，如果存在<strong>非零</strong>多项式 <span class="mx">$f \in F[x]$</span> 使</p><div class="mx mx-d">$$f(\alpha) = 0 ;$$</div><p>否则叫<strong>超越</strong>。</p><p>若 <span class="mx">$\alpha$</span> 代数，则集合 <span class="mx">$\{\, f \in F[x] : f(\alpha) = 0 \,\}$</span> 是 <span class="mx">$F[x]$</span> 的<strong>非零理想</strong>，它由唯一一个<strong>首一</strong>多项式 <span class="mx">$m_{\alpha}$</span> 生成，叫 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上的<strong>极小多项式</strong>；<span class="mx">$\deg m_{\alpha}$</span> 叫 <span class="mx">$\alpha$</span> 的<strong>次数</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <span class="an-en" lang="en">Irreducible polynomial</span> <code>def.irreducible-poly</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in K[x]$</span> 是非零、非单位（即 <span class="mx">$\deg f \ge 1$</span>）。称 <span class="mx">$f$</span> <strong>可约</strong>，当且仅当存在 <span class="mx">$g, h \in K[x]$</span> 满足</p><div class="mx mx-d">$$f = g\,h, \qquad \deg g \ge 1, \ \deg h \ge 1$$</div><p>否则称 <span class="mx">$f$</span> <strong>不可约</strong>（irreducible）。</p><p>等价说法：<span class="mx">$f$</span> 不可约 <span class="mx">$\iff$</span> <span class="mx">$f$</span> 在环 <span class="mx">$K[x]$</span> 里不能写成两个次数更小的非单位之积 <span class="mx">$\iff$</span> 主理想 <span class="mx">$(f)$</span> 是 <span class="mx">$K[x]$</span> 的<strong>极大理想</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.division-algorithm.html">带余除法</a> <span class="an-en" lang="en">Division with remainder</span> <code>thm.division-algorithm</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$f, g \in K[x]$</span>，<span class="mx">$g \ne 0$</span>。则存在<strong>唯一</strong>的 <span class="mx">$q, r \in K[x]$</span> 使</p><div class="mx mx-d">$$f = q\,g + r, \qquad \deg r &lt; \deg g$$</div><p>（<span class="mx">$r$</span> 叫<strong>余式</strong>，<span class="mx">$q$</span> 叫<strong>商</strong>；允许 <span class="mx">$r = 0$</span>。）</p><p>于是 <span class="mx">$K[x]$</span> 是<strong>欧几里得整环</strong>：存在「次数」这个满足 <span class="mx">$\deg r &lt; \deg g$</span> 的欧几里得函数。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.prime-ideal.html">素理想与极大理想</a> <span class="an-en" lang="en">Prime and Maximal Ideals</span> <code>prop.prime-ideal</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺交换环，<span class="mx">$P, M \subset A$</span> 是<strong>真理想</strong>（proper；若允许 <span class="mx">$P = A$</span>，则「<span class="mx">$A/P$</span> 是整环」失效；若允许 <span class="mx">$M = A$</span>，「极大」也失效）。</p><p>素理想与极大理想的定义分别见 <a class="pn-xlink" data-xlink="def.prime-ideal" href="#" title="def.prime-ideal">素理想</a>、<a class="pn-xlink" data-xlink="def.maximal-ideal" href="#" title="def.maximal-ideal">极大理想</a>。</p><p><strong>(i)</strong> <span class="mx">$P$</span> 是素理想 <span class="mx">$\iff$</span> <span class="mx">$A/P$</span> 是<strong>整环</strong>。</p><p><strong>(ii)</strong> <span class="mx">$M$</span> 是极大理想 <span class="mx">$\iff$</span> <span class="mx">$A/M$</span> 是<strong>域</strong>。</p><p><strong>(iii)</strong> 极大 <span class="mx">$\implies$</span> 素（<span class="mx">$A/M$</span> 是域 <span class="mx">$\implies$</span> 是整环）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.simple-algebraic-degree.html">单生成代数扩张的次数公式</a> <span class="an-en" lang="en">Degree of a simple algebraic extension</span> <code>thm.simple-algebraic-degree</code>
+  <div class="an-stm"><p>若 <span class="mx">$\alpha$</span> 在 <span class="mx">$F$</span> 上代数，<span class="mx">$m=m_{\alpha,F}$</span> 为首一极小多项式，则 <span class="mx">$[F(\alpha):F]=\deg m$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>求值同态 <span class="mx">$F[X]\to F[\alpha]$</span> 的核为 <span class="mx">$(m)$</span>。由极小性 <span class="mx">$m$</span> 不可约，故 <span class="mx">$F[X]/(m)$</span> 是域，因而像 <span class="mx">$F[\alpha]$</span> 已为域，等于 <span class="mx">$F(\alpha)$</span>。Euclid 除法给每个商类唯一的次数小于 <span class="mx">$d=\deg m$</span> 的代表，所以 <span class="mx">$1,\bar X,\ldots,\bar X^{d-1}$</span> 构成基。 此处极小多项式不可约是因为若 <span class="mx">$m=gh$</span> 且两因子次数均小于 <span class="mx">$\deg m$</span>，则 <span class="mx">$0=g(\alpha)h(\alpha)$</span> 迫使其中一项为零，违背极小性。现证 <span class="mx">$(m)$</span> 极大。若理想 <span class="mx">$J$</span> 严格包含 <span class="mx">$(m)$</span>，取 <span class="mx">$J$</span> 中非零最低次数多项式 <span class="mx">$g$</span>。带余除法说明 <span class="mx">$J=(g)$</span>，故 <span class="mx">$g$</span> 整除 <span class="mx">$m$</span>；因 <span class="mx">$m$</span> 不可约且 <span class="mx">$J$</span> 严格包含 <span class="mx">$(m)$</span>，<span class="mx">$g$</span> 必为非零常数，于是 <span class="mx">$J=F[X]$</span>。由极大理想的商域判据，商确为域。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-simple-algebraic-degree-support">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.simple-algebraic-degree.html#e-imp.mg4h1-simple-algebraic-degree-support">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.galois.html#proofs">Galois 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-simple-algebraic-degree-support.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

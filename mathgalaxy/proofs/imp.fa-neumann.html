@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>次可乘 + 完备 Neumann 级数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：算子乘法的范数不等式 + B(E,F) 完备 ⟹ Neumann 级数。由次可乘性归纳得 |u^k| ≤ |u|^k ，故 ∑k ≥ 0|u^k| ≤ (1 - |u|)^-1 &lt; ∞ ；由 B(E) 完备，级数收敛，记为 v 。 部分和 sn = ∑k&lt;n u^k 满足 (I -…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-neumann.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.fa-neumann</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-neumann</code></p>
+  <h1>次可乘 + 完备 <span class="mx">$\implies$</span> Neumann 级数</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.operator-algebra.html">算子乘法的范数不等式</a> <span class="op">+</span> <a href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a> <span class="op">⟹</span> <a href="../nodes/thm.neumann-series.html">Neumann 级数</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.operator-algebra.html">算子乘法的范数不等式</a> <span class="an-en" lang="en">Submultiplicativity of the operator norm</span> <code>prop.operator-algebra</code>
+  <div class="an-stm"><p>设 <span class="mx">$u \in B(E, F)$</span>，<span class="mx">$v \in B(F, G)$</span>。则 <span class="mx">$v \circ u \in B(E, G)$</span> 且</p><div class="mx mx-d">$$\|v \circ u\| \le \|v\| \, \|u\| .$$</div><p>特别地 <span class="mx">$B(E)$</span> 是<strong>赋范代数</strong>（乘法连续）；<span class="mx">$E \ne \{0\}$</span> 时 <span class="mx">$\|\mathrm{id}\| = 1$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bounded-operators-banach.html">B(E,F) 完备</a> <span class="an-en" lang="en">Bounded operators form a Banach space</span> <code>thm.bounded-operators-banach</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 赋范、<span class="mx">$F$</span> Banach。则 <span class="mx">$(B(E, F), \|\cdot\|)$</span> 是 Banach 空间。特别地，对偶空间 <span class="mx">$E^* = B(E, \mathbb{K})$</span> <strong>总是</strong> Banach（不论 <span class="mx">$E$</span> 是否完备）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.neumann-series.html">Neumann 级数</a> <span class="an-en" lang="en">Neumann series</span> <code>thm.neumann-series</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> Banach，<span class="mx">$u \in B(E)$</span>，<span class="mx">$\|u\| &lt; 1$</span>。则 <span class="mx">$I - u$</span> 可逆，且</p><div class="mx mx-d">$$(I - u)^{-1} = \sum_{k=0}^{\infty} u^k , \qquad \|(I - u)^{-1}\| \le \frac{1}{1 - \|u\|} ,$$</div><p>右端按算子范数绝对收敛。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由次可乘性归纳得 <span class="mx">$\|u^k\| \le \|u\|^k$</span>，故 <span class="mx">$\sum_{k \ge 0}\|u^k\| \le (1 - \|u\|)^{-1} &lt; \infty$</span>；由 <span class="mx">$B(E)$</span> 完备，级数收敛，记为 <span class="mx">$v$</span>。 部分和 <span class="mx">$s_n = \sum_{k&lt;n} u^k$</span> 满足 <span class="mx">$(I - u)s_n = s_n(I - u) = I - u^n$</span>，而 <span class="mx">$\|u^n\| \to 0$</span>，用乘法连续性取极限得 <span class="mx">$(I-u)v = v(I-u) = I$</span>。</p><p>故 <span class="mx">$v = (I-u)^{-1}$</span> 且 <span class="mx">$\|v\| \le (1-\|u\|)^{-1}$</span>。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两个前提都不能少：次可乘给「几何级数收敛」，完备给「收敛就等于有一个算子」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-neumann">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.neumann-series.html#e-imp.fa-neumann">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-neumann.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

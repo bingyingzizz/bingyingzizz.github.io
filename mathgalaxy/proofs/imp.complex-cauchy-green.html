@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拆实部虚部 + Green 公式 Cauchy–Green 恒等式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：复围道积分 + Cauchy–Riemann 方程 ⟹ Cauchy–Green 恒等式。第一步：拆成两条实线积分。 f = u + iv ， dz = dx + i dy ，于是 ∫∂Ω f dz = ∫∂Ω(u dx - v dy) + i∫∂Ω(v dx + u dy). 第…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.complex-cauchy-green.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">imp.complex-cauchy-green</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.complex-cauchy-green</code></p>
+  <h1>拆实部虚部 + Green 公式 <span class="mx">$\implies$</span> Cauchy–Green 恒等式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="op">⟹</span> <a href="../nodes/lem.cauchy-green.html">Cauchy–Green 恒等式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="an-en" lang="en">Contour Integral</span> <code>def.contour-integral</code>
+  <div class="an-stm"><p><strong>白话</strong>：把路径切成很多小段，每段用 <span class="mx">$f$</span> 在该点的值乘上这一小段对应的<strong>复位移</strong>，加起来取极限 —— 就是沿这条路径的积分。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="an-en" lang="en">Cauchy–Riemann Equations</span> <code>thm.cauchy-riemann</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$f = u + iv$</span> 复可微，当且仅当它实可微、且两个偏导满足一对很具体的方程 —— 「二维的极限条件」被两个一维方程完全替代。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.cauchy-green.html">Cauchy–Green 恒等式</a> <span class="an-en" lang="en">Cauchy–Green Identity</span> <code>lem.cauchy-green</code>
+  <div class="an-stm"><p><strong>白话</strong>：沿闭曲线的复积分，可以换算成曲线内部面积上的一个二重积分，被积的正是 <span class="mx">$\partial f/\partial \bar z$</span> —— 于是「全纯 <span class="mx">$\implies$</span> 积分为零」变成了「被积函数是 <span class="mx">$0$</span>」。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：拆成两条实线积分。</strong> <span class="mx">$f = u + iv$</span>，<span class="mx">$\mathrm{d}z = \mathrm{d}x + i\,\mathrm{d}y$</span>，于是</p><div class="mx mx-d">$$\int_{\partial\Omega} f\,\mathrm{d}z = \int_{\partial\Omega}(u\,\mathrm{d}x - v\,\mathrm{d}y) + i\int_{\partial\Omega}(v\,\mathrm{d}x + u\,\mathrm{d}y).$$</div><p><strong>第二步：两条都套 Green 公式</strong> <span class="mx">$\oint_{\partial\Omega}(P\,\mathrm{d}x + Q\,\mathrm{d}y) = \iint_\Omega (Q_x - P_y)\,\mathrm{d}x\mathrm{d}y$</span>（<span class="mx">$\partial\Omega$</span> 取正向）。</p><p>第一条：<span class="mx">$P = u$</span>、<span class="mx">$Q = -v$</span>，得 <span class="mx">$\iint(-v_x - u_y)$</span>。第二条：<span class="mx">$P = v$</span>、<span class="mx">$Q = u$</span>，得 <span class="mx">$\iint(u_x - v_y)$</span>。合起来</p><div class="mx mx-d">$$\int_{\partial\Omega} f\,\mathrm{d}z = \iint_{\Omega}\left[ -(u_y + v_x) \right]\mathrm{d}x\mathrm{d}y + i\iint_{\Omega}(u_x - v_y)\,\mathrm{d}x\mathrm{d}y.$$</div><p><strong>第三步：认出右边就是 <span class="mx">$2i f_{\bar z}$</span>。</strong> 由复偏导数的公式</p><div class="mx mx-d">$$2i\,\frac{\partial f}{\partial \bar z} = 2i \cdot \frac{1}{2}\left[ (u_x - v_y) + i(v_x + u_y) \right] = -(v_x + u_y) + i(u_x - v_y),$$</div><p>与上式的实部、虚部逐项相同。</p><p><strong>第四步：用 CR 得为零。</strong> 全纯时 <span class="mx">$u_x = v_y$</span>、<span class="mx">$u_y = -v_x$</span>，两对被积函数都恒等于 <span class="mx">$0$</span>，故 <span class="mx">$\oint_{\partial\Omega} f\,\mathrm{d}z = 0$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.complex-cauchy-green">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.cauchy-green.html#e-imp.complex-cauchy-green">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.complex-cauchy-green.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

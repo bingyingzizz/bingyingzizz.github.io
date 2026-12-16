@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两次取面 + 交替符号 边界平方为零 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：边界算子 ⟹ 边界算子平方为零。记 εi,α 为「把第 i 个坐标钉在 α 上并删掉」这个操作，于是 ∂ = ∑i,α(-1)^i+αεi,α ，其中 (-1)^i+α 的 i 是当前这个元组里的位置下标。 对 k -方块 c 展开： ∂(∂ c) = ∑i,α∑j,β(-1)^i…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.spivak-boundary-nilpotent.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">imp.spivak-boundary-nilpotent</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.spivak-boundary-nilpotent</code></p>
+  <h1>两次取面 + 交替符号 <span class="mx">$\implies$</span> 边界平方为零</h1>
+  <p class="pf-rel big"><a href="../nodes/def.boundary-operator.html">边界算子</a> <span class="op">⟹</span> <a href="../nodes/prop.boundary-squared-zero.html">边界算子平方为零</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.boundary-operator.html">边界算子</a> <span class="an-en" lang="en">Boundary Operator</span> <code>def.boundary-operator</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：「把方块的一个面取出来」这件事有统一的写法：固定某个坐标为此端或彼端，再乘一个符号，全部加起来就是边界。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.boundary-squared-zero.html">边界算子平方为零</a> <span class="an-en" lang="en">The Boundary Operator Squares to Zero</span> <code>prop.boundary-squared-zero</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：连续取两次边界，什么也不剩。这一条把链变成链复形，也是 Stokes 定理两边能对上的代数前提。</p><p>对任意 <span class="mx">$k$</span>-链 <span class="mx">$c$</span>（<span class="mx">$k\ge 0$</span>）有</p><div class="mx mx-d">$$\partial(\partial c) = 0 .$$</div><p>于是 <span class="mx">$(C_{k}(M),\partial)$</span> 是一个链复形：<span class="mx">$\partial^{2} = 0$</span> 等价于 <span class="mx">$\operatorname{im}\partial \subseteq \ker\partial$</span>，「闭链」比「边界」大出来的那一部分才是同调。</p><p>按 <span class="mx">$\partial$</span> 的定义，这件事对每条链都必须成立，所以只需对单个方块证明；再用线性延拓推广到链。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$\varepsilon_{i,\alpha}$</span> 为「把第 <span class="mx">$i$</span> 个坐标钉在 <span class="mx">$\alpha$</span> 上并删掉」这个操作，于是 <span class="mx">$\partial = \sum_{i,\alpha}(-1)^{i+\alpha}\varepsilon_{i,\alpha}$</span>，其中 <span class="mx">$(-1)^{i+\alpha}$</span> 的 <span class="mx">$i$</span> 是<strong>当前这个元组里</strong>的位置下标。</p><p>对 <span class="mx">$k$</span>-方块 <span class="mx">$c$</span> 展开：</p><div class="mx mx-d">$$\partial(\partial c) = \sum_{i,\alpha}\sum_{j,\beta}(-1)^{i+\alpha}(-1)^{j+\beta}\,\varepsilon_{j,\beta}\varepsilon_{i,\alpha}\,c .$$</div><p><strong>（1）两次取面给出同一个 <span class="mx">$(k-2)$</span>-方块。</strong> 内层下标 <span class="mx">$j$</span> 跑遍删掉第 <span class="mx">$i$</span> 个坐标后剩下的 <span class="mx">$k-1$</span> 个位置，所以它对应的<strong>原坐标</strong> <span class="mx">$\ell\ne i$</span> 必与 <span class="mx">$i$</span> 不同 —— 不出现「对同一坐标取两次」的项。</p><p><span class="mx">$\varepsilon_{j,\beta}\varepsilon_{i,\alpha}c$</span> 的结果就是把坐标 <span class="mx">$i$</span> 钉在 <span class="mx">$\alpha$</span>、坐标 <span class="mx">$\ell$</span> 钉在 <span class="mx">$\beta$</span>，与次序无关。</p><p><strong>（2）两遍的符号相反。</strong> 固定的 <span class="mx">$(i,\alpha)$</span> 与 <span class="mx">$(\ell,\beta)$</span> 在总和里出现两次：先 <span class="mx">$i$</span> 后 <span class="mx">$\ell$</span>，以及先 <span class="mx">$\ell$</span> 后 <span class="mx">$i$</span>。</p><p>两种次序的符号指数分别是 <span class="mx">$i+\alpha+\ell'+\beta$</span> 与 <span class="mx">$\ell+\beta+i'+\alpha$</span>，其中 <span class="mx">$\ell' = \ell-[\ell&gt;i]$</span>、<span class="mx">$i' = i-[i&gt;\ell]$</span> 是「删掉另一个坐标之后剩下的 <span class="mx">$k-1$</span> 个位置里读到的编号」（记号 <span class="mx">$[\ell&gt;i]$</span> 在条件成立时取 <span class="mx">$1$</span>、否则取 <span class="mx">$0$</span>）。</p><p>若 <span class="mx">$\ell&lt;i$</span>：<span class="mx">$\ell' = \ell$</span>、<span class="mx">$i' = i-1$</span>，第二个指数比第一个少 <span class="mx">$1$</span>。若 <span class="mx">$\ell&gt;i$</span>：<span class="mx">$\ell' = \ell-1$</span>、<span class="mx">$i' = i$</span>，第二个指数比第一个多 <span class="mx">$1$</span>。两种情形下两个指数都<strong>相差 <span class="mx">$1$</span></strong>，故两项符号相反，在总和里相消。</p><p><strong>（3）结论。</strong> 每个 <span class="mx">$(k-2)$</span>-方块都被数了偶数次、且正负各半，故 <span class="mx">$\partial(\partial c) = 0$</span>。对链按线性延拓得 <span class="mx">$\partial^{2} = 0$</span>。∎</p><p>⭐ 用 <span class="mx">$k=1$</span> 验一遍：<span class="mx">$\partial c = (-1)^{1}c(0)+(-1)^{2}c(1) = c(1)-c(0)$</span> 是 <span class="mx">$0$</span>-链，<span class="mx">$\partial$</span> 作用在 <span class="mx">$0$</span>-链上为零，故 <span class="mx">$\partial^{2}c = 0$</span>。</p><p><span class="mx">$k=2$</span> 时四条边按「左、右、下、上」配上 <span class="mx">$-,+,+,-$</span>，四个顶点各出现两次且符号相反。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.spivak-boundary-nilpotent">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.boundary-squared-zero.html#e-imp.spivak-boundary-nilpotent">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.spivak-boundary-nilpotent.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

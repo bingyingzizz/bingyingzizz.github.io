@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>换基点的同构 单连通与基点选取无关 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：基点变换 + 群 ⟹ 单连通与基点无关。设 X 道路连通。(ii) ⟹ (i)：取任一点即可。 (i) ⟹ (ii)：给定 x0 与任意 x ，道路连通给出从 x0 到 x 的道路 λ 。由 prop.pi1-basepoint， [α] ↦ [λ ast α ast λ] 给出同…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.simply-connected-basepoint.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">imp.simply-connected-basepoint</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.simply-connected-basepoint</code></p>
+  <h1>换基点的同构 <span class="mx">$\implies$</span> 单连通与基点选取无关</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.pi1-basepoint.html">基点变换</a> <span class="op">+</span> <a href="../nodes/def.group.html">群</a> <span class="op">⟹</span> <a href="../nodes/prop.simply-connected-basepoint.html">单连通与基点无关</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pi1-basepoint.html">基点变换</a> <span class="an-en" lang="en">Change of basepoint</span> <code>prop.pi1-basepoint</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma : [0, 1] \to X$</span> 是从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x_{1}$</span> 的道路，<span class="mx">$\bar{\gamma}$</span> 是它的反向道路。定义</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group.html">群</a> <span class="an-en" lang="en">Group</span> <code>def.group</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是<strong>集合</strong>，<span class="mx">$\cdot$</span> 是 <span class="mx">$G$</span> 上的<strong>二元运算</strong>（即函数 <span class="mx">$G \times G \to G$</span>，<span class="mx">$(a, b) \mapsto a \cdot b$</span>）。称 <span class="mx">$(G, \cdot)$</span> 是一个<strong>群</strong>，当且仅当：</p><ul><li><strong>结合律</strong>：<span class="mx">$(a b) c = a (b c)$</span> 对一切 <span class="mx">$a, b, c \in G$</span> 成立；</li><li><strong>单位元</strong>：存在 <span class="mx">$e \in G$</span> 使 <span class="mx">$e a = a e = a$</span> 对一切 <span class="mx">$a$</span> 成立；</li><li><strong>逆元</strong>：对每个 <span class="mx">$a \in G$</span> 存在 <span class="mx">$a^{-1} \in G$</span> 使 <span class="mx">$a a^{-1} = a^{-1} a = e$</span>。</li></ul><p>交换群单列为 <a class="pn-xlink" data-xlink="def.abelian-group" href="#" title="def.abelian-group">阿贝尔群</a>；本节点只保留群公理。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.simply-connected-basepoint.html">单连通与基点无关</a> <span class="an-en" lang="en">Simple connectivity is basepoint-independent</span> <code>prop.simply-connected-basepoint</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 道路连通。则以下两条等价：</p><p>(i) 存在 <span class="mx">$x_{0} \in X$</span> 使 <span class="mx">$\pi_{1}(X, x_{0}) = 1$</span>； (ii) 对每个 <span class="mx">$x \in X$</span> 都有 <span class="mx">$\pi_{1}(X, x) = 1$</span>。</p><p>因此 <a class="pn-xlink" data-xlink="def.simply-connected" href="#" title="def.simply-connected">单连通</a> 的条件 2 里「对某个（等价地：对每个）基点」中的「等价地」是一条<strong>需要证明</strong>的命题，不是定义的直接结果。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$X$</span> 道路连通。(ii) <span class="mx">$\implies$</span> (i)：取任一点即可。</p><p>(i) <span class="mx">$\implies$</span> (ii)：给定 <span class="mx">$x_{0}$</span> 与任意 <span class="mx">$x$</span>，道路连通给出从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x$</span> 的道路 <span class="mx">$\lambda$</span>。由 <a class="pn-xlink" data-xlink="prop.pi1-basepoint" href="#" title="prop.pi1-basepoint">基点变换</a>，<span class="mx">$[\alpha] \mapsto [\overline{\lambda} \ast \alpha \ast \lambda]$</span> 给出同构 <span class="mx">$\pi_{1}(X, x_{0}) \to \pi_{1}(X, x)$</span>。同构是双射且保单位元，把 <span class="mx">$1$</span> 送到 <span class="mx">$1$</span>，故 <span class="mx">$\pi_{1}(X, x) = 1$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这里用了两次「平凡性在同构下不变」：同构是双射，平凡群只有一个元素，像也只能有一个。没有道路连通就没有 <span class="mx">$\lambda$</span>，同构无从谈起 —— 这就是条件里「道路连通」不可省的确切原因。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.simply-connected-basepoint">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.simply-connected-basepoint.html#e-imp.simply-connected-basepoint">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.simply-connected-basepoint.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

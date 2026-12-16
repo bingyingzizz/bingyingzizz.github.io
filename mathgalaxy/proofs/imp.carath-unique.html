@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>扩张的最大性与 σ-有限唯一性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：预测度还原 ⟹ 扩张的唯一性。沿用上一条的记号，设 ν 是 M(A) 上另一个扩张 μ 0 的测度。 ① ν ≤ μ^ 。 设 E ∈ M(A) ， {Ej} ⊆ A 是 E 的覆盖。由 ν 的次可加性与 ν |A = μ 0 ， ν(E) ≤ ∑j ν(Ej) = ∑j μ0(E…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.carath-unique.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.carath-unique</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.carath-unique</code></p>
+  <h1>扩张的最大性与 σ-有限唯一性</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.caratheodory-extension.html">预测度还原</a> <span class="op">⟹</span> <a href="../nodes/thm.caratheodory-uniqueness.html">扩张的唯一性</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.caratheodory-extension.html">预测度还原</a> <span class="an-en" lang="en">The Carathéodory extension agrees with the premeasure</span> <code>prop.caratheodory-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span> 是<strong>代数</strong>，<span class="mx">$\mu _{0}$</span> 是 <span class="mx">$\mathfrak{A}$</span> 上的<strong>预测度</strong>，<span class="mx">$\mu^{*}$</span> 是由 <span class="mx">$\mu _{0}$</span> 诱导的外测度（按上一条命题，取 <span class="mx">$\mathcal{E} = \mathfrak{A}$</span>、<span class="mx">$\rho = \mu _{0}$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.caratheodory-uniqueness.html">扩张的唯一性</a> <span class="an-en" lang="en">Uniqueness of the Carathéodory extension</span> <code>thm.caratheodory-uniqueness</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu _{0}$</span> 是<strong>环</strong> <span class="mx">$\mathfrak{A}$</span> 上的预测度（Carathéodory 唯一性对环已成立；<span class="mx">$\mathfrak{A}$</span> 是代数时是特例），<span class="mx">$\mu := \mu^{*}|_\mathcal{M}$</span> 是它经 Carathéodory 得到的扩张。若 <span class="mx">$\nu$</span> 是 <span class="mx">$\mathcal{M}(\mathfrak{A})$</span> 上<strong>另一个</strong>扩张 <span class="mx">$\mu _{0}$</span> 的测度，则</p><div class="mx mx-d">$$\nu(E) \le \mu(E)\quad  \forall E \in \mathcal{M}(\mathfrak{A})$$</div><p>且当 <span class="mx">$\mu(E) &lt; \infty$</span> 时等号成立；进而，若 <span class="mx">$\mu$</span> 是 <span class="mx">$\sigma$</span>有限的，则 <span class="mx">$\nu = \mu$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>沿用上一条的记号，设 <span class="mx">$\nu$</span> 是 <span class="mx">$\mathcal{M}(\mathfrak{A})$</span> 上另一个扩张 <span class="mx">$\mu _{0}$</span> 的测度。</p><p><strong>① <span class="mx">$\nu \le \mu^{*}$</span>。</strong> 设 <span class="mx">$E \in \mathcal{M}(\mathfrak{A})$</span>，<span class="mx">$\{E_{j}\} \subseteq \mathfrak{A}$</span> 是 <span class="mx">$E$</span> 的覆盖。由 <span class="mx">$\nu$</span> 的次可加性与 <span class="mx">$\nu |_\mathfrak{A} = \mu _{0}$</span>，</p><div class="mx mx-d">$$\nu(E) \le \sum_j \nu(E_j) = \sum_j \mu_0(E_j)$$</div><p>对所有这样的覆盖取下确界，右边给出 <span class="mx">$\mu^{*}(E) = \mu (E)$</span>。故 <span class="mx">$\nu (E) \le \mu (E)$</span>。</p><p><strong>② <span class="mx">$\mu (E) &lt; \infty$</span> 时取等。</strong> 此时 <span class="mx">$n = \nu (E)$</span> 有限（因为 <span class="mx">$\nu (E) \le \mu (E) &lt; \infty$</span>）—— 但要注意 <span class="mx">$\nu \le \mu$</span> 只在一侧，所以直接两边各取补集：<span class="mx">$E$</span> 可测意味着对任意 <span class="mx">$F \subseteq X$</span> 有 <span class="mx">$\mu (F) = \mu (F\cap E) + \mu (F\setminus E)$</span>，取 <span class="mx">$F = X$</span> 得 <span class="mx">$\mu (X) = \mu (E) + \mu (X\setminus E)$</span>，<strong>这一步要求 <span class="mx">$\mu (X) &lt; \infty$</span></strong> 才好逐项比较。</p><p>一般情形下改用 <span class="mx">$\mathcal{M}(\mathfrak{A})$</span> 中 <span class="mx">$\mu$</span> 有限的集合 <span class="mx">$E_{n} \uparrow X$</span> 作近似（见下）。</p><p><strong>③ <span class="mx">$\sigma$</span>有限时唯一。</strong> 取 <span class="mx">$\mu$</span>有限的可测集 <span class="mx">$E_{n} \uparrow X$</span>（<span class="mx">$\sigma$</span>有限的定义）。</p><p>对每个 <span class="mx">$E_{n}$</span>，用 ② 的论证于 <span class="mx">$E_{n} \cap E$</span> 上得 <span class="mx">$\nu (E \cap E_{n}) = \mu (E \cap E_{n})$</span>；</p><p>令 <span class="mx">$n \to \infty$</span>，两侧分别用下连续性（<span class="mx">$\nu$</span> 与 <span class="mx">$\mu$</span> 都是测度）得到 <span class="mx">$\nu (E) = \mu (E)$</span>。</p><p>故 <span class="mx">$\sigma$</span>有限时 <span class="mx">$\nu = \mu$</span>，扩张唯一。∎</p><p><span class="mx">$&gt;$</span> ⚠ ② 里 <span class="mx">$\mu (E) &lt; \infty$</span> 的等号之所以能成立，用的是「在有限测度的集合上 <span class="mx">$\mu - \nu$</span> 也是测度」这一点。<span class="mx">$\mathcal{M}(\mathfrak{A})$</span> 上会出现无穷值，所以只能逐块比较 —— 这正是 <span class="mx">$\sigma$</span>有限必不可少的原因。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.carath-unique">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.caratheodory-uniqueness.html#e-imp.carath-unique">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.carath-unique.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

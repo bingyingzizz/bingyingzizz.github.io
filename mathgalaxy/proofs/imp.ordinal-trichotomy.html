@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>序数的定义 三歧性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：序数 + 正则公理 ⟹ 序数可比。设 α, β 是序数。 ① 序数的元素是序数。 若 γ ∈ α ： γ ⊆ α （ α 传递），故 γ 传递（ γ 的元素属于 α ，而 α 传递）； 又 ∈ 在 γ 上继承 α 上的良序性，故 γ 是序数。 ② 若 β ⊂ α 则 β ∈ α 。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ordinal-trichotomy.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.ordinal.html#proofs">序数与超限</a><span class="sep">›</span><span aria-current="page">imp.ordinal-trichotomy</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ordinal-trichotomy</code></p>
+  <h1>序数的定义 <span class="mx">$\implies$</span> 三歧性</h1>
+  <p class="pf-rel big"><a href="../nodes/def.ordinal.html">序数</a> <span class="op">+</span> <a href="../nodes/ax.found.html">正则公理</a> <span class="op">⟹</span> <a href="../nodes/thm.ordinal-trichotomy.html">序数可比</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ordinal.html">序数</a> <span class="an-en" lang="en">Ordinal</span> <code>def.ordinal</code>
+  <div class="an-stm"><p>集合 <span class="mx">$\alpha$</span> 称为<strong>序数</strong>（von Neumann 序数），当且仅当：</p><p class="more">…</p></div></li><li><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a href="../nodes/ax.found.html">正则公理</a> <span class="an-en" lang="en">Foundation</span> <code>ax.found</code>
+  <div class="an-stm"><p>每个非空集合都有「<span class="mx">$\in$</span>极小元」：</p><div class="mx mx-d">$$\forall A [ A \ne \emptyset \to \exists x ( x \in A \wedge  x \cap A = \emptyset ) ]$$</div><p>等价说法：<span class="mx">$\in$</span> 是良基关系，不存在无穷递减链</p><div class="mx mx-d">$$x_0 \ni  x_1 \ni  x_2 \ni  \cdots$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ordinal-trichotomy.html">序数可比</a> <span class="an-en" lang="en">Ordinals are comparable</span> <code>thm.ordinal-trichotomy</code>
+  <div class="an-stm"><p>对任意两个序数 <span class="mx">$\alpha, \beta$</span>，下式<strong>恰有一个</strong>成立：</p><div class="mx mx-d">$$\alpha \in \beta, \qquad \alpha = \beta, \qquad \beta \in \alpha$$</div><p>特别地，<span class="mx">$\in$</span> 在序数全体上是<strong>良序</strong>：任意非空的一族序数都有最小元。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\alpha, \beta$</span> 是序数。</p><p><strong>① 序数的元素是序数。</strong> 若 <span class="mx">$\gamma \in \alpha$</span>：<span class="mx">$\gamma \subseteq \alpha$</span>（<span class="mx">$\alpha$</span> 传递），故 <span class="mx">$\gamma$</span> 传递（<span class="mx">$\gamma$</span> 的元素属于 <span class="mx">$\alpha$</span>，而 <span class="mx">$\alpha$</span> 传递）；</p><p>又 <span class="mx">$\in$</span> 在 <span class="mx">$\gamma$</span> 上继承 <span class="mx">$\alpha$</span> 上的良序性，故 <span class="mx">$\gamma$</span> 是序数。</p><p><strong>② 若 <span class="mx">$\beta \subset \alpha$</span> 则 <span class="mx">$\beta \in \alpha$</span>。</strong> 取 <span class="mx">$b$</span> 为 <span class="mx">$\alpha \setminus \beta$</span> 的 <span class="mx">$\in$</span>-最小元。断言 <span class="mx">$\beta = b$</span>。 <span class="mx">$\subseteq$</span>：设 <span class="mx">$x \in \beta$</span>。</p><p>由 <span class="mx">$\beta \subseteq \alpha$</span> 有 <span class="mx">$x \in \alpha$</span>，故 <span class="mx">$x, b \in \alpha$</span>；</p><p>由 <span class="mx">$\in$</span> 在 <span class="mx">$\alpha$</span> 上的<strong>三歧性</strong>（良序蕴含全序），<span class="mx">$x \in b$</span>、<span class="mx">$x = b$</span>、<span class="mx">$b \in x$</span> 恰有一个成立。</p><p>后两种都会给出 <span class="mx">$b \in \beta$</span>（<span class="mx">$x = b$</span> 直接，<span class="mx">$b \in x$</span> 用 <span class="mx">$\beta$</span> 传递），与 <span class="mx">$b$</span> 的取法矛盾。</p><p>故 <span class="mx">$x \in b$</span>。 <span class="mx">$\supseteq$</span>：设 <span class="mx">$x \in b$</span>。由 <span class="mx">$\alpha$</span> 传递得 <span class="mx">$x \in \alpha$</span>。若 <span class="mx">$x \in \alpha \setminus \beta$</span>，则 <span class="mx">$x \in b$</span> 与 <span class="mx">$b$</span> 的最小性矛盾（<span class="mx">$x \in b$</span> 即 <span class="mx">$x$</span> 比 <span class="mx">$b$</span> 小）。故 <span class="mx">$x \in \beta$</span>。 于是 <span class="mx">$\beta = b$</span>，而 <span class="mx">$b \in \alpha$</span>，即 <span class="mx">$\beta \in \alpha$</span>。</p><p><strong>③ 三歧性。</strong> 若 <span class="mx">$\alpha \ne \beta$</span>，则 <span class="mx">$\alpha \subseteq \beta$</span> 与 <span class="mx">$\beta \subseteq \alpha$</span> 不能同时成立。</p><p>不妨设 <span class="mx">$\beta \nsubseteq \alpha$</span>，则 <span class="mx">$\beta \setminus \alpha \ne \emptyset$</span>，故 <span class="mx">$\beta \subset \alpha$</span> 不成立，由 ② 得 <span class="mx">$\alpha \in \beta$</span>。</p><p>对调 <span class="mx">$\alpha, \beta$</span> 同理。</p><p><strong>④ 三者不相容。</strong> 若 <span class="mx">$\alpha \in \beta$</span> 且 <span class="mx">$\beta \in \alpha$</span>，则由传递性 <span class="mx">$\alpha \in \alpha$</span>，与 <span class="mx">$\in$</span> 在 <span class="mx">$\alpha$</span> 上是良序（无 <span class="mx">$\in$</span>-循环）矛盾。</p><p>又 <span class="mx">$\alpha \in \beta$</span> 与 <span class="mx">$\alpha = \beta$</span> 显然不相容。</p><p><strong>⑤ <span class="mx">$\in$</span> 是良序。</strong> 可比性已得；非空序数集合 <span class="mx">$S$</span> 取 <span class="mx">$\alpha \in S$</span>，若 <span class="mx">$\alpha$</span> 不是 <span class="mx">$\in$</span>-最小元，则 <span class="mx">$\alpha \cap S$</span> 是集合，由正则公理有 <span class="mx">$\in$</span>-最小元 <span class="mx">$m$</span>，而 <span class="mx">$m$</span> 也是 <span class="mx">$S$</span> 的 <span class="mx">$\in$</span>-最小元。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>② 是全部关键：「序数之间 <span class="mx">$\subset$</span> 就是 <span class="mx">$\in$</span>」。它让序数的比较退化成集合的属于关系。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ordinal-trichotomy">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.ordinal-trichotomy.html#e-imp.ordinal-trichotomy">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.ordinal.html#proofs">序数与超限 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ordinal-trichotomy.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

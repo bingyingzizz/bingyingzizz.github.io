@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>截口的定义 截口保持可测性 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：截口 ⟹ 截口可测。(a) 令 R = {E ⊆ X × Y : Ex ∈ N 且 E^y ∈ M ∀(x, y) ∈ X × Y} 。 R 含所有矩形：若 E = A × B ，则 Ex = B (x ∈ A), Ex = ∅ (x ∉ A) 两边都在 N 里（ N 含 ∅ ）…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.section-measurable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini</a><span class="sep">›</span><span aria-current="page">imp.section-measurable</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.section-measurable</code></p>
+  <h1>截口的定义 <span class="mx">$\implies$</span> 截口保持可测性</h1>
+  <p class="pf-rel big"><a href="../nodes/def.section.html">截口</a> <span class="op">⟹</span> <a href="../nodes/prop.section-measurable.html">截口可测</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.section.html">截口</a> <span class="an-en" lang="en">Section</span> <code>def.section</code>
+  <div class="an-stm"><p>设 <span class="mx">$E \subseteq X \times Y$</span>。对 <span class="mx">$x \in X$</span>、<span class="mx">$y \in Y$</span> 定义</p><div class="mx mx-d">$$E_x := \{y \in Y : (x, y) \in E\}$$</div><div class="mx mx-d">$$E^y := \{x \in X : (x, y) \in E\}$$</div><p>分别叫 <span class="mx">$E$</span> 在 <span class="mx">$x$</span> 处的<strong>纵截口</strong>与在 <span class="mx">$y$</span> 处的<strong>横截口</strong>。</p><p>类似地，对函数 <span class="mx">$f : X \times Y \to \mathbb{C}$</span> 定义</p><div class="mx mx-d">$$f_x(y) := f^y(x) := f(x, y)$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.section-measurable.html">截口可测</a> <span class="an-en" lang="en">Sections of measurable sets and functions</span> <code>prop.section-measurable</code>
+  <div class="an-stm"><p><strong>(a)</strong> 若 <span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span>，则对一切 <span class="mx">$x \in X$</span> 有 <span class="mx">$E_x \in \mathcal{N}$</span>，对一切 <span class="mx">$y \in Y$</span> 有 <span class="mx">$E^y \in \mathcal{M}$</span>。</p><p><strong>(b)</strong> 若 <span class="mx">$f$</span> 是 <span class="mx">$\mathcal{M} \otimes  \mathcal{N}$</span>-可测的，则对一切 <span class="mx">$x$</span> 有 <span class="mx">$f_x$</span> 是 <span class="mx">$\mathcal{N}$</span>-可测的，对一切 <span class="mx">$y$</span> 有 <span class="mx">$f^y$</span> 是 <span class="mx">$\mathcal{M}$</span>-可测的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(a)</strong> 令 <span class="mx">$\mathcal{R} = \{E \subseteq X \times Y : E_x \in \mathcal{N}\text{ 且} E^y \in \mathcal{M}\quad  \forall(x, y) \in X \times Y\}$</span>。</p><ul><li><strong><span class="mx">$\mathcal{R}$</span> 含所有矩形</strong>：若 <span class="mx">$E = A \times B$</span>，则</li></ul><div class="mx mx-d">$$E_x = B\quad  (x \in A), \quad  E_x = \emptyset\quad  (x \notin A)$$</div><p>两边都在 <span class="mx">$\mathcal{N}$</span> 里（<span class="mx">$\mathcal{N}$</span> 含 <span class="mx">$\emptyset$</span>）；横截口同理。</p><ul><li><strong><span class="mx">$\mathcal{R}$</span> 是 <span class="mx">$\sigma$</span>代数</strong>：截口运算保持并、交、补 —— 例如 <span class="mx">$(\bigcup_n E^{(n)})_x = \bigcup_n E^{(n)}_x$</span>、<span class="mx">$(E^c)_x = (E_x)^c$</span>（这里用的是 <span class="mx">$Y$</span> 在 <span class="mx">$X \times Y$</span> 中的「竖条」补集）。</li></ul><p>故 <span class="mx">$\mathcal{R}$</span> 对可数并与补封闭。</p><p>于是 <span class="mx">$\mathcal{R} \supseteq \mathcal{M}($</span>矩形族<span class="mx">$) = \mathcal{M} \otimes \mathcal{N}$</span>，(a) 得证。</p><p><strong>(b)</strong> 设 <span class="mx">$f$</span> 是 <span class="mx">$\mathcal{M}\otimes\mathcal{N}$</span>可测，<span class="mx">$B \subseteq \mathbb{C}$</span> 可测。则</p><div class="mx mx-d">$$f_x^{-1}(B) = \{y : f(x, y) \in B\} = (f^{-1}(B))_x$$</div><p>而 <span class="mx">$f^{-1}(B) \in \mathcal{M} \otimes  \mathcal{N}$</span>，由 (a) 它的纵截口属于 <span class="mx">$\mathcal{N}$</span>，即 <span class="mx">$f_x^{-1}(B) \in \mathcal{N}$</span>。所以 <span class="mx">$f_x$</span> 可测。横截口同理。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.section-measurable">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.section-measurable.html#e-imp.section-measurable">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.section-measurable.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

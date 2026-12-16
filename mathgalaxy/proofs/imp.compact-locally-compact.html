@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.compact-locally-compact · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：紧 ⟹ 局部紧空间。设 X 紧。 对任意 x ∈ X ： X 自己是紧集（假设），而 X 又是 x 的邻域（ X 开于自身）。 于是 x ∈ mathringX = X ⊆ X —— 这正是「每个点都有紧邻域」的…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.compact-locally-compact.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.convergence.html#proofs">收敛与紧性</a><span class="sep">›</span><span aria-current="page">imp.compact-locally-compact</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.compact-locally-compact</code></p>
+  <h1><a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact.html">紧</a> <span class="an-en" lang="en">Compact</span> <code>def.compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>拓扑空间</strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong>开覆盖</strong>都有有限子覆盖：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p>子集 <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配子空间拓扑后是紧空间。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.locally-compact-space.html">局部紧空间</a> <span class="an-en" lang="en">Locally compact space</span> <code>def.locally-compact-space</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>局部紧的</strong>，如果<strong>每个点都有紧邻域</strong>：对每个 <span class="mx">$x \in X$</span>，存在紧集 <span class="mx">$K$</span> 使</p><div class="mx mx-d">$$x \in \mathring{K}$$</div><p>这里<strong>不要求</strong> <span class="mx">$X$</span> 是 Hausdorff 的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$X$</span> 紧。</p><p>对任意 <span class="mx">$x \in X$</span>：<span class="mx">$X$</span> 自己是紧集（假设），而 <span class="mx">$X$</span> 又是 <span class="mx">$x$</span> 的邻域（<span class="mx">$X$</span> 开于自身）。</p><p>于是 <span class="mx">$x \in \mathring{X} = X \subseteq X$</span> —— 这正是「每个点都有紧邻域」的要求（<a class="pn-xlink" data-xlink="def.locally-compact-space" href="#" title="def.locally-compact-space">局部紧空间</a> 的判据 <span class="mx">$x \in \mathring{K}$</span>，取 <span class="mx">$K = X$</span>）✓。</p><p>∎</p><p>⭐ 这条几乎是定义级别的，但它<strong>不是</strong>废话：局部紧的定义允许「每个点有个小的紧邻域」，紧性给的是「整体紧」，而整体紧在<strong>子空间</strong>上不遗传给邻域 —— 所以「紧 <span class="mx">$\implies$</span> 局部紧」要用 <span class="mx">$K = X$</span> 这一招，而「局部紧」的逆不成立（<span class="mx">$\mathbb{R}$</span> 局部紧但不紧）。这条证明的是<strong>局部紧</strong>；要得到「局部紧 Hausdorff」，还需把 Hausdorff 作为额外假设（见下一条）。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>源头是特例或更强的条件、目标是独立的一般定义，这条只作逻辑包含、不分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.compact-locally-compact">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.locally-compact-space.html#e-imp.compact-locally-compact">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.convergence.html#proofs">收敛与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.compact-locally-compact.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

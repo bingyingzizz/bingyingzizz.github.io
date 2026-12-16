@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>标架联络 曲面上有一个仿射联络 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：联络形式 + 活动标架 ⟹ 仿射联络。设 S⊆ℝ^3 是正则曲面， bar∇ 是 ℝ^3 的平坦联络（ bar∇XY = dY(X) ，把 Y 当成 ℝ^3 -值函数）。 对切向量场定义（上标 ⊤ 表示投影到切平面） ∇XY := (bar∇XY)^⊤. 三条公理逐条验证： 对 X…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-surface-connection.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.tu-surface-connection</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-surface-connection</code></p>
+  <h1>标架联络 <span class="mx">$\implies$</span> 曲面上有一个仿射联络</h1>
+  <p class="pf-rel big"><a href="../nodes/def.connection-form.html">联络形式</a> <span class="op">+</span> <a href="../nodes/def.moving-frame.html">活动标架</a> <span class="op">⟹</span> <a href="../nodes/def.affine-connection.html">仿射联络</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.connection-form.html">联络形式</a> <span class="an-en" lang="en">Connection Form</span> <code>def.connection-form</code>
+  <div class="an-stm"><p>白话：标架<strong>自己也会转</strong> —— 沿某个方向走一小步，<span class="mx">$(e_{1},e_{2},e_{3})$</span> 就微微转动一点。<strong>联络形式</strong>就是把这件「转动」记下来的九个 <span class="mx">$1$</span>-形式：喂给它一个方向，它告诉你标架绕哪个轴、转多快。和 Christoffel 符号是一回事，只是换了正交标架来记。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.moving-frame.html">活动标架</a> <span class="an-en" lang="en">Moving Frame</span> <code>def.moving-frame</code>
+  <div class="an-stm"><p>设 <span class="mx">$U_{0} \subseteq S$</span> 是曲面上的开集。<strong>活动标架</strong>是三个 <span class="mx">$C^{1}$</span> 向量场 <span class="mx">$e_{1}, e_{2}, e_{3}$</span>，使每点的 <span class="mx">$(e_{1}, e_{2}, e_{3})$</span> 都是 <span class="mx">$\mathbb{R}^{3}$</span> 的标准正交基（随点移动而变，故名「活动」）。<strong>对偶余标架</strong>是</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.affine-connection.html">仿射联络</a> <span class="an-en" lang="en">Affine Connection</span> <code>def.affine-connection</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：规定「把一个向量沿某个方向搬运时怎么变」—— 有了这条规则才能对向量场求导，进而谈加速度、测地线与曲率。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$S\subseteq\mathbb{R}^{3}$</span> 是正则曲面，<span class="mx">$\bar\nabla$</span> 是 <span class="mx">$\mathbb{R}^{3}$</span> 的平坦联络（<span class="mx">$\bar\nabla_{X}Y = \mathrm{d}Y(X)$</span>，把 <span class="mx">$Y$</span> 当成 <span class="mx">$\mathbb{R}^{3}$</span>-值函数）。</p><p>对切向量场定义（上标 <span class="mx">$\top$</span> 表示投影到切平面）</p><div class="mx mx-d">$$\nabla_{X}Y := \bigl(\bar\nabla_{X}Y\bigr)^{\top}.$$</div><p>三条公理逐条验证：</p><ul><li><strong>对 <span class="mx">$X$</span> 的 <span class="mx">$C^{\infty}(S)$</span>-线性</strong>：来自 <span class="mx">$\bar\nabla$</span> 的对应性质与投影的线性；</li><li><strong>对 <span class="mx">$Y$</span> 的 <span class="mx">$\mathbb{R}$</span>-线性</strong>：同上；</li><li><strong>Leibniz 律</strong>：<span class="mx">$\bar\nabla_{X}(fY) = (Xf)Y+f\bar\nabla_{X}Y$</span>，而 <span class="mx">$(Xf)Y$</span> 已经切向，投影后等式不变。</li></ul><p><strong>无挠</strong>：<span class="mx">$\nabla_{X}Y-\nabla_{Y}X = \bigl([X,Y]\bigr)^{\top} = [X,Y]$</span>（<span class="mx">$[X,Y]$</span> 本来就切于 <span class="mx">$S$</span>）。</p><p><strong>保度量</strong>：<span class="mx">$\langle\cdot,\cdot\rangle$</span> 是 <span class="mx">$\mathbb{R}^{3}$</span> 的常度量、<span class="mx">$\bar\nabla$</span> 保它，而投影不改变两个切向量的内积。</p><p>所以 <span class="mx">$\nabla$</span> 是 <span class="mx">$S$</span> 上的 Levi-Civita 联络。</p><p><strong>与联络形式的关系</strong>：取单位正交标架 <span class="mx">$(e_{1},e_{2})$</span>，则 <span class="mx">$\bar\nabla_{X}e_{j} = \mathrm{d}e_{j}(X)$</span>，于是</p><div class="mx mx-d">$$\nabla_{X}e_{j} = \bigl(\mathrm{d}e_{j}(X)\bigr)^{\top} = \sum_{k=1}^{2}\omega^{k}_{\ j}(X)\,e_{k},\qquad \omega^{k}_{\ j}(X) = \langle \mathrm{d}e_{j}(X),e_{k}\rangle ,$$</div><p>正是 <a class="pn-xlink" data-xlink="def.connection-form" href="#" title="def.connection-form">联络形式</a> 的联络形式（上标记分量、下标记被微分的标架向量）。∎</p><p>⭐ 所以「结构方程」不是新的公理系统，而是<strong>仿射联络 + 正交标架</strong>的坐标写法：第一结构方程 = 无挠，第二结构方程 = 曲率形式。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-surface-connection">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.affine-connection.html#e-imp.tu-surface-connection">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-surface-connection.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

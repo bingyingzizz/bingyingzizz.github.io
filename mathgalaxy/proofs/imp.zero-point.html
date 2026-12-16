@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>介值定理 零点定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：介值定理 ⟹ 零点定理。设 f(a) f(b) &lt; 0 。不妨设 f(a) &lt; 0 &lt; f(b) —— 于是 c = 0 介于 f(a) 与 f(b) 之间。由介值定理，存在 ξ ∈ [a, b] 使 f(ξ) = 0 。 再把 ξ 取到端点之内：若 f(a) f(b) &lt; 0 则…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.zero-point.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.continuity.html#proofs">连续与紧性</a><span class="sep">›</span><span aria-current="page">imp.zero-point</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.zero-point</code></p>
+  <h1>介值定理 <span class="mx">$\implies$</span> 零点定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.ivt.html">介值定理</a> <span class="op">⟹</span> <a href="../nodes/cor.zero-point.html">零点定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ivt.html">介值定理</a> <span class="an-en" lang="en">Intermediate value theorem</span> <code>thm.ivt</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，<span class="mx">$c$</span> 是介于 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> 之间的<strong>任意</strong>实数。则存在 <span class="mx">$\xi \in [a, b]$</span> 使</p><div class="mx mx-d">$$f(\xi) = c$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.zero-point.html">零点定理</a> <span class="an-en" lang="en">Bolzano's theorem</span> <code>cor.zero-point</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续，且 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> <strong>异号</strong>（<span class="mx">$f(a) f(b) &lt; 0$</span>）。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f(\xi) = 0$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f(a) f(b) &lt; 0$</span>。不妨设 <span class="mx">$f(a) &lt; 0 &lt; f(b)$</span> —— 于是 <span class="mx">$c = 0$</span> 介于 <span class="mx">$f(a)$</span> 与 <span class="mx">$f(b)$</span> 之间。由介值定理，存在 <span class="mx">$\xi \in [a, b]$</span> 使 <span class="mx">$f(\xi) = 0$</span>。</p><p>再把 <span class="mx">$\xi$</span> 取到端点之内：若 <span class="mx">$f(a) f(b) &lt; 0$</span> 则 <span class="mx">$f(a) \ne 0$</span>、<span class="mx">$f(b) \ne 0$</span>，所以 <span class="mx">$\xi \ne a$</span>、<span class="mx">$\xi \ne b$</span>，即 <span class="mx">$\xi \in (a, b)$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「取到端点之内」这一步正是零点定理比介值定理多出来的那一点内容。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.zero-point">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.zero-point.html#e-imp.zero-point">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.continuity.html#proofs">连续与紧性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.zero-point.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

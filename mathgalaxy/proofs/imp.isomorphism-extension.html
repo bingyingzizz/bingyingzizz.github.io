@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.isomorphism-extension · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：域扩张 + 不可约多项式 + 商环 + 多项式环 ⟹ 同构延拓。证明：由 σ 诱导环同构 Φ:F[x]→ F'[x] ， h↦ h^σ 。因 p 不可约、 Φ 保次数， p^σ 不可约。又 p 是求值核 ker(evα:F[x]→ L) 的生成元（ p 不可约且 p(α)=0 ）…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.isomorphism-extension.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.galois.html#proofs">Galois 理论</a><span class="sep">›</span><span aria-current="page">imp.isomorphism-extension</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.isomorphism-extension</code></p>
+  <h1><a href="../nodes/def.field-extension.html">域扩张</a> <span class="op">+</span> <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <span class="op">+</span> <a href="../nodes/def.quotient-ring.html">商环</a> <span class="op">+</span> <a href="../nodes/def.polynomial-ring.html">多项式环</a> <span class="op">⟹</span> <a href="../nodes/lem.isomorphism-extension.html">同构延拓</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.field-extension.html">域扩张</a> <span class="op">+</span> <a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <span class="op">+</span> <a href="../nodes/def.quotient-ring.html">商环</a> <span class="op">+</span> <a href="../nodes/def.polynomial-ring.html">多项式环</a> <span class="op">⟹</span> <a href="../nodes/lem.isomorphism-extension.html">同构延拓</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.field-extension.html">域扩张</a> <span class="an-en" lang="en">Field extension</span> <code>def.field-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$F \subseteq K$</span> 都是域，且 <span class="mx">$F$</span> 的运算就是 <span class="mx">$K$</span> 的运算在 <span class="mx">$F$</span> 上的限制。这时称 <span class="mx">$K$</span> 是 <span class="mx">$F$</span> 的一个<strong>扩域</strong>，记作 <span class="mx">$K/F$</span>（读作「<span class="mx">$K$</span> over <span class="mx">$F$</span>」）。</p><p>把 <span class="mx">$K$</span> 看成 <span class="mx">$F$</span> 上的<strong>向量空间</strong>（加法来自 <span class="mx">$K$</span>，纯量乘法就是 <span class="mx">$F$</span> 中的乘法），它的维数叫<strong>次数</strong>：</p><div class="mx mx-d">$$[K : F] := \dim_{F} K .$$</div><p><span class="mx">$[K:F] &lt; \infty$</span> 时叫<strong>有限扩张</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.irreducible-poly.html">不可约多项式</a> <span class="an-en" lang="en">Irreducible polynomial</span> <code>def.irreducible-poly</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in K[x]$</span> 是非零、非单位（即 <span class="mx">$\deg f \ge 1$</span>）。称 <span class="mx">$f$</span> <strong>可约</strong>，当且仅当存在 <span class="mx">$g, h \in K[x]$</span> 满足</p><div class="mx mx-d">$$f = g\,h, \qquad \deg g \ge 1, \ \deg h \ge 1$$</div><p>否则称 <span class="mx">$f$</span> <strong>不可约</strong>（irreducible）。</p><p>等价说法：<span class="mx">$f$</span> 不可约 <span class="mx">$\iff$</span> <span class="mx">$f$</span> 在环 <span class="mx">$K[x]$</span> 里不能写成两个次数更小的非单位之积 <span class="mx">$\iff$</span> 主理想 <span class="mx">$(f)$</span> 是 <span class="mx">$K[x]$</span> 的<strong>极大理想</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quotient-ring.html">商环</a> <span class="an-en" lang="en">Quotient ring</span> <code>def.quotient-ring</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是环，<span class="mx">$I \subseteq A$</span> 是理想。在加法商群 <span class="mx">$A/I$</span> 上定义 <span class="mx">$(a+I)+(b+I) := (a+b)+I, \qquad (a+I)(b+I) := ab+I .$</span> 这两个运算良定义，使 <span class="mx">$A/I$</span> 成为环，称为<strong>商环</strong>；商映射 <span class="mx">$\pi : A \to A/I$</span>、<span class="mx">$\pi(a) = a+I$</span> 是环同态，且 <span class="mx">$\ker \pi = I$</span>。</p><p><strong>泛性质</strong>：若 <span class="mx">$f : A \to B$</span> 是环同态且 <span class="mx">$f(I) = 0$</span>，则存在唯一环同态 <span class="mx">$\bar f : A/I \to B$</span> 使 <span class="mx">$\bar f \circ \pi = f$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.polynomial-ring.html">多项式环</a> <span class="an-en" lang="en">Polynomial ring</span> <code>def.polynomial-ring</code>
+  <div class="an-stm"><p>在 <span class="mx">$K$</span> 上全体一元多项式构成的集合 <span class="mx">$K[x]$</span> 上定义</p><div class="mx mx-d">$$(f + g)_i := a_i + b_i, \qquad (fg)_i := \sum_{j=0}^{i} a_j\, b_{i-j}$$</div><p>（加法逐项、乘法是<strong>卷积</strong>）。则 <span class="mx">$K[x]$</span> 是交换含幺环，叫 <span class="mx">$K$</span> 上的<strong>多项式环</strong>，而且</p><div class="mx mx-d">$$\deg(fg) = \deg f + \deg g \qquad (f, g \ne 0)$$</div><p>由此 <span class="mx">$K[x]$</span> 是<strong>整环</strong>（无零因子）：<span class="mx">$fg = 0 \implies f = 0$</span> 或 <span class="mx">$g = 0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.isomorphism-extension.html">同构延拓</a> <span class="an-en" lang="en">Isomorphism extension</span> <code>lem.isomorphism-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$\sigma:F\to F'$</span> 是域同构，<span class="mx">$p\in F[x]$</span> 不可约，<span class="mx">$p^{\sigma}\in F'[x]$</span> 是系数逐项取 <span class="mx">$\sigma$</span> 的像所得多项式。若 <span class="mx">$\alpha$</span> 是 <span class="mx">$p$</span> 在 <span class="mx">$F$</span> 的扩域中的根，<span class="mx">$\alpha'$</span> 是 <span class="mx">$p^{\sigma}$</span> 在 <span class="mx">$F'$</span> 的扩域中的根，则 <span class="mx">$\sigma$</span> 唯一地延拓为域同构 <span class="mx">$\tilde\sigma:F(\alpha)\to F'(\alpha')$</span>，且 <span class="mx">$\tilde\sigma(\alpha)=\alpha'$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>证明：由 <span class="mx">$\sigma$</span> 诱导环同构 <span class="mx">$\Phi:F[x]\to F'[x]$</span>，<span class="mx">$h\mapsto h^{\sigma}$</span>。因 <span class="mx">$p$</span> 不可约、<span class="mx">$\Phi$</span> 保次数，<span class="mx">$p^{\sigma}$</span> 不可约。又 <span class="mx">$p$</span> 是求值核 <span class="mx">$\ker(\operatorname{ev}_{\alpha}:F[x]\to L)$</span> 的生成元（<span class="mx">$p$</span> 不可约且 <span class="mx">$p(\alpha)=0$</span>），故 <span class="mx">$\Phi((p))=(p^{\sigma})=\ker(\operatorname{ev}_{\alpha'})$</span>。于是 <span class="mx">$\Phi$</span> 下降为域同构 <span class="mx">$\bar\Phi:F[x]/(p)\to F'[x]/(p^{\sigma})$</span>。由第一同构定理，<span class="mx">$\operatorname{ev}_{\alpha}$</span>、<span class="mx">$\operatorname{ev}_{\alpha'}$</span> 分别诱导 <span class="mx">$F[x]/(p)\cong F(\alpha)$</span>、<span class="mx">$F'[x]/(p^{\sigma})\cong F'(\alpha')$</span>；复合得到 <span class="mx">$\tilde\sigma:F(\alpha)\to F'(\alpha')$</span>，且 <span class="mx">$\tilde\sigma|_F=\sigma$</span>、<span class="mx">$\tilde\sigma(\alpha)=\alpha'$</span>。唯一性：<span class="mx">$F(\alpha)=F[\alpha]$</span>，任何同构由 <span class="mx">$\alpha$</span> 的像决定，而该像必须是 <span class="mx">$p^{\sigma}$</span> 的根；给定 <span class="mx">$\alpha'$</span> 后，<span class="mx">$\sum c_i\alpha^i$</span> 只能映到 <span class="mx">$\sum\sigma(c_i)\alpha'^i$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>把单扩张写成不可约多项式的商域，再把基域同构搬过去。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.isomorphism-extension">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.isomorphism-extension.html#e-imp.isomorphism-extension">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.galois.html#proofs">Galois 理论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.isomorphism-extension.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

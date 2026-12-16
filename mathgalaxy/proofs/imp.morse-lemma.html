@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>积分形式的 Taylor 余项 + 对称矩阵的光滑配方 Morse 引理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：多元 Taylor 公式 + 混合偏导相等 ⟹ Morse 引理。第一步：把一阶 Taylor 余项写成积分（避开「 'θ 依赖 h 」这个坑）。 对 φ(t) := f(a + t(x - a)) 用带积分余项的 Taylor 公式， f(x) - f(a) = φ(1) - φ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.morse-lemma.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.morse-lemma</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.morse-lemma</code></p>
+  <h1>积分形式的 Taylor 余项 + 对称矩阵的光滑配方 <span class="mx">$\implies$</span> Morse 引理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> <span class="op">+</span> <a href="../nodes/thm.mixed-partials.html">混合偏导相等</a> <span class="op">⟹</span> <a href="../nodes/thm.morse-lemma.html">Morse 引理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.taylor-multi.html">多元 Taylor 公式</a> <span class="an-en" lang="en">Taylor Formula in Several Variables</span> <code>thm.taylor-multi</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 是 <span class="mx">$C^{k+1}$</span>，<span class="mx">$a \in U$</span>。则对 <span class="mx">$h$</span> 充分小，</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mixed-partials.html">混合偏导相等</a> <span class="an-en" lang="en">Equality of Mixed Partial Derivatives</span> <code>thm.mixed-partials</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 的二阶偏导 <span class="mx">$\partial_i \partial_j f$</span> 与 <span class="mx">$\partial_j \partial_i f$</span> 都在 <span class="mx">$a$</span> 的某邻域里存在，且在 <span class="mx">$a$</span> 处连续。则</p><div class="mx mx-d">$$\partial_i \partial_j f(a) = \partial_j \partial_i f(a)$$</div><p>特别地，<span class="mx">$f \in C^{2}$</span> 时 <span class="mx">$H_f(a)$</span> 是对称矩阵。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.morse-lemma.html">Morse 引理</a> <span class="an-en" lang="en">Morse Lemma</span> <code>thm.morse-lemma</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}$</span> 是 <span class="mx">$C^{m+2}$</span>（<span class="mx">$m \ge 1$</span>），<span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>非退化临界点</strong>（即 <span class="mx">$\nabla f(a) = 0$</span> 且 <span class="mx">$\det H_f(a) \ne 0$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：把一阶 Taylor 余项写成积分（避开「<span class="mx">$'\theta$</span> 依赖 <span class="mx">$h$</span>」这个坑）。</strong> 对 <span class="mx">$\varphi(t) := f(a + t(x - a))$</span> 用带积分余项的 Taylor 公式，</p><div class="mx mx-d">$$f(x) - f(a) = \varphi(1) - \varphi(0) = \varphi'(0) + \int_0^1 (1 - t)\,\varphi''(t)\,dt = 0 + \sum_{i,j} h_{ij}(x)\,(x_i - a_i)(x_j - a_j)$$</div><p>其中（<span class="mx">$\varphi'(0) = Df(a)(x-a) = 0$</span> 用了临界性）</p><div class="mx mx-d">$$h_{ij}(x) := \int_0^1 (1 - t)\, \partial_i\partial_j f\bigl( a + t(x - a) \bigr)\, dt$$</div><p><strong>第二步：<span class="mx">$h_{ij}$</span> 的性质。</strong> 积分号下求导说明 <span class="mx">$h_{ij}$</span> 与 <span class="mx">$f$</span> 有同样的光滑性；<span class="mx">$h_{ij}(a) = \frac{1}{2}\partial_i\partial_j f(a)$</span>；</p><p>由 <a class="pn-xlink" data-xlink="thm.mixed-partials" href="#" title="thm.mixed-partials">混合偏导相等</a>，<span class="mx">$h_{ij} = h_{ji}$</span>（<span class="mx">$f \in C^{2}$</span> 即可）。</p><p>记对称矩阵函数 <span class="mx">$h(x) := (h_{ij}(x))$</span>。</p><p>于是</p><div class="mx mx-d">$$f(x) - f(a) = (x - a)^{\mathsf{T}}\, h(x)\, (x - a)$$</div><p><strong>第三步：光滑配方（把 <span class="mx">$h(x)$</span> 对角化）。</strong> 在 <span class="mx">$a$</span> 附近 <span class="mx">$h(x)$</span> 非退化（因 <span class="mx">$h(a) = \frac{1}{2}H_f(a)$</span> 可逆，可逆是开条件）。用<strong>光滑的 Gram–Schmidt / 配方法</strong>对对称矩阵函数作合同变换：逐步消去非对角项，得到</p><div class="mx mx-d">$$f(x) - f(a) = \sum_{i=1}^{n} \varepsilon_i\, \sigma_i(x)\, \bigl( y_i(x) \bigr)^{2}, \qquad \varepsilon_i \in \{\pm 1\}$$</div><p>其中 <span class="mx">$\sigma_i(x) &gt; 0$</span> 光滑、<span class="mx">$y_i(x)$</span> 是光滑函数且 <span class="mx">$D y(a)$</span> 可逆（每一步的变换矩阵在 <span class="mx">$a$</span> 附近可逆）。</p><p><strong>第四步：把 <span class="mx">$\sigma_i$</span> 吸收进坐标。</strong> 令 <span class="mx">$u_i := \sqrt{\varepsilon_i\sigma_i(x)}\; y_i(x)$</span>。因 <span class="mx">$\sigma_i &gt; 0$</span>，<span class="mx">$u$</span> 是 <span class="mx">$a$</span> 附近的光滑坐标（<span class="mx">$Du(a)$</span> 可逆），而</p><div class="mx mx-d">$$f - f(a) = \sum_i \varepsilon_i u_i^{2}$$</div><p><strong>第五步：<span class="mx">$\varepsilon_i$</span> 的符号个数 = Morse 指数。</strong> 由 <span class="mx">$h(a) = \frac{1}{2}H_f(a)$</span> 与合同变换保惯性（Sylvester 惯性定律），负号的个数正是 <span class="mx">$H_f(a)$</span> 的负特征值个数 <span class="mx">$k$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 第一步的积分写法是这条证明的技术核心：<strong>它把 <span class="mx">$o(\|x-a\|)$</span> 级别的余项变成了一个显式光滑的矩阵函数</strong>，于是配方可以光滑地进行。若用 Lagrange 余项，<span class="mx">$\theta$</span> 依赖 <span class="mx">$x$</span>，配方就不是光滑的了。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.morse-lemma">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.morse-lemma.html#e-imp.morse-lemma">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.morse-lemma.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

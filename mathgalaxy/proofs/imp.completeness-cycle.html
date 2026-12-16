@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>六条（强连通块） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：ℝ 是完备有序域 + 单调有界定理 + 闭区间套定理 + Bolzano–Weierstrass 定理 + Cauchy 收敛准则 + ℝ 是完备度量空间 ⟹ 完备性的六条等价。记六条为 (1)–(6)。已有四条箭头： (1) ⟹ (2)：见「确界原理 ⟹ 单调有界定理」； (2)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.completeness-cycle.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画</a><span class="sep">›</span><span aria-current="page">imp.completeness-cycle</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.completeness-cycle</code></p>
+  <h1>六条（强连通块）</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">+</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="op">+</span> <a href="../nodes/lem.nested-intervals.html">闭区间套定理</a> <span class="op">+</span> <a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="op">+</span> <a href="../nodes/thm.real-complete-metric.html">ℝ 是完备度量空间</a> <span class="op">⟹</span> <a href="../nodes/thm.completeness-equivalent.html">完备性的六条等价</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">6</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="an-en" lang="en">Least upper bound property</span> <code>thm.real-ordered-field</code>
+  <div class="an-stm"><p>上面构造出来的 <span class="mx">$(\mathbb{R}, +, \cdot, \le)$</span> 满足三组性质：</p><p><strong>(i) 域公理</strong>：<span class="mx">$(\mathbb{R}, +, \cdot)$</span> 是域 —— 加减乘除（除以非零元）都封闭，且有结合、交换、分配律；</p><p><strong>(ii) 序公理</strong>：<span class="mx">$\le$</span> 是全序，且与运算相容：</p><div class="mx mx-d">$$a \le b \implies a + c \le b + c, \qquad a \le b,\ 0 \le c \implies ac \le bc$$</div><p><strong>(iii) 完备性（确界原理）</strong>：<span class="mx">$\mathbb{R}$</span> 的<strong>每个非空有上界的子集都有上确界</strong>。</p><p>此外 <span class="mx">$\mathbb{Q}$</span> 的嵌入像在 <span class="mx">$\mathbb{R}$</span> 中<strong>稠密</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="an-en" lang="en">Monotone bounded convergence theorem</span> <code>thm.monotone-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span>。</p><ul><li>若 <span class="mx">$x_n$</span> 递增（<span class="mx">$x_1 \le x_2 \le \cdots$</span>）且有上界，则 <span class="mx">$\{x_n\}$</span> 收敛，且</li></ul><div class="mx mx-d">$$\lim_{n \to \infty} x_n = \sup_{n} x_n$$</div><ul><li>若 <span class="mx">$x_n$</span> 递减且有下界，则 <span class="mx">$\{x_n\}$</span> 收敛，且 <span class="mx">$\lim_{n \to \infty} x_n = \inf_{n} x_n$</span>。</li></ul></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.nested-intervals.html">闭区间套定理</a> <span class="an-en" lang="en">Nested interval theorem</span> <code>lem.nested-intervals</code>
+  <div class="an-stm"><p>设 <span class="mx">$I_n = [a_n, b_n]$</span> 是一列<strong>闭</strong>区间，满足</p><ul><li><span class="mx">$I_1 \supseteq I_2 \supseteq \cdots$</span>（嵌套），</li><li><span class="mx">$b_n - a_n \to 0$</span>（长度趋于零）。</li></ul><p>则 <span class="mx">$\bigcap_{n=1}^{\infty} I_n$</span> 恰含<strong>一个</strong>点。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="an-en" lang="en">Bolzano–Weierstrass theorem</span> <code>thm.bolzano-weierstrass</code>
+  <div class="an-stm"><p>每个有界实数列都有收敛子列。等价地：<span class="mx">$\mathbb{R}$</span> 的每个有界无限子集都有聚点。</p><p>在 <span class="mx">$\mathbb{R}^{n}$</span> 里逐坐标使用它，得到：<span class="mx">$\mathbb{R}^{n}$</span> 的有界列必有收敛子列。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="an-en" lang="en">Cauchy criterion</span> <code>thm.cauchy-criterion</code>
+  <div class="an-stm"><p>实数列 <span class="mx">$\{x_n\}$</span> 收敛（到某个实数），当且仅当它是 Cauchy 列。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.real-complete-metric.html">ℝ 是完备度量空间</a> <span class="an-en" lang="en">R is a complete metric space</span> <code>thm.real-complete-metric</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{R}$</span> 上取距离 <span class="mx">$d(x, y) := |x - y|$</span>。则 <span class="mx">$(\mathbb{R}, d)$</span> 是<strong>完备</strong>度量空间：其中每个 Cauchy 列都收敛。</p><p>这正是 Cauchy 收敛准则用距离空间的语言重写一遍 —— 一句话：<span class="mx">$\mathbb{R}$</span> 是完备的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.completeness-equivalent.html">完备性的六条等价</a> <span class="an-en" lang="en">Six equivalent forms of completeness</span> <code>thm.completeness-equivalent</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{R}$</span> 上，下列六条<strong>彼此等价</strong>：</p><p><strong>(1) 确界原理</strong>：<span class="mx">$\mathbb{R}$</span> 的每个非空有上界的子集都有上确界。</p><p><strong>(2) 单调有界定理</strong>：递增有上界的数列收敛。</p><p><strong>(3) 闭区间套定理</strong>：嵌套的闭区间若长度趋于零，交集恰含一个点。</p><p><strong>(4) Bolzano–Weierstrass</strong>：每个有界数列都有收敛子列。</p><p><strong>(5) Cauchy 收敛准则</strong>：Cauchy 列收敛。</p><p><strong>(6) 度量完备</strong>：<span class="mx">$(\mathbb{R}, |x - y|)$</span> 是完备度量空间。</p><p>六条构成一个<strong>强连通块</strong>：任取一条都能推出其余五条。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记六条为 (1)–(6)。已有四条箭头：</p><ul><li>(1) <span class="mx">$\implies$</span> (2)：见「确界原理 <span class="mx">$\implies$</span> 单调有界定理」；</li><li>(2) <span class="mx">$\implies$</span> (3)：见「单调有界定理 <span class="mx">$\implies$</span> 闭区间套定理」；</li><li>(3) <span class="mx">$\implies$</span> (4)：见「闭区间套定理 <span class="mx">$\implies$</span> Bolzano–Weierstrass」；</li><li>(4) <span class="mx">$\implies$</span> (5)：见「Bolzano–Weierstrass <span class="mx">$\implies$</span> Cauchy 收敛准则」；</li><li>(5) <span class="mx">$\implies$</span> (6)：见「Cauchy 准则 <span class="mx">$\implies$</span> <span class="mx">$\mathbb{R}$</span> 完备」。</li></ul><p>还差最后一条：</p><p><strong>(6) <span class="mx">$\implies$</span> (1)</strong>：设 <span class="mx">$S \subseteq \mathbb{R}$</span> 非空、有上界，要证 <span class="mx">$\sup S$</span> 存在。</p><p>取 <span class="mx">$a_0 \in S$</span> 与 <span class="mx">$S$</span> 的一个上界 <span class="mx">$b_0$</span>，令 <span class="mx">$I_0 = [a_0, b_0]$</span>。</p><p>归纳地，设 <span class="mx">$I_n = [a_n, b_n]$</span> 已作出，其中 <span class="mx">$a_n$</span> 是 <span class="mx">$S$</span> 的下界方向上的一个点、<span class="mx">$b_n$</span> 是 <span class="mx">$S$</span> 的上界。</p><p>取中点 <span class="mx">$m_n = (a_n + b_n) / 2$</span>：若 <span class="mx">$m_n$</span> 是 <span class="mx">$S$</span> 的上界则令 <span class="mx">$I_{n+1} = [a_n, m_n]$</span>，否则（此时可取出 <span class="mx">$a_{n+1} \in S$</span> 且 <span class="mx">$a_{n+1} &gt; m_n$</span>）令 <span class="mx">$I_{n+1} = [m_n, b_n]$</span>。</p><p>于是 <span class="mx">$b_n - a_n = (b_0 - a_0)/2^{n} \to 0$</span>，且 <span class="mx">$a_n$</span> 递增有上界 —— 由 (2)（已由 (1) 推出，但这里可直接用 (6) 的完备性）<span class="mx">$a_n$</span> 收敛，记极限为 <span class="mx">$s$</span>。</p><ol><li value="1"><span class="mx">$s$</span> 是 <span class="mx">$S$</span> 的上界：若存在 <span class="mx">$t \in S$</span> 且 <span class="mx">$t &gt; s$</span>，取 <span class="mx">$n$</span> 使 <span class="mx">$b_n - a_n &lt; t - s$</span>；由 <span class="mx">$b_n$</span> 也是上界得 <span class="mx">$t \le b_n$</span>，于是 <span class="mx">$b_n \ge t &gt; s &gt; a_n$</span> 且 <span class="mx">$b_n - a_n \ge t - a_n &gt; t - s$</span>（因为 <span class="mx">$a_n \le s$</span>），矛盾。</li><li value="2"><span class="mx">$s$</span> 是最小上界：任取上界 <span class="mx">$u$</span>，恒有 <span class="mx">$a_n \le u$</span>（<span class="mx">$a_n$</span> 附近有 <span class="mx">$S$</span> 的点），令 <span class="mx">$n \to \infty$</span> 得 <span class="mx">$s \le u$</span>。</li></ol><p>故 <span class="mx">$s = \sup S$</span>，即 (1)。六条首尾相接，故彼此等价。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这正是「强连通块」的含义：<strong>任取一条作公理，其余五条都是定理</strong>。所以要问的不是「哪条对」，而是「哪一种说法在当前语境里最方便」—— 后来在一般完备度量空间里只剩 (6)，在完备格（如 <span class="mx">$\overline{\mathbb{R}}$</span>）里只剩 (1)。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.completeness-cycle">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.completeness-equivalent.html#e-imp.completeness-cycle">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.completeness-cycle.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

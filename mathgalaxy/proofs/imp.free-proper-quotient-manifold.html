@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.free-proper-quotient-manifold · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：群作用 + 光滑流形 + 拓扑流形 + 图卡 ⟹ 自由真不连续作用的光滑商。开邻域：对每个 x∈ M ，因 Γ 有限且自由，对每个 g≠ e 有 gx≠ x 。由 M Hausdorff，取 x 与 gx 的互不相交开邻域；对有限多个 g 取交并回拉，得到 x 的开邻域 U 使 g…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.free-proper-quotient-manifold.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">imp.free-proper-quotient-manifold</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.free-proper-quotient-manifold</code></p>
+  <h1><a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="op">+</span> <a href="../nodes/def.topological-manifold.html">拓扑流形</a> <span class="op">+</span> <a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">⟹</span> <a href="../nodes/lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="op">+</span> <a href="../nodes/def.topological-manifold.html">拓扑流形</a> <span class="op">+</span> <a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">⟹</span> <a href="../nodes/lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-action.html">群作用</a> <span class="an-en" lang="en">Group action</span> <code>def.group-action</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群、<span class="mx">$X$</span> 是集合。<span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<strong>（左）作用</strong>是一个映射</p><div class="mx mx-d">$$\alpha : G \times X \to X, \qquad (g, x) \mapsto g \cdot x$$</div><p>满足两条：</p><ul><li><span class="mx">$e \cdot x = x$</span> 对一切 <span class="mx">$x \in X$</span>；</li><li><span class="mx">$(gh) \cdot x = g \cdot (h \cdot x)$</span> 对一切 <span class="mx">$g, h \in G$</span>、<span class="mx">$x \in X$</span>。</li></ul><p>轨道与稳定子分别单独成节点，见 <a class="pn-xlink" data-xlink="def.orbit" href="#" title="def.orbit">轨道</a> 与 <a class="pn-xlink" data-xlink="def.stabilizer" href="#" title="def.stabilizer">稳定子</a>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="an-en" lang="en">Smooth Manifold</span> <code>def.smooth-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 <span class="mx">$\mathbb{R}^{n}$</span> 上的微积分搬到「局部看起来像 <span class="mx">$\mathbb{R}^{n}$</span>」的空间上 —— 造一叠坐标卡，规定换卡时必须是光滑的，此后「光滑函数」才有意义。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.topological-manifold.html">拓扑流形</a> <span class="an-en" lang="en">Topological manifold</span> <code>def.topological-manifold</code>
+  <div class="an-stm"><p>设 <span class="mx">$n \ge 0$</span>。一个<strong>拓扑空间</strong> <span class="mx">$M$</span> 叫 <strong><span class="mx">$n$</span> 维拓扑流形</strong>，如果</p><ul><li><span class="mx">$M$</span> 是 <strong>Hausdorff</strong> 的；</li><li><span class="mx">$M$</span> 是<strong>第二可数</strong>的；</li><li>每一点 <span class="mx">$p \in M$</span> 都有开邻域 <span class="mx">$U$</span> 与一个<strong>同胚</strong> <span class="mx">$\varphi : U \to V$</span>，其中 <span class="mx">$V \subseteq \mathbb{R}^{n}$</span> 是开集。</li></ul><p>这样的 <span class="mx">$(U, \varphi)$</span> 叫 <span class="mx">$M$</span> 的一张<strong>图卡</strong>，<span class="mx">$n$</span> 叫<strong>维数</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="an-en" lang="en">Chart and Transition Maps</span> <code>def.manifold-chart</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：流形没有天生的坐标，所以「坐标」必须一张张地发 —— 一张卡就是「一块地皮 + 一块坐标牌」，换牌子时必须换得光滑。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a> <span class="an-en" lang="en">Free proper discontinuous quotient manifold</span> <code>lem.free-proper-quotient-manifold</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维光滑流形，有限群 <span class="mx">$\Gamma$</span> 光滑地作用在 <span class="mx">$M$</span> 上，且作用<strong>自由</strong>（<span class="mx">$g\ne e$</span> 时 <span class="mx">$gx\ne x$</span>）、<strong>真不连续</strong>（每个 <span class="mx">$x$</span> 有开邻域 <span class="mx">$U$</span> 使 <span class="mx">$gU\cap U=\emptyset$</span> 对所有 <span class="mx">$g\ne e$</span>）。则轨道空间 <span class="mx">$M/\Gamma$</span> 有唯一的光滑结构使商映射 <span class="mx">$\pi:M\to M/\Gamma$</span> 是局部微分同胚；特别地 <span class="mx">$M/\Gamma$</span> 是 <span class="mx">$n$</span> 维光滑流形。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>开邻域</strong>：对每个 <span class="mx">$x\in M$</span>，因 <span class="mx">$\Gamma$</span> 有限且自由，对每个 <span class="mx">$g\ne e$</span> 有 <span class="mx">$gx\ne x$</span>。由 <span class="mx">$M$</span> Hausdorff，取 <span class="mx">$x$</span> 与 <span class="mx">$gx$</span> 的互不相交开邻域；对有限多个 <span class="mx">$g$</span> 取交并回拉，得到 <span class="mx">$x$</span> 的开邻域 <span class="mx">$U$</span> 使 <span class="mx">$gU\cap U=\emptyset$</span>（<span class="mx">$g\ne e$</span>）。</p><p><strong>局部单射与开映射</strong>：若 <span class="mx">$u,v\in U$</span> 且 <span class="mx">$\pi(u)=\pi(v)$</span>，则 <span class="mx">$v=gu$</span>，故 <span class="mx">$u\in U\cap g^{-1}U$</span>；由 <span class="mx">$gU\cap U=\emptyset$</span>（<span class="mx">$g\ne e$</span>）得 <span class="mx">$g=e$</span>，<span class="mx">$u=v$</span>。所以 <span class="mx">$\pi|_{U}$</span> 是单射；又群作用的商映射是开映射，故 <span class="mx">$\pi|_{U}:U\to\pi(U)$</span> 是同胚。</p><p><strong>图册</strong>：取 <span class="mx">$M$</span> 的图卡 <span class="mx">$(U,\varphi)$</span> 且 <span class="mx">$U$</span> 满足上条；定义 <span class="mx">$M/\Gamma$</span> 上的卡 <span class="mx">$(\pi(U),\varphi\circ(\pi|_{U})^{-1})$</span>。这些 <span class="mx">$\pi(U)$</span> 覆盖 <span class="mx">$M/\Gamma$</span>。若 <span class="mx">$\pi(z)\in\pi(U)\cap\pi(V)$</span>，取 <span class="mx">$h\in\Gamma$</span> 使 <span class="mx">$hz\in V$</span>；在 <span class="mx">$z$</span> 附近 <span class="mx">$\pi|_{V}^{-1}\circ\pi=h$</span>（因为 <span class="mx">$\pi\circ h=\pi$</span>，且 <span class="mx">$hu\in V$</span> 对 <span class="mx">$u$</span> 靠近 <span class="mx">$z$</span> 成立），故转移映射局部等于 <span class="mx">$\psi\circ h\circ\varphi^{-1}$</span>，是光滑的。</p><p><strong>拓扑条件</strong>：<span class="mx">$M/\Gamma$</span> 作为第二可数空间 <span class="mx">$M$</span> 的商仍第二可数；又 <span class="mx">$\Gamma$</span> 有限且作用真不连续，不同轨道的饱和邻域可分离（对有限多个 <span class="mx">$g$</span> 取 <span class="mx">$gx$</span> 与 <span class="mx">$\Gamma y$</span> 的分离邻域），故 <span class="mx">$M/\Gamma$</span> Hausdorff。</p><p><strong>唯一性</strong>：若两种光滑结构都使 <span class="mx">$\pi$</span> 为局部微分同胚，则恒等映射在这两种结构下都是局部微分同胚，从而是微分同胚，两种结构相同。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.free-proper-quotient-manifold">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.free-proper-quotient-manifold.html#e-imp.free-proper-quotient-manifold">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.free-proper-quotient-manifold.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

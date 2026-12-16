@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>球套法换成紧邻域链 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Baire 纲定理 + Hausdorff 空间 ⟹ 局部紧 Hausdorff 是 Baire。设 X 局部紧 Hausdorff， On 稠密开。任给非空开 U ，因 O1 稠密有 U ∩ O1 ≠ ∅ ；取 x1 ∈ U ∩ O1 与其紧邻域 V1 ⊆ U ∩ O1 （局部紧…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-locallycompact-baire.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">imp.fa-locallycompact-baire</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-locallycompact-baire</code></p>
+  <h1>球套法换成紧邻域链</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/thm.locally-compact-baire.html">局部紧 Hausdorff 是 Baire</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="an-en" lang="en">Baire category theorem</span> <code>thm.baire</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是完备度量空间（或局部紧 Hausdorff 空间）。则可数个稠密开集之交仍<strong>稠密</strong>。等价地：</p><ol><li value="1">可数个无处稠密闭集之并的内部为空；</li><li value="2">每个非空开集都是<strong>第二纲</strong>的。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="an-en" lang="en">Hausdorff</span> <code>def.hausdorff</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong>Hausdorff 空间</strong>（或 <strong><span class="mx">$T_{2}$</span> 空间</strong>），如果任意两个不同点都<strong>可以被开集分开</strong>：</p><div class="mx mx-d">$$\forall x \ne y \in X,\ \exists U \ni x,\ V \ni y\ \text{open}:\quad U \cap V = \emptyset$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.locally-compact-baire.html">局部紧 Hausdorff 是 Baire</a> <span class="an-en" lang="en">Locally compact Hausdorff spaces are Baire</span> <code>thm.locally-compact-baire</code>
+  <div class="an-stm"><p>局部紧 Hausdorff 空间是 Baire 空间。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$X$</span> 局部紧 Hausdorff，<span class="mx">$O_n$</span> 稠密开。任给非空开 <span class="mx">$U$</span>，因 <span class="mx">$O_1$</span> 稠密有 <span class="mx">$U \cap O_1 \ne \emptyset$</span>；取 <span class="mx">$x_1 \in U \cap O_1$</span> 与其<strong>紧</strong>邻域 <span class="mx">$V_1 \subseteq U \cap O_1$</span>（局部紧 Hausdorff 有紧邻域基）。 归纳：已有 <span class="mx">$V_n$</span>，取 <span class="mx">$x_{n+1} \in \operatorname{int}V_n \cap O_{n+1}$</span> 与紧邻域 <span class="mx">$V_{n+1} \subseteq \operatorname{int}V_n \cap O_{n+1}$</span>。 紧集族 <span class="mx">$\{V_n\}$</span> 嵌套且每个非空，由<strong>有限交性质</strong> <span class="mx">$\bigcap_n V_n \ne \emptyset$</span>；取 <span class="mx">$x \in \bigcap V_n$</span>，则 <span class="mx">$x \in U$</span> 且 <span class="mx">$x \in O_n$</span> 对一切 <span class="mx">$n$</span>。</p><p>故 <span class="mx">$\bigcap O_n$</span> 与任意非空开 <span class="mx">$U$</span> 相交。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>与完备度量的证明逐字对应，唯一的替换是「半径 <span class="mx">$\to 0$</span>」<span class="mx">$\to$</span>「紧集的有限交性质」。这也说明 Baire 纲根本不依赖度量。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-locallycompact-baire">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.locally-compact-baire.html#e-imp.fa-locallycompact-baire">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-locallycompact-baire.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

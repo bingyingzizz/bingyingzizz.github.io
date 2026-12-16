@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>向量场与 Lie 结构（Vector Fields and Lie Structures）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="向量场与 Lie 结构 / Vector Fields and Lie Structures：17 个概念。在流形上做「微分」的那一套：向量场与 Lie 括号 → 流与流的不变量（Lie 导数、内乘、Cartan 公式）→ 张量场与缩并 → 切分布、对合分布与 Frobenius 定理 → Lie 代数。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/diffgeom.vector.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#diffgeom">微分几何</a><span class="sep">›</span><span aria-current="page">向量场与 Lie 结构</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C2703F">
+  <p class="eyebrow">微分几何 · Differential Geometry · 星团 cluster</p>
+  <h1>向量场与 Lie 结构 <span lang="en">Vector Fields and Lie Structures</span></h1>
+  <p class="lede">在流形上做「微分」的那一套：向量场与 Lie 括号 → 流与流的不变量（Lie 导数、内乘、Cartan 公式）→ 张量场与缩并 → 切分布、对合分布与 Frobenius 定理 → Lie 代数。</p>
+  <p class="at-meta"><code>diffgeom.vector</code> · 17 个概念 concepts · 10 个证明页 proof pages ·
+    <a href="../#c=diffgeom.vector">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.differential-map">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.differential-map.html">切映射</a><span class="an-en" lang="en">Differential of a Smooth Map</span><code>def.differential-map</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：光滑映射在每点给出一个线性映射，把「沿曲线的方向」送到像上的方向 —— 这就是流形上的导数；流形上没有减法，唯一能做的是「跟着曲线走」。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.manifold-chart.html">图卡</a> + <a href="../nodes/def.tangent-space-manifold.html">切空间</a> <a class="pf" href="../proofs/imp.mf-diff-well-defined.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.smooth-map.html">光滑映射</a> + <a href="../nodes/def.jacobian.html">Jacobi 矩阵</a> <a class="pf" href="../proofs/imp.mf-diff-chain-rule.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.jacobian.html">Jacobi 矩阵</a> · <a href="../nodes/def.tangent-space-manifold.html">切空间</a></p>
+</li>
+<li class="an" id="def.vector-field">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.vector-field.html">向量场</a><span class="an-en" lang="en">Vector Field</span><code>def.vector-field</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：在每一点各挑一个切向量，并挑得随点光滑 —— 这就是向量场。它真正的身份是「对光滑函数求方向导数」的算子。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tangent-bundle.html">切丛</a> · <a href="../nodes/def.tangent-space-manifold.html">切空间</a></p>
+</li>
+<li class="an" id="def.flow">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.flow.html">流</a><span class="an-en" lang="en">Flow</span><code>def.flow</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：向量场给每点一个「该往哪走」，沿着走得出的曲线叫积分曲线；把「从 <span class="mx">$p$</span> 出发走 <span class="mx">$t$</span> 时间到哪」记成 <span class="mx">$\varphi_{t}(p)$</span>，这一族映射就是流。它是向量场的「解」。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-field.html">向量场</a></p>
+</li>
+<li class="an" id="def.interior-product">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.interior-product.html">内乘</a><span class="an-en" lang="en">Interior product</span><code>def.interior-product</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：把一个向量场塞进形式的第一个槽，次数降一 —— 这就是内乘。它是 Cartan 公式里与外微分配对的那一半。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.form-on-manifold.html">微分形式</a> · <a href="../nodes/def.vector-field.html">向量场</a></p>
+</li>
+<li class="an" id="def.lie-bracket">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lie-bracket.html">Lie 括号</a><span class="an-en" lang="en">Lie Bracket</span><code>def.lie-bracket</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：两个向量场各自都不能与另一个「合成」出新的向量场，但它们的交换子可以 —— 两次方向导数相减，二阶项自动抵消，剩下的仍是向量场。这个差值就是 Lie 括号。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.vector-field.html">向量场</a> <a class="pf" href="../proofs/imp.mf-bracket-properties.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-field.html">向量场</a></p>
+</li>
+<li class="an" id="def.tangent-distribution">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tangent-distribution.html">切分布</a><span class="an-en" lang="en">Tangent distribution</span><code>def.tangent-distribution</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：把「每点挑一个 <span class="mx">$k$</span> 维方向」摊在整个流形上，就得到一个切分布 —— 它是「一族方向」，不是「一个方向的场」；Frobenius 定理问的是这族方向能不能被拼成真正的 <span class="mx">$k$</span> 维薄片。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tangent-bundle.html">切丛</a> · <a href="../nodes/def.vector-bundle.html">向量丛</a> · <a href="../nodes/def.vector-field.html">向量场</a> · <a href="../nodes/def.local-trivialization.html">局部平凡化</a></p>
+</li>
+<li class="an" id="def.tensor-field">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tensor-field.html">张量场</a><span class="an-en" lang="en">Tensor Field</span><code>def.tensor-field</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：把「每点一个多重线性型」做成光滑对象 —— 张量场就是能按矩阵方式逐点记账的那类量；度量、曲率、微分形式全是它的样子。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.vector-field.html">向量场</a> + <a href="../nodes/def.exterior-algebra.html">外代数</a> <a class="pf" href="../proofs/imp.mf-tensor-field-smooth.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exterior-algebra.html">外代数</a> · <a href="../nodes/def.tensor-product-vs.html">张量积（向量空间）</a> · <a href="../nodes/def.trace.html">迹</a> · <a href="../nodes/def.vector-field.html">向量场</a> · <a href="../nodes/def.cotangent-bundle.html">余切丛</a></p>
+</li>
+<li class="an" id="def.integral-manifold">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.integral-manifold.html">积分流形</a><span class="an-en" lang="en">Integral manifold</span><code>def.integral-manifold</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：一块 <span class="mx">$k$</span> 维薄片，如果它在每点的切空间正好是分布给的那个子空间，它就是这分布的<strong>积分流形</strong> —— 「积分」就是把一堆方向积成一整块地。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.submersion-immersion.html">浸入 / 淹没 / 嵌入</a> · <a href="../nodes/def.tangent-distribution.html">切分布</a> · <a href="../nodes/def.differential-map.html">切映射</a></p>
+</li>
+<li class="an" id="def.involutive-distribution">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.involutive-distribution.html">对合分布</a><span class="an-en" lang="en">Involutive distribution</span><code>def.involutive-distribution</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：一族方向「对合」，说的是：沿其中两个方向各走一步、交换次序后的那点偏差，仍然落在这族方向里。这一条就是「能被拼成薄片」的全部障碍。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.vector-field.html">向量场</a> · <a href="../nodes/def.lie-bracket.html">Lie 括号</a> · <a href="../nodes/def.tangent-distribution.html">切分布</a></p>
+</li>
+<li class="an" id="def.lie-algebra">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lie-algebra.html">Lie 代数</a><span class="an-en" lang="en">Lie Algebra</span><code>def.lie-algebra</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：一个向量空间配一个「反称、且满足 Jacobi」的括号 —— 它是 Lie 群在单位元处的线性化，也是「无穷小对称」的代数。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.lie-bracket.html">Lie 括号</a> <a class="pf" href="../proofs/imp.mf-bracket-liealgebra.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lie-bracket.html">Lie 括号</a></p>
+</li>
+<li class="an" id="def.lie-derivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lie-derivative.html">Lie 导数</a><span class="an-en" lang="en">Lie derivative</span><code>def.lie-derivative</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：Lie 导数就是「沿 <span class="mx">$X$</span> 的流把张量拖回来，再对时间求导」—— 它量的是张量在流下的变化率；对函数它是方向导数，对向量场它就是 Lie 括号。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flow.html">流</a> · <a href="../nodes/def.tensor-field.html">张量场</a></p>
+</li>
+<li class="an" id="def.tensor-contraction">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tensor-contraction.html">缩并</a><span class="an-en" lang="en">Contraction of a tensor</span><code>def.tensor-contraction</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：张量上有一个上标和一个下标时，可以把它们「配对吃掉」，得到一个少两阶的张量 —— 这就是缩并；矩阵的取迹是它最熟悉的特例。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-field.html">张量场</a> · <a href="../nodes/def.trace.html">迹</a></p>
+</li>
+<li class="an" id="thm.flow-local">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.flow-local.html">局部流</a><span class="an-en" lang="en">Existence of a local flow</span><code>thm.flow-local</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：向量场的积分曲线在局部一定存在、一定唯一，而且这一族解光滑地依赖起点与时间 —— 也就是说，局部一定有流。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.vector-field.html">向量场</a> + <a href="../nodes/def.manifold-chart.html">图卡</a> <a class="pf" href="../proofs/imp.mf2-flow-local.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flow.html">流</a></p>
+</li>
+<li class="an" id="ex-sl2-commutator">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex-sl2-commutator.html">sl₂ 的交换子</a><span class="an-en" lang="en">Commutator relations in sl2</span><code>ex-sl2-commutator</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>取</p><div class="mx mx-d">$$E = \begin{pmatrix} 0 &amp; 1 \\ 0 &amp; 0 \end{pmatrix},\quad F = \begin{pmatrix} 0 &amp; 0 \\ 1 &amp; 0 \end{pmatrix},\quad H = \begin{pmatrix} 1 &amp; 0 \\ 0 &amp; -1 \end{pmatrix},$$</div><p>在 <span class="mx">$[A, B] := AB - BA$</span> 下，这三个矩阵张成的三维空间对括号封闭，且</p><div class="mx mx-d">$$[E, F] = H, \qquad [H, E] = 2E, \qquad [H, F] = -2F.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lie-bracket.html">Lie 括号</a> · <a href="../nodes/def.lie-algebra.html">Lie 代数</a></p>
+</li>
+<li class="an" id="thm.cartan-formula">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cartan-formula.html">Cartan 公式</a><span class="an-en" lang="en">Cartan's formula</span><code>thm.cartan-formula</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：Lie 导数可以拆成「先缩再外微分」加「先外微分再缩」两部分 —— 一条公式把三个算子捆在一起，代价为零。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.lie-derivative.html">Lie 导数</a> + <a href="../nodes/def.interior-product.html">内乘</a> + <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> + <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a> <a class="pf" href="../proofs/imp.mf2-cartan-formula.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lie-derivative.html">Lie 导数</a> · <a href="../nodes/def.interior-product.html">内乘</a> · <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> · <a href="../nodes/prop.exterior-derivative-manifold.html">外微分</a> · <a href="../nodes/def.closed-form.html">闭形式</a> · <a href="../nodes/def.exact-form.html">恰当形式</a></p>
+</li>
+<li class="an" id="thm.flow-complete">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.flow-complete.html">流完备性</a><span class="an-en" lang="en">Completeness of flows</span><code>thm.flow-complete</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：一条积分曲线走不下去，只可能是「跑向无穷远」，不会是「走到时间的尽头」；于是在紧流形上没有地方可逃，每个向量场都完备。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.flow.html">流</a> + <a href="../nodes/thm.flow-local.html">局部流</a> + <a href="../nodes/def.compact.html">紧</a> <a class="pf" href="../proofs/imp.mf2-flow-complete.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.flow.html">流</a> · <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="thm.frobenius">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.frobenius.html">Frobenius 定理</a><span class="an-en" lang="en">Frobenius theorem</span><code>thm.frobenius</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：一族光滑方向能被拼成薄片，当且仅当这族方向对合 —— 没有别的障碍。这是一阶偏微分方程组可解的几何版本，也是叶状结构的出生证。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.involutive-distribution.html">对合分布</a> + <a href="../nodes/thm.flow-local.html">局部流</a> + <a href="../nodes/def.lie-bracket.html">Lie 括号</a> <a class="pf" href="../proofs/imp.mf2-frobenius-flat.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.integral-manifold.html">积分流形</a> + <a href="../nodes/def.lie-bracket.html">Lie 括号</a> + <a href="../nodes/def.manifold-chart.html">图卡</a> <a class="pf" href="../proofs/imp.mf2-frobenius-integral.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.manifold-chart.html">图卡</a> · <a href="../nodes/def.tangent-distribution.html">切分布</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">10</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-diff-well-defined.html">imp.mf-diff-well-defined</a> <span class="pf-rel"><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">+</span> <a href="../nodes/def.tangent-space-manifold.html">切空间</a> <span class="op">⟹</span> <a href="../nodes/def.differential-map.html">切映射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-diff-chain-rule.html">imp.mf-diff-chain-rule</a> <span class="pf-rel"><a href="../nodes/def.smooth-map.html">光滑映射</a> <span class="op">+</span> <a href="../nodes/def.jacobian.html">Jacobi 矩阵</a> <span class="op">⟹</span> <a href="../nodes/def.differential-map.html">切映射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-bracket-properties.html">imp.mf-bracket-properties</a> <span class="pf-rel"><a href="../nodes/def.vector-field.html">向量场</a> <span class="op">⟹</span> <a href="../nodes/def.lie-bracket.html">Lie 括号</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-bracket-liealgebra.html">imp.mf-bracket-liealgebra</a> <span class="pf-rel"><a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="op">⟹</span> <a href="../nodes/def.lie-algebra.html">Lie 代数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-tensor-field-smooth.html">imp.mf-tensor-field-smooth</a> <span class="pf-rel"><a href="../nodes/def.vector-field.html">向量场</a> <span class="op">+</span> <a href="../nodes/def.exterior-algebra.html">外代数</a> <span class="op">⟹</span> <a href="../nodes/def.tensor-field.html">张量场</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf2-frobenius-flat.html">imp.mf2-frobenius-flat</a> <span class="pf-rel"><a href="../nodes/def.involutive-distribution.html">对合分布</a> <span class="op">+</span> <a href="../nodes/thm.flow-local.html">局部流</a> <span class="op">+</span> <a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="op">⟹</span> <a href="../nodes/thm.frobenius.html">Frobenius 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf2-frobenius-integral.html">imp.mf2-frobenius-integral</a> <span class="pf-rel"><a href="../nodes/def.integral-manifold.html">积分流形</a> <span class="op">+</span> <a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="op">+</span> <a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">⟹</span> <a href="../nodes/thm.frobenius.html">Frobenius 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf2-flow-local.html">imp.mf2-flow-local</a> <span class="pf-rel"><a href="../nodes/def.vector-field.html">向量场</a> <span class="op">+</span> <a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">⟹</span> <a href="../nodes/thm.flow-local.html">局部流</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf2-flow-complete.html">imp.mf2-flow-complete</a> <span class="pf-rel"><a href="../nodes/def.flow.html">流</a> <span class="op">+</span> <a href="../nodes/thm.flow-local.html">局部流</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/thm.flow-complete.html">流完备性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf2-cartan-formula.html">imp.mf2-cartan-formula</a> <span class="pf-rel"><a href="../nodes/def.lie-derivative.html">Lie 导数</a> <span class="op">+</span> <a href="../nodes/def.interior-product.html">内乘</a> <span class="op">+</span> <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="op">+</span> <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a> <span class="op">⟹</span> <a href="../nodes/thm.cartan-formula.html">Cartan 公式</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="diffgeom.characteristic.html">← 丛的示性类</a><a href="./">目录 Atlas</a><a href="diffgeom.form.html">微分形式、积分与 de Rham →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

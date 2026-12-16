@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧生成空间的指数律 底空间保有限积 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：紧生成空间是笛卡尔闭的 + 内部 Hom 的函数空间刻画 ⟹ 底空间保有限积。设 X, Y ∈ Cond ， Z 是任意紧生成空间。逐步用三条同构： Top 里的指数律（紧生成空间是笛卡尔闭的）： C(k(X(·) × Y(·)), Z) ≅ C(X(·), kC(Y(·), Z)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.expon-condktop.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp-link.expon-condktop</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.expon-condktop</code></p>
+  <h1>紧生成空间的指数律 <span class="mx">$\implies$</span> 底空间保有限积</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.cg-cartesian-closed.html">紧生成空间是笛卡尔闭的</a> <span class="op">+</span> <a href="../nodes/prop.cond-internal-hom.html">内部 Hom 的函数空间刻画</a> <span class="op">⟹</span> <a href="../nodes/cor.cond-ktop-finite-products.html">底空间保有限积</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/prop.cg-cartesian-closed.html">紧生成空间是笛卡尔闭的</a> <span class="an-en" lang="en">Compactly Generated Spaces Are Cartesian Closed</span> <code>prop.cg-cartesian-closed</code>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y, Z$</span> 是紧生成空间。则存在同胚</p><div class="mx mx-d">$$kC\bigl(k(X \times Y),\ kZ\bigr) \;\cong\; kC\bigl(kX,\ kC(kY, kZ)\bigr).$$</div><p>等价的说法是 <span class="mx">$k\mathbf{Top}$</span> 里成立 <strong>currying</strong>：</p><div class="mx mx-d">$$C\bigl(k(X \times Y),\ Z\bigr) \;\cong\; C\bigl(X,\ C(Y, Z)\bigr).$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cond-internal-hom.html">内部 Hom 的函数空间刻画</a> <span class="an-en" lang="en">The internal hom as a function space</span> <code>prop.cond-internal-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是凝聚态集、<span class="mx">$Y$</span> 是紧生成空间（视为凝聚态集 <span class="mx">$\underline{Y}$</span>）。则凝聚态集之间有自然同构</p><div class="mx mx-d">$$C\bigl(X(\bullet),\ Y\bigr) \cong \operatorname{Hom}(X,\ \underline{Y}),$$</div><p>其中左边是「测试对象 <span class="mx">$S \mapsto C\bigl(X(S), Y\bigr)$</span>」（连续映射空间配紧开拓扑）所定的凝聚态集，右边是 <span class="mx">$\mathrm{Cond}$</span> 的<strong>内部 Hom</strong>。</p><p>特别地，若 <span class="mx">$X$</span> 与 <span class="mx">$Y$</span> <strong>都紧生成</strong>，则 <span class="mx">$kC(X, Y) \cong \operatorname{Hom}(X, Y)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.cond-ktop-finite-products.html">底空间保有限积</a> <span class="an-en" lang="en">The Underlying Space Preserves Finite Products</span> <code>cor.cond-ktop-finite-products</code>
+  <div class="an-stm"><p>函子 <span class="mx">$\mathrm{Cond} \to k\mathbf{Top}$</span>，<span class="mx">$X \mapsto X(\cdot)$</span>，<strong>保有限积</strong>：对任意 <span class="mx">$X, Y \in \mathrm{Cond}$</span>，</p><div class="mx mx-d">$$(X \times Y)(\cdot) \;\cong\; k\bigl(X(\cdot) \times Y(\cdot)\bigr).$$</div><p>（右端必须先 <span class="mx">$k$</span>-化：<span class="mx">$\mathbf{Top}$</span> 里那个积一般是紧生成的。）</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$X, Y \in \mathrm{Cond}$</span>，<span class="mx">$Z$</span> 是任意<strong>紧生成</strong>空间。逐步用三条同构：</p><ol><li value="1"><span class="mx">$\mathbf{Top}$</span> 里的指数律（紧生成空间是笛卡尔闭的）：</li></ol><div class="mx mx-d">$$C\bigl(k(X(\cdot) \times Y(\cdot)),\ Z\bigr) \;\cong\; C\bigl(X(\cdot),\ kC(Y(\cdot), Z)\bigr) ✓$$</div><ol><li value="2">内部 Hom 的函数空间刻画（<span class="mx">$Z$</span> 紧生成时 <span class="mx">$\operatorname{Hom}(X, \underline{Z}) \cong C(X(\cdot), Z)$</span>），两次：</li></ol><div class="mx mx-d">$$\cong \operatorname{Hom}\bigl(X,\ \operatorname{Hom}(Y, \underline{Z})\bigr) \;\cong\; \operatorname{Hom}\bigl(X \times Y,\ \underline{Z}\bigr) ✓$$</div><ol><li value="3">再用一次内部 Hom 刻画，并用 <span class="mx">$\operatorname{Hom}(X \times Y, \underline{Z}) = (X \times Y)(\cdot)$</span> 的取值定义：</li></ol><div class="mx mx-d">$$\cong C\bigl((X \times Y)(\cdot),\ Z\bigr) ✓$$</div><p>于是 <span class="mx">$C\bigl(k(X(\cdot) \times Y(\cdot)), Z\bigr) \cong C\bigl((X \times Y)(\cdot), Z\bigr)$</span> 对一切紧生成 <span class="mx">$Z$</span> 成立，由米田引理得 <span class="mx">$k\bigl(X(\cdot) \times Y(\cdot)\bigr) \cong (X \times Y)(\cdot) ✓$</span>。</p><p>∎ ⚠️ 第一步<strong>必须</strong>在紧生成的世界里做：<span class="mx">$\mathbf{Top}$</span> 一般不是笛卡尔闭的，不取 <span class="mx">$k$</span>-化时同构链在第一步就断了。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.expon-condktop">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.cond-ktop-finite-products.html#e-imp-link.expon-condktop">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.expon-condktop.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

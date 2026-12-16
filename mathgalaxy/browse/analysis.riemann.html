@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Riemann 积分（The Riemann Integral）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="Riemann 积分 / The Riemann Integral：20 个概念。造出「曲线下的面积」这套工具：分割 → 上和 / 下和 → 可积性判据 → 微积分基本定理（Newton–Leibniz）。顶点是那条把可积性翻译成零测集语言的判据 —— 它在这里与 Lebesgue 积分那一侧正式接头。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.riemann.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">Riemann 积分</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>Riemann 积分 <span lang="en">The Riemann Integral</span></h1>
+  <p class="lede">造出「曲线下的面积」这套工具：分割 → 上和 / 下和 → 可积性判据 → 微积分基本定理（Newton–Leibniz）。顶点是那条**把可积性翻译成零测集语言**的判据 —— 它在这里与 Lebesgue 积分那一侧正式接头。</p>
+  <p class="at-meta"><code>analysis.riemann</code> · 20 个概念 concepts · 14 个证明页 proof pages ·
+    <a href="../#c=analysis.riemann">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.partition">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.partition.html">分割</a><span class="an-en" lang="en">Partition of an Interval</span><code>def.partition</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>。闭区间 <span class="mx">$[a, b]$</span> 的一个<strong>分割</strong>是一组有限点</p><div class="mx mx-d">$$P = \{ a = x_0 &lt; x_1 &lt; \cdots &lt; x_n = b \}$$</div><p>第 <span class="mx">$i$</span> 个小区间记 <span class="mx">$I_i := [x_{i-1}, x_i]$</span>，长度记 <span class="mx">$\Delta x_i := x_i - x_{i-1}$</span>。分割的<strong>模</strong>是</p><div class="mx mx-d">$$\|P\| := \max_{1 \le i \le n} \Delta x_i$$</div><p>若 <span class="mx">$P \subseteq P'$</span>（把 <span class="mx">$P$</span> 的点全放进 <span class="mx">$P'$</span>，可能还添了新点），称 <span class="mx">$P'$</span> 是 <span class="mx">$P$</span> 的<strong>加细</strong>。任意两个分割 <span class="mx">$P, Q$</span> 都有公共加细 <span class="mx">$P \cup Q$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.interval.html">区间</a></p>
+</li>
+<li class="an" id="def.darboux-sum">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.darboux-sum.html">上和与下和</a><span class="an-en" lang="en">Upper and Lower Darboux Sums</span><code>def.darboux-sum</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界，<span class="mx">$P = \{ x_0 &lt; \cdots &lt; x_n \}$</span> 是分割。记</p><div class="mx mx-d">$$M_i := \sup_{x \in I_i} f(x), \qquad m_i := \inf_{x \in I_i} f(x), \qquad \omega_i := M_i - m_i$$</div><p>（<span class="mx">$M_i$</span> 是 <span class="mx">$f$</span> 在第 <span class="mx">$i$</span> 段上的<strong>上确界</strong>，<span class="mx">$m_i$</span> 是下确界，<span class="mx">$\omega_i$</span> 是<strong>振幅</strong>。）<strong>上和</strong>与<strong>下和</strong>定义为</p><div class="mx mx-d">$$U(f, P) := \sum_{i=1}^{n} M_i\,\Delta x_i, \qquad L(f, P) := \sum_{i=1}^{n} m_i\,\Delta x_i$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.partition.html">分割</a></p>
+</li>
+<li class="an" id="def.riemann-sum">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.riemann-sum.html">Riemann 和</a><span class="an-en" lang="en">Riemann Sum</span><code>def.riemann-sum</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : [a, b] \to \mathbb{R}$</span>（<strong>不要求有界</strong>），<span class="mx">$P = \{ x_0 &lt; \cdots &lt; x_n \}$</span> 是分割，并在每个小区间里各取一个<strong>标记点</strong> <span class="mx">$\xi_i \in I_i$</span>。<strong>Riemann 和</strong>是</p><div class="mx mx-d">$$S(f, P, \xi) := \sum_{i=1}^{n} f(\xi_i)\,\Delta x_i$$</div><p>它依赖三样东西：<span class="mx">$f$</span>、分割 <span class="mx">$P$</span>、以及标记点 <span class="mx">$\xi_1, \ldots, \xi_n$</span> 的取法。</p><p>⚠️ <strong>有界性在这里用不上</strong>：每个 <span class="mx">$f(\xi_i)$</span> 都是实数，有限和总有定义。有界性要到讨论「Riemann <strong>可积</strong>」时才需要 —— 那里的 Darboux 上下和才要 <span class="mx">$\sup/\inf$</span> 有限。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.partition.html">分割</a></p>
+</li>
+<li class="an" id="def.riemann-integrable">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.riemann-integrable.html">Riemann 可积</a><span class="an-en" lang="en">Riemann Integrable Function</span><code>def.riemann-integrable</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。称 <span class="mx">$f$</span> <strong>Riemann 可积</strong>，当且仅当存在实数 <span class="mx">$I$</span> 使</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists \delta &gt; 0 :\ \|P\| &lt; \delta \implies \bigl| S(f, P, \xi) - I \bigr| &lt; \varepsilon$$</div><p>对<strong>任意</strong>分割 <span class="mx">$P$</span> 与<strong>任意</strong>标记 <span class="mx">$\xi$</span> 成立。此时 <span class="mx">$I$</span> 唯一，记作</p><div class="mx mx-d">$$I = \int_a^b f = \int_a^b f(x)\,dx$$</div><p>约定 <span class="mx">$\int_b^a f := -\int_a^b f$</span>，<span class="mx">$\int_a^a f := 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.darboux-sum.html">上和与下和</a> · <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="def.improper-integral">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.improper-integral.html">反常积分</a><span class="an-en" lang="en">Improper Integral</span><code>def.improper-integral</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><strong>无穷区间</strong>：若 <span class="mx">$f$</span> 在每个 <span class="mx">$[a, R]$</span> 上可积，定义</p><div class="mx mx-d">$$\int_a^{+\infty} f := \lim_{R \to +\infty} \int_a^{R} f$$</div><p>（极限存在且有限时称<strong>收敛</strong>，否则称发散）。</p><p><strong>无界函数</strong>：若 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上无界、但在每个 <span class="mx">$[a, b - \varepsilon]$</span> 上可积，定义</p><div class="mx mx-d">$$\int_a^{b} f := \lim_{\varepsilon \to 0^{+}} \int_a^{b - \varepsilon} f$$</div><p>两种情况可以混合（既是无穷区间又无界），此时要<strong>分段</strong>处理：每一段都必须收敛。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.riemann-integrable.html">Riemann 可积</a></p>
+</li>
+<li class="an" id="prop.integral-order">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.integral-order.html">积分的保序与估计</a><span class="an-en" lang="en">Monotonicity and Estimates for Integrals</span><code>prop.integral-order</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在 <span class="mx">$[a, b]$</span> 上可积。</p><ul><li><strong>保序</strong>：若 <span class="mx">$f(x) \le g(x)$</span> 处处成立，则 <span class="mx">$\int_a^b f \le \int_a^b g$</span>；特别地 <span class="mx">$f \ge 0 \implies \int_a^b f \ge 0$</span>。</li><li><strong>绝对值</strong>：<span class="mx">$|f|$</span> 可积，且</li></ul><div class="mx mx-d">$$\Bigl| \int_a^b f \Bigr| \le \int_a^b |f|$$</div><ul><li><strong>基本估计</strong>：若 <span class="mx">$|f(x)| \le M$</span> 处处成立，则 <span class="mx">$\bigl| \int_a^b f \bigr| \le M\,(b - a)$</span>。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <a class="pf" href="../proofs/imp.integral-order.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abs.html">绝对值 |x|</a></p>
+</li>
+<li class="an" id="thm.darboux-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.darboux-criterion.html">Darboux 判据</a><span class="an-en" lang="en">Darboux Criterion</span><code>thm.darboux-criterion</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。则 <span class="mx">$f$</span> Riemann 可积，当且仅当</p><div class="mx mx-d">$$\inf_{P} U(f, P) = \sup_{P} L(f, P)$$</div><p>而且此时这个公共值就是 <span class="mx">$\int_a^b f$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <a class="pf" href="../proofs/imp.darboux-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.riemann-lebesgue">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riemann-lebesgue.html">Riemann–Lebesgue 引理</a><span class="an-en" lang="en">Riemann-Lebesgue Lemma</span><code>thm.riemann-lebesgue</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：高频振荡把积分抹平。它既是 Fourier 级数收敛性的第一步，也是「Riemann 可积函数在频率轴上衰减」的定量说法。</p><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上 <strong>Riemann 可积</strong>。则</p><div class="mx mx-d">$$\lim_{|\lambda| \to \infty} \int_{a}^{b} f(x)\, e^{i\lambda x}\, dx = 0 .$$</div><p>取实部、虚部（或把 <span class="mx">$e^{i\lambda x}$</span> 换成 <span class="mx">$\cos \lambda x$</span>、<span class="mx">$\sin \lambda x$</span>）就是最常见的两条形式：<strong>Fourier 系数 <span class="mx">$\hat{f}(n) \to 0$</span>（<span class="mx">$|n| \to \infty$</span>）</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> + <a href="../nodes/def.riemann-sum.html">Riemann 和</a> <a class="pf" href="../proofs/imp.riemann-lebesgue-oscillatory.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> · <a href="../nodes/def.riemann-sum.html">Riemann 和</a></p>
+</li>
+<li class="an" id="thm.riemann-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a><span class="an-en" lang="en">Riemann Criterion for Integrability</span><code>thm.riemann-criterion</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。则 <span class="mx">$f$</span> 可积，当且仅当对每个 <span class="mx">$\varepsilon &gt; 0$</span> 都存在分割 <span class="mx">$P$</span> 使</p><div class="mx mx-d">$$U(f, P) - L(f, P) = \sum_{i} \omega_i\,\Delta x_i &lt; \varepsilon$$</div><p>（<span class="mx">$\omega_i$</span> 是 <span class="mx">$f$</span> 在第 <span class="mx">$i$</span> 段上的振幅。）并且此时两种定义（标记和极限 / Darboux 确界）给出的积分值相同。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.darboux-criterion.html">Darboux 判据</a> <a class="pf" href="../proofs/imp.riemann-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.integral-linear">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a><span class="an-en" lang="en">Linearity and Additivity of the Integral</span><code>prop.integral-linear</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在 <span class="mx">$[a, b]$</span> 上可积，<span class="mx">$c \in \mathbb{R}$</span>。则 <span class="mx">$f + g$</span> 与 <span class="mx">$cf$</span> 都可积，且</p><div class="mx mx-d">$$\int_a^b (f + g) = \int_a^b f + \int_a^b g, \qquad \int_a^b cf = c\int_a^b f$$</div><p>并且对 <span class="mx">$a &lt; c &lt; b$</span>：<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上可积，当且仅当它在 <span class="mx">$[a, c]$</span> 与 <span class="mx">$[c, b]$</span> 上分别可积，此时</p><div class="mx mx-d">$$\int_a^b f = \int_a^c f + \int_c^b f$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> <a class="pf" href="../proofs/imp.integral-linear.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.riemann-lebesgue-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a><span class="an-en" lang="en">Lebesgue Criterion for Riemann Integrability</span><code>thm.riemann-lebesgue-criterion</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : [a, b] \to \mathbb{R}$</span> 有界，记 <span class="mx">$D$</span> 为 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上的<strong>不连续点</strong>全体。则 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上 Riemann 可积，当且仅当 <span class="mx">$D$</span> 是 Lebesgue 零测集，即</p><div class="mx mx-d">$$m(D) = 0$$</div><p>（<span class="mx">$m$</span> 是 <span class="mx">$\mathbb{R}$</span> 上的 Lebesgue 测度；零测集 = 可以被可数多个区间覆盖、且这些区间长度之和任意小。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> + <a href="../nodes/def.null-set.html">零集与完备</a> <a class="pf" href="../proofs/imp.riemann-lebesgue.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.antiderivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.antiderivative.html">原函数</a><span class="an-en" lang="en">Antiderivative</span><code>def.antiderivative</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$I \subseteq \mathbb{R}$</span> 是区间，<span class="mx">$f : I \to \mathbb{R}$</span>。函数 <span class="mx">$F : I \to \mathbb{R}$</span> 叫 <span class="mx">$f$</span> 在 <span class="mx">$I$</span> 上的<strong>原函数</strong>（也叫<strong>不定积分</strong>），如果 <span class="mx">$F$</span> 在 <span class="mx">$I$</span> 上可导且</p><div class="mx mx-d">$$F'(x) = f(x) \qquad (\forall x \in I).$$</div><p>若 <span class="mx">$F$</span> 是一个原函数，则 <span class="mx">$f$</span> 的<strong>全部</strong>原函数恰好是 <span class="mx">$\{ F + C : C \in \mathbb{R} \}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.derivative.html">导数</a> · <a href="../nodes/def.interval.html">区间</a></p>
+</li>
+<li class="an" id="thm.ftc-riemann-part1">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ftc-riemann-part1.html">变上限积分的导数</a><span class="an-en" lang="en">Fundamental Theorem of Calculus, Part I</span><code>thm.ftc-riemann-part1</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上可积，定义</p><div class="mx mx-d">$$F(x) := \int_a^x f, \qquad x \in [a, b]$$</div><p>则：</p><p><strong>(a)</strong> <span class="mx">$F$</span> 在 <span class="mx">$[a, b]$</span> 上连续；事实上若 <span class="mx">$|f| \le M$</span> 则 <span class="mx">$|F(y) - F(x)| \le M|y - x|$</span>（即 <span class="mx">$F$</span> 是 Lipschitz 的）。</p><p><strong>(b)</strong> 若 <span class="mx">$f$</span> 在 <span class="mx">$x_0 \in (a, b)$</span> 处连续，则 <span class="mx">$F$</span> 在 <span class="mx">$x_0$</span> 处可导，且</p><div class="mx mx-d">$$F'(x_0) = f(x_0)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a> + <a href="../nodes/prop.integral-order.html">积分的保序与估计</a> + <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <a class="pf" href="../proofs/imp.ftc-part1.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.improper-comparison">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.improper-comparison.html">反常积分的比较判敛</a><span class="an-en" lang="en">Comparison Test for Improper Integrals</span><code>prop.improper-comparison</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在不含端点的区间上可积，且 <span class="mx">$|f(x)| \le g(x)$</span> 在近端成立。</p><ul><li><span class="mx">$\int g$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$\int f$</span> 收敛；</li><li><strong>绝对收敛</strong>：<span class="mx">$\int |f|$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$\int f$</span> 收敛；</li><li>若 <span class="mx">$f \ge 0$</span>，则 <span class="mx">$\int f$</span> 收敛当且仅当 <span class="mx">$\lim \int$</span> 的上确界有限（单调性判别法）。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.improper-integral.html">反常积分</a> + <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <a class="pf" href="../proofs/imp.improper-comparison.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.integrable-examples">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.integrable-examples.html">哪些函数可积</a><span class="an-en" lang="en">Examples of Integrable Functions</span><code>prop.integrable-examples</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有界。</p><ul><li><span class="mx">$f$</span> <strong>连续</strong> <span class="mx">$\implies$</span> <span class="mx">$f$</span> 可积；</li><li><span class="mx">$f$</span> <strong>单调</strong> <span class="mx">$\implies$</span> <span class="mx">$f$</span> 可积；</li><li><span class="mx">$f$</span> 有界且只有<strong>有限个</strong>不连续点 <span class="mx">$\implies$</span> <span class="mx">$f$</span> 可积。</li></ul><p>反之不成立。<strong>Dirichlet 函数</strong>（<span class="mx">$x$</span> 有理时取 <span class="mx">$1$</span>、无理时取 <span class="mx">$0$</span>）有界但不可积。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> + <a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> + <a href="../nodes/thm.evt.html">最值定理</a> <a class="pf" href="../proofs/imp.integrable-examples.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.mean-value-integral">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mean-value-integral.html">积分中值定理</a><span class="an-en" lang="en">Mean Value Theorem for Integrals</span><code>thm.mean-value-integral</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续、<span class="mx">$g$</span> 可积且<strong>不变号</strong>（<span class="mx">$g \ge 0$</span> 或 <span class="mx">$g \le 0$</span>）。则存在 <span class="mx">$\xi \in [a, b]$</span> 使</p><div class="mx mx-d">$$\int_a^b f g = f(\xi) \int_a^b g$$</div><p>取 <span class="mx">$g \equiv 1$</span> 得：存在 <span class="mx">$\xi \in [a, b]$</span> 使 <span class="mx">$\int_a^b f = f(\xi)(b - a)$</span>，此时 <span class="mx">$f(\xi)$</span> 称为 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上的<strong>平均值</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.evt.html">最值定理</a> + <a href="../nodes/prop.integral-order.html">积分的保序与估计</a> <a class="pf" href="../proofs/imp.mean-value-integral.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.riemann-implies-lebesgue">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.riemann-implies-lebesgue.html">Riemann 可积蕴含 Lebesgue 可积</a><span class="an-en" lang="en">Riemann Integrability Implies Lebesgue Integrability</span><code>prop.riemann-implies-lebesgue</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : [a, b] \to \mathbb{R}$</span> 有界且 Riemann 可积。则 <span class="mx">$f$</span> 关于 Lebesgue 测度可测，且 Lebesgue 可积，并且两个积分相等：</p><div class="mx mx-d">$$\int_{[a, b]} f\,dm = \int_a^b f$$</div><p>反过来不成立：存在 Lebesgue 可积而 Riemann 不可积的函数（例如 Dirichlet 函数）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a> + <a href="../nodes/def.integrable.html">可积 / L¹</a> <a class="pf" href="../proofs/imp.riemann-implies-lebesgue.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.ftc-riemann-part2">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a><span class="an-en" lang="en">Newton–Leibniz Formula</span><code>thm.ftc-riemann-part2</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : [a, b] \to \mathbb{R}$</span> 可导、<span class="mx">$F'$</span> 在 <span class="mx">$[a, b]$</span> 上可积。则</p><div class="mx mx-d">$$\int_a^b F'(x)\,dx = F(b) - F(a)$$</div><p>（<span class="mx">$F$</span> 称为 <span class="mx">$F'$</span> 的<strong>原函数</strong>；公式的另一种写法：<span class="mx">$\int_a^b f = F\bigr|_a^b$</span>。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mean-value-integral.html">积分中值定理</a> + <a href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a> <a class="pf" href="../proofs/imp.ftc-part2.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.integration-by-parts">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.integration-by-parts.html">分部积分</a><span class="an-en" lang="en">Integration by Parts</span><code>prop.integration-by-parts</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F, G : [a, b] \to \mathbb{R}$</span> 可导、<span class="mx">$F', G'$</span> 可积。则</p><div class="mx mx-d">$$\int_a^b F G' = F(b)G(b) - F(a)G(a) - \int_a^b F' G$$</div><p>（写成惯用的形式：<span class="mx">$\int_a^b u\,dv = uv\bigr|_a^b - \int_a^b v\,du$</span>。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <a class="pf" href="../proofs/imp.by-parts.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.integration-substitution">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.integration-substitution.html">换元积分</a><span class="an-en" lang="en">Integration by Substitution</span><code>prop.integration-substitution</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi : [\alpha, \beta] \to [a, b]$</span> 有连续导数，<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续。则</p><div class="mx mx-d">$$\int_{\alpha}^{\beta} f\bigl(\varphi(t)\bigr)\,\varphi'(t)\,dt = \int_{\varphi(\alpha)}^{\varphi(\beta)} f(x)\,dx$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <a class="pf" href="../proofs/imp.substitution.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">14</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.darboux-criterion.html">imp.darboux-criterion</a> <span class="pf-rel"><a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="op">⟹</span> <a href="../nodes/thm.darboux-criterion.html">Darboux 判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.riemann-criterion.html">imp.riemann-criterion</a> <span class="pf-rel"><a href="../nodes/thm.darboux-criterion.html">Darboux 判据</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integrable-examples.html">imp.integrable-examples</a> <span class="pf-rel"><a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> <span class="op">+</span> <a href="../nodes/thm.uniform-continuity-compact.html">紧集上连续 ⟹ 一致连续</a> <span class="op">+</span> <a href="../nodes/thm.evt.html">最值定理</a> <span class="op">⟹</span> <a href="../nodes/prop.integrable-examples.html">哪些函数可积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.riemann-lebesgue.html">imp.riemann-lebesgue</a> <span class="pf-rel"><a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> <span class="op">+</span> <a href="../nodes/def.null-set.html">零集与完备</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integral-linear.html">imp.integral-linear</a> <span class="pf-rel"><a href="../nodes/thm.riemann-criterion.html">可积的振幅判据</a> <span class="op">⟹</span> <a href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integral-order.html">imp.integral-order</a> <span class="pf-rel"><a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="op">⟹</span> <a href="../nodes/prop.integral-order.html">积分的保序与估计</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ftc-part1.html">imp.ftc-part1</a> <span class="pf-rel"><a href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a> <span class="op">+</span> <a href="../nodes/prop.integral-order.html">积分的保序与估计</a> <span class="op">+</span> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> <span class="op">⟹</span> <a href="../nodes/thm.ftc-riemann-part1.html">变上限积分的导数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ftc-part2.html">imp.ftc-part2</a> <span class="pf-rel"><a href="../nodes/thm.mean-value-integral.html">积分中值定理</a> <span class="op">+</span> <a href="../nodes/prop.integral-linear.html">积分的线性与区间可加</a> <span class="op">⟹</span> <a href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.substitution.html">imp.substitution</a> <span class="pf-rel"><a href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <span class="op">⟹</span> <a href="../nodes/prop.integration-substitution.html">换元积分</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.by-parts.html">imp.by-parts</a> <span class="pf-rel"><a href="../nodes/thm.ftc-riemann-part2.html">Newton–Leibniz 公式</a> <span class="op">⟹</span> <a href="../nodes/prop.integration-by-parts.html">分部积分</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mean-value-integral.html">imp.mean-value-integral</a> <span class="pf-rel"><a href="../nodes/thm.evt.html">最值定理</a> <span class="op">+</span> <a href="../nodes/prop.integral-order.html">积分的保序与估计</a> <span class="op">⟹</span> <a href="../nodes/thm.mean-value-integral.html">积分中值定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.improper-comparison.html">imp.improper-comparison</a> <span class="pf-rel"><a href="../nodes/def.improper-integral.html">反常积分</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="op">⟹</span> <a href="../nodes/prop.improper-comparison.html">反常积分的比较判敛</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.riemann-implies-lebesgue.html">imp.riemann-implies-lebesgue</a> <span class="pf-rel"><a href="../nodes/thm.riemann-lebesgue-criterion.html">可积 ⟺ 不连续点零测</a> <span class="op">+</span> <a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">⟹</span> <a href="../nodes/prop.riemann-implies-lebesgue.html">Riemann 可积蕴含 Lebesgue 可积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.riemann-lebesgue-oscillatory.html">imp.riemann-lebesgue-oscillatory</a> <span class="pf-rel"><a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> <span class="op">+</span> <a href="../nodes/def.riemann-sum.html">Riemann 和</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-lebesgue.html">Riemann–Lebesgue 引理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.mvt.html">← 微分中值定理与 Taylor</a><a href="./">目录 Atlas</a><a href="analysis.series.html">数项级数的敛散性 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.disjoint-universal · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：万有关系 + 标准拓扑 ⟹ 不交万有余积与次标准拓扑。证明。 记次标准拓扑下的层化为 (-)^sharp ，此时可表示预层都是层： hX^sharp = hX 。 (⟹) 设 X = ∐iXi 在 C 里不交、万…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.disjoint-universal.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.sheaf.html#proofs">层与拓扑</a><span class="sep">›</span><span aria-current="page">imp.disjoint-universal</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.disjoint-universal</code></p>
+  <h1><a href="../nodes/def.universal-colimit.html">万有关系</a> <span class="op">+</span> <a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.disjoint-universal.html">不交万有余积与次标准拓扑</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.universal-colimit.html">万有关系</a> <span class="op">+</span> <a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.disjoint-universal.html">不交万有余积与次标准拓扑</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.universal-colimit.html">万有关系</a> <span class="an-en" lang="en">Universal Colimits and Disjoint Coproducts</span> <code>def.universal-colimit</code>
+  <div class="an-stm"><ol><li value="1">余极限 <span class="mx">$X = \varinjlim_{i} X_{i}$</span> 叫<strong>万有的</strong>，如果对任意 <span class="mx">$X \to Y$</span> 与 <span class="mx">$Y' \to Y$</span>，</li></ol><div class="mx mx-d">$$X \times_{Y} Y' \;\cong\; \varinjlim_{i} \bigl(X_{i} \times_{Y} Y'\bigr)$$</div><ol><li value="2">正则满态射 <span class="mx">$f : X \to Y$</span> 叫<strong>万有的</strong>，如果对任意 <span class="mx">$Y' \to Y$</span>，拉回 <span class="mx">$f \times_{Y} Y'$</span> 仍是正则满态射；</li><li value="3">余积 <span class="mx">$X = \coprod_{i \in I} X_{i}$</span> 叫<strong>不交的</strong>，如果 (a) 每个 <span class="mx">$X_{i} \to X$</span> 是单态射，(b) <span class="mx">$i \ne j$</span> 时 <span class="mx">$X_{i} \times_{X} X_{j}$</span> 是始对象。</li></ol><p>有效等价关系叫<strong>万有的</strong>，如果它的商映射是万有正则满态射。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="an-en" lang="en">Canonical topology</span> <code>def.canonical-topology</code>
+  <div class="an-stm"><p>在任何范畴 <span class="mx">$\mathcal{C}$</span> 上，存在<strong>最细</strong>的拓扑使得所有可表示预层都是层：规定 <span class="mx">$X$</span> 上的筛 <span class="mx">$R$</span> 是覆盖筛，当且仅当</p><div class="mx mx-d">$$\forall f : Y \to X,\ \forall Z \in \mathcal{C}, \qquad \operatorname{Hom}_{\mathcal{C}}(Y, Z) \;\cong\; \operatorname{Hom}\bigl(f^{-1}(R),\ h_{Z}\bigr)$$</div><p>这个拓扑叫 <span class="mx">$\mathcal{C}$</span> 上的<strong>标准拓扑</strong>。比标准拓扑<strong>粗</strong>的拓扑叫<strong>次标准的</strong>（subcanonical）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.disjoint-universal.html">不交万有余积与次标准拓扑</a> <span class="an-en" lang="en">Disjoint Universal Coproducts and Subcanonical Topologies</span> <code>prop.disjoint-universal</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 有有限极限。则 <span class="mx">$X = \coprod_{i \in I} X_{i}$</span> 在 <span class="mx">$\mathcal{C}$</span> 中是<strong>不交的万有余积</strong> <span class="mx">$\iff$</span> 对任何（等价地：某一个）<strong>次标准拓扑</strong>，它作为层范畴中的余积仍然不交、万有。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记次标准拓扑下的层化为 <span class="mx">$(-)^{\sharp}$</span>，此时可表示预层都是层：<span class="mx">$h_{X}^{\sharp} = h_{X}$</span>。 <strong><span class="mx">$(\implies)$</span></strong> 设 <span class="mx">$X = \coprod_{i}X_{i}$</span> 在 <span class="mx">$\mathcal{C}$</span> 里不交、万有。</p><p>Yoneda 嵌入保余积，故 <span class="mx">$h_{X} \cong \coprod_{i}h_{X_{i}}$</span>，两边都是层，即这个余积在层范畴里就被算出来了 ✓。</p><p>不交：层范畴的余积逐点算，<span class="mx">$\coprod_{i}h_{X_{i}}$</span> 的注入都来自 <span class="mx">$\mathcal{C}$</span> 里的注入，两两拉回是 <span class="mx">$h_{0}$</span>（始对象）✓。</p><p>万有：沿任意 <span class="mx">$Z \to h_{X}$</span> 的拉回逐点验，落在 <span class="mx">$\mathcal{C}$</span> 里就是原来的万有性 ✓。 <strong><span class="mx">$(\Longleftarrow)$</span></strong> 设某个次标准拓扑下 <span class="mx">$h_{X} = \coprod_{i}h_{X_{i}}$</span> 不交、万有。</p><p>逐点（对每个 <span class="mx">$Z \in \mathcal{C}$</span>）展开：不交给 <span class="mx">$\operatorname{Hom}(Z,X) = \coprod_{i}\operatorname{Hom}(Z,X_{i})$</span> 的不交并；</p><p>万有给「沿 <span class="mx">$Z' \to Z$</span> 拉回保持它」。</p><p>取 <span class="mx">$Z = X$</span> 与 <span class="mx">$1_{X}$</span> 读出 <span class="mx">$X_{i}\to X$</span> 的注入性，取 <span class="mx">$Z = X_{i}\times_{X}X_{j}$</span> 读出两两拉回是始对象，再取任意 <span class="mx">$Z$</span> 得万有性，逐条搬回 <span class="mx">$\mathcal{C}$</span> ✓。 <strong>结论：标准拓扑恰好把 <span class="mx">$\mathcal{C}$</span> 里成立的余积性质原样保留，不多也不少。</strong>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.disjoint-universal">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.disjoint-universal.html#e-imp.disjoint-universal">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.sheaf.html#proofs">层与拓扑 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.disjoint-universal.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

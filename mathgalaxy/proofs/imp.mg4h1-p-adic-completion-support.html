@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>p 进完备化的域结构及绝对值延拓 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：p 进绝对值为非 Archimedes 绝对值 ⟹ p 进完备化的域结构及绝对值延拓。用有理数 Cauchy 序列模差趋零构造完备化。Cauchy 序列有界，故逐项加、乘产生 Cauchy 序列且与代表无关：例如 |anbn-ambm|p≤max(|an|p|bn-bm|p,|bm…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-p-adic-completion-support.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-p-adic-completion-support</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-p-adic-completion-support</code></p>
+  <h1>p 进完备化的域结构及绝对值延拓</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a> <span class="op">⟹</span> <a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.p-adic-nonarch.html">p 进绝对值为非 Archimedes 绝对值</a> <span class="an-en" lang="en">The p-adic absolute value is non-Archimedean</span> <code>prop.p-adic-nonarch</code>
+  <div class="an-stm"><p>有理数域上的 <span class="mx">$p$</span> 进绝对值 <span class="mx">$|\cdot|_p$</span> 是非 Archimedes 绝对值。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.p-adic-completion.html">p 进完备化的域结构及绝对值延拓</a> <span class="an-en" lang="en">Field structure and absolute value on the p-adic completion</span> <code>thm.p-adic-completion</code>
+  <div class="an-stm"><p><span class="mx">$\mathbb Q$</span> 关于 <span class="mx">$d_p(x,y)=|x-y|_p$</span> 的度量完备化具有唯一延拓有理数域运算的拓扑域结构，<span class="mx">$p$</span> 进绝对值延拓为乘法非 Archimedes 绝对值。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>用有理数 Cauchy 序列模差趋零构造完备化。Cauchy 序列有界，故逐项加、乘产生 Cauchy 序列且与代表无关：例如 <span class="mx">$|a_nb_n-a_mb_m|_p\le\max(|a_n|_p|b_n-b_m|_p,|b_m|_p|a_n-a_m|_p)$</span>，同样估计比较不同代表。因 <span class="mx">$\big||a|_p-|b|_p\big|\le|a-b|_p$</span>，定义 <span class="mx">$|[a_n]|_p=\lim_n|a_n|_p$</span> 良定，且为零当且仅当该类为零。逐项取极限给乘法性及强三角不等式。若类非零，延拓绝对值为 <span class="mx">$L&gt;0$</span>，故最终 <span class="mx">$|a_n|_p\ge L/2$</span> 且 <span class="mx">$a_n\ne0$</span>。于是 <span class="mx">$|a_n^{-1}-a_m^{-1}|_p=|a_n-a_m|_p/(|a_n|_p|a_m|_p)\to0$</span>，逐项逆元的尾序列给逆元（有限前缀任意填补）。域恒等式逐项继承；有界性估计与逆元公式亦给运算连续性。嵌入有理数为常值序列，稠密性使任何连续延拓唯一；完备性由度量完备化构造给出。 对完备性的细节：对两个 Cauchy 列定义 <span class="mx">$d([a_n],[b_n])=\lim_n|a_n-b_n|_p$</span>，极限存在且与代表无关，由三角不等式验证距离公理。对任一 Cauchy 列 <span class="mx">$(a_n)$</span>，常值类 <span class="mx">$a_N$</span> 与 <span class="mx">$[a_n]$</span> 的距离随 <span class="mx">$N\to\infty$</span> 趋于零，故常值类稠密。若 <span class="mx">$(x_j)$</span> 是商空间中的 Cauchy 列，取有理数 <span class="mx">$q_j$</span> 使 <span class="mx">$d(x_j,q_j)&lt;1/j$</span>。由三角不等式 <span class="mx">$(q_j)$</span> 是有理数 Cauchy 列，令 <span class="mx">$x=[q_j]$</span>，则 <span class="mx">$q_j\to x$</span>，从而 <span class="mx">$x_j\to x$</span>。此即完备性。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-p-adic-completion-support">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.p-adic-completion.html#e-imp.mg4h1-p-adic-completion-support">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-p-adic-completion-support.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

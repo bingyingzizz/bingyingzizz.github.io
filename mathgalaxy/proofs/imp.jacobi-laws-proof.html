@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jacobi 符号的三条运算法则 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Jacobi 符号 + Legendre 符号 + 二次互反律 ⟹ Jacobi 符号的计算法则。记 (a/·) 为 Jacobi 符号， m,n 正奇数。 (1) 与 (2) 由定义直接展开：若 n=∏ qi^…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.jacobi-laws-proof.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.quadratic.html#proofs">二次剩余与原根</a><span class="sep">›</span><span aria-current="page">imp.jacobi-laws-proof</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.jacobi-laws-proof</code></p>
+  <h1>Jacobi 符号的三条运算法则</h1>
+  <p class="pf-rel big"><a href="../nodes/def.jacobi-symbol.html">Jacobi 符号</a> <span class="op">+</span> <a href="../nodes/def.legendre-symbol.html">Legendre 符号</a> <span class="op">+</span> <a href="../nodes/thm.quadratic-reciprocity.html">二次互反律</a> <span class="op">⟹</span> <a href="../nodes/thm.jacobi-laws.html">Jacobi 符号的计算法则</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.jacobi-symbol.html">Jacobi 符号</a> <span class="an-en" lang="en">Jacobi symbol</span> <code>def.jacobi-symbol</code>
+  <div class="an-stm"><p>设 <span class="mx">$n = q_{1}^{e_{1}}\cdots q_{r}^{e_{r}}$</span> 是正奇数（<span class="mx">$q_{i}$</span> 为奇素数），<span class="mx">$a \in \mathbb{Z}$</span>。定义</p><div class="mx mx-d">$$\left(\frac{a}{n}\right) := \prod_{i=1}^{r}\left(\frac{a}{q_{i}}\right)^{e_{i}} .$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.legendre-symbol.html">Legendre 符号</a> <span class="an-en" lang="en">Legendre symbol</span> <code>def.legendre-symbol</code>
+  <div class="an-stm"><p>设 <span class="mx">$p$</span> 是奇素数，<span class="mx">$p \nmid a$</span>。定义</p><p><span class="mx">$\left(\frac{a}{p}\right)$</span> 只取值 <span class="mx">$\pm 1$</span>：</p><ul><li><span class="mx">$a$</span> <strong>是模 <span class="mx">$p$</span> 的二次剩余</strong>（即 <span class="mx">$a \equiv x^{2} \pmod p$</span> 有解 <span class="mx">$x \not\equiv 0$</span>）时取 <span class="mx">$1$</span>；</li><li><span class="mx">$a$</span> <strong>是二次非剩余</strong>时取 <span class="mx">$-1$</span>。</li></ul><p>补充规定 <span class="mx">$\left(\frac{a}{p}\right) = 0$</span> 当 <span class="mx">$p \mid a$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.quadratic-reciprocity.html">二次互反律</a> <span class="an-en" lang="en">Law of quadratic reciprocity</span> <code>thm.quadratic-reciprocity</code>
+  <div class="an-stm"><p>设 <span class="mx">$p, q$</span> 是两个不同的奇素数。则</p><div class="mx mx-d">$$\left(\frac{p}{q}\right)\left(\frac{q}{p}\right) = (-1)^{\frac{p-1}{2}\cdot\frac{q-1}{2}} .$$</div><p>等价说法：<span class="mx">$p, q$</span> 中至少有一个 <span class="mx">$\equiv 1 \pmod 4$</span> 时 <span class="mx">$\left(\frac{p}{q}\right) = \left(\frac{q}{p}\right)$</span>；两个都 <span class="mx">$\equiv 3 \pmod 4$</span> 时两者相反。补充公式：</p><div class="mx mx-d">$$\left(\frac{-1}{p}\right) = (-1)^{\frac{p-1}{2}}, \qquad \left(\frac{2}{p}\right) = (-1)^{\frac{p^{2}-1}{8}} .$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.jacobi-laws.html">Jacobi 符号的计算法则</a> <span class="an-en" lang="en">Computing with the Jacobi symbol</span> <code>thm.jacobi-laws</code>
+  <div class="an-stm"><p>设 <span class="mx">$m, n$</span> 是正奇数，<span class="mx">$a, b \in \mathbb{Z}$</span>。则（前两个式子是<strong>定义</strong>，无需互素；<strong>互反律（第三个）要 <span class="mx">$\gcd(m,n) = 1$</span></strong> —— 取 <span class="mx">$m = n = 3$</span>：左端 <span class="mx">$0\cdot 0 = 0$</span>，右端 <span class="mx">$(-1)^{1} = -1$</span>）</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$(a/\cdot)$</span> 为 Jacobi 符号，<span class="mx">$m,n$</span> 正奇数。</p><p>(1) 与 (2) 由定义直接展开：若 <span class="mx">$n=\prod q_i^{e_i}$</span>，则</p><div class="mx mx-d">$$\Bigl(\frac{ab}{n}\Bigr)=\prod_i\Bigl(\frac{ab}{q_i}\Bigr)^{e_i}=\prod_i\Bigl(\frac{a}{q_i}\Bigr)^{e_i}\prod_i\Bigl(\frac{b}{q_i}\Bigr)^{e_i}=\Bigl(\frac{a}{n}\Bigr)\Bigl(\frac{b}{n}\Bigr);$$</div><p>同理 <span class="mx">$(a/mn)=\prod_q(a/q)^{v_q(m)+v_q(n)}=(a/m)(a/n)$</span>。</p><p>(3) 设 <span class="mx">$\gcd(m,n)=1$</span>，<span class="mx">$m=\prod p_i^{a_i}$</span>、<span class="mx">$n=\prod q_j^{b_j}$</span>。由 (2) 与 Legendre 互反律，</p><div class="mx mx-d">$$\Bigl(\frac{m}{n}\Bigr)=\prod_{i,j}\Bigl(\frac{p_i}{q_j}\Bigr)^{a_ib_j}=\prod_{i,j}\Bigl((-1)^{\frac{p_i-1}{2}\frac{q_j-1}{2}}\Bigl(\frac{q_j}{p_i}\Bigr)\Bigr)^{a_ib_j}=(-1)^{\frac{m-1}{2}\frac{n-1}{2}}\Bigl(\frac{n}{m}\Bigr).$$</div><p>其中用了 <span class="mx">$\sum_{i,j}a_ib_j\frac{p_i-1}{2}\frac{q_j-1}{2}=\frac{m-1}{2}\frac{n-1}{2}$</span>；这来自对每个奇素数幂 <span class="mx">$p^{a}$</span> 有 <span class="mx">$\frac{p^{a}-1}{2}\equiv a\frac{p-1}{2}\pmod2$</span>，再对 <span class="mx">$m,n$</span> 的因子求和。</p><p>补充公式 <span class="mx">$(-1/n)=(-1)^{(n-1)/2}$</span>、<span class="mx">$(2/n)=(-1)^{(n^{2}-1)/8}$</span>：对 <span class="mx">$n$</span> 的每个素因子用 Legendre 版本，再由 (2) 相乘；指数按模 <span class="mx">$2$</span> 相加，同样由上面的同余得到。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>Jacobi 符号运算法则直接由 Legendre 符号与互反律展开；互反律层号更高，故本边不参与分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.jacobi-laws-proof">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.jacobi-laws.html#e-imp.jacobi-laws-proof">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.quadratic.html#proofs">二次剩余与原根 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.jacobi-laws-proof.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

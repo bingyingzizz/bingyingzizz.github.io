@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>多重线性与张量（Multilinear Algebra and Tensors）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="多重线性与张量 / Multilinear Algebra and Tensors：25 个概念。造出「把双线性型变成线性映射」的机器：双线性型 → 张量积的万有性质 → 张量 ⊣ 内 Hom（伴随）→ 外幂与外代数 → 对称代数 → 行列式 = 最高外幂上的作用（把行列式的来源统一到外代数）。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.multilinear.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">多重线性与张量</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>多重线性与张量 <span lang="en">Multilinear Algebra and Tensors</span></h1>
+  <p class="lede">造出「把双线性型变成线性映射」的机器：双线性型 → **张量积的万有性质** → 张量 ⊣ 内 Hom（伴随）→ 外幂与外代数 → 对称代数 → **行列式 = 最高外幂上的作用**（把行列式的来源统一到外代数）。</p>
+  <p class="at-meta"><code>algebra.multilinear</code> · 25 个概念 concepts · 9 个证明页 proof pages ·
+    <a href="../#c=algebra.multilinear">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.bilinear-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bilinear-form.html">双线性型</a><span class="an-en" lang="en">Bilinear form</span><code>def.bilinear-form</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V, W, U$</span> 是 <span class="mx">$K$</span>-向量空间。映射 <span class="mx">$B : V \times W \to U$</span> 叫<strong>双线性</strong>的，当且仅当固定一个变元后，对另一个变元是线性的：</p><div class="mx mx-d">$$B(v + cv', w) = B(v, w) + c\,B(v', w), \qquad B(v, w + cw') = B(v, w) + c\,B(v, w')$$</div><p><span class="mx">$V = W$</span>、<span class="mx">$U = K$</span> 时叫 <span class="mx">$V$</span> 上的<strong>双线性型</strong>。记全体为 <span class="mx">$\operatorname{Bil}(V, W; U)$</span>，按逐点运算构成 <span class="mx">$K$</span>-向量空间。</p><p>特例：<strong>实</strong>内积（正定对称）、辛形式（非退化交错）、二次型的极化（对称）都是双线性型。⚠ <strong>复</strong>内积不是双线性型，而是 <strong>Hermite 半双线性</strong>（如 <span class="mx">$h(i,1)=-i$</span>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.multilinear-form.html">多重线性型</a></p>
+</li>
+<li class="an" id="def.exterior-power">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.exterior-power.html">外幂</a><span class="an-en" lang="en">Exterior power</span><code>def.exterior-power</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间。<span class="mx">$V$</span> 的 <strong><span class="mx">$k$</span> 次外幂</strong> <span class="mx">$\bigwedge^{k} V$</span> 是 <span class="mx">$V^{\otimes k}$</span> 商掉由</p><div class="mx mx-d">$$v_1 \otimes \cdots \otimes v_k \quad \text{with}\ v_i = v_j\ (i \ne j)$$</div><p>张成的子空间所得的商空间；记像为 <span class="mx">$v_1 \wedge \cdots \wedge v_k$</span>。于是</p><div class="mx mx-d">$$v \wedge v = 0, \qquad v \wedge w = -\, w \wedge v$$</div><p>并且当 <span class="mx">$n = \dim V &lt; \infty$</span> 时 <span class="mx">$\dim \bigwedge^{k} V = \binom{n}{k}$</span>；<span class="mx">$k &gt; n$</span> 时 <span class="mx">$\bigwedge^{k}V = 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.alternating-form.html">交错型</a></p>
+</li>
+<li class="an" id="def.symplectic-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.symplectic-form.html">辛形式</a><span class="an-en" lang="en">Symplectic Form</span><code>def.symplectic-form</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「面积」抽象成代数。交错型配上非退化条件，就是辛形式 —— 它换掉了内积（对称型）的位置，撑起另一门几何。</p><p>设 <span class="mx">$V$</span> 是域 <span class="mx">$K$</span> 上的有限维向量空间。双线性型 <span class="mx">$\omega : V \times V \to K$</span> 叫<strong>辛形式</strong>（symplectic form），若</p><ol><li value="1"><strong>交错</strong>：<span class="mx">$\omega(v, v) = 0$</span> 对一切 <span class="mx">$v \in V$</span>（等价于反对称，当 <span class="mx">$\operatorname{char} K \ne 2$</span>）；</li><li value="2"><strong>非退化</strong>：<span class="mx">$\omega(v, w) = 0$</span> 对一切 <span class="mx">$w$</span> <span class="mx">$\implies$</span> <span class="mx">$v = 0$</span>。</li></ol><p>带辛形式的空间 <span class="mx">$(V, \omega)$</span> 叫<strong>辛向量空间</strong>。</p><p><strong>与内积的对照</strong>：内积是对称的、正定的；辛形式是交错的（所以每个向量都迷向）、非退化的。一个是「量长度」，一个是「量面积」。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.alternating-form.html">交错型</a> · <a href="../nodes/def.bilinear-form.html">双线性型</a></p>
+</li>
+<li class="an" id="def.isotropic-vector">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.isotropic-vector.html">迷向向量</a><span class="an-en" lang="en">Isotropic Vector</span><code>def.isotropic-vector</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：在有内积的空间里，<span class="mx">$\langle v,v\rangle = 0$</span> 只有零解。但一般双线性型没有这个性质 —— 能让「长度为零」的非零向量叫<strong>迷向向量</strong>，它是这门几何与内积几何分道扬镳的地方。</p><p>设 <span class="mx">$\beta$</span> 是 <span class="mx">$V$</span> 上的对称双线性型（或对应的二次型 <span class="mx">$q$</span>）。称 <span class="mx">$v \ne 0$</span> <strong>迷向</strong>，若</p><p><span class="mx">$\beta(v, v) = 0$</span>（即 <span class="mx">$q(v) = 0$</span>）</p><p>这样的 <span class="mx">$v$</span> 自己就与自己正交。若 <span class="mx">$\beta$</span> 非退化且存在迷向向量，就称 <span class="mx">$\beta$</span> 是<strong>迷向型</strong>（isotropic form）；不存在非零迷向向量时叫<strong>非迷向</strong>（各向异性，anisotropic）。</p><p><strong>例子</strong>：<span class="mx">$\mathbb{R}^{2}$</span> 上 <span class="mx">$\beta(x,y) = x_{1}y_{1} - x_{2}y_{2}$</span> 中，<span class="mx">$(1,1)$</span> 与 <span class="mx">$(1,-1)$</span> 都迷向；而标准内积没有迷向向量。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bilinear-form.html">双线性型</a> · <a href="../nodes/def.quadratic-form.html">二次型</a></p>
+</li>
+<li class="an" id="def.matrix-of-bilinear-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.matrix-of-bilinear-form.html">双线性型的矩阵</a><span class="an-en" lang="en">Matrix of a Bilinear Form</span><code>def.matrix-of-bilinear-form</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把双线性型写成矩阵，于是「双线性型的理论」变成「矩阵在合同下的理论」—— 这一步是整章的分水岭。</p><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span> 上有限维向量空间，<span class="mx">$\beta : V \times V \to K$</span> 双线性，<span class="mx">$e_{1}, \ldots, e_{n}$</span> 是一组基。<span class="mx">$\beta$</span> 在这组基下的<strong>矩阵</strong>是</p><div class="mx mx-d">$$A := \bigl(\beta(e_{i}, e_{j})\bigr)_{1 \le i,j \le n} ,$$</div><p>于是对 <span class="mx">$x = \sum x_{i}e_{i}$</span>、<span class="mx">$y = \sum y_{j}e_{j}$</span> 有</p><div class="mx mx-d">$$\beta(x, y) = x^{T} A\, y .$$</div><p><strong>换基</strong>：若新基由 <span class="mx">$P$</span> 给出（新基 = 旧基乘以 <span class="mx">$P$</span>），则 <span class="mx">$\beta$</span> 的新矩阵是</p><div class="mx mx-d">$$A' = P^{T} A\, P .$$</div><p>⚠️ 注意这不是相似（<span class="mx">$P^{-1}AP$</span>），而是<strong>合同</strong>（<a class="pn-xlink" data-xlink="def.congruent-matrices" href="#" title="def.congruent-matrices">合同矩阵</a>）—— 双线性型在换基下的不变量，与线性算子的不变量是<strong>两套</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bilinear-form.html">双线性型</a> · <a href="../nodes/def.vs.html">线性无关与基</a> · <a href="../nodes/def.transpose.html">转置</a></p>
+</li>
+<li class="an" id="def.tensor-product-vs">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tensor-product-vs.html">张量积（向量空间）</a><span class="an-en" lang="en">Tensor product</span><code>def.tensor-product-vs</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V, W$</span> 是 <span class="mx">$K$</span>-向量空间。取它们的一组基 <span class="mx">$(e_i)$</span>、<span class="mx">$(f_j)$</span>，定义形式符号 <span class="mx">$e_i \otimes f_j$</span> 的<strong>形式线性组合</strong>全体</p><div class="mx mx-d">$$V \otimes_K W := \Bigl\{\, \sum_{i, j} c_{ij}\, e_i \otimes f_j \,\Bigr\}$$</div><p>配上双线性映射 <span class="mx">$\otimes : V \times W \to V \otimes W$</span>、<span class="mx">$v \otimes w$</span>，满足</p><div class="mx mx-d">$$(v + v') \otimes w = v \otimes w + v' \otimes w, \qquad v \otimes (w + w') = v \otimes w + v \otimes w', \qquad (cv) \otimes w = v \otimes (cw)$$</div><p>则 <span class="mx">$\dim(V \otimes W) = (\dim V)(\dim W)$</span>，且这个构造<strong>不依赖基的选取</strong>（见万有性质）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bilinear-form.html">双线性型</a> · <a href="../nodes/def.tensor-module.html">张量积</a></p>
+</li>
+<li class="an" id="def.exterior-algebra">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.exterior-algebra.html">外代数</a><span class="an-en" lang="en">Exterior algebra</span><code>def.exterior-algebra</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>把各次外幂直和起来：</p><div class="mx mx-d">$$\bigwedge^{\bullet} V := \bigoplus_{k \ge 0} \bigwedge^{k} V \qquad (\bigwedge^{0} V := K,\ \bigwedge^{1} V := V)$$</div><p>它按「先张量再取像」的乘法 <span class="mx">$\wedge$</span> 构成一个<strong>分次交换代数</strong>：</p><div class="mx mx-d">$$(u \wedge v) \wedge w = u \wedge (v \wedge w), \qquad v \wedge w = (-1)^{|v| |w|}\ w \wedge v$$</div><p>（<span class="mx">$|v|$</span> 是元素的次数。「分次交换」意味着奇次元素之间反交换。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-product-vs.html">张量积（向量空间）</a></p>
+</li>
+<li class="an" id="def.hyperbolic-plane">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.hyperbolic-plane.html">双曲平面</a><span class="an-en" lang="en">Hyperbolic Plane</span><code>def.hyperbolic-plane</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：这是「一块不可再分的迷向结构」—— 两个迷向向量，互相不为零地配对。非退化型的结构定理说：任何型都是「非迷向的」加若干块这个。</p><p>设 <span class="mx">$\beta$</span> 是 <span class="mx">$V$</span> 上的对称双线性型。二维子空间 <span class="mx">$H = \operatorname{span}(u, w)$</span> 叫<strong>双曲平面</strong>，若</p><div class="mx mx-d">$$\beta(u, u) = 0, \qquad \beta(w, w) = 0, \qquad \beta(u, w) = 1 .$$</div><p>在这组基下 <span class="mx">$\beta$</span> 的矩阵是</p><div class="mx mx-d">$$\begin{pmatrix} 0 &amp; 1 \\ 1 &amp; 0\end{pmatrix} ,$$</div><p>它非退化（行列式 <span class="mx">$-1$</span>），且明显有迷向向量（<span class="mx">$u, w$</span> 都是）。</p><p><strong>用途</strong>：任何非退化对称型的空间都能正交分解为若干个双曲平面再加一块<strong>非迷向</strong>的空间；双曲平面的个数就是 Witt 指标。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bilinear-form.html">双线性型</a> · <a href="../nodes/def.isotropic-vector.html">迷向向量</a></p>
+</li>
+<li class="an" id="def.symmetric-algebra">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.symmetric-algebra.html">对称代数</a><span class="an-en" lang="en">Symmetric algebra</span><code>def.symmetric-algebra</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>与外幂平行地：把<strong>张量代数</strong> <span class="mx">$T^{\bullet}V$</span> 商掉由 <span class="mx">$v \otimes w - w \otimes v$</span> 生成的<strong>齐次双边理想</strong>，它的<strong>第 <span class="mx">$k$</span> 次部分</strong>就叫<strong>对称幂</strong> <span class="mx">$\operatorname{Sym}^{k}V$</span>（记像为 <span class="mx">$v \cdot w$</span>，交换）；各次直和起来得<strong>对称代数</strong></p><div class="mx mx-d">$$\operatorname{Sym}^{\bullet} V := \bigoplus_{k \ge 0} \operatorname{Sym}^{k} V$$</div><p>它是一个<strong>交换</strong>分次代数，并且</p><div class="mx mx-d">$$\dim \operatorname{Sym}^{k} V = \binom{n + k - 1}{k}, \qquad \operatorname{Sym}^{\bullet} V \cong K[x_1, \ldots, x_n] \ (n = \dim V)$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tensor-product-vs.html">张量积（向量空间）</a></p>
+</li>
+<li class="an" id="thm.det-as-exterior">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.det-as-exterior.html">行列式 = 最高外幂上的作用</a><span class="an-en" lang="en">The determinant is the action on the top exterior power</span><code>thm.det-as-exterior</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\dim_K V = n &lt; \infty$</span>，<span class="mx">$T : V \to V$</span> 线性。因为 <span class="mx">$\dim \bigwedge^{n} V = 1$</span>，<span class="mx">$T$</span> 诱导出的一维空间上的线性映射</p><div class="mx mx-d">$$\bigl( \textstyle\bigwedge^{n} T \bigr) : \bigwedge^{n} V \to \bigwedge^{n} V, \qquad v_1 \wedge \cdots \wedge v_n \mapsto T(v_1) \wedge \cdots \wedge T(v_n)$$</div><p>必是「乘一个数」。那个数正是行列式：</p><div class="mx mx-d">$$\bigl( \textstyle\bigwedge^{n} T \bigr)(v_1 \wedge \cdots \wedge v_n) = (\det T)\,(v_1 \wedge \cdots \wedge v_n)$$</div><p>等价说法：<span class="mx">$\det T$</span> 是 <span class="mx">$T$</span> 在<strong>最高外幂</strong>这个一维空间上的特征值。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.exterior-power.html">外幂</a> + <a href="../nodes/thm.det-exists-unique.html">行列式的存在唯一性</a> <a class="pf" href="../proofs/imp.det-as-exterior.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.determinant.html">行列式</a></p>
+</li>
+<li class="an" id="thm.tensor-universal-property">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.tensor-universal-property.html">张量积的万有性质</a><span class="an-en" lang="en">Universal property of the tensor product of vector spaces</span><code>thm.tensor-universal-property</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>对每个<strong>双线性映射</strong> <span class="mx">$B : V \times W \to U$</span>（积空间上的线性映射未必双线性，如 <span class="mx">$B(v,w) = v$</span>），存在<strong>唯一</strong>的线性映射</p><div class="mx mx-d">$$\widetilde{B} : V \otimes W \to U, \qquad \widetilde{B}(v \otimes w) = B(v, w)$$</div><p>反之，任何线性映射 <span class="mx">$\widetilde B$</span> 与 <span class="mx">$\otimes$</span> 复合都给出双线性映射。于是有自然的同构</p><div class="mx mx-d">$$\operatorname{Hom}_K(V \otimes W,\ U) \;\cong\; \operatorname{Bil}(V, W; U)$$</div><p>（对每个 <span class="mx">$U$</span> 自然，这就是「张量积是双线性函子的<strong>表示</strong>」）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.tensor-product-vs.html">张量积（向量空间）</a> + <a href="../nodes/def.quotient-vs.html">商空间</a> <a class="pf" href="../proofs/imp.tensor-universal-property.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.symplectic-basis">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.symplectic-basis.html">辛基</a><span class="an-en" lang="en">Symplectic Basis</span><code>def.symplectic-basis</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：辛空间里的「标准正交基」。这组基下辛形式的矩阵是固定的分块矩阵 —— 全部辛空间在这一点上长得一模一样。</p><p>设 <span class="mx">$(V, \omega)$</span> 是 <span class="mx">$2n$</span> 维辛空间。基 <span class="mx">$e_{1}, \ldots, e_{n}, f_{1}, \ldots, f_{n}$</span> 叫<strong>辛基</strong>，若</p><div class="mx mx-d">$$\omega(e_{i}, e_{j}) = 0, \qquad \omega(f_{i}, f_{j}) = 0, \qquad \omega(e_{i}, f_{j}) = \delta_{ij} .$$</div><p>在这组基下 <span class="mx">$\omega$</span> 的矩阵是</p><div class="mx mx-d">$$J_{0} = \begin{pmatrix} 0 &amp; I_{n} \\ -I_{n} &amp; 0\end{pmatrix} ,$$</div><p>它满足 <span class="mx">$J_{0}^{2} = -I_{2n}$</span>（所以 <span class="mx">$J_{0}$</span> 在 <span class="mx">$\mathbb{R}^{2n}$</span> 上扮演「乘以 <span class="mx">$i$</span>」的角色）。</p><p><strong>含义</strong>：每个 <span class="mx">$e_{i}$</span> 与 <span class="mx">$f_{i}$</span> 配对成一块辛平面（<a class="pn-xlink" data-xlink="def.hyperbolic-plane" href="#" title="def.hyperbolic-plane">双曲平面</a> 的交错版），整块空间就是 <span class="mx">$n$</span> 个辛平面的直和。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.symplectic-form.html">辛形式</a> · <a href="../nodes/def.vs.html">线性无关与基</a> · <a href="../nodes/def.hyperbolic-plane.html">双曲平面</a></p>
+</li>
+<li class="an" id="prop.tensor-hom-adjunction">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a><span class="an-en" lang="en">Tensor–hom adjunction</span><code>prop.tensor-hom-adjunction</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>固定 <span class="mx">$V$</span>。则对一切 <span class="mx">$K$</span>-向量空间 <span class="mx">$W, U$</span> 有自然同构</p><div class="mx mx-d">$$\operatorname{Hom}_K(W \otimes V,\ U) \;\cong\; \operatorname{Hom}_K\bigl( W,\ \operatorname{Hom}_K(V, U) \bigr)$$</div><p>即函子 <span class="mx">$(-) \otimes V$</span> 是 <span class="mx">$\operatorname{Hom}(V, -)$</span> 的<strong>左伴随</strong>：</p><div class="mx mx-d">$$(-) \otimes_K V \;\dashv\; \operatorname{Hom}_K(V, -)$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.tensor-universal-property.html">张量积的万有性质</a> <a class="pf" href="../proofs/imp.tensor-hom-adjunction.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.symplectic-matrix">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.symplectic-matrix.html">辛矩阵与辛群</a><span class="an-en" lang="en">Symplectic Matrix and Symplectic Group</span><code>def.symplectic-matrix</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：辛空间的「对称群」—— 保持辛形式不变的线性变换。它是与正交群 <span class="mx">$O(n)$</span>、酉群 <span class="mx">$U(n)$</span> 并列的第三类经典群。</p><p>设 <span class="mx">$A \in M_{2n}(K)$</span>。称 <span class="mx">$A$</span> <strong>辛矩阵</strong>，若</p><div class="mx mx-d">$$A^{T} J_{0}\, A = J_{0} ,$$</div><p>其中 <span class="mx">$J_{0} = \begin{pmatrix} 0 &amp; I_{n} \\ -I_{n} &amp; 0\end{pmatrix}$</span>（<a class="pn-xlink" data-xlink="def.symplectic-basis" href="#" title="def.symplectic-basis">辛基</a>）。等价说法：<span class="mx">$A$</span> 保持 <span class="mx">$\omega$</span> 不变，即 <span class="mx">$\omega(Ax, Ay) = \omega(x, y)$</span>。</p><p>全体辛矩阵构成群，叫<strong>辛群</strong> <span class="mx">$\mathrm{Sp}(2n, K)$</span>（<span class="mx">$K = \mathbb{R}$</span> 时记 <span class="mx">$\mathrm{Sp}(2n, \mathbb{R})$</span>）。</p><p><strong>由上一条立刻得到</strong>：<span class="mx">$A^{T}J_{0}A = J_{0}$</span> <span class="mx">$\implies$</span> <span class="mx">$\det A = \pm 1$</span>；事实上 <span class="mx">$\det A = 1$</span> 恒成立（<span class="mx">$\mathrm{Sp}$</span> 是 <span class="mx">$\mathrm{SL}$</span> 的子群）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.symplectic-form.html">辛形式</a> · <a href="../nodes/def.symplectic-basis.html">辛基</a> · <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a></p>
+</li>
+<li class="an" id="lem.equal-norm-isometry">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.equal-norm-isometry.html">等长向量由反射互达</a><span class="an-en" lang="en">Equal-norm vectors are related by a reflection</span><code>lem.equal-norm-isometry</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$N$</span> 是有限维非退化对称双线性空间，<span class="mx">$\operatorname{char}K\ne2$</span>，<span class="mx">$q$</span> 是其二次型。若 <span class="mx">$x,y\in N$</span> 满足 <span class="mx">$q(x)=q(y)\ne0$</span>，则存在 <span class="mx">$N$</span> 的等距 <span class="mx">$\rho$</span> 使 <span class="mx">$\rho(x)=y$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bilinear-form.html">双线性型</a> + <a href="../nodes/def.quadratic-form.html">二次型</a> + <a href="../nodes/def.isometry.html">等距与正交变换</a> <a class="pf" href="../proofs/imp.equal-norm-isometry.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.isotropic-subspace">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.isotropic-subspace.html">迷向子空间</a><span class="an-en" lang="en">Isotropic Subspace</span><code>def.isotropic-subspace</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「一个迷向向量」放大成「一整块」—— 子空间里任意两个向量都互相正交（包括自己与自己）。这是理解非退化型结构的关键概念。</p><p>设 <span class="mx">$\beta$</span> 是 <span class="mx">$V$</span> 上的对称（或交错）双线性型，<span class="mx">$W \subseteq V$</span> 是子空间。称 <span class="mx">$W$</span> <strong>迷向</strong>（totally isotropic），若</p><p><span class="mx">$\beta(x, y) = 0$</span>（对一切 <span class="mx">$x, y \in W$</span>）</p><p>等价说法：<span class="mx">$W \subseteq W^{\perp}$</span>（其中 <span class="mx">$W^{\perp} = \{v : \beta(v, w) = 0\ \forall w \in W\}$</span> 是<strong>正交补</strong>）。</p><p>迷向子空间中<strong>最大的那个维数</strong>叫型的 <strong>Witt 指标</strong>（或迷向指标）。</p><p><strong>与内积空间的对照</strong>：内积正定时 <span class="mx">$W \cap W^{\perp} = 0$</span> 恒成立，所以没有非零迷向子空间；一般非退化型则可能有，且 <span class="mx">$\dim W + \dim W^{\perp} = \dim V$</span> 仍成立，只是 <span class="mx">$W$</span> 与 <span class="mx">$W^{\perp}$</span> 会<strong>相交</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bilinear-form.html">双线性型</a> · <a href="../nodes/def.orthogonal-complement.html">正交补</a> · <a href="../nodes/def.isotropic-vector.html">迷向向量</a></p>
+</li>
+<li class="an" id="lem.witt-extension">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.witt-extension.html">Witt 延拓引理</a><span class="an-en" lang="en">Witt extension lemma</span><code>lem.witt-extension</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$N$</span> 是有限维非退化对称双线性空间，<span class="mx">$\operatorname{char}K\ne2$</span>，<span class="mx">$A\subseteq N$</span> 是非退化子空间。若 <span class="mx">$\sigma:A\to N$</span> 是到 <span class="mx">$\sigma(A)$</span> 的等距，则 <span class="mx">$\sigma$</span> 可延拓为 <span class="mx">$N$</span> 的等距。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.isometry.html">等距与正交变换</a> + <a href="../nodes/def.orthogonal-complement.html">正交补</a> + <a href="../nodes/def.isotropic-vector.html">迷向向量</a> + <a href="../nodes/lem.equal-norm-isometry.html">等长向量由反射互达</a> <a class="pf" href="../proofs/imp.witt-extension.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.lagrangian-subspace">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lagrangian-subspace.html">Lagrange 子空间</a><span class="an-en" lang="en">Lagrangian Subspace</span><code>def.lagrangian-subspace</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：辛空间里「最大的一块什么都不测」的子空间。它是辛几何最重要的对象 —— 因为它恰好处在「迷向」与「非退化」的临界点。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.isotropic-subspace.html">迷向子空间</a> · <a href="../nodes/def.orthogonal-complement.html">正交补</a> · <a href="../nodes/def.symplectic-form.html">辛形式</a></p>
+</li>
+<li class="an" id="thm.symplectic-normal-form">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.symplectic-normal-form.html">辛标准形定理</a><span class="an-en" lang="en">Symplectic Normal Form Theorem</span><code>thm.symplectic-normal-form</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：辛空间的「分类定理」—— 比对称型的情形简单得多：<strong>所有</strong> <span class="mx">$2n$</span> 维辛空间都同构，没有不变量可谈。</p><p>设 <span class="mx">$(V, \omega)$</span> 是有限维辛空间。则</p><ol><li value="1"><span class="mx">$\dim V$</span> 必为<strong>偶数</strong>，记 <span class="mx">$\dim V = 2n$</span>；</li><li value="2"><span class="mx">$V$</span> 存在<strong>辛基</strong>，即存在基使 <span class="mx">$\omega$</span> 的矩阵为 <span class="mx">$J_{0}$</span>；</li><li value="3">因此任意两个同维数的辛空间都<strong>等距同构</strong>（保持 <span class="mx">$\omega$</span> 的线性同构）。</li></ol><p><strong>与对称型的对照</strong>：实对称型由惯性指数 <span class="mx">$(p, q)$</span> 分类（Sylvester 惯性定律），非退化情形按 <span class="mx">$p + q = n$</span> 共 <strong><span class="mx">$n+1$</span></strong> 类（允许退化则是 <span class="mx">$(n+1)(n+2)/2$</span> 类）；辛形式只有<strong>一个</strong>不变量 —— 维数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.symplectic-basis.html">辛基</a> + <a href="../nodes/def.alternating-form.html">交错型</a> + <a href="../nodes/def.hyperbolic-plane.html">双曲平面</a> + <a href="../nodes/def.orthogonal-complement.html">正交补</a> <a class="pf" href="../proofs/imp.symplectic-normal-form.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.symplectic-basis.html">辛基</a> · <a href="../nodes/def.isotropic-subspace.html">迷向子空间</a></p>
+</li>
+<li class="an" id="thm.witt-cancellation">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.witt-cancellation.html">Witt 消去定理</a><span class="an-en" lang="en">Witt Cancellation Theorem</span><code>thm.witt-cancellation</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：保证「正交分解」是可消去的 —— 若两块型加上同一个东西后同构，则它们本来就同构。有了它，才能谈「型」的<strong>唯一分解</strong>，而不是「某一种分解」。</p><p>设 <span class="mx">$V$</span> 是<strong>有限维</strong>向量空间，<span class="mx">$\beta$</span> 是域 <span class="mx">$K$</span>（<span class="mx">$\operatorname{char} K \ne 2$</span>）上的<strong>非退化</strong>对称双线性型，<span class="mx">$U, W \subseteq V$</span> 是<strong>非退化</strong>子空间。若存在等距（保持 <span class="mx">$\beta$</span> 的线性同构）</p><div class="mx mx-d">$$U \perp W \ \cong\ U' \perp W ,$$</div><p>则 <span class="mx">$U \cong U'$</span>（作为带型的空间）。</p><p><strong>推论（唯一分解）</strong>：非退化型总能正交分解为若干个双曲平面加一块<strong>非迷向</strong>空间，且双曲平面的个数（Witt 指标）与非迷向部分（的同构类）都由型唯一确定。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bilinear-form.html">双线性型</a> + <a href="../nodes/def.orthogonal-complement.html">正交补</a> + <a href="../nodes/lem.witt-extension.html">Witt 延拓引理</a> <a class="pf" href="../proofs/imp.witt-cancellation.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hyperbolic-plane.html">双曲平面</a> · <a href="../nodes/def.isotropic-subspace.html">迷向子空间</a></p>
+</li>
+<li class="an" id="def.gram-matrix">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.gram-matrix.html">Gram 矩阵</a><span class="an-en" lang="en">Gram Matrix</span><code>def.gram-matrix</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：内积也是双线性型（实情形对称、复情形 Hermite），所以它也有矩阵。这个矩阵总是<strong>半正定</strong>的，且当 <span class="mx">$v_{1}, \ldots, v_{k}$</span> 线性无关时<strong>正定</strong> —— 反过来每个正定矩阵都给出一个内积。</p><p>设 <span class="mx">$V$</span> 是实内积空间，<span class="mx">$v_{1}, \ldots, v_{k} \in V$</span>。它们的 <strong>Gram 矩阵</strong>是</p><div class="mx mx-d">$$G := \bigl(\langle v_{i}, v_{j}\rangle\bigr)_{1 \le i,j \le k} ,$$</div><p>其行列式 <span class="mx">$\det G$</span> 叫 <strong>Gram 行列式</strong>。</p><p><strong>核心性质</strong>：</p><ol><li value="1"><span class="mx">$G$</span> 对称、<strong>半正定</strong>；<span class="mx">$G$</span> 正定 <span class="mx">$\iff$</span> <span class="mx">$v_{1}, \ldots, v_{k}$</span> 线性无关；</li><li value="2"><span class="mx">$\det G \ge 0$</span>，且 <span class="mx">$\det G = 0 \iff$</span> 这些向量线性相关；</li><li value="3">若 <span class="mx">$V = \mathbb{R}^{n}$</span> 上取<strong>标准</strong>内积、向量是矩阵 <span class="mx">$A$</span> 的列，则 <span class="mx">$G = A^{T}A$</span>（复情形 <span class="mx">$A^{*}A$</span>；一般内积 <span class="mx">$H$</span> 下是 <span class="mx">$A^{T}HA$</span>）。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.inner-product.html">内积</a> · <a href="../nodes/def.positive-definite-matrix.html">正定矩阵</a></p>
+</li>
+<li class="an" id="def.inertia-index">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.inertia-index.html">惯性指数</a><span class="an-en" lang="en">Inertia Index</span><code>def.inertia-index</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：给实对称型配一对整数，把它的「形状」量化 —— 正方向有多少维、负方向有多少维。这对整数在合同下<strong>完全不变</strong>，所以它是实二次型的<strong>完备不变量</strong>。</p><p>设 <span class="mx">$A$</span> 是 <span class="mx">$n$</span> 阶实对称矩阵，<span class="mx">$\beta$</span> 是它对应的对称双线性型。把 <span class="mx">$A$</span> 合同对角化后，对角元中正、负、零的个数分别记为 <span class="mx">$p, q, z$</span>（<span class="mx">$p + q + z = n$</span>）。称</p><ul><li><span class="mx">$p$</span> 为<strong>正惯性指数</strong>；</li><li><span class="mx">$q$</span> 为<strong>负惯性指数</strong>；</li><li><span class="mx">$p - q$</span> 为<strong>符号差</strong>（signature）。</li></ul><p>三者由 <span class="mx">$A$</span> 唯一确定（不依赖所选的合同变换、不依赖对角化方式）—— 这就是<strong>惯性定理</strong>。</p><p>秩 <span class="mx">$= p + q$</span>；<span class="mx">$A$</span> 正定 <span class="mx">$\iff p = n$</span>；半正定 <span class="mx">$\iff q = 0$</span>；不定 <span class="mx">$\iff p \ge 1$</span> 且 <span class="mx">$q \ge 1$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quadratic-form.html">二次型</a> · <a href="../nodes/def.positive-definite-matrix.html">正定矩阵</a></p>
+</li>
+<li class="an" id="def.congruent-matrices">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.congruent-matrices.html">合同矩阵</a><span class="an-en" lang="en">Congruent Matrices</span><code>def.congruent-matrices</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：给「同一个双线性型在不同基下的矩阵」一个名字 —— 它是等价关系，而且比相似<strong>粗得多</strong>，这正是二次型能被完全分类的原因。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.matrix-of-bilinear-form.html">双线性型的矩阵</a> · <a href="../nodes/def.invertible-matrix.html">可逆矩阵</a> · <a href="../nodes/def.inertia-index.html">惯性指数</a></p>
+</li>
+<li class="an" id="thm.lagrange-identity">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lagrange-identity.html">Lagrange 恒等式</a><span class="an-en" lang="en">Lagrange’s Identity</span><code>thm.lagrange-identity</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 <span class="mx">$\lVert u\rVert^{2}\lVert w\rVert^{2} - \langle u,w\rangle^{2}$</span> 写成「面积的平方」—— 它既是 Cauchy–Schwarz 不等式的等式来源，也是 Gram 行列式的二维情形。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.inner-product.html">内积</a> + <a href="../nodes/def.gram-matrix.html">Gram 矩阵</a> + <a href="../nodes/def.determinant.html">行列式</a> + <a href="../nodes/def.orthonormal-set.html">正交基</a> <a class="pf" href="../proofs/imp.lagrange-identity-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.gram-matrix.html">Gram 矩阵</a> · <a href="../nodes/def.determinant.html">行列式</a> · <a href="../nodes/def.inner-product.html">内积</a></p>
+</li>
+<li class="an" id="thm.sylvester-law-inertia">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.sylvester-law-inertia.html">惯性定理</a><span class="an-en" lang="en">Sylvester</span><code>thm.sylvester-law-inertia</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：回答「两个实对称矩阵什么时候合同」。答案极漂亮：<strong>同阶</strong>的两个实对称矩阵合同，<strong>当且仅当</strong>惯性指数相同（阶不同时连矩阵乘法都做不了）。于是合同分类被一对整数穷尽。</p><p>设 <span class="mx">$A$</span> 是 <span class="mx">$n$</span> 阶实对称矩阵。则存在可逆 <span class="mx">$P$</span> 使</p><div class="mx mx-d">$$P^{T} A\, P = \operatorname{diag}(\underbrace{1,\ldots,1}_{p},\ \underbrace{-1,\ldots,-1}_{q},\ \underbrace{0,\ldots,0}_{z}) ,$$</div><p>且 <span class="mx">$p, q, z$</span> 由 <span class="mx">$A$</span> 唯一确定（<a class="pn-xlink" data-xlink="def.inertia-index" href="#" title="def.inertia-index">惯性指数</a>）。</p><p><strong>推论（合同分类）</strong>：<strong>同阶</strong>的两个实对称矩阵合同 <span class="mx">$\iff$</span> 它们有相同的 <span class="mx">$(p, q)$</span>（阶不同时连矩阵乘法都做不了：<span class="mx">$[1]$</span> 与 <span class="mx">$\operatorname{diag}(1,0)$</span> 都有 <span class="mx">$(p,q) = (1,0)$</span> 却不合同）。</p><p><strong>推论（正定性）</strong>：<span class="mx">$A$</span> 正定 <span class="mx">$\iff p = n$</span> <span class="mx">$\iff$</span> <span class="mx">$A$</span> 合同于 <span class="mx">$I$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.inertia-index.html">惯性指数</a> + <a href="../nodes/def.congruent-matrices.html">合同矩阵</a> + <a href="../nodes/def.quadratic-form.html">二次型</a> + <a href="../nodes/def.bilinear-form.html">双线性型</a> <a class="pf" href="../proofs/imp.sylvester-law-inertia.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.inertia-index.html">惯性指数</a> · <a href="../nodes/def.congruent-matrices.html">合同矩阵</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">9</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tensor-universal-property.html">imp.tensor-universal-property</a> <span class="pf-rel"><a href="../nodes/def.tensor-product-vs.html">张量积（向量空间）</a> <span class="op">+</span> <a href="../nodes/def.quotient-vs.html">商空间</a> <span class="op">⟹</span> <a href="../nodes/thm.tensor-universal-property.html">张量积的万有性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tensor-hom-adjunction.html">imp.tensor-hom-adjunction</a> <span class="pf-rel"><a href="../nodes/thm.tensor-universal-property.html">张量积的万有性质</a> <span class="op">⟹</span> <a href="../nodes/prop.tensor-hom-adjunction.html">张量 ⊣ 内 Hom</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.det-as-exterior.html">imp.det-as-exterior</a> <span class="pf-rel"><a href="../nodes/def.exterior-power.html">外幂</a> <span class="op">+</span> <a href="../nodes/thm.det-exists-unique.html">行列式的存在唯一性</a> <span class="op">⟹</span> <a href="../nodes/thm.det-as-exterior.html">行列式 = 最高外幂上的作用</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.equal-norm-isometry.html">imp.equal-norm-isometry</a> <span class="pf-rel"><a href="../nodes/def.bilinear-form.html">双线性型</a> <span class="op">+</span> <a href="../nodes/def.quadratic-form.html">二次型</a> <span class="op">+</span> <a href="../nodes/def.isometry.html">等距与正交变换</a> <span class="op">⟹</span> <a href="../nodes/lem.equal-norm-isometry.html">等长向量由反射互达</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.witt-extension.html">imp.witt-extension</a> <span class="pf-rel"><a href="../nodes/def.isometry.html">等距与正交变换</a> <span class="op">+</span> <a href="../nodes/def.orthogonal-complement.html">正交补</a> <span class="op">+</span> <a href="../nodes/def.isotropic-vector.html">迷向向量</a> <span class="op">+</span> <a href="../nodes/lem.equal-norm-isometry.html">等长向量由反射互达</a> <span class="op">⟹</span> <a href="../nodes/lem.witt-extension.html">Witt 延拓引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.witt-cancellation.html">imp.witt-cancellation</a> <span class="pf-rel"><a href="../nodes/def.bilinear-form.html">双线性型</a> <span class="op">+</span> <a href="../nodes/def.orthogonal-complement.html">正交补</a> <span class="op">+</span> <a href="../nodes/lem.witt-extension.html">Witt 延拓引理</a> <span class="op">⟹</span> <a href="../nodes/thm.witt-cancellation.html">Witt 消去定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lagrange-identity-proof.html">imp.lagrange-identity-proof</a> <span class="pf-rel"><a href="../nodes/def.inner-product.html">内积</a> <span class="op">+</span> <a href="../nodes/def.gram-matrix.html">Gram 矩阵</a> <span class="op">+</span> <a href="../nodes/def.determinant.html">行列式</a> <span class="op">+</span> <a href="../nodes/def.orthonormal-set.html">正交基</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange-identity.html">Lagrange 恒等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.sylvester-law-inertia.html">imp.sylvester-law-inertia</a> <span class="pf-rel"><a href="../nodes/def.inertia-index.html">惯性指数</a> <span class="op">+</span> <a href="../nodes/def.congruent-matrices.html">合同矩阵</a> <span class="op">+</span> <a href="../nodes/def.quadratic-form.html">二次型</a> <span class="op">+</span> <a href="../nodes/def.bilinear-form.html">双线性型</a> <span class="op">⟹</span> <a href="../nodes/thm.sylvester-law-inertia.html">惯性定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.symplectic-normal-form.html">imp.symplectic-normal-form</a> <span class="pf-rel"><a href="../nodes/def.symplectic-basis.html">辛基</a> <span class="op">+</span> <a href="../nodes/def.alternating-form.html">交错型</a> <span class="op">+</span> <a href="../nodes/def.hyperbolic-plane.html">双曲平面</a> <span class="op">+</span> <a href="../nodes/def.orthogonal-complement.html">正交补</a> <span class="op">⟹</span> <a href="../nodes/thm.symplectic-normal-form.html">辛标准形定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.inner.html">← 内积空间与正交性</a><a href="./">目录 Atlas</a><a href="algebra.group-action.html">群作用与置换 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

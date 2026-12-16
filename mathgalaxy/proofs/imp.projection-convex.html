@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.projection-convex · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Hilbert 空间 + 凸集 + 闭集与闭包 + 内积 + 范数 ⟹ 凸闭集的最近点。(1) 的证明全靠平行四边形法则：取极小化序列 yn ，则 |yn - ym|^2 = 2|x - yn|^2 + 2|x - ym|^2 - 4| x - tfracyn + ym2 |^2…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.projection-convex.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.hilbert.html#proofs">Hilbert 空间</a><span class="sep">›</span><span aria-current="page">imp.projection-convex</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.projection-convex</code></p>
+  <h1><a href="../nodes/def.hilbert-space.html">Hilbert 空间</a> <span class="op">+</span> <a href="../nodes/def.convex-set.html">凸集</a> <span class="op">+</span> <a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.inner-product.html">内积</a> <span class="op">+</span> <a href="../nodes/def.norm.html">范数</a> <span class="op">⟹</span> <a href="../nodes/thm.projection-convex.html">凸闭集的最近点</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.hilbert-space.html">Hilbert 空间</a> <span class="op">+</span> <a href="../nodes/def.convex-set.html">凸集</a> <span class="op">+</span> <a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.inner-product.html">内积</a> <span class="op">+</span> <a href="../nodes/def.norm.html">范数</a> <span class="op">⟹</span> <a href="../nodes/thm.projection-convex.html">凸闭集的最近点</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">5</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.hilbert-space.html">Hilbert 空间</a> <span class="an-en" lang="en">Hilbert space</span> <code>def.hilbert-space</code>
+  <div class="an-stm"><p>设 <span class="mx">$(H, \langle\cdot, \cdot\rangle)$</span> 是 <span class="mx">$\mathbb{K}$</span> 上的内积空间（<strong>对第一变元线性，对第二变元共轭线性</strong>），配范数 <span class="mx">$\|x\| := \sqrt{\langle x, x\rangle}$</span>。</p><p>若 <span class="mx">$(H, \|\cdot\|)$</span> 完备，则叫 <strong>Hilbert 空间</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.convex-set.html">凸集</a> <span class="an-en" lang="en">Convex set</span> <code>def.convex-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是实向量空间，<span class="mx">$C \subseteq V$</span>。称 <span class="mx">$C$</span> 为<strong>凸集</strong>，若 对任意 <span class="mx">$x, y \in C$</span>、<span class="mx">$t \in [0,1]$</span>，</p><div class="mx mx-d">$$(1-t)x + ty \in C.$$</div><p>等价地：<span class="mx">$C$</span> 包含任意两点之间的整条线段。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="an-en" lang="en">Closed set and closure</span> <code>def.closed-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间。</p><ul><li><span class="mx">$F \subseteq X$</span> 是<strong>闭集</strong>：<span class="mx">$X \setminus F$</span> 是开集；</li><li><span class="mx">$A \subseteq X$</span> 的<strong>闭包</strong> <span class="mx">$\overline{A}$</span>：一切包含 <span class="mx">$A$</span> 的闭集之交（最小的那个闭集）；</li><li><span class="mx">$A$</span> <strong>稠密</strong>：<span class="mx">$\overline{A} = X$</span>；</li><li><span class="mx">$x$</span> 的<strong>邻域</strong>：任何含 <span class="mx">$x$</span> 的开集（的包含者）。</li></ul><p>由 De Morgan 律，开集的三条公理翻译成闭集就是：<span class="mx">$\emptyset, X$</span> 闭；<strong>任意</strong>交闭；<strong>有限</strong>并闭。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.inner-product.html">内积</a> <span class="an-en" lang="en">Inner product</span> <code>def.inner-product</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间（<span class="mx">$K = \mathbb{R}$</span> 或 <span class="mx">$\mathbb{C}$</span>）。映射</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.norm.html">范数</a> <span class="an-en" lang="en">Norm and normed space</span> <code>def.norm</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是 <span class="mx">$\mathbb{K}$</span>（<span class="mx">$\mathbb{K} = \mathbb{R}$</span> 或 <span class="mx">$\mathbb{C}$</span>）上的向量空间。函数 <span class="mx">$\|\cdot\| : E \to [0, +\infty)$</span> 叫<strong>范数</strong>，若</p><ol><li value="1"><span class="mx">$\|x\| = 0 \iff x = 0$</span>；</li><li value="2"><span class="mx">$\|\lambda x\| = |\lambda|\,\|x\|$</span>；</li><li value="3"><span class="mx">$\|x + y\| \le \|x\| + \|y\|$</span>。</li></ol><p>带范数的空间叫<strong>赋范空间</strong>。只满足 2、3（允许非零元素有零范数）叫<strong>半范数</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.projection-convex.html">凸闭集的最近点</a> <span class="an-en" lang="en">Nearest point in a closed convex set</span> <code>thm.projection-convex</code>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span> 是 Hilbert 空间，<span class="mx">$C \subseteq H$</span> 非空、<strong>凸</strong>、<strong>闭</strong>。则</p><ol><li value="1">每个 <span class="mx">$x \in H$</span> 有<strong>唯一</strong>的 <span class="mx">$y = P_C(x) \in C$</span> 使 <span class="mx">$\|x - y\| = d(x, C)$</span>；</li><li value="2"><span class="mx">$y = P_C(x) \iff \operatorname{Re}\langle x - y, z - y\rangle \le 0$</span> 对一切 <span class="mx">$z \in C$</span>；</li><li value="3"><span class="mx">$\|P_C(x) - P_C(x')\| \le \|x - x'\|$</span>（非扩张）；</li><li value="4"><span class="mx">$P_C \circ P_C = P_C$</span>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>(1) 的证明全靠平行四边形法则：取极小化序列 <span class="mx">$y_n$</span>，则</p><div class="mx mx-d">$$\|y_n - y_m\|^2 = 2\|x - y_n\|^2 + 2\|x - y_m\|^2 - 4\Bigl\| x - \tfrac{y_n + y_m}{2} \Bigr\|^2 \le 2(d^2 + \tfrac1n) + 2(d^2 + \tfrac1m) - 4d^2 \to 0 ,$$</div><p>（中间那个点落在 <span class="mx">$C$</span> 里，所以它的距离 <span class="mx">$\ge d$</span>）—— Cauchy 列 + <span class="mx">$C$</span> 闭给出极限。唯一性同式取两个最小点即得。</p><p>(2) 是「变分不等式」：对 <span class="mx">$z \in C$</span>、<span class="mx">$t \in (0,1)$</span>，<span class="mx">$y + t(z-y) \in C$</span>，展开 <span class="mx">$\|x - (y + t(z-y))\|^2 \ge d^2$</span>、舍 <span class="mx">$t^2$</span> 项。</p><p>⚠️ <strong>凸</strong>不能去掉：<span class="mx">$\mathbb{R}^2$</span> 的单位圆周上最近点不唯一；闭但不能去掉：开圆盘里没有最近点。</p><p>⭐ 这是无穷维里「极小元存在」最干净的样本：强制性（<span class="mx">$\|x\| \to \infty$</span>）+ 弱下半连续 + 凸，就能推出存在性；这里的凸集不然。</p><p><strong>四条里第一条是“存在+唯一”，第二条才是“怎么算”，后两条是推论</strong>：</p><ul><li><strong>① 存在且唯一</strong>：存在用<strong>极小化序列 + 凸性取中点</strong>（<span class="mx">$\frac{x_{n}+x_{m}}{2}$</span> 仍在 <span class="mx">$C$</span> 里，于是 <span class="mx">$\lVert\cdot\rVert^{2}$</span> 的平行四边形法则给 Cauchy），唯一用<strong>严格凸性</strong>（内积空间的范数是严格凸的：等号只在同一点）。⚠️ 这一步<strong>要完备性</strong>（Hilbert 而非一般内积空间，否则极小区间可能不收敛）。</li><li><strong>② 变分不等式</strong>：<span class="mx">$y = P_C(x)$</span> <span class="mx">$\iff$</span> <span class="mx">$\operatorname{Re}\langle x-y, z-y\rangle \le 0$</span>（<span class="mx">$\forall z\in C$</span>）。<span class="mx">$(\implies)$</span> 用 <span class="mx">$y + t(z-y) \in C$</span> 对 <span class="mx">$t \in (0,1)$</span> 展开 <span class="mx">$\lVert x - (\cdot)\rVert^2$</span> 取 <span class="mx">$t \to 0$</span>；<span class="mx">$(\Leftarrow)$</span> 由同一个展开式（凸性保证二次项 <span class="mx">$\ge 0$</span>）。<strong>这一条不需要完备性</strong>（只要 <span class="mx">$P_C(x)$</span> 存在）。</li><li><strong>③ 非扩张</strong>：<strong>由 ② 两边相加</strong>（对 <span class="mx">$x$</span> 与 <span class="mx">$x'$</span> 各写一次变分不等式）得 <span class="mx">$\lVert P x - P x'\rVert^2 \le \operatorname{Re}\langle x - x', Px - Px'\rangle$</span>，再 Cauchy–Schwarz。</li><li><strong>④ 幂等</strong>：<span class="mx">$y \in C$</span> 时 <span class="mx">$P_C(y) = y$</span>（距离为 <span class="mx">$0$</span> 且唯一）。</li></ul><p>⚠️ <strong>凸性与闭性都不可去</strong>：非凸闭集最小点可以不唯一（圆周上两点等距）；凸但非闭可以没有最小点（<span class="mx">$\mathbb{R}^{2}$</span> 里的开半平面）。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.projection-convex">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.projection-convex.html#e-imp.projection-convex">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.hilbert.html#proofs">Hilbert 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.projection-convex.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

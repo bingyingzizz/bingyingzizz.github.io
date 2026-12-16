@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breen–Deligne 分解 Stonean 上的谱序列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Breen–Deligne 分解 + Stonean 上 Ext 的截面公式 ⟹ Stonean 上 Breen–Deligne 的谱序列。取 Breen–Deligne 左消解 F(M)^bullet ↠ M…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.bd-ss-stonean.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.ss.html#proofs">Breen–Deligne 谱序列</a><span class="sep">›</span><span aria-current="page">imp.bd-ss-stonean</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.bd-ss-stonean</code></p>
+  <h1>Breen–Deligne 分解 <span class="mx">$\implies$</span> Stonean 上的谱序列</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> <span class="op">+</span> <a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <span class="op">⟹</span> <a href="../nodes/prop.breen-deligne-ss-stonean.html">Stonean 上 Breen–Deligne 的谱序列</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> <span class="an-en" lang="en">Breen-Deligne</span> <code>thm.breen-deligne</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是拓扑斯中的阿贝尔群（例如 <span class="mx">$M \in \mathrm{CondAb}$</span>）。则存在<strong>自然的左消解</strong></p><div class="mx mx-d">$$F(M)^{\bullet} \twoheadrightarrow M,$$</div><p>其中每一项是「自由阿贝尔群 <span class="mx">$\mathbb{Z} \cdot M^{s}$</span>」的有限直和：</p><div class="mx mx-d">$$F(M)_{n} = \bigoplus_{i=1}^{r_{n}} \mathbb{Z} \cdot M^{s_{n,i}}.$$</div></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <span class="an-en" lang="en">Sections of Ext on Stonean Spaces</span> <code>lem.ext-stonean-section</code>
+  <div class="an-stm"><p>设 <span class="mx">$M,N$</span> 是凝聚态阿贝尔群，<span class="mx">$S$</span> 是 Stonean 空间，<span class="mx">$M\cdot S:=M\otimes_{\mathbb{Z}}\mathbb{Z}[S]$</span>，其中 <span class="mx">$\mathbb{Z}[S]$</span> 是自由凝聚态阿贝尔群。记 <span class="mx">$\underline{\operatorname{Ext}}^n$</span> 为内 Hom 关于第二变量的右导出函子，<span class="mx">$\operatorname{Ext}^n$</span> 为普通 Hom 的右导出函子。则对 <span class="mx">$n\ge0$</span> 有自然同构</p><div class="mx mx-d">$$\underline{\operatorname{Ext}}^n_{\mathbb{Z}}(M,N)(S)\cong\operatorname{Ext}^n_{\mathbb{Z}}(M\cdot S,N).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.breen-deligne-ss-stonean.html">Stonean 上 Breen–Deligne 的谱序列</a> <span class="an-en" lang="en">The Breen–Deligne Spectral Sequence on Stonean Spaces</span> <code>prop.breen-deligne-ss-stonean</code>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是凝聚态阿贝尔群，<span class="mx">$S$</span> 是 <strong>Stonean 空间</strong>。则有自然谱序列</p><div class="mx mx-d">$$E^{p,q}_{1} = \bigoplus_{i=1}^{r_{p}} H^{q}\bigl(M^{s_{p,i}} \times S,\ N\bigr) \implies \operatorname{Ext}^{p+q}_{\mathbb{Z}}(M, N)(S).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>取 Breen–Deligne 左消解 <span class="mx">$F(M)^{\bullet} \twoheadrightarrow M$</span>（每一项是有限个 <span class="mx">$\mathbb{Z}\cdot M^{s_{n,i}}$</span> 的直和）。</p><p>对 <span class="mx">$\operatorname{Ext}^{\bullet}_{\mathbb{Z}}(-,\, N)(S)$</span> 应用这个消解：每个 <span class="mx">$\mathbb{Z}\cdot M^{s}$</span> 项带上 <span class="mx">$S$</span> 之后由<strong>截面公式</strong>（<a class="pn-xlink" data-xlink="lem.ext-stonean-section" href="#" title="lem.ext-stonean-section">Stonean 上 Ext 的截面公式</a>）化成 <span class="mx">$H^{q}(M^{s} \times S,\ N)$</span>。</p><p>按<strong>分解的次数</strong> <span class="mx">$p$</span> 过滤得到的双复形，其谱序列第一页正是</p><div class="mx mx-d">$$E^{p,q}_{1} = \bigoplus_{i=1}^{r_{p}} H^{q}\bigl(M^{s_{p,i}} \times S,\ N\bigr) \implies \operatorname{Ext}^{p+q}_{\mathbb{Z}}(M,N)(S).$$</div><p>⭐ 分解的作用就是把「<span class="mx">$M$</span> 上算 Ext」换成「自由项上算 Ext」，而自由项由截面公式已经算完了。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bd-ss-stonean">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.breen-deligne-ss-stonean.html#e-imp.bd-ss-stonean">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.ss.html#proofs">Breen–Deligne 谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bd-ss-stonean.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

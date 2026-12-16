@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>序数与超限（Ordinals and Transfinite Recursion）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="序数与超限 / Ordinals and Transfinite Recursion：5 个概念。造出「无穷有多长」这把尺子：良序集的序型 → von Neumann 序数（传递的良序集）→ 三歧性 → 超限递归 / 超限归纳，顺带发现序数全体不构成集合。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/set.ordinal.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#set-theory">集合论</a><span class="sep">›</span><span aria-current="page">序数与超限</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#4F7CF5">
+  <p class="eyebrow">集合论 · Set Theory · 星团 cluster</p>
+  <h1>序数与超限 <span lang="en">Ordinals and Transfinite Recursion</span></h1>
+  <p class="lede">造出「无穷有多长」这把尺子：良序集的序型 → von Neumann 序数（传递的良序集）→ 三歧性 → 超限递归 / 超限归纳，顺带发现序数全体不构成集合。</p>
+  <p class="at-meta"><code>set.ordinal</code> · 5 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=set.ordinal">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.ordinal">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ordinal.html">序数</a><span class="an-en" lang="en">Ordinal</span><code>def.ordinal</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>集合 <span class="mx">$\alpha$</span> 称为<strong>序数</strong>（von Neumann 序数），当且仅当：</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.wellorder.html">良序集</a></p>
+</li>
+<li class="an" id="thm.recursion-wellorder">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.recursion-wellorder.html">超限递归</a><span class="an-en" lang="en">Transfinite recursion</span><code>thm.recursion-wellorder</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(W, \preceq )$</span> 是<strong>良序集</strong>，<span class="mx">$G$</span> 是任给的函数（可以取在一个比任何集合都大的收集上）。记 <span class="mx">$W_{&lt; w} = \{ v \in W : v \prec w \}$</span>。则存在<strong>唯一</strong>的函数 <span class="mx">$F$</span> 定义在 <span class="mx">$W$</span> 上，使</p><div class="mx mx-d">$$F(w) = G\big( F \upharpoonright W_{&lt; w} \big), \qquad \forall w \in W$$</div><p>也就是说：<strong>每一步只依赖前面已经取到的值</strong>。</p><p><strong>推论（超限归纳）</strong>：若 <span class="mx">$S \subseteq W$</span> 且 <span class="mx">$\forall w \in W\; ( W_{&lt; w} \subseteq S \to w \in S )$</span>，则 <span class="mx">$S = W$</span>。</p><p>取 <span class="mx">$W = \omega$</span>，就是 <span class="mx">$\mathbb{N}$</span> 上的<strong>递推定义</strong>与<strong>数学归纳法</strong>；<span class="mx">$W$</span> 取任意良序集，就是<strong>超限递归</strong>与<strong>超限归纳</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.wellorder.html">良序集</a> + <a href="../nodes/ax.repl.html">替换公理模式</a> + <a href="../nodes/ax.sep.html">分离公理模式</a> <a class="pf" href="../proofs/imp.recursion-wellorder.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.wellorder.html">良序集</a></p>
+</li>
+<li class="an" id="thm.ordinal-trichotomy">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ordinal-trichotomy.html">序数可比</a><span class="an-en" lang="en">Ordinals are comparable</span><code>thm.ordinal-trichotomy</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>对任意两个序数 <span class="mx">$\alpha, \beta$</span>，下式<strong>恰有一个</strong>成立：</p><div class="mx mx-d">$$\alpha \in \beta, \qquad \alpha = \beta, \qquad \beta \in \alpha$$</div><p>特别地，<span class="mx">$\in$</span> 在序数全体上是<strong>良序</strong>：任意非空的一族序数都有最小元。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ordinal.html">序数</a> + <a href="../nodes/ax.found.html">正则公理</a> <a class="pf" href="../proofs/imp.ordinal-trichotomy.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.burali-forti">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.burali-forti.html">序数全体不构成集合</a><span class="an-en" lang="en">Burali-Forti</span><code>thm.burali-forti</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>序数全体 <span class="mx">$\mathrm{On}$</span> <strong>不构成集合</strong>：不存在一个集合，它的元素恰好是全部序数。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ordinal.html">序数</a> + <a href="../nodes/thm.ordinal-trichotomy.html">序数可比</a> <a class="pf" href="../proofs/imp.burali-forti.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.wellorder-ordinal">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.wellorder-ordinal.html">良序集的序型</a><span class="an-en" lang="en">Order type</span><code>thm.wellorder-ordinal</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(W, \preceq )$</span> 是<strong>良序集</strong>。则存在<strong>唯一</strong>的序数 <span class="mx">$\alpha$</span>，使 <span class="mx">$(W, \preceq )$</span> 与 <span class="mx">$(\alpha, \in)$</span> <strong>序同构</strong>。这个 <span class="mx">$\alpha$</span> 称为 <span class="mx">$W$</span> 的<strong>序型</strong>，记作 <span class="mx">$\operatorname{ot}(W) = \alpha$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.recursion-wellorder.html">超限递归</a> + <a href="../nodes/ax.repl.html">替换公理模式</a> + <a href="../nodes/ax.found.html">正则公理</a> + <a href="../nodes/thm.ordinal-trichotomy.html">序数可比</a> <a class="pf" href="../proofs/imp.wellorder-ordinal.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.recursion-wellorder.html">imp.recursion-wellorder</a> <span class="pf-rel"><a href="../nodes/def.wellorder.html">良序集</a> <span class="op">+</span> <a href="../nodes/ax.repl.html">替换公理模式</a> <span class="op">+</span> <a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">⟹</span> <a href="../nodes/thm.recursion-wellorder.html">超限递归</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ordinal-trichotomy.html">imp.ordinal-trichotomy</a> <span class="pf-rel"><a href="../nodes/def.ordinal.html">序数</a> <span class="op">+</span> <a href="../nodes/ax.found.html">正则公理</a> <span class="op">⟹</span> <a href="../nodes/thm.ordinal-trichotomy.html">序数可比</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.wellorder-ordinal.html">imp.wellorder-ordinal</a> <span class="pf-rel"><a href="../nodes/thm.recursion-wellorder.html">超限递归</a> <span class="op">+</span> <a href="../nodes/ax.repl.html">替换公理模式</a> <span class="op">+</span> <a href="../nodes/ax.found.html">正则公理</a> <span class="op">+</span> <a href="../nodes/thm.ordinal-trichotomy.html">序数可比</a> <span class="op">⟹</span> <a href="../nodes/thm.wellorder-ordinal.html">良序集的序型</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.burali-forti.html">imp.burali-forti</a> <span class="pf-rel"><a href="../nodes/def.ordinal.html">序数</a> <span class="op">+</span> <a href="../nodes/thm.ordinal-trichotomy.html">序数可比</a> <span class="op">⟹</span> <a href="../nodes/thm.burali-forti.html">序数全体不构成集合</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="set.numbers.html">← 数系的构造</a><a href="./">目录 Atlas</a><a href="order.structure.html">序结构 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

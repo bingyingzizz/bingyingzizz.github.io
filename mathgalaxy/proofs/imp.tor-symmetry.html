@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.tor-symmetry · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：挠积 + 双复形 + 谱序列 ⟹ 挠积的对称性。证明（双复形的两种算法）。 取 M, N 各自的投射消解 Pbullet ↠ M 、 Qbullet ↠ N ，作双复形 P ⊗ Q （ p 次行为 Pp⊗ Qq…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tor-symmetry.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.flat.html#proofs">平坦模</a><span class="sep">›</span><span aria-current="page">imp.tor-symmetry</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.tor-symmetry</code></p>
+  <h1><a href="../nodes/def.tor.html">挠积</a> <span class="op">+</span> <a href="../nodes/def.bicomplex.html">双复形</a> <span class="op">+</span> <a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.tor-symmetry.html">挠积的对称性</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.tor.html">挠积</a> <span class="op">+</span> <a href="../nodes/def.bicomplex.html">双复形</a> <span class="op">+</span> <a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.tor-symmetry.html">挠积的对称性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tor.html">挠积</a> <span class="an-en" lang="en">Tor Functor</span> <code>def.tor</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是环，<span class="mx">$M$</span> 是右 <span class="mx">$R$</span>-模、<span class="mx">$N$</span> 是左 <span class="mx">$R$</span>-模，取 <span class="mx">$M$</span> 的一条投射消解 <span class="mx">$P_{\bullet} \twoheadrightarrow M$</span>（用删除消解）。<strong>挠积</strong>定义为 <span class="mx">$H_{n}(P_{\bullet} \otimes_{R} N)$</span>，即</p><div class="mx mx-d">$$\operatorname{Tor}_{n}^{R}(M, N) := H_{n}\bigl(P_{\bullet} \otimes_{R} N\bigr).$$</div><p>也就是说 <span class="mx">$\operatorname{Tor}_{n}^{R}(M, -)$</span> 是张量函子 <span class="mx">$M\otimes_{R} -$</span> 的第 <span class="mx">$n$</span> 个<strong>左导出函子</strong>：<span class="mx">$\operatorname{Tor}_{0}^{R}(M, N) = M\otimes_{R} N$</span>，<span class="mx">$\operatorname{Tor}_{n}^{R}(M, N) = 0$</span>（<span class="mx">$n &lt; 0$</span>）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bicomplex.html">双复形</a> <span class="an-en" lang="en">Bicomplex</span> <code>def.bicomplex</code>
+  <div class="an-stm"><p>加法范畴里的<strong>双复形</strong>就是<strong>复形的复形</strong>：即 <span class="mx">$(\mathbb{Z}, \preceq)^{2}$</span> 上的图 <span class="mx">$(K^{p,q}, d^{p,q}, d'^{p,q})$</span>，使对一切 <span class="mx">$p, q$</span></p><div class="mx mx-d">$$d^{p+1,q} \circ d^{p,q} = 0, \qquad d'^{p,q+1} \circ d'^{p,q} = 0, \qquad d'^{p+1,q} \circ d^{p,q} = d^{p,q+1} \circ d'^{p,q}.$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.spectral-sequence.html">谱序列</a> <span class="an-en" lang="en">Spectral sequence</span> <code>def.spectral-sequence</code>
+  <div class="an-stm"><p><strong>谱序列</strong>由两部分组成：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.tor-symmetry.html">挠积的对称性</a> <span class="an-en" lang="en">Symmetry of Tor</span> <code>prop.tor-symmetry</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>交换环</strong>，<span class="mx">$M, N$</span> 是 <span class="mx">$R$</span>-模。则对一切 <span class="mx">$n \ge 0$</span>：</p><div class="mx mx-d">$$\operatorname{Tor}_{n}^{R}(M, N) \;\cong\; \operatorname{Tor}_{n}^{R}(N, M).$$</div><p>于是交换环上挠积可以只写一个符号、把两个变量当对称的看待。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（双复形的两种算法）。</strong> 取 <span class="mx">$M, N$</span> 各自的投射消解 <span class="mx">$P_{\bullet} \twoheadrightarrow M$</span>、<span class="mx">$Q_{\bullet} \twoheadrightarrow N$</span>，作双复形 <span class="mx">$P \otimes Q$</span>（<span class="mx">$p$</span> 次行为 <span class="mx">$P_{p}\otimes Q_{q}$</span>），取全复形 <span class="mx">$T_{\bullet}$</span>。</p><p>对它按<strong>行</strong>过滤：</p><div class="mx mx-d">$$E_{p,q}^{1} = H_{q}\bigl(P_{p}\otimes Q_{\bullet}\bigr) = \begin{cases} P_{p}\otimes N , &amp; q = 0 \\ 0 , &amp; q \ne 0 \end{cases}$$</div><p>（因为 <span class="mx">$Q_{\bullet} \to N$</span> 是消解、<span class="mx">$P_{p}$</span> 平坦，张量后仍正合）✓。</p><p>于是谱序列在 <span class="mx">$E^{1}$</span> 页就只剩一行 —— 但一行仍可能有非零的 <span class="mx">$d^{1}$</span>（如该行是 <span class="mx">$\mathbb{Z} \xrightarrow{2} \mathbb{Z}$</span>），所以要看<strong>这一行的同调</strong>（也就是 <span class="mx">$E^{2}$</span>），此时才退化，得 <span class="mx">$H_{n}(T_{\bullet}) \cong H_{n}(P_{\bullet}\otimes N) = \operatorname{Tor}_{n}^{R}(M, N)$</span> ✓。 再按<strong>列</strong>过滤（交换环上 <span class="mx">$P\otimes Q \cong Q\otimes P$</span>，双复形转置）：同一步计算给出 <span class="mx">$H_{n}(T_{\bullet}) \cong H_{n}(Q_{\bullet}\otimes M) = \operatorname{Tor}_{n}^{R}(N, M)$</span> ✓。</p><p>同一个 <span class="mx">$H_{n}(T_{\bullet})$</span> 被算出两次，故两者同构 ✓。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><a class="pn-xlink" data-xlink="def.spectral-sequence" href="#" title="def.spectral-sequence">谱序列</a> 层 21 高于目标层 20；本边用谱序列框架重述同一计算，为保持目标层不升，不参与层号计算。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tor-symmetry">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.tor-symmetry.html#e-imp.tor-symmetry">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.flat.html#proofs">平坦模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tor-symmetry.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

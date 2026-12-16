@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>群作用与置换（Group Actions and Permutations）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="群作用与置换 / Group Actions and Permutations：18 个概念。造出「让群去搬东西」这套机器：群作用（轨道 / 稳定子）→ 轨道–稳定子定理 → 类方程 → Lagrange 定理 → 置换群 Sn 与循环分解 → 符号与交错群 An → Cayley 定理 → 循环群 → Sylo…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/algebra.group-action.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#algebra">抽象代数</a><span class="sep">›</span><span aria-current="page">群作用与置换</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#E08A3C">
+  <p class="eyebrow">抽象代数 · Abstract Algebra · 星团 cluster</p>
+  <h1>群作用与置换 <span lang="en">Group Actions and Permutations</span></h1>
+  <p class="lede">造出「让群去搬东西」这套机器：群作用（轨道 / 稳定子）→ **轨道–稳定子定理** → 类方程 → Lagrange 定理 → 置换群 <span class="mx">$S_n$</span> 与循环分解 → 符号与交错群 <span class="mx">$A_n$</span> → Cayley 定理 → 循环群 → Sylow 定理。核心一句话：**数轨道的大小 = 算稳定子的指数**。</p>
+  <p class="at-meta"><code>algebra.group-action</code> · 18 个概念 concepts · 11 个证明页 proof pages ·
+    <a href="../#c=algebra.group-action">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.cyclic-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cyclic-group.html">循环群</a><span class="an-en" lang="en">Cyclic group</span><code>def.cyclic-group</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群、<span class="mx">$g \in G$</span>。集合</p><div class="mx mx-d">$$\langle g \rangle := \{\, g^{k} : k \in \mathbb{Z} \,\} \quad \subseteq\; G$$</div><p>（整数幂见 <a class="pn-xlink" data-xlink="def.group-power" href="#" title="def.group-power">群的整数幂</a>）是 <span class="mx">$G$</span> 的最小子群，叫 <span class="mx">$g$</span> <strong>生成</strong>的循环群。若 <span class="mx">$G = \langle g\rangle$</span> 对某个 <span class="mx">$g$</span> 成立，称 <span class="mx">$G$</span> 为<strong>循环群</strong>，<span class="mx">$g$</span> 叫<strong>生成元</strong>。</p><p>同构意义下只有两种：</p><ul><li>有限循环群 <span class="mx">$\cong \mathbb{Z}/n\mathbb{Z}$</span>（加法），阶 <span class="mx">$n$</span>；</li><li>无限循环群 <span class="mx">$\cong \mathbb{Z}$</span>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.group-power.html">群的整数幂</a></p>
+</li>
+<li class="an" id="thm.lagrange">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lagrange.html">Lagrange 定理</a><span class="an-en" lang="en">Lagrange's theorem</span><code>thm.lagrange</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群、<span class="mx">$H \le G$</span>。对 <span class="mx">$g \in G$</span> 记<strong>左陪集</strong> <span class="mx">$gH := \{\, gh : h \in H \,\}$</span>。则左陪集构成 <span class="mx">$G$</span> 的一个划分，每个左陪集与 <span class="mx">$H$</span> 等势，于是</p><div class="mx mx-d">$$|G| = [G : H] \cdot |H|, \qquad |H| \mid |G|$$</div><p>其中 <span class="mx">$[G : H] := |G|/|H|$</span> 叫 <span class="mx">$H$</span> 在 <span class="mx">$G$</span> 中的<strong>指数</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.subgroup.html">子群</a> <a class="pf" href="../proofs/imp.lagrange.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.sylow.html">Sylow 定理</a> <a class="pf" href="../proofs/imp.derived-lagrange-from-sylow.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subgroup.html">子群</a></p>
+</li>
+<li class="an" id="def.group-action">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-action.html">群作用</a><span class="an-en" lang="en">Group action</span><code>def.group-action</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群、<span class="mx">$X$</span> 是集合。<span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<strong>（左）作用</strong>是一个映射</p><div class="mx mx-d">$$\alpha : G \times X \to X, \qquad (g, x) \mapsto g \cdot x$$</div><p>满足两条：</p><ul><li><span class="mx">$e \cdot x = x$</span> 对一切 <span class="mx">$x \in X$</span>；</li><li><span class="mx">$(gh) \cdot x = g \cdot (h \cdot x)$</span> 对一切 <span class="mx">$g, h \in G$</span>、<span class="mx">$x \in X$</span>。</li></ul><p>轨道与稳定子分别单独成节点，见 <a class="pn-xlink" data-xlink="def.orbit" href="#" title="def.orbit">轨道</a> 与 <a class="pn-xlink" data-xlink="def.stabilizer" href="#" title="def.stabilizer">稳定子</a>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.subgroup.html">子群</a> · <a href="../nodes/def.group-hom.html">群同态、核与像</a></p>
+</li>
+<li class="an" id="def.sylow-subgroup">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.sylow-subgroup.html">Sylow 子群</a><span class="an-en" lang="en">Sylow subgroup</span><code>def.sylow-subgroup</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$|G| = p^{a} m$</span>，其中 <span class="mx">$p$</span> 是素数、<span class="mx">$p \nmid m$</span>。<span class="mx">$G$</span> 的 <span class="mx">$p^{a}$</span> 阶子群 <span class="mx">$P$</span> 称为 <strong>Sylow <span class="mx">$p$</span>-子群</strong>。</p><p>等价地，<span class="mx">$P$</span> 是 <span class="mx">$G$</span> 的<strong>极大 <span class="mx">$p$</span>-子群</strong>（按包含关系）。全体 Sylow <span class="mx">$p$</span>-子群记作 <span class="mx">$\operatorname{Syl}_p(G)$</span>；若 <span class="mx">$P \in \operatorname{Syl}_p(G)$</span>，则 <span class="mx">$[G : P] = m$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-group.html">p-群</a> · <a href="../nodes/def.group-order.html">群的阶与元素的阶</a></p>
+</li>
+<li class="an" id="lem.group-hom-injective">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.group-hom-injective.html">群同态的单射判据</a><span class="an-en" lang="en">Injectivity criterion for group homomorphisms</span><code>lem.group-hom-injective</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\varphi:G\to H$</span> 为群同态，则 <span class="mx">$\varphi$</span> 单射当且仅当 <span class="mx">$\ker\varphi=\{e_G\}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-hom.html">群同态、核与像</a> <a class="pf" href="../proofs/imp.mg4h1-group-hom-injective.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.normalizer">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.normalizer.html">正规化子</a><span class="an-en" lang="en">Normalizer</span><code>def.normalizer</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群，<span class="mx">$S \subseteq G$</span>。集合 <span class="mx">$N_G(S) := \{\, g \in G : g S g^{-1} = S \,\} \le G$</span> 称为 <span class="mx">$S$</span> 在 <span class="mx">$G$</span> 中的<strong>正规化子</strong>。对子群 <span class="mx">$H \le G$</span>，<span class="mx">$N_G(H)$</span> 是 <span class="mx">$G$</span> 中含 <span class="mx">$H$</span> 的、使 <span class="mx">$H$</span> 在其内正规的<strong>最大</strong>子群。</p><p>若 <span class="mx">$H \le G$</span>，则 <span class="mx">$H \trianglelefteq G \iff N_G(H) = G$</span>；又 <span class="mx">$H \subseteq N_G(H)$</span>，且 <span class="mx">$H \trianglelefteq N_G(H)$</span>。Sylow 计数 <span class="mx">$n_p = [G : N_G(P)]$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/def.subgroup.html">子群</a></p>
+</li>
+<li class="an" id="def.orbit">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.orbit.html">轨道</a><span class="an-en" lang="en">Orbit</span><code>def.orbit</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设群 <span class="mx">$G$</span> 作用在集合 <span class="mx">$X$</span> 上，<span class="mx">$x \in X$</span>。集合 <span class="mx">$\operatorname{Orb}(x) := G x := \{\, g \cdot x : g \in G \,\} \subseteq X$</span> 称为 <span class="mx">$x$</span> 的<strong>轨道</strong>。</p><p>关系 <span class="mx">$x \sim y \iff \exists g \in G,\ y = g \cdot x$</span> 是 <span class="mx">$X$</span> 上的等价关系，轨道正是它的等价类；因此 <span class="mx">$X$</span> 是轨道的<strong>无交并</strong>。作用称为<strong>传递</strong>的，若 <span class="mx">$X$</span> 只有一个轨道。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-action.html">群作用</a></p>
+</li>
+<li class="an" id="def.permutation-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.permutation-group.html">置换群与对称群</a><span class="an-en" lang="en">Permutation and symmetric group</span><code>def.permutation-group</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p><span class="mx">$n$</span> 元集合（不妨取 <span class="mx">$\{1, 2, \ldots, n\}$</span>）的全体双射在<strong>复合</strong>下构成群，记 <span class="mx">$S_n$</span>，叫 <strong><span class="mx">$n$</span> 次对称群</strong>；它的元素叫<strong>置换</strong>，<span class="mx">$|S_n| = n!$</span>。<span class="mx">$S_n$</span> 的子群统称<strong>置换群</strong>。</p><p><strong>循环分解</strong>：每个 <span class="mx">$\sigma \in S_n$</span> 可以唯一地（在循环的书写顺序与循环之间的次序不计的意义下）写成<strong>互不相交</strong>的循环之积</p><div class="mx mx-d">$$\sigma = (a_1\ a_2\ \cdots\ a_{k_1})(b_1\ \cdots\ b_{k_2}) \cdots$$</div><p>各循环长度组成的多重集叫 <span class="mx">$\sigma$</span> 的<strong>循环型</strong>。</p><p><span class="mx">$\operatorname{ord}(\sigma)$</span> 等于<strong>各循环长度的最小公倍数</strong>：若循环分解的长度是 <span class="mx">$\ell_1, \ldots, \ell_r$</span>，则</p><div class="mx mx-d">$$\operatorname{ord}(\sigma) = \operatorname{lcm}(\ell_1, \ldots, \ell_r)$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.group-action.html">群作用</a></p>
+</li>
+<li class="an" id="def.stabilizer">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.stabilizer.html">稳定子</a><span class="an-en" lang="en">Stabilizer</span><code>def.stabilizer</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设群 <span class="mx">$G$</span> 作用在集合 <span class="mx">$X$</span> 上，<span class="mx">$x \in X$</span>。集合 <span class="mx">$G_x := \operatorname{Stab}(x) := \{\, g \in G : g \cdot x = x \,\} \le G$</span> 称为 <span class="mx">$x$</span> 的<strong>稳定子</strong>（或迷向子群）。</p><p><span class="mx">$G_x$</span> 是 <span class="mx">$G$</span> 的子群；作用的<strong>核</strong>是 <span class="mx">$\bigcap_{x \in X} G_x$</span>。轨道–稳定子给出双射 <span class="mx">$G/G_x \to Gx$</span>、<span class="mx">$gG_x \mapsto g \cdot x$</span>。共轭点有共轭稳定子：<span class="mx">$G_{g \cdot x} = g G_x g^{-1}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/def.subgroup.html">子群</a></p>
+</li>
+<li class="an" id="thm.second-group-iso">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.second-group-iso.html">群的第二同构定理</a><span class="an-en" lang="en">Second isomorphism theorem for groups</span><code>thm.second-group-iso</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A\le G$</span>，<span class="mx">$B\triangleleft G$</span>。则 <span class="mx">$AB\le G$</span>，<span class="mx">$B\triangleleft AB$</span>，<span class="mx">$A\cap B\triangleleft A$</span>，且 <span class="mx">$AB/B\cong A/(A\cap B)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <a class="pf" href="../proofs/imp.mg4h1-second-group-iso.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-subgroup.html">正规子群</a> · <a href="../nodes/def.quotient-group.html">商群</a> · <a href="../nodes/def.subgroup.html">子群</a></p>
+</li>
+<li class="an" id="def.alternating-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.alternating-group.html">符号与交错群</a><span class="an-en" lang="en">Sign and alternating group</span><code>def.alternating-group</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>每个 <span class="mx">$\sigma \in S_n$</span> 都能写成<strong>对换</strong>（两个点的交换）之积，且所用对换个数的<strong>奇偶性</strong>与分解方式无关。据此定义<strong>符号</strong></p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.permutation-group.html">置换群与对称群</a></p>
+</li>
+<li class="an" id="def.centralizer">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.centralizer.html">中心化子</a><span class="an-en" lang="en">Centralizer</span><code>def.centralizer</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群，<span class="mx">$S \subseteq G$</span>。集合</p><div class="mx mx-d">$$C_G(S) := \{\, g \in G : g s = s g \ \text{for all}\ s \in S \,\} \le G$$</div><p>称为 <span class="mx">$S$</span> 在 <span class="mx">$G$</span> 中的<strong>中心化子</strong>；<span class="mx">$C_G(x) := C_G(\{x\})$</span>。约定 <span class="mx">$C_G(\emptyset) = G$</span>。</p><p><span class="mx">$C_G(S)$</span> 是子群。<span class="mx">$C_G(G) = Z(G)$</span> 就是 <span class="mx">$G$</span> 的<strong>中心</strong>。在共轭作用 <span class="mx">$g \cdot x = gxg^{-1}$</span> 下，<span class="mx">$C_G(x)$</span> 正是 <span class="mx">$x$</span> 的稳定子。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.stabilizer.html">稳定子</a> + <a href="../nodes/def.group-action.html">群作用</a> <a class="pf" href="../proofs/dep.centralizer-stab.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-action.html">群作用</a></p>
+</li>
+<li class="an" id="thm.cayley">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cayley.html">Cayley 定理</a><span class="an-en" lang="en">Cayley's theorem</span><code>thm.cayley</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群。<strong>左乘作用</strong>给出单同态</p><div class="mx mx-d">$$\rho : G \hookrightarrow \operatorname{Sym}(G), \qquad \rho(g)(h) := gh$$</div><p>特别地，<span class="mx">$|G| = n$</span> 时 <span class="mx">$G$</span> 同构于 <span class="mx">$S_n$</span> 的一个子群。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-action.html">群作用</a> + <a href="../nodes/def.permutation-group.html">置换群与对称群</a> <a class="pf" href="../proofs/imp.cayley.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-action.html">群作用</a></p>
+</li>
+<li class="an" id="thm.orbit-stabilizer">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a><span class="an-en" lang="en">Orbit-stabiliser theorem</span><code>thm.orbit-stabilizer</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设有限群 <span class="mx">$G$</span> 作用在集合 <span class="mx">$X$</span> 上，<span class="mx">$x \in X$</span>。则 <span class="mx">$\operatorname{Stab}(x) \le G$</span> 且</p><div class="mx mx-d">$$\bigl| \operatorname{Orb}(x) \bigr| = [G : \operatorname{Stab}(x)] = \frac{|G|}{|\operatorname{Stab}(x)|}$$</div><p>特别地 <span class="mx">$|\operatorname{Orb}(x)|$</span> 整除 <span class="mx">$|G|$</span>，且</p><div class="mx mx-d">$$|G| = \bigl| \operatorname{Orb}(x) \bigr| \cdot \bigl| \operatorname{Stab}(x) \bigr|$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-action.html">群作用</a> + <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <a class="pf" href="../proofs/imp.orbit-stabilizer.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/def.orbit.html">轨道</a> · <a href="../nodes/def.stabilizer.html">稳定子</a></p>
+</li>
+<li class="an" id="thm.burnside">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.burnside.html">Burnside 计数引理</a><span class="an-en" lang="en">Burnside's lemma</span><code>thm.burnside</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设有限群 <span class="mx">$G$</span> 作用于有限集合 <span class="mx">$X$</span>，则 <span class="mx">$|X/G|=\frac1{|G|}\sum_{g\in G}|\{x\in X:gx=x\}|$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> <a class="pf" href="../proofs/imp.mg4h1-burnside.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.orbit.html">轨道</a> · <a href="../nodes/def.stabilizer.html">稳定子</a> · <a href="../nodes/def.group-action.html">群作用</a></p>
+</li>
+<li class="an" id="thm.class-equation">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.class-equation.html">类方程</a><span class="an-en" lang="en">Class equation</span><code>thm.class-equation</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$Z(G)$</span> 是它的中心，<span class="mx">$x_1, \ldots, x_r$</span> 是<strong>非中心共轭类</strong>的一组代表元，<span class="mx">$C_G(x)$</span> 是 <span class="mx">$x$</span> 的中心化子（见 <a class="pn-xlink" data-xlink="def.centralizer" href="#" title="def.centralizer">中心化子</a>）。则</p><div class="mx mx-d">$$|G| = |Z(G)| + \sum_{i=1}^{r} \bigl[ G : C_G(x_i) \bigr]$$</div><p>其中每一项 <span class="mx">$[G : C_G(x_i)]$</span> 都整除 <span class="mx">$|G|$</span>，且 <span class="mx">$\ge 2$</span>。</p><p><strong>推论</strong>：若 <span class="mx">$|G| = p^{n}$</span>（<span class="mx">$p$</span> 素、<span class="mx">$n \ge 1$</span>），则 <span class="mx">$p \mid |Z(G)|$</span>，特别地 <span class="mx">$Z(G) \ne \{e\}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-action.html">群作用</a> + <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> <a class="pf" href="../proofs/imp.class-equation.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/def.centralizer.html">中心化子</a></p>
+</li>
+<li class="an" id="lem.p-group-subgroups">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a><span class="an-en" lang="en">P-group subgroup lemma</span><code>lem.p-group-subgroups</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限 <span class="mx">$p$</span>-群，<span class="mx">$H &lt; G$</span> 是真子群。则 <span class="mx">$H &lt; N_G(H),$</span> 即 <span class="mx">$H$</span> 真包含于它在 <span class="mx">$G$</span> 中的正规化子。</p><p>特别地，指数 <span class="mx">$p$</span> 的子群正规；并且 <span class="mx">$p$</span>-群的中心非平凡。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.p-group.html">p-群</a> + <a href="../nodes/thm.class-equation.html">类方程</a> <a class="pf" href="../proofs/imp.p-group-subgroups.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.p-group.html">p-群</a> · <a href="../nodes/thm.class-equation.html">类方程</a></p>
+</li>
+<li class="an" id="thm.sylow">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.sylow.html">Sylow 定理</a><span class="an-en" lang="en">Sylow theorems</span><code>thm.sylow</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$|G| = p^{a} m$</span>，其中 <span class="mx">$p$</span> 是素数、<span class="mx">$p \nmid m$</span>。则</p><p><strong>（1）存在性</strong>：对每个 <span class="mx">$0 \le i \le a$</span>，<span class="mx">$G$</span> 有 <span class="mx">$p^{i}$</span> 阶子群；特别地有 <span class="mx">$p^{a}$</span> 阶子群，叫 <strong>Sylow <span class="mx">$p$</span>-子群</strong>。</p><p><strong>（2）共轭性</strong>：<span class="mx">$G$</span> 的任两个 Sylow <span class="mx">$p$</span>-子群共轭；更一般地，任何 <span class="mx">$p$</span>-子群都含在某个 Sylow <span class="mx">$p$</span>-子群之中。</p><p><strong>（3）计数</strong>：Sylow <span class="mx">$p$</span>-子群的个数 <span class="mx">$n_p$</span> 满足</p><div class="mx mx-d">$$n_p \equiv 1 \pmod{p}, \qquad n_p \mid m, \qquad n_p = [G : N_G(P)]$$</div><p>（<span class="mx">$P$</span> 是任一 Sylow <span class="mx">$p$</span>-子群，<span class="mx">$N_G(P)$</span> 是它的正规化子。）特别地 <span class="mx">$n_p = 1 \iff P \trianglelefteq G$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.class-equation.html">类方程</a> + <a href="../nodes/def.group-action.html">群作用</a> + <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> + <a href="../nodes/lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a> <a class="pf" href="../proofs/imp.sylow.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/def.normalizer.html">正规化子</a> · <a href="../nodes/def.sylow-subgroup.html">Sylow 子群</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">11</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lagrange.html">imp.lagrange</a> <span class="pf-rel"><a href="../nodes/def.subgroup.html">子群</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.orbit-stabilizer.html">imp.orbit-stabilizer</a> <span class="pf-rel"><a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.class-equation.html">imp.class-equation</a> <span class="pf-rel"><a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> <span class="op">⟹</span> <a href="../nodes/thm.class-equation.html">类方程</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cayley.html">imp.cayley</a> <span class="pf-rel"><a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/def.permutation-group.html">置换群与对称群</a> <span class="op">⟹</span> <a href="../nodes/thm.cayley.html">Cayley 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.sylow.html">imp.sylow</a> <span class="pf-rel"><a href="../nodes/thm.class-equation.html">类方程</a> <span class="op">+</span> <a href="../nodes/def.group-action.html">群作用</a> <span class="op">+</span> <a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> <span class="op">+</span> <a href="../nodes/lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a> <span class="op">⟹</span> <a href="../nodes/thm.sylow.html">Sylow 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.centralizer-stab.html">dep.centralizer-stab</a> <span class="pf-rel"><a href="../nodes/def.stabilizer.html">稳定子</a> <span class="op">+</span> <a href="../nodes/def.group-action.html">群作用</a> <span class="op">⟹</span> <a href="../nodes/def.centralizer.html">中心化子</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.p-group-subgroups.html">imp.p-group-subgroups</a> <span class="pf-rel"><a href="../nodes/def.p-group.html">p-群</a> <span class="op">+</span> <a href="../nodes/thm.class-equation.html">类方程</a> <span class="op">⟹</span> <a href="../nodes/lem.p-group-subgroups.html">p-群的真子群严格小于其正规化子</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-lagrange-from-sylow.html">imp.derived-lagrange-from-sylow</a> <span class="pf-rel"><a href="../nodes/thm.sylow.html">Sylow 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-burnside.html">imp.mg4h1-burnside</a> <span class="pf-rel"><a href="../nodes/thm.orbit-stabilizer.html">轨道–稳定子定理</a> <span class="op">⟹</span> <a href="../nodes/thm.burnside.html">Burnside 计数引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-group-hom-injective.html">imp.mg4h1-group-hom-injective</a> <span class="pf-rel"><a href="../nodes/def.group-hom.html">群同态、核与像</a> <span class="op">⟹</span> <a href="../nodes/lem.group-hom-injective.html">群同态的单射判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mg4h1-second-group-iso.html">imp.mg4h1-second-group-iso</a> <span class="pf-rel"><a href="../nodes/thm.first-iso.html">第一同构定理（Noether）</a> <span class="op">⟹</span> <a href="../nodes/thm.second-group-iso.html">群的第二同构定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.multilinear.html">← 多重线性与张量</a><a href="./">目录 Atlas</a><a href="algebra.solvable.html">合成列与可解群 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>隐函数定理 正则水平集是流形 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：隐函数定理 + 光滑流形 ⟹ 正则水平集定理。逐点造卡。 取 p∈ M = F^-1(c) 。 dFp 满射给出秩 m ，故有 m 个坐标（重排后记 y = (x^n-m+1,…,x^n) ）使 m× m 矩阵 ∂ F/∂ y(p) 可逆。 隐函数定理给出 p 的邻域里 M = {…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.tu-level-set.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.tu-level-set</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.tu-level-set</code></p>
+  <h1>隐函数定理 <span class="mx">$\implies$</span> 正则水平集是流形</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="op">+</span> <a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="op">⟹</span> <a href="../nodes/thm.regular-level-set.html">正则水平集定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="an-en" lang="en">Implicit Function Theorem</span> <code>thm.implicit-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n} \times \mathbb{R}^{m}$</span> 开，<span class="mx">$F : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$(a, b) \in U$</span> 满足 <span class="mx">$F(a, b) = 0$</span>，且 <span class="mx">$D_y F(a, b)$</span> <strong>可逆</strong>：</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="an-en" lang="en">Smooth Manifold</span> <code>def.smooth-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 <span class="mx">$\mathbb{R}^{n}$</span> 上的微积分搬到「局部看起来像 <span class="mx">$\mathbb{R}^{n}$</span>」的空间上 —— 造一叠坐标卡，规定换卡时必须是光滑的，此后「光滑函数」才有意义。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.regular-level-set.html">正则水平集定理</a> <span class="an-en" lang="en">Regular Level Set Theorem</span> <code>thm.regular-level-set</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给一台「批量生产流形」的机器 —— 一个方程组的解集，只要导数满秩，就是光滑流形，维数 = 变量数减方程数。这是分析通往几何的那座桥。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>逐点造卡。</strong> 取 <span class="mx">$p\in M = F^{-1}(c)$</span>。</p><p><span class="mx">$\mathrm{d}F_{p}$</span> 满射给出秩 <span class="mx">$m$</span>，故有 <span class="mx">$m$</span> 个坐标（重排后记 <span class="mx">$y = (x^{n-m+1},\ldots,x^{n})$</span>）使 <span class="mx">$m\times m$</span> 矩阵 <span class="mx">$\partial F/\partial y(p)$</span> 可逆。</p><p>隐函数定理给出 <span class="mx">$p$</span> 的邻域里</p><div class="mx mx-d">$$M = \{(x,g(x)) : x\in W\},\qquad g\in C^{\infty}(W),$$</div><p>其中 <span class="mx">$W\subseteq\mathbb{R}^{n-m}$</span> 是含 <span class="mx">$x_{0}$</span> 的开集、<span class="mx">$g(x_{0}) = y_{0}$</span>。于是 <span class="mx">$\varphi\bigl(x,g(x)\bigr) := x$</span> 把 <span class="mx">$M$</span> 的这一块同胚地送到 <span class="mx">$W$</span>，这就是一张 <span class="mx">$n-m$</span> 维图卡。</p><p><strong>相容性。</strong> 这类卡取可数多张（第二可数空间里每点取一个邻域即可）。</p><p>两张卡重叠处的转移映射是 <span class="mx">$x\mapsto \psi\bigl(x,g_{\alpha}(x)\bigr)$</span>，它是光滑映射 <span class="mx">$x\mapsto (x,g_{\alpha}(x))$</span> 与光滑映射 <span class="mx">$\psi$</span> 的复合，故 <span class="mx">$C^{\infty}$</span>。</p><p>于是这些卡构成图册，<span class="mx">$M$</span> 是 <span class="mx">$n-m$</span> 维光滑流形。</p><p><strong>切空间。</strong> 若 <span class="mx">$\gamma$</span> 是 <span class="mx">$M$</span> 里的曲线，则 <span class="mx">$F\circ\gamma\equiv c$</span>，求导得 <span class="mx">$\mathrm{d}F_{p}\bigl(\gamma'(0)\bigr) = 0$</span>，故 <span class="mx">$T_{p}M\subseteq\ker\mathrm{d}F_{p}$</span>。</p><p>反过来，上面的卡给出 <span class="mx">$\dim T_{p}M = n-m$</span>，而秩定理给出 <span class="mx">$\dim\ker\mathrm{d}F_{p} = n-m$</span>，故两者相等。</p><p>∎</p><p>⭐ 这条的每一块都是已有的东西：隐函数定理出图，图出卡，卡出流形，求导出切空间。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.tu-level-set">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.regular-level-set.html#e-imp.tu-level-set">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.tu-level-set.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

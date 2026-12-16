@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.biproduct-is-product · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：阿贝尔范畴 + 积 / 余积 ⟹ 直和就是积。证明。 ① 先推出正交性。 把 i1p1 + i2p2 = 1M 夹在 p1 与 i2 之间： p1i2 = p1(i1p1 + i2p2)i2 = (p1i1)(p1i2) + (p1i2)(p2i2) = p1i2 + p1i2…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.biproduct-is-product.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴</a><span class="sep">›</span><span aria-current="page">imp.biproduct-is-product</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.biproduct-is-product</code></p>
+  <h1><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.product.html">积 / 余积</a> <span class="op">⟹</span> <a href="../nodes/prop.biproduct-is-product.html">直和就是积</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">+</span> <a href="../nodes/def.product.html">积 / 余积</a> <span class="op">⟹</span> <a href="../nodes/prop.biproduct-is-product.html">直和就是积</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="an-en" lang="en">Abelian category</span> <code>def.abelian-category</code>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.product.html">积 / 余积</a> <span class="an-en" lang="en">Product and coproduct</span> <code>def.product</code>
+  <div class="an-stm"><p>取 <span class="mx">$I$</span> 为<strong>离散范畴</strong>（只有对象，没有非恒等的态射），图 <span class="mx">$D : I \to \mathcal{C}$</span> 就只是一族对象 <span class="mx">$(X_i)_{i \in I}$</span>。它的极限叫<strong>积</strong> <span class="mx">$\prod_{i} X_i$</span>，余极限叫<strong>余积</strong> <span class="mx">$\coprod_{i} X_i$</span>。泛性质写成同构集就是</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}\Bigl(Y, \prod_{i} X_i\Bigr) \;\cong\; \prod_{i} \operatorname{Hom}_{\mathcal{C}}(Y, X_i)$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.biproduct-is-product.html">直和就是积</a> <span class="an-en" lang="en">Biproducts Are Products and Coproducts</span> <code>prop.biproduct-is-product</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是预加性范畴，<span class="mx">$M, M_{1}, M_{2} \in \mathcal{C}$</span>。</p><p><span class="mx">$M$</span> <strong>是 <span class="mx">$M_{1}, M_{2}$</span> 的直和</strong> <span class="mx">$\iff$</span> <span class="mx">$(M, p_{1}, p_{2})$</span> <strong>是 <span class="mx">$M_{1}, M_{2}$</span> 的积</strong></p><p>其中「直和」指存在 <span class="mx">$p_{k} : M \to M_{k}$</span>、<span class="mx">$i_{k} : M_{k} \to M$</span> 使</p><div class="mx mx-d">$$p_{1}i_{1} = 1_{M_{1}}, \qquad p_{2}i_{2} = 1_{M_{2}}, \qquad i_{1}p_{1} + i_{2}p_{2} = 1_{M}.$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong>① 先推出正交性。</strong> 把 <span class="mx">$i_{1}p_{1} + i_{2}p_{2} = 1_{M}$</span> 夹在 <span class="mx">$p_{1}$</span> 与 <span class="mx">$i_{2}$</span> 之间：</p><div class="mx mx-d">$$p_{1}i_{2} = p_{1}(i_{1}p_{1} + i_{2}p_{2})i_{2} = (p_{1}i_{1})(p_{1}i_{2}) + (p_{1}i_{2})(p_{2}i_{2}) = p_{1}i_{2} + p_{1}i_{2},$$</div><p>两边在阿贝尔群 <span class="mx">$\operatorname{Hom}(M_{2},M_{1})$</span> 里减去 <span class="mx">$p_{1}i_{2}$</span>，得 <span class="mx">$p_{1}i_{2} = 0$</span> ✓；对称地 <span class="mx">$p_{2}i_{1} = 0$</span>。合起来就是 <span class="mx">$p_{k}i_{l} = \delta_{kl}$</span> ✓。 <strong>② 直和 <span class="mx">$\implies$</span> 是积。</strong> 给 <span class="mx">$f_{k} : X \to M_{k}$</span>，令 <span class="mx">$f := i_{1}f_{1} + i_{2}f_{2}$</span>。由 ① 得 <span class="mx">$p_{k}f = f_{k}$</span> ✓。唯一性：若 <span class="mx">$h$</span> 也满足 <span class="mx">$p_{k}h = f_{k}$</span>，则</p><div class="mx mx-d">$$h = 1_{M}\,h = (i_{1}p_{1} + i_{2}p_{2})h = i_{1}f_{1} + i_{2}f_{2} = f ✓$$</div><p>故 <span class="mx">$(M,p_{1},p_{2})$</span> 是积 ✓。 <strong>③ 是积 <span class="mx">$\implies$</span> 直和。</strong> 设 <span class="mx">$(M,p_{1},p_{2})$</span> 是积。</p><p>由积的泛性取<strong>唯一</strong>的 <span class="mx">$i_{k} : M_{k} \to M$</span> 使 <span class="mx">$p_{l}i_{k} = \delta_{lk}$</span>，于是 <span class="mx">$p_{k}i_{k} = 1_{M_{k}}$</span> ✓；</p><p>又 <span class="mx">$i_{1}p_{1} + i_{2}p_{2}$</span> 与 <span class="mx">$1_{M}$</span> 的两个投影都是 <span class="mx">$p_{l}$</span>，由积的唯一性两者相等 ✓。 <strong>④ 余积。</strong> 把 ② ③ 搬到 <span class="mx">$\mathcal{C}^{\mathrm{op}}$</span>（积与余积互换、<span class="mx">$i$</span> 与 <span class="mx">$p$</span> 互换）即得 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.biproduct-is-product">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.biproduct-is-product.html#e-imp.biproduct-is-product">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.biproduct-is-product.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

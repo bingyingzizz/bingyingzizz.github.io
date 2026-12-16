@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>集合的构造（Constructing Sets）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="集合的构造 / Constructing Sets：10 个概念。造出日常要用的零件：空集、子集、并交差补、幂集、有序对、笛卡尔积。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/set.construct.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#set-theory">集合论</a><span class="sep">›</span><span aria-current="page">集合的构造</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#4F7CF5">
+  <p class="eyebrow">集合论 · Set Theory · 星团 cluster</p>
+  <h1>集合的构造 <span lang="en">Constructing Sets</span></h1>
+  <p class="lede">造出日常要用的零件：空集、子集、并交差补、幂集、有序对、笛卡尔积。</p>
+  <p class="at-meta"><code>set.construct</code> · 10 个概念 concepts · 3 个证明页 proof pages ·
+    <a href="../#c=set.construct">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.subset">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.subset.html">子集</a><span class="an-en" lang="en">Subset</span><code>def.subset</code><span class="lay" title="依赖深度 dependency depth">L1</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span>、<span class="mx">$B$</span> 是集合。</p><ul><li><strong><span class="mx">$A$</span> 是 <span class="mx">$B$</span> 的子集</strong>（记 <span class="mx">$A \subseteq B$</span>）：<span class="mx">$\forall x ( x \in A \to x \in B )$</span></li><li><strong><span class="mx">$A$</span> 是 <span class="mx">$B$</span> 的真子集</strong>（记 <span class="mx">$A \subset B$</span>）：<span class="mx">$A \subseteq B$</span> 且 <span class="mx">$A \ne B$</span>。</li></ul><p>基本性质：<span class="mx">$\subseteq$</span> 自反、传递；并且由外延公理，</p><div class="mx mx-d">$$A = B \iff A \subseteq B \wedge  B \subseteq A$$</div><p>这是证明两个集合相等最常用的套路：<strong>两边互包</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/ax.ext.html">外延公理</a></p>
+</li>
+<li class="an" id="thm.binunion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.binunion.html">二元并存在</a><span class="an-en" lang="en">Binary unions exist</span><code>thm.binunion</code><span class="lay" title="依赖深度 dependency depth">L1</span></div>
+  <div class="an-stm"><p>任给两个集合，它们的并仍是集合：</p><div class="mx mx-d">$$\forall a \forall b \exists A \forall x [ x \in A \leftrightarrow  ( x \in a \vee  x \in b ) ]$$</div><p>记作 <span class="mx">$a \cup b$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.pair.html">配对公理</a> + <a href="../nodes/ax.union.html">并集公理</a> <a class="pf" href="../proofs/imp.binunion.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.diff-complement">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.diff-complement.html">差集与补集</a><span class="an-en" lang="en">Difference and complement</span><code>def.diff-complement</code><span class="lay" title="依赖深度 dependency depth">L2</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span>、<span class="mx">$B$</span>、<span class="mx">$X$</span> 是集合且 <span class="mx">$A, B \subseteq X$</span>：</p><ul><li><strong>差集</strong>：<span class="mx">$A \setminus B := \{ x \in A : x \notin B \}$</span>；</li><li><strong>补集</strong>（相对于 <span class="mx">$X$</span>）：<span class="mx">$A^{c} := X \setminus A$</span>；</li><li><strong>对称差</strong>：<span class="mx">$A \triangle B := (A \setminus B) \cup (B \setminus A)$</span>。</li></ul><p>基本恒等式：</p><div class="mx mx-d">$$A \setminus B = A \cap B^{c}, \qquad (A^{c})^{c} = A, \qquad (\bigcup_i A_i)^{c} = \bigcap_i A_i^{c}$$</div><p>最后一条就是 <strong>De Morgan 律</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.pair">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pair.html">有序对</a><span class="an-en" lang="en">Ordered pair</span><code>def.pair</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>Kuratowski 定义：</p><div class="mx mx-d">$$(a, b) := \{ \{a\}, \{a, b\} \}$$</div><p>它由配对公理与幂集公理保证是集合。</p><p><strong>特征性质</strong>（这才是「有序」的全部含义）：</p><div class="mx mx-d">$$(a, b) = (c, d) \iff a = c \wedge  b = d$$</div><p><span class="mx">$n$</span> 元组递归定义为 <span class="mx">$(a_{1}$</span> …<span class="mx">$a_{n}) = ( (a_{1}$</span> …<span class="mx">$a_{n-1}), a_{n} )$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/ax.pair.html">配对公理</a> · <a href="../nodes/ax.power.html">幂集公理</a></p>
+</li>
+<li class="an" id="def.power-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.power-set.html">幂集 𝒫(X)</a><span class="an-en" lang="en">Power set</span><code>def.power-set</code><span class="lay" title="依赖深度 dependency depth">L3</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是集合。<span class="mx">$X$</span> 的<strong>幂集</strong>是「<span class="mx">$X$</span> 的全部子集」装成的集合：</p><div class="mx mx-d">$$\mathcal{P}(X) := \{ A : A \subseteq X \}$$</div><p>于是 <span class="mx">$A \in \mathcal{P}(X) \iff A \subseteq X$</span>，且 <span class="mx">$\mathcal{P}(X)$</span> 自己的元素都是集合。</p><p>由<strong>幂集公理</strong>，<span class="mx">$\mathcal{P}(X)$</span> 确实是集合；由外延公理它唯一。</p><p>有限情形的元素个数：<span class="mx">$\#X = n \implies \#\mathcal{P}(X) = 2^{n}$</span>（每个元素「取或不取」）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/ax.power.html">幂集公理</a></p>
+</li>
+<li class="an" id="def.empty">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.empty.html">空集 ∅</a><span class="an-en" lang="en">Empty set</span><code>def.empty</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p><strong>空集</strong>是不含任何元素的集合，记作 <span class="mx">$\emptyset$</span>：</p><div class="mx mx-d">$$\emptyset := \{ x : x \ne x \}$$</div><p>「<span class="mx">$x \ne x$</span>」对任何 <span class="mx">$x$</span> 都不成立，所以这个集合里一个元素也没有。它是<strong>语言里就给出的原始对象</strong>，与外延公理、一阶语言同级。</p><p>于是对一切集合 <span class="mx">$A$</span>：<span class="mx">$\emptyset \subseteq A$</span>（空泛真），且 <span class="mx">$\emptyset$</span> 是 <span class="mx">$\subseteq$</span> 的最小元。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/ax.sep.html">分离公理模式</a></p>
+</li>
+<li class="an" id="thm.product">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.product.html">笛卡尔积存在</a><span class="an-en" lang="en">Cartesian product</span><code>thm.product</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>任给两个集合，全体有序对构成一个集合：</p><div class="mx mx-d">$$\forall A \forall B \exists C \forall z [ z \in C \leftrightarrow  \exists a \in A, \exists b \in B, z = (a, b) ]$$</div><p>记作 <span class="mx">$A \times B = \{ (a, b) : a \in A, b \in B \}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.power.html">幂集公理</a> + <a href="../nodes/ax.pair.html">配对公理</a> + <a href="../nodes/ax.union.html">并集公理</a> + <a href="../nodes/ax.sep.html">分离公理模式</a> <a class="pf" href="../proofs/imp.product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pair.html">有序对</a></p>
+</li>
+<li class="an" id="def.union-inter">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.union-inter.html">并集与交集</a><span class="an-en" lang="en">Union and intersection</span><code>def.union-inter</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是一族集合（<strong>取交时要求 <span class="mx">$\mathcal{A} \ne \emptyset$</span></strong>：<span class="mx">$\bigcap\emptyset$</span> 会是「全体集合」的类而不成集合；<span class="mx">$A$</span> 的<strong>并</strong>与<strong>交</strong>是它只有两个成员时的特例）：</p><div class="mx mx-d">$$\bigcup \mathcal{A} := \{ x : \exists A \in \mathcal{A},\ x \in A \}$$</div><div class="mx mx-d">$$\bigcap \mathcal{A} := \{ x : \forall A \in \mathcal{A},\ x \in A \}$$</div><p>两个集合的情形记作 <span class="mx">$A \cup B$</span>、<span class="mx">$A \cap B$</span>；可数族的并、交常记作 <span class="mx">$\bigcup_{n} A_n$</span>、<span class="mx">$\bigcap_{n} A_n$</span>。</p><p>显然 <span class="mx">$A \cap B \subseteq A \subseteq A \cup B$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/def.empty.html">空集 ∅</a></p>
+</li>
+<li class="an" id="thm.empty">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.empty.html">空集存在</a><span class="an-en" lang="en">The empty set exists</span><code>thm.empty</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>存在一个不含任何元素的集合：</p><div class="mx mx-d">$$\exists B \forall x ( x \notin B )$$</div><p>由外延公理，这样的 <span class="mx">$B$</span> 唯一，记作 <span class="mx">$\emptyset$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.sep.html">分离公理模式</a> <a class="pf" href="../proofs/imp.sep-to-empty.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.empty.html">空集 ∅</a> · <a href="../nodes/ax.ext.html">外延公理</a></p>
+</li>
+<li class="an" id="thm.arbitrary-product">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.arbitrary-product.html">任意族笛卡尔积存在</a><span class="an-en" lang="en">Arbitrary Cartesian Product</span><code>thm.arbitrary-product</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 是集合，<span class="mx">$\{A_i\}_{i\in I}$</span> 是一族集合。则存在集合</p><div class="mx mx-d">$$\prod_{i\in I} A_i = \Bigl\{ f : f \text{ 是函数},\ \operatorname{dom} f = I,\ \forall i\in I,\ f(i)\in A_i \Bigr\}$$</div><p>即全体<strong>选择函数</strong>之集。<span class="mx">$I$</span> 有限时它就是反复取二元积 <span class="mx">$A_{i_1}\times\cdots\times A_{i_n}$</span>；一般情形用<strong>幂集公理 + 分离公理模式 + 并集公理</strong>：<span class="mx">$\prod_i A_i$</span> 是 <span class="mx">$\mathcal P(I\times\bigcup_i A_i)$</span> 中满足 <span class="mx">$f(i)\in A_i$</span> 的函数的子集；替换公理不必需。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.product.html">笛卡尔积存在</a> · <a href="../nodes/def.choicefn.html">选择函数</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">3</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.sep-to-empty.html">imp.sep-to-empty</a> <span class="pf-rel"><a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">⟹</span> <a href="../nodes/thm.empty.html">空集存在</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.binunion.html">imp.binunion</a> <span class="pf-rel"><a href="../nodes/ax.pair.html">配对公理</a> <span class="op">+</span> <a href="../nodes/ax.union.html">并集公理</a> <span class="op">⟹</span> <a href="../nodes/thm.binunion.html">二元并存在</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.product.html">imp.product</a> <span class="pf-rel"><a href="../nodes/ax.power.html">幂集公理</a> <span class="op">+</span> <a href="../nodes/ax.pair.html">配对公理</a> <span class="op">+</span> <a href="../nodes/ax.union.html">并集公理</a> <span class="op">+</span> <a href="../nodes/ax.sep.html">分离公理模式</a> <span class="op">⟹</span> <a href="../nodes/thm.product.html">笛卡尔积存在</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="set.zfc.html">← ZFC 公理系统</a><a href="./">目录 Atlas</a><a href="set.rel.html">关系与函数 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

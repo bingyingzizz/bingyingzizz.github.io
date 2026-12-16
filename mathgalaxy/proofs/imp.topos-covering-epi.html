@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.topos-covering-epi · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：拓扑斯 + 标准拓扑 + 满态射的局部判据 ⟹ 拓扑斯中覆盖即余积满射。证明。 (⟸) ：标准拓扑里，族 (Xi→ X) 是覆盖当且仅当 ∐iXi → X 是满态射，这正是定义 ✓。 (⟹) ：设 (Xi→ X) 覆盖。 在层范畴里取 s := 1X ∈ hX(X) 。 由「层中满…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.topos-covering-epi.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.topos.html#proofs">拓扑斯</a><span class="sep">›</span><span aria-current="page">imp.topos-covering-epi</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.topos-covering-epi</code></p>
+  <h1><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="op">+</span> <a href="../nodes/prop.sheaf-epi-criterion.html">满态射的局部判据</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-covering-epi.html">拓扑斯中覆盖即余积满射</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="op">+</span> <a href="../nodes/prop.sheaf-epi-criterion.html">满态射的局部判据</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-covering-epi.html">拓扑斯中覆盖即余积满射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.topos.html">拓扑斯</a> <span class="an-en" lang="en">Topos</span> <code>def.topos</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{T}$</span> 叫<strong>拓扑斯</strong>，如果</p><ol><li value="1">存在一个<strong>小</strong>的生成元集；</li><li value="2">有限极限存在；</li><li value="3">余积存在，并且是不交的、万有的（等价地说：所有余极限存在）；</li><li value="4">等价关系是有效的且万有的。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.canonical-topology.html">标准拓扑</a> <span class="an-en" lang="en">Canonical topology</span> <code>def.canonical-topology</code>
+  <div class="an-stm"><p>在任何范畴 <span class="mx">$\mathcal{C}$</span> 上，存在<strong>最细</strong>的拓扑使得所有可表示预层都是层：规定 <span class="mx">$X$</span> 上的筛 <span class="mx">$R$</span> 是覆盖筛，当且仅当</p><div class="mx mx-d">$$\forall f : Y \to X,\ \forall Z \in \mathcal{C}, \qquad \operatorname{Hom}_{\mathcal{C}}(Y, Z) \;\cong\; \operatorname{Hom}\bigl(f^{-1}(R),\ h_{Z}\bigr)$$</div><p>这个拓扑叫 <span class="mx">$\mathcal{C}$</span> 上的<strong>标准拓扑</strong>。比标准拓扑<strong>粗</strong>的拓扑叫<strong>次标准的</strong>（subcanonical）。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.sheaf-epi-criterion.html">满态射的局部判据</a> <span class="an-en" lang="en">Local epimorphism</span> <code>prop.sheaf-epi-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 带预拓扑。层的态射 <span class="mx">$u : F \to G$</span> 是满态射 <span class="mx">$\iff$</span> 对每个 <span class="mx">$X \in \mathcal{C}$</span> 与每个 <span class="mx">$s \in G(X)$</span>，存在覆盖 <span class="mx">$(X_{i} \to X)_{i \in I}$</span> 使</p><div class="mx mx-d">$$s|_{X_{i}} \in \operatorname{im}\bigl(F(X_{i}) \to G(X_{i})\bigr) \qquad (\forall i \in I)$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.topos-covering-epi.html">拓扑斯中覆盖即余积满射</a> <span class="an-en" lang="en">Covering Families in a Topos</span> <code>prop.topos-covering-epi</code>
+  <div class="an-stm"><p>拓扑斯 <span class="mx">$\mathcal{T}$</span>（配标准拓扑）中，族 <span class="mx">$(X_{i} \to X)_{i \in I}$</span> 是覆盖 <span class="mx">$\iff \coprod_{i \in I} X_{i} \to X$</span> 是满态射。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong></p><ul><li><strong><span class="mx">$(\Longleftarrow)$</span></strong>：标准拓扑里，族 <span class="mx">$(X_{i}\to X)$</span> 是覆盖当且仅当 <span class="mx">$\coprod_{i}X_{i} \to X$</span> 是满态射，这正是定义 ✓。</li><li><strong><span class="mx">$(\implies)$</span></strong>：设 <span class="mx">$(X_{i}\to X)$</span> 覆盖。</li></ul><p>在层范畴里取 <span class="mx">$s := 1_{X} \in h_{X}(X)$</span>。</p><p>由「层中满态射的局部判据」，只要在每支上找到 <span class="mx">$s|_{X_{i}}$</span> 的原像：取 <span class="mx">$t_{i} := 1_{X_{i}} \in h_{X_{i}}(X_{i})$</span>，它在 <span class="mx">$h_{X}(X_{i})$</span> 里的像就是 <span class="mx">$X_{i} \to X$</span> 这个态射，正是 <span class="mx">$s|_{X_{i}}$</span> ✓。</p><p>故 <span class="mx">$\coprod_{i}h_{X_{i}} \to h_{X}$</span> 是满态射 ✓。</p><ul><li>两个方向合起来：在拓扑斯里，「覆盖」可以完全用<strong>余积 + 满态射</strong>这两个纯范畴概念表达，不需要几何残余 ✓。∎</li></ul></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.topos-covering-epi">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.topos-covering-epi.html#e-imp.topos-covering-epi">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.topos.html#proofs">拓扑斯 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.topos-covering-epi.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

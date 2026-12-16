@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>群扩张 + -上圈 分类扩张 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：群扩张 + 二维上圈与上边界 + 群上同调 ⟹ 二维上同调分类群扩张。方向一：扩张 ↦ 上圈类。 设 1 → A → E → G → 1 。 取集合论截面 σ : G → E ， πσ = id 、 σ(1) = 1 。 由 π 的核是 i(A) ，存在唯一的 c(g1, g2)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.h2-extensions.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.group.html#proofs">群上同调</a><span class="sep">›</span><span aria-current="page">imp.h2-extensions</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.h2-extensions</code></p>
+  <h1>群扩张 + <span class="mx">$2$</span>-上圈 <span class="mx">$\implies$</span> <span class="mx">$H^{2}$</span> 分类扩张</h1>
+  <p class="pf-rel big"><a href="../nodes/def.group-extension.html">群扩张</a> <span class="op">+</span> <a href="../nodes/def.cocycle-2.html">二维上圈与上边界</a> <span class="op">+</span> <a href="../nodes/def.group-cohomology.html">群上同调</a> <span class="op">⟹</span> <a href="../nodes/thm.h2-group-extensions.html">二维上同调分类群扩张</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-extension.html">群扩张</a> <span class="an-en" lang="en">Group Extension</span> <code>def.group-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是阿贝尔群。<span class="mx">$A$</span> 被 <span class="mx">$G$</span> 的<strong>扩张</strong>是短正合列</p><div class="mx mx-d">$$1 \longrightarrow A \xrightarrow{\ i\ } E \xrightarrow{\ \pi\ } G \longrightarrow 1 .$$</div><p>于是 <span class="mx">$i(A) \trianglelefteq E$</span> 是 <span class="mx">$E$</span> 的正规阿贝尔子群、<span class="mx">$G \cong E/i(A)$</span>。<span class="mx">$A$</span> 上的 <span class="mx">$G$</span>-模结构取<strong>共轭作用</strong></p><div class="mx mx-d">$$g \cdot a := \tilde g\, a\, \tilde g^{-1}, \qquad \tilde g \in \pi^{-1}(g),$$</div><p>它与 <span class="mx">$\tilde g$</span> 的选取无关（因为 <span class="mx">$A$</span> 交换）。两个扩张<strong>等价</strong>，如果存在群同构 <span class="mx">$E \to E^{\prime}$</span> 使整条三角交换。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cocycle-2.html">二维上圈与上边界</a> <span class="an-en" lang="en">Two-Cocycles and Two-Coboundaries</span> <code>def.cocycle-2</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模（记法用加法）。<strong><span class="mx">$2$</span>-上链</strong>是任意映射 <span class="mx">$c : G \times G \to M$</span>。它是 <strong><span class="mx">$2$</span>-上圈</strong>，如果对一切 <span class="mx">$g_{1}, g_{2}, g_{3} \in G$</span></p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-cohomology.html">群上同调</a> <span class="an-en" lang="en">Group Cohomology</span> <code>def.group-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模。群 <span class="mx">$G$</span> 系数在 <span class="mx">$M$</span> 里的<strong>第 <span class="mx">$n$</span> 个上同调群</strong>是<strong>不变量函子的右导出函子</strong>：</p><div class="mx mx-d">$$H^{n}(G, M) := R^{n}(-)^{G}(M),$$</div><p>等价地</p><div class="mx mx-d">$$H^{n}(G, M) = \operatorname{Ext}^{n}_{R[G]}\bigl(R,\ M\bigr),$$</div><p>其中 <span class="mx">$R$</span> 带平凡 <span class="mx">$G$</span>-作用。特别地 <span class="mx">$H^{0}(G, M) = M^{G}$</span> 且 <span class="mx">$H^{n}(G, M) = 0$</span>（<span class="mx">$n &lt; 0$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.h2-group-extensions.html">二维上同调分类群扩张</a> <span class="an-en" lang="en">Second Cohomology Classifies Group Extensions</span> <code>thm.h2-group-extensions</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是 <span class="mx">$G$</span>-模。固定这个 <span class="mx">$G$</span>-模结构后，「<span class="mx">$A$</span> 被 <span class="mx">$G$</span> 的扩张」（即短正合列 <span class="mx">$1 \to A \to E \xrightarrow{\pi} G \to 1$</span>，并带着它给出的共轭作用）的<strong>等价类</strong>与 <span class="mx">$H^{2}(G, A)$</span> 的元素<strong>一一对应</strong>：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>方向一：扩张 <span class="mx">$\mapsto$</span> 上圈类。</strong> 设 <span class="mx">$1 \to A \xrightarrow{i} E \xrightarrow{\pi} G \to 1$</span>。</p><p>取集合论截面 <span class="mx">$\sigma : G \to E$</span>，<span class="mx">$\pi\sigma = \operatorname{id}$</span>、<span class="mx">$\sigma(1) = 1$</span>。</p><p>由 <span class="mx">$\pi$</span> 的核是 <span class="mx">$i(A)$</span>，存在唯一的 <span class="mx">$c(g_{1}, g_{2}) \in A$</span> 使</p><div class="mx mx-d">$$\sigma(g_{1})\, \sigma(g_{2}) = i\bigl(c(g_{1}, g_{2})\bigr)\, \sigma(g_{1}g_{2}) .$$</div><p><strong>结合律给上圈条件。</strong> 把 <span class="mx">$(\sigma(g_{1})\sigma(g_{2}))\sigma(g_{3})$</span> 与 <span class="mx">$\sigma(g_{1})(\sigma(g_{2})\sigma(g_{3}))$</span> 各算一遍：</p><div class="mx mx-d">$$i\bigl(c(g_{1}, g_{2})\bigr)\, i\bigl(c(g_{1}g_{2}, g_{3})\bigr) = i\bigl(c(g_{1}, g_{2}g_{3})\bigr)\, \sigma(g_{1})\, i\bigl(c(g_{2}, g_{3})\bigr)\, \sigma(g_{1})^{-1}.$$</div><p>右端用共轭恒等式 <span class="mx">$\sigma(g_{1})\, i(a)\, \sigma(g_{1})^{-1} = i(g_{1}\cdot a)$</span>（<span class="mx">$G$</span>-模结构的定义），再用 <span class="mx">$i$</span> 单、<span class="mx">$A$</span> 交换把因子挪到可加号后，得到</p><div class="mx mx-d">$$c(g_{1}, g_{2}) + c(g_{1}g_{2}, g_{3}) = g_{1}\cdot c(g_{2}, g_{3}) + c(g_{1}, g_{2}g_{3}),$$</div><p>即 <span class="mx">$c \in Z^{2}$</span>。</p><p><strong>换截面只改一个上边界。</strong> 另一截面 <span class="mx">$\sigma^{\prime}(g) = i(u(g))\sigma(g)$</span>（<span class="mx">$u : G \to A$</span>，因 <span class="mx">$\pi\sigma^{\prime} = \pi\sigma$</span> 必是此形状）。</p><p>把 <span class="mx">$\sigma^{\prime}$</span> 塞进定义式，展开 <span class="mx">$i(u(g_{1}))\sigma(g_{1}) i(u(g_{2}))\sigma(g_{2})$</span> 并用共轭恒等式，得</p><div class="mx mx-d">$$c^{\prime}(g_{1}, g_{2}) = c(g_{1}, g_{2}) + g_{1}\cdot u(g_{2}) - u(g_{1}g_{2}) + u(g_{1}) = c + \delta^{1}u ,$$</div><p>即 <span class="mx">$[c^{\prime}] = [c]$</span>。所以类 <span class="mx">$[c] \in H^{2}(G, A)$</span> 只依赖扩张。扩张同构的映射取同一个截面时读出的 <span class="mx">$c$</span> 相同，故类也不变。</p><p><strong>方向二：上圈 <span class="mx">$\mapsto$</span> 扩张。</strong> 给定 <span class="mx">$c \in Z^{2}$</span>，在 <span class="mx">$A \times G$</span> 上定义</p><div class="mx mx-d">$$(a_{1}, g_{1})(a_{2}, g_{2}) := \bigl(a_{1} + g_{1}a_{2} + c(g_{1}, g_{2}),\ g_{1}g_{2}\bigr).$$</div><p>单位元是 <span class="mx">$(0, 1)$</span>（用归一化 <span class="mx">$c(1, g) = c(g, 1) = 0$</span>，它可由换截面达到）；结合律的等式两端之差恰是 <span class="mx">$\delta^{2}c = 0$</span>，故这是群 <span class="mx">$E_{c}$</span>。投影 <span class="mx">$(a, g) \mapsto g$</span> 是满同态、核是 <span class="mx">$A \times \{1\} \cong A$</span>，于是得到扩张。</p><p><strong>两个方向互逆。</strong> 从扩张读出的 <span class="mx">$c$</span> 再按方向二造 <span class="mx">$E_{c}$</span>，则 <span class="mx">$(a, g) \mapsto i(a)\sigma(g)$</span> 是群同构 <span class="mx">$E_{c} \to E$</span>（直接验乘法：<span class="mx">$i(a_{1})\sigma(g_{1})\, i(a_{2})\sigma(g_{2}) = i(a_{1} + g_{1}a_{2} + c(g_{1},g_{2}))\sigma(g_{1}g_{2})$</span>）；</p><p>反之从 <span class="mx">$c$</span> 出发造 <span class="mx">$E_{c}$</span> 再取截面 <span class="mx">$g \mapsto (0, g)$</span> 读回 <span class="mx">$c$</span>。</p><p>于是等价类与 <span class="mx">$H^{2}(G, A)$</span> 一一对应。</p><p>∎</p><p><strong>零类</strong>：<span class="mx">$c \in B^{2}$</span> <span class="mx">$\iff$</span> 可换截面使 <span class="mx">$c = 0$</span> <span class="mx">$\iff$</span> 该截面 <span class="mx">$\sigma$</span> 本身是同态 <span class="mx">$\iff$</span> 扩张分裂。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「结合律 = 上圈条件」「换截面 = 上边界」这两句是整条定理的全部：前者给存在性，后者给唯一性。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.h2-extensions">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.h2-group-extensions.html#e-imp.h2-extensions">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.group.html#proofs">群上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.h2-extensions.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

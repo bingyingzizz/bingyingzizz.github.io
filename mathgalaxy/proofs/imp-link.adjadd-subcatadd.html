@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>伴随都加法 + 阿贝尔里态射严格 子范畴继承 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：伴随函子都加法 + 像就是余核的核 ⟹ 子范畴继承加法与阿贝尔性。伴随（左右不论）都加法，故保双积； D 里的双积经全忠实函子如实映回 C ✓，于是 C 有双积、加法结构相容 ✓。 阿贝尔性再要核余核： D 里每个态射都严格（ coker(ker u) ≅ ker(coker u)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.adjadd-subcatadd.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴</a><span class="sep">›</span><span aria-current="page">imp-link.adjadd-subcatadd</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.adjadd-subcatadd</code></p>
+  <h1>伴随都加法 + 阿贝尔里态射严格 <span class="mx">$\implies$</span> 子范畴继承</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.adjoint-additive.html">伴随函子都加法</a> <span class="op">+</span> <a href="../nodes/prop.image-kernel-cokernel.html">像就是余核的核</a> <span class="op">⟹</span> <a href="../nodes/prop.subcat-additive.html">子范畴继承加法与阿贝尔性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.adjoint-additive.html">伴随函子都加法</a> <span class="an-en" lang="en">Adjoints between Additive Categories Are Additive</span> <code>prop.adjoint-additive</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}, \mathcal{D}$</span> 是加法范畴，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 左伴随 <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span>（记 <span class="mx">$F \dashv G$</span>）。则 <span class="mx">$F$</span> 与 <span class="mx">$G$</span> <strong>都加法</strong>，并且伴随的双射</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}(FM, N) \;\cong\; \operatorname{Hom}_{\mathcal{C}}(M, GN)$$</div><p>是<strong>阿贝尔群</strong>的同构（对 <span class="mx">$M$</span>、<span class="mx">$N$</span> 都自然）。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.image-kernel-cokernel.html">像就是余核的核</a> <span class="an-en" lang="en">The Image Is the Kernel of the Cokernel</span> <code>prop.image-kernel-cokernel</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是阿贝尔范畴，<span class="mx">$f : M \to N$</span>。则</p><div class="mx mx-d">$$\operatorname{im} f \;=\; \ker\bigl(N \longrightarrow \operatorname{coker} f\bigr), \qquad \operatorname{coim} f \;=\; \operatorname{coker}\bigl(\ker f \longrightarrow M\bigr).$$</div><p>特别地典范态射 <span class="mx">$\operatorname{coim} f \to \operatorname{im} f$</span> 是同构 —— <strong>阿贝尔范畴里每个态射都是严格的</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.subcat-additive.html">子范畴继承加法与阿贝尔性</a> <span class="an-en" lang="en">Subcategories Inherit Additivity and Abelianness</span> <code>prop.subcat-additive</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \hookrightarrow \mathcal{D}$</span> 是<strong>全忠实</strong>函子，<span class="mx">$\mathcal{D}$</span> 加法（resp. 阿贝尔）。若 <span class="mx">$F$</span> 有<strong>伴随或余伴随</strong>（resp. 且 <span class="mx">$F$</span> 正合），则 <span class="mx">$\mathcal{C}$</span> 也是<strong>加法</strong>（resp. <strong>阿贝尔</strong>）范畴。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>伴随（左右不论）都加法，故保双积；<span class="mx">$\mathcal{D}$</span> 里的双积经全忠实函子如实映回 <span class="mx">$\mathcal{C}$</span> ✓，于是 <span class="mx">$\mathcal{C}$</span> 有双积、加法结构相容 ✓。 阿贝尔性再要核余核：<span class="mx">$\mathcal{D}$</span> 里每个态射都严格（<span class="mx">$\operatorname{coker}(\ker u) \cong \ker(\operatorname{coker} u)$</span>）✓，正合函子把这条等式搬回 <span class="mx">$\mathcal{C}$</span> ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.adjadd-subcatadd">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.subcat-additive.html#e-imp-link.adjadd-subcatadd">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.adjadd-subcatadd.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

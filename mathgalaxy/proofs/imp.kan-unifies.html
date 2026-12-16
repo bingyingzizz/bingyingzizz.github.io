@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kan 延拓 余极限与右伴随都是它的特例 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Kan 延拓 + 极限 + 伴随函子 ⟹ Kan 延拓的两个例子。(1) 取 p : I → 1 为到终范畴的唯一函子。则预复合 p^ : C^1 → C^I 就是常图函子 Δ 。于是 Hom(p!D, G) ≅ Hom(D, G ∘ p) = HomC^I(D, Δ G(ast)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.kan-unifies.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp.kan-unifies</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.kan-unifies</code></p>
+  <h1>Kan 延拓 <span class="mx">$\implies$</span> 余极限与右伴随都是它的特例</h1>
+  <p class="pf-rel big"><a href="../nodes/def.kan-extension.html">Kan 延拓</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.adjoint.html">伴随函子</a> <span class="op">⟹</span> <a href="../nodes/ex.kan-extension.html">Kan 延拓的两个例子</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.kan-extension.html">Kan 延拓</a> <span class="an-en" lang="en">Kan extension</span> <code>def.kan-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$p : \mathcal{C} \to \mathcal{C}'$</span> 是小范畴之间的函子，<span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>。<span class="mx">$F$</span> 沿 <span class="mx">$p$</span> 的<strong>左 Kan 延拓</strong>是一个函子 <span class="mx">$p_{!}F : \mathcal{C}' \to \mathcal{D}$</span> 连同一个自然变换</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.limit.html">极限</a> <span class="an-en" lang="en">Limit and colimit</span> <code>def.limit</code>
+  <div class="an-stm"><p>图 <span class="mx">$D : I \to \mathcal{C}$</span> 的<strong>极限</strong>是对 <span class="mx">$D$</span> 上的锥具有泛性质的那一个：锥 <span class="mx">$(\lim D,\ p_i)$</span> 使得对任意锥 <span class="mx">$(Y,\ g_i)$</span>，存在<strong>唯一</strong>的态射 <span class="mx">$g : Y \to \lim D$</span> 使</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.adjoint.html">伴随函子</a> <span class="an-en" lang="en">Adjoint Functors</span> <code>def.adjoint</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span>、<span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 是一对函子。<span class="mx">$(F, G)$</span> 叫一对<strong>伴随函子</strong>，如果存在自然同构</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{D}}\bigl(F(X),\ Y\bigr) \;\cong\; \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ G(Y)\bigr) \qquad (X \in \mathcal{C},\ Y \in \mathcal{D})$$</div><p>这时记 <span class="mx">$F \dashv G$</span>：<span class="mx">$F$</span> 叫 <span class="mx">$G$</span> 的<strong>左伴随</strong>，<span class="mx">$G$</span> 叫 <span class="mx">$F$</span> 的<strong>右伴随</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/ex.kan-extension.html">Kan 延拓的两个例子</a> <span class="an-en" lang="en">Kan extensions: colimits and right adjoints</span> <code>ex.kan-extension</code>
+  <div class="an-stm"><p><strong>(1)</strong> 图 <span class="mx">$D : I \to \mathcal{C}$</span> 有余极限 <span class="mx">$X$</span> <span class="mx">$\iff$</span> 沿投影 <span class="mx">$p : I \to \mathbf{1}$</span> 的左 Kan 延拓 <span class="mx">$p_{!}D : \mathbf{1} \to \mathcal{C}$</span> 存在，且取值为</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(1)</strong> 取 <span class="mx">$p : I \to \mathbf{1}$</span> 为到终范畴的唯一函子。则预复合 <span class="mx">$p^{*} : \mathcal{C}^{\mathbf{1}} \to \mathcal{C}^{I}$</span> 就是常图函子 <span class="mx">$\Delta$</span>。于是</p><div class="mx mx-d">$$\operatorname{Hom}(p_{!}D,\ G) \;\cong\; \operatorname{Hom}(D,\ G \circ p) \;=\; \operatorname{Hom}_{\mathcal{C}^{I}}\bigl(D,\ \Delta G(\ast)\bigr)$$</div><p>右边正是「<span class="mx">$D$</span> 到常图 <span class="mx">$G(\ast)$</span> 的余锥」的集合。由余极限的泛性质（锥函子被 <span class="mx">$\operatorname{colim} D$</span> 表示），能表示这个函子的只有一个对象：</p><div class="mx mx-d">$$(p_{!}D)(\ast) \;=\; \varinjlim_{i \in I} D(i)$$</div><p>所以 <span class="mx">$p_{!}D$</span> 存在 <span class="mx">$\iff D$</span> 有余极限。∎</p><p><strong>(2)</strong> 取 <span class="mx">$p = F : \mathcal{C} \to \mathcal{D}$</span>、<span class="mx">$F$</span> 位置的函子取恒等函子 <span class="mx">$1_{\mathcal{C}}$</span>。左 Kan 延拓的泛性质给出</p><div class="mx mx-d">$$\operatorname{Hom}(F_{!}1_{\mathcal{C}},\ G) \;\cong\; \operatorname{Hom}(1_{\mathcal{C}},\ G \circ F)$$</div><p>右边只有「<span class="mx">$1_{\mathcal{C}}$</span> 到 <span class="mx">$G \circ F$</span> 的全部自然变换」一个元素（取 <span class="mx">$1_{\mathcal{C}}$</span> 的像即得），所以左侧 <span class="mx">$F_{!}1_{\mathcal{C}}$</span> 到每个 <span class="mx">$G$</span> 的态射也恰好只有一个 —— 这正是「<span class="mx">$F_{!}1_{\mathcal{C}}$</span> 是 <span class="mx">$\operatorname{Hom}(1_{\mathcal{C}}, - \circ F)$</span> 的表示对象」的说法，而那个表示对象就是左伴随。</p><p>记 <span class="mx">$G = F_{!}1_{\mathcal{C}}$</span>，同构两侧的形状恰好就是伴随的定义，对应的自然变换 <span class="mx">$1_{\mathcal{C}} \implies G \circ F$</span> 就是单位 <span class="mx">$\eta$</span>。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>看完这两条，前面那些定义就串成一条线了：<strong>极限与余极限是「沿到终范畴的函子」延拓，伴随是「沿函数子本身」延拓</strong>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.kan-unifies">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/ex.kan-extension.html#e-imp.kan-unifies">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.kan-unifies.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

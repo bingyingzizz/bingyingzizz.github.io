@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.homotopy-invariant-cohomology · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：层上同调 + 同伦 + Čech 上同调 ⟹ 层上同调是同伦不变量。证明第 1 条。 常值系数下可以用 Čech 模型（在紧 Hausdorff 上它就算出真上同调，在一般情形也足够比较）。 同伦 H : X × [0,1] → Y 把 Y 的覆盖拉到 X × [0,1] 上。 用…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.homotopy-invariant-cohomology.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.homotopy-invariant-cohomology</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.homotopy-invariant-cohomology</code></p>
+  <h1><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.homotopy.html">同伦</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">⟹</span> <a href="../nodes/cor.homotopy-invariant-cohomology.html">层上同调是同伦不变量</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.homotopy.html">同伦</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">⟹</span> <a href="../nodes/cor.homotopy-invariant-cohomology.html">层上同调是同伦不变量</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="an-en" lang="en">Sheaf cohomology</span> <code>def.sheaf-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它在 <span class="mx">$X$</span> 上的<strong>第 <span class="mx">$n$</span> 个上同调群</strong>是</p><div class="mx mx-d">$$H^{n}(X, M^{\bullet}) := R^{n}\Gamma(X, M^{\bullet}),$$</div><p>其中 <span class="mx">$\Gamma(X, -)$</span> 是 <span class="mx">$X$</span> 处的<strong>截面函子</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.homotopy.html">同伦</a> <span class="an-en" lang="en">Homotopy</span> <code>def.homotopy</code>
+  <div class="an-stm"><p>复形态射 <span class="mx">$f, g : K \to L$</span> 叫<strong>同伦的</strong>，如果存在一族态射</p><div class="mx mx-d">$$s^{n} : K^{n} \longrightarrow L^{n-1}$$</div><p>使得对每个 <span class="mx">$n$</span>，</p><div class="mx mx-d">$$f^{n} - g^{n} \;=\; s^{n+1} \circ d_{K}^{n} + d_{L}^{n-1} \circ s^{n}$$</div><p>记 <span class="mx">$f \sim g$</span>，<span class="mx">$s$</span> 叫一个<strong>同伦</strong>。与 <span class="mx">$0$</span> 同伦的态射叫<strong>零伦的</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="an-en" lang="en">Čech Cohomology</span> <code>def.cech-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔预层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它的第 <span class="mx">$n$</span> 个 <strong>Čech 上同调群</strong>是</p><div class="mx mx-d">$$\check{H}^{n}(X, M^{\bullet}) := \Gamma\bigl(X,\ \check{H}^{n}(M^{\bullet})\bigr).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.homotopy-invariant-cohomology.html">层上同调是同伦不变量</a> <span class="an-en" lang="en">Sheaf Cohomology Is a Homotopy Invariant</span> <code>cor.homotopy-invariant-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>常值</strong>阿贝尔群。</p><ol><li value="1">若 <span class="mx">$f \simeq g : X \to Y$</span> 是<strong>同伦</strong>的连续映射，则 <span class="mx">$f$</span> 与 <span class="mx">$g$</span> 诱导的上同调映射相同；</li><li value="2">若 <span class="mx">$f : X \to Y$</span> 是<strong>同伦等价</strong>，则 <span class="mx">$H^{n}(Y, M) \cong H^{n}(X, M)$</span>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明第 1 条。</strong> 常值系数下可以用 <strong>Čech 模型</strong>（在紧 Hausdorff 上它就算出真上同调，在一般情形也足够比较）。</p><ul><li>同伦 <span class="mx">$H : X \times [0,1] \to Y$</span> 把 <span class="mx">$Y$</span> 的覆盖拉到 <span class="mx">$X \times [0,1]$</span> 上。</li></ul><p>用 <span class="mx">$[0,1]$</span> 的<strong>有限区间分解</strong> <span class="mx">$[0,1] = \bigcup_{k} I_{k}$</span>（相邻交叠也是区间）把它拆成有限段，于是对每个覆盖都能在 Čech 复形之间造出一个<strong>链同伦</strong> <span class="mx">$f^{*} \simeq g^{*}$</span> —— 这一步的核心是「<span class="mx">$[0,1]$</span> 的常值系数 Čech 上同调在正次数为零」（区间分解给出的增广 Čech 复形是可缩的）。</p><ul><li>链同伦在同调上诱导<strong>同一个</strong>映射，故 <span class="mx">$H^{n}(f) = H^{n}(g)$</span>。</li></ul><p><strong>第 2 条。</strong> 设 <span class="mx">$g$</span> 是 <span class="mx">$f$</span> 的同伦逆，即 <span class="mx">$f g \simeq \mathrm{id}_{Y}$</span>、<span class="mx">$g f \simeq \mathrm{id}_{X}$</span>。</p><p>由第 1 条，<span class="mx">$H^{n}(fg) = H^{n}(\mathrm{id}_{Y}) = \mathrm{id}$</span>，而 <span class="mx">$H^{n}(fg) = H^{n}(f) \circ H^{n}(g)$</span>（上同调是函子），同理另一边。</p><p>于是 <span class="mx">$H^{n}(f)$</span> 与 <span class="mx">$H^{n}(g)$</span> 互逆，<span class="mx">$H^{n}(Y, M) \cong H^{n}(X, M)$</span>。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.homotopy-invariant-cohomology">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.homotopy-invariant-cohomology.html#e-imp.homotopy-invariant-cohomology">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.homotopy-invariant-cohomology.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

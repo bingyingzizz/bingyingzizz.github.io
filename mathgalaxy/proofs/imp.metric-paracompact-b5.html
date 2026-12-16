@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.metric-paracompact-b5 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：距离空间 ⟹ Stone 定理。证明的两条标准路线（都不在本节点展开到最后一步）： Stone 的良序化构造：把开覆盖良序化，对每个 n ≥ 1 用两条筛子造一族开集 { Vn,i } ： Vn,i 由「 Ui 里、离 X ∖ Ui 至少 2^-n 、且不属于任何 j &lt; i 的…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.metric-paracompact-b5.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metrizable.html#proofs">可度量化</a><span class="sep">›</span><span aria-current="page">imp.metric-paracompact-b5</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.metric-paracompact-b5</code> · <span class="sk">skeleton</span></p>
+  <h1><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/thm.metric-paracompact.html">Stone 定理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/thm.metric-paracompact.html">Stone 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-space.html">距离空间</a> <span class="an-en" lang="en">Metric space</span> <code>def.metric-space</code>
+  <div class="an-stm"><p><strong>距离空间</strong>是一对 (X, d)：<span class="mx">$X$</span> 是集合，<span class="mx">$d : X \times X \to [0, +\infty )$</span> 是 <span class="mx">$X$</span> 上的<strong>距离</strong>，满足</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.metric-paracompact.html">Stone 定理</a> <span class="an-en" lang="en">A. H. Stone's Theorem</span> <code>thm.metric-paracompact</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, d)$</span> 是距离空间。则 <span class="mx">$X$</span>（带 <span class="mx">$d$</span> 诱导的拓扑）是<strong>仿紧</strong>的：它的每个开覆盖都有局部有限的开加细。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明的两条标准路线</strong>（都不在本节点展开到最后一步）：</p><ul><li><strong>Stone 的良序化构造</strong>：把开覆盖良序化，对每个 <span class="mx">$n \ge 1$</span> 用两条筛子造一族开集 <span class="mx">$\{\, V_{n,i} \,\}$</span>：<span class="mx">$V_{n,i}$</span> 由「<span class="mx">$U_{i}$</span> 里、离 <span class="mx">$X \setminus U_{i}$</span> 至少 <span class="mx">$2^{-n}$</span>、且不属于任何 <span class="mx">$j &lt; i$</span> 的 <span class="mx">$U_{j}$</span>」的那些点处的小球 <span class="mx">$B(x, 2^{-n-2})$</span> 堆成。</li></ul><p>三层验证 —— <strong>加细</strong>（小球落在 <span class="mx">$U_{i}$</span> 里：<span class="mx">$d(x, X \setminus U_{i}) &gt; 2^{-n} &gt; 2^{-n-2}$</span>）、<strong>覆盖</strong>（给定 <span class="mx">$x$</span>，取含它的最小下标 <span class="mx">$i$</span>，再取 <span class="mx">$n$</span> 使 <span class="mx">$2^{-n} &lt; d(x, X \setminus U_{i})$</span>，则 <span class="mx">$x \in V_{n,i}$</span>）、<strong>每层局部有限</strong>（固定 <span class="mx">$n$</span>，<span class="mx">$2^{-n}$</span> 的余量与 <span class="mx">$2^{-n-2}$</span> 的球半径配起来，只有下标不超过 <span class="mx">$x$</span> 的最小下标的成员能靠近 <span class="mx">$x$</span>）。</p><ul><li><strong>Stone 的全正规性</strong>：距离空间里每个开覆盖都有<strong>开星形加细</strong> —— 对每点取 <span class="mx">$r_{x} &gt; 0$</span> 使 <span class="mx">$B(x, r_{x})$</span> 落在覆盖的某个成员里，再看 <span class="mx">$\{\, B(x, r_{x}/4) \,\}$</span>：若 <span class="mx">$B(x, r_{x}/4)$</span> 与 <span class="mx">$B(y, r_{y}/4)$</span> 相交且 <span class="mx">$r_{y} \ge r_{x}$</span>，则 <span class="mx">$B(x, r_{x}/4) \subseteq B(y, r_{y})$</span>，所以每个成员与它相交的一切成员都落在同一个原成员里。</li></ul><p>把上面得到的 <span class="mx">$\sigma$</span>-局部有限的开加细分层合回<strong>一层</strong>局部有限的加细，是 Stone 证明里最技术的一步（逐层收缩、再用局部有限性重排）。</p><p>⚠️ <strong>折衷</strong>：本节点给的是构造与出处，最后那个「合回一层」的细节见 Munkres §41 / Engelking Ch. 5，不逐行重写。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p><strong>本条为 skeleton</strong>；与 <code>imp.metric-paracompact</code>（target <a class="pn-xlink" data-xlink="def.paracompact" href="#" title="def.paracompact">仿紧空间</a>，158）是两条并行的骨架路线，均非完整证明。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.metric-paracompact-b5">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.metric-paracompact.html#e-imp.metric-paracompact-b5">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metrizable.html#proofs">可度量化 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.metric-paracompact-b5.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartan–Leray（固定覆盖） 取遍覆盖的谱序列 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cartan–Leray 谱序列 + Čech 上同调是沿覆盖筛的余极限 ⟹ Čech 到上同调的谱序列。先对 X 的每个覆盖 X 用 Cartan–Leray：存在谱序列 E^p,q2 = checkH^p(X, H^q(M)) ⟹ H^p+q(X, M) ✓ （右端与覆盖无关…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.cartanleray-cechss.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp-link.cartanleray-cechss</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.cartanleray-cechss</code></p>
+  <h1>Cartan–Leray（固定覆盖）<span class="mx">$\implies$</span> 取遍覆盖的谱序列</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <span class="op">+</span> <a href="../nodes/prop.cech-as-colim.html">Čech 上同调是沿覆盖筛的余极限</a> <span class="op">⟹</span> <a href="../nodes/cor.cech-cohomology-spectral.html">Čech 到上同调的谱序列</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cartan-leray.html">Cartan–Leray 谱序列</a> <span class="an-en" lang="en">Cartan-Leray</span> <code>thm.cartan-leray</code>
+  <div class="an-stm"><p>若 <span class="mx">$\mathfrak{X}$</span> 是 <span class="mx">$X$</span> 的一个<strong>覆盖</strong>、<span class="mx">$M$</span> 是阿贝尔层，则存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{2} := \check{H}^{p}\bigl(\mathfrak{X},\ H^{q}(M)\bigr) \;\Longrightarrow\; H^{p+q}(X, M).$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cech-as-colim.html">Čech 上同调是沿覆盖筛的余极限</a> <span class="an-en" lang="en">Čech Cohomology as a Colimit</span> <code>prop.cech-as-colim</code>
+  <div class="an-stm"><p>若 <span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$M$</span> 是阿贝尔预层，则 <span class="mx">$\check{H}^{n}(X, M) = \varinjlim_{R \in J(X)} H^{n}(R, M)$</span>（沿 <span class="mx">$X$</span> 上所有覆盖筛 <span class="mx">$R$</span> 取滤过余极限）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.cech-cohomology-spectral.html">Čech 到上同调的谱序列</a> <span class="an-en" lang="en">Čech-to-Cohomology Spectral Sequence</span> <code>cor.cech-cohomology-spectral</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是有纤维积的景、<span class="mx">$X \in \mathcal{C}$</span>、<span class="mx">$M$</span> 是 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔层</strong>。则存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{2} \;=\; \check{H}^{p}\bigl(X,\ H^{q}(M)\bigr) \;\Longrightarrow\; H^{p+q}(X,\ M),$$</div><p>其中 <span class="mx">$H^{q}(M)$</span> 记预层 <span class="mx">$U \mapsto H^{q}(U, M)$</span>，而 <span class="mx">$\check{H}^{p}(X, -)$</span> 是沿覆盖取滤过余极限的 Čech 上同调。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>先对 <span class="mx">$X$</span> 的<strong>每个</strong>覆盖 <span class="mx">$\mathfrak{X}$</span> 用 Cartan–Leray：存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{2} = \check{H}^{p}\bigl(\mathfrak{X},\ H^{q}(M)\bigr) \;\Longrightarrow\; H^{p+q}(X, M) ✓$$</div><p>（右端与覆盖无关，正是层上同调本身）✓。 再沿所有覆盖取<strong>滤过余极限</strong>：<span class="mx">$\check{H}^{p}(X, -) = \varinjlim_{\mathfrak{X} \in \operatorname{Cov}(X)} \check{H}^{p}(\mathfrak{X}, -)$</span> ✓（Čech 上同调就是沿覆盖取的余极限）。 滤过余极限<strong>正合</strong>（保有限极限、保正合列），所以它把每一页的谱序列逐项保下来 —— 页、微分、以及收敛到同一个 <span class="mx">$H^{p+q}(X, M)$</span> 都被保住 ✓。于是得到 <span class="mx">$E^{p,q}_{2} = \check{H}^{p}(X, H^{q}(M)) \implies H^{p+q}(X, M)$</span> ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.cartanleray-cechss">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.cech-cohomology-spectral.html#e-imp-link.cartanleray-cechss">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.cartanleray-cechss.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

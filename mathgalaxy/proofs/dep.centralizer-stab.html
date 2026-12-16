@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共轭作用的稳定子 中心化子 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：稳定子 + 群作用 ⟹ 中心化子。共轭作用 g· x := g x g^-1 。按定义 Gx = { g : g x g^-1 = x } = { g : gx = xg } = CG(x) ，两者逐元素相同。∎">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.centralizer-stab.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.group-action.html#proofs">群作用与置换</a><span class="sep">›</span><span aria-current="page">dep.centralizer-stab</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.centralizer-stab</code></p>
+  <h1>共轭作用的稳定子 <span class="mx">$\implies$</span> 中心化子</h1>
+  <p class="pf-rel big"><a href="../nodes/def.stabilizer.html">稳定子</a> <span class="op">+</span> <a href="../nodes/def.group-action.html">群作用</a> <span class="op">⟹</span> <a href="../nodes/def.centralizer.html">中心化子</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.stabilizer.html">稳定子</a> <span class="an-en" lang="en">Stabilizer</span> <code>def.stabilizer</code>
+  <div class="an-stm"><p>设群 <span class="mx">$G$</span> 作用在集合 <span class="mx">$X$</span> 上，<span class="mx">$x \in X$</span>。集合 <span class="mx">$G_x := \operatorname{Stab}(x) := \{\, g \in G : g \cdot x = x \,\} \le G$</span> 称为 <span class="mx">$x$</span> 的<strong>稳定子</strong>（或迷向子群）。</p><p><span class="mx">$G_x$</span> 是 <span class="mx">$G$</span> 的子群；作用的<strong>核</strong>是 <span class="mx">$\bigcap_{x \in X} G_x$</span>。轨道–稳定子给出双射 <span class="mx">$G/G_x \to Gx$</span>、<span class="mx">$gG_x \mapsto g \cdot x$</span>。共轭点有共轭稳定子：<span class="mx">$G_{g \cdot x} = g G_x g^{-1}$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-action.html">群作用</a> <span class="an-en" lang="en">Group action</span> <code>def.group-action</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群、<span class="mx">$X$</span> 是集合。<span class="mx">$G$</span> 在 <span class="mx">$X$</span> 上的<strong>（左）作用</strong>是一个映射</p><div class="mx mx-d">$$\alpha : G \times X \to X, \qquad (g, x) \mapsto g \cdot x$$</div><p>满足两条：</p><ul><li><span class="mx">$e \cdot x = x$</span> 对一切 <span class="mx">$x \in X$</span>；</li><li><span class="mx">$(gh) \cdot x = g \cdot (h \cdot x)$</span> 对一切 <span class="mx">$g, h \in G$</span>、<span class="mx">$x \in X$</span>。</li></ul><p>轨道与稳定子分别单独成节点，见 <a class="pn-xlink" data-xlink="def.orbit" href="#" title="def.orbit">轨道</a> 与 <a class="pn-xlink" data-xlink="def.stabilizer" href="#" title="def.stabilizer">稳定子</a>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.centralizer.html">中心化子</a> <span class="an-en" lang="en">Centralizer</span> <code>def.centralizer</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是群，<span class="mx">$S \subseteq G$</span>。集合</p><div class="mx mx-d">$$C_G(S) := \{\, g \in G : g s = s g \ \text{for all}\ s \in S \,\} \le G$$</div><p>称为 <span class="mx">$S$</span> 在 <span class="mx">$G$</span> 中的<strong>中心化子</strong>；<span class="mx">$C_G(x) := C_G(\{x\})$</span>。约定 <span class="mx">$C_G(\emptyset) = G$</span>。</p><p><span class="mx">$C_G(S)$</span> 是子群。<span class="mx">$C_G(G) = Z(G)$</span> 就是 <span class="mx">$G$</span> 的<strong>中心</strong>。在共轭作用 <span class="mx">$g \cdot x = gxg^{-1}$</span> 下，<span class="mx">$C_G(x)$</span> 正是 <span class="mx">$x$</span> 的稳定子。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>共轭作用 <span class="mx">$g\cdot x := g x g^{-1}$</span>。按定义 <span class="mx">$G_x = \{\, g : g x g^{-1} = x \,\} = \{\, g : gx = xg \,\} = C_G(x)$</span>，两者逐元素相同。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这是识别（同一子群的两种写法），不是定义依赖：中心化子先有独立定义，本边只登记「共轭作用的稳定子恰是它」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.centralizer-stab">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.centralizer.html#e-dep.centralizer-stab">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.group-action.html#proofs">群作用与置换 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.centralizer-stab.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

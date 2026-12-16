@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.exact-sequence-subcategory · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：一般正合列 + 阿贝尔范畴 ⟹ 正合列构成子范畴。证明。 ① 是（全）子范畴。 正合性是列本身的性质，与比较映射无关，所以「对象是左正合列」在恒等与复合下当然封闭 —— 它其实是 C^3 的全子范畴 ✓。 ② 对…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.exact-sequence-subcategory.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴</a><span class="sep">›</span><span aria-current="page">imp.exact-sequence-subcategory</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.exact-sequence-subcategory</code></p>
+  <h1><a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.exact-sequence-subcategory.html">正合列构成子范畴</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.exact-sequence-subcategory.html">正合列构成子范畴</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exact-sequence.html">一般正合列</a> <span class="an-en" lang="en">Exact sequence</span> <code>def.exact-sequence</code>
+  <div class="an-stm"><p>设</p><div class="mx mx-d">$$\cdots \longrightarrow M^{n-1} \xrightarrow{\ d^{n-1}\ } M^{n} \xrightarrow{\ d^{n}\ } M^{n+1} \longrightarrow \cdots$$</div><p>是阿贝尔范畴中的复形（<span class="mx">$d^{n} \circ d^{n-1} = 0$</span>）。称它在 <span class="mx">$M^{n}$</span> 处<strong>正合</strong>，如果</p><div class="mx mx-d">$$\operatorname{im}(d^{n-1}) = \ker(d^{n}).$$</div><p>处处正合的复形叫<strong>正合列</strong>。特别地，<strong>短正合列</strong></p><div class="mx mx-d">$$0 \longrightarrow M' \xrightarrow{\ f\ } M \xrightarrow{\ g\ } M'' \longrightarrow 0$$</div><p>意思是：<span class="mx">$f$</span> 是单态射、<span class="mx">$g$</span> 是满态射，且 <span class="mx">$\operatorname{im}(f) = \ker(g)$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="an-en" lang="en">Abelian category</span> <code>def.abelian-category</code>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.exact-sequence-subcategory.html">正合列构成子范畴</a> <span class="an-en" lang="en">Exact Sequences Form a Subcategory</span> <code>prop.exact-sequence-subcategory</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是阿贝尔范畴，<span class="mx">$\mathcal{C}^{3}$</span> 是<strong>可复合的态射对</strong>构成的范畴（对象是 <span class="mx">$M' \to M \to M''$</span>，态射是三个分量相容的比较映射）。则左正合列、右正合列、短正合列各自构成 <span class="mx">$\mathcal{C}^{3}$</span> 的一个<strong>加法子范畴</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong>① 是（全）子范畴。</strong> 正合性是列<strong>本身</strong>的性质，与比较映射无关，所以「对象是左正合列」在恒等与复合下当然封闭 —— 它其实是 <span class="mx">$\mathcal{C}^{3}$</span> 的全子范畴 ✓。 <strong>② 对有限双积封闭。</strong> 阿贝尔范畴里核与像都与有限双积交换：</p><div class="mx mx-d">$$\ker(f_{1}\oplus f_{2}) = \ker f_{1}\oplus\ker f_{2}, \qquad \operatorname{im}(f_{1}\oplus f_{2}) = \operatorname{im}f_{1}\oplus\operatorname{im}f_{2} ✓$$</div><p>（两者分别是有限极限与有限余极限，逐分量计算即可。）于是两条左正合列的双积仍左正合：</p><div class="mx mx-d">$$\operatorname{im}(d^{n-1}_{1}\oplus d^{n-1}_{2}) = \operatorname{im}d^{n-1}_{1}\oplus\operatorname{im}d^{n-1}_{2} = \ker d^{n}_{1}\oplus\ker d^{n}_{2} = \ker(d^{n}_{1}\oplus d^{n}_{2}) ✓$$</div><p>右正合对偶。短正合列再补一句：<span class="mx">$0 \to M' \to M \to M'' \to 0$</span> 正合 <span class="mx">$\iff$</span> 左端映射单、右端映射满、且 <span class="mx">$\operatorname{im} = \ker$</span> —— 这三条都被逐分量保持 ✓。零对象（三条零列）显然正合，充当双积的单位元 ✓。 于是这三族对象各自是 <span class="mx">$\mathcal{C}^{3}$</span> 的加法子范畴 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.exact-sequence-subcategory">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.exact-sequence-subcategory.html#e-imp.exact-sequence-subcategory">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.exact-sequence-subcategory.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

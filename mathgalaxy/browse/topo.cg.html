@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>紧生成空间与弱 Hausdorff（Compactly Generated Spaces and Weak Hausdorff）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="紧生成空间与弱 Hausdorff / Compactly Generated Spaces and Weak Hausdorff：23 个概念。造出「乘积好用的拓扑空间范畴」：紧生成空间（ k -空间）→ k -拓扑与 k -化 → 商映射与积 → 紧开拓扑 → 弱 Hausdorff → CGWH 是反射子范…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topo.cg.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">紧生成空间与弱 Hausdorff</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>紧生成空间与弱 Hausdorff <span lang="en">Compactly Generated Spaces and Weak Hausdorff</span></h1>
+  <p class="lede">造出「乘积好用的拓扑空间范畴」：紧生成空间（<span class="mx">$k$</span>-空间）→ <span class="mx">$k$</span>-拓扑与 <span class="mx">$k$</span>-化 → 商映射与积 → 紧开拓扑 → 弱 Hausdorff → <span class="mx">$\mathrm{CGWH}$</span> 是反射子范畴。</p>
+  <p class="at-meta"><code>topo.cg</code> · 23 个概念 concepts · 10 个证明页 proof pages ·
+    <a href="../#c=topo.cg">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.weak-hausdorff">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a><span class="an-en" lang="en">Weak Hausdorff</span><code>def.weak-hausdorff</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>弱 Hausdorff</strong> 的，如果对每个连续映射 <span class="mx">$f : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff），像 <span class="mx">$f(S)$</span> 都在 <span class="mx">$X$</span> 中<strong>闭</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a></p>
+</li>
+<li class="an" id="prop.cg-kclosed-quotient">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cg-kclosed-quotient.html">k-闭等价关系与弱 Hausdorff 商</a><span class="an-en" lang="en">K-Closed Equivalence Relations and Weakly Hausdorff Quotients</span><code>prop.cg-kclosed-quotient</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 紧生成，<span class="mx">$R$</span> 是 <span class="mx">$X$</span> 上的等价关系（看作 <span class="mx">$R \subseteq X \times X$</span>）。则 <span class="mx">$R$</span> 是 <span class="mx">$k$</span>-闭的 <span class="mx">$\iff$</span> 商空间 <span class="mx">$X/R$</span> 弱 Hausdorff。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.quotient-topology.html">商拓扑</a> <a class="pf" href="../proofs/imp.cg-kclosed-quotient.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-topology.html">商拓扑</a></p>
+</li>
+<li class="an" id="thm.quotient-product">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.quotient-product.html">商映射与局部紧空间作积</a><span class="an-en" lang="en">Quotient map product</span><code>thm.quotient-product</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$q : X \to Y$</span> 是<strong>商映射</strong>，<span class="mx">$Z$</span> 是<strong>局部紧 Hausdorff</strong> 空间。则</p><div class="mx mx-d">$$q \times \mathrm{id}_{Z} : X \times Z \longrightarrow Y \times Z$$</div><p>也是商映射。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-topology.html">商拓扑</a> · <a href="../nodes/def.product-topology.html">积拓扑</a></p>
+</li>
+<li class="an" id="prop.cgwh-closed">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cgwh-closed.html">弱 Hausdorff 紧生成空间的开闭子空间与滤过余极限</a><span class="an-en" lang="en">Open, Closed Subspaces and Filtered Colimits in CGWH</span><code>prop.cgwh-closed</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><ol><li value="1">紧生成的弱 Hausdorff 空间的<strong>开子空间</strong>与<strong>闭子空间</strong>仍紧生成且弱 Hausdorff。</li><li value="2">若 <span class="mx">$X = \varinjlim X_{i}$</span> 是紧生成的弱 Hausdorff 空间沿<strong>闭含入</strong>的<strong>滤过</strong>余极限，则 <span class="mx">$X$</span> 也紧生成的弱 Hausdorff，并且每个 <span class="mx">$X_{i}$</span> 都在 <span class="mx">$X$</span> 中闭。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subspace.html">子空间</a> · <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> · <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a></p>
+</li>
+<li class="an" id="prop.cgwh-fiber-product">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cgwh-fiber-product.html">紧块的纤维积还是紧的</a><span class="an-en" lang="en">Fiber product compact</span><code>prop.cgwh-fiber-product</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$S, S'$</span> 是紧 Hausdorff 空间、<span class="mx">$X$</span> 弱 Hausdorff，且给定了连续映射 <span class="mx">$S \to X$</span>、<span class="mx">$S' \to X$</span>，则纤维积 <span class="mx">$S \times_{X} S'$</span> 紧 Hausdorff。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> + <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <a class="pf" href="../proofs/imp.cgwh-fiber-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> · <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a></p>
+</li>
+<li class="an" id="def.compact-open-topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.compact-open-topology.html">紧开拓扑</a><span class="an-en" lang="en">Compact-open topology</span><code>def.compact-open-topology</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y \in \mathbf{Top}$</span>。对每个连续映射 <span class="mx">$g : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff）与每个开集 <span class="mx">$V \subseteq Y$</span>，令</p><div class="mx mx-d">$$W_{S,V} := \{\, f : X \to Y \;\mid\; \operatorname{Im}(f \circ g) \subseteq V \,\}.$$</div><p><span class="mx">$C(X, Y)$</span>（也就是 <span class="mx">$\operatorname{Hom}_{\mathbf{Top}}(X, Y)$</span>）上的<strong>紧开拓扑</strong>是由全体 <span class="mx">$W_{S,V}$</span> 生成的拓扑。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.compact.html">紧</a> · <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a></p>
+</li>
+<li class="an" id="def.compactly-generated">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.compactly-generated.html">紧生成空间</a><span class="an-en" lang="en">Compactly generated</span><code>def.compactly-generated</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>紧生成的</strong>（也叫 <strong><span class="mx">$k$</span>-空间</strong>），如果它是紧 Hausdorff 空间的余极限。</p><p>等价地：<span class="mx">$X$</span> 的拓扑由「从紧 Hausdorff 空间进来的连续映射」完全决定 —— <span class="mx">$Y \subseteq X$</span> 是开（闭）集 <span class="mx">$\iff$</span> 对每个紧 Hausdorff 空间 <span class="mx">$S$</span> 与每个连续映射 <span class="mx">$f : S \to X$</span>，<span class="mx">$f^{-1}(Y)$</span> 在 <span class="mx">$S$</span> 中开（闭）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> · <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="prop.cg-function-space">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cg-function-space.html">函数空间弱 Hausdorff</a><span class="an-en" lang="en">Function Spaces into Weakly Hausdorff Spaces</span><code>prop.cg-function-space</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$Y$</span> 弱 Hausdorff，则 <span class="mx">$kC(X, Y)$</span>（紧开拓扑再取 <span class="mx">$k$</span>-化）也弱 Hausdorff。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <a class="pf" href="../proofs/imp.cg-function-space.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact-open-topology.html">紧开拓扑</a></p>
+</li>
+<li class="an" id="prop.compact-open-discrete">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.compact-open-discrete.html">离散时函数空间是积</a><span class="an-en" lang="en">Function Spaces on Discrete Spaces</span><code>prop.compact-open-discrete</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$X$</span> 是<strong>离散</strong>空间，则 <span class="mx">$C(X, Y) \cong Y^{X}$</span>（右边取<strong>积拓扑</strong>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <a class="pf" href="../proofs/imp.compact-open-discrete.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact-open-topology.html">紧开拓扑</a></p>
+</li>
+<li class="an" id="prop.continuous-map-space-metric">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.continuous-map-space-metric.html">紧 Hausdorff 上的函数空间是度量空间</a><span class="an-en" lang="en">Function Spaces on Compact Hausdorff Spaces Are Metric</span><code>prop.continuous-map-space-metric</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是<strong>紧 Hausdorff</strong> 空间、<span class="mx">$X$</span> 是（半）度量空间（resp. 完备）。则连续函数空间 <span class="mx">$C(S, X)$</span> 的<strong>紧开拓扑</strong>来自一个（半）度量（resp. 并且是完备的），即</p><div class="mx mx-d">$$d(f, g) := \sup_{s \in S}\ d\bigl(f(s),\ g(s)\bigr).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compact-open-topology.html">紧开拓扑</a></p>
+</li>
+<li class="an" id="cor.cg-exponential-adjoint">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.cg-exponential-adjoint.html">紧生成空间的指数伴随</a><span class="an-en" lang="en">Exponential Adjunction for Compactly Generated Spaces</span><code>cor.cg-exponential-adjoint</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>在紧生成空间范畴上，函子</p><div class="mx mx-d">$$X \longmapsto k(X \times Y) \qquad \dashv \qquad Z \longmapsto kC(kY, Z).$$</div><p>也就是说 <span class="mx">$kC(kY, -)$</span> 是「乘 <span class="mx">$Y$</span>」的<strong>右伴随</strong>（<span class="mx">$k(Y \times -)$</span> 叫<strong>指数对象</strong> <span class="mx">$Z^{Y}$</span>）。</p></div>
+  
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/prop.cg-cartesian-closed.html">紧生成空间是笛卡尔闭的</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.adjoint.html">伴随函子</a></p>
+</li>
+<li class="an" id="cor.cg-product">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.cg-product.html">紧生成空间对积封闭</a><span class="an-en" lang="en">Compactly Generated Spaces Are Closed under Products</span><code>cor.cg-product</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$X$</span> 紧生成、<span class="mx">$Y$</span> 局部紧 Hausdorff，则 <span class="mx">$X \times Y$</span> 紧生成。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> + <a href="../nodes/def.compactly-generated.html">紧生成空间</a> <a class="pf" href="../proofs/imp.cg-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.compactly-generated.html">紧生成空间</a></p>
+</li>
+<li class="an" id="def.k-topology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a><span class="an-en" lang="en">K-Open, k-Closed and the k-Topology</span><code>def.k-topology</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>子集 <span class="mx">$Y \subseteq X$</span> 叫 <strong><span class="mx">$k$</span>-开</strong>（<strong><span class="mx">$k$</span>-闭</strong>）的，如果对每个连续映射 <span class="mx">$f : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff），<span class="mx">$f^{-1}(Y)$</span> 在 <span class="mx">$S$</span> 中开（闭）。</p><p>全体 <span class="mx">$k$</span>-开集构成的拓扑叫 <span class="mx">$X$</span> 上的 <strong><span class="mx">$k$</span>-拓扑</strong>；记 <span class="mx">$kX$</span> 为「同一个集合、拓扑换成 <span class="mx">$k$</span>-拓扑」的那个空间。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> · <a href="../nodes/def.quotient-topology.html">商拓扑</a></p>
+</li>
+<li class="an" id="prop.cg-cartesian-closed">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/prop.cg-cartesian-closed.html">紧生成空间是笛卡尔闭的</a><span class="an-en" lang="en">Compactly Generated Spaces Are Cartesian Closed</span><code>prop.cg-cartesian-closed</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y, Z$</span> 是紧生成空间。则存在同胚</p><div class="mx mx-d">$$kC\bigl(k(X \times Y),\ kZ\bigr) \;\cong\; kC\bigl(kX,\ kC(kY, kZ)\bigr).$$</div><p>等价的说法是 <span class="mx">$k\mathbf{Top}$</span> 里成立 <strong>currying</strong>：</p><div class="mx mx-d">$$C\bigl(k(X \times Y),\ Z\bigr) \;\cong\; C\bigl(X,\ C(Y, Z)\bigr).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.power-object.html">幂对象</a> · <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> · <a href="../nodes/def.compactly-generated.html">紧生成空间</a></p>
+</li>
+<li class="an" id="prop.cg-equivalent-conditions">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cg-equivalent-conditions.html">紧生成空间的等价刻画</a><span class="an-en" lang="en">Equivalent Characterizations of Compact Generation</span><code>prop.cg-equivalent-conditions</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>下面六条等价：</p><ol><li value="1"><span class="mx">$X$</span> 是紧生成的；</li><li value="2"><span class="mx">$X$</span> 是「紧 Hausdorff 空间的不交并」的商空间；</li><li value="3"><span class="mx">$X$</span> 是「局部紧 Hausdorff 空间」的商空间；</li><li value="4"><span class="mx">$Y \subseteq X$</span> 开 <span class="mx">$\iff$</span> 对每个从紧 Hausdorff 空间出发的连续 <span class="mx">$f : S \to X$</span>，<span class="mx">$f^{-1}(Y)$</span> 开；</li><li value="5"><span class="mx">$X \to Y$</span> 连续 <span class="mx">$\iff$</span> 对每个连续 <span class="mx">$f : S \to X$</span>，复合 <span class="mx">$S \to X \to Y$</span> 连续；</li><li value="6"><span class="mx">$X$</span> 是所有连续映射 <span class="mx">$S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff）的余极限。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> + <a href="../nodes/def.quotient-topology.html">商拓扑</a> <a class="pf" href="../proofs/imp.cg-equivalent-conditions.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> · <a href="../nodes/def.quotient-topology.html">商拓扑</a></p>
+</li>
+<li class="an" id="prop.closed-inclusion-filtered-limit">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.closed-inclusion-filtered-limit.html">紧块沿闭含入拼出的空间</a><span class="an-en" lang="en">Spaces Built from Compact Hausdorff Blocks along Closed Inclusions</span><code>prop.closed-inclusion-filtered-limit</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X = \varinjlim_{i \in I} X_{i}$</span> 是<strong>紧 Hausdorff 空间</strong>沿<strong>闭含入</strong>的滤过余极限。则</p><ol><li value="1"><span class="mx">$X$</span> 紧生成且弱 Hausdorff；</li><li value="2">每个 <span class="mx">$X_{i}$</span> 在 <span class="mx">$X$</span> 中<strong>闭</strong>；</li><li value="3"><span class="mx">$X$</span> 的拓扑就是这些紧块的<strong>余极限拓扑</strong>：<span class="mx">$U \subseteq X$</span> 开 <span class="mx">$\iff$</span> 每个 <span class="mx">$U \cap X_{i}$</span> 在 <span class="mx">$X_{i}$</span> 中开。</li></ol><p>反过来，每个紧生成的弱 Hausdorff 空间都是它自己的紧 Hausdorff 子空间沿闭含入的滤过余极限。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> · <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> · <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a></p>
+</li>
+<li class="an" id="thm.cgwh-reflective">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cgwh-reflective.html">弱 Hausdorff 紧生成空间是紧生成空间的反射子范畴</a><span class="an-en" lang="en">CGWH Is a Reflective Subcategory of CG</span><code>thm.cgwh-reflective</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>紧生成的<strong>弱 Hausdorff</strong> 空间构成的范畴 <span class="mx">$\mathrm{CGWH}$</span> 是 <span class="mx">$\mathrm{CG}$</span>（紧生成空间）的<strong>反射</strong>子范畴。</p><p>反射是</p><div class="mx mx-d">$$h : X \longmapsto X/R,$$</div><p>其中 <span class="mx">$R$</span> 是 <span class="mx">$X$</span> 上<strong>最小的闭等价关系</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.quotient-topology.html">商拓扑</a></p>
+</li>
+<li class="an" id="ex.cg-examples">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.cg-examples.html">紧生成空间的例子</a><span class="an-en" lang="en">Examples of Compactly Generated Spaces</span><code>ex.cg-examples</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p><strong>例 1</strong>　局部紧 Hausdorff 空间是紧生成的。 <strong>例 2</strong>　序列空间是紧生成的：<span class="mx">$A \subseteq X$</span> 闭 <span class="mx">$\iff$</span> 只要 <span class="mx">$x_{n} \to x$</span> 且 <span class="mx">$x_{n} \in A$</span>，就有 <span class="mx">$x \in A$</span>。 <strong>例 3</strong>　若 <span class="mx">$I$</span> <strong>不可数</strong>，则 <span class="mx">$\mathbb{R}^{I}$</span> 与 <span class="mx">$\mathbb{Z}^{I}$</span>（积拓扑）都<strong>不是</strong>紧生成的。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a> · <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> · <a href="../nodes/def.compactly-generated.html">紧生成空间</a></p>
+</li>
+<li class="an" id="prop.cg-coreflective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cg-coreflective.html">紧生成空间是余反射子范畴</a><span class="an-en" lang="en">Compactly generated spaces form a coreflective subcategory</span><code>prop.cg-coreflective</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>紧生成空间构成的范畴 <span class="mx">$k\mathbf{Top}$</span> 是 <span class="mx">$\mathbf{Top}$</span> 的<strong>余反射子范畴</strong>：含入函子 <span class="mx">$i : k\mathbf{Top} \hookrightarrow \mathbf{Top}$</span> 有<strong>右</strong>伴随</p><div class="mx mx-d">$$k : \mathbf{Top} \longrightarrow k\mathbf{Top}, \qquad X \mapsto kX$$</div><p>即 <span class="mx">$i \dashv k$</span>。<span class="mx">$kX$</span> 与 <span class="mx">$X$</span> 有同一个集合，拓扑换成 <span class="mx">$k$</span>-拓扑。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.adjoint.html">伴随函子</a> · <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a> · <a href="../nodes/def.compactly-generated.html">紧生成空间</a></p>
+</li>
+<li class="an" id="prop.k-product">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.k-product.html">k-化与积</a><span class="an-en" lang="en">K-ification and Products</span><code>prop.k-product</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>对任何 <span class="mx">$X, Y \in \mathbf{Top}$</span>，</p><div class="mx mx-d">$$k(kX \times Y) \;=\; k(X \times Y).$$</div><p>若 <span class="mx">$Y$</span> 还<strong>局部紧 Hausdorff</strong>，则更强：</p><div class="mx mx-d">$$kX \times Y \;=\; k(X \times Y).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> + <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a> + <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <a class="pf" href="../proofs/imp.k-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a> · <a href="../nodes/def.product-topology.html">积拓扑</a></p>
+</li>
+<li class="an" id="prop.ktx-colimit">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ktx-colimit.html">kX 是紧空间的余极限</a><span class="an-en" lang="en">KX as a Colimit of Compact Spaces</span><code>prop.ktx-colimit</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>对任何拓扑空间 <span class="mx">$X$</span>，<span class="mx">$kX$</span> 是全体连续映射 <span class="mx">$S \to X$</span>（<span class="mx">$S$</span> 取遍紧 Hausdorff 空间）在 <span class="mx">$\mathbf{Top}$</span> 中的余极限。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> + <a href="../nodes/def.compactly-generated.html">紧生成空间</a> + <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a> <a class="pf" href="../proofs/imp.ktx-colimit.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.compactly-generated.html">紧生成空间</a> · <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a></p>
+</li>
+<li class="an" id="prop.weak-hausdorff-basic">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.weak-hausdorff-basic.html">弱 Hausdorff 的基本性质</a><span class="an-en" lang="en">Basic Properties of Weakly Hausdorff Spaces</span><code>prop.weak-hausdorff-basic</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 弱 Hausdorff。则</p><ul><li><span class="mx">$X$</span> 的每个紧 Hausdorff 子空间都闭；</li><li><span class="mx">$X$</span> 是 <span class="mx">$T_{1}$</span> 的（单点是紧 Hausdorff 子空间）；</li><li>对每个连续 <span class="mx">$f : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff），<span class="mx">$f(S)$</span> 是<strong>紧 Hausdorff</strong> 的；</li><li><strong>对角</strong> <span class="mx">$\Delta_{X} \subseteq X \times X$</span> 是 <span class="mx">$k$</span>-闭的；反过来，若 <span class="mx">$X$</span> 紧生成，则对角 <span class="mx">$k$</span>-闭 <span class="mx">$\implies$</span> <span class="mx">$X$</span> 弱 Hausdorff；</li><li>若还有 <span class="mx">$Y$</span> 弱 Hausdorff、<span class="mx">$f, g : X \rightrightarrows Y$</span> 连续，则 <span class="mx">$\ker(f, g) = \{\, x : f(x) = g(x) \,\} \subseteq X$</span> 是 <span class="mx">$k$</span>-闭的。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> + <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> + <a href="../nodes/def.condensed-set.html">凝聚态集</a> + <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <a class="pf" href="../proofs/imp.weak-hausdorff-basic.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.product-topology.html">积拓扑</a> · <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a></p>
+</li>
+<li class="an" id="prop.weak-hausdorff-k-closed">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.weak-hausdorff-k-closed.html">弱 Hausdorff 的对角线与核</a><span class="an-en" lang="en">Diagonal, Kernels and Weak Hausdorff Spaces</span><code>prop.weak-hausdorff-k-closed</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><ol><li value="1">若 <span class="mx">$X$</span> 弱 Hausdorff，则对角线 <span class="mx">$X \subseteq X \times X$</span> 是 <strong><span class="mx">$k$</span>-闭</strong>的；<span class="mx">$X$</span> 紧生成时反过来也对；</li><li value="2">若 <span class="mx">$Y$</span> 弱 Hausdorff、<span class="mx">$f, g : X \to Y$</span> 连续，则 <span class="mx">$\ker(f, g) \subseteq X$</span> 是 <strong><span class="mx">$k$</span>-闭</strong>的。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> · <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">10</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cg-product.html">imp.cg-product</a> <span class="pf-rel"><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">⟹</span> <a href="../nodes/cor.cg-product.html">紧生成空间对积封闭</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cg-equivalent-conditions.html">imp.cg-equivalent-conditions</a> <span class="pf-rel"><a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">+</span> <a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.cg-equivalent-conditions.html">紧生成空间的等价刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cg-function-space.html">imp.cg-function-space</a> <span class="pf-rel"><a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.cg-function-space.html">函数空间弱 Hausdorff</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cg-kclosed-quotient.html">imp.cg-kclosed-quotient</a> <span class="pf-rel"><a href="../nodes/def.quotient-topology.html">商拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.cg-kclosed-quotient.html">k-闭等价关系与弱 Hausdorff 商</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cgwh-fiber-product.html">imp.cgwh-fiber-product</a> <span class="pf-rel"><a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.cgwh-fiber-product.html">紧块的纤维积还是紧的</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.compact-open-discrete.html">imp.compact-open-discrete</a> <span class="pf-rel"><a href="../nodes/def.compact-open-topology.html">紧开拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.compact-open-discrete.html">离散时函数空间是积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ktx-colimit.html">imp.ktx-colimit</a> <span class="pf-rel"><a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> <span class="op">+</span> <a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">+</span> <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a> <span class="op">⟹</span> <a href="../nodes/prop.ktx-colimit.html">kX 是紧空间的余极限</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.k-product.html">imp.k-product</a> <span class="pf-rel"><a href="../nodes/def.compactly-generated.html">紧生成空间</a> <span class="op">+</span> <a href="../nodes/def.k-topology.html">k-开、k-闭与 k-拓扑</a> <span class="op">+</span> <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.k-product.html">k-化与积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.weak-hausdorff-basic.html">imp.weak-hausdorff-basic</a> <span class="pf-rel"><a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="op">+</span> <a href="../nodes/def.chaus.html">紧 Hausdorff 空间范畴</a> <span class="op">+</span> <a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">⟹</span> <a href="../nodes/prop.weak-hausdorff-basic.html">弱 Hausdorff 的基本性质</a></span></li>
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/def-dep.cgexp-cc.html">def-dep.cgexp-cc</a> <span class="pf-rel"><a href="../nodes/prop.cg-cartesian-closed.html">紧生成空间是笛卡尔闭的</a> <span class="op">⟺</span> <a href="../nodes/cor.cg-exponential-adjoint.html">紧生成空间的指数伴随</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topo.stone.html">← Stone 与 Stonean</a><a href="./">目录 Atlas</a><a href="analysis.real.html">实数与极限 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

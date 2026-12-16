@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noether 环的升链判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Noether 环 ⟹ Noether 环的升链判据。若所有理想有限生成，对升链 I1⊆ I2⊆⋯ ，并集 I 是理想。其有限生成元都位于某个共同的 IN 中，故 I=IN ，以后稳定。反之若有非有限生成理想 I ，从 I0=(0) 开始递归取 xn∈ I∖ In-1 并令 In=…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mg4h1-noetherian-acc.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.mg4h1-noetherian-acc</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mg4h1-noetherian-acc</code></p>
+  <h1>Noether 环的升链判据</h1>
+  <p class="pf-rel big"><a href="../nodes/def.noetherian-ring.html">Noether 环</a> <span class="op">⟹</span> <a href="../nodes/prop.noetherian-acc.html">Noether 环的升链判据</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.noetherian-ring.html">Noether 环</a> <span class="an-en" lang="en">Noetherian ring</span> <code>def.noetherian-ring</code>
+  <div class="an-stm"><p>含单位交换环 <span class="mx">$R$</span> 称为 Noether 环，若其每个理想均有限生成。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.noetherian-acc.html">Noether 环的升链判据</a> <span class="an-en" lang="en">Ascending chain characterization of Noetherian rings</span> <code>prop.noetherian-acc</code>
+  <div class="an-stm"><p>含单位交换环 <span class="mx">$R$</span> 为 Noether 环当且仅当每个理想升链 <span class="mx">$I_1\subseteq I_2\subseteq\cdots$</span> 最终稳定。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>若所有理想有限生成，对升链 <span class="mx">$I_1\subseteq I_2\subseteq\cdots$</span>，并集 <span class="mx">$I$</span> 是理想。其有限生成元都位于某个共同的 <span class="mx">$I_N$</span> 中，故 <span class="mx">$I=I_N$</span>，以后稳定。反之若有非有限生成理想 <span class="mx">$I$</span>，从 <span class="mx">$I_0=(0)$</span> 开始递归取 <span class="mx">$x_n\in I\setminus I_{n-1}$</span> 并令 <span class="mx">$I_n=I_{n-1}+(x_n)$</span>。每个 <span class="mx">$I_n$</span> 有限生成而不等于 <span class="mx">$I$</span>，得到严格升链，矛盾。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mg4h1-noetherian-acc">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.noetherian-acc.html#e-imp.mg4h1-noetherian-acc">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mg4h1-noetherian-acc.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

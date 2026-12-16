@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逆映射定理 + 隐函数定理 常秩定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：逆映射定理 + 隐函数定理 ⟹ 常秩定理。固定 a ∈ U ，记 r := rank Df(a) 。 第一步：选主元并在定义域上换坐标。 Df(a) 有某个 r × r 子式非零。 不妨设前 r 个坐标上的主子式非零（否则先重排坐标 —— 那是线性同构，不影响结论）。 把 x 拆成…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.rank-theorem.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.multivariable.html#proofs">多元微分</a><span class="sep">›</span><span aria-current="page">imp.rank-theorem</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.rank-theorem</code></p>
+  <h1>逆映射定理 + 隐函数定理 <span class="mx">$\implies$</span> 常秩定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="op">+</span> <a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="op">⟹</span> <a href="../nodes/cor.rank-theorem.html">常秩定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.inverse-function.html">逆映射定理</a> <span class="an-en" lang="en">Inverse Function Theorem</span> <code>thm.inverse-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{n}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$a \in U$</span> 且 <span class="mx">$Df(a)$</span> <strong>可逆</strong>。</p><p>则存在 <span class="mx">$a$</span> 的开邻域 <span class="mx">$V \subseteq U$</span> 与 <span class="mx">$f(a)$</span> 的开邻域 <span class="mx">$W$</span>，使限制 <span class="mx">$f\bigl|_{V}$</span> 是 <span class="mx">$V \to W$</span> 的<strong>双射</strong>，</p><div class="mx mx-d">$$f\bigl|_{V} : V \to W \quad \text{bijective},$$</div><p>且其逆 <span class="mx">$g := (f\bigl|_{V})^{-1} : W \to V$</span> 也是 <span class="mx">$C^{1}$</span>，并且对一切 <span class="mx">$y \in W$</span></p><div class="mx mx-d">$$Dg(y) = \bigl( Df(g(y)) \bigr)^{-1}$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="an-en" lang="en">Implicit Function Theorem</span> <code>thm.implicit-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n} \times \mathbb{R}^{m}$</span> 开，<span class="mx">$F : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，<span class="mx">$(a, b) \in U$</span> 满足 <span class="mx">$F(a, b) = 0$</span>，且 <span class="mx">$D_y F(a, b)$</span> <strong>可逆</strong>：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.rank-theorem.html">常秩定理</a> <span class="an-en" lang="en">Constant Rank Theorem</span> <code>cor.rank-theorem</code>
+  <div class="an-stm"><p>设 <span class="mx">$U \subseteq \mathbb{R}^{n}$</span> 开，<span class="mx">$f : U \to \mathbb{R}^{m}$</span> 是 <span class="mx">$C^{1}$</span>，且 Jacobi 矩阵的秩在 <span class="mx">$U$</span> 上<strong>恒等于</strong> <span class="mx">$r$</span>（即 <span class="mx">$\operatorname{rank} Df(x) = r$</span> 对一切 <span class="mx">$x \in U$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>固定 <span class="mx">$a \in U$</span>，记 <span class="mx">$r := \operatorname{rank} Df(a)$</span>。</p><p><strong>第一步：选主元并在定义域上换坐标。</strong> <span class="mx">$Df(a)$</span> 有某个 <span class="mx">$r \times r$</span> 子式非零。</p><p>不妨设前 <span class="mx">$r$</span> 个坐标上的主子式非零（否则先重排坐标 —— 那是线性同构，不影响结论）。</p><p>把 <span class="mx">$x$</span> 拆成 <span class="mx">$(x', x'') \in \mathbb{R}^{r} \times \mathbb{R}^{n-r}$</span>，<span class="mx">$f$</span> 拆成 <span class="mx">$(f', f'') \in \mathbb{R}^{r} \times \mathbb{R}^{m-r}$</span>。</p><p>则 <span class="mx">$D_{x'} f'(a)$</span> 可逆。</p><p><strong>第二步：把 <span class="mx">$f'$</span> 当成新坐标。</strong> 令 <span class="mx">$\Phi(x', x'') := \bigl( f'(x', x''),\ x'' \bigr)$</span>。</p><p>它的导数在 <span class="mx">$a$</span> 处是块矩阵 <span class="mx">$\begin{pmatrix} D_{x'}f' &amp; D_{x''}f' \\ 0 &amp; I_{n-r} \end{pmatrix}$</span>，行列式 <span class="mx">$= \det D_{x'}f' \ne 0$</span>，故由逆映射定理<span class="mx">$\Phi$</span> 在 <span class="mx">$a$</span> 附近是 <span class="mx">$C^{1}$</span> 坐标变换。</p><p>在 <span class="mx">$\Phi$</span> 坐标下（记新坐标仍为 <span class="mx">$(y', y'')$</span>，其中 <span class="mx">$y' = f'(x',x'')$</span>、<span class="mx">$y'' = x''$</span>），<span class="mx">$\Phi$</span> 把 <span class="mx">$f$</span> 变成</p><div class="mx mx-d">$$f \circ \Phi^{-1}(y', y'') = \bigl( y',\ \widehat f(y', y'') \bigr)$$</div><p>其中 <span class="mx">$\widehat f$</span> 的取值在 <span class="mx">$\mathbb{R}^{m-r}$</span> 里。<strong>这一步用掉了「<span class="mx">$f'$</span> 的前 <span class="mx">$r$</span> 个分量可以当坐标」这个事实。</strong></p><p><strong>第三步：<span class="mx">$\widehat f$</span> 不依赖 <span class="mx">$y''$</span>。</strong> 由<strong>常秩</strong>假设，<span class="mx">$D(f\circ\Phi^{-1})$</span> 在每点秩恒为 <span class="mx">$r$</span>；而它的前 <span class="mx">$r$</span> 行是 <span class="mx">$(I_r\ \ 0)$</span>（因为第一分量就是 <span class="mx">$y'$</span>），于是后 <span class="mx">$m - r$</span> 行必须是前 <span class="mx">$r$</span> 行的线性组合。</p><p>设后 <span class="mx">$m-r$</span> 行的第一块为 <span class="mx">$D_{y'}\widehat f$</span>，则</p><div class="mx mx-d">$$\operatorname{rank}\begin{pmatrix} I_r &amp; 0 \\ D_{y'}\widehat f &amp; D_{y''}\widehat f \end{pmatrix} = r \iff D_{y''}\widehat f \equiv 0$$</div><p>（若某点 <span class="mx">$D_{y''}\widehat f \ne 0$</span>，则该点的秩 <span class="mx">$&gt; r$</span>，与常秩矛盾。）于是 <span class="mx">$\widehat f$</span> 在连通邻域上只依赖 <span class="mx">$y'$</span>：<span class="mx">$\widehat f = h(y')$</span>。</p><p><strong>第四步：再用一次逆映射定理把 <span class="mx">$h$</span> 拉直。</strong> <span class="mx">$m - r$</span> 个分量 <span class="mx">$\widehat f_1, \ldots, \widehat f_{m-r}$</span> 由第二步的秩条件知它们在 <span class="mx">$y' = a'$</span> 处的 Jacobi 矩阵秩为 <span class="mx">$m - r$</span>（否则整体秩会超过 <span class="mx">$r$</span>）；</p><p>重排后可设 <span class="mx">$h$</span> 的前 <span class="mx">$m-r$</span> 个分量构成满秩。</p><p>在值域上取坐标变换 <span class="mx">$\psi(y', z', z'') := (y',\ h_1(y'), \ldots, h_{m-r}(y'),\ z'')$</span>，其导数可逆（块结构同上），于是 <span class="mx">$\psi \circ f \circ \Phi^{-1}$</span> 就是 <span class="mx">$(y', y'') \mapsto (y', 0, \ldots, 0)$</span>。</p><p><strong>第五步：整理。</strong> 把 <span class="mx">$\varphi := \Phi^{-1}$</span>（定义域坐标）、<span class="mx">$\psi$</span>（值域坐标）代入即得结论。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠ 第三步用到「邻域连通 + 导数为零 <span class="mx">$\implies$</span> 常值」；这里可以取球邻域（凸、连通）规避讨论。⭐ 整条证明就是<strong>三次换坐标</strong>：把 <span class="mx">$f'$</span> 变成坐标、把 <span class="mx">$\widehat f$</span> 说成不依赖 <span class="mx">$y''$</span>、把 <span class="mx">$h$</span> 拉直。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.rank-theorem">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.rank-theorem.html#e-imp.rank-theorem">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.multivariable.html#proofs">多元微分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.rank-theorem.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

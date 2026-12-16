@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>闭子代数是格 Stone–Weierstrass · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：闭子代数是格 + 子代数与分离点 ⟹ Stone–Weierstrass 定理。记 bar A 为 A 在 C(K,ℝ) 中的闭包：仍含单位、分离点，且由引理是格。 两点插值： x ≠ y 、 α, β ∈ ℝ 。 取 g ∈ A ， g(x) ≠ g(y) ；解 a + b g(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-closedsubalg-sw.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.ck.html#proofs">C(K) 与 Stone–Weierstrass</a><span class="sep">›</span><span aria-current="page">imp.fa-closedsubalg-sw</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-closedsubalg-sw</code></p>
+  <h1>闭子代数是格 <span class="mx">$\implies$</span> Stone–Weierstrass</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.closed-subalgebra-lattice.html">闭子代数是格</a> <span class="op">+</span> <a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a> <span class="op">⟹</span> <a href="../nodes/thm.stone-weierstrass.html">Stone–Weierstrass 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.closed-subalgebra-lattice.html">闭子代数是格</a> <span class="an-en" lang="en">A closed unital subalgebra is a lattice</span> <code>lem.closed-subalgebra-lattice</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$A \subseteq C(K, \mathbb{R})$</span> 是<strong>含单位</strong>的<strong>闭</strong>子代数。则 <span class="mx">$A$</span> 对 <span class="mx">$\min, \max$</span> 封闭。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.subalgebra-separating.html">子代数与分离点</a> <span class="an-en" lang="en">Subalgebra and separating points</span> <code>def.subalgebra-separating</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$A \subseteq C(K, \mathbb{K})$</span>。</p><ul><li><span class="mx">$A$</span> 是<strong>子代数</strong>：是向量空间且对乘法封闭；</li><li><span class="mx">$A$</span> <strong>分离点</strong>：<span class="mx">$x \ne y \implies \exists f \in A$</span>，<span class="mx">$f(x) \ne f(y)$</span>；</li><li><span class="mx">$A$</span> 是<strong>格</strong>（lattice）：对 <span class="mx">$\min, \max$</span> 封闭。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.stone-weierstrass.html">Stone–Weierstrass 定理</a> <span class="an-en" lang="en">Stone-Weierstrass theorem</span> <code>thm.stone-weierstrass</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 紧 Hausdorff，<span class="mx">$A \subseteq C(K, \mathbb{R})$</span> 是<strong>含单位</strong>的<strong>子代数</strong>，且 <span class="mx">$A$</span> <strong>分离点</strong>。则 <span class="mx">$\overline A = C(K, \mathbb{R})$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$\bar A$</span> 为 <span class="mx">$A$</span> 在 <span class="mx">$C(K,\mathbb{R})$</span> 中的闭包：仍含单位、分离点，且由引理是<strong>格</strong>。 <strong>两点插值</strong>：<span class="mx">$x \ne y$</span>、<span class="mx">$\alpha, \beta \in \mathbb{R}$</span>。</p><p>取 <span class="mx">$g \in A$</span>，<span class="mx">$g(x) \ne g(y)$</span>；解 <span class="mx">$a + b\,g(x) = \alpha$</span>、<span class="mx">$a + b\,g(y) = \beta$</span>（行列式 <span class="mx">$g(x)-g(y) \ne 0$</span>），得 <span class="mx">$f = a\cdot 1 + b g \in A$</span> 在两点取指定值。 <strong>上下夹</strong>：固定 <span class="mx">$f \in C(K)$</span>、<span class="mx">$\varepsilon &gt; 0$</span>。</p><p>对每个 <span class="mx">$x$</span> 用插值取 <span class="mx">$h_x \in \bar A$</span> 在 <span class="mx">$x$</span> 附近 <span class="mx">$&gt; f - \varepsilon$</span>；</p><p>紧性取有限覆盖并用 <span class="mx">$\max$</span> 得 <span class="mx">$h &gt; f - \varepsilon$</span>；</p><p>再对有限多个点用 <span class="mx">$\min$</span> 压到 <span class="mx">$h &lt; f + \varepsilon$</span>。</p><p>故 <span class="mx">$\|f - h\| &lt; 2\varepsilon$</span>。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠️ 讲义里这一段用了两次有限子覆盖（<span class="mx">$U^c_{x,y}$</span> 与 <span class="mx">$V_x^\varepsilon$</span>），这里按同样逻辑压缩成「先压上、再压下」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-closedsubalg-sw">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.stone-weierstrass.html#e-imp.fa-closedsubalg-sw">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.ck.html#proofs">C(K) 与 Stone–Weierstrass 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-closedsubalg-sw.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

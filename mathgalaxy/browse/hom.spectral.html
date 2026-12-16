@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>过滤与谱序列（Filtrations and Spectral Sequences）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="过滤与谱序列 / Filtrations and Spectral Sequences：14 个概念。造出「逐层逼近同调」的工具：带过滤的对象 → 关联分次 → 谱序列从 Er 页逐页算到 E∞ 。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.spectral.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">过滤与谱序列</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>过滤与谱序列 <span lang="en">Filtrations and Spectral Sequences</span></h1>
+  <p class="lede">造出「逐层逼近同调」的工具：带过滤的对象 → 关联分次 → 谱序列从 <span class="mx">$E_{r}$</span> 页逐页算到 <span class="mx">$E_{\infty}$</span>。</p>
+  <p class="at-meta"><code>hom.spectral</code> · 14 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=hom.spectral">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.bicomplex">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bicomplex.html">双复形</a><span class="an-en" lang="en">Bicomplex</span><code>def.bicomplex</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>加法范畴里的<strong>双复形</strong>就是<strong>复形的复形</strong>：即 <span class="mx">$(\mathbb{Z}, \preceq)^{2}$</span> 上的图 <span class="mx">$(K^{p,q}, d^{p,q}, d'^{p,q})$</span>，使对一切 <span class="mx">$p, q$</span></p><div class="mx mx-d">$$d^{p+1,q} \circ d^{p,q} = 0, \qquad d'^{p,q+1} \circ d'^{p,q} = 0, \qquad d'^{p+1,q} \circ d^{p,q} = d^{p,q+1} \circ d'^{p,q}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.additive-category.html">加法范畴</a> · <a href="../nodes/def.cochain-complex.html">上链复形</a></p>
+</li>
+<li class="an" id="def.filtration">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.filtration.html">过滤</a><span class="an-en" lang="en">Filtration</span><code>def.filtration</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴。<span class="mx">$M \in \mathcal{A}$</span> 上的（<strong>递降</strong>）<strong>过滤</strong>是 <span class="mx">$M$</span> 的子对象沿 <span class="mx">$(\mathbb{Z}, \ge)$</span> 的图：</p><div class="mx mx-d">$$\cdots \supseteq F^{n}M \supseteq F^{n+1}M \supseteq \cdots \supseteq M$$</div><p>总假定过滤是<strong>穷尽的</strong>（<span class="mx">$\bigcup_{n} F^{n}M = M$</span>）与<strong>分离的</strong>（<span class="mx">$\bigcap_{n} F^{n}M = 0$</span>）；若 <span class="mx">$n \ll 0$</span> 时 <span class="mx">$F^{n}M = M$</span> 且 <span class="mx">$n \gg 0$</span> 时 <span class="mx">$F^{n}M = 0$</span>，叫<strong>有限的</strong>。</p><p>带过滤的对象构成范畴 <span class="mx">$\mathbf{F}(\mathcal{A})$</span>，<strong>关联分次</strong>记 <span class="mx">$\operatorname{Gr}^{n}M := F^{n}M / F^{n+1}M$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.subobject.html">子对象</a></p>
+</li>
+<li class="an" id="def.spectral-sequence">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.spectral-sequence.html">谱序列</a><span class="an-en" lang="en">Spectral sequence</span><code>def.spectral-sequence</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><strong>谱序列</strong>由两部分组成：</p><ol><li value="1">一族复形 <span class="mx">$E^{p,q}_{r}$</span>（<span class="mx">$p, q, r \in \mathbb{Z}$</span>，<span class="mx">$r \ge r_{0}$</span>），微分</li></ol><div class="mx mx-d">$$d^{p,q}_{r} : E^{p,q}_{r} \longrightarrow E^{p+r,\, q-r+1}_{r}$$</div><p>使得 <span class="mx">$E^{p,q}_{r+1} \cong H^{p,q}(E_{r}) = \ker d^{p,q}_{r} / \operatorname{im} d^{p-r,\, q+r-1}_{r}$</span>；</p><ol><li value="2">一族<strong>带过滤</strong>的对象 <span class="mx">$H^{n}$</span>（<span class="mx">$n \in \mathbb{Z}$</span>），使得对每个 <span class="mx">$p, q$</span> 与所有充分大的 <span class="mx">$r$</span>，</li></ol><div class="mx mx-d">$$\operatorname{Gr}^{p} H^{p+q} \;\cong\; E^{p,q}_{r}$$</div><p>仅当 <span class="mx">$p, q \ge 0$</span> 时 <span class="mx">$E^{p,q}_{r}$</span> 才可能非零的，叫<strong>第一象限</strong>谱序列。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cochain-complex.html">上链复形</a> · <a href="../nodes/def.filtration.html">过滤</a></p>
+</li>
+<li class="an" id="cor.grothendieck-spectral">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.grothendieck-spectral.html">Grothendieck 谱序列</a><span class="an-en" lang="en">Grothendieck spectral sequence</span><code>cor.grothendieck-spectral</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A} \xrightarrow{F} \mathcal{A}' \xrightarrow{G} \mathcal{A}''$</span> 是<strong>左正合</strong>加法函子，<span class="mx">$\mathcal{A}, \mathcal{A}'$</span> <strong>有足够多内射</strong>、且 <span class="mx">$F$</span> 把内射对象送到 <span class="mx">$G$</span>-零调对象。则存在谱序列（⚠️ 左正合不能省：<span class="mx">$F = \operatorname{Hom}(\mathbb{Z}/2, -)$</span>、<span class="mx">$G = -\otimes \mathbb{Z}/2$</span> 时 <span class="mx">$G$</span> 把内射全杀掉，<span class="mx">$E_{2}$</span> 全零，而 <span class="mx">$GF \cong F$</span> 给 <span class="mx">$R^{0}(GF)(\mathbb{Z}/2) = \mathbb{Z}/2$</span>）</p><div class="mx mx-d">$$E^{p,q}_{2} = R^{p}G\bigl(R^{q}F(M)\bigr) \;\Longrightarrow\; R^{p+q}(G \circ F)(M).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.spectral-sequence.html">谱序列</a> · <a href="../nodes/def.right-derived-functor.html">右导出函子</a> · <a href="../nodes/def.bicomplex.html">双复形</a></p>
+</li>
+<li class="an" id="def.exact-couple">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.exact-couple.html">正合偶</a><span class="an-en" lang="en">Exact couple</span><code>def.exact-couple</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是阿贝尔范畴，<span class="mx">$D = \bigoplus D^{p,q}$</span>、<span class="mx">$E = \bigoplus E^{p,q}$</span> 是双分次对象。一个<strong>正合偶</strong>是三元组 <span class="mx">$(D, E, i, j, k)$</span>，由下面的「三角形」组成：</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="prop.spectral-degenerate-row">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.spectral-degenerate-row.html">谱序列的退化行</a><span class="an-en" lang="en">A degenerate row of a spectral sequence</span><code>prop.spectral-degenerate-row</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E^{p,q}_{r} \implies H^{p+q}$</span> 是<strong>第一象限</strong>谱序列。若对某个 <span class="mx">$r \ge 1$</span> 有</p><div class="mx mx-d">$$p \ne 0 \implies E^{p,q}_{r} = 0 \qquad (\forall q),$$</div><p>则对一切 <span class="mx">$q$</span>：<span class="mx">$E^{0,q}_{r} \cong H^{q}$</span>。</p><p>对偶地，若某个 <span class="mx">$r \ge 2$</span> 满足 <span class="mx">$q \ne 0 \implies E^{p,q}_{r} = 0$</span>（<span class="mx">$\forall p$</span>），则对一切 <span class="mx">$p$</span>：<span class="mx">$E^{p,0}_{r} \cong H^{p}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.spectral-sequence.html">谱序列</a></p>
+</li>
+<li class="an" id="prop.spectral-sequence-page-picture">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.spectral-sequence-page-picture.html">谱序列的页画在 (p,q) 平面上</a><span class="an-en" lang="en">Pages of a spectral sequence in the (p,q) plane</span><code>prop.spectral-sequence-page-picture</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>谱序列的每一页 <span class="mx">$E_{r}$</span> 都可以画成 <span class="mx">$(p, q)$</span> 平面上的<strong>格点族</strong>（每个格点挂一个对象 <span class="mx">$E^{p,q}_{r}$</span>），而微分 <span class="mx">$d_{r}$</span> 是从 <span class="mx">$(p,q)$</span> 指向 <span class="mx">$(p+r,\, q-r+1)$</span> 的<strong>斜向箭头</strong>。于是 <span class="mx">$E_{0}, E_{1}, E_{2}$</span> 只是同一张图上不同的「向量场」。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.spectral-sequence.html">谱序列</a></p>
+</li>
+<li class="an" id="thm.filtered-complex-spectral">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.filtered-complex-spectral.html">过滤复形给出谱序列</a><span class="an-en" lang="en">A filtered complex gives a spectral sequence</span><code>thm.filtered-complex-spectral</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K^{\bullet}$</span> 是<strong>带过滤</strong>的复形（递降过滤 <span class="mx">$F^{p}K^{\bullet}$</span>），且<strong>两侧有界</strong>（对每个 <span class="mx">$n$</span>：<span class="mx">$p \ll 0$</span> 时 <span class="mx">$F^{p}K^{n} = K^{n}$</span>，且 <span class="mx">$p \gg 0$</span> 时 <span class="mx">$F^{p}K^{n} = 0$</span> —— 只有前者不够，<span class="mx">$Z^{p,q}_{r}$</span> 的稳定靠后者）。则存在谱序列</p><div class="mx mx-d">$$E^{p,q}_{0} = \operatorname{Gr}^{p}K^{p+q} \;\Longrightarrow\; H^{p+q}(K^{\bullet}).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.filtration.html">过滤</a> · <a href="../nodes/def.spectral-sequence.html">谱序列</a> · <a href="../nodes/def.cochain-complex.html">上链复形</a></p>
+</li>
+<li class="an" id="prop.bicomplex-spectral">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.bicomplex-spectral.html">双复形给出谱序列</a><span class="an-en" lang="en">A bicomplex gives a spectral sequence</span><code>prop.bicomplex-spectral</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K^{\bullet,\bullet}$</span> 是双复形，且在<strong>两个方向上都下有界</strong>。则存在谱序列</p><div class="mx mx-d">$$E^{0}_{p,q} \;=\; K^{p,q} \;\Longrightarrow\; H^{p+q}(K^{\bullet}),$$</div><p>其中 <span class="mx">$K^{\bullet}$</span> 是<strong>全复形</strong> <span class="mx">$K^{n} := \bigoplus_{p+q=n} K^{p,q}$</span>，微分为 <span class="mx">$d + d'$</span>（带符号）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.filtered-complex-spectral.html">过滤复形给出谱序列</a> <a class="pf" href="../proofs/imp-link.filt-bicss.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bicomplex.html">双复形</a></p>
+</li>
+<li class="an" id="prop.derived-functor-exact-factor">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.derived-functor-exact-factor.html">正合因子让谱序列退化</a><span class="an-en" lang="en">An exact factor degenerates the spectral sequence</span><code>prop.derived-functor-exact-factor</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A} \xrightarrow{F} \mathcal{A}' \xrightarrow{G} \mathcal{A}''$</span> 是加法函子，满足 Grothendieck 谱序列的条件。若 <span class="mx">$F$</span> 正合，则</p><div class="mx mx-d">$$R^{n}G\bigl(F(K)\bigr) \;\cong\; R^{n}(G \circ F)(K);$$</div><p>对偶地，若 <span class="mx">$G$</span> 正合，则 <span class="mx">$G\bigl(R^{n}F(K)\bigr) \cong R^{n}(G \circ F)(K)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/cor.grothendieck-spectral.html">Grothendieck 谱序列</a> <a class="pf" href="../proofs/imp-link.grothendieck-derivedexact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.right-derived-functor.html">右导出函子</a></p>
+</li>
+<li class="an" id="prop.filtered-first-page">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.filtered-first-page.html">过滤复形的第一页</a><span class="an-en" lang="en">First page of a filtered complex</span><code>prop.filtered-first-page</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K^{\bullet}$</span> 是带（递降）过滤的复形，<span class="mx">$E^{p,q}_{r}$</span> 是它给出的谱序列。则</p><div class="mx mx-d">$$E^{1}_{p,q} \;=\; H^{p+q}\bigl(\operatorname{Gr}^{p}K^{\bullet}\bigr).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.filtered-complex-spectral.html">过滤复形给出谱序列</a> <a class="pf" href="../proofs/imp-link.filteredss-firstpage.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.filtration.html">过滤</a></p>
+</li>
+<li class="an" id="prop.five-term-spectral-sequence">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.five-term-spectral-sequence.html">谱序列的五项正合列</a><span class="an-en" lang="en">Five-term exact sequence of a spectral sequence</span><code>prop.five-term-spectral-sequence</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>第一象限谱序列 <span class="mx">$E^{p,q}_{2} \implies H^{p+q}$</span> 给出<strong>五项正合列</strong></p><div class="mx mx-d">$$0 \longrightarrow E^{1,0}_{2} \longrightarrow H^{1} \longrightarrow E^{0,1}_{2} \xrightarrow{\ d_{2}\ } E^{2,0}_{2} \longrightarrow H^{2}.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.spectral-degenerate-row.html">谱序列的退化行</a> <a class="pf" href="../proofs/imp-link.degrow-fiveterm.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.spectral-sequence.html">谱序列</a></p>
+</li>
+<li class="an" id="thm.exact-couple-spectral">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.exact-couple-spectral.html">正合偶给出谱序列</a><span class="an-en" lang="en">Exact couples give spectral sequences</span><code>thm.exact-couple-spectral</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(D, E, i, j, k)$</span> 是双分次正合偶，<span class="mx">$i, j, k$</span> 的双次数分别是 <span class="mx">$(-1, 1)$</span>、<span class="mx">$(0, 0)$</span>、<span class="mx">$(1, 0)$</span>。令 <span class="mx">$E_{1} := E$</span>，并递推地取导出偶：<span class="mx">$E_{r+1} := H(E_{r}, d_{r})$</span>、<span class="mx">$d_{r} := j_{r} k_{r}$</span>。则：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.exact-couple.html">正合偶</a> <a class="pf" href="../proofs/imp.exact-couple-spectral.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exact-couple.html">正合偶</a></p>
+</li>
+<li class="an" id="prop.filtered-complex-exact-couple">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.filtered-complex-exact-couple.html">过滤复形给出正合偶</a><span class="an-en" lang="en">A filtered complex gives an exact couple</span><code>prop.filtered-complex-exact-couple</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是带<strong>递降过滤</strong> <span class="mx">$F^{p}K$</span> 的复形（<span class="mx">$d$</span> 保过滤，即 <span class="mx">$d(F^{p}K^{n}) \subseteq F^{p}K^{n+1}$</span>）。对每个 <span class="mx">$p$</span> 有复形的短正合列</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.exact-couple.html">正合偶</a> + <a href="../nodes/thm.exact-couple-spectral.html">正合偶给出谱序列</a> <a class="pf" href="../proofs/imp.filtered-exact-couple.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exact-couple.html">正合偶</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.filt-bicss.html">imp-link.filt-bicss</a> <span class="pf-rel"><a href="../nodes/thm.filtered-complex-spectral.html">过滤复形给出谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.bicomplex-spectral.html">双复形给出谱序列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.degrow-fiveterm.html">imp-link.degrow-fiveterm</a> <span class="pf-rel"><a href="../nodes/prop.spectral-degenerate-row.html">谱序列的退化行</a> <span class="op">⟹</span> <a href="../nodes/prop.five-term-spectral-sequence.html">谱序列的五项正合列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.filteredss-firstpage.html">imp-link.filteredss-firstpage</a> <span class="pf-rel"><a href="../nodes/thm.filtered-complex-spectral.html">过滤复形给出谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.filtered-first-page.html">过滤复形的第一页</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp-link.grothendieck-derivedexact.html">imp-link.grothendieck-derivedexact</a> <span class="pf-rel"><a href="../nodes/cor.grothendieck-spectral.html">Grothendieck 谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.derived-functor-exact-factor.html">正合因子让谱序列退化</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.exact-couple-spectral.html">imp.exact-couple-spectral</a> <span class="pf-rel"><a href="../nodes/def.exact-couple.html">正合偶</a> <span class="op">⟹</span> <a href="../nodes/thm.exact-couple-spectral.html">正合偶给出谱序列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.filtered-exact-couple.html">imp.filtered-exact-couple</a> <span class="pf-rel"><a href="../nodes/def.exact-couple.html">正合偶</a> <span class="op">+</span> <a href="../nodes/thm.exact-couple-spectral.html">正合偶给出谱序列</a> <span class="op">⟹</span> <a href="../nodes/prop.filtered-complex-exact-couple.html">过滤复形给出正合偶</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="hom.cohomology.html">← 同调与正合列</a><a href="./">目录 Atlas</a><a href="hom.sheafcoh.html">层上同调 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

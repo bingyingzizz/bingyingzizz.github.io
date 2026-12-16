@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>递增 的 Jordan 分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：T_F ± F 递增 ⟹ 有界变差函数的 Jordan 分解。(b) 的 (⟸ ) 方向：若 F = G - H （ G 、 H 有界递增），则对任意分划 ∑|F(xj) - F(xj-1)| ≤ ∑|G(xj) - G(xj-1)| + ∑|H(xj) - H(xj-1)| =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.bv-jordan.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续</a><span class="sep">›</span><span aria-current="page">imp.bv-jordan</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.bv-jordan</code></p>
+  <h1><span class="mx">$T_F \pm F$</span> 递增 <span class="mx">$\implies BV$</span> 的 Jordan 分解</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.variation-monotone.html">T_F ± F 递增</a> <span class="op">⟹</span> <a href="../nodes/thm.bv-jordan.html">有界变差函数的 Jordan 分解</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.variation-monotone.html">T_F ± F 递增</a> <span class="an-en" lang="en">Total variation plus and minus the function is increasing</span> <code>lem.variation-monotone</code>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是<strong>实值</strong>有界变差函数。则 <span class="mx">$T_F + F$</span> 与 <span class="mx">$T_F - F$</span> 都是<strong>递增</strong>函数，即</p><div class="mx mx-d">$$x &lt; y \implies T_F(y)+F(y) \ge T_F(x)+F(x),\qquad T_F(y)-F(y) \ge T_F(x)-F(x) .$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bv-jordan.html">有界变差函数的 Jordan 分解</a> <span class="an-en" lang="en">Jordan decomposition of a function of bounded variation</span> <code>thm.bv-jordan</code>
+  <div class="an-stm"><p><strong>(a)</strong> 若 <span class="mx">$F$</span> 的实部与虚部都是 <span class="mx">$BV$</span>，则 <span class="mx">$F \in BV$</span>；反之亦然：</p><p><span class="mx">$F \in BV \iff \operatorname{Re} F \in BV$</span> <strong>且</strong> <span class="mx">$\operatorname{Im} F \in BV$</span>。</p><p><strong>(b)</strong> 设 <span class="mx">$F : \mathbb{R} \to \mathbb{R}$</span>。则 <span class="mx">$F \in BV$</span> 当且仅当它可以写成两个有界递增函数之差：</p><p><span class="mx">$F \in BV \iff F = G - H$</span>，其中 <span class="mx">$G, H$</span> <strong>都是有界递增函数</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(b) 的 <span class="mx">$(\Longleftarrow )$</span> 方向</strong>：若 <span class="mx">$F = G - H$</span>（<span class="mx">$G$</span>、<span class="mx">$H$</span> 有界递增），则对任意分划</p><div class="mx mx-d">$$\sum|F(x_j) - F(x_{j-1})| \le \sum|G(x_j) - G(x_{j-1})| + \sum|H(x_j) - H(x_{j-1})| = (G(x) - G(-\infty)) + (H(x) - H(-\infty))$$</div><p>（递增函数的相邻差非负，可以直接去绝对值。）于是 <span class="mx">$T_F(x) \le (G+H)(x) - (G+H)(-\infty) &lt; \infty$</span>，<span class="mx">$F \in BV$</span>。</p><p><strong>(b) 的 <span class="mx">$(\implies )$</span> 方向</strong>：由<strong>引理</strong>，<span class="mx">$T_F + F$</span> 与 <span class="mx">$T_F - F$</span> 都递增；它们有界（因为 <span class="mx">$F \in BV$</span> 且 <span class="mx">$F$</span> 有界）。令</p><div class="mx mx-d">$$G := (1/2)(T_F + F), \quad  H := (1/2)(T_F - F)$$</div><p>则 <span class="mx">$G$</span>、<span class="mx">$H$</span> 有界递增，且</p><div class="mx mx-d">$$G - H = (1/2)(T_F + F) - (1/2)(T_F - F) = F$$</div><p>∎</p><p><strong>(a)</strong>：把实部虚部分开即可（<span class="mx">$|\operatorname{Re} F| \le |F|$</span>、<span class="mx">$|F| \le |\operatorname{Re} F| + |\operatorname{Im} F|$</span>，两边夹）。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 这叫「函数版的 Jordan 分解」，与符号测度的 <span class="mx">$\nu = \nu ^{+} - \nu ^{-}$</span> 完全平行 —— 事实上两者通过「测度 <span class="mx">$\leftrightarrow NBV$</span>」的对应是同一件事。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bv-jordan">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.bv-jordan.html#e-imp.bv-jordan">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.bv.html#proofs">有界变差与绝对连续 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bv-jordan.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

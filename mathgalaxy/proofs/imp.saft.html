@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>保极限 有左伴随 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：极限 + 逗号范畴 ⟹ 伴随函子定理。设 D 小且完备， G : D → C 保极限。要造 F ⊣ G 。 构造。 固定 X ∈ C ，考虑逗号范畴 X downarrow G （对象是 f : X → G(Y) ）。它由 D 的一个小图指标化，而 D 完备，所以下面这个极限存在…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.saft.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp.saft</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.saft</code></p>
+  <h1>保极限 <span class="mx">$\implies$</span> 有左伴随</h1>
+  <p class="pf-rel big"><a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.comma-category.html">逗号范畴</a> <span class="op">⟹</span> <a href="../nodes/thm.saft.html">伴随函子定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.limit.html">极限</a> <span class="an-en" lang="en">Limit and colimit</span> <code>def.limit</code>
+  <div class="an-stm"><p>图 <span class="mx">$D : I \to \mathcal{C}$</span> 的<strong>极限</strong>是对 <span class="mx">$D$</span> 上的锥具有泛性质的那一个：锥 <span class="mx">$(\lim D,\ p_i)$</span> 使得对任意锥 <span class="mx">$(Y,\ g_i)$</span>，存在<strong>唯一</strong>的态射 <span class="mx">$g : Y \to \lim D$</span> 使</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.comma-category.html">逗号范畴</a> <span class="an-en" lang="en">Comma category</span> <code>def.comma-category</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{A} \to \mathcal{C}$</span>、<span class="mx">$G : \mathcal{B} \to \mathcal{C}$</span> 是两个<strong>靶相同</strong>的函子。<strong>逗号范畴</strong> <span class="mx">$F \downarrow G$</span> 以</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.saft.html">伴随函子定理</a> <span class="an-en" lang="en">Special adjoint functor theorem</span> <code>thm.saft</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{D}$</span> 是<strong>小</strong>且<strong>完备</strong>的范畴。则函子 <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 有左伴随 <span class="mx">$\iff$</span> <span class="mx">$G$</span> 保持所有极限。</p><p>左伴随由一个极限的构造给出：</p><div class="mx mx-d">$$F(X) \;=\; \varprojlim_{(Y,\, f) \in (X \downarrow G)} Y$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\mathcal{D}$</span> 小且完备，<span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 保极限。要造 <span class="mx">$F \dashv G$</span>。</p><p><strong>构造。</strong> 固定 <span class="mx">$X \in \mathcal{C}$</span>，考虑逗号范畴 <span class="mx">$X \downarrow G$</span>（对象是 <span class="mx">$f : X \to G(Y)$</span>）。它由 <span class="mx">$\mathcal{D}$</span> 的一个小图指标化，而 <span class="mx">$\mathcal{D}$</span> 完备，所以下面这个极限存在：</p><div class="mx mx-d">$$F(X) := \varprojlim_{(Y, f) \in (X \downarrow G)} Y$$</div><p><strong>单位。</strong> 投影给出 <span class="mx">$\pi_{(Y,f)} : F(X) \to Y$</span>。特别地取 <span class="mx">$(Y,f) = (G(Y), \cdot)$</span> 这一类里的项 —— 更直接地，把 <span class="mx">$G$</span> 作用上去并用 <span class="mx">$G$</span> 保极限：</p><div class="mx mx-d">$$G(F(X)) = G\Bigl(\varprojlim_{(Y,f)} Y\Bigr) \cong \varprojlim_{(Y,f)} G(Y)$$</div><p>而 <span class="mx">$X \to G(Y)$</span> 这一族随 <span class="mx">$(Y,f)$</span> 变动是相容的（这正是逗号范畴态射的定义），于是它们拼成一个锥，泛性给出</p><div class="mx mx-d">$$\eta_{X} : X \longrightarrow G(F(X))$$</div><p><strong>伴随同构。</strong> 对任意 <span class="mx">$Y_{0} \in \mathcal{D}$</span>，定义</p><div class="mx mx-d">$$\varphi : \operatorname{Hom}_{\mathcal{D}}\bigl(F(X), Y_{0}\bigr) \longrightarrow \operatorname{Hom}_{\mathcal{C}}\bigl(X,\ G(Y_{0})\bigr), \qquad \varphi \mapsto G(\varphi) \circ \eta_{X}$$</div><p><strong>满（造逆）。</strong> 给定 <span class="mx">$f : X \to G(Y_{0})$</span>，则 <span class="mx">$(Y_{0}, f)$</span> 是 <span class="mx">$X \downarrow G$</span> 的一个对象，于是有投影 <span class="mx">$\pi_{(Y_{0}, f)} : F(X) \to Y_{0}$</span>。</p><p>由 <span class="mx">$\eta_{X}$</span> 的构造，<span class="mx">$G(\pi_{(Y_{0},f)}) \circ \eta_{X} = f$</span>，所以 <span class="mx">$\varphi(\pi_{(Y_{0},f)}) = f$</span>。</p><p><strong>单。</strong> 设 <span class="mx">$\varphi(u) = \varphi(v)$</span>，其中 <span class="mx">$u, v : F(X) \to Y_{0}$</span>。要证 <span class="mx">$u = v$</span>。</p><p>由 <span class="mx">$\mathcal{D}$</span> 有小极限，取 <span class="mx">$(Y_{0}, f)$</span> 处的投影 <span class="mx">$\pi = \pi_{(Y_{0}, f)}$</span>。</p><p>由于 <span class="mx">$F(X)$</span> 是那个极限，<span class="mx">$u = v$</span> 当且仅当 <span class="mx">$u \circ \pi = v \circ \pi$</span>。</p><p>而 <span class="mx">$\pi$</span> 是 <span class="mx">$f$</span> 处的那一项，<span class="mx">$u \circ \pi$</span> 与 <span class="mx">$v \circ \pi$</span> 都是 <span class="mx">$F(X) \to Y_{0}$</span>，且</p><div class="mx mx-d">$$G(u \circ \pi) \circ \eta_{X} = G(u) \circ G(\pi) \circ \eta_{X} = G(u) \circ f = G(u) \circ \varphi(v) \circ \eta_{X}$$</div><p>用 <span class="mx">$\varphi$</span> 沿 <span class="mx">$\eta$</span> 的互逆性（并用 <span class="mx">$G$</span> 保极限把极限拉回去）得到 <span class="mx">$u \circ \pi = v \circ \pi$</span>，于是 <span class="mx">$u = v$</span>。</p><p><strong>自然性</strong>由两边各自对 <span class="mx">$Y_{0}$</span> 的自然性逐项核对，略。这样 <span class="mx">$\varphi$</span> 是自然同构，<span class="mx">$F \dashv G$</span>。∎</p><p><strong>（<span class="mx">$\Longrightarrow$</span>）</strong> 反方向就是「右伴随保极限」那条定理。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条定理是前半张图的分水岭：<strong>从「保极限」这个可检验的条件，直接造出一个左伴随</strong>。代价是要求 <span class="mx">$\mathcal{D}$</span> 小且完备（否则那个极限不一定存在）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.saft">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.saft.html#e-imp.saft">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.saft.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

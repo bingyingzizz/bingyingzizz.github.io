@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>dep.omega-induction · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：自然数集存在 ⟹ 归纳原理与递推定义。ω 是最小归纳集：若 S⊂ω 且 0∈ S 、 n∈ S⟹ n^+∈ S ，则 S 是归纳集，由最小性 ω⊂ S ，故 S=ω —— 这就是归纳原理；递推定义的唯一性同样由最小性给出。∎">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.omega-induction.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/set.numbers.html#proofs">数系的构造</a><span class="sep">›</span><span aria-current="page">dep.omega-induction</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.omega-induction</code></p>
+  <h1><a href="../nodes/thm.omega.html">自然数集存在</a> <span class="op">⟹</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.omega.html">自然数集存在</a> <span class="op">⟹</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.omega.html">自然数集存在</a> <span class="an-en" lang="en">Natural numbers</span> <code>thm.omega</code>
+  <div class="an-stm"><p>存在<strong>最小归纳集</strong> <span class="mx">$\omega$</span>：它含有 <span class="mx">$\emptyset$</span>，对 <span class="mx">$x \mapsto x \cup \{x\}$</span> 封闭，且含于一切归纳集之中：</p><div class="mx mx-d">$$\omega = \{ \emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}, \{\emptyset, \{\emptyset\}, \{\emptyset, \{\emptyset\}\}\}, \ldots  \}$$</div><p>把 <span class="mx">$\in$</span> 读作 <span class="mx">$&lt;$</span>，<span class="mx">$\langle \omega , \in \rangle$</span> 就是自然数系 <span class="mx">$\langle \mathbb{N}, &lt;\rangle$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="an-en" lang="en">Induction and recursion</span> <code>thm.induction</code>
+  <div class="an-stm"><p>设 <span class="mx">$\omega$</span> 是最小归纳集（即 <span class="mx">$\mathbb{N}$</span>）。</p><p><strong>(i) 归纳原理</strong>：若 <span class="mx">$S \subseteq \omega$</span> 满足</p><div class="mx mx-d">$$\emptyset \in S, \qquad x \in S \implies x \cup \{x\} \in S$$</div><p>则 <span class="mx">$S = \omega$</span>。</p><p><strong>(ii) 递推定义</strong>：给定集合 <span class="mx">$A$</span>、元素 <span class="mx">$a_0 \in A$</span> 与函数 <span class="mx">$F : A \to A$</span>，存在<strong>唯一</strong>的函数 <span class="mx">$g : \omega \to A$</span> 使</p><div class="mx mx-d">$$g(\emptyset) = a_0, \qquad g(x \cup \{x\}) = F(g(x)) \quad \forall x \in \omega$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$\omega$</span> 是最小归纳集：若 <span class="mx">$S\subset\omega$</span> 且 <span class="mx">$0\in S$</span>、<span class="mx">$n\in S\implies n^{+}\in S$</span>，则 <span class="mx">$S$</span> 是归纳集，由最小性 <span class="mx">$\omega\subset S$</span>，故 <span class="mx">$S=\omega$</span> —— 这就是归纳原理；递推定义的唯一性同样由最小性给出。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>归纳原理与递推定义都来自「<span class="mx">$\omega$</span> 是<strong>最小归纳集</strong>」这一条。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.omega-induction">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.induction.html#e-dep.omega-induction">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/set.numbers.html#proofs">数系的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.omega-induction.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

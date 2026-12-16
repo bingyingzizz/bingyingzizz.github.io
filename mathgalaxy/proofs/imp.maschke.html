@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.maschke · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有限群表示 + 半单表示 + 商表示 ⟹ Maschke 定理。设 W⊆ V 是子表示。取线性投影 p:V→ W （存在，因 W 是子空间），定义 bar p(v)=frac1|G|∑g∈ Gg p(g^-1v) 。条件 charFnmid|G| 使 frac1|G|∈ F 。对…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.maschke.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.representation.html#proofs">群与代数表示</a><span class="sep">›</span><span aria-current="page">imp.maschke</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.maschke</code></p>
+  <h1><a href="../nodes/def.group-representation.html">有限群表示</a> <span class="op">+</span> <a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/def.quotient-representation.html">商表示</a> <span class="op">⟹</span> <a href="../nodes/thm.maschke.html">Maschke 定理</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.group-representation.html">有限群表示</a> <span class="op">+</span> <a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="op">+</span> <a href="../nodes/def.quotient-representation.html">商表示</a> <span class="op">⟹</span> <a href="../nodes/thm.maschke.html">Maschke 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-representation.html">有限群表示</a> <span class="an-en" lang="en">Representation of a Finite Group</span> <code>def.group-representation</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群。<span class="mx">$G$</span> 在 <span class="mx">$F$</span> 上的表示是一对 <span class="mx">$(V,\rho)$</span>，其中 <span class="mx">$V$</span> 是 <span class="mx">$F$</span>-向量空间，<span class="mx">$\rho:G\to GL(V)$</span> 是群同态。它等价于 <span class="mx">$V$</span> 上的含幺左 <span class="mx">$F[G]$</span>-模结构；因此 <span class="mx">$G$</span> 的表示与群代数 <span class="mx">$F[G]$</span> 的含幺表示相同。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.semisimple-representation.html">半单表示</a> <span class="an-en" lang="en">Semisimple Representation</span> <code>def.semisimple-representation</code>
+  <div class="an-stm"><p><span class="mx">$A$</span> 的表示 <span class="mx">$V$</span> 称为半单（完全可约），若它是若干不可约子表示的直和。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.quotient-representation.html">商表示</a> <span class="an-en" lang="en">Quotient Representation</span> <code>def.quotient-representation</code>
+  <div class="an-stm"><p>若 <span class="mx">$W\subseteq V$</span> 是子表示，商空间 <span class="mx">$V/W$</span> 上有良定义的表示作用 <span class="mx">$a(v+W)=av+W$</span>；商映射 <span class="mx">$V\to V/W$</span> 是 <span class="mx">$A$</span>-线性的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.maschke.html">Maschke 定理</a> <span class="an-en" lang="en">Maschke theorem</span> <code>thm.maschke</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$F$</span> 是域且 <span class="mx">$\operatorname{char}F\nmid|G|$</span>。则群代数 <span class="mx">$F[G]$</span> 半单；等价地，<span class="mx">$G$</span> 的每个有限维表示都半单（完全可约）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$W\subseteq V$</span> 是子表示。取线性投影 <span class="mx">$p:V\to W$</span>（存在，因 <span class="mx">$W$</span> 是子空间），定义 <span class="mx">$\bar p(v)=\frac1{|G|}\sum_{g\in G}g\,p(g^{-1}v)$</span>。条件 <span class="mx">$\operatorname{char}F\nmid|G|$</span> 使 <span class="mx">$\frac1{|G|}\in F$</span>。对 <span class="mx">$h\in G$</span>，<span class="mx">$\bar p(hv)=\frac1{|G|}\sum_g g p(g^{-1}hv)=\frac1{|G|}\sum_{g'}hg'p(g'^{-1}v)=h\bar p(v)$</span>，故 <span class="mx">$\bar p$</span> 是 <span class="mx">$G$</span>-等变。又 <span class="mx">$w\in W$</span> 时 <span class="mx">$g^{-1}w\in W$</span>，<span class="mx">$p(g^{-1}w)=g^{-1}w$</span>，故 <span class="mx">$\bar p(w)=w$</span>。于是 <span class="mx">$\bar p$</span> 是到 <span class="mx">$W$</span> 的等变投影，<span class="mx">$V=W\oplus\ker\bar p$</span>。对每个子表示如此分裂即得完全可约。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.maschke">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.maschke.html#e-imp.maschke">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.representation.html#proofs">群与代数表示 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.maschke.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

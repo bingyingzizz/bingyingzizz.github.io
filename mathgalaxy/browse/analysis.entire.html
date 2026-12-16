@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>解析延拓与整函数（Analytic Continuation and Entire Functions）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="解析延拓与整函数 / Analytic Continuation and Entire Functions：11 个概念。回答「一个函数能被推多远、整函数能长成什么样」：函数元素与沿曲线的延拓 → 单值性定理 → Schwarz 反射 → Runge 逼近；再用量增长的阶与 Jensen 公式把零点数压住，造出…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.entire.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#complex">复变函数</a><span class="sep">›</span><span aria-current="page">解析延拓与整函数</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3E7FB8">
+  <p class="eyebrow">复变函数 · Complex Analysis · 星团 cluster</p>
+  <h1>解析延拓与整函数 <span lang="en">Analytic Continuation and Entire Functions</span></h1>
+  <p class="lede">回答「一个函数能被推多远、整函数能长成什么样」：函数元素与沿曲线的延拓 → 单值性定理 → Schwarz 反射 → Runge 逼近；再用量增长的阶与 Jensen 公式把零点数压住，造出 Weierstrass 乘积与 Hadamard 分解，最后落到 Picard 两个定理。</p>
+  <p class="at-meta"><code>analysis.entire</code> · 11 个概念 concepts · 11 个证明页 proof pages ·
+    <a href="../#c=analysis.entire">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.elementary-factor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.elementary-factor.html">Weierstrass 初等因子</a><span class="an-en" lang="en">Weierstrass elementary factors</span><code>def.elementary-factor</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>对整数 <span class="mx">$p \ge 0$</span> 定义<strong>初等因子</strong></p><div class="mx mx-d">$$E_{p}(z) := \begin{cases} 1 - z, &amp; p = 0,\\ (1 - z)\exp\left(z + \frac{z^{2}}{2} + \cdots + \frac{z^{p}}{p}\right), &amp; p \ge 1.\end{cases}$$</div><p>关键性质：<span class="mx">$E_{p}$</span> 是整函数，<span class="mx">$E_{p}(0) = 1$</span>，它<strong>唯一的零点</strong>是 <span class="mx">$z = 1$</span>；并且当 <span class="mx">$p$</span> 越大，<span class="mx">$E_{p}(z)$</span> 在 <span class="mx">$|z| \le 1$</span> 上越接近 <span class="mx">$1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.complex-elementary.html">复数初等函数</a> <a class="pf" href="../proofs/e27.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.weierstrass-product">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.weierstrass-product.html">Weierstrass 乘积定理</a><span class="an-en" lang="en">Weierstrass product theorem</span><code>thm.weierstrass-product</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\{a_{n}\}$</span> 是 <span class="mx">$\mathbb{C}$</span> 中一列趋于 <span class="mx">$\infty$</span> 的点（可重复，重复次数 = 零点重数）。则存在整函数 <span class="mx">$f$</span> 使它的零点集<strong>恰好</strong>是 <span class="mx">$\{a_{n}\}$</span>，且可以写成</p><div class="mx mx-d">$$f(z) = z^{m} e^{g(z)} \prod_{n=1}^{\infty} E_{p_{n}}\left(\frac{z}{a_{n}}\right),$$</div><p>其中 <span class="mx">$m$</span> 是 <span class="mx">$0$</span> 作为零点的重数，<span class="mx">$p_{n}$</span> 是适当选取的非负整数（保证乘积内闭一致收敛）。</p><p>于是：<strong>整函数的零点（连同重数）可以任意指定</strong>，剩下的自由度只是一个「无零点的整函数」<span class="mx">$e^{g}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.elementary-factor.html">Weierstrass 初等因子</a> + <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <a class="pf" href="../proofs/e28.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.elementary-factor.html">Weierstrass 初等因子</a></p>
+</li>
+<li class="an" id="thm.runge">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.runge.html">Runge 逼近定理</a><span class="an-en" lang="en">Runge approximation theorem</span><code>thm.runge</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K \subset \mathbb{C}$</span> 是紧集，<span class="mx">$f$</span> 在 <span class="mx">$K$</span> 的某个邻域上全纯。若 <span class="mx">$\mathbb{C} \setminus K$</span> 连通（即 <span class="mx">$K$</span> 没有洞），则对每个 <span class="mx">$\varepsilon &gt; 0$</span> 存在<strong>多项式</strong> <span class="mx">$p$</span>，使</p><div class="mx mx-d">$$\sup_{z \in K} |f(z) - p(z)| &lt; \varepsilon.$$</div><p>一般情形（<span class="mx">$\mathbb{C}\setminus K$</span> 有洞）：<span class="mx">$f$</span> 可以用<strong>有理函数</strong>逼近，且这些有理函数的极点可以预先指定在 <span class="mx">$\mathbb{C}\setminus K$</span> 的每个连通分支里各取一点。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> + <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <a class="pf" href="../proofs/imp.runge.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.entire-order">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.entire-order.html">整函数的阶与型</a><span class="an-en" lang="en">Order and type of an entire function</span><code>def.entire-order</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 是整函数。它的<strong>阶</strong>定义为</p><div class="mx mx-d">$$\rho := \limsup_{r \to \infty} \frac{\log^{+} \log^{+} M(r)}{\log r},\qquad M(r) := \max_{|z| = r} |f(z)|.$$</div><p>其中 <span class="mx">$\log^{+} x = \max(\log x, 0)$</span>。若 <span class="mx">$0 &lt; \rho &lt; \infty$</span>，再定义<strong>型</strong></p><div class="mx mx-d">$$\sigma := \limsup_{r \to \infty} \frac{\log^{+} M(r)}{r^{\rho}} \in [0, \infty].$$</div><p>例：多项式的阶为 <span class="mx">$0$</span>；<span class="mx">$e^{z}$</span> 的阶为 <span class="mx">$1$</span>、型为 <span class="mx">$1$</span>；<span class="mx">$e^{z^{2}}$</span> 的阶为 <span class="mx">$2$</span>；<span class="mx">$\cos z$</span> 的阶为 <span class="mx">$1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.entire-meromorphic.html">整函数与亚纯函数</a> + <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <a class="pf" href="../proofs/e25.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.jensen">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.jensen.html">Jensen 公式</a><span class="an-en" lang="en">Jensen's formula</span><code>prop.jensen</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$|z| \le R$</span> 上全纯、<span class="mx">$f(0) \ne 0$</span>，零点为 <span class="mx">$z_{1}, \ldots, z_{n}$</span>（按重数计，<span class="mx">$0 &lt; |z_{j}| \le R$</span>）。则</p><div class="mx mx-d">$$\log |f(0)| + \sum_{j=1}^{n} \log \frac{R}{|z_{j}|} = \frac{1}{2\pi}\int_{0}^{2\pi} \log |f(R e^{i\theta})|\,\mathrm{d}\theta.$$</div><p>等价地：零点越多、越靠近原点，右端（边界上的平均对数模）就越大。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> + <a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <a class="pf" href="../proofs/e26.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.analytic-continuation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.analytic-continuation.html">解析延拓</a><span class="an-en" lang="en">Analytical continuation</span><code>def.analytic-continuation</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p><strong>函数元素</strong>是一个二元组 <span class="mx">$(f, D)$</span>：<span class="mx">$D$</span> 是开圆盘，<span class="mx">$f$</span> 在 <span class="mx">$D$</span> 上全纯。</p><p>设 <span class="mx">$\gamma : [0, 1] \to \mathbb{C}$</span> 是曲线，<span class="mx">$\gamma(0)$</span> 是某个元素 <span class="mx">$(f_{0}, D_{0})$</span> 的圆心。<span class="mx">$\gamma$</span> 上的一个<strong>解析延拓链</strong>是一族元素 <span class="mx">$(f_{t}, D_{t})$</span>（<span class="mx">$t \in [0,1]$</span>），满足：</p><ol><li value="1"><span class="mx">$\gamma(t)$</span> 是 <span class="mx">$D_{t}$</span> 的圆心；</li><li value="2">对每个 <span class="mx">$t$</span> 存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$|s - t| &lt; \delta$</span> 时 <span class="mx">$D_{s} \cap D_{t} \ne \emptyset$</span> 且<span class="mx">$f_{s} = f_{t}$</span> 在交集上；</li><li value="3"><span class="mx">$f_{t}$</span> 关于 <span class="mx">$t$</span> 连续（在重叠部分）。</li></ol><p>沿所有从 <span class="mx">$\gamma(0)$</span> 出发的曲线延拓出来的全部元素，把重叠的粘起来，得到的对象叫<strong>完全解析函数</strong>（它一般是一个多值函数，落在 <a class="pn-xlink" data-xlink="def.riemann-surface" href="#" title="def.riemann-surface">Riemann 曲面</a> 那张曲面上）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.taylor-complex.html">全纯函数的 Taylor 展开</a> + <a href="../nodes/thm.identity.html">唯一性定理</a> <a class="pf" href="../proofs/e22.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.monodromy">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.monodromy.html">单值性定理</a><span class="an-en" lang="en">Monodromy theorem</span><code>thm.monodromy</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\Omega \subset \mathbb{C}$</span> 是<strong>单连通</strong>区域，<span class="mx">$(f, D)$</span> 是 <span class="mx">$\Omega$</span> 内某点的函数元素，且 <span class="mx">$f$</span> 能沿 <span class="mx">$\Omega$</span> 中每条曲线解析延拓。则存在 <span class="mx">$\Omega$</span> 上的<strong>单值</strong>全纯函数 <span class="mx">$F$</span>，它在 <span class="mx">$D$</span> 上与 <span class="mx">$f$</span> 相同。</p><p>等价说法：若 <span class="mx">$\gamma_{0}, \gamma_{1}$</span> 是 <span class="mx">$\Omega$</span> 中从同一点出发、终点相同的两条曲线，则在 <span class="mx">$\Omega$</span> 内同伦的它们给出<strong>相同</strong>的延拓终值。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.analytic-continuation.html">解析延拓</a> + <a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <a class="pf" href="../proofs/e23.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.schwarz-reflection">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.schwarz-reflection.html">Schwarz 反射原理</a><span class="an-en" lang="en">Schwarz reflection principle</span><code>thm.schwarz-reflection</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\Omega$</span> 关于实轴对称，<span class="mx">$\Omega^{+} = \Omega \cap \{\, \operatorname{Im} z &gt; 0 \,\}$</span>。若 <span class="mx">$f$</span> 在 <span class="mx">$\Omega^{+}$</span> 上全纯、在 <span class="mx">$\Omega \cap \mathbb{R}$</span> 上连续且取<strong>实值</strong>，则 <span class="mx">$f$</span> 能延拓成 <span class="mx">$\Omega$</span> 上的全纯函数 <span class="mx">$F$</span>，且</p><div class="mx mx-d">$$F(\bar z) = \overline{F(z)}.$$</div><p>（把「实轴」换成任意圆弧或直线，结论照着改：对称的两块区域用同一个公式互相反射。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.morera.html">Morera 定理</a> + <a href="../nodes/def.analytic-continuation.html">解析延拓</a> <a class="pf" href="../proofs/e24.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.analytic-continuation.html">解析延拓</a></p>
+</li>
+<li class="an" id="thm.hadamard-factorization">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.hadamard-factorization.html">Hadamard 分解定理</a><span class="an-en" lang="en">Hadamard factorization theorem</span><code>thm.hadamard-factorization</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 是<strong>有限阶</strong> <span class="mx">$\rho$</span> 的整函数，零点为 <span class="mx">$\{a_{n}\}$</span>（按重数计）。则</p><div class="mx mx-d">$$f(z) = z^{m} e^{P(z)} \prod_{n} E_{p}\left(\frac{z}{a_{n}}\right),$$</div><p>其中 <span class="mx">$P$</span> 是次数 <span class="mx">$\le \rho$</span> 的多项式，而 <span class="mx">$p \le \rho$</span> 是<strong>统一</strong>取定的整数（不再像 Weierstrass 那样逐个选）。</p><p>特别地：<span class="mx">$\rho &lt; 1$</span> 时 <span class="mx">$p = 0$</span>，故 <span class="mx">$\sum |a_{n}|^{-1} &lt; \infty$</span>（这不表示零点有限：<span class="mx">$\prod_{n}(1 - z/n^{2})$</span> 的阶为 <span class="mx">$\frac{1}{2}$</span>、仍有无穷多零点）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.weierstrass-product.html">Weierstrass 乘积定理</a> + <a href="../nodes/prop.jensen.html">Jensen 公式</a> + <a href="../nodes/prop.single-valued-branch.html">单值支的存在判据</a> + <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> + <a href="../nodes/lem.schwarz.html">Schwarz 引理</a> <a class="pf" href="../proofs/e29.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.picard-little">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.picard-little.html">Picard 小定理</a><span class="an-en" lang="en">Little Picard theorem</span><code>thm.picard-little</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 是整函数且<strong>不是常数</strong>。则 <span class="mx">$f$</span> 取遍 <span class="mx">$\mathbb{C}$</span> 中除<strong>至多一个</strong>点以外的所有值。</p><p>即：存在至多一个 <span class="mx">$w_{0} \in \mathbb{C}$</span>，使得方程 <span class="mx">$f(z) = w$</span> 对每个 <span class="mx">$w \ne w_{0}$</span> 都有解。</p><p>例：<span class="mx">$e^{z}$</span> 漏掉 <span class="mx">$0$</span>（且 <span class="mx">$0$</span> 确实取不到），一个不多不少。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.hadamard-factorization.html">Hadamard 分解定理</a> + <a href="../nodes/thm.liouville.html">Liouville 定理</a> <a class="pf" href="../proofs/e30.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.picard-great">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.picard-great.html">Picard 大定理</a><span class="an-en" lang="en">Great Picard theorem</span><code>thm.picard-great</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$z_{0}$</span> 是 <span class="mx">$f$</span> 的<strong>本性奇点</strong>。则对 <span class="mx">$z_{0}$</span> 的每个去心邻域 <span class="mx">$U$</span>，<span class="mx">$f(U)$</span> 取遍 <span class="mx">$\mathbb{C}$</span> 中除<strong>至多一个</strong>点以外的所有值（且取不到的那个值至多被取到有限次）。</p><p>特别地：Casorati–Weierstrass（<a class="pn-xlink" data-xlink="thm.casorati-weierstrass" href="#" title="thm.casorati-weierstrass">Casorati–Weierstrass 定理</a>）的「稠密」在这里升级成「几乎满」——</p><div class="mx mx-d">$$\#\left(\mathbb{C} \setminus f(U)\right) \le 1.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.picard-little.html">Picard 小定理</a> + <a href="../nodes/thm.casorati-weierstrass.html">Casorati–Weierstrass 定理</a> <a class="pf" href="../proofs/e31.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">11</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/e22.implication.html">e22.implication</a> <span class="pf-rel"><a href="../nodes/thm.taylor-complex.html">全纯函数的 Taylor 展开</a> <span class="op">+</span> <a href="../nodes/thm.identity.html">唯一性定理</a> <span class="op">⟹</span> <a href="../nodes/def.analytic-continuation.html">解析延拓</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e23.implication.html">e23.implication</a> <span class="pf-rel"><a href="../nodes/def.analytic-continuation.html">解析延拓</a> <span class="op">+</span> <a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a> <span class="op">⟹</span> <a href="../nodes/thm.monodromy.html">单值性定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e24.implication.html">e24.implication</a> <span class="pf-rel"><a href="../nodes/thm.morera.html">Morera 定理</a> <span class="op">+</span> <a href="../nodes/def.analytic-continuation.html">解析延拓</a> <span class="op">⟹</span> <a href="../nodes/thm.schwarz-reflection.html">Schwarz 反射原理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.runge.html">imp.runge</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-goursat.html">Cauchy–Goursat 积分定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">⟹</span> <a href="../nodes/thm.runge.html">Runge 逼近定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e25.implication.html">e25.implication</a> <span class="pf-rel"><a href="../nodes/def.entire-meromorphic.html">整函数与亚纯函数</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">⟹</span> <a href="../nodes/def.entire-order.html">整函数的阶与型</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e26.implication.html">e26.implication</a> <span class="pf-rel"><a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> <span class="op">+</span> <a href="../nodes/thm.harmonic-mean-value.html">调和函数的均值性质</a> <span class="op">⟹</span> <a href="../nodes/prop.jensen.html">Jensen 公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e27.implication.html">e27.implication</a> <span class="pf-rel"><a href="../nodes/def.complex-elementary.html">复数初等函数</a> <span class="op">⟹</span> <a href="../nodes/def.elementary-factor.html">Weierstrass 初等因子</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e28.implication.html">e28.implication</a> <span class="pf-rel"><a href="../nodes/def.elementary-factor.html">Weierstrass 初等因子</a> <span class="op">+</span> <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="op">⟹</span> <a href="../nodes/thm.weierstrass-product.html">Weierstrass 乘积定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e29.implication.html">e29.implication</a> <span class="pf-rel"><a href="../nodes/thm.weierstrass-product.html">Weierstrass 乘积定理</a> <span class="op">+</span> <a href="../nodes/prop.jensen.html">Jensen 公式</a> <span class="op">+</span> <a href="../nodes/prop.single-valued-branch.html">单值支的存在判据</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">+</span> <a href="../nodes/lem.schwarz.html">Schwarz 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.hadamard-factorization.html">Hadamard 分解定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e30.implication.html">e30.implication</a> <span class="pf-rel"><a href="../nodes/thm.hadamard-factorization.html">Hadamard 分解定理</a> <span class="op">+</span> <a href="../nodes/thm.liouville.html">Liouville 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.picard-little.html">Picard 小定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e31.implication.html">e31.implication</a> <span class="pf-rel"><a href="../nodes/thm.picard-little.html">Picard 小定理</a> <span class="op">+</span> <a href="../nodes/thm.casorati-weierstrass.html">Casorati–Weierstrass 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.picard-great.html">Picard 大定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.harmonic.html">← 调和函数</a><a href="./">目录 Atlas</a><a href="analysis.topology-app.html">复分析的拓扑应用 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

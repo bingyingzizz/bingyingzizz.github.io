@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分解存在 「乘 」可以沿分解同伦地提升 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Breen–Deligne 分解 ⟹ 分解上乘 p 与 M 上乘 p 同伦。这条不是「分解由它推出」，而是「它是分解本身的性质」，所以前提正是分解的存在性。 分解的每一项是 ℤ· M^s ：乘 p 在两个因子（ ℤ 与 M^s ）上分别作用，得到逐项映射；把它与「在 M 上乘 p…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.bd-resolution-scalar-homotopy.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.ss.html#proofs">Breen–Deligne 谱序列</a><span class="sep">›</span><span aria-current="page">imp.bd-resolution-scalar-homotopy</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.bd-resolution-scalar-homotopy</code></p>
+  <h1>分解存在 <span class="mx">$\implies$</span> 「乘 <span class="mx">$p$</span>」可以沿分解同伦地提升</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> <span class="op">⟹</span> <a href="../nodes/lem.breen-deligne-scalar-homotopy.html">分解上乘 p 与 M 上乘 p 同伦</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.breen-deligne.html">Breen–Deligne 分解</a> <span class="an-en" lang="en">Breen-Deligne</span> <code>thm.breen-deligne</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是拓扑斯中的阿贝尔群（例如 <span class="mx">$M \in \mathrm{CondAb}$</span>）。则存在<strong>自然的左消解</strong></p><div class="mx mx-d">$$F(M)^{\bullet} \twoheadrightarrow M,$$</div><p>其中每一项是「自由阿贝尔群 <span class="mx">$\mathbb{Z} \cdot M^{s}$</span>」的有限直和：</p><div class="mx mx-d">$$F(M)_{n} = \bigoplus_{i=1}^{r_{n}} \mathbb{Z} \cdot M^{s_{n,i}}.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.breen-deligne-scalar-homotopy.html">分解上乘 p 与 M 上乘 p 同伦</a> <span class="an-en" lang="en">Scalar homotopy</span> <code>lem.breen-deligne-scalar-homotopy</code>
+  <div class="an-stm"><p>设 <span class="mx">$F(M)^{\bullet} \twoheadrightarrow M$</span> 是 Breen–Deligne 分解，<span class="mx">$p$</span> 是整数。则「在 <span class="mx">$F(M)^{\bullet}$</span> 上逐项乘 <span class="mx">$p$</span>」与「在 <span class="mx">$M$</span> 上乘 <span class="mx">$p$</span> 再沿分解提升」所诱导的映射 <span class="mx">$[p]$</span> 是<strong>自然同伦</strong>的。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>这条<strong>不是</strong>「分解由它推出」，而是「它是分解本身的性质」，所以前提正是分解的存在性。</p><p>分解的每一项是 <span class="mx">$\mathbb{Z}\cdot M^{s}$</span>：乘 <span class="mx">$p$</span> 在两个因子（<span class="mx">$\mathbb{Z}$</span> 与 <span class="mx">$M^{s}$</span>）上分别作用，得到逐项映射；把它与「在 <span class="mx">$M$</span> 上乘 <span class="mx">$p$</span> 再沿 <span class="mx">$\twoheadrightarrow$</span> 提升」相比，两者的差是 <span class="mx">$\mathbb{Z}\cdot M^{s} \to M$</span> 的零伦映射 —— 逐项构造同伦即可（分解的标准构造里这一步是显式给出的）。</p><p>⚠ 本图未收 Breen–Deligne 分解的完整构造（<a class="pn-xlink" data-xlink="thm.breen-deligne" href="#" title="thm.breen-deligne">Breen–Deligne 分解</a> 的证明本身是骨架），所以这条同伦也只到「构造上逐项验证」这个程度。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.bd-resolution-scalar-homotopy">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.breen-deligne-scalar-homotopy.html#e-imp.bd-resolution-scalar-homotopy">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.ss.html#proofs">Breen–Deligne 谱序列 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.bd-resolution-scalar-homotopy.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baire 开子集是 Baire · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Baire 纲定理 ⟹ Baire 的开子集是 Baire。设 On 在 Ω 中稠密开，写 On = Ω ∩ On' （ On' 在 X 中开）。 断言 On' ∪ Ω^c 在 X 中稠密：任取非空开 U ，若 U ∩ Ω = ∅ 则 U ⊆ Ω^c ； 否则 U ∩ Ω 是 Ω…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-baire-opensubset.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">imp.fa-baire-opensubset</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-baire-opensubset</code></p>
+  <h1>Baire <span class="mx">$\implies$</span> 开子集是 Baire</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="op">⟹</span> <a href="../nodes/thm.baire-open-subset.html">Baire 的开子集是 Baire</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="an-en" lang="en">Baire category theorem</span> <code>thm.baire</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是完备度量空间（或局部紧 Hausdorff 空间）。则可数个稠密开集之交仍<strong>稠密</strong>。等价地：</p><ol><li value="1">可数个无处稠密闭集之并的内部为空；</li><li value="2">每个非空开集都是<strong>第二纲</strong>的。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.baire-open-subset.html">Baire 的开子集是 Baire</a> <span class="an-en" lang="en">Open subsets of Baire spaces are Baire</span> <code>thm.baire-open-subset</code>
+  <div class="an-stm"><p><span class="mx">$X$</span> Baire、<span class="mx">$\Omega \subseteq X$</span> 开 <span class="mx">$\implies$</span> <span class="mx">$\Omega$</span>（带子空间拓扑）是 Baire 空间。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$O_n$</span> 在 <span class="mx">$\Omega$</span> 中稠密开，写 <span class="mx">$O_n = \Omega \cap O_n'$</span>（<span class="mx">$O_n'$</span> 在 <span class="mx">$X$</span> 中开）。 断言 <span class="mx">$O_n' \cup \Omega^c$</span> 在 <span class="mx">$X$</span> 中稠密：任取非空开 <span class="mx">$U$</span>，若 <span class="mx">$U \cap \Omega = \emptyset$</span> 则 <span class="mx">$U \subseteq \Omega^c$</span>；</p><p>否则 <span class="mx">$U \cap \Omega$</span> 是 <span class="mx">$\Omega$</span> 中非空开，与 <span class="mx">$O_n$</span> 稠密故交非空，于是 <span class="mx">$U \cap O_n' \ne \emptyset$</span>。 由 Baire，<span class="mx">$\bigcap_n (O_n' \cup \Omega^c)$</span> 在 <span class="mx">$X$</span> 稠密。</p><p>任取 <span class="mx">$\Omega$</span> 中非空开 <span class="mx">$V$</span>，它与该稠密集相交，交点必在 <span class="mx">$\Omega$</span> 里，故它属于每个 <span class="mx">$O_n' \cap \Omega = O_n$</span>。</p><p>于是 <span class="mx">$\bigcap_n O_n$</span> 与 <span class="mx">$V$</span> 相交。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>讲义里只写了「<span class="mx">$O_n' := O_n \cup \Omega^c$</span> 在 <span class="mx">$X$</span> 稠密」，剩下就是这个补集论证。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-baire-opensubset">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.baire-open-subset.html#e-imp.fa-baire-opensubset">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-baire-opensubset.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

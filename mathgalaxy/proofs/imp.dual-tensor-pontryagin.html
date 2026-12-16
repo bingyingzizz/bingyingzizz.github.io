@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>在导出层等于降一次数 Pontryagin 对偶能写成 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：离散对偶的导出 Hom 与导出张量 ⟹ Pontryagin 对偶的导出 Hom 刻画。RHomℤ(-, T) 把离散群送到它自己的 [-1] （上一条边）。把这个当定义/刻画用：局部紧阿贝尔群 M 的对偶 M^∨ 就写成 RHomℤ(M, T) ；紧与 Banach 两种特殊情形…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.dual-tensor-pontryagin.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算</a><span class="sep">›</span><span aria-current="page">imp.dual-tensor-pontryagin</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.dual-tensor-pontryagin</code></p>
+  <h1><span class="mx">$T$</span> 在导出层等于降一次数 <span class="mx">$\implies$</span> Pontryagin 对偶能写成 <span class="mx">$\operatorname{RHom}$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/prop.rhom-dual-tensor.html">离散对偶的导出 Hom 与导出张量</a> <span class="op">⟹</span> <a href="../nodes/prop.dual-rhom-characterization.html">Pontryagin 对偶的导出 Hom 刻画</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.rhom-dual-tensor.html">离散对偶的导出 Hom 与导出张量</a> <span class="an-en" lang="en">Derived Hom of the Discrete Dual and Derived Tensor</span> <code>prop.rhom-dual-tensor</code>
+  <div class="an-stm"><p>设 <span class="mx">$M, N$</span> 是<strong>离散</strong>阿贝尔群，<span class="mx">$T = \mathbb{R}/\mathbb{Z}$</span>。则</p><div class="mx mx-d">$$\operatorname{RHom}_{\mathbb{Z}}\bigl(\operatorname{RHom}_{\mathbb{Z}}(M, T),\ N\bigr) \cong M \otimes^{\mathbf{L}}_{\mathbb{Z}} N[-1].$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.dual-rhom-characterization.html">Pontryagin 对偶的导出 Hom 刻画</a> <span class="an-en" lang="en">Pontryagin Dual as a Derived Hom</span> <code>prop.dual-rhom-characterization</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>局部紧 Hausdorff 阿贝尔群</strong>，<span class="mx">$M^{\vee}$</span> 是它的 Pontryagin 对偶。则</p><ul><li>一般地 <span class="mx">$M^{\vee} \cong \operatorname{RHom}_{\mathbb{Z}}(M, T)$</span>；</li><li>若 <span class="mx">$M$</span> <strong>紧</strong>，则 <span class="mx">$M^{\vee} \cong \operatorname{RHom}_{\mathbb{Z}}(M, \mathbb{Z})[1]$</span>；</li><li>若 <span class="mx">$M$</span> 是（有限维实）<strong>Banach 空间</strong>，则 <span class="mx">$M^{\vee} \cong \operatorname{RHom}_{\mathbb{Z}}(M, \mathbb{R})$</span>。</li></ul><p>其中 <span class="mx">$T = \mathbb{R}/\mathbb{Z}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(-,\,T)$</span> 把离散群送到它自己的 <span class="mx">$[-1]$</span>（上一条边）。把这个当定义/刻画用：局部紧阿贝尔群 <span class="mx">$M$</span> 的对偶 <span class="mx">$M^{\vee}$</span> 就写成 <span class="mx">$\operatorname{RHom}_{\mathbb{Z}}(M,\,T)$</span>；紧与 Banach 两种特殊情形再由靶的选取不同（<span class="mx">$\mathbb{Z}$</span> 与 <span class="mx">$\mathbb{R}$</span>）各偏一位。</p><p>⭐ 这也是「为什么对偶函子要放进导出范畴」的原因：只有在导出层，<span class="mx">$\operatorname{RHom}(-,\,T)$</span> 才是一个<strong>统一的</strong>写法。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dual-tensor-pontryagin">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.dual-rhom-characterization.html#e-imp.dual-tensor-pontryagin">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dual-tensor-pontryagin.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

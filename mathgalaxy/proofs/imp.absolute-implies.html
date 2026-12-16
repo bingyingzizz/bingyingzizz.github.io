@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实数 Cauchy 准则与复级数的分量比较 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：级数的 Cauchy 准则 + 三角不等式 + 比较判别法 + 模长的三角不等式 + 极限的四则运算与保序性 ⟹ 绝对收敛 ⟹ 收敛。实数情形。 设 (an) 为实数列且 ∑ |an| 收敛。由级数的 Cauchy 准则，给定 ε 0 存在 N 使 n m ≥ N 时 ∑k=m+1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.absolute-implies.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.series.html#proofs">数项级数的敛散性</a><span class="sep">›</span><span aria-current="page">imp.absolute-implies</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.absolute-implies</code></p>
+  <h1>实数 Cauchy 准则与复级数的分量比较</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <span class="op">+</span> <a href="../nodes/thm.triangle.html">三角不等式</a> <span class="op">+</span> <a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">+</span> <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">5</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-criterion-series.html">级数的 Cauchy 准则</a> <span class="an-en" lang="en">Cauchy criterion for series</span> <code>thm.cauchy-criterion-series</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{a_n\} \subseteq \mathbb{R}$</span>，<span class="mx">$s_N := \sum_{n=1}^{N} a_n$</span>。则 <span class="mx">$\sum a_n$</span> 收敛，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall n &gt; m \ge N :\ \Bigl| \sum_{k=m+1}^{n} a_k \Bigr| &lt; \varepsilon$$</div><p><strong>必要条件</strong>：<span class="mx">$\sum a_n$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$a_n \to 0$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.triangle.html">三角不等式</a> <span class="an-en" lang="en">Triangle inequality</span> <code>thm.triangle</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是有序域（如 <span class="mx">$\mathbb{Q}$</span>、<span class="mx">$\mathbb{R}$</span>），<span class="mx">$x, y \in K$</span>。则</p><div class="mx mx-d">$$|x + y| \le |x| + |y|$$</div><p>并且由此得到两个常用的变形：</p><div class="mx mx-d">$$\big| |x| - |y| \big| \le |x - y|, \qquad |x_1 + x_2 + \cdots + x_n| \le |x_1| + |x_2| + \cdots + |x_n|$$</div><p>（后者由前者对 <span class="mx">$n$</span> 归纳。）</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="an-en" lang="en">Comparison test</span> <code>thm.comparison-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$0 \le a_n \le b_n$</span> 对充分大的 <span class="mx">$n$</span> 成立。则</p><ul><li><span class="mx">$\sum b_n$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$\sum a_n$</span> 收敛；</li><li><span class="mx">$\sum a_n$</span> 发散 <span class="mx">$\implies$</span> <span class="mx">$\sum b_n$</span> 发散。</li></ul><p><strong>极限形式</strong>：若 <span class="mx">$a_n, b_n &gt; 0$</span> 且 <span class="mx">$\dfrac{a_n}{b_n} \to L$</span>，则 <span class="mx">$L \in (0, +\infty)$</span> 时两者<strong>同敛散</strong>；<span class="mx">$L = 0$</span> 时由 <span class="mx">$\sum b_n$</span> 收敛推出 <span class="mx">$\sum a_n$</span> 收敛。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a> <span class="an-en" lang="en">Triangle Inequality for Moduli</span> <code>prop.complex-triangle</code>
+  <div class="an-stm"><p><strong>白话</strong>：和的模不超过模的和；取等号的唯一情形是这些复数「方向一致」。</p><p>对任意 <span class="mx">$z_1, \cdots, z_n \in \mathbb{C}$</span>，</p><div class="mx mx-d">$$\left| \sum_{k=1}^{n} z_k \right| \le \sum_{k=1}^{n} |z_k|.$$</div><p>等号成立当且仅当：非零的那些 <span class="mx">$z_k$</span> 有<strong>相同的辐角</strong>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="an-en" lang="en">Arithmetic of limits and preservation of order</span> <code>prop.limit-arithmetic</code>
+  <div class="an-stm"><p>设 <span class="mx">$x_n \to x$</span>、<span class="mx">$y_n \to y$</span>（有限），<span class="mx">$c \in \mathbb{R}$</span>。则</p><ul><li><span class="mx">$x_n \pm y_n \to x \pm y$</span>，<span class="mx">$c\,x_n \to c\,x$</span>，<span class="mx">$x_n y_n \to xy$</span>；</li><li>若 <span class="mx">$y \ne 0$</span>，则当 <span class="mx">$n$</span> 充分大时 <span class="mx">$y_n \ne 0$</span>，且 <span class="mx">$x_n / y_n \to x / y$</span>；</li><li><span class="mx">$|x_n| \to |x|$</span>；</li><li><strong>保序性</strong>：若存在 <span class="mx">$N_0$</span> 使 <span class="mx">$n \ge N_0$</span> 时 <span class="mx">$x_n \le y_n$</span>，则 <span class="mx">$x \le y$</span>。</li></ul><p>函数版逐字照搬（把「存在 <span class="mx">$N$</span>」换成「存在 <span class="mx">$\delta$</span>」）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.absolute-implies-convergent.html">绝对收敛 ⟹ 收敛</a> <span class="an-en" lang="en">Absolute convergence implies convergence</span> <code>thm.absolute-implies-convergent</code>
+  <div class="an-stm"><p>设 <span class="mx">$(a_n)$</span> 为实数列或复数列。若 <span class="mx">$\sum |a_n|$</span> 收敛，则 <span class="mx">$\sum a_n$</span> 收敛，且</p><div class="mx mx-d">$$\Bigl| \sum_{n=1}^{\infty} a_n \Bigr| \le \sum_{n=1}^{\infty} |a_n|$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>实数情形。</strong> 设 <span class="mx">$(a_n)$</span> 为实数列且 <span class="mx">$\sum |a_n|$</span> 收敛。由级数的 Cauchy 准则，给定 <span class="mx">$\varepsilon &gt; 0$</span> 存在 <span class="mx">$N$</span> 使 <span class="mx">$n &gt; m \ge N$</span> 时 <span class="mx">$\sum_{k=m+1}^{n} |a_k| &lt; \varepsilon$</span>。由三角不等式</p><div class="mx mx-d">$$\Bigl| \sum_{k=m+1}^{n} a_k \Bigr| \le \sum_{k=m+1}^{n} |a_k| &lt; \varepsilon$$</div><p>再一次用 Cauchy 准则，<span class="mx">$\sum a_n$</span> 收敛。</p><p>关于和的不等式：对每个 <span class="mx">$N$</span> 有 <span class="mx">$|\sum_{n \le N} a_n| \le \sum_{n \le N} |a_n|$</span>，两边令 <span class="mx">$N \to \infty$</span> 并用绝对值函数的连续性和极限的保序性即得。</p><p><strong>复数情形。</strong> 写 <span class="mx">$a_n=x_n+iy_n$</span>，其中 <span class="mx">$x_n,y_n\in\mathbb{R}$</span>。由复数模的公式，<span class="mx">$|x_n|\le |a_n|$</span> 且 <span class="mx">$|y_n|\le |a_n|$</span>。比较判别法给出 <span class="mx">$\sum |x_n|$</span> 与 <span class="mx">$\sum |y_n|$</span> 收敛。由上面已经证明的实数情形，<span class="mx">$\sum x_n$</span> 与 <span class="mx">$\sum y_n$</span> 分别收敛到 <span class="mx">$x$</span> 与 <span class="mx">$y$</span>。 令 <span class="mx">$X_N=\sum_{n=1}^{N}x_n$</span>、<span class="mx">$Y_N=\sum_{n=1}^{N}y_n$</span>。复部分和 <span class="mx">$S_N=X_N+iY_N$</span> 满足 <span class="mx">$|S_N-(x+iy)|\le |X_N-x|+|Y_N-y|\to0$</span>，故 <span class="mx">$\sum a_n=x+iy$</span>。 复数的有限三角不等式给出 <span class="mx">$|S_N|\le\sum_{n=1}^{N}|a_n|$</span>。对两种顺序应用三角不等式可得 <span class="mx">$\big||S_N|-|x+iy|\big|\le |S_N-(x+iy)|$</span>，所以取模连续。对有限和不等式取极限，由实数极限的保序性得 <span class="mx">$|x+iy|\le\sum_{n=1}^{\infty}|a_n|$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>实项与复项共用绝对收敛的假设。复项的收敛由实部和虚部的级数收敛得到。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.absolute-implies">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.absolute-implies-convergent.html#e-imp.absolute-implies">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.series.html#proofs">数项级数的敛散性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.absolute-implies.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

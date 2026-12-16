@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>复变函数基础（Foundations of Complex Analysis）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="复变函数基础 / Foundations of Complex Analysis：23 个概念。把「在 ℂ 上做分析」这件事搭起来：复数与复平面 → 全纯与 Cauchy–Riemann → 初等超越函数（指数、三角、对数）→ 多值函数与单值支 → 围道积分与绕数 → 孤立奇点。后面五个团都长在这一团上。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.complex.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#complex">复变函数</a><span class="sep">›</span><span aria-current="page">复变函数基础</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3E7FB8">
+  <p class="eyebrow">复变函数 · Complex Analysis · 星团 cluster</p>
+  <h1>复变函数基础 <span lang="en">Foundations of Complex Analysis</span></h1>
+  <p class="lede">把「在 ℂ 上做分析」这件事搭起来：复数与复平面 → 全纯与 Cauchy–Riemann → 初等超越函数（指数、三角、对数）→ 多值函数与单值支 → 围道积分与绕数 → 孤立奇点。后面五个团都长在这一团上。</p>
+  <p class="at-meta"><code>analysis.complex</code> · 23 个概念 concepts · 13 个证明页 proof pages ·
+    <a href="../#c=analysis.complex">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.contour-integral">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.contour-integral.html">复围道积分</a><span class="an-en" lang="en">Contour Integral</span><code>def.contour-integral</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：把路径切成很多小段，每段用 <span class="mx">$f$</span> 在该点的值乘上这一小段对应的<strong>复位移</strong>，加起来取极限 —— 就是沿这条路径的积分。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.riemann-sum.html">Riemann 和</a> · <a href="../nodes/def.riemann-integrable.html">Riemann 可积</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.riemann-sphere">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a><span class="an-en" lang="en">Riemann sphere</span><code>def.riemann-sphere</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p><strong>扩充复平面</strong> <span class="mx">$\widehat{\mathbb{C}} := \mathbb{C} \cup \{\infty\}$</span>：在复平面上补一个点 <span class="mx">$\infty$</span>，规定它的邻域是 <span class="mx">$\{\, |z| &gt; R \,\} \cup \{\infty\}$</span>（<span class="mx">$R &gt; 0$</span>）。</p><p><strong>球极投影</strong>把单位球面 <span class="mx">$S^{2} \subset \mathbb{R}^{3}$</span> 与 <span class="mx">$\widehat{\mathbb{C}}$</span> 一一对应：从北极 <span class="mx">$N = (0,0,1)$</span> 出发，把球面上除 <span class="mx">$N$</span> 外的点投到赤道平面 <span class="mx">$w = 0$</span> 上。对 <span class="mx">$z = u + iv$</span>，</p><div class="mx mx-d">$$(x, y, w) = \left(\frac{2u}{1 + |z|^{2}},\ \frac{2v}{1 + |z|^{2}},\ \frac{|z|^{2} - 1}{1 + |z|^{2}}\right).$$</div><p>反过来 <span class="mx">$z = \dfrac{x + iy}{1 - w}$</span>。<span class="mx">$N$</span> 对应 <span class="mx">$\infty$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.complex.html">复数 ℂ</a> <a class="pf" href="../proofs/e105.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.complex-triangle">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.complex-triangle.html">模长的三角不等式</a><span class="an-en" lang="en">Triangle Inequality for Moduli</span><code>prop.complex-triangle</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：和的模不超过模的和；取等号的唯一情形是这些复数「方向一致」。</p><p>对任意 <span class="mx">$z_1, \cdots, z_n \in \mathbb{C}$</span>，</p><div class="mx mx-d">$$\left| \sum_{k=1}^{n} z_k \right| \le \sum_{k=1}^{n} |z_k|.$$</div><p>等号成立当且仅当：非零的那些 <span class="mx">$z_k$</span> 有<strong>相同的辐角</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.complex.html">复数 ℂ</a> <a class="pf" href="../proofs/imp.complex-triangle.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.holomorphic">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.holomorphic.html">全纯函数</a><span class="an-en" lang="en">Holomorphic Function</span><code>def.holomorphic</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：复可微就是「差商在复意义下收敛」—— <span class="mx">$h$</span> 可以从<strong>任何方向、任何方式</strong>趋于 <span class="mx">$0$</span>，但差商必须落到同一个复数。</p><p>设 <span class="mx">$\Omega$</span> 是平面区域（连通开集），<span class="mx">$f: \Omega \to \mathbb{C}$</span>，<span class="mx">$z_0 \in \Omega$</span>。若极限</p><div class="mx mx-d">$$f'(z_0) := \lim_{h \to 0} \frac{f(z_0 + h) - f(z_0)}{h} \qquad (h \in \mathbb{C},\ h \ne 0,\ z_0 + h \in \Omega)$$</div><p>存在，称 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> <strong>复可微</strong>，<span class="mx">$f'(z_0)$</span> 称为 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 处的<strong>导数</strong>。若 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 的每一点都复可微，称 <span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上<strong>全纯</strong>（holomorphic）。</p><p>复可微蕴含连续：把定义改写成</p><div class="mx mx-d">$$f(z_0 + h) - f(z_0) = f'(z_0)\,h + o(h),$$</div><p>令 <span class="mx">$h \to 0$</span> 即得 <span class="mx">$f(z_0 + h) \to f(z_0)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.derivative.html">导数</a></p>
+</li>
+<li class="an" id="def.mobius">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.mobius.html">分式线性变换</a><span class="an-en" lang="en">Möbius Transformation</span><code>def.mobius</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：分式线性变换是复球面上最「刚性」的一类全纯双射 —— 它把圆（含直线）送到圆，并且保持交比不变。</p><p>形如</p><div class="mx mx-d">$$f(z) = \frac{az + b}{cz + d}, \qquad a, b, c, d \in \mathbb{C},\ ad - bc \ne 0$$</div><p>的映射称为<strong>分式线性变换</strong>（Möbius 变换）。</p><p>它延拓成 Riemann 球面 <span class="mx">$\hat{\mathbb{C}} = \mathbb{C} \cup \{\infty\}$</span> 到自身的双射：<span class="mx">$c \ne 0$</span> 时 <span class="mx">$f(-d/c) = \infty$</span>、<span class="mx">$f(\infty) = a/c$</span>；</p><p><span class="mx">$c = 0$</span> 时 <span class="mx">$f(\infty) = \infty$</span>。</p><p>逆映射仍是分式线性变换：</p><div class="mx mx-d">$$f^{-1}(w) = \frac{dw - b}{-cw + a}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a></p>
+</li>
+<li class="an" id="def.winding-number">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.winding-number.html">绕数</a><span class="an-en" lang="en">Winding number</span><code>def.winding-number</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：绕数是一个整数，数的是「绕某点转了几圈」—— 逆时针一圈 <span class="mx">$+1$</span>，顺时针 <span class="mx">$-1$</span>，没绕 <span class="mx">$0$</span>。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.contour-integral.html">复围道积分</a></p>
+</li>
+<li class="an" id="prop.extended-plane-compact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.extended-plane-compact.html">扩充复平面是紧的</a><span class="an-en" lang="en">The extended complex plane is compact</span><code>prop.extended-plane-compact</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>球极投影是 <span class="mx">$\widehat{\mathbb{C}} \to S^{2}$</span> 的同胚，因此：</p><ol><li value="1"><span class="mx">$\widehat{\mathbb{C}}$</span> 是<strong>紧</strong>的（<span class="mx">$S^{2}$</span> 紧，同胚保紧性）；</li><li value="2"><span class="mx">$z_{n} \to \infty$</span> <span class="mx">$\iff$</span> <span class="mx">$|z_{n}| \to +\infty$</span>；</li><li value="3">每个无穷序列都有收敛子列（在 <span class="mx">$\widehat{\mathbb{C}}$</span> 里），极限可能是 <span class="mx">$\infty$</span>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a> <a class="pf" href="../proofs/e107.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.stereographic-circle">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.stereographic-circle.html">球极投影保圆且共形</a><span class="an-en" lang="en">Stereographic projection</span><code>prop.stereographic-circle</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>球极投影把 <span class="mx">$S^{2}$</span> 上的圆映成 <span class="mx">$\widehat{\mathbb{C}}$</span> 上的圆：</p><ol><li value="1">不过北极 <span class="mx">$N$</span> 的圆 <span class="mx">$\mapsto$</span> 复平面上真正的圆；</li><li value="2">过北极 <span class="mx">$N$</span> 的圆 <span class="mx">$\mapsto$</span> 复平面上的直线（加上 <span class="mx">$\infty$</span> 就是过 <span class="mx">$\infty$</span> 的圆）。</li></ol><p>并且它<strong>保角</strong>：两条曲线在球面上的夹角等于它们在平面上的夹角。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a> <a class="pf" href="../proofs/e106.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.branch">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.branch.html">多值函数与分支</a><span class="an-en" lang="en">Multivalued functions and branches</span><code>def.branch</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：像对数、开方这类「一个 <span class="mx">$z$</span> 对应好几个值」的对应叫多值函数；在区域上挑出一支连续（从而全纯）的单值选择，就叫取一个<strong>分支</strong>；要能连续地挑，常沿一条曲线把平面剪开，那条缝叫<strong>分支切割</strong>。</p><p>设 <span class="mx">$D \subset \mathbb{C}$</span> 是区域，<span class="mx">$F$</span> 是「每个 <span class="mx">$z \in D$</span> 对应一个非空值集 <span class="mx">$F(z) \subset \mathbb{C}$</span>」的对应。若连续函数 <span class="mx">$\varphi: D \to \mathbb{C}$</span> 满足</p><div class="mx mx-d">$$\varphi(z) \in F(z) \qquad (\forall z \in D),$$</div><p>称 <span class="mx">$\varphi$</span> 是 <span class="mx">$F$</span> 在 <span class="mx">$D$</span> 上的一个<strong>分支</strong>；若 <span class="mx">$\varphi$</span> 还在 <span class="mx">$D$</span> 上全纯，称它是<strong>全纯分支</strong>。</p><p><strong>分支切割</strong>：从 <span class="mx">$\mathbb{C}$</span> 中删去一条曲线（通常是射线或线段），使剩下的区域 <span class="mx">$D$</span> 单连通，从而 <span class="mx">$F$</span> 在 <span class="mx">$D$</span> 上能分出单值全纯分支；被删去的那条曲线就是<strong>分支切割</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.holomorphic.html">全纯函数</a></p>
+</li>
+<li class="an" id="def.complex-elementary">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.complex-elementary.html">复数初等函数</a><span class="an-en" lang="en">Elementary complex functions</span><code>def.complex-elementary</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$z = x + iy \in \mathbb{C}$</span>，用<strong>幂级数</strong>定义</p><div class="mx mx-d">$$e^{z} := \sum_{n=0}^{\infty} \frac{z^{n}}{n!},$$</div><div class="mx mx-d">$$\cos z := \frac{e^{iz} + e^{-iz}}{2},\qquad \sin z := \frac{e^{iz} - e^{-iz}}{2i},$$</div><p>并令 <span class="mx">$\cosh z := \cos(iz)$</span>、<span class="mx">$\sinh z := -i\sin(iz)$</span>。三个级数在全平面绝对收敛，且 <span class="mx">$e^{z} = e^{x}(\cos y + i \sin y)$</span>、<span class="mx">$e^{z + 2\pi i} = e^{z}$</span>。</p><p>对 <span class="mx">$\alpha \in \mathbb{C}$</span> 与分支选定好的 <span class="mx">$\operatorname{Log} z$</span>（见 <a class="pn-xlink" data-xlink="def.logarithm-branch" href="#" title="def.logarithm-branch">对数与幂的分支</a>），再定义幂 <span class="mx">$z^{\alpha} := e^{\alpha \operatorname{Log} z}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.holomorphic.html">全纯函数</a> <a class="pf" href="../proofs/e3.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.complex-partial">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.complex-partial.html">复偏导数</a><span class="an-en" lang="en">Complex Partial Derivatives</span><code>def.complex-partial</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：把实意义下的两个偏导数 <span class="mx">$\partial f/\partial x$</span>、<span class="mx">$\partial f/\partial y$</span> 重新线性组合，得到「沿 <span class="mx">$z$</span> 方向」和「沿 <span class="mx">$\bar z$</span> 方向」的两个复数方向导数。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.partial-derivative.html">偏导数</a></p>
+</li>
+<li class="an" id="ex.contour-1-over-z">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.contour-1-over-z.html">∮dz/z</a><span class="an-en" lang="en">Contour integral of 1/z</span><code>ex.contour-1-over-z</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>取单位圆 <span class="mx">$\gamma(\theta) = e^{i\theta}$</span>（<span class="mx">$0 \le \theta \le 2\pi$</span>，逆时针）。则</p><div class="mx mx-d">$$\oint_{\gamma} \frac{\mathrm{d}z}{z} = \int_{0}^{2\pi} \frac{ie^{i\theta}\,\mathrm{d}\theta}{e^{i\theta}} = i\int_{0}^{2\pi}\mathrm{d}\theta = 2\pi i.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.contour-integral.html">复围道积分</a> · <a href="../nodes/def.winding-number.html">绕数</a></p>
+</li>
+<li class="an" id="prop.winding-integral">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.winding-integral.html">绕数的积分表示</a><span class="an-en" lang="en">Integral formula for the winding number</span><code>prop.winding-integral</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma : [0,1] \to \mathbb{C}$</span> 是分段 <span class="mx">$C^{1}$</span> 的闭曲线，<span class="mx">$a \notin \gamma([0,1])$</span>。则</p><div class="mx mx-d">$$n(\gamma, a) = \frac{1}{2\pi i} \oint_{\gamma} \frac{\mathrm{d}z}{z - a},$$</div><p>特别地右端<strong>总是整数</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.winding-number.html">绕数</a> + <a href="../nodes/def.contour-integral.html">复围道积分</a> <a class="pf" href="../proofs/e6.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.isolated-singularity">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.isolated-singularity.html">孤立奇点及其分类</a><span class="an-en" lang="en">Isolated Singularity and Its Types</span><code>def.isolated-singularity</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：函数在某一点「出问题」，但附近别的地方都好 —— 这时按它靠近该点时的三种走法分类：趋近一个有限值、爆掉、或者乱跳。</p><p>设 <span class="mx">$f$</span> 在去心邻域 <span class="mx">$B(a, \varepsilon) \setminus \{a\}$</span> 上全纯，称 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的<strong>孤立奇点</strong>。按 <span class="mx">$z \to a$</span> 时的行为分三类：</p><p><strong>(1) 可去奇点</strong>：<span class="mx">$\lim_{z \to a} f(z) = w_0 \in \mathbb{C}$</span> 存在；</p><p><strong>(2) 极点</strong>：<span class="mx">$\lim_{z \to a} f(z) = \infty$</span>；</p><p><strong>(3) 本性奇点</strong>：<span class="mx">$\lim_{z \to a} f(z)$</span> 不存在，也不为 <span class="mx">$\infty$</span>。</p><p>用 Laurent 展开的<strong>主部</strong>刻画：可去对应主部全为 <span class="mx">$0$</span>；极点对应主部只有有限项，若从 <span class="mx">$(z - a)^{-m}$</span> 起步则称 <strong><span class="mx">$m$</span> 阶极点</strong>；本性对应主部有无穷多项。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.laurent-series.html">Laurent 级数</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.logarithm-branch">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.logarithm-branch.html">对数与幂的分支</a><span class="an-en" lang="en">Branches of the logarithm and of powers</span><code>def.logarithm-branch</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：复对数有无穷多个值，两两差 <span class="mx">$2\pi i$</span> 的整数倍；把虚部限制在 <span class="mx">$(-\pi, \pi]$</span> 就得到主值。幂函数用 <span class="mx">$e^{\alpha \log z}$</span> 定义，挑哪个对数分支就得到哪个幂分支。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.branch.html">多值函数与分支</a> · <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.riemann-surface">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.riemann-surface.html">Riemann 曲面</a><span class="an-en" lang="en">Riemann surface</span><code>def.riemann-surface</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：Riemann 曲面是把多值函数的各支「叠」在一起得到的一层一层的曲面 —— 在它上面，原本多值的函数变成单值全纯函数；平面上看起来的「绕一圈换一支」，在曲面上就是「走到另一层」。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.branch.html">多值函数与分支</a></p>
+</li>
+<li class="an" id="prop.complex-partial-rules">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.complex-partial-rules.html">复偏导数的运算法则</a><span class="an-en" lang="en">Rules for Complex Partial Derivatives</span><code>prop.complex-partial-rules</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$\partial/\partial z$</span> 与 <span class="mx">$\partial/\partial \bar z$</span> 和普通偏导数一样服从线性法则、乘积法则、链式法则，而且两者互为共轭。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.complex-partial.html">复偏导数</a> <a class="pf" href="../proofs/imp.complex-partial-rules.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.exp-local-inverse">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.exp-local-inverse.html">指数函数的局部逆</a><span class="an-en" lang="en">Local inverse of the exponential</span><code>prop.exp-local-inverse</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>对每个 <span class="mx">$z_{0} \in \mathbb{C}$</span>，存在 <span class="mx">$z_{0}$</span> 的邻域 <span class="mx">$U$</span> 与开集 <span class="mx">$V$</span>，使 <span class="mx">$\exp : U \to V$</span> 是双全纯映射，且其逆</p><div class="mx mx-d">$$w \longmapsto \log w := \log|w| + i\arg_{U} w$$</div><p>全纯，其中 <span class="mx">$\arg_{U} w$</span> 取在区间 <span class="mx">$(\operatorname{Im} z_{0} - \pi,\ \operatorname{Im} z_{0} + \pi)$</span> 内。</p><p>等价说法：<span class="mx">$\exp$</span> 是局部双全纯的（局部同构），且 <span class="mx">$\exp$</span> 是覆叠映射 <span class="mx">$\mathbb{C} \to \mathbb{C} \setminus \{0\}$</span>，纤维是 <span class="mx">$2\pi i\mathbb{Z}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.complex-elementary.html">复数初等函数</a> <a class="pf" href="../proofs/e4.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.cauchy-riemann">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a><span class="an-en" lang="en">Cauchy–Riemann Equations</span><code>thm.cauchy-riemann</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$f = u + iv$</span> 复可微，当且仅当它实可微、且两个偏导满足一对很具体的方程 —— 「二维的极限条件」被两个一维方程完全替代。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.holomorphic.html">全纯函数</a> + <a href="../nodes/def.complex-partial.html">复偏导数</a> <a class="pf" href="../proofs/imp.cauchy-riemann.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.holomorphic.html">全纯函数</a></p>
+</li>
+<li class="an" id="thm.winding-homotopy">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a><span class="an-en" lang="en">Homotopy invariance of the winding number</span><code>thm.winding-homotopy</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma_{0}, \gamma_{1}$</span> 是 <span class="mx">$\mathbb{C} \setminus \{a\}$</span> 中同伦的闭曲线（同伦 <span class="mx">$H : [0,1]^{2} \to \mathbb{C}\setminus\{a\}$</span> 两端分别给出 <span class="mx">$\gamma_{0}, \gamma_{1}$</span>，且对每个 <span class="mx">$s \in [0,1]$</span>，<span class="mx">$H(\cdot, s)$</span> 是闭曲线，即 <span class="mx">$H(0, s) = H(1, s)$</span>）。则</p><div class="mx mx-d">$$n(\gamma_{0}, a) = n(\gamma_{1}, a).$$</div><p>推论（Cauchy 定理的同伦形式）：<span class="mx">$f$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯，<span class="mx">$\gamma_{0}, \gamma_{1}$</span> 在 <span class="mx">$\Omega$</span> 内同伦，则 <span class="mx">$\displaystyle\oint_{\gamma_{0}} f\,\mathrm{d}z = \oint_{\gamma_{1}} f\,\mathrm{d}z$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> + <a href="../nodes/def.contour-integral.html">复围道积分</a> <a class="pf" href="../proofs/e7.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="lem.cauchy-green">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.cauchy-green.html">Cauchy–Green 恒等式</a><span class="an-en" lang="en">Cauchy–Green Identity</span><code>lem.cauchy-green</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：沿闭曲线的复积分，可以换算成曲线内部面积上的一个二重积分，被积的正是 <span class="mx">$\partial f/\partial \bar z$</span> —— 于是「全纯 <span class="mx">$\implies$</span> 积分为零」变成了「被积函数是 <span class="mx">$0$</span>」。</p><p>设 <span class="mx">$\Omega$</span> 是有界区域，边界 <span class="mx">$\partial\Omega$</span> 是一条分段光滑的简单闭曲线、取正向（逆时针）。若 <span class="mx">$f \in C^1(\overline{\Omega})$</span>，则</p><div class="mx mx-d">$$\int_{\partial\Omega} f(z)\,\mathrm{d}z = 2i \iint_{\Omega} \frac{\partial f}{\partial \bar z}(z)\,\mathrm{d}x\,\mathrm{d}y.$$</div><p>特别地，若 <span class="mx">$f$</span> 全纯（<strong>不必再写「<span class="mx">$f'$</span> 连续」</strong>：全纯函数的导数仍全纯、因而连续），则右端为零，即 <span class="mx">$\displaystyle\oint_{\partial\Omega} f\,\mathrm{d}z = 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.contour-integral.html">复围道积分</a> + <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <a class="pf" href="../proofs/imp.complex-cauchy-green.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.conformal-iff">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.conformal-iff.html">保角性</a><span class="an-en" lang="en">Nonvanishing Derivative and Conformality</span><code>prop.conformal-iff</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在导数不为零的地方「保角」—— 两条曲线在那里相交的角度，像里还是同样的角度；反过来，实可微又保角的映射一定是全纯的。</p><p><strong>(i)</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 的邻域内全纯且 <span class="mx">$f'(z_0) \ne 0$</span>。则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 处<strong>保角</strong>：任意两条过 <span class="mx">$z_0$</span> 且<strong>在 <span class="mx">$z_0$</span> 处速度非零</strong>的光滑曲线，其像曲线在 <span class="mx">$f(z_0)$</span> 处的夹角与原来<strong>大小相同、方向相同</strong>。（⚠「速度非零」不能省：<span class="mx">$\gamma_{1}(t) = t^{2}$</span>、<span class="mx">$\gamma_{2}(t) = i t^{2}$</span> 在 <span class="mx">$t = 0$</span> 处切向不存在，夹角无从谈起。）</p><p><strong>(ii)</strong> 反之，若 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 实可微、在 <span class="mx">$z_0$</span> 处保角（保向），则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 满足 Cauchy–Riemann 方程，从而复可微。</p><p>因此<strong>共形映射 = 全纯且导数处处非零</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> + <a href="../nodes/def.holomorphic.html">全纯函数</a> <a class="pf" href="../proofs/imp.conformal.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.single-valued-branch">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.single-valued-branch.html">单值支的存在判据</a><span class="an-en" lang="en">Criterion for a single-valued branch</span><code>prop.single-valued-branch</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$D \subset \mathbb{C}$</span> 是区域，<span class="mx">$F$</span> 是 <span class="mx">$D$</span> 上的多值函数（每点给一个非空值集 <span class="mx">$F(z)$</span>）。<span class="mx">$F$</span> 的<strong>单值支</strong>是连续函数 <span class="mx">$f : D \to \mathbb{C}$</span> 使 <span class="mx">$f(z) \in F(z)$</span> 对一切 <span class="mx">$z \in D$</span> 成立；若 <span class="mx">$F$</span> 来自解析延拓，则单值支自动全纯。</p><p>对<strong>对数</strong>（<span class="mx">$F(z) = \{\, w : e^{w} = z \,\}$</span>）下列三条等价：</p><ol><li value="1"><span class="mx">$\log$</span> 在 <span class="mx">$D$</span> 上存在全纯单值支；</li><li value="2"><span class="mx">$1/z$</span> 在 <span class="mx">$D$</span> 上有原函数；</li><li value="3">对 <span class="mx">$D$</span> 中每条闭曲线 <span class="mx">$\gamma$</span> 都有 <span class="mx">$\displaystyle\oint_{\gamma} \frac{\mathrm{d}z}{z} = 0$</span>。</li></ol><p>充分条件：<span class="mx">$D$</span> 单连通且 <span class="mx">$0 \notin D$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.branch.html">多值函数与分支</a> + <a href="../nodes/prop.exp-local-inverse.html">指数函数的局部逆</a> <a class="pf" href="../proofs/e5.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.analytic-continuation.html">解析延拓</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">13</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.complex-triangle.html">imp.complex-triangle</a> <span class="pf-rel"><a href="../nodes/def.complex.html">复数 ℂ</a> <span class="op">⟹</span> <a href="../nodes/prop.complex-triangle.html">模长的三角不等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.complex-partial-rules.html">imp.complex-partial-rules</a> <span class="pf-rel"><a href="../nodes/def.complex-partial.html">复偏导数</a> <span class="op">⟹</span> <a href="../nodes/prop.complex-partial-rules.html">复偏导数的运算法则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cauchy-riemann.html">imp.cauchy-riemann</a> <span class="pf-rel"><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">+</span> <a href="../nodes/def.complex-partial.html">复偏导数</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.conformal.html">imp.conformal</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="op">+</span> <a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">⟹</span> <a href="../nodes/prop.conformal-iff.html">保角性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.complex-cauchy-green.html">imp.complex-cauchy-green</a> <span class="pf-rel"><a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="op">⟹</span> <a href="../nodes/lem.cauchy-green.html">Cauchy–Green 恒等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e3.implication.html">e3.implication</a> <span class="pf-rel"><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">⟹</span> <a href="../nodes/def.complex-elementary.html">复数初等函数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e4.implication.html">e4.implication</a> <span class="pf-rel"><a href="../nodes/def.complex-elementary.html">复数初等函数</a> <span class="op">⟹</span> <a href="../nodes/prop.exp-local-inverse.html">指数函数的局部逆</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e5.implication.html">e5.implication</a> <span class="pf-rel"><a href="../nodes/def.branch.html">多值函数与分支</a> <span class="op">+</span> <a href="../nodes/prop.exp-local-inverse.html">指数函数的局部逆</a> <span class="op">⟹</span> <a href="../nodes/prop.single-valued-branch.html">单值支的存在判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e6.implication.html">e6.implication</a> <span class="pf-rel"><a href="../nodes/def.winding-number.html">绕数</a> <span class="op">+</span> <a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">⟹</span> <a href="../nodes/prop.winding-integral.html">绕数的积分表示</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e7.implication.html">e7.implication</a> <span class="pf-rel"><a href="../nodes/prop.winding-integral.html">绕数的积分表示</a> <span class="op">+</span> <a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">⟹</span> <a href="../nodes/thm.winding-homotopy.html">绕数的同伦不变性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e105.implication.html">e105.implication</a> <span class="pf-rel"><a href="../nodes/def.complex.html">复数 ℂ</a> <span class="op">⟹</span> <a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e106.implication.html">e106.implication</a> <span class="pf-rel"><a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a> <span class="op">⟹</span> <a href="../nodes/prop.stereographic-circle.html">球极投影保圆且共形</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e107.implication.html">e107.implication</a> <span class="pf-rel"><a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a> <span class="op">⟹</span> <a href="../nodes/prop.extended-plane-compact.html">扩充复平面是紧的</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="diffgeom.intrinsic.html">← 内蕴几何</a><a href="./">目录 Atlas</a><a href="analysis.cauchy.html">Cauchy 理论 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

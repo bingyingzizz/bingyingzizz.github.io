@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>分离公理（Separation Axioms）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="分离公理 / Separation Axioms：13 个概念。造出「能把点与闭集分开」这把尺子：T0 → T1 → Hausdorff（T2） → T3（正则空间）→ T3.5（完全正则）→ T4（正规空间）→ T5（完全正规）→ T6（完美正规），外加 Urysohn 引理、正规空间的闭邻域、以及 Hausd…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topology.separation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">分离公理</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>分离公理 <span lang="en">Separation Axioms</span></h1>
+  <p class="lede">造出「能把点与闭集分开」这把尺子：T0 → T1 → **Hausdorff（T2）** → T3（正则空间）→ T3.5（完全正则）→ T4（正规空间）→ T5（完全正规）→ T6（完美正规），外加 **Urysohn 引理**、正规空间的闭邻域、以及 Hausdorff 反射。⚠️ 命名口径：T-number 是裸性质，中文名才带 T1。</p>
+  <p class="at-meta"><code>topology.separation</code> · 13 个概念 concepts · 10 个证明页 proof pages ·
+    <a href="../#c=topology.separation">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.hausdorff">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.hausdorff.html">Hausdorff 空间</a><span class="an-en" lang="en">Hausdorff</span><code>def.hausdorff</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong>Hausdorff 空间</strong>（或 <strong><span class="mx">$T_{2}$</span> 空间</strong>），如果任意两个不同点都<strong>可以被开集分开</strong>：</p><div class="mx mx-d">$$\forall x \ne y \in X,\ \exists U \ni x,\ V \ni y\ \text{open}:\quad U \cap V = \emptyset$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.regular-space.html">正则空间</a> <a class="pf" href="../proofs/imp.regular-hausdorff.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.normal-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.normal-space.html">正规空间</a><span class="an-en" lang="en">Normal space</span><code>def.normal-space</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>正规的</strong>，如果它是 <span class="mx">$T_{1}$</span> 的，并且任意两个<strong>不交闭集</strong> <span class="mx">$A, B$</span> 都能被开集分开：存在开集 <span class="mx">$U \supseteq A$</span>、<span class="mx">$V \supseteq B$</span> 使 <span class="mx">$U \cap V = \emptyset$</span>。</p><p>把「不交闭集」换成「一点与不含该点的闭集」，得到的是<strong>正则</strong>空间；再换成「两点」，得到的就是 <strong>Hausdorff</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.completely-normal-space.html">完全正规空间</a> <a class="pf" href="../proofs/imp.cn-normal.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.compact.html">紧</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <a class="pf" href="../proofs/imp.compact-hausdorff-normal.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.closed-set.html">闭集与闭包</a></p>
+</li>
+<li class="an" id="def.t0-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.t0-space.html">T0 空间</a><span class="an-en" lang="en">T0 Space</span><code>def.t0-space</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：分离公理里最弱的一条 —— 只要求「任意两个不同点，存在某个开集恰好只含其中一个」。它保证拓扑能<strong>看见</strong>点是不同的。</p><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong><span class="mx">$T_{0}$</span> 空间</strong>（或 <strong>Kolmogorov 空间</strong>），若对任意 <span class="mx">$x \ne y \in X$</span>，存在开集 <span class="mx">$U$</span> 使</p><div class="mx mx-d">$$x \in U,\ y \notin U \qquad \text{或} \qquad y \in U,\ x \notin U .$$</div><p><strong>等价说法</strong>：任意两个不同点的<strong>邻域族不同</strong>，即 <span class="mx">$x, y$</span> 不可能有完全相同的开邻域集。</p><p>所以 <span class="mx">$T_{0}$</span> 的含义是：<strong>拓扑能分辨点</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.t1-space.html">T1 空间</a> <a class="pf" href="../proofs/imp.t1-t0.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.t1-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.t1-space.html">T1 空间</a><span class="an-en" lang="en">T1 Space</span><code>def.t1-space</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：<span class="mx">$T_{1}$</span> 的判据极其好用，只有五个字：<strong>单点是闭集</strong>。等价地说，两个不同点各自都有一个不含对方的开邻域（但两个邻域<strong>不必</strong>不交）。</p><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong><span class="mx">$T_{1}$</span> 空间</strong>（或 <strong>Fréchet 空间</strong>），若下列等价条件之一成立：</p><ol><li value="1">每个单点集 <span class="mx">$\{x\}$</span> 是<strong>闭集</strong>；</li><li value="2">对任意 <span class="mx">$x \ne y$</span>，存在开集 <span class="mx">$U \ni x$</span> 使 <span class="mx">$y \notin U$</span>，<strong>并且</strong>存在开集 <span class="mx">$V \ni y$</span> 使 <span class="mx">$x \notin V$</span>；</li><li value="3">每个有限子集是闭集；</li><li value="4">对任意 <span class="mx">$x$</span>，<span class="mx">$\bigcap\{\, U : U \ni x \ \text{开} \,\} = \{x\}$</span>（即 <span class="mx">$x$</span> 的闭包就是它自己：<span class="mx">$\overline{\{x\}} = \{x\}$</span>）。</li></ol><p><strong><span class="mx">$T_{1}$</span> 与 <span class="mx">$T_{2}$</span> 的差别</strong>：<span class="mx">$T_{1}$</span> 只要求「各自有一个不含对方的邻域」，两个邻域可以<strong>相交</strong>；<span class="mx">$T_{2}$</span> 要求它们<strong>不交</strong>。所以 <span class="mx">$T_{2} \implies T_{1} \implies T_{0}$</span>，反向都不成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <a class="pf" href="../proofs/imp.t2-t1.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a></p>
+</li>
+<li class="an" id="def.t35-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.t35-space.html">T3.5 空间</a><span class="an-en" lang="en">T3.5 Space</span><code>def.t35-space</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「用开集分开」升级成「用<strong>连续函数</strong>分开」—— 这是分离公理链里第一次请出函数，也是紧化与度量化理论的入口。同样<strong>不含 <span class="mx">$T_{1}$</span></strong>。</p><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong><span class="mx">$T_{3.5}$</span> 空间</strong>，若对任意闭集 <span class="mx">$F$</span> 与任意 <span class="mx">$x \notin F$</span>，存在连续函数 <span class="mx">$f : X \to [0, 1]$</span> 使</p><div class="mx mx-d">$$f(x) = 0, \qquad f|_{F} \equiv 1 .$$</div><p>⚠️ <strong>名字约定</strong>：加了 <span class="mx">$T_{1}$</span> 之后叫<strong>完全正则空间</strong>（<a class="pn-xlink" data-xlink="def.completely-regular-space" href="#" title="def.completely-regular-space">完全正则空间</a>，= Tychonoff 空间）。<span class="mx">$T_{3.5}$</span> 本身推不出 <span class="mx">$T_{1}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.continuous-map.html">连续映射</a> · <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.completely-regular-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.completely-regular-space.html">完全正则空间</a><span class="an-en" lang="en">Completely Regular Space</span><code>def.completely-regular-space</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：<span class="mx">$T_{3.5}$</span> 再加上 <span class="mx">$T_{1}$</span>。这一格是「连续函数足够多」的标准口径，也是紧化与度量化理论默认的假设。</p><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>完全正则空间</strong>（completely regular space），若</p><ol><li value="1"><span class="mx">$X$</span> 是 <strong><span class="mx">$T_{3.5}$</span></strong> 的：单点与不含它的闭集可由连续函数分开（<a class="pn-xlink" data-xlink="def.t35-space" href="#" title="def.t35-space">T3.5 空间</a>）；</li><li value="2"><span class="mx">$X$</span> 是 <strong><span class="mx">$T_{1}$</span></strong> 的。</li></ol><p>满足这两条的空间也叫 <strong>Tychonoff 空间</strong>。</p><p><strong>等价说法</strong>：<span class="mx">$X$</span> 能嵌入某个方体 <span class="mx">$[0,1]^{I}$</span>（即「有足够多的连续函数把点与闭集分开」）。</p><p><strong>链的位置</strong>：正规空间 <span class="mx">$\implies$</span> 完全正则空间 <span class="mx">$\implies$</span> 正则空间 <span class="mx">$\implies T_{2}$</span>。唯一的非平凡一步是「正规 <span class="mx">$\implies$</span> 完全正则」（Urysohn 引理 <a class="pn-xlink" data-xlink="lem.urysohn" href="#" title="lem.urysohn">Урысон 引理</a>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.normal-space.html">正规空间</a> <a class="pf" href="../proofs/imp.normal-completely-regular.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.t35-space.html">T3.5 空间</a> · <a href="../nodes/def.t1-space.html">T1 空间</a> · <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.perfectly-normal-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.perfectly-normal-space.html">完美正规空间</a><span class="an-en" lang="en">Perfectly Normal Space</span><code>def.perfectly-normal-space</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：链顶端的最后一格。它用「可数」这一条把正规性再拧紧一格 —— 每个闭集都是一列开集之交。</p><p>先记两个记号：集合 <span class="mx">$A$</span> 叫 <strong><span class="mx">$G_{\delta}$</span> 集</strong>，若它是<strong>可数</strong>多个开集之交；叫 <strong><span class="mx">$F_{\sigma}$</span> 集</strong>，若它是可数多个闭集之并。</p><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>完美正规</strong>（perfectly normal），若</p><ol><li value="1"><span class="mx">$X$</span> 正规（<a class="pn-xlink" data-xlink="def.normal-space" href="#" title="def.normal-space">正规空间</a>）；</li><li value="2">每个闭集都是 <span class="mx">$G_{\delta}$</span> 集。</li></ol><p>（等价地：每个开集都是 <span class="mx">$F_{\sigma}$</span> 集，取补即得。）</p><p><strong>链的位置</strong>：<span class="mx">$T_{6} \implies T_{5} \implies T_{4}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.metric-space.html">距离空间</a> <a class="pf" href="../proofs/imp.metric-pn.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.interior.html">内部</a></p>
+</li>
+<li class="an" id="def.t3-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.t3-space.html">T3 空间</a><span class="an-en" lang="en">T3 Space</span><code>def.t3-space</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：这是「点 vs 不含它的闭集」这条性质<strong>本身</strong> —— 注意它<strong>不含 <span class="mx">$T_{1}$</span></strong>，所以连「单点是闭集」都不保证。</p><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong><span class="mx">$T_{3}$</span> 空间</strong>，若对任意闭集 <span class="mx">$F$</span> 与任意 <span class="mx">$x \notin F$</span>，存在不交开集 <span class="mx">$U, V$</span> 使</p><div class="mx mx-d">$$x \in U, \qquad F \subseteq V .$$</div><p><strong>等价说法</strong>（更好用）：对任意 <span class="mx">$x$</span> 与它的开邻域 <span class="mx">$W \ni x$</span>，存在开集 <span class="mx">$U$</span> 使</p><div class="mx mx-d">$$x \in U \subseteq \overline{U} \subseteq W ,$$</div><p>即<strong>每个开邻域里还夹着一个开集的闭包</strong>。</p><p>⚠️ <strong>名字约定</strong>：加了 <span class="mx">$T_{1}$</span> 之后才叫<strong>正则空间</strong>。<span class="mx">$T_{3}$</span> 本身推不出 <span class="mx">$T_{1}$</span>、也推不出 <span class="mx">$T_{2}$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.t35-space.html">T3.5 空间</a> <a class="pf" href="../proofs/imp.t35-t3.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.interior.html">内部</a></p>
+</li>
+<li class="an" id="prop.normal-locally-closed">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.normal-locally-closed.html">正规空间的邻域里有闭邻域</a><span class="an-en" lang="en">Closed neighbourhoods inside neighbourhoods in a normal space</span><code>prop.normal-locally-closed</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正规</strong> Hausdorff 空间、<span class="mx">$x \in X$</span>。则 <span class="mx">$x$</span> 的每个邻域都含一个<strong>闭</strong>邻域。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.normal-space.html">正规空间</a></p>
+</li>
+<li class="an" id="def.regular-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.regular-space.html">正则空间</a><span class="an-en" lang="en">Regular Space</span><code>def.regular-space</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：<span class="mx">$T_{3}$</span> 那条性质<strong>再加上 <span class="mx">$T_{1}$</span></strong>。加了 <span class="mx">$T_{1}$</span> 之后它才自动是 <span class="mx">$T_{2}$</span> —— 这是「正则」这个名字真正的用处。</p><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>正则空间</strong>（regular space），若</p><ol><li value="1"><span class="mx">$X$</span> 是 <strong><span class="mx">$T_{3}$</span></strong> 的：单点与不含它的闭集可被不交开集分开（<a class="pn-xlink" data-xlink="def.t3-space" href="#" title="def.t3-space">T3 空间</a>）；</li><li value="2"><span class="mx">$X$</span> 是 <strong><span class="mx">$T_{1}$</span></strong> 的：单点是闭集（<a class="pn-xlink" data-xlink="def.t1-space" href="#" title="def.t1-space">T1 空间</a>）。</li></ol><p><strong>为什么必须加 <span class="mx">$T_{1}$</span></strong>：不可分拓扑是 <span class="mx">$T_{3}$</span> 但不是 <span class="mx">$T_{1}$</span>、更不是 <span class="mx">$T_{2}$</span>。加上 <span class="mx">$T_{1}$</span> 之后，<span class="mx">$\{y\}$</span> 是闭集，于是「<span class="mx">$x$</span> 与 <span class="mx">$\{y\}$</span> 可分开」就给出两个不交开集 —— 这正是 <span class="mx">$T_{2}$</span>。</p><p><strong>链的位置</strong>：正则空间 <span class="mx">$\implies T_{2} \implies T_{1} \implies T_{0}$</span>（反向都不成立）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.completely-regular-space.html">完全正则空间</a> <a class="pf" href="../proofs/imp.cr-regular.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.t3-space.html">T3 空间</a> · <a href="../nodes/def.t1-space.html">T1 空间</a></p>
+</li>
+<li class="an" id="prop.hausdorff-reflective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.hausdorff-reflective.html">Hausdorff 空间是反射子范畴</a><span class="an-en" lang="en">Hausdorff spaces are a reflective subcategory</span><code>prop.hausdorff-reflective</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p><strong>Hausdorff 空间</strong>构成 <span class="mx">$\mathbf{Top}$</span> 的<strong>反射子范畴</strong>：反射是把每个拓扑空间送去它的「Hausdorff 化」<span class="mx">$X \mapsto X/\!\sim$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> · <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a></p>
+</li>
+<li class="an" id="def.completely-normal-space">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.completely-normal-space.html">完全正规空间</a><span class="an-en" lang="en">Completely Normal Space</span><code>def.completely-normal-space</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：正规性是「闭集 vs 闭集」。它<strong>不遗传</strong>给子空间 —— 所以要求「所有子空间都正规」是一条真加强，这就是 <span class="mx">$T_{5}$</span>。</p><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>完全正规</strong>（completely normal，也叫<strong>遗传正规</strong> hereditarily normal），若 <span class="mx">$X$</span> 的<strong>每个子空间</strong>都是正规的（<a class="pn-xlink" data-xlink="def.normal-space" href="#" title="def.normal-space">正规空间</a>）。</p><p><strong>等价判据（Urysohn 的分离定理，最好用）</strong>：<span class="mx">$X$</span> 完全正规 <span class="mx">$\iff$</span> 对任意两个<strong>分离集</strong> <span class="mx">$A, B$</span>（即 <span class="mx">$\overline{A} \cap B = A \cap \overline{B} = \emptyset$</span>）存在不交开集 <span class="mx">$U \supseteq A$</span>、<span class="mx">$V \supseteq B$</span>。</p><p><strong>链的位置</strong>：<span class="mx">$T_{6} \implies T_{5} \implies T_{4}$</span>。</p><p>⚠️ 这里<strong>不需要</strong>再补一句「+ <span class="mx">$T_{1}$</span>」：正规空间的定义里已经含 <span class="mx">$T_{1}$</span>，子空间也继承 <span class="mx">$T_{1}$</span>，所以完全正规自动是 <span class="mx">$T_{1}$</span> 的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.perfectly-normal-space.html">完美正规空间</a> + <a href="../nodes/lem.urysohn.html">Урысон 引理</a> <a class="pf" href="../proofs/imp.pn-cn.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subspace-topology.html">子空间拓扑</a> · <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.subspace.html">子空间</a></p>
+</li>
+<li class="an" id="lem.urysohn">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.urysohn.html">Урысон 引理</a><span class="an-en" lang="en">Urysohn</span><code>lem.urysohn</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。则 <span class="mx">$X$</span> <strong>正规</strong> <span class="mx">$\iff$</span> 对任意两个不交闭集 <span class="mx">$A, B \subseteq X$</span>，存在连续函数</p><div class="mx mx-d">$$f : X \longrightarrow [0, 1], \qquad f|_{A} \equiv 0, \qquad f|_{B} \equiv 1.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.continuous.html">连续（ε-δ 判据）</a> · <a href="../nodes/def.normal-space.html">正规空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">10</span></h2>
+<ul class="pf-list">
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.t1-t0.html">imp.t1-t0</a> <span class="pf-rel"><a href="../nodes/def.t1-space.html">T1 空间</a> <span class="op">⟹</span> <a href="../nodes/def.t0-space.html">T0 空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.t2-t1.html">imp.t2-t1</a> <span class="pf-rel"><a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/def.t1-space.html">T1 空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.regular-hausdorff.html">imp.regular-hausdorff</a> <span class="pf-rel"><a href="../nodes/def.regular-space.html">正则空间</a> <span class="op">⟹</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.t35-t3.html">imp.t35-t3</a> <span class="pf-rel"><a href="../nodes/def.t35-space.html">T3.5 空间</a> <span class="op">⟹</span> <a href="../nodes/def.t3-space.html">T3 空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.cr-regular.html">imp.cr-regular</a> <span class="pf-rel"><a href="../nodes/def.completely-regular-space.html">完全正则空间</a> <span class="op">⟹</span> <a href="../nodes/def.regular-space.html">正则空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.normal-completely-regular.html">imp.normal-completely-regular</a> <span class="pf-rel"><a href="../nodes/def.normal-space.html">正规空间</a> <span class="op">⟹</span> <a href="../nodes/def.completely-regular-space.html">完全正则空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.cn-normal.html">imp.cn-normal</a> <span class="pf-rel"><a href="../nodes/def.completely-normal-space.html">完全正规空间</a> <span class="op">⟹</span> <a href="../nodes/def.normal-space.html">正规空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.pn-cn.html">imp.pn-cn</a> <span class="pf-rel"><a href="../nodes/def.perfectly-normal-space.html">完美正规空间</a> <span class="op">+</span> <a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="op">⟹</span> <a href="../nodes/def.completely-normal-space.html">完全正规空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.metric-pn.html">imp.metric-pn</a> <span class="pf-rel"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/def.perfectly-normal-space.html">完美正规空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.compact-hausdorff-normal.html">imp.compact-hausdorff-normal</a> <span class="pf-rel"><a href="../nodes/def.compact.html">紧</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/def.normal-space.html">正规空间</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topology.general.html">← 拓扑空间的基本语汇</a><a href="./">目录 Atlas</a><a href="topology.convergence.html">收敛与紧性 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

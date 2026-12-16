@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>符号测度 + 正集的封闭性 Hahn 分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：符号测度 + 正集的封闭性 ⟹ Hahn 分解定理。① 先把 ν 的无穷值甩掉。 不妨设 ν 不取 ∞ （若 ν 不取 -∞ 就改证 -ν ）。于是 ν(X) &lt; ∞ 中的「上方」是安全的。 ② 挑一个「最大的正集」。 令 m := sup{ ν(E) : E 是正集 }, 则 m…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.hahn.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.signed.html#proofs">符号测度与分解</a><span class="sep">›</span><span aria-current="page">imp.hahn</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.hahn</code></p>
+  <h1>符号测度 + 正集的封闭性 <span class="mx">$\implies$</span> Hahn 分解</h1>
+  <p class="pf-rel big"><a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">+</span> <a href="../nodes/prop.positive-set-closure.html">正集的封闭性</a> <span class="op">⟹</span> <a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.signed-measure.html">符号测度</a> <span class="an-en" lang="en">Signed measure</span> <code>def.signed-measure</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M})$</span> 是可测空间。<span class="mx">$\nu : \mathcal{M} \to [-\infty, +\infty]$</span> 是<strong>符号测度</strong>，当且仅当</p><ul><li><span class="mx">$\nu(\emptyset) = 0$</span>；</li><li><span class="mx">$\nu$</span> <strong>至多取到 <span class="mx">$\pm \infty$</span> 中的一个</strong>（不能同时取到 <span class="mx">$\infty$</span> 与 <span class="mx">$-\infty$</span>）；</li><li>对两两不交的 <span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span>：</li></ul><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j),$$</div><p>其中右边的级数<strong>绝对收敛</strong>（在 <span class="mx">$|\nu(\bigsqcup_j E_j)| &lt; \infty$</span> 时）。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.positive-set-closure.html">正集的封闭性</a> <span class="an-en" lang="en">Closure properties of positive sets</span> <code>prop.positive-set-closure</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是符号测度。</p><ul><li>正集的每个可测子集都是正集；</li><li><strong>可数多个正集之并仍是正集</strong>。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="an-en" lang="en">Hahn decomposition</span> <code>thm.hahn-decomposition</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的符号测度。则存在 <span class="mx">$P, N \in \mathcal{M}$</span> 使</p><div class="mx mx-d">$$P \cup N = X, \quad  P \cap N = \emptyset, $$</div><p>其中 <strong><span class="mx">$P$</span> 是正集、<span class="mx">$N$</span> 是负集</strong>。</p><p>若 <span class="mx">$P', N'$</span> 是另一对这样的集合，则 <span class="mx">$P \triangle  P' = N \triangle  N'$</span> 是 <span class="mx">$\nu$</span>零集。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 先把 <span class="mx">$\nu$</span> 的无穷值甩掉。</strong> 不妨设 <span class="mx">$\nu$</span> 不取 <span class="mx">$\infty$</span>（若 <span class="mx">$\nu$</span> 不取 <span class="mx">$-\infty$</span> 就改证 <span class="mx">$-\nu$</span>）。于是 <span class="mx">$\nu(X) &lt; \infty$</span> 中的「上方」是安全的。</p><p><strong>② 挑一个「最大的正集」。</strong> 令</p><div class="mx mx-d">$$m := \sup\{ \nu(E) : E\text{ 是正集} \}, $$</div><p>则 <span class="mx">$m &lt; \infty$</span>（因为 <span class="mx">$\nu$</span> 不取 <span class="mx">$\infty$</span> 而 <span class="mx">$\nu (E) \le \nu (X)$</span> 型估计受控）。取一列正集 <span class="mx">$\{P_j\}$</span> 使 <span class="mx">$\nu(P_j) \to m$</span>，令</p><div class="mx mx-d">$$P = \bigcup_j P_j$$</div><p>由正集的可数并仍是正集，<span class="mx">$P$</span> 是正集；且 <span class="mx">$\nu(P) = m$</span>（正集的不交化 + 可数可加）。</p><p><strong>③ 断言 <span class="mx">$N = X \setminus P$</span> 是负集。</strong> 反设 <span class="mx">$N$</span> 不含负集，即 <span class="mx">$N$</span> 不是负的。要证它会挤出一个比 <span class="mx">$m$</span> 更大的正集。</p><p><strong>④ 在 <span class="mx">$N$</span> 里挖出正集。</strong> 若 <span class="mx">$N$</span> 不是负集，则存在可测 <span class="mx">$A \subseteq N$</span> 使 <span class="mx">$\nu(A) &gt; 0$</span>。「<span class="mx">$A$</span> 是正的」就到此结束；否则存在 <span class="mx">$A_1 \subseteq A$</span> 使 <span class="mx">$\nu(A_1) &lt; 0$</span>。取<strong>最小的自然数</strong> <span class="mx">$n$</span> 使</p><div class="mx mx-d">$$\nu(A_1) &lt; -1/n$$</div><p>（<span class="mx">$n_1$</span> 取「使存在负测度集 <span class="mx">$\le -1/n_{1}$</span> 的最小 <span class="mx">$n$</span>」。<strong>取最小</strong>这一步是关键 —— 它保证后面能取极限。）</p><p>再在 <span class="mx">$A \setminus A_1$</span> 里重复同样的操作，得到 <span class="mx">$A_2, \ldots $</span></p><p><strong>⑤ 若操作终止</strong>，剩下的 <span class="mx">$B = A \setminus \bigcup_k A_k$</span> 就是正集（因为已经没有负子集可以挖了）。 <strong>⑥ 若操作不终止</strong>，取 <span class="mx">$B = A \setminus \bigcup_k A_k$</span>。由可数可加性</p><div class="mx mx-d">$$\nu(A) = \nu(B) + \sum_k \nu(A_k)$$</div><p>而 <span class="mx">$\sum_k |\nu(A_k)| &lt; \infty$</span>（因为左边有限），特别地 <span class="mx">$\nu(A_k) \to 0$</span>，这迫使 <span class="mx">$n_k \to \infty$</span>，从而对任意 <span class="mx">$F \subseteq B$</span>：若 <span class="mx">$\nu(F) &lt; -1/n_{k-1}$</span>，就与 <span class="mx">$n_k$</span> 的<strong>最小性</strong>矛盾。</p><p>于是 <span class="mx">$\nu(F) \ge -1/n_{k-1}$</span> 对一切 <span class="mx">$k$</span> 成立，令 <span class="mx">$k \to \infty$</span> 得 <span class="mx">$\nu(F) \ge 0$</span>。</p><p>故 <span class="mx">$B$</span> 也是正集。</p><p><strong>⑦ 矛盾。</strong> 由 ⑤⑥，<span class="mx">$A$</span> 中含正集 <span class="mx">$B$</span>。于</p><div class="mx mx-d">$$\nu(B) = \nu(A) - \sum_k \nu(A_k) &gt; 0$$</div><p>说明 <span class="mx">$P \cup B$</span> 是正集且 <span class="mx">$\nu(P \cup B) = m + \nu(B) &gt; m$</span>，与 <span class="mx">$m$</span> 的定义矛盾。故 <span class="mx">$N$</span> 必为负集，<span class="mx">$X = P \sqcup  N$</span> 就是 Hahn 分解，<strong>存在性得证</strong>。</p><p><strong>⑧ 唯一性。</strong> 设 <span class="mx">$P' \sqcup  N'$</span> 是另一对。</p><p>则 <span class="mx">$P \setminus P' \subseteq P$</span>（正集）且 <span class="mx">$\subseteq N'$</span>（负集），所以它既是正集又是负集 —— 只能是零集；</p><p>同理 <span class="mx">$P' \setminus P$</span> 也是零集。</p><p>故 <span class="mx">$P \triangle  P' = N \triangle  N'$</span> 是 <span class="mx">$\nu$</span>零集。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 「取最小的 <span class="mx">$n$</span>」是整段证明的技术核心：因为 <span class="mx">$n$</span> 取最小，后面才能让 <span class="mx">$\nu(F) \ge -1/n_{k-1}$</span> 一路通过 <span class="mx">$k \to \infty$</span> 得到 <span class="mx">$\nu(F) \ge 0$</span>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.hahn">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.hahn-decomposition.html#e-imp.hahn">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.signed.html#proofs">符号测度与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.hahn.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>佐恩引理 每个向量空间有基 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Zorn 引理 ⟹ 每个向量空间有基。设 V ≠ 0 是域 K 上的向量空间，并给定线性无关集 S0 ⊆ V 。令 A = { S ⊆ V : S ⊇ S0 且 S 线性无关 } 按包含关系 ⊆ 排序。 A ≠ ∅ ： S0 ∈ A 。 每个链有上界：设 D ⊆ A 是 ⊆ 链，令…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.zorn-to-basis.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.vectorspace.html#proofs">向量空间与基</a><span class="sep">›</span><span aria-current="page">imp.zorn-to-basis</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.zorn-to-basis</code></p>
+  <h1>佐恩引理 <span class="mx">$\implies$</span> 每个向量空间有基</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.vsbasis.html">每个向量空间有基</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="an-en" lang="en">Zorn's Lemma</span> <code>lem.zorn</code>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<strong>非空</strong>偏序集。若 <span class="mx">$P$</span> 的每个链在 <span class="mx">$P$</span> 中都有上界，则 <span class="mx">$P$</span> 有<strong>极大元</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.vsbasis.html">每个向量空间有基</a> <span class="an-en" lang="en">Every vector space has a basis</span> <code>thm.vsbasis</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是域 <span class="mx">$K$</span> 上的向量空间。则</p><p><span class="mx">$V$</span> 有基；</p><ul><li>更精确地：<span class="mx">$V$</span> 的任一线性无关子集都能扩充成 <span class="mx">$V$</span> 的一个基，任一生成集都含有一个基。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$V \ne 0$</span> 是域 <span class="mx">$K$</span> 上的向量空间，并给定线性无关集 <span class="mx">$S_{0} \subseteq V$</span>。令</p><div class="mx mx-d">$$\mathcal{A} = \{ S \subseteq V : S \supseteq S_0\text{ 且} S\text{ 线性无关} \}$$</div><p>按包含关系 <span class="mx">$\subseteq$</span> 排序。</p><ol><li value="1"><strong><span class="mx">$\mathcal{A} \ne \emptyset$</span></strong>：<span class="mx">$S_{0} \in \mathcal{A}$</span>。</li><li value="2"><strong>每个链有上界</strong>：设 <span class="mx">$\mathcal{D} \subseteq \mathcal{A}$</span> 是 <span class="mx">$\subseteq$</span>链，令 <span class="mx">$U = \bigcup \mathcal{D}$</span>。</li></ol><p>要证 <span class="mx">$U$</span> 线性无关，只需证 <span class="mx">$U$</span> 的每个有限子集线性无关：取有限子集 <span class="mx">$\{v_{1}$</span> …<span class="mx">$v_{n}\} \subseteq U$</span>，每个 <span class="mx">$v_{i}$</span> 属于某个 <span class="mx">$D_{i} \in \mathcal{D}$</span>；</p><p><span class="mx">$\mathcal{D}$</span> 是链且只有有限多个 <span class="mx">$D_{i}$</span>，故其中有一个最大的 <span class="mx">$D$</span> 包含全部 <span class="mx">$v_{i}$</span>，即 <span class="mx">$\{v_{1}$</span> …<span class="mx">$v_{n}\} \subseteq D$</span>。</p><p>而 <span class="mx">$D$</span> 线性无关，故它的子集 <span class="mx">$\{v_{1}$</span> …<span class="mx">$v_{n}\}$</span> 也线性无关。</p><p>因此 <span class="mx">$U$</span> 线性无关，<span class="mx">$U \in \mathcal{A}$</span>，它是 <span class="mx">$\mathcal{D}$</span> 的上界。</p><ol><li value="3">由佐恩引理，<span class="mx">$\mathcal{A}$</span> 有极大元 <span class="mx">$B$</span>。<span class="mx">$B$</span> 是含 <span class="mx">$S_{0}$</span> 的线性无关集，且在「含 <span class="mx">$S_{0}$</span> 的线性无关集」中极大。</li><li value="4"><strong><span class="mx">$B$</span> 生成 <span class="mx">$V$</span></strong>：若存在 <span class="mx">$v \in V$</span> 不在 <span class="mx">$B$</span> 的张成空间 span(B) 中，则 <span class="mx">$B \cup \{v\}$</span> 仍线性无关（否则 <span class="mx">$v$</span> 可写成 <span class="mx">$B$</span> 中有限多个向量的线性组合，与 <span class="mx">$v \notin \operatorname{span}(B)$</span> 矛盾），且严格大于 <span class="mx">$B$</span>，与 <span class="mx">$B$</span> 的极大性矛盾。</li></ol><p>故 <span class="mx">$\operatorname{span}(B) = V$</span>，即 <span class="mx">$B$</span> 是 <span class="mx">$V$</span> 的基。</p><p>取 <span class="mx">$S_{0} = \emptyset$</span> 得「<span class="mx">$V$</span> 有基」。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>同样的套路可以证明：每个环有极大理想、每个域上每个模有极大无关组、每个偏序集有极大反链。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.zorn-to-basis">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.vsbasis.html#e-imp.zorn-to-basis">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.vectorspace.html#proofs">向量空间与基 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.zorn-to-basis.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

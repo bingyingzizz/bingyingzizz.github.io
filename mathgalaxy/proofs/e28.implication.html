@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐点选 保证内闭一致收敛，乘积即成整函数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Weierstrass 初等因子 + Weierstrass 收敛性定理 ⟹ Weierstrass 乘积定理。给定零点列 an → ∞ 。对每个 n 取 pn 使 ∑n |an|^-(pn+1) &lt; ∞ （例如 pn = n 即可，因为 |an| → ∞ ）。 内闭一致收敛：在…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e28.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.entire.html#proofs">解析延拓与整函数</a><span class="sep">›</span><span aria-current="page">e28.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e28.implication</code></p>
+  <h1>逐点选 <span class="mx">$p_{n}$</span> 保证内闭一致收敛，乘积即成整函数</h1>
+  <p class="pf-rel big"><a href="../nodes/def.elementary-factor.html">Weierstrass 初等因子</a> <span class="op">+</span> <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="op">⟹</span> <a href="../nodes/thm.weierstrass-product.html">Weierstrass 乘积定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.elementary-factor.html">Weierstrass 初等因子</a> <span class="an-en" lang="en">Weierstrass elementary factors</span> <code>def.elementary-factor</code>
+  <div class="an-stm"><p>对整数 <span class="mx">$p \ge 0$</span> 定义<strong>初等因子</strong></p><div class="mx mx-d">$$E_{p}(z) := \begin{cases} 1 - z, &amp; p = 0,\\ (1 - z)\exp\left(z + \frac{z^{2}}{2} + \cdots + \frac{z^{p}}{p}\right), &amp; p \ge 1.\end{cases}$$</div><p>关键性质：<span class="mx">$E_{p}$</span> 是整函数，<span class="mx">$E_{p}(0) = 1$</span>，它<strong>唯一的零点</strong>是 <span class="mx">$z = 1$</span>；并且当 <span class="mx">$p$</span> 越大，<span class="mx">$E_{p}(z)$</span> 在 <span class="mx">$|z| \le 1$</span> 上越接近 <span class="mx">$1$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="an-en" lang="en">Weierstrass convergence theorem</span> <code>thm.weierstrass-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_{k}$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯，且在每个紧集 <span class="mx">$K \subset \Omega$</span> 上一致收敛于 <span class="mx">$f$</span>。则</p><ol><li value="1"><span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯；</li><li value="2">对每个 <span class="mx">$m \ge 1$</span>，<span class="mx">$f_{k}^{(m)} \to f^{(m)}$</span> 在每个紧集上一致收敛。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.weierstrass-product.html">Weierstrass 乘积定理</a> <span class="an-en" lang="en">Weierstrass product theorem</span> <code>thm.weierstrass-product</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{a_{n}\}$</span> 是 <span class="mx">$\mathbb{C}$</span> 中一列趋于 <span class="mx">$\infty$</span> 的点（可重复，重复次数 = 零点重数）。则存在整函数 <span class="mx">$f$</span> 使它的零点集<strong>恰好</strong>是 <span class="mx">$\{a_{n}\}$</span>，且可以写成</p><div class="mx mx-d">$$f(z) = z^{m} e^{g(z)} \prod_{n=1}^{\infty} E_{p_{n}}\left(\frac{z}{a_{n}}\right),$$</div><p>其中 <span class="mx">$m$</span> 是 <span class="mx">$0$</span> 作为零点的重数，<span class="mx">$p_{n}$</span> 是适当选取的非负整数（保证乘积内闭一致收敛）。</p><p>于是：<strong>整函数的零点（连同重数）可以任意指定</strong>，剩下的自由度只是一个「无零点的整函数」<span class="mx">$e^{g}$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>给定零点列 <span class="mx">$a_{n} \to \infty$</span>。对每个 <span class="mx">$n$</span> 取 <span class="mx">$p_{n}$</span> 使 <span class="mx">$\sum_{n} |a_{n}|^{-(p_{n}+1)} &lt; \infty$</span>（例如 <span class="mx">$p_{n} = n$</span> 即可，因为 <span class="mx">$|a_{n}| \to \infty$</span>）。</p><p><strong>内闭一致收敛</strong>：在 <span class="mx">$|z| \le R$</span> 上，只有有限多个 <span class="mx">$|a_{n}| \le 2R$</span>；对其余的 <span class="mx">$n$</span> 有 <span class="mx">$|z/a_{n}| \le 1/2$</span>，由初等因子估计</p><div class="mx mx-d">$$\left|1 - E_{p_{n}}\!\left(\frac{z}{a_{n}}\right)\right| \le \left|\frac{z}{a_{n}}\right|^{p_{n}+1},$$</div><p>而 <span class="mx">$\sum |a_{n}|^{-(p_{n}+1)}$</span> 收敛，故乘积在 <span class="mx">$|z| \le R$</span> 上一致收敛到一个无零点全纯函数。</p><p><strong>零点</strong>：每个因子只在 <span class="mx">$z = a_{n}$</span> 处为零，重数等于该点在序列中出现的次数；再乘上 <span class="mx">$z^{m}$</span> 补齐 <span class="mx">$0$</span> 处的重数。上述估计说明乘积在紧集上一致收敛；由 <a class="pn-xlink" data-xlink="thm.weierstrass-convergence" href="#" title="thm.weierstrass-convergence">Weierstrass 收敛性定理</a>，极限全纯，故乘积为整函数。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>Weierstrass 乘积 = 「零点可任意指定」；剩下的自由度正是 <span class="mx">$e^{g}$</span>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e28.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.weierstrass-product.html#e-e28.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.entire.html#proofs">解析延拓与整函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e28.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

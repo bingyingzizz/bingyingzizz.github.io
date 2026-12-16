@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>反常积分的定义 + Cauchy 准则 比较判敛 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：反常积分 + Cauchy 收敛准则 ⟹ 反常积分的比较判敛。以无穷区间 ∫a^+∞ 为例（无界函数的情形把 R → ∞ 换成 ε → 0^+ ，逐字照搬）。记 I(R) := ∫a^R f 。 Cauchy 准则的形式： ∫a^+∞ f 收敛当且仅当对每个 ε 0 存在 R0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.improper-comparison.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.riemann.html#proofs">Riemann 积分</a><span class="sep">›</span><span aria-current="page">imp.improper-comparison</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.improper-comparison</code></p>
+  <h1>反常积分的定义 + Cauchy 准则 <span class="mx">$\implies$</span> 比较判敛</h1>
+  <p class="pf-rel big"><a href="../nodes/def.improper-integral.html">反常积分</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="op">⟹</span> <a href="../nodes/prop.improper-comparison.html">反常积分的比较判敛</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.improper-integral.html">反常积分</a> <span class="an-en" lang="en">Improper Integral</span> <code>def.improper-integral</code>
+  <div class="an-stm"><p><strong>无穷区间</strong>：若 <span class="mx">$f$</span> 在每个 <span class="mx">$[a, R]$</span> 上可积，定义</p><div class="mx mx-d">$$\int_a^{+\infty} f := \lim_{R \to +\infty} \int_a^{R} f$$</div><p>（极限存在且有限时称<strong>收敛</strong>，否则称发散）。</p><p><strong>无界函数</strong>：若 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上无界、但在每个 <span class="mx">$[a, b - \varepsilon]$</span> 上可积，定义</p><div class="mx mx-d">$$\int_a^{b} f := \lim_{\varepsilon \to 0^{+}} \int_a^{b - \varepsilon} f$$</div><p>两种情况可以混合（既是无穷区间又无界），此时要<strong>分段</strong>处理：每一段都必须收敛。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-criterion.html">Cauchy 收敛准则</a> <span class="an-en" lang="en">Cauchy criterion</span> <code>thm.cauchy-criterion</code>
+  <div class="an-stm"><p>实数列 <span class="mx">$\{x_n\}$</span> 收敛（到某个实数），当且仅当它是 Cauchy 列。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.improper-comparison.html">反常积分的比较判敛</a> <span class="an-en" lang="en">Comparison Test for Improper Integrals</span> <code>prop.improper-comparison</code>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在不含端点的区间上可积，且 <span class="mx">$|f(x)| \le g(x)$</span> 在近端成立。</p><ul><li><span class="mx">$\int g$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$\int f$</span> 收敛；</li><li><strong>绝对收敛</strong>：<span class="mx">$\int |f|$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$\int f$</span> 收敛；</li><li>若 <span class="mx">$f \ge 0$</span>，则 <span class="mx">$\int f$</span> 收敛当且仅当 <span class="mx">$\lim \int$</span> 的上确界有限（单调性判别法）。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>以无穷区间 <span class="mx">$\int_a^{+\infty}$</span> 为例（无界函数的情形把 <span class="mx">$R \to \infty$</span> 换成 <span class="mx">$\varepsilon \to 0^{+}$</span>，逐字照搬）。记 <span class="mx">$I(R) := \int_a^{R} f$</span>。</p><ol><li value="1"><strong>Cauchy 准则的形式</strong>：<span class="mx">$\int_a^{+\infty} f$</span> 收敛当且仅当对每个 <span class="mx">$\varepsilon &gt; 0$</span> 存在 <span class="mx">$R_0$</span>，使 <span class="mx">$R_0 &lt; p &lt; q$</span> 时 <span class="mx">$\bigl| \int_p^{q} f \bigr| &lt; \varepsilon$</span>（把数列的 Cauchy 准则用在 <span class="mx">$R \mapsto I(R)$</span> 上，配合区间可加性）。</li><li value="2"><strong>绝对收敛 <span class="mx">$\implies$</span> 收敛</strong>：若 <span class="mx">$\int |f|$</span> 收敛，则对 <span class="mx">$p &lt; q$</span>，<span class="mx">$\bigl| \int_p^q f \bigr| \le \int_p^q |f|$</span>，右端由第 1 步可以任意小，故 <span class="mx">$\int f$</span> 收敛。</li><li value="3"><strong>比较</strong>：设 <span class="mx">$|f| \le g$</span> 近端成立。若 <span class="mx">$\int g$</span> 收敛，则由第 1 步，<span class="mx">$\int_p^q |f| \le \int_p^q g$</span> 也可以任意小，故 <span class="mx">$\int |f|$</span> 收敛，再由第 2 步得 <span class="mx">$\int f$</span> 收敛。</li><li value="4"><strong>非负情形的单调性</strong>：<span class="mx">$f \ge 0$</span> 时 <span class="mx">$R \mapsto \int_a^R f$</span> 单调递增，故收敛当且仅当它有上界。∎</li></ol></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 1 步是全部关键：<strong>反常积分的收敛问题被翻译成「尾部的积分可以任意小」</strong>，从此与级数判敛的套路完全平行（级数的 Cauchy 准则也长这样）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.improper-comparison">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.improper-comparison.html#e-imp.improper-comparison">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.riemann.html#proofs">Riemann 积分 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.improper-comparison.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

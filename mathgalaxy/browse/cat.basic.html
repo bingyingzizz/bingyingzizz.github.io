@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>范畴与图（Categories and Diagrams）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="范畴与图 / Categories and Diagrams：29 个概念。造出「范畴」这个概念本身：先有图 (V, E, s, t) ，再配上复合与单位，得到一个六元组。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cat.basic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#category">范畴论</a><span class="sep">›</span><span aria-current="page">范畴与图</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#B03A5B">
+  <p class="eyebrow">范畴论 · Category Theory · 星团 cluster</p>
+  <h1>范畴与图 <span lang="en">Categories and Diagrams</span></h1>
+  <p class="lede">造出「范畴」这个概念本身：先有图 <span class="mx">$(V, E, s, t)$</span>，再配上复合与单位，得到一个六元组。</p>
+  <p class="at-meta"><code>cat.basic</code> · 29 个概念 concepts · 2 个证明页 proof pages ·
+    <a href="../#c=cat.basic">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.universe">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.universe.html">Grothendieck 宇宙</a><span class="an-en" lang="en">Universe</span><code>def.universe</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>一个集合 <span class="mx">$U$</span> 叫<strong>宇宙</strong>，如果它对集合论的基本构造封闭：</p><ol><li value="1">（传递）<span class="mx">$x \in u \in U \implies x \in U$</span>；</li><li value="2"><span class="mx">$x, y \in U \implies \{ x, y \} \in U$</span>；</li><li value="3"><span class="mx">$x \in U \implies \mathcal{P}(x) \in U$</span>；</li><li value="4">对任意 <span class="mx">$p \in U$</span> 与任意 <span class="mx">$f : p \to U$</span>，有 <span class="mx">$\bigcup_{t \in p} f(t) \in U$</span>。</li></ol><p>若 <span class="mx">$U$</span> 含有无穷集，则 <span class="mx">$\mathbb{N} \in U$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.power-set.html">幂集 𝒫(X)</a> · <a href="../nodes/def.union-inter.html">并集与交集</a></p>
+</li>
+<li class="an" id="ax.grothendieck-universe">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.grothendieck-universe.html">Grothendieck 宇宙公理</a><span class="an-en" lang="en">Grothendieck universe axiom</span><code>ax.grothendieck-universe</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p><strong>每个集合都装得进某个宇宙。</strong> 这是一条独立的公理：</p><div class="mx mx-d">$$\forall x \, \exists U \left[ U \in \mathrm{Univ} \wedge  x \in U \right]$$</div><p>其中「宇宙」按「Grothendieck 宇宙」那份定义：传递，且对配对、幂集、以内部集合为索引的并封闭。</p><p>⭐ 等价的常用说法：<strong>强不可达基数无界地多</strong> —— 对每个序数 <span class="mx">$\alpha$</span> 都有强不可达基数 <span class="mx">$\kappa &gt; \alpha$</span>，此时 <span class="mx">$V_{\kappa}$</span> 本身就是一个宇宙。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.universe.html">Grothendieck 宇宙</a></p>
+</li>
+<li class="an" id="def.graph">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.graph.html">图</a><span class="an-en" lang="en">Graph</span><code>def.graph</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>一个<strong>图</strong>是一个四元组</p><div class="mx mx-d">$$( V, E, s, t )$$</div><p>其中 <span class="mx">$V$</span> 与 <span class="mx">$E$</span> 是集合，<span class="mx">$s, t : E \to V$</span> 是函数 —— 分别叫<strong>起点映射</strong>与<strong>终点映射</strong>。<span class="mx">$V$</span> 的元素叫<strong>顶点</strong>，<span class="mx">$E$</span> 的元素叫<strong>边</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.pair.html">有序对</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category.html">范畴</a><span class="an-en" lang="en">Category</span><code>def.category</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>一个<strong>范畴</strong>是一个六元组</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.graph.html">图</a> · <a href="../nodes/thm.product.html">笛卡尔积存在</a> · <a href="../nodes/def.subset.html">子集</a></p>
+</li>
+<li class="an" id="def.graph-morphism">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.graph-morphism.html">图的态射</a><span class="an-en" lang="en">Graph morphism</span><code>def.graph-morphism</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>从图 <span class="mx">$(V, E, s, t)$</span> 到图 <span class="mx">$(V', E', s', t')$</span> 的<strong>态射</strong>是一对函数</p><div class="mx mx-d">$$\varphi_1 : V \to V', \qquad \varphi_2 : E \to E'$$</div><p>使得下面两个方块都交换：</p><div class="mx mx-d">$$s' \circ \varphi_2 = \varphi_1 \circ s, \qquad t' \circ \varphi_2 = \varphi_1 \circ t$$</div><p>也就是说：<span class="mx">$\varphi_1$</span> 把一条边的起点送到这条边的像的起点，把终点送到终点。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.graph.html">图</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.category-of-groups">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-groups.html">群范畴</a><span class="an-en" lang="en">Category of groups</span><code>def.category-of-groups</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p><strong>群范畴</strong> <span class="mx">$\mathbf{Grp}$</span>：对象是群，态射是群同态，复合是映射复合，单位是恒等同态。</p><p><strong>极限与余极限</strong>：积是直积、终对象是平凡群；等化子是子群、拉回是纤维积。余积是自由积、始对象也是平凡群（与终对象同构，故 <span class="mx">$\mathbf{Grp}$</span> 有零对象）；余等化子是商群（取正规闭包），推出是 amalgamated free product。 它有<strong>遗忘函子</strong> <span class="mx">$\mathbf{Grp}\to\mathbf{Set}$</span>；交换群另单列为 <a class="pn-xlink" data-xlink="def.abelian-group" href="#" title="def.abelian-group">阿贝尔群</a>，其范畴见 <a class="pn-xlink" data-xlink="def.category-of-abelian-groups" href="#" title="def.category-of-abelian-groups">阿贝尔群范畴</a>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="def.category-of-monoids">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-monoids.html">幺半群范畴</a><span class="an-en" lang="en">Category of monoids</span><code>def.category-of-monoids</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p><strong>幺半群范畴</strong> <span class="mx">$\mathbf{Mon}$</span>：对象是幺半群，态射是幺半群同态。终对象是平凡幺半群 <span class="mx">$\{e\}$</span>；积逐点构造；等化子是子幺半群；拉回是纤维积。</p><p>余积是<strong>自由积</strong>（把字并置后取商使单位与运算相容）；始对象仍是平凡幺半群（与终对象同构）；余等化子是商幺半群（生成同余的闭包）；推出是 amalgamated free product。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.monoid.html">幺半群</a></p>
+</li>
+<li class="an" id="def.category-of-sets">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-sets.html">集合范畴</a><span class="an-en" lang="en">Category of sets</span><code>def.category-of-sets</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p><strong>集合范畴</strong> <span class="mx">$\mathbf{Set}$</span>：对象是集合，态射是函数，复合是映射复合，单位是恒等映射。 <span class="mx">$\mathbf{Set}$</span> 中积是笛卡尔积 <span class="mx">$X\times Y$</span>（投影为坐标映射），终对象是单点集，等化子是 <span class="mx">$\{x:f(x)=g(x)\}$</span>，拉回是纤维积 <span class="mx">$X\times_Z Y$</span>；余积是不交并 <span class="mx">$X\sqcup Y$</span>，始对象是空集，余等化子是商 <span class="mx">$Y/\sim$</span>（由 <span class="mx">$f(x)\sim g(x)$</span> 生成），推出是粘合。它是遗忘函子的标准靶。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="def.category-of-topological-spaces">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a><span class="an-en" lang="en">Category of topological spaces</span><code>def.category-of-topological-spaces</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p><strong>拓扑空间范畴</strong> <span class="mx">$\mathbf{Top}$</span>：对象是拓扑空间，态射是连续映射，复合是映射复合，单位是恒等映射。 积取积拓扑，终对象是单点空间；等化子取子空间拓扑，拉回取纤维积。余积取不交并拓扑（始对象是空空间），余等化子取商拓扑，推出取粘合。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="def.isomorphism">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.isomorphism.html">同构</a><span class="an-en" lang="en">Isomorphism</span><code>def.isomorphism</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是范畴，<span class="mx">$f : X \to Y$</span> 是其中的态射。称 <span class="mx">$f$</span> 是<strong>同构</strong>，如果存在态射 <span class="mx">$g : Y \to X$</span> 使</p><div class="mx mx-d">$$g \circ f = \mathrm{id}_{X}, \qquad f \circ g = \mathrm{id}_{Y}.$$</div><p>这样的 <span class="mx">$g$</span> 唯一（若 <span class="mx">$g, g'$</span> 都行，则 <span class="mx">$g = g' f g = g'$</span>），记 <span class="mx">$g = f^{-1}$</span>；此时称 <span class="mx">$X$</span> 与 <span class="mx">$Y$</span> <strong>同构</strong>，记 <span class="mx">$X \cong Y$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="def.section-retraction">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.section-retraction.html">截面与收缩</a><span class="an-en" lang="en">Section / retraction</span><code>def.section-retraction</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 是范畴里的一条态射。</p><ul><li><span class="mx">$f$</span> 的<strong>截面</strong>（section）是态射 <span class="mx">$g : Y \to X$</span>，使</li></ul><div class="mx mx-d">$$f \circ g = 1_Y$$</div><ul><li><span class="mx">$f$</span> 的<strong>收缩</strong>（retraction）是态射 <span class="mx">$g : Y \to X$</span>，使</li></ul><div class="mx mx-d">$$g \circ f = 1_X$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="def.subcategory">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.subcategory.html">子范畴</a><span class="an-en" lang="en">Subcategory</span><code>def.subcategory</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 的<strong>子范畴</strong> <span class="mx">$\mathcal{C}'$</span> 由以下数据组成：</p><ol><li value="1">对象的一个子类 <span class="mx">$\operatorname{Ob}(\mathcal{C}') \subseteq \operatorname{Ob}(\mathcal{C})$</span>；</li><li value="2">对每对 <span class="mx">$X, Y \in \mathcal{C}'$</span>，一个子集 <span class="mx">$\operatorname{Hom}_{\mathcal{C}'}(X, Y) \subseteq \operatorname{Hom}_{\mathcal{C}}(X, Y)$</span>；</li></ol><p>要求这些态射对复合封闭、且包含每个对象的恒等态射。（<span class="mx">$X, Y$</span> 之间的全部态射都取上时叫<strong>满子范畴</strong>。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="def.category-of-abelian-groups">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a><span class="an-en" lang="en">Category of abelian groups</span><code>def.category-of-abelian-groups</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p><strong>阿贝尔群范畴</strong> <span class="mx">$\mathbf{Ab}$</span>：对象是阿贝尔群，态射是群同态；它是 <span class="mx">$\mathbf{Grp}$</span> 的<strong>全子范畴</strong>。</p><p>遗忘函子 <span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> 把阿贝尔群送到其底层集合；<span class="mx">$\mathbb Z\text{-}\mathbf{Mod}$</span> 与 <span class="mx">$\mathbf{Ab}$</span> 等价。极限：积为直积、终对象为零群、等化子为子群、拉回为纤维积；余极限：余积为直和、始对象为零群、余等化子为商群、推出为粘合。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="def.category-of-fields">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-fields.html">域范畴</a><span class="an-en" lang="en">Category of fields</span><code>def.category-of-fields</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p><strong>域范畴</strong> <span class="mx">$\mathbf{Field}$</span>：对象是域，态射是域同态（自动单射）。它<strong>没有终对象</strong>（零环不是域），<strong>没有始对象</strong>（<span class="mx">$\mathbb Q$</span> 与 <span class="mx">$\mathbb F_p$</span> 不能同时接收同一个域的同态），也<strong>没有二元积</strong>（<span class="mx">$\mathbb Q$</span> 与 <span class="mx">$\mathbb F_p$</span> 的积不存在）。因此 <span class="mx">$\mathbf{Field}$</span> 既不完备也不余完备。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.field.html">域</a></p>
+</li>
+<li class="an" id="prop.functor-preserves-sections">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.functor-preserves-sections.html">函子保截面与收缩</a><span class="an-en" lang="en">Functors preserve sections and retractions</span><code>prop.functor-preserves-sections</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>函子把<strong>截面</strong>（resp. <strong>收缩</strong>、<strong>同构</strong>）送到截面（resp. 收缩、同构）；特别地函子把同构送到同构。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.section-retraction.html">截面与收缩</a></p>
+</li>
+<li class="an" id="def.category-of-rings">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-rings.html">环范畴</a><span class="an-en" lang="en">Category of rings</span><code>def.category-of-rings</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p><strong>环范畴</strong> <span class="mx">$\mathbf{Rng}$</span>：对象是环（按 <a class="pn-xlink" data-xlink="def.ring" href="#" title="def.ring">环</a> 的约定：不要求幺元、不要求交换），态射是环同态。<strong>零环是零对象</strong>（既是始对象又是终对象）；积逐点构造；等化子是子环；拉回是纤维积。</p><p>余积是环的<strong>自由积</strong>；余等化子是商环（取生成的双边理想的闭包）；推出是 amalgamated free product。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.ring-hom.html">环同态</a></p>
+</li>
+<li class="an" id="def.localization">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.localization.html">局部化</a><span class="an-en" lang="en">Localization</span><code>def.localization</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是范畴，<span class="mx">$W$</span> 是 <span class="mx">$\mathcal{C}$</span> 中一族态射（想「当成同构」的那些）。</p><p><span class="mx">$\mathcal{C}$</span> 关于 <span class="mx">$W$</span> 的<strong>局部化</strong> <span class="mx">$\mathrm{ho}(\mathcal{C})$</span> 是这样一个范畴，连同函子 <span class="mx">$\gamma : \mathcal{C} \to \mathrm{ho}(\mathcal{C})$</span>：</p><ol><li value="1">对每个 <span class="mx">$w \in W$</span>，<span class="mx">$\gamma(w)$</span> 是同构；</li><li value="2"><strong>泛性质</strong>：对任何函子 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 使每个 <span class="mx">$w \in W$</span> 的像都是同构，存在唯一的 <span class="mx">$\overline{F} : \mathrm{ho}(\mathcal{C}) \to \mathcal{D}$</span> 使 <span class="mx">$\overline{F} \circ \gamma = F$</span>。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.section-retraction.html">截面与收缩</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a></p>
+</li>
+<li class="an" id="def.category-of-algebras">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-algebras.html">R-代数范畴</a><span class="an-en" lang="en">Category of algebras</span><code>def.category-of-algebras</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>固定交换含幺环 <span class="mx">$R$</span>。<strong><span class="mx">$R$</span>-代数范畴</strong> <span class="mx">$R\text{-}\mathbf{Alg}$</span>：对象是含幺结合 <span class="mx">$R$</span>-代数（乘法不必交换），态射是保 <span class="mx">$1$</span> 的 <span class="mx">$R$</span>-代数同态。</p><p><span class="mx">$R$</span> 是始对象（<span class="mx">$r\mapsto r1$</span>）；本图允许<strong>零代数</strong>（<span class="mx">$1=0$</span>），它是终对象。积逐点构造；等化子是子代数；拉回是纤维积。余积是自由积；余等化子是商代数（生成的双边理想）；推出是 amalgamated free product。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.algebra-over-ring.html">环上的代数</a> · <a href="../nodes/def.ring.html">环</a> · <a href="../nodes/def.ring-hom.html">环同态</a></p>
+</li>
+<li class="an" id="def.category-of-g-sets">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-g-sets.html">G-集范畴</a><span class="an-en" lang="en">Category of G-sets</span><code>def.category-of-g-sets</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p><strong><span class="mx">$G$</span>-集范畴</strong> <span class="mx">$G\text{-}\mathbf{Set}$</span>：对象是左 <span class="mx">$G$</span>-集，态射是等变映射。终对象是单点集（平凡作用）；积取对角作用；等化子是不动点子集；拉回是纤维积。</p><p>始对象是空集；余积是不交并；余等化子是商 <span class="mx">$G$</span>-集（生成等价关系的闭包）；推出是粘合。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.group-action.html">群作用</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="prop.localization-functor-exact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.localization-functor-exact.html">允许右分式演算时局部化函子正合</a><span class="an-en" lang="en">The localisation functor is exact for right fractions</span><code>prop.localization-functor-exact</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{C}$</span> 关于 <span class="mx">$W$</span> 容许<strong>右分式演算</strong>，则局部化函子 <span class="mx">$Q : \mathcal{C} \to \mathrm{ho}(\mathcal{C})$</span> <strong>正合</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.localization.html">局部化</a></p>
+</li>
+<li class="an" id="prop.matrix-category">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.matrix-category.html">矩阵范畴</a><span class="an-en" lang="en">The matrix category</span><code>prop.matrix-category</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p><span class="mx">$k$</span> 交换时 <span class="mx">$\operatorname{Mat}(k)$</span>（对象 <span class="mx">$\mathbb{N}$</span>、<span class="mx">$\operatorname{Hom}(m,n) = M_{n \times m}(k)$</span>、复合是矩阵乘法）是<strong>小范畴</strong>；</p><p><span class="mx">$k$</span> 是域时 <span class="mx">$\operatorname{Mat}(k) \simeq$</span> 有限维 <span class="mx">$k$</span>-向量空间范畴（<strong>等价但不同构</strong>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.vector-space.html">向量空间</a></p>
+</li>
+<li class="an" id="prop.preorder-as-category">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.preorder-as-category.html">预序集就是「Hom 至多一元」的小范畴</a><span class="an-en" lang="en">A preorder is a category with at most one arrow</span><code>prop.preorder-as-category</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><ol><li value="1">把预序集看成小范畴（<span class="mx">$x \le y$</span> 给唯一态射）给出一个<strong>全忠实</strong>函子，其本质像恰是「每对对象之间至多一个态射」的小范畴；</li><li value="2">预序集 <span class="mx">$X$</span> 与它的<strong>有序商</strong> <span class="mx">$Y$</span>（把 <span class="mx">$x \le y \le x$</span> 粘起来）是<strong>等价</strong>的范畴。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.cat-equivalence.html">范畴等价</a></p>
+</li>
+<li class="an" id="def.category-of-vector-spaces">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.category-of-vector-spaces.html">向量空间范畴</a><span class="an-en" lang="en">Category of vector spaces</span><code>def.category-of-vector-spaces</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p><strong>向量空间范畴</strong> <span class="mx">$\mathbf{Vect}_K$</span>：对象是域 <span class="mx">$K$</span> 上的向量空间，态射是 <span class="mx">$K$</span>-线性映射，复合是映射复合，单位是恒等映射。</p><p>有限维向量空间构成<strong>全子范畴</strong> <span class="mx">$\mathbf{Vect}_K^{\mathrm{fd}}$</span>：对象只取有限维空间，态射仍是全部线性映射。</p><p><span class="mx">$\mathbf{Vect}_K$</span> 是<strong>加性范畴</strong>：<span class="mx">$\operatorname{Hom}_K(V,W)$</span> 按逐点和、逐点数乘成为 <span class="mx">$K$</span>-向量空间，复合对每个变元线性；有限直和同时是积与余积。它是<strong>完备且余完备</strong>的：积=直积、终对象=零空间、等化子=子空间、拉回=纤维积；余积=直和、始对象=零空间、余等化子=商空间、推出=粘合。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.vector-space.html">向量空间</a> · <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="prop.cat-final-initial-products">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cat-final-initial-products.html">Cat 的终始对象与有限积</a><span class="an-en" lang="en">Terminal and initial objects and finite products in Cat</span><code>prop.cat-final-initial-products</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbf{Cat}$</span> 有<strong>终对象</strong>（单对象范畴 <span class="mx">$\mathbf{1}$</span>）、有<strong>始对象</strong>（空范畴 <span class="mx">$\mathbf{0}$</span>）、有<strong>有限积</strong>（积范畴 <span class="mx">$\mathcal{C} \times \mathcal{C}'$</span>）；</p><p>并且 <span class="mx">$\operatorname{Op}(\mathcal{C})$</span> 是域与余域函子 <span class="mx">$\operatorname{Mor}(\mathcal{C}) \rightrightarrows \mathcal{C}$</span> 的<strong>核</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.final-initial.html">终对象 / 始对象</a></p>
+</li>
+<li class="an" id="def.mor-domain-codomain">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.mor-domain-codomain.html">态射范畴上的域与余域函子</a><span class="an-en" lang="en">Domain and codomain functors on the arrow category</span><code>def.mor-domain-codomain</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p><span class="mx">$\operatorname{Mor}(\mathcal{C})$</span> 上有<strong>域函子</strong>与<strong>余域函子</strong>到 <span class="mx">$\mathcal{C}$</span>；对固定 <span class="mx">$X$</span>，切片 <span class="mx">$\mathcal{C}/X \to \mathcal{C}$</span> 与余切片 <span class="mx">$X\backslash\mathcal{C} \to \mathcal{C}$</span> 是遗忘函子。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.slice-category.html">切片范畴</a></p>
+</li>
+<li class="an" id="prop.calculus-of-fractions">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.calculus-of-fractions.html">分式演算下的局部化</a><span class="an-en" lang="en">Calculus of fractions</span><code>prop.calculus-of-fractions</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是小范畴、<span class="mx">$W$</span> 是其中一族态射。称 <span class="mx">$W$</span> <strong>容许右分式演算</strong>，如果：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.localization.html">局部化</a> + <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> <a class="pf" href="../proofs/imp.calculus-of-fractions.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.localization.html">局部化</a> · <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a></p>
+</li>
+<li class="an" id="prop.iso-unique-section">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.iso-unique-section.html">同构的截面与收缩唯一</a><span class="an-en" lang="en">An isomorphism has a unique section and retraction</span><code>prop.iso-unique-section</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$f : X \to Y$</span> 是<strong>同构</strong>，则它的<strong>截面</strong>与<strong>收缩</strong>都存在且<strong>唯一</strong>，而且两者相等，都等于 <span class="mx">$f^{-1}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.section-retraction.html">截面与收缩</a> · <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a></p>
+</li>
+<li class="an" id="prop.localization-hom-colim">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.localization-hom-colim.html">局部化的 Hom 是滤过余极限</a><span class="an-en" lang="en">The hom of a localisation is a filtered colimit</span><code>prop.localization-hom-colim</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设小范畴 <span class="mx">$\mathcal{C}$</span> 关于 <span class="mx">$W$</span> 容许<strong>右分式演算</strong>。则</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathrm{ho}(\mathcal{C})}(X, Y) \;=\; \varinjlim_{X' \to X \in W} \operatorname{Hom}_{\mathcal{C}}(X', Y),$$</div><p>下标遍历所有 <span class="mx">$w : X' \to X$</span>（<span class="mx">$w \in W$</span>），沿这些 <span class="mx">$w$</span> 取<strong>滤过</strong>余极限。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.calculus-of-fractions.html">分式演算下的局部化</a> <a class="pf" href="../proofs/def-dep.lochom-fractions.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.localization.html">局部化</a></p>
+</li>
+<li class="an" id="prop.projective-universal-epi">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.projective-universal-epi.html">投射对象与满态射的截面</a><span class="an-en" lang="en">Projective objects and sections of epimorphisms</span><code>prop.projective-universal-epi</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 有纤维积、且<strong>满态射是万有的</strong>（沿任意态射拉回仍是满态射）。则</p><p><span class="mx">$X$</span> <strong>是投射对象</strong> <span class="mx">$\iff$</span> 每个满态射 <span class="mx">$Y \twoheadrightarrow X$</span> 都<strong>有截面</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.projective-object.html">投射 / 内射对象</a> · <a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">2</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.calculus-of-fractions.html">imp.calculus-of-fractions</a> <span class="pf-rel"><a href="../nodes/def.localization.html">局部化</a> <span class="op">+</span> <a href="../nodes/def.mono.html">单态射 / 满态射 / 同构</a> <span class="op">⟹</span> <a href="../nodes/prop.calculus-of-fractions.html">分式演算下的局部化</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/def-dep.lochom-fractions.html">def-dep.lochom-fractions</a> <span class="pf-rel"><a href="../nodes/prop.calculus-of-fractions.html">分式演算下的局部化</a> <span class="op">⟹</span> <a href="../nodes/prop.localization-hom-colim.html">局部化的 Hom 是滤过余极限</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="fa.baire.html">← Baire 纲与三大定理</a><a href="./">目录 Atlas</a><a href="cat.functor.html">函子与自然变换 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UFD gcd 整环：取公共素因子指数的最小值 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：唯一分解整环 ⟹ gcd 整环。设 A 是 UFD， a, b 非零。把两者写成不可约元的乘积，按相伴类归并： a ∼ ∏i pi^ mi, b ∼ ∏i pi^ ni . （只保留在两者中至少一个里出现的 pi…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ring-ufd-gcd.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.rings.html#proofs">整环与分解</a><span class="sep">›</span><span aria-current="page">imp.ring-ufd-gcd</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.ring-ufd-gcd</code></p>
+  <h1>UFD <span class="mx">$\implies$</span> gcd 整环：取公共素因子指数的最小值</h1>
+  <p class="pf-rel big"><a href="../nodes/def.ufd.html">唯一分解整环</a> <span class="op">⟹</span> <a href="../nodes/def.gcd-domain.html">gcd 整环</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ufd.html">唯一分解整环</a> <span class="an-en" lang="en">Unique factorisation domain</span> <code>def.ufd</code>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫<strong>唯一分解整环</strong>（UFD），若</p><ol><li value="1"><strong>存在性</strong>：每个非零非单位元 <span class="mx">$a$</span> 都能写成有限多个不可约元的乘积；</li><li value="2"><strong>唯一性</strong>：两个这样的分解只差次序与相伴（即把因子逐个配对成相伴元）。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.gcd-domain.html">gcd 整环</a> <span class="an-en" lang="en">GCD domain</span> <code>def.gcd-domain</code>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫 <strong>gcd 整环</strong>，若任意 <span class="mx">$a, b \in A$</span> 都有<strong>最大公因子</strong>：存在 <span class="mx">$d$</span> 使</p><div class="mx mx-d">$$d \mid a,\quad d \mid b,$$</div><p>并且<strong>任何同时整除 <span class="mx">$a, b$</span> 的 <span class="mx">$c$</span> 都整除 <span class="mx">$d$</span></strong>。</p><p>注意「最大」是<strong>整除意义下的最大下界</strong>，不是大小比较 —— 整环上没有全序。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$A$</span> 是 UFD，<span class="mx">$a, b$</span> 非零。把两者写成不可约元的乘积，按相伴类归并：</p><div class="mx mx-d">$$a \sim \prod_{i} p_{i}^{\,m_{i}}, \qquad b \sim \prod_{i} p_{i}^{\,n_{i}} .$$</div><p>（只保留在两者中至少一个里出现的 <span class="mx">$p_{i}$</span>。）</p><p>令 <span class="mx">$d := \prod_{i} p_{i}^{\,\min(m_{i}, n_{i})}$</span>。则 <span class="mx">$d \mid a$</span> 且 <span class="mx">$d \mid b$</span>，故 <span class="mx">$d$</span> 是公因子。</p><p>反之设 <span class="mx">$c \mid a$</span>、<span class="mx">$c \mid b$</span>。把 <span class="mx">$c$</span> 分解，每个不可约因子 <span class="mx">$q \mid c$</span> 都整除 <span class="mx">$a$</span>，而 UFD 里不可约即素，故 <span class="mx">$q$</span> 与某个 <span class="mx">$p_{i}$</span> 相伴，且它在 <span class="mx">$c$</span> 里的重数 <span class="mx">$\le \min(m_{i}, n_{i})$</span>。于是 <span class="mx">$c \mid d$</span>。</p><p>所以 <span class="mx">$d$</span> 是「被一切公因子整除」的那个公因子 —— 即 <span class="mx">$\gcd$</span>。UFD 是 gcd 整环。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>源头是特例或更强的条件、目标是独立的一般定义，这条只作逻辑包含、不分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ring-ufd-gcd">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.gcd-domain.html#e-imp.ring-ufd-gcd">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.rings.html#proofs">整环与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ring-ufd-gcd.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

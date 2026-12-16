@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内蕴几何（Intrinsic Geometry）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="内蕴几何 / Intrinsic Geometry：30 个概念。只靠第一基本形式就能读出的东西：测地线、测地曲率、指数映射、Gauss 绝妙定理（ K 内蕴）、Gauss–Bonnet。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/diffgeom.intrinsic.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#diffgeom">微分几何</a><span class="sep">›</span><span aria-current="page">内蕴几何</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C2703F">
+  <p class="eyebrow">微分几何 · Differential Geometry · 星团 cluster</p>
+  <h1>内蕴几何 <span lang="en">Intrinsic Geometry</span></h1>
+  <p class="lede">只靠第一基本形式就能读出的东西：测地线、测地曲率、指数映射、Gauss 绝妙定理（<span class="mx">$K$</span> 内蕴）、Gauss–Bonnet。</p>
+  <p class="at-meta"><code>diffgeom.intrinsic</code> · 30 个概念 concepts · 21 个证明页 proof pages ·
+    <a href="../#c=diffgeom.intrinsic">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.smooth-manifold">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.smooth-manifold.html">光滑流形</a><span class="an-en" lang="en">Smooth Manifold</span><code>def.smooth-manifold</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 <span class="mx">$\mathbb{R}^{n}$</span> 上的微积分搬到「局部看起来像 <span class="mx">$\mathbb{R}^{n}$</span>」的空间上 —— 造一叠坐标卡，规定换卡时必须是光滑的，此后「光滑函数」才有意义。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.lens-space.html">透镜空间</a> + <a href="../nodes/lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a> <a class="pf" href="../proofs/imp.lens-space-smooth-manifold.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> · <a href="../nodes/def.second-countable.html">第二可数空间</a> · <a href="../nodes/def.homeomorphism.html">同胚</a> · <a href="../nodes/def.real.html">实数系 ℝ</a> · <a href="../nodes/def.topological-manifold.html">拓扑流形</a></p>
+</li>
+<li class="an" id="def.integral-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.integral-form.html">形式的积分</a><span class="an-en" lang="en">Integral of a Differential Form</span><code>def.integral-form</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「<span class="mx">$n$</span>-形式在一个定向区域上积起来」说清楚 —— 它是唯一能自然积分的东西，因为换元时只有最高次外形式的变换因子恰好是行列式（不带绝对值）。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.orientable-manifold.html">可定向流形</a> · <a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a></p>
+</li>
+<li class="an" id="def.tangent-space-manifold">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tangent-space-manifold.html">切空间</a><span class="an-en" lang="en">Tangent Space</span><code>def.tangent-space-manifold</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：在流形上定义「某点的所有方向」。没有外围空间可用，于是改用「过该点的曲线」来抓方向：两条曲线只要在某张卡里速度相同，就规定它们同向。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.smooth-manifold.html">光滑流形</a> + <a href="../nodes/def.partial-derivative.html">偏导数</a> <a class="pf" href="../proofs/imp.tu-tangent-space.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.smooth-manifold.html">光滑流形</a> · <a href="../nodes/def.partial-derivative.html">偏导数</a></p>
+</li>
+<li class="an" id="def.riemannian-metric">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.riemannian-metric.html">Riemann 度量</a><span class="an-en" lang="en">Riemannian Metric</span><code>def.riemannian-metric</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：在每点的切空间上放一个内积，并要求它随点光滑变化 —— 有了它，流形上才有长度、角度、体积，也才有测地线与曲率。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.first-fundamental-form.html">第一基本形式</a> + <a href="../nodes/def.regular-surface.html">曲面与参数化</a> <a class="pf" href="../proofs/imp.tu-surface-riemannian.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.inner-product.html">内积</a> · <a href="../nodes/def.tangent-space-manifold.html">切空间</a> · <a href="../nodes/def.vector-field.html">向量场</a></p>
+</li>
+<li class="an" id="def.affine-connection">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.affine-connection.html">仿射联络</a><span class="an-en" lang="en">Affine Connection</span><code>def.affine-connection</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：规定「把一个向量沿某个方向搬运时怎么变」—— 有了这条规则才能对向量场求导，进而谈加速度、测地线与曲率。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.connection-form.html">联络形式</a> + <a href="../nodes/def.moving-frame.html">活动标架</a> <a class="pf" href="../proofs/imp.tu-surface-connection.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.tangent-space-manifold.html">切空间</a></p>
+</li>
+<li class="an" id="thm.regular-level-set">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.regular-level-set.html">正则水平集定理</a><span class="an-en" lang="en">Regular Level Set Theorem</span><code>thm.regular-level-set</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：给一台「批量生产流形」的机器 —— 一个方程组的解集，只要导数满秩，就是光滑流形，维数 = 变量数减方程数。这是分析通往几何的那座桥。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.implicit-function.html">隐函数定理</a> + <a href="../nodes/def.smooth-manifold.html">光滑流形</a> <a class="pf" href="../proofs/imp.tu-level-set.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.smooth-manifold.html">光滑流形</a></p>
+</li>
+<li class="an" id="def.curvature-tensor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a><span class="an-en" lang="en">Riemann Curvature Tensor</span><code>def.curvature-tensor</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>白话：<strong>曲率张量量的是「沿两个方向搬来搬去，顺序换一下，结果差多少」</strong>。在平坦的平面里怎么换都对，差为零；在球面上换顺序就会差一点，那一点就是曲率。它是内蕴的：公式里只出现 <span class="mx">$g$</span> 与它的导数，没有法向、没有第二基本形式。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.connection-form.html">联络形式</a> · <a href="../nodes/def.affine-connection.html">仿射联络</a></p>
+</li>
+<li class="an" id="def.christoffel-symbol">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a><span class="an-en" lang="en">Christoffel Symbols</span><code>def.christoffel-symbol</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>白话：在曲面上「把向量沿曲线搬家」要一个规则，这个规则叫<strong>联络</strong>；一旦选了局部坐标，联络就退化成 <span class="mx">$2^{3}$</span> 个函数 <span class="mx">$\Gamma^{k}_{ij}$</span>，它们说「<span class="mx">$\partial_{j}$</span> 沿 <span class="mx">$\partial_{i}$</span> 方向搬一点，会多出多少 <span class="mx">$\partial_{k}$</span> 分量」。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.first-fundamental-form.html">第一基本形式</a></p>
+</li>
+<li class="an" id="def.isometry-surface">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.isometry-surface.html">等距</a><span class="an-en" lang="en">Isometry of Surfaces</span><code>def.isometry-surface</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S_{1},S_{2}$</span> 是两张曲面。</p><p>映射 <span class="mx">$\varphi : S_{1}\to S_{2}$</span> 叫<strong>等距</strong>，如果它是微分同胚且保持曲线长度：对每条曲线 <span class="mx">$\alpha \subseteq S_{1}$</span> 有 <span class="mx">$\operatorname{length}(\varphi\circ\alpha) = \operatorname{length}(\alpha)$</span>。</p><p>等价地，微分保持内积：</p><div class="mx mx-d">$$\langle \mathrm{d}\varphi_{p}(v),\mathrm{d}\varphi_{p}(w)\rangle = \langle v,w\rangle,\qquad v,w \in T_{p}S_{1}.$$</div><p>若每点都有邻域与之等距，叫<strong>局部等距</strong>（此时只要求 <span class="mx">$\varphi$</span> 是局部微分同胚）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.first-fundamental-form.html">第一基本形式</a></p>
+</li>
+<li class="an" id="def.ricci-curvature">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ricci-curvature.html">Ricci 曲率</a><span class="an-en" lang="en">Ricci Curvature and Scalar Curvature</span><code>def.ricci-curvature</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把曲率张量缩并一次得到 Ricci 曲率、再缩并一次得到数量曲率 —— 这两个更粗的量才是 Einstein 方程里出现的对象。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> + <a href="../nodes/def.trace.html">迹</a> <a class="pf" href="../proofs/imp.tu-ricci.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.trace.html">迹</a> · <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a></p>
+</li>
+<li class="an" id="def.sectional-curvature">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.sectional-curvature.html">截面曲率</a><span class="an-en" lang="en">Sectional Curvature</span><code>def.sectional-curvature</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把曲率张量压成一个数，让「弯曲」可以比较、可以讲成故事 —— 一个二维截面上的弯曲程度。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> + <a href="../nodes/def.riemannian-metric.html">Riemann 度量</a> <a class="pf" href="../proofs/imp.tu-sectional.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.riemannian-metric.html">Riemann 度量</a> · <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a></p>
+</li>
+<li class="an" id="prop.curvature-tensor-symmetries">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a><span class="an-en" lang="en">Symmetries of the Curvature Tensor</span><code>prop.curvature-tensor-symmetries</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：清点曲率张量到底有几个独立分量 —— 四条对称性把它从 <span class="mx">$n^{4}$</span> 砍到 <span class="mx">$n^{2}(n^{2}-1)/12$</span>。这是「二维曲率只有一个数、四维有两个张量」的算术来源。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> + <a href="../nodes/def.affine-connection.html">仿射联络</a> <a class="pf" href="../proofs/imp.tu-curvature-symmetries.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a></p>
+</li>
+<li class="an" id="def.geodesic">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.geodesic.html">测地线</a><span class="an-en" lang="en">Geodesic</span><code>def.geodesic</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma : I\to S$</span> 是曲面 <span class="mx">$S$</span> 上按弧长参数化的曲线（<span class="mx">$\langle \dot\gamma,\dot\gamma\rangle = 1$</span>）。<span class="mx">$\gamma$</span> 叫<strong>测地线</strong>，如果它的切向量沿自身平行：</p><div class="mx mx-d">$$\nabla_{\dot\gamma(s)}\dot\gamma(s) = 0,\qquad s \in I.$$</div><p>展开成坐标就是<strong>测地线方程</strong>：</p><div class="mx mx-d">$$\frac{\mathrm{d}^{2}x^{k}}{\mathrm{d}s^{2}}+\Gamma^{k}_{ij}(\gamma(s))\frac{\mathrm{d}x^{i}}{\mathrm{d}s}\frac{\mathrm{d}x^{j}}{\mathrm{d}s} = 0,\qquad k = 1,2.$$</div><p>等价的第三张面孔：<span class="mx">$\gamma$</span> 上任意足够短的一段弧，是连接其两端点的<strong>最短</strong>曲线。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a></p>
+</li>
+<li class="an" id="prop.christoffel-frame">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a><span class="an-en" lang="en">Connection Coefficients in an Orthonormal Frame</span><code>prop.christoffel-frame</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$e_{1},e_{2}$</span> 是曲面上的局部单位正交标架，联络形式由 <span class="mx">$\nabla_{X}e_{j} = \omega^{k}_{j}(X)e_{k}$</span> 定义（于是 <span class="mx">$\omega^{k}_{j} = -\omega^{j}_{k}$</span>）。则</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <a class="pf" href="../proofs/imp.christoffel-frame.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.moving-frame.html">活动标架</a> · <a href="../nodes/def.connection-form.html">联络形式</a></p>
+</li>
+<li class="an" id="thm.bianchi-identity">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bianchi-identity.html">比安基恒等式</a><span class="an-en" lang="en">Bianchi Identities</span><code>thm.bianchi-identity</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：曲率张量除了代数对称性，还必须满足一条<strong>微分</strong>恒等式 —— 它是「Einstein 张量散度为零」的几何来源，也是广义相对论里能量守恒的对应物。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> + <a href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a> <a class="pf" href="../proofs/imp.tu-bianchi.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> · <a href="../nodes/def.ricci-curvature.html">Ricci 曲率</a></p>
+</li>
+<li class="an" id="def.exponential-map">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.exponential-map.html">指数映射</a><span class="an-en" lang="en">Exponential Map</span><code>def.exponential-map</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>白话：<strong>指数映射把「朝哪个方向走多远」变成「最后落在哪一点」</strong> —— 从一个切向量 <span class="mx">$v$</span> 出发、沿测地线走 <span class="mx">$1$</span> 秒，落点就是 <span class="mx">$\exp_{p}(v)$</span>。有了它，弯曲曲面在 <span class="mx">$p$</span> 附近就能用平面上的极坐标 <span class="mx">$(\rho,\theta)$</span> 记账。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.geodesic.html">测地线</a></p>
+</li>
+<li class="an" id="def.gauss-curvature">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.gauss-curvature.html">Gauss 曲率</a><span class="an-en" lang="en">Gaussian Curvature</span><code>def.gauss-curvature</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>白话：二维曲面上「曲率」其实只有<strong>一个数</strong>，这个数就是高斯曲率 <span class="mx">$K$</span>。这里用曲率张量的一个分量算出它，下一节点（绝妙定理）再说明它和 <span class="mx">$k_{1}k_{2}$</span> 是同一个数。</p><p>曲面 <span class="mx">$S$</span> 在点 <span class="mx">$p$</span> 的<strong>高斯曲率</strong>由曲率张量定义为</p><div class="mx mx-d">$$K(p) = \frac{\langle R(\partial_{1},\partial_{2})\partial_{2},\partial_{1}\rangle}{\det(g_{ij})} = \frac{R_{1221}}{g_{11}g_{22}-g_{12}^{2}},$$</div><p>（<span class="mx">$1,2$</span> 是局部坐标指标）。在单位正交标架 <span class="mx">$e_{1},e_{2}$</span> 下它退化为</p><div class="mx mx-d">$$K = \langle R(e_{1},e_{2})e_{2},e_{1}\rangle .$$</div><p>另一方面，若 <span class="mx">$h_{ij}$</span> 是第二基本形式在同一标架下的系数矩阵，则 <span class="mx">$K = \det(h_{ij}) = k_{1}k_{2}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> · <a href="../nodes/def.second-fundamental-form.html">第二基本形式</a></p>
+</li>
+<li class="an" id="def.geodesic-curvature">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.geodesic-curvature.html">测地曲率</a><span class="an-en" lang="en">Geodesic Curvature</span><code>def.geodesic-curvature</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma$</span> 是 <span class="mx">$S$</span> 上按弧长参数化的曲线，<span class="mx">$n$</span> 是 <span class="mx">$S$</span> 的单位法向。<strong>测地曲率向量</strong>与<strong>测地曲率</strong>分别是</p><div class="mx mx-d">$$\vec\kappa_{g} = \nabla_{\dot\gamma}\dot\gamma = (\ddot\gamma)^{\top},\qquad k_{g} = \langle \vec\kappa_{g},\,n\times\dot\gamma\rangle = \langle \ddot\gamma,\,n\times\dot\gamma\rangle,$$</div><p>其中 <span class="mx">$(\cdot)^{\top}$</span> 表示投到切平面，<span class="mx">$n\times\dot\gamma$</span> 是切平面内与 <span class="mx">$\dot\gamma$</span> 正交的单位向量（Darboux 标架 <span class="mx">$(T,n,u)$</span> 里的 <span class="mx">$u$</span>，<span class="mx">$T = \dot\gamma$</span>）。于是「<span class="mx">$k_{g}$</span> 恒等于零」正好就是测地线的判据：</p><div class="mx mx-d">$$k_{g}(\gamma)\equiv 0 \iff \nabla_{\dot\gamma}\dot\gamma\equiv 0 .$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.geodesic.html">测地线</a></p>
+</li>
+<li class="an" id="def.intrinsic-quantity">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.intrinsic-quantity.html">内蕴量</a><span class="an-en" lang="en">Intrinsic Quantity</span><code>def.intrinsic-quantity</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S \subseteq \mathbb{R}^{3}$</span> 是正则曲面，<span class="mx">$I$</span> 是它的第一基本形式。由 <span class="mx">$S$</span> 上的点、切向量与曲线所决定的一个量叫<strong>内蕴的</strong>，如果它只依赖 <span class="mx">$I$</span>（等价地：只依赖度量系数 <span class="mx">$g_{ij}$</span> 及其导数）；否则叫<strong>外在的</strong>。</p><p>形式化的版本：若 <span class="mx">$\varphi : S_{1}\to S_{2}$</span> 是局部等距，则内蕴量在 <span class="mx">$\varphi$</span> 下不变；反之，一切局部等距都保持的量就是内蕴量。</p><p>判别上的<strong>经验法则（只当前置直觉，不是判据）</strong>：只用到 <span class="mx">$\langle \dot\gamma,\dot\gamma\rangle = 1$</span>、角度、面积这类计算的量是内蕴的；出现曲面的单位法向 <span class="mx">$n$</span> 的量通常是外在的。⚠ 但「式子里出现 <span class="mx">$II$</span>」<strong>不能</strong>当成外在的判据：<span class="mx">$K = \det(II)/\det(I)$</span> 就用了 <span class="mx">$II$</span>，而 <span class="mx">$K$</span> 是<strong>内蕴</strong>的（这正是绝妙定理 <a class="pn-xlink" data-xlink="thm.theorema-egregium" href="#" title="thm.theorema-egregium">绝妙定理</a>）。真正的判据只有定义里那条：在<strong>局部等距</strong>下是否不变。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.isometry-surface.html">等距</a> · <a href="../nodes/def.first-fundamental-form.html">第一基本形式</a> · <a href="../nodes/def.second-fundamental-form.html">第二基本形式</a></p>
+</li>
+<li class="an" id="ex.polar-christoffel">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.polar-christoffel.html">极坐标的 Christoffel 符号</a><span class="an-en" lang="en">Christoffel symbols in polar coordinates</span><code>ex.polar-christoffel</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{R}^{2}\setminus\{0\}$</span> 上取极坐标 <span class="mx">$(r, \varphi)$</span>，度量为 <span class="mx">$g = \mathrm{d}r^{2} + r^{2}\,\mathrm{d}\varphi^{2}$</span>。则 Christoffel 符号只有三个非零：</p><div class="mx mx-d">$$\Gamma^{r}_{\varphi\varphi} = -r, \qquad \Gamma^{\varphi}_{r\varphi} = \Gamma^{\varphi}_{\varphi r} = \frac{1}{r}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> · <a href="../nodes/def.geodesic.html">测地线</a></p>
+</li>
+<li class="an" id="prop.geodesic-existence">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.geodesic-existence.html">测地线的局部存在唯一性</a><span class="an-en" lang="en">Local Existence and Uniqueness of Geodesics</span><code>prop.geodesic-existence</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>白话：<strong>从任意一点、朝任意方向，都能画出唯一一条「笔直走」的曲线（测地线）</strong> —— 至少在一小段上。这是解二阶常微分方程的存在唯一性，没有任何几何玄机；它的用途是把「方向」变成「位置」（下一站的指数映射）。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.geodesic.html">测地线</a> + <a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <a class="pf" href="../proofs/imp.geodesic-existence.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.stokes">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.stokes.html">Stokes 定理</a><span class="an-en" lang="en">Stokes' Theorem</span><code>thm.stokes</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把微积分基本定理升到任意维 —— 边界上的积分等于内部外微分的积分，一个公式吃掉 Green、Gauss–Ostrogradsky 与 Kelvin–Stokes。</p><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维<strong>紧致、定向、带边</strong>的光滑流形，<span class="mx">$\omega$</span> 是 <span class="mx">$M$</span> 上的 <span class="mx">$(n-1)$</span>-形式，要求 <span class="mx">$\omega$</span> 光滑到以 <span class="mx">$\partial M$</span> 为界、且 <span class="mx">$\mathrm{d}\omega$</span> 在 <span class="mx">$M$</span> 上可积（<span class="mx">$\partial M$</span> 是零测集，故只需 <span class="mx">$\mathrm{d}\omega$</span> 在内部可积）。更一般地，「<span class="mx">$\omega$</span> 在内部 <span class="mx">$C^{1}$</span>、<span class="mx">$\mathrm{d}\omega$</span> 可积、且 <span class="mx">$\omega$</span> 在 <span class="mx">$\partial M$</span> 上有连续迹」就够。则</p><div class="mx mx-d">$$\int_{M}\mathrm{d}\omega = \int_{\partial M}\omega ,$$</div><p>其中 <span class="mx">$\partial M$</span> 取<strong>诱导定向</strong>（先取外法向、再取 <span class="mx">$M$</span> 的定向），<span class="mx">$\partial M$</span> 允许为空（此时右边为零）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.integral-form.html">形式的积分</a> + <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <a class="pf" href="../proofs/imp.tu-stokes.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integral-form.html">形式的积分</a> · <a href="../nodes/def.orientable-surface.html">R³ 中的可定向曲面</a> · <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> · <a href="../nodes/def.form-on-manifold.html">微分形式</a> · <a href="../nodes/prop.exterior-derivative-manifold.html">外微分</a> · <a href="../nodes/def.orientable-manifold.html">可定向流形</a></p>
+</li>
+<li class="an" id="ex.sphere-curvature">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.sphere-curvature.html">球面的曲率</a><span class="an-en" lang="en">Curvature of a sphere</span><code>ex.sphere-curvature</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S^{2}_{R} = \{\, x \in \mathbb{R}^{3} : \lVert x \rVert = R \,\}$</span>，取向外的单位法向 <span class="mx">$n = x/R$</span>。则</p><div class="mx mx-d">$$K = \frac{1}{R^{2}}, \qquad H = \pm\frac{1}{R}, \qquad k_{1} = k_{2} = \pm\frac{1}{R}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> · <a href="../nodes/def.second-fundamental-form.html">第二基本形式</a></p>
+</li>
+<li class="an" id="lem.gauss-lemma">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.gauss-lemma.html">Gauss 引理</a><span class="an-en" lang="en">Gauss's Lemma</span><code>lem.gauss-lemma</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p \in S$</span>、<span class="mx">$v \in \operatorname{Dom}(\exp_{p})$</span>、<span class="mx">$w \in T_{v}(T_{p}S)$</span>。则</p><div class="mx mx-d">$$\langle (\mathrm{d}\exp_{p})_{v}(v),\,(\mathrm{d}\exp_{p})_{v}(w)\rangle = \langle v,w\rangle .$$</div><p>也就是说：指数映射在径向方向上按弧长成比例（测地线按弧长参数化），而<strong>测地线与测地圆处处正交</strong>。写成测地极坐标就是</p><div class="mx mx-d">$$I = \mathrm{d}\rho^{2}+G(\rho,\theta)\,\mathrm{d}\theta^{2},\qquad \sqrt{G} = \rho+O(\rho^{3}).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.exponential-map.html">指数映射</a> + <a href="../nodes/def.geodesic.html">测地线</a> <a class="pf" href="../proofs/imp.gauss-lemma.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="lem.normal-coord-euclidean">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.normal-coord-euclidean.html">法坐标的欧氏性</a><span class="an-en" lang="en">Normal Coordinates Are Euclidean to First Order</span><code>lem.normal-coord-euclidean</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(x^{1},x^{2})$</span> 是 <span class="mx">$p$</span> 处的法坐标。则在该点</p><div class="mx mx-d">$$g_{ij}(p) = \delta_{ij},\qquad \Gamma^{k}_{ij}(p) = 0,\qquad \partial_{k}g_{ij}(p) = 0 .$$</div><p>即：度量在<strong>任意一点</strong>都可以被坐标一阶拉直。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.exponential-map.html">指数映射</a> <a class="pf" href="../proofs/imp.normal-coord.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.curvature-split">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.curvature-split.html">曲率分解</a><span class="an-en" lang="en">Splitting of the Curvature of a Curve</span><code>prop.curvature-split</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma$</span> 是 <span class="mx">$S$</span> 上按弧长参数化的曲线，<span class="mx">$n$</span> 是 <span class="mx">$S$</span> 的单位法向，<span class="mx">$\kappa$</span>、<span class="mx">$\kappa_{n}$</span>、<span class="mx">$k_{g}$</span> 分别是它在 <span class="mx">$\mathbb{R}^{3}$</span> 中的曲率、关于 <span class="mx">$n$</span> 的法曲率和测地曲率。</p><p>则 <span class="mx">$\{n,\,n\times\dot\gamma\}$</span> 是 <span class="mx">$\dot\gamma$</span> 的正交补的一组单位正交基，且</p><div class="mx mx-d">$$\ddot\gamma = \kappa_{n}n+k_{g}\,(n\times\dot\gamma),\qquad \kappa^{2} = k_{g}^{2}+\kappa_{n}^{2},$$</div><p>其中 <span class="mx">$\kappa_{n} = \mathrm{II}(\dot\gamma,\dot\gamma) = -\langle \dot\gamma,\mathrm{d}n(\dot\gamma)\rangle$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <a class="pf" href="../proofs/imp.curvature-split.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.second-fundamental-form.html">第二基本形式</a> · <a href="../nodes/def.normal-curvature.html">法曲率</a> · <a href="../nodes/def.weingarten-map.html">Weingarten 变换</a></p>
+</li>
+<li class="an" id="thm.liouville-formula">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.liouville-formula.html">Liouville 公式</a><span class="an-en" lang="en">Liouville's Formula</span><code>thm.liouville-formula</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p>白话：<strong>测地曲率 = 曲线自己转的角度减去标架被度量「带着转」的角度</strong>，而后者只由 <span class="mx">$E, G$</span> 的偏导数决定。所以只要知道度量（也就是 <span class="mx">$I$</span>），就能算出任何曲线的测地曲率 —— 不需要曲面怎么嵌在 <span class="mx">$\mathbb{R}^{3}$</span> 里。</p><p>设 <span class="mx">$(u,v)$</span> 是 <span class="mx">$S$</span> 的<strong>正交</strong>参数网（<span class="mx">$F = 0$</span>，<span class="mx">$I = E\,\mathrm{d}u^{2}+G\,\mathrm{d}v^{2}$</span>），<span class="mx">$\gamma$</span> 按弧长参数化，<span class="mx">$\theta(s)$</span> 是 <span class="mx">$\dot\gamma(s)$</span> 与 <span class="mx">$u$</span> 线（<span class="mx">$\partial_{u}$</span> 方向）的夹角。则</p><div class="mx mx-d">$$k_{g}(\gamma) = \frac{\mathrm{d}\theta}{\mathrm{d}s}-\frac{(\ln E)_{v}}{2\sqrt{G}}\cos\theta+\frac{(\ln G)_{u}}{2\sqrt{E}}\sin\theta.$$</div><p>特别地：<span class="mx">$\gamma$</span> 是测地线当且仅当 <span class="mx">$\theta$</span> 满足这个一阶方程 —— 测地线的「转向」，被度量系数的导数完全决定。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.geodesic-curvature.html">测地曲率</a> + <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <a class="pf" href="../proofs/imp.liouville.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.principal-curvature.html">主曲率</a></p>
+</li>
+<li class="an" id="thm.gauss-bonnet">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.gauss-bonnet.html">Gauss–Bonnet 定理</a><span class="an-en" lang="en">Gauss–Bonnet Theorem</span><code>thm.gauss-bonnet</code><span class="lay" title="依赖深度 dependency depth">L37</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M \subseteq \mathbb{R}^{3}$</span> 是紧致、可定向的曲面（允许带分段光滑边界）。则</p><div class="mx mx-d">$$\int_{M}K\,\mathrm{d}A+\int_{\partial M}k_{g}\,\mathrm{d}s+\sum_{i}(\pi-\alpha_{i}) = 2\pi\chi(M),$$</div><p>其中 <span class="mx">$\chi(M)$</span> 是欧拉示性数，<span class="mx">$\mathrm{d}A$</span> 是面积元，<span class="mx">$\partial M$</span> 取使 <span class="mx">$M$</span> 落在左侧的定向，<span class="mx">$\alpha_{1}, \ldots, \alpha_{m}$</span> 是分段光滑边界在<strong>角点</strong>处的内角（边界光滑时角点集为空，那一项和就是 <span class="mx">$0$</span>）。特别地，<strong>闭</strong>曲面（<span class="mx">$\partial M = \emptyset$</span>）上</p><div class="mx mx-d">$$\int_{M}K\,\mathrm{d}A = 2\pi\chi(M).$$</div><p>于是 <span class="mx">$K$</span> 的全积分是一个<strong>拓扑</strong>量：球面 <span class="mx">$4\pi$</span>、环面 <span class="mx">$0$</span>、亏格 <span class="mx">$g$</span> 的闭曲面 <span class="mx">$4\pi(1-g)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.liouville-formula.html">Liouville 公式</a> + <a href="../nodes/def.geodesic-curvature.html">测地曲率</a> + <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> + <a href="../nodes/thm.stokes.html">Stokes 定理</a> <a class="pf" href="../proofs/imp.gauss-bonnet.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> · <a href="../nodes/def.geodesic-curvature.html">测地曲率</a> · <a href="../nodes/def.area-element.html">面积元</a> · <a href="../nodes/def.orientable-surface.html">R³ 中的可定向曲面</a></p>
+</li>
+<li class="an" id="thm.theorema-egregium">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.theorema-egregium.html">绝妙定理</a><span class="an-en" lang="en">Theorema Egregium</span><code>thm.theorema-egregium</code><span class="lay" title="依赖深度 dependency depth">L37</span></div>
+  <div class="an-stm"><p>高斯曲率 <span class="mx">$K$</span> 只依赖第一基本形式 <span class="mx">$I$</span>。准确地说：若 <span class="mx">$\varphi : S_{1}\to S_{2}$</span> 是局部等距，则</p><div class="mx mx-d">$$K_{1}(p) = K_{2}(\varphi(p))\qquad (p \in S_{1}).$$</div><p>等价地，<span class="mx">$K$</span> 可以只用 <span class="mx">$g_{ij}$</span> 及其一、二阶导数写成一条公式。</p><p>而 <span class="mx">$K$</span> 的原始定义 <span class="mx">$k_{1}k_{2}$</span> 用到第二基本形式（外在量）—— 所以这不是定义的推论，而是定理。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> + <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> + <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <a class="pf" href="../proofs/imp.egregium-frame.html" title="证明 · proof">⊢</a> · <a href="../nodes/lem.gauss-lemma.html">Gauss 引理</a> + <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <a class="pf" href="../proofs/imp.egregium-polar.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.gauss-equation.html">Gauss 方程</a> + <a href="../nodes/thm.structure-equations.html">结构方程</a> <a class="pf" href="../proofs/imp.gauss-egregium.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.intrinsic-quantity.html">内蕴量</a> · <a href="../nodes/def.isometry-surface.html">等距</a></p>
+</li>
+<li class="an" id="thm.constant-gauss-curvature">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.constant-gauss-curvature.html">常 Gauss 曲率曲面</a><span class="an-en" lang="en">Surfaces of constant Gauss curvature</span><code>thm.constant-gauss-curvature</code><span class="lay" title="依赖深度 dependency depth">L39</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「<span class="mx">$K$</span> 为常数」推到极致 —— 答案极干净：局部只有三种。这是内蕴几何真正发挥威力的地方（全程只用第一基本形式）。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.gauss-lemma.html">Gauss 引理</a> + <a href="../nodes/thm.structure-equations.html">结构方程</a> + <a href="../nodes/thm.gauss-equation.html">Gauss 方程</a> <a class="pf" href="../proofs/dep-cgc-geo.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> · <a href="../nodes/def.first-fundamental-form.html">第一基本形式</a> · <a href="../nodes/def.developable-surface.html">可展曲面</a> · <a href="../nodes/def.isometry-surface.html">等距</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">21</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.christoffel-frame.html">imp.christoffel-frame</a> <span class="pf-rel"><a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <span class="op">⟹</span> <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.geodesic-existence.html">imp.geodesic-existence</a> <span class="pf-rel"><a href="../nodes/def.geodesic.html">测地线</a> <span class="op">+</span> <a href="../nodes/def.christoffel-symbol.html">克里斯托费尔记号</a> <span class="op">⟹</span> <a href="../nodes/prop.geodesic-existence.html">测地线的局部存在唯一性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.gauss-lemma.html">imp.gauss-lemma</a> <span class="pf-rel"><a href="../nodes/def.exponential-map.html">指数映射</a> <span class="op">+</span> <a href="../nodes/def.geodesic.html">测地线</a> <span class="op">⟹</span> <a href="../nodes/lem.gauss-lemma.html">Gauss 引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.normal-coord.html">imp.normal-coord</a> <span class="pf-rel"><a href="../nodes/def.exponential-map.html">指数映射</a> <span class="op">⟹</span> <a href="../nodes/lem.normal-coord-euclidean.html">法坐标的欧氏性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.liouville.html">imp.liouville</a> <span class="pf-rel"><a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <span class="op">+</span> <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <span class="op">⟹</span> <a href="../nodes/thm.liouville-formula.html">Liouville 公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.curvature-split.html">imp.curvature-split</a> <span class="pf-rel"><a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <span class="op">⟹</span> <a href="../nodes/prop.curvature-split.html">曲率分解</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.egregium-frame.html">imp.egregium-frame</a> <span class="pf-rel"><a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="op">+</span> <a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/prop.christoffel-frame.html">标架下的联络系数</a> <span class="op">⟹</span> <a href="../nodes/thm.theorema-egregium.html">绝妙定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.egregium-polar.html">imp.egregium-polar</a> <span class="pf-rel"><a href="../nodes/lem.gauss-lemma.html">Gauss 引理</a> <span class="op">+</span> <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="op">⟹</span> <a href="../nodes/thm.theorema-egregium.html">绝妙定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.gauss-bonnet.html">imp.gauss-bonnet</a> <span class="pf-rel"><a href="../nodes/thm.liouville-formula.html">Liouville 公式</a> <span class="op">+</span> <a href="../nodes/def.geodesic-curvature.html">测地曲率</a> <span class="op">+</span> <a href="../nodes/def.gauss-curvature.html">Gauss 曲率</a> <span class="op">+</span> <a href="../nodes/thm.stokes.html">Stokes 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.gauss-bonnet.html">Gauss–Bonnet 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.gauss-egregium.html">imp.gauss-egregium</a> <span class="pf-rel"><a href="../nodes/thm.gauss-equation.html">Gauss 方程</a> <span class="op">+</span> <a href="../nodes/thm.structure-equations.html">结构方程</a> <span class="op">⟹</span> <a href="../nodes/thm.theorema-egregium.html">绝妙定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-level-set.html">imp.tu-level-set</a> <span class="pf-rel"><a href="../nodes/thm.implicit-function.html">隐函数定理</a> <span class="op">+</span> <a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="op">⟹</span> <a href="../nodes/thm.regular-level-set.html">正则水平集定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-tangent-space.html">imp.tu-tangent-space</a> <span class="pf-rel"><a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="op">+</span> <a href="../nodes/def.partial-derivative.html">偏导数</a> <span class="op">⟹</span> <a href="../nodes/def.tangent-space-manifold.html">切空间</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.tu-surface-riemannian.html">imp.tu-surface-riemannian</a> <span class="pf-rel"><a href="../nodes/def.first-fundamental-form.html">第一基本形式</a> <span class="op">+</span> <a href="../nodes/def.regular-surface.html">曲面与参数化</a> <span class="op">⟹</span> <a href="../nodes/def.riemannian-metric.html">Riemann 度量</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-surface-connection.html">imp.tu-surface-connection</a> <span class="pf-rel"><a href="../nodes/def.connection-form.html">联络形式</a> <span class="op">+</span> <a href="../nodes/def.moving-frame.html">活动标架</a> <span class="op">⟹</span> <a href="../nodes/def.affine-connection.html">仿射联络</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-curvature-symmetries.html">imp.tu-curvature-symmetries</a> <span class="pf-rel"><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/def.affine-connection.html">仿射联络</a> <span class="op">⟹</span> <a href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-bianchi.html">imp.tu-bianchi</a> <span class="pf-rel"><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/prop.curvature-tensor-symmetries.html">曲率张量的对称性</a> <span class="op">⟹</span> <a href="../nodes/thm.bianchi-identity.html">比安基恒等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-sectional.html">imp.tu-sectional</a> <span class="pf-rel"><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/def.riemannian-metric.html">Riemann 度量</a> <span class="op">⟹</span> <a href="../nodes/def.sectional-curvature.html">截面曲率</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-ricci.html">imp.tu-ricci</a> <span class="pf-rel"><a href="../nodes/def.curvature-tensor.html">Riemann 曲率张量</a> <span class="op">+</span> <a href="../nodes/def.trace.html">迹</a> <span class="op">⟹</span> <a href="../nodes/def.ricci-curvature.html">Ricci 曲率</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.tu-stokes.html">imp.tu-stokes</a> <span class="pf-rel"><a href="../nodes/def.integral-form.html">形式的积分</a> <span class="op">+</span> <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="op">⟹</span> <a href="../nodes/thm.stokes.html">Stokes 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.lens-space-smooth-manifold.html">imp.lens-space-smooth-manifold</a> <span class="pf-rel"><a href="../nodes/def.lens-space.html">透镜空间</a> <span class="op">+</span> <a href="../nodes/lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a> <span class="op">⟹</span> <a href="../nodes/def.smooth-manifold.html">光滑流形</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep-cgc-geo.html">dep-cgc-geo</a> <span class="pf-rel"><a href="../nodes/lem.gauss-lemma.html">Gauss 引理</a> <span class="op">+</span> <a href="../nodes/thm.structure-equations.html">结构方程</a> <span class="op">+</span> <a href="../nodes/thm.gauss-equation.html">Gauss 方程</a> <span class="op">⟹</span> <a href="../nodes/thm.constant-gauss-curvature.html">常 Gauss 曲率曲面</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="diffgeom.surface.html">← 曲面论</a><a href="./">目录 Atlas</a><a href="analysis.complex.html">复变函数基础 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

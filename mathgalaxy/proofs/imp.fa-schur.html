@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>代数基本定理 复方阵可三角化 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：代数基本定理 ⟹ Schur 三角化。① FTA 给特征值。特征多项式 χA(t) = det(tI - A) 是 n 次复系数多项式，由代数基本定理它有根 λ ；于是 A - λ I 奇异，存在单位向量 x 使 Ax = λ x 。 ② 归纳。在基 (x, u2, …, un)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-schur.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.inner.html#proofs">内积空间与正交性</a><span class="sep">›</span><span aria-current="page">imp.fa-schur</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-schur</code></p>
+  <h1>代数基本定理 <span class="mx">$\Longrightarrow$</span> 复方阵可三角化</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.fundamental-algebra.html">代数基本定理</a> <span class="op">⟹</span> <a href="../nodes/thm.schur-triangularization.html">Schur 三角化</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fundamental-algebra.html">代数基本定理</a> <span class="an-en" lang="en">Fundamental theorem of algebra</span> <code>thm.fundamental-algebra</code>
+  <div class="an-stm"><p>每个次数 <span class="mx">$\ge 1$</span> 的复系数多项式 <span class="mx">$p \in \mathbb{C}[z]$</span> 都有复根。等价地：</p><ul><li><span class="mx">$\mathbb{C}$</span> 是<strong>代数闭域</strong>：<span class="mx">$\mathbb{C}[z]$</span> 中不可约多项式恰好是那些一次多项式；</li><li>每个 <span class="mx">$p \ne 0$</span> 都可以唯一地写成</li></ul><div class="mx mx-d">$$p(z) = c\,(z - z_1)^{e_1} \cdots (z - z_m)^{e_m}, \qquad c \in \mathbb{C}^{\times}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.schur-triangularization.html">Schur 三角化</a> <span class="an-en" lang="en">Schur Triangularization</span> <code>thm.schur-triangularization</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：酉对角化要求太强（只有正规矩阵做得到，<a class="pn-xlink" data-xlink="thm.spectral-matrix" href="#" title="thm.spectral-matrix">谱定理（矩阵版）</a>）。退一步只要求<strong>上三角</strong>，那就不挑矩阵了 —— 任何复方阵都行。</p><p>设 <span class="mx">$A \in M_{n}(\mathbb{C})$</span>。则存在<strong>酉</strong>矩阵 <span class="mx">$U$</span> 使</p><div class="mx mx-d">$$U^{*}AU = T ,$$</div><p>其中 <span class="mx">$T$</span> 是<strong>上三角</strong>矩阵，且 <span class="mx">$T$</span> 的对角元恰是 <span class="mx">$A$</span> 的特征值（按任意事先指定的次序排列）。</p><p>实情形：任意实方阵正交相似于<strong>实 Schur 形</strong>，即分块上三角，对角块为 <span class="mx">$1\times 1$</span> 或 <span class="mx">$2\times 2$</span>（对应成对的共轭复特征值）。</p><p><strong>特例</strong>：<span class="mx">$A$</span> 正规时 <span class="mx">$T$</span> 必是对角阵 —— 这就是谱定理（<a class="pn-xlink" data-xlink="thm.spectral-matrix" href="#" title="thm.spectral-matrix">谱定理（矩阵版）</a>）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① FTA 给特征值</strong>。特征多项式 <span class="mx">$\chi_{A}(t) = \det(tI - A)$</span> 是 <span class="mx">$n$</span> 次复系数多项式，由<strong>代数基本定理</strong>它有根 <span class="mx">$\lambda$</span>；于是 <span class="mx">$A - \lambda I$</span> 奇异，存在单位向量 <span class="mx">$x$</span> 使 <span class="mx">$Ax = \lambda x$</span>。</p><p><strong>② 归纳</strong>。在基 <span class="mx">$(x, u_{2}, \ldots, u_{n})$</span> 下 <span class="mx">$A$</span> 的矩阵是分块上三角：左上角是 <span class="mx">$\lambda$</span>，第一列除它之外全为 <span class="mx">$0$</span>（这正是 <span class="mx">$Ax = \lambda x$</span> 的直接结果），右下角是 <span class="mx">$(n-1)$</span> 阶块 <span class="mx">$A_{1}$</span>。对 <span class="mx">$(n-1)$</span> 阶的 <span class="mx">$A_{1}$</span> 用归纳假设 —— 每一步同样要 FTA 保证下一个特征值存在。于是 <span class="mx">$A$</span> 相似于上三角。</p><p><strong>③ 反过来也对</strong>。若每个复方阵都可三角化，取多项式 <span class="mx">$p$</span> 的友矩阵 <span class="mx">$C_{p}$</span>（它的特征多项式就是 <span class="mx">$p$</span>）：<span class="mx">$C_{p}$</span> 上三角化后特征多项式是一串一次因子的乘积，故 <span class="mx">$p$</span> 在 <span class="mx">$\mathbb{C}$</span> 上有根 —— 即 FTA。所以「<span class="mx">$\mathbb{C}$</span> 代数闭」与「复方阵都可三角化」是同一件事；酉相似（<span class="mx">$U^{*}$</span> 而不只是 <span class="mx">$P^{-1}$</span>）另需正交化，见下一条边。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-schur">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.schur-triangularization.html#e-imp.fa-schur">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.inner.html#proofs">内积空间与正交性 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-schur.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

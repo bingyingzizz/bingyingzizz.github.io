@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>直和的正合性 直和项继承平坦 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：自由模平坦 + 分裂短正合列 ⟹ 平坦的直和项。设 F = M ⊕ M2 平坦。由「与直和交换」，对每个 A 有自然同构 A ⊗R F ≅ (A ⊗R M) ⊕ (A ⊗R M2). （ ⟸ ） 若 M 与 M2 平坦，右边正合，故 (-) ⊗ F 正合 ✓。 （ ⟹ ） 设 (-…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.flat-summand.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.flat.html#proofs">平坦模</a><span class="sep">›</span><span aria-current="page">imp.flat-summand</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.flat-summand</code></p>
+  <h1>直和的正合性 <span class="mx">$\implies$</span> 直和项继承平坦</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.free-flat.html">自由模平坦</a> <span class="op">+</span> <a href="../nodes/def.split-exact.html">分裂短正合列</a> <span class="op">⟹</span> <a href="../nodes/prop.flat-summand.html">平坦的直和项</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.free-flat.html">自由模平坦</a> <span class="an-en" lang="en">Free and Projective Modules Are Flat</span> <code>prop.free-flat</code>
+  <div class="an-stm"><p>自由模 <span class="mx">$R^{(I)}$</span> 是<strong>平坦</strong>的；更一般地，<strong>投射模平坦</strong>。</p><p>具体地，<span class="mx">$M \otimes_{R} R^{(I)} \cong M^{(I)}$</span> 自然（<span class="mx">$m \otimes (r_{i})_{i} \mapsto (m r_{i})_{i}$</span>），而「取 <span class="mx">$I$</span> 重直和」逐分量判定正合性。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.split-exact.html">分裂短正合列</a> <span class="an-en" lang="en">Split short exact sequence</span> <code>def.split-exact</code>
+  <div class="an-stm"><p>短正合列</p><div class="mx mx-d">$$0 \longrightarrow M_{1} \xrightarrow{\;i_{1}\;} M \xrightarrow{\;i_{2}\;} M_{2} \longrightarrow 0$$</div><p>叫<strong>分裂的</strong>，如果它同构于</p><div class="mx mx-d">$$0 \longrightarrow M_{1} \xrightarrow{\;\mathrm{pr}_{1}\;} M_{1} \oplus M_{2} \xrightarrow{\;\mathrm{pr}_{2}\;} M_{2} \longrightarrow 0$$</div><p>（即 <span class="mx">$i_{1}$</span> 是到直和第一个分量的含入、<span class="mx">$i_{2}$</span> 是到第二个分量的投影）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.flat-summand.html">平坦的直和项</a> <span class="an-en" lang="en">Flatness of Direct Summands and Direct Sums</span> <code>prop.flat-summand</code>
+  <div class="an-stm"><p>若 <span class="mx">$F$</span> 平坦且 <span class="mx">$M$</span> 是 <span class="mx">$F$</span> 的<strong>直和项</strong>（<span class="mx">$F \cong M \oplus M_{2}$</span>），则 <span class="mx">$M$</span> 平坦。特别地：</p><ul><li>投射模平坦（投射 = 自由模的直和项，配合 <a class="pn-xlink" data-xlink="prop.free-flat" href="#" title="prop.free-flat">自由模平坦</a>）；</li><li>一族模的直和 <span class="mx">$\bigoplus_{i} M_{i}$</span> 平坦，当且仅当每个 <span class="mx">$M_{i}$</span> 平坦。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$F = M \oplus M_{2}$</span> 平坦。由「与直和交换」，对每个 <span class="mx">$A$</span> 有自然同构</p><div class="mx mx-d">$$A \otimes_{R} F \;\cong\; (A \otimes_{R} M) \oplus (A \otimes_{R} M_{2}).$$</div><p><strong>（<span class="mx">$\Leftarrow$</span>）</strong> 若 <span class="mx">$M$</span> 与 <span class="mx">$M_{2}$</span> 平坦，右边正合，故 <span class="mx">$(-) \otimes F$</span> 正合 ✓。</p><p><strong>（<span class="mx">$\implies$</span>）</strong> 设 <span class="mx">$(-) \otimes F$</span> 正合。</p><p>对任意 <span class="mx">$f : A \to A_{1}$</span>，<span class="mx">$f \otimes F$</span> 在分解下是对角块 <span class="mx">$\mathrm{diag}(f \otimes M,\ f \otimes M_{2})$</span>。</p><p>若 <span class="mx">$x = (x_{1}, x_{2})$</span> 被送到零，则两块分别把 <span class="mx">$x_{1}$</span>、<span class="mx">$x_{2}$</span> 送到零；</p><p>单射性逐分量判定，故 <span class="mx">$f \otimes M$</span> 单 ✓，<span class="mx">$M$</span> 平坦。</p><p><strong>直和情形</strong>：<span class="mx">$(-) \otimes \bigoplus_{i} M_{i} \cong \bigoplus_{i} ((-) \otimes M_{i})$</span> 正合当且仅当每个分量正合 ✓。∎</p><p><strong>投射模平坦</strong>由这条加上 <a class="pn-xlink" data-xlink="prop.free-flat" href="#" title="prop.free-flat">自由模平坦</a> 立刻得到：投射模是自由模的直和项。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠️ 只对直和成立。直积没有「逐分量判定」这种便利（张量不保积），所以平坦性对直积并不自动封闭。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.flat-summand">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.flat-summand.html#e-imp.flat-summand">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.flat.html#proofs">平坦模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.flat-summand.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

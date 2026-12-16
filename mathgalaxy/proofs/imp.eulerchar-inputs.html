@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radó 三角剖分 + 单纯逼近 + 连通分支 （依赖登记，不是蕴含） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Radó 定理 + 单纯逼近 + H₀ 与分支 ⟹ Euler 示性数与亏格。这条边只登记依赖，不证结论。 三者合起来才是证明的输入，没有哪一个单独能推出 χ = 2 - 2g ： thm.rado（Radó 三角剖分存在性）：先把闭可定向曲面变成有限单纯复形 K ，之后 χ(K)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.eulerchar-inputs.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.surfaces.html#proofs">曲面的地形</a><span class="sep">›</span><span aria-current="page">imp.eulerchar-inputs</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.eulerchar-inputs</code></p>
+  <h1>Radó 三角剖分 + 单纯逼近 + <span class="mx">$H_{0}$</span> 连通分支 <span class="mx">$\implies \chi = 2-2g$</span>（依赖登记，不是蕴含）</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.rado.html">Radó 定理</a> <span class="op">+</span> <a href="../nodes/thm.simplicial-approximation.html">单纯逼近</a> <span class="op">+</span> <a href="../nodes/prop.h0-components.html">H₀ 与分支</a> <span class="op">⟹</span> <a href="../nodes/prop.eulerchar-genus.html">Euler 示性数与亏格</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rado.html">Radó 定理</a> <span class="an-en" lang="en">Rado theorem: every compact surface is triangulable</span> <code>thm.rado</code>
+  <div class="an-stm"><p>每个<strong>紧曲面</strong>（紧、连通、<span class="mx">$2$</span> 维拓扑流形，可带边界）都可三角剖分（<a class="pn-xlink" data-xlink="def.triangulation" href="#" title="def.triangulation">三角剖分</a>）。</p><p>等价的常用写法：每个紧连通曲面都同胚于某个<strong>有限</strong>单纯复形的几何实现。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.simplicial-approximation.html">单纯逼近</a> <span class="an-en" lang="en">Simplicial approximation</span> <code>thm.simplicial-approximation</code>
+  <div class="an-stm"><p>设 <span class="mx">$K, L$</span> 是单纯复形，<span class="mx">$K$</span> <strong>有限</strong>，<span class="mx">$f : |K| \to |L|$</span> 连续。记 <span class="mx">$K^{(m)}$</span> 为 <span class="mx">$K$</span> 的 <span class="mx">$m$</span> 次<strong>重心重分</strong>（<span class="mx">$|K^{(m)}| = |K|$</span>，单纯形直径按固定比例缩小）。则存在 <span class="mx">$m \ge 1$</span> 与<strong>单纯映射</strong></p><div class="mx mx-d">$$g : K^{(m)} \longrightarrow L$$</div><p>使 <span class="mx">$|g| \simeq f$</span>（<span class="mx">$|g|$</span> 与 <span class="mx">$f$</span> 同伦）。这样的 <span class="mx">$g$</span> 叫 <span class="mx">$f$</span> 的一个<strong>单纯逼近</strong>。</p><p><strong>推论</strong>：设 <span class="mx">$K$</span> 是有限单纯复形。则包含映射 <span class="mx">$C_{*}(K) \hookrightarrow S_{*}(|K|)$</span> 诱导同构</p><div class="mx mx-d">$$H_{p}(K) \;\cong\; H_{p}(|K|) \qquad \forall p.$$</div><p>于是「多面体的奇异同调可以只按某个三角剖分算成单纯同调」，而后者是<strong>有限矩阵</strong>问题。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.h0-components.html">H₀ 与分支</a> <span class="an-en" lang="en">H0 and path components</span> <code>prop.h0-components</code>
+  <div class="an-stm"><p>设 <span class="mx">$X \ne \emptyset$</span>，<span class="mx">$\pi_{0}(X)$</span> 是它的<strong>道路连通分支</strong>之集。则</p><div class="mx mx-d">$$H_{0}(X) \;\cong\; \bigoplus_{C \in \pi_{0}(X)} \mathbb{Z}.$$</div><p>更精确：从每个分支 <span class="mx">$C$</span> 中取一点 <span class="mx">$x_{C}$</span>，则类 <span class="mx">$[x_{C}]$</span> 构成 <span class="mx">$H_{0}(X)$</span> 的一组基。特别地</p><div class="mx mx-d">$$\tilde{H}_{0}(X) = 0 \iff X \text{ is path-connected}.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.eulerchar-genus.html">Euler 示性数与亏格</a> <span class="an-en" lang="en">Euler characteristic and genus</span> <code>prop.eulerchar-genus</code>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是<strong>闭可定向曲面</strong>，亏格 <span class="mx">$g = \tfrac{1}{2}\operatorname{rank} H_{1}(S;\mathbb{Z})$</span>（<a class="pn-xlink" data-xlink="def.genus" href="#" title="def.genus">亏格</a>）。则</p><div class="mx mx-d">$$\chi(S) = 2 - 2g .$$</div><p>于是 <span class="mx">$\chi$</span> 与 <span class="mx">$g$</span> 互相决定：<span class="mx">$g = (2 - \chi)/2$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>这条边只登记依赖，不证结论。</strong> 三者合起来才是证明的输入，没有哪一个单独能推出 <span class="mx">$\chi = 2 - 2g$</span>：</p><ol><li value="1"><a class="pn-xlink" data-xlink="thm.rado" href="#" title="thm.rado">Radó 定理</a>（Radó 三角剖分存在性）：先把闭可定向曲面变成有限单纯复形 <span class="mx">$K$</span>，之后 <span class="mx">$\chi(K)$</span> 才有定义；</li><li value="2"><a class="pn-xlink" data-xlink="thm.simplicial-approximation" href="#" title="thm.simplicial-approximation">单纯逼近</a>：把连续映射换成单纯映射，于是 <span class="mx">$H_{2}(S) \cong H_{2}(K^{\prime}) \cong \mathbb{Z}$</span>；</li><li value="3"><a class="pn-xlink" data-xlink="prop.h0-components" href="#" title="prop.h0-components">H₀ 与分支</a>：<span class="mx">$H_{0}(S) \cong \mathbb{Z}$</span> 来自 <span class="mx">$S$</span> 连通，即 <span class="mx">$b_{0} = 1$</span>。</li></ol><p>代入 <span class="mx">$\chi = b_{0} - b_{1} + b_{2}$</span> 得 <span class="mx">$\chi = 1 - 2g + 1 = 2 - 2g$</span>。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⚠ 这是依赖登记边，不是逻辑蕴含：把证明用到的三个外部输入登记在图上，读图时能看到本命题缺哪一块就不成立。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.eulerchar-inputs">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.eulerchar-genus.html#e-imp.eulerchar-inputs">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.surfaces.html#proofs">曲面的地形 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.eulerchar-inputs.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

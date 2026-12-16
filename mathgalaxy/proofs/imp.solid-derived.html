@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>阿贝尔子范畴 导出范畴全忠实 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：固态群构成阿贝尔子范畴 + 完备化判据 ⟹ 固态复形与导出范畴。这是 lem.solid-completion-criterion (ii) 的直接翻译：取 AF = Solid ，则 D(Solid) → D(Cond(Ab)) 全忠实，像为满足 RHom(Z[S]^■, C)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.solid-derived.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.solid.html#proofs">固态阿贝尔群</a><span class="sep">›</span><span aria-current="page">imp.solid-derived</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.solid-derived</code></p>
+  <h1>阿贝尔子范畴 <span class="mx">$\implies$</span> 导出范畴全忠实</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> <span class="op">+</span> <a href="../nodes/lem.solid-completion-criterion.html">完备化判据</a> <span class="op">⟹</span> <a href="../nodes/thm.solid-derived.html">固态复形与导出范畴</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.solid-abelian.html">固态群构成阿贝尔子范畴</a> <span class="an-en" lang="en">Solid abelian groups form an abelian subcategory</span> <code>thm.solid-abelian</code>
+  <div class="an-stm"><p>白话：<strong>固态子范畴 <span class="mx">$\mathbf{Solid}$</span> 是一个「像模范畴一样好用」的地方</strong> —— 它有足够多的紧投射对象（<span class="mx">$\prod_I \mathbb{Z}$</span>），所以能造张量积、Ext、导出范畴而不出怪事。这是整套理论的引擎。</p><p class="more">…</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.solid-completion-criterion.html">完备化判据</a> <span class="an-en" lang="en">Criterion for solid completeness</span> <code>lem.solid-completion-criterion</code>
+  <div class="an-stm"><p>白话：这条引理是一把<strong>通用扳手</strong> —— 想说明「某个子范畴像模范畴一样好用（有紧对象、有左伴随、导出范畴全忠实）」，不用逐条验，只要验一条 <span class="mx">$\operatorname{RHom}$</span> 条件。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.solid-derived.html">固态复形与导出范畴</a> <span class="an-en" lang="en">Solid complexes and the derived category</span> <code>thm.solid-derived</code>
+  <div class="an-stm"><p><strong>(ii)</strong> 函子 <span class="mx">$D(\mathbf{Solid}) \to D(\operatorname{Cond}(\mathbf{Ab}))$</span> 全忠实，其本质像恰为 <span class="mx">$D(\operatorname{Cond}(\mathbf{Ab}))$</span> 中的固态复形。</p><p>复形 <span class="mx">$C$</span> 固态当且仅当所有 <span class="mx">$H^i(C)$</span> 都是固态阿贝尔群。</p><p>含入有左伴随</p><div class="mx mx-d">$$C \longmapsto C^{L\blacksquare} : D(\operatorname{Cond}(\mathbf{Ab})) \longrightarrow D(\mathbf{Solid}),$$</div><p>它是 <span class="mx">$M \mapsto M^{\blacksquare}$</span> 的左导出函子。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>这是 <a class="pn-xlink" data-xlink="lem.solid-completion-criterion" href="#" title="lem.solid-completion-criterion">完备化判据</a> (ii) 的直接翻译：取 <span class="mx">$\mathcal{A}_F = \mathbf{Solid}$</span>，则 <span class="mx">$D(\mathbf{Solid}) \to D(\operatorname{Cond}(\mathbf{Ab}))$</span> 全忠实，像为满足 <span class="mx">$\operatorname{RHom}(Z[S]^{\blacksquare}, C) \cong \operatorname{RHom}(\mathbb{Z}[S], C)$</span> 的复形 —— 正是<a class="pn-xlink" data-xlink="def.solid-group" href="#" title="def.solid-group">固态阿贝尔群</a> (iii) 的固态复形。</p><p>「固态当且仅当所有 <span class="mx">$H^i$</span> 固态」与「左伴随是左导出」也都是该引理 (ii) 的结论。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.solid-derived">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.solid-derived.html#e-imp.solid-derived">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.solid.html#proofs">固态阿贝尔群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.solid-derived.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

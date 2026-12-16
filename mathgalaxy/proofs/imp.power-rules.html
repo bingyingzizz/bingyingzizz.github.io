@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>幂的定义 指数律 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：整数幂 + 自然数的运算律 ⟹ 指数律与幂的单调性。正指数。 固定 m ≥ 0 ，对 n 归纳证 a^m+n = a^ma^n ： n = 0 时两边都是 a^m ； n → n+1 时 a^m+n+1 = a^m+na = a^ma^na = a^ma^n+1 。 (a^m)^n…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.power-rules.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式</a><span class="sep">›</span><span aria-current="page">imp.power-rules</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.power-rules</code></p>
+  <h1>幂的定义 <span class="mx">$\implies$</span> 指数律</h1>
+  <p class="pf-rel big"><a href="../nodes/def.power.html">整数幂</a> <span class="op">+</span> <a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a> <span class="op">⟹</span> <a href="../nodes/prop.power-rules.html">指数律与幂的单调性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.power.html">整数幂</a> <span class="an-en" lang="en">Integer powers</span> <code>def.power</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环（如 <span class="mx">$\mathbb{Z}$</span>、<span class="mx">$\mathbb{R}$</span>），<span class="mx">$a \in A$</span>。<strong>整数幂</strong>由递推定义（<span class="mx">$a^{0} := 1$</span> 是<strong>空乘积</strong>的约定，<span class="mx">$a = 0$</span> 时也取 <span class="mx">$0^{0} := 1$</span>）：</p><div class="mx mx-d">$$a^{0} := 1, \qquad a^{n+1} := a^{n} \cdot a \quad (n \in \mathbb{N});$$</div><p>若 <span class="mx">$a$</span> 可逆（在 <span class="mx">$\mathbb{R}$</span> 中即 <span class="mx">$a \ne 0$</span>），再对 <span class="mx">$n \ge 1$</span> 定义</p><div class="mx mx-d">$$a^{-n} := (a^{-1})^{n} = \frac{1}{a^{n}}.$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a> <span class="an-en" lang="en">Arithmetic laws for the natural numbers</span> <code>thm.nat-arith-laws</code>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{N} = \omega$</span> 上取 <a class="pn-xlink" data-xlink="def.nat-arith" href="#" title="def.nat-arith">自然数的加法与乘法</a> 定义的加法与乘法。则对一切 <span class="mx">$m, n, k \in \mathbb{N}$</span>：</p><div class="mx mx-d">$$0 + n = n, \qquad S(m) + n = S(m + n),$$</div><div class="mx mx-d">$$m + n = n + m, \qquad (m + n) + k = m + (n + k),$$</div><div class="mx mx-d">$$m \cdot 0 = 0, \qquad m \cdot n = n \cdot m, \qquad (m n) k = m (n k), \qquad m(n + k) = m n + m k,$$</div><p>以及<strong>消去律</strong></p><div class="mx mx-d">$$m + k = n + k \implies m = n.$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.power-rules.html">指数律与幂的单调性</a> <span class="an-en" lang="en">Power laws and monotonicity</span> <code>prop.power-rules</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换环，<span class="mx">$a, b \in A$</span>，<span class="mx">$m, n \in \mathbb{Z}$</span>（出现负指数时要求 <span class="mx">$a, b$</span> 可逆）。则</p><div class="mx mx-d">$$a^{m+n} = a^{m}\,a^{n}, \qquad (a^{m})^{n} = a^{mn}, \qquad (ab)^{n} = a^{n}\,b^{n}.$$</div><p>若 <span class="mx">$K$</span> 是有序域、<span class="mx">$a &gt; 1$</span>，则对 <span class="mx">$m, n \in \mathbb{Z}$</span>：</p><div class="mx mx-d">$$m &lt; n \iff a^{m} &lt; a^{n};$$</div><p>而 <span class="mx">$0 &lt; a &lt; 1$</span> 时不等号反向；<span class="mx">$a = 1$</span> 时 <span class="mx">$a^{n} = 1$</span> 恒成立。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>正指数。</strong> 固定 <span class="mx">$m \ge 0$</span>，对 <span class="mx">$n$</span> 归纳证 <span class="mx">$a^{m+n} = a^{m}a^{n}$</span>：<span class="mx">$n = 0$</span> 时两边都是 <span class="mx">$a^{m}$</span>；<span class="mx">$n \to n+1$</span> 时 <span class="mx">$a^{m+n+1} = a^{m+n}a = a^{m}a^{n}a = a^{m}a^{n+1}$</span>。</p><p><span class="mx">$(a^{m})^{n} = a^{mn}$</span>：对 <span class="mx">$n$</span> 归纳，用上一条。<span class="mx">$(ab)^{n} = a^{n}b^{n}$</span>：对 <span class="mx">$n$</span> 归纳，用交换性。</p><p><strong>负指数。</strong> <span class="mx">$a^{-n} = (a^{-1})^{n}$</span>，把上面三条用于 <span class="mx">$a^{-1}, b^{-1}$</span> 即可。</p><p><strong>单调性。</strong> <span class="mx">$a &gt; 1$</span> 时 <span class="mx">$a^{n+1} - a^{n} = a^{n}(a - 1) &gt; 0$</span>（<span class="mx">$a^{n} &gt; 0$</span> 由 <span class="mx">$a &gt; 0$</span> 归纳），故 <span class="mx">$n \mapsto a^{n}$</span> 严格递增；</p><p><span class="mx">$m &lt; n \iff a^{m} &lt; a^{n}$</span> 随之成立。</p><p><span class="mx">$0 &lt; a &lt; 1$</span> 时 <span class="mx">$1/a &gt; 1$</span>，把结论用于 <span class="mx">$1/a$</span> 并取倒数（正数取倒数反序）。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.power-rules">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.power-rules.html#e-imp.power-rules">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.power-rules.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

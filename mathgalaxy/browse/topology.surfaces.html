@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>曲面的地形（Surfaces: connected sum and genus）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="曲面的地形 / Surfaces: connected sum and genus：22 个概念。闭曲面分类之前必须先有地形：连通和（挖球 + 沿边界粘）与亏格（一阶同调的秩的一半）。这两个概念都刻意避开「分类定理」：亏格用同调定义，所以不会绕回分类。下一刀才放拓扑流形 / 闭曲面 / 分类定理。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topology.surfaces.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">曲面的地形</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>曲面的地形 <span lang="en">Surfaces: connected sum and genus</span></h1>
+  <p class="lede">闭曲面分类之前必须先有地形：连通和（挖球 + 沿边界粘）与亏格（一阶同调的秩的一半）。这两个概念都刻意避开「分类定理」：亏格用同调定义，所以不会绕回分类。下一刀才放拓扑流形 / 闭曲面 / 分类定理。</p>
+  <p class="at-meta"><code>topology.surfaces</code> · 22 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=topology.surfaces">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.topological-orientability">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.topological-orientability.html">拓扑可定向性</a><span class="an-en" lang="en">Topological orientability</span><code>def.topological-orientability</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维拓扑流形（<span class="mx">$n\ge 1$</span>）。称 <span class="mx">$M$</span> 是<strong>可定向的</strong>，若存在一组图卡 <span class="mx">$(U_{\alpha},\varphi_{\alpha})$</span> 覆盖 <span class="mx">$M$</span>，使得任意两个图卡之间的转移映射</p><div class="mx mx-d">$$\varphi_{\beta}\circ\varphi_{\alpha}^{-1}:\ \varphi_{\alpha}(U_{\alpha}\cap U_{\beta})\longrightarrow \varphi_{\beta}(U_{\alpha}\cap U_{\beta})$$</div><p>都<strong>保向</strong>（<span class="mx">$\mathbb{R}^{n}$</span> 取标准定向；保向的精确定义见注）。这样的图册叫<strong>定向图册</strong>。不存在定向图册时称 <span class="mx">$M$</span> <strong>不可定向</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topological-manifold.html">拓扑流形</a> · <a href="../nodes/def.real.html">实数系 ℝ</a></p>
+</li>
+<li class="an" id="def.connected-sum">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.connected-sum.html">连通和</a><span class="an-en" lang="en">Connected sum</span><code>def.connected-sum</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span>、<span class="mx">$N$</span> 是两个 <span class="mx">$n$</span> 维<strong>连通</strong>拓扑流形（<span class="mx">$n \ge 1$</span>）。在 <span class="mx">$M$</span> 里取一个开球 <span class="mx">$B_{M}$</span>、在 <span class="mx">$N$</span> 里取一个开球 <span class="mx">$B_{N}$</span>，挖掉它们的内部，得到两个带边界球面的流形</p><div class="mx mx-d">$$M^{\circ} := M \setminus \operatorname{int} B_{M}, \qquad N^{\circ} := N \setminus \operatorname{int} B_{N},$$</div><p>它们的边界都是 <span class="mx">$S^{n-1}$</span>。任取一个同胚 <span class="mx">$h : \partial M^{\circ} \to \partial N^{\circ}$</span>，把两者沿边界粘起来：</p><div class="mx mx-d">$$M \# N := M^{\circ} \sqcup N^{\circ} \big/ \bigl( x \sim h(x) \bigr).$$</div><p>得到的拓扑空间叫 <span class="mx">$M$</span> 与 <span class="mx">$N$</span> 的<strong>连通和</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-set.html">商集与等价类</a> · <a href="../nodes/def.smooth-manifold.html">光滑流形</a></p>
+</li>
+<li class="an" id="def.closed-surface">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.closed-surface.html">闭曲面</a><span class="an-en" lang="en">Closed surface</span><code>def.closed-surface</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>一个 <strong>2 维拓扑流形</strong> <span class="mx">$S$</span>（见 <a class="pn-xlink" data-xlink="def.topological-manifold" href="#" title="def.topological-manifold">拓扑流形</a>）叫<strong>闭曲面</strong>，如果</p><ul><li><span class="mx">$S$</span> 是<strong>紧</strong>的；</li><li><span class="mx">$S$</span> 是<strong>连通</strong>的；</li><li><span class="mx">$S$</span> <strong>没有边界</strong>（每一点都有 <span class="mx">$\mathbb{R}^{2}$</span> 的开邻域，没有「半平面」型的点）。</li></ul><p>等价地：<span class="mx">$S$</span> 是紧连通、无边界、局部同胚于 <span class="mx">$\mathbb{R}^{2}$</span> 的 Hausdorff 第二可数空间。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topological-manifold.html">拓扑流形</a> · <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="def.triangulation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.triangulation.html">三角剖分</a><span class="an-en" lang="en">Triangulation of a space</span><code>def.triangulation</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间。<span class="mx">$X$</span> 的一个<strong>三角剖分</strong>是一对 <span class="mx">$(K, h)$</span>：</p><ul><li><span class="mx">$K$</span> 是<strong>单纯复形</strong>（<a class="pn-xlink" data-xlink="def.simplicial-complex" href="#" title="def.simplicial-complex">单纯复形</a>），<span class="mx">$|K|$</span> 是它的几何实现；</li><li><span class="mx">$h : |K| \to X$</span> 是一个<strong>同胚</strong>。</li></ul><p>若这样的 <span class="mx">$(K, h)$</span> 存在，称 <span class="mx">$X$</span> <strong>可三角剖分</strong>。把每个单形在 <span class="mx">$h$</span> 下的像叫 <span class="mx">$X$</span> 的一个<strong>面</strong> （顶点 / 边 / 三角形），于是 <span class="mx">$X$</span> 被写成一堆三角形的并，任意两个三角形只沿<strong>整条边</strong>或一个顶点相交。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a> · <a href="../nodes/def.simplicial-complex.html">单纯复形</a> · <a href="../nodes/def.topological-manifold.html">拓扑流形</a></p>
+</li>
+<li class="an" id="def.polygon-representation">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.polygon-representation.html">多边形表示</a><span class="an-en" lang="en">Polygonal representation of a surface</span><code>def.polygon-representation</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n\ge 2$</span>，<span class="mx">$P$</span> 是平面上的正 <span class="mx">$2n$</span> 边形，其边界边按一个无不动点的对合 <span class="mx">$\tau$</span> 两两配对。把每对边按 <span class="mx">$x\sim\tau(x)$</span> 粘合，商空间 <span class="mx">$S=P/{\sim}$</span> 称为一个<strong>多边形表示</strong>。若每对边粘合时定向相反，则 <span class="mx">$S$</span> 可定向；若存在同向粘合的边对，则 <span class="mx">$S$</span> 不可定向。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-topology.html">商拓扑</a> · <a href="../nodes/def.closed-surface.html">闭曲面</a></p>
+</li>
+<li class="an" id="ex.projective-plane">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.projective-plane.html">射影平面 RP²</a><span class="an-en" lang="en">Projective plane</span><code>ex.projective-plane</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><div class="mx mx-d">$$\mathbb{RP}^{2} := S^{2} \big/ (x \sim -x) ,$$</div><p>（对径粘合的商拓扑）是一个<strong>闭不可定向曲面</strong>，不可定向亏格 <span class="mx">$k = 1$</span>，Euler 示性数 <span class="mx">$\chi(\mathbb{RP}^{2}) = 1$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-surface.html">闭曲面</a></p>
+</li>
+<li class="an" id="lem.combinatorial-classification-surfaces">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.combinatorial-classification-surfaces.html">曲面的组合分类引理</a><span class="an-en" lang="en">Combinatorial classification lemma</span><code>lem.combinatorial-classification-surfaces</code><span class="lay" title="依赖深度 dependency depth">L20</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是有限的连通三角剖分闭曲面。则存在有限步「组合操作」，把 <span class="mx">$K$</span> 化成下列标准形之一：</p><p>• 可定向：<span class="mx">$4g$</span> 边形，边界词 <span class="mx">$a_{1}b_{1}a_{1}^{-1}b_{1}^{-1}\cdots a_{g}b_{g}a_{g}^{-1}b_{g}^{-1}$</span>（<span class="mx">$g\ge0$</span>）；</p><p>• 不可定向：<span class="mx">$2k$</span> 边形，边界词 <span class="mx">$c_{1}c_{1}\cdots c_{k}c_{k}$</span>（<span class="mx">$k\ge1$</span>）。</p><p>操作包括：沿一条边剪开再粘（切-粘）、<span class="mx">$2$</span>–<span class="mx">$2$</span> 翻边、删除单边三角形、顶点归约。标准形由（可定向性，<span class="mx">$\chi$</span>）唯一确定。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.triangulation.html">三角剖分</a> · <a href="../nodes/def.closed-surface.html">闭曲面</a></p>
+</li>
+<li class="an" id="thm.rado">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.rado.html">Radó 定理</a><span class="an-en" lang="en">Rado theorem: every compact surface is triangulable</span><code>thm.rado</code><span class="lay" title="依赖深度 dependency depth">L20</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>每个<strong>紧曲面</strong>（紧、连通、<span class="mx">$2$</span> 维拓扑流形，可带边界）都可三角剖分（<a class="pn-xlink" data-xlink="def.triangulation" href="#" title="def.triangulation">三角剖分</a>）。</p><p>等价的常用写法：每个紧连通曲面都同胚于某个<strong>有限</strong>单纯复形的几何实现。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topological-manifold.html">拓扑流形</a> · <a href="../nodes/def.triangulation.html">三角剖分</a> · <a href="../nodes/def.compact.html">紧</a></p>
+</li>
+<li class="an" id="def.genus">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.genus.html">亏格</a><span class="an-en" lang="en">Genus</span><code>def.genus</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是<strong>闭的</strong>（紧、无边界）<strong>可定向</strong>曲面。定义它的<strong>亏格</strong>为</p><div class="mx mx-d">$$g(M) := \tfrac{1}{2} \operatorname{rank}_{\mathbb{Z}} H_{1}(M; \mathbb{Z}).$$</div><p>即一阶整同调的自由秩的一半。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simplicial-homology.html">单纯同调群</a> · <a href="../nodes/def.connected-sum.html">连通和</a> · <a href="../nodes/def.closed-surface.html">闭曲面</a></p>
+</li>
+<li class="an" id="ex.sphere">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.sphere.html">球面 S²</a><span class="an-en" lang="en">Sphere</span><code>ex.sphere</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><div class="mx mx-d">$$S^{2} := \{\, x \in \mathbb{R}^{3} : \lVert x \rVert = 1 \,\}$$</div><p>配子空间拓扑，是一个<strong>闭曲面</strong>（<a class="pn-xlink" data-xlink="def.closed-surface" href="#" title="def.closed-surface">闭曲面</a>）。它的亏格 <span class="mx">$g = 0$</span>，Euler 示性数 <span class="mx">$\chi(S^{2}) = 2$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-surface.html">闭曲面</a> · <a href="../nodes/def.genus.html">亏格</a> · <a href="../nodes/def.connected-sum.html">连通和</a></p>
+</li>
+<li class="an" id="ex.torus">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.torus.html">环面 T²</a><span class="an-en" lang="en">Torus</span><code>ex.torus</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><div class="mx mx-d">$$T^{2} := S^{1} \times S^{1} ,$$</div><p>（乘积拓扑）是一个<strong>闭可定向曲面</strong>，亏格 <span class="mx">$g = 1$</span>，Euler 示性数 <span class="mx">$\chi(T^{2}) = 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-surface.html">闭曲面</a> · <a href="../nodes/def.genus.html">亏格</a></p>
+</li>
+<li class="an" id="def.handle">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.handle.html">环柄</a><span class="an-en" lang="en">Handle (connected sum with a torus)</span><code>def.handle</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是闭曲面。在 <span class="mx">$S$</span> 上挖去两个开圆盘，得到边界为两个圆周的曲面；再把圆柱 <span class="mx">$S^{1}\times[0,1]$</span> 的两端分别粘到这两个边界圆周上，所得闭曲面称为在 <span class="mx">$S$</span> 上<strong>加一个环柄</strong>。等价地，加环柄就是与环面作连通和：<span class="mx">$S\mapsto S\#T^{2}$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.connected-sum.html">连通和</a> · <a href="../nodes/ex.torus.html">环面 T²</a> · <a href="../nodes/def.genus.html">亏格</a></p>
+</li>
+<li class="an" id="def.branched-cover">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.branched-cover.html">分支覆盖</a><span class="an-en" lang="en">Branched cover of Riemann surfaces</span><code>def.branched-cover</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y$</span> 是紧 Riemann 面（<a class="pn-xlink" data-xlink="def.riemann-surface" href="#" title="def.riemann-surface">Riemann 曲面</a>），<span class="mx">$p : Y \to X$</span> 是<strong>非常数全纯</strong>映射（<a class="pn-xlink" data-xlink="def.holomorphic" href="#" title="def.holomorphic">全纯函数</a>）。则</p><ul><li>存在有限集 <span class="mx">$B \subset X$</span>，使 <span class="mx">$p$</span> 限制在 <span class="mx">$Y \setminus p^{-1}(B) \to X \setminus B$</span> 上是<strong>覆叠映射</strong>（<a class="pn-xlink" data-xlink="def.covering-space" href="#" title="def.covering-space">覆叠空间</a>）；</li><li>这时的层数 <span class="mx">$d$</span>（与点无关，见下面「分歧指数」那条的求和恒等式）叫 <span class="mx">$p$</span> 的<strong>次数</strong>；</li><li><span class="mx">$B$</span> 叫<strong>分支点集</strong>，<span class="mx">$p^{-1}(B)$</span> 的点叫<strong>分歧点</strong>；<span class="mx">$p$</span> 叫 <span class="mx">$X$</span> 上的 <span class="mx">$d$</span> 次<strong>分支覆盖</strong>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.covering-space.html">覆叠空间</a> · <a href="../nodes/def.riemann-surface.html">Riemann 曲面</a> · <a href="../nodes/def.holomorphic.html">全纯函数</a></p>
+</li>
+<li class="an" id="def.ramification-index">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ramification-index.html">分歧指数</a><span class="an-en" lang="en">Ramification index</span><code>def.ramification-index</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p : Y \to X$</span> 是紧 Riemann 面之间的非常数全纯映射，<span class="mx">$q \in Y$</span>、<span class="mx">$p(q) = r$</span>。取 <span class="mx">$q, r$</span> 附近的局部坐标，把 <span class="mx">$p$</span> 写成</p><div class="mx mx-d">$$p(z) - r = (z - q)^{e}\, u(z), \qquad u \text{ 在 } q \text{ 附近全纯且 } u(q) \ne 0 .$$</div><p>这个正整数 <span class="mx">$e = e_{q}$</span> 叫 <span class="mx">$p$</span> 在 <span class="mx">$q$</span> 的<strong>分歧指数</strong>（ramification index）。 <span class="mx">$e_{q} &gt; 1$</span> 时 <span class="mx">$q$</span> 叫<strong>分歧点</strong>、<span class="mx">$r$</span> 叫<strong>分支点</strong>；<span class="mx">$e_{q} = 1$</span> 时 <span class="mx">$p$</span> 在 <span class="mx">$q$</span> 局部双全纯。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.riemann-surface.html">Riemann 曲面</a> · <a href="../nodes/def.branched-cover.html">分支覆盖</a> · <a href="../nodes/def.holomorphic.html">全纯函数</a></p>
+</li>
+<li class="an" id="prop.eulerchar-genus">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.eulerchar-genus.html">Euler 示性数与亏格</a><span class="an-en" lang="en">Euler characteristic and genus</span><code>prop.eulerchar-genus</code><span class="lay" title="依赖深度 dependency depth">L31</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是<strong>闭可定向曲面</strong>，亏格 <span class="mx">$g = \tfrac{1}{2}\operatorname{rank} H_{1}(S;\mathbb{Z})$</span>（<a class="pn-xlink" data-xlink="def.genus" href="#" title="def.genus">亏格</a>）。则</p><div class="mx mx-d">$$\chi(S) = 2 - 2g .$$</div><p>于是 <span class="mx">$\chi$</span> 与 <span class="mx">$g$</span> 互相决定：<span class="mx">$g = (2 - \chi)/2$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> <a class="pf" href="../proofs/dep.eulerchar-eulerchargenus.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.rado.html">Radó 定理</a> + <a href="../nodes/thm.simplicial-approximation.html">单纯逼近</a> + <a href="../nodes/prop.h0-components.html">H₀ 与分支</a> <a class="pf" href="../proofs/imp.eulerchar-inputs.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.triangulation.html">三角剖分</a> · <a href="../nodes/def.genus.html">亏格</a> · <a href="../nodes/def.topological-orientability.html">拓扑可定向性</a> · <a href="../nodes/def.lebesgue-number.html">勒贝格数</a> · <a href="../nodes/def.barycentric-subdivision.html">重心重分</a></p>
+</li>
+<li class="an" id="thm.riemann-hurwitz">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riemann-hurwitz.html">Riemann–Hurwitz 公式</a><span class="an-en" lang="en">Riemann-Hurwitz formula</span><code>thm.riemann-hurwitz</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$p : Y \to X$</span> 是紧 Riemann 面之间的 <span class="mx">$d$</span> 次<strong>分支覆盖</strong>（<a class="pn-xlink" data-xlink="def.branched-cover" href="#" title="def.branched-cover">分支覆盖</a>），<span class="mx">$g_{X}, g_{Y}$</span> 是两边的亏格（<a class="pn-xlink" data-xlink="def.genus" href="#" title="def.genus">亏格</a>），<span class="mx">$\{e_{q}\}$</span> 是分歧指数（<a class="pn-xlink" data-xlink="def.ramification-index" href="#" title="def.ramification-index">分歧指数</a>）。记</p><div class="mx mx-d">$$R := \sum_{q \in Y} (e_{q} - 1)$$</div><p>（分歧除子的次数：按 <span class="mx">$e_q - 1$</span> 计，<strong>不是</strong>分支点个数）。则</p><div class="mx mx-d">$$2g_{Y} - 2 = d\,(2g_{X} - 2) + R .$$</div><p>换成 Euler 示性数的写法更整齐（<a class="pn-xlink" data-xlink="prop.eulerchar-genus" href="#" title="prop.eulerchar-genus">Euler 示性数与亏格</a>）：</p><div class="mx mx-d">$$\chi(Y) = d\,\chi(X) - R .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.eulerchar-genus.html">Euler 示性数与亏格</a> <a class="pf" href="../proofs/dep.eulerchar-riemannhurwitz.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.branched-cover.html">分支覆盖</a> · <a href="../nodes/def.ramification-index.html">分歧指数</a> · <a href="../nodes/def.genus.html">亏格</a></p>
+</li>
+<li class="an" id="def.mobius-band">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.mobius-band.html">莫比乌斯带</a><span class="an-en" lang="en">Möbius band</span><code>def.mobius-band</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>在正方形 <span class="mx">$[0,1] \times [0,1]$</span> 上取等价关系：把左边与右边<strong>反向</strong>粘起来，即</p><div class="mx mx-d">$$(0, t) \sim (1, 1 - t), \qquad 0 \le t \le 1.$$</div><p>商空间 <span class="mx">$M := ([0,1]\times[0,1])/\sim$</span> 叫<strong>莫比乌斯带</strong>（Möbius band）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-topology.html">商拓扑</a> · <a href="../nodes/def.orientable-surface.html">R³ 中的可定向曲面</a></p>
+</li>
+<li class="an" id="def.crosscap">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.crosscap.html">交叉帽</a><span class="an-en" lang="en">Crosscap</span><code>def.crosscap</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是闭曲面。在 <span class="mx">$S$</span> 上挖去一个开圆盘，把边界圆周上的对径点粘合（<span class="mx">$x\sim -x$</span>），所得闭曲面称为在 <span class="mx">$S$</span> 上<strong>加一个交叉帽</strong>。等价地，加交叉帽就是与射影平面作连通和：<span class="mx">$S\mapsto S\#\mathbb{R}P^{2}$</span>；也等于把 Möbius 带沿边界粘到挖去的圆盘上。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/ex.projective-plane.html">射影平面 RP²</a> · <a href="../nodes/def.mobius-band.html">莫比乌斯带</a> · <a href="../nodes/def.connected-sum.html">连通和</a></p>
+</li>
+<li class="an" id="def.nonorientable-genus">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.nonorientable-genus.html">不可定向亏格</a><span class="an-en" lang="en">Nonorientable genus</span><code>def.nonorientable-genus</code><span class="lay" title="依赖深度 dependency depth">L37</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是闭不可定向曲面。它的<strong>不可定向亏格</strong> <span class="mx">$k(M)$</span> 是使 <span class="mx">$M$</span> 同胚于 <span class="mx">$k$</span> 个射影平面的连通和的最小整数 <span class="mx">$k\ge 1$</span>。等价地，<span class="mx">$k(M)$</span> 是标准形中交叉帽的个数，且 Euler 示性数满足 <span class="mx">$\chi(M)=2-k(M)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.crosscap.html">交叉帽</a> · <a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> · <a href="../nodes/def.connected-sum.html">连通和</a></p>
+</li>
+<li class="an" id="ex.klein-bottle">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.klein-bottle.html">克莱因瓶</a><span class="an-en" lang="en">Klein bottle</span><code>ex.klein-bottle</code><span class="lay" title="依赖深度 dependency depth">L38</span></div>
+  <div class="an-stm"><p>克莱因瓶 <span class="mx">$K$</span> 是 <span class="mx">$\mathbb{RP}^{2} \# \mathbb{RP}^{2}$</span>（两个射影平面的连通和），也是「正方形对边按一同一反粘合」得到的商空间。它是一个<strong>闭不可定向曲面</strong>，不可定向亏格 <span class="mx">$k = 2$</span>，<span class="mx">$\chi(K) = 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.connected-sum.html">连通和</a> · <a href="../nodes/def.closed-surface.html">闭曲面</a> · <a href="../nodes/def.nonorientable-genus.html">不可定向亏格</a> · <a href="../nodes/def.mobius-band.html">莫比乌斯带</a></p>
+</li>
+<li class="an" id="prop.eulerchar-nonorientable">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.eulerchar-nonorientable.html">Euler 示性数与不可定向亏格</a><span class="an-en" lang="en">Euler characteristic and nonorientable genus</span><code>prop.eulerchar-nonorientable</code><span class="lay" title="依赖深度 dependency depth">L38</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是<strong>闭不可定向曲面</strong>，且已化为<strong>标准形</strong>：<span class="mx">$k$</span> 个 <span class="mx">$\mathbb{RP}^{2}$</span> 的连通和（<span class="mx">$k\ge1$</span>，见 <a class="pn-xlink" data-xlink="thm.classification-surfaces" href="#" title="thm.classification-surfaces">闭曲面分类定理</a>；<span class="mx">$k$</span> 叫<strong>不可定向亏格</strong>）。则</p><div class="mx mx-d">$$\chi(S) = 2 - k .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> <a class="pf" href="../proofs/dep.eulerchar-eulercharnonor.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topological-orientability.html">拓扑可定向性</a> · <a href="../nodes/def.nonorientable-genus.html">不可定向亏格</a></p>
+</li>
+<li class="an" id="thm.classification-surfaces">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.classification-surfaces.html">闭曲面分类定理</a><span class="an-en" lang="en">Classification of closed surfaces</span><code>thm.classification-surfaces</code><span class="lay" title="依赖深度 dependency depth">L38</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$S$</span> 是<strong>闭曲面</strong>（<a class="pn-xlink" data-xlink="def.closed-surface" href="#" title="def.closed-surface">闭曲面</a>）。则 <span class="mx">$S$</span> 同胚于下列之一，且这些互不同胚：</p><ul><li><strong>球面</strong> <span class="mx">$S^{2}$</span>；</li><li><span class="mx">$g$</span> 个<strong>环面</strong>的连通和 <span class="mx">$T^{2}\#\cdots\# T^{2}$</span>（<span class="mx">$g \ge 1$</span>），这叫<strong>可定向</strong>闭曲面，亏格 <span class="mx">$g$</span>；</li><li><span class="mx">$k$</span> 个<strong>射影平面</strong>的连通和 <span class="mx">$\mathbb{RP}^{2}\#\cdots\# \mathbb{RP}^{2}$</span>（<span class="mx">$k \ge 1$</span>），这叫<strong>不可定向</strong>闭曲面，不可定向亏格 <span class="mx">$k$</span>。</li></ul><p>并且两族互不重合：可定向与不可定向的闭曲面（除球面外）永不<strong>同胚</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> <a class="pf" href="../proofs/dep.eulerchar-classification.html" title="证明 · proof">⊢</a> · <a href="../nodes/lem.combinatorial-classification-surfaces.html">曲面的组合分类引理</a> <a class="pf" href="../proofs/dep.comb-classification.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/thm.rado.html">Radó 定理</a> · <a href="../nodes/def.closed-surface.html">闭曲面</a> · <a href="../nodes/def.connected-sum.html">连通和</a> · <a href="../nodes/def.genus.html">亏格</a> · <a href="../nodes/def.nonorientable-genus.html">不可定向亏格</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.eulerchar-classification.html">dep.eulerchar-classification</a> <span class="pf-rel"><a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> <span class="op">⟹</span> <a href="../nodes/thm.classification-surfaces.html">闭曲面分类定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.comb-classification.html">dep.comb-classification</a> <span class="pf-rel"><a href="../nodes/lem.combinatorial-classification-surfaces.html">曲面的组合分类引理</a> <span class="op">⟹</span> <a href="../nodes/thm.classification-surfaces.html">闭曲面分类定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.eulerchar-eulerchargenus.html">dep.eulerchar-eulerchargenus</a> <span class="pf-rel"><a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> <span class="op">⟹</span> <a href="../nodes/prop.eulerchar-genus.html">Euler 示性数与亏格</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.eulerchar-eulercharnonor.html">dep.eulerchar-eulercharnonor</a> <span class="pf-rel"><a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> <span class="op">⟹</span> <a href="../nodes/prop.eulerchar-nonorientable.html">Euler 示性数与不可定向亏格</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.eulerchar-inputs.html">imp.eulerchar-inputs</a> <span class="pf-rel"><a href="../nodes/thm.rado.html">Radó 定理</a> <span class="op">+</span> <a href="../nodes/thm.simplicial-approximation.html">单纯逼近</a> <span class="op">+</span> <a href="../nodes/prop.h0-components.html">H₀ 与分支</a> <span class="op">⟹</span> <a href="../nodes/prop.eulerchar-genus.html">Euler 示性数与亏格</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.eulerchar-riemannhurwitz.html">dep.eulerchar-riemannhurwitz</a> <span class="pf-rel"><a href="../nodes/prop.eulerchar-genus.html">Euler 示性数与亏格</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-hurwitz.html">Riemann–Hurwitz 公式</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topology.homology.html">← 同调群</a><a href="./">目录 Atlas</a><a href="algebra.galois.html">Galois 理论 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

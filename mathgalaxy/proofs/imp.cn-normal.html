@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cn-normal · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：完全正规空间 ⟹ 正规空间。X 本身是 X 的一个子空间（取子空间拓扑时 X 的开集族不变）。完全正规要求每个子空间都正规，取 X 自己即得 X 正规 ✓。∎ ⚠️ 反向不成立（这正是 T5 存在的理由）：正规空…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cn-normal.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.separation.html#proofs">分离公理</a><span class="sep">›</span><span aria-current="page">imp.cn-normal</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.cn-normal</code></p>
+  <h1><a href="../nodes/def.completely-normal-space.html">完全正规空间</a> <span class="op">⟹</span> <a href="../nodes/def.normal-space.html">正规空间</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.completely-normal-space.html">完全正规空间</a> <span class="op">⟹</span> <a href="../nodes/def.normal-space.html">正规空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.completely-normal-space.html">完全正规空间</a> <span class="an-en" lang="en">Completely Normal Space</span> <code>def.completely-normal-space</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：正规性是「闭集 vs 闭集」。它<strong>不遗传</strong>给子空间 —— 所以要求「所有子空间都正规」是一条真加强，这就是 <span class="mx">$T_{5}$</span>。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.normal-space.html">正规空间</a> <span class="an-en" lang="en">Normal space</span> <code>def.normal-space</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>正规的</strong>，如果它是 <span class="mx">$T_{1}$</span> 的，并且任意两个<strong>不交闭集</strong> <span class="mx">$A, B$</span> 都能被开集分开：存在开集 <span class="mx">$U \supseteq A$</span>、<span class="mx">$V \supseteq B$</span> 使 <span class="mx">$U \cap V = \emptyset$</span>。</p><p>把「不交闭集」换成「一点与不含该点的闭集」，得到的是<strong>正则</strong>空间；再换成「两点」，得到的就是 <strong>Hausdorff</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$X$</span> 本身是 <span class="mx">$X$</span> 的一个子空间（取子空间拓扑时 <span class="mx">$X$</span> 的开集族不变）。完全正规要求<strong>每个</strong>子空间都正规，取 <span class="mx">$X$</span> 自己即得 <span class="mx">$X$</span> 正规 ✓。∎</p><p>⚠️ <strong>反向不成立</strong>（这正是 <span class="mx">$T_{5}$</span> 存在的理由）：正规空间的子空间未必正规，经典反例是 Tychonoff plank。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「强 <span class="mx">$\implies$</span> 弱」的推出：用更强的分离公理去证更弱的，若参与分层会与定义边形成层号倒置（正则 L18 vs T3.5 L6）。按<strong>推论边</strong>处理：真推得通，但不是建造顺序。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cn-normal">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.normal-space.html#e-imp.cn-normal">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.separation.html#proofs">分离公理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cn-normal.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

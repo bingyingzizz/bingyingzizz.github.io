@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>留数等于 Laurent 系数 + 的 Taylor 展开 极点留数公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：留数 + Laurent 级数 ⟹ 极点处的留数公式。把 ψ 展开。 ψ 在 a 的邻域全纯，故（Taylor 展开那条边） ψ(z) = ∑k=0^∞fracψ^(k)(a)k!(z - a)^k. 除以 (z - a)^m 。 f(z) = (ψ(z))/((z - a)^m)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.residue-pole.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.residue.html#proofs">留数与辐角原理</a><span class="sep">›</span><span aria-current="page">imp.residue-pole</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.residue-pole</code></p>
+  <h1>留数等于 Laurent 系数 <span class="mx">$c_{-1}$</span> + <span class="mx">$\psi$</span> 的 Taylor 展开 <span class="mx">$\implies$</span> 极点留数公式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.residue.html">留数</a> <span class="op">+</span> <a href="../nodes/def.laurent-series.html">Laurent 级数</a> <span class="op">⟹</span> <a href="../nodes/prop.residue-at-pole.html">极点处的留数公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.residue.html">留数</a> <span class="an-en" lang="en">Residue</span> <code>def.residue</code>
+  <div class="an-stm"><p><strong>白话</strong>：留数是 <span class="mx">$f$</span> 在孤立奇点附近 Laurent 展开里 <span class="mx">$(z - a)^{-1}$</span> 那一项的系数 —— 也是沿小圆周积分再除以 <span class="mx">$2\pi i$</span> 得到的那个数。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.laurent-series.html">Laurent 级数</a> <span class="an-en" lang="en">Laurent Series</span> <code>def.laurent-series</code>
+  <div class="an-stm"><p><strong>白话</strong>：把幂级数放宽成「两边都有」的级数 —— 负幂次项负责描述函数在中心附近的爆炸，正幂次项负责描述它远处的行为。</p><p>设 <span class="mx">$0 \le r &lt; R \le +\infty$</span>，环域 <span class="mx">$A_{r,R}(a) := \{ z : r &lt; |z - a| &lt; R \}$</span>。形如</p><div class="mx mx-d">$$\sum_{n=-\infty}^{\infty} c_n (z - a)^n = \sum_{n=0}^{\infty} c_n (z - a)^n + \sum_{n=1}^{\infty} c_{-n}\,(z - a)^{-n}$$</div><p>且在 <span class="mx">$A_{r,R}(a)$</span> 内（在每个紧子集上）收敛的级数，称为<strong>以 <span class="mx">$a$</span> 为中心的 Laurent 级数</strong>。右端第一块叫<strong>正则部分</strong>，第二块（负幂次之和）叫<strong>主部</strong>（principal part）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.residue-at-pole.html">极点处的留数公式</a> <span class="an-en" lang="en">Residue Formula at a Pole</span> <code>prop.residue-at-pole</code>
+  <div class="an-stm"><p><strong>白话</strong>：如果奇点是 <span class="mx">$m$</span> 阶极点，留数不必真去积分 —— 用 <span class="mx">$(z - a)^m f(z)$</span> 在 <span class="mx">$a$</span> 处的第 <span class="mx">$m - 1$</span> 阶导数就能算出来。</p><p>设 <span class="mx">$a$</span> 是 <span class="mx">$f$</span> 的 <span class="mx">$m$</span> 阶极点，<span class="mx">$f(z) = \psi(z)/(z - a)^m$</span>，<span class="mx">$\psi$</span> 在 <span class="mx">$a$</span> 的邻域全纯且 <span class="mx">$\psi(a) \ne 0$</span>。则</p><div class="mx mx-d">$$\operatorname{Res}(f, a) = \frac{\psi^{(m-1)}(a)}{(m-1)!}.$$</div><p>特别地：一阶极点时 <span class="mx">$\operatorname{Res}(f, a) = \lim_{z \to a} (z - a) f(z) = \psi(a)$</span>；二阶时 <span class="mx">$\operatorname{Res}(f, a) = \psi'(a)$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>把 <span class="mx">$\psi$</span> 展开。</strong> <span class="mx">$\psi$</span> 在 <span class="mx">$a$</span> 的邻域全纯，故（Taylor 展开那条边）</p><div class="mx mx-d">$$\psi(z) = \sum_{k=0}^{\infty}\frac{\psi^{(k)}(a)}{k!}(z - a)^k.$$</div><p><strong>除以 <span class="mx">$(z - a)^m$</span>。</strong></p><div class="mx mx-d">$$f(z) = \frac{\psi(z)}{(z - a)^m} = \sum_{k=0}^{\infty}\frac{\psi^{(k)}(a)}{k!}(z - a)^{k - m}.$$</div><p>这是一个以 <span class="mx">$a$</span> 为中心的 Laurent 级数（在 <span class="mx">$0 &lt; |z - a| &lt; \varepsilon$</span> 内成立），而且它就是 <span class="mx">$f$</span> 的 Laurent 级数 —— 因为 Laurent 系数由积分公式唯一确定，写成什么样都一样。</p><p><strong>读 <span class="mx">$c_{-1}$</span>。</strong> 幂次 <span class="mx">$k - m = -1$</span> 当且仅当 <span class="mx">$k = m - 1$</span>，对应的系数是</p><div class="mx mx-d">$$c_{-1} = \frac{\psi^{(m-1)}(a)}{(m-1)!}.$$</div><p>由留数的定义 <span class="mx">$\operatorname{Res}(f, a) = c_{-1}$</span>，即得所求。</p><p><strong><span class="mx">$m = 1$</span> 的化简。</strong> <span class="mx">$\operatorname{Res}(f, a) = \psi(a) = \lim_{z \to a}(z - a)f(z)$</span>（<span class="mx">$\psi$</span> 连续）。</p><p>若写成 <span class="mx">$f = p/q$</span>、<span class="mx">$p(a) \ne 0$</span>、<span class="mx">$q$</span> 在 <span class="mx">$a$</span> 有一阶零点，则 <span class="mx">$\psi = p/(q/(z - a)) \to p(a)/q'(a)$</span>。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.residue-pole">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.residue-at-pole.html#e-imp.residue-pole">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.residue.html#proofs">留数与辐角原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.residue-pole.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

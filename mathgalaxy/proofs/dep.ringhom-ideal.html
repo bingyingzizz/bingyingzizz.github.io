@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>环同态的核是理想 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：环同态 ⟹ 理想。设 φ : A → B 是环同态。 φ(0)=0 故 0∈ kerφ 。若 x, y ∈ kerφ ，则 φ(x-y) = φ(x) - φ(y) = 0 ；若 a ∈ A ，则 φ(ax) = φ(a)φ(x) = 0 、 φ(xa) = φ(x)φ(a) =…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/dep.ringhom-ideal.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.structures.html#proofs">代数结构</a><span class="sep">›</span><span aria-current="page">dep.ringhom-ideal</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>dep.ringhom-ideal</code></p>
+  <h1>环同态的核是理想</h1>
+  <p class="pf-rel big"><a href="../nodes/def.ring-hom.html">环同态</a> <span class="op">⟹</span> <a href="../nodes/def.ideal.html">理想</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ring-hom.html">环同态</a> <span class="an-en" lang="en">Ring homomorphism</span> <code>def.ring-hom</code>
+  <div class="an-stm"><p>设 <span class="mx">$R, S$</span> 是含幺环。映射 <span class="mx">$f : R \to S$</span> 称为<strong>环同态</strong>，若 <span class="mx">$f(a+b) = f(a)+f(b), \qquad f(ab) = f(a)f(b), \qquad f(1_R) = 1_S$</span> 对一切 <span class="mx">$a, b \in R$</span> 成立。</p><p><strong>核</strong> <span class="mx">$\ker f := \{\, a \in R : f(a) = 0 \,\}$</span> 是 <span class="mx">$R$</span> 的<strong>理想</strong>；<strong>像</strong> <span class="mx">$\operatorname{im} f$</span> 是 <span class="mx">$S$</span> 的子环。<span class="mx">$f$</span> 单当且仅当 <span class="mx">$\ker f = 0$</span>；双射的环同态叫<strong>同构</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ideal.html">理想</a> <span class="an-en" lang="en">Ideal</span> <code>def.ideal</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是环。子集 <span class="mx">$I \subseteq A$</span> 叫<strong>（双边）理想</strong>，如果 <span class="mx">$(I, +)$</span> 是加法子群，并且对一切 <span class="mx">$a \in A$</span>、<span class="mx">$x \in I$</span> 有</p><div class="mx mx-d">$$a x \in I, \qquad x a \in I.$$</div><p>（只要求 <span class="mx">$a x \in I$</span> 的叫<strong>左理想</strong>，只要求 <span class="mx">$x a \in I$</span> 的叫<strong>右理想</strong>；交换环里三者一致。）</p><p>商环的构造（商集、运算良定义与泛性质）单独成节点，见 <a class="pn-xlink" data-xlink="def.quotient-ring" href="#" title="def.quotient-ring">商环</a>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\varphi : A \to B$</span> 是环同态。<span class="mx">$\varphi(0)=0$</span> 故 <span class="mx">$0\in \ker\varphi$</span>。若 <span class="mx">$x, y \in \ker\varphi$</span>，则 <span class="mx">$\varphi(x-y) = \varphi(x) - \varphi(y) = 0$</span>；若 <span class="mx">$a \in A$</span>，则 <span class="mx">$\varphi(ax) = \varphi(a)\varphi(x) = 0$</span>、<span class="mx">$\varphi(xa) = \varphi(x)\varphi(a) = 0$</span>。故 <span class="mx">$\ker\varphi$</span> 对减法与双边乘法封闭，即 <span class="mx">$A$</span> 的理想。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这是判定（核落在理想里），不是定义依赖：环同态的定义不要求先有理想。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=dep.ringhom-ideal">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.ideal.html#e-dep.ringhom-ideal">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.structures.html#proofs">代数结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="dep.ringhom-ideal.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

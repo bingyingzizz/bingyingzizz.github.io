@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wilson 定理：把单位群的元素两两配对成逆 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：剩余类环 ⟹ Wilson 定理。p 素时 G = (ℤ/pℤ)^× 有 p-1 个元素。方程 x^2 = 1 在域 𝔽p 里至多两个根，即 [1] 与 [-1] 。 其余 p-3 个元素按「 x rightarrow x^-1 」配对，每对乘积为 1 （且每对的两个元素不同，否…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-wilson.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.basic.html#proofs">整除与同余</a><span class="sep">›</span><span aria-current="page">imp.nt-wilson</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-wilson</code></p>
+  <h1>Wilson 定理：把单位群的元素两两配对成逆</h1>
+  <p class="pf-rel big"><a href="../nodes/def.zmodn.html">剩余类环</a> <span class="op">⟹</span> <a href="../nodes/cor.wilson.html">Wilson 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.zmodn.html">剩余类环</a> <span class="an-en" lang="en">The ring of residue classes</span> <code>def.zmodn</code>
+  <div class="an-stm"><p>记 <span class="mx">$\mathbb{Z}/n\mathbb{Z} = \{[0], [1], \cdots, [n-1]\}$</span>，其中 <span class="mx">$[a]$</span> 是 <span class="mx">$a$</span> 所在的同余类，运算由代表元定义：</p><div class="mx mx-d">$$[a] + [b] := [a + b], \qquad [a]\,[b] := [ab] .$$</div><p>它是一个有单位元的交换环，叫<strong>剩余类环</strong>（模 <span class="mx">$n$</span> 的整数环）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.wilson.html">Wilson 定理</a> <span class="an-en" lang="en">Wilson theorem</span> <code>cor.wilson</code>
+  <div class="an-stm"><p>整数 <span class="mx">$p \ge 2$</span>：<span class="mx">$p$</span> 是素数 <span class="mx">$\iff$</span> <span class="mx">$(p - 1)! \equiv -1 \pmod p$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$p$</span> 素时 <span class="mx">$G = (\mathbb{Z}/p\mathbb{Z})^{\times}$</span> 有 <span class="mx">$p-1$</span> 个元素。方程 <span class="mx">$x^{2} = 1$</span> 在域 <span class="mx">$\mathbb{F}_{p}$</span> 里至多两个根，即 <span class="mx">$[1]$</span> 与 <span class="mx">$[-1]$</span>。</p><p>其余 <span class="mx">$p-3$</span> 个元素按「<span class="mx">$x \leftrightarrow x^{-1}$</span>」配对，每对乘积为 <span class="mx">$1$</span>（且每对的两个元素不同，否则 <span class="mx">$x = x^{-1}$</span> 即 <span class="mx">$x^{2} = 1$</span>）。</p><p>于是 <span class="mx">$(p-1)! \equiv 1^{p-3 \over 2} \cdot 1 \cdot (-1) \equiv -1 \pmod p$</span>。</p><p>反过来若 <span class="mx">$n$</span> 合数（<span class="mx">$n &gt; 4$</span>），写 <span class="mx">$n = ab$</span> 且 <span class="mx">$1 &lt; a, b &lt; n$</span>，则 <span class="mx">$a \mid (n-1)!$</span> 与 <span class="mx">$b \mid (n-1)!$</span>，在 <span class="mx">$\gcd(a,b) = 1$</span> 时得 <span class="mx">$n \mid (n-1)!$</span>；</p><p><span class="mx">$\gcd(a,b) &gt; 1$</span> 的情形改用 <span class="mx">$n$</span> 的一个真因子与 <span class="mx">$n/\text{它}$</span> 同样论证，仍得 <span class="mx">$n \mid (n-1)!$</span>。</p><p>故不可能 <span class="mx">$\equiv -1$</span>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-wilson">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.wilson.html#e-imp.nt-wilson">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.basic.html#proofs">整除与同余 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-wilson.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

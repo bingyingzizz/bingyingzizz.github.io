@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.simplicial-cohomology · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Čech 复形 + 层上同调 + 内射模 + 单纯形范畴 ⟹ 单纯方法算层上同调。证明。 分两步。 超覆盖的每一项在 Γ(X, -) 下零调。 Fn 是可表层的直和，而 Γ(X, hU) = Hom(X, U) 直接可算； 「有截面 ⟹ 高阶为零」那套（ ℤ· hX 是投射对象，投…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.simplicial-cohomology.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.simplicial-cohomology</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.simplicial-cohomology</code></p>
+  <h1><a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.injective-module.html">内射模</a> <span class="op">+</span> <a href="../nodes/def.simplex-category.html">单纯形范畴</a> <span class="op">⟹</span> <a href="../nodes/method.simplicial-cohomology.html">单纯方法算层上同调</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">+</span> <a href="../nodes/def.injective-module.html">内射模</a> <span class="op">+</span> <a href="../nodes/def.simplex-category.html">单纯形范畴</a> <span class="op">⟹</span> <a href="../nodes/method.simplicial-cohomology.html">单纯方法算层上同调</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-complex.html">Čech 复形</a> <span class="an-en" lang="en">Čech complex</span> <code>def.cech-complex</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是<strong>有纤维积</strong>的景，<span class="mx">$\mathfrak{X}=(X_{i}\to X)_{i\in I}$</span> 是 <span class="mx">$X\in\mathcal{C}$</span> 上的覆盖，<span class="mx">$M$</span> 是阿贝尔预层。<span class="mx">$\mathfrak{X}$</span> 的 <strong>Čech 复形</strong> <span class="mx">$\check{C}^{\bullet}(\mathfrak{X},M)$</span> 是上链复形</p><div class="mx mx-d">$$\check{C}^{n}(\mathfrak{X},M)=\prod_{i_{0}&lt;\cdots&lt;i_{n}}\Gamma\bigl(X_{i_{0}}\times_{X}\cdots\times_{X}X_{i_{n}},\,M\bigr),$$</div><p>微分 <span class="mx">$d^{n}=\sum_{k=0}^{n+1}(-1)^{k}(\text{第 }k\text{ 个面拉回})$</span>，且 <span class="mx">$d^{n+1}d^{n}=0$</span>。对预层复形 <span class="mx">$M^{\bullet}$</span>，取相应双复形的总复形。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="an-en" lang="en">Sheaf cohomology</span> <code>def.sheaf-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它在 <span class="mx">$X$</span> 上的<strong>第 <span class="mx">$n$</span> 个上同调群</strong>是</p><div class="mx mx-d">$$H^{n}(X, M^{\bullet}) := R^{n}\Gamma(X, M^{\bullet}),$$</div><p>其中 <span class="mx">$\Gamma(X, -)$</span> 是 <span class="mx">$X$</span> 处的<strong>截面函子</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.injective-module.html">内射模</a> <span class="an-en" lang="en">Injective Module</span> <code>def.injective-module</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环。左 <span class="mx">$R$</span>-模 <span class="mx">$I$</span> 叫<strong>内射的</strong>（injective），如果对每个单射 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$A \to I$</span>，都存在（一般<strong>不唯一</strong>）<span class="mx">$R$</span>-线性映射 <span class="mx">$B \to I$</span> 使下图交换：</p><div class="mx mx-d">$$\begin{array}{ccc} A &amp; \subseteq &amp; B \\[2pt] {\scriptstyle f}\downarrow &amp; &amp; \downarrow{\scriptstyle \exists\, \widetilde{f}} \\[2pt] I &amp; = &amp; I \end{array}$$</div><p>等价说法（对偶于投射对象）：函子 <span class="mx">$\operatorname{Hom}_{R}(-, I)$</span> 把单射送到<strong>满射</strong>，即它正合。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.simplex-category.html">单纯形范畴</a> <span class="an-en" lang="en">Simplex category</span> <code>def.simplex-category</code>
+  <div class="an-stm"><p><strong>单纯形范畴</strong> <span class="mx">$\Delta$</span> 的对象是正整数</p><div class="mx mx-d">$$[n] := n + 1 := \{\, 0, 1, \ldots, n \,\} \qquad (n \in \mathbb{N}),$$</div><p>态射是<strong>保序映射</strong> <span class="mx">$[m] \to [n]$</span>。它由两类基本的态射生成：</p><ul><li><strong>面映射</strong> <span class="mx">$\delta^{i} : [n-1] \to [n]$</span>：跳过 <span class="mx">$i$</span>（<span class="mx">$i = 0, \ldots, n$</span>），不取 <span class="mx">$i$</span> 的保序单射；</li><li><strong>退化映射</strong> <span class="mx">$\sigma^{i} : [n+1] \to [n]$</span>：把 <span class="mx">$i$</span> 与 <span class="mx">$i+1$</span> 撞在一起（<span class="mx">$i = 0, \ldots, n$</span>），保序满射。</li></ul></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/method.simplicial-cohomology.html">单纯方法算层上同调</a> <span class="an-en" lang="en">Simplicial Method for Sheaf Cohomology</span> <code>method.simplicial-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的阿贝尔层，<span class="mx">$X \in \mathcal{C}$</span>。取 <span class="mx">$M$</span> 的一个<strong>超覆盖</strong>（即一个复形 <span class="mx">$F_{\bullet} \to M$</span>，其中每个 <span class="mx">$F_{n}$</span> 是若干可表层的直和，且增广后处处正合）。则 <span class="mx">$M$</span> 的上同调等于「逐层取截面」得到的<strong>单纯阿贝尔群</strong>的同伦群：</p><div class="mx mx-d">$$H^{n}(X,\ M) \cong \pi^{n}\bigl(\Gamma(X,\ F_{\bullet})\bigr).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 分两步。</p><ul><li><strong>超覆盖的每一项在 <span class="mx">$\Gamma(X, -)$</span> 下零调。</strong> <span class="mx">$F_{n}$</span> 是可表层的直和，而 <span class="mx">$\Gamma(X, h_{U}) = \operatorname{Hom}(X, U)$</span> 直接可算；</li></ul><p>「有截面 <span class="mx">$\implies$</span> 高阶为零」那套（<span class="mx">$\mathbb{Z}\cdot h_{X}$</span> 是投射对象，投射 <span class="mx">$\implies$</span> 无环）保证 <span class="mx">$H^{p}(\Gamma(X, F_{n})) = 0$</span>（<span class="mx">$p &gt; 0$</span>）。</p><ul><li><strong>于是 <span class="mx">$F_{\bullet} \to M$</span> 就是一个「由 <span class="mx">$\Gamma(X, -)$</span>-零调对象组成的消解」。</strong> 把 Leray 零调性搬过来：<span class="mx">$R\Gamma(X, M)$</span> 可以直接用 <span class="mx">$\Gamma(X, F_{\bullet})$</span> 这个复形算，即 <span class="mx">$H^{n}(X, M) = H^{n}\bigl(\Gamma(X, F_{\bullet})\bigr)$</span>。</li></ul><p>最后把链复形读成单纯阿贝尔群（Dold–Kan：单纯阿贝尔群的同伦群就是归一化链复形的上同调），就得到 <span class="mx">$H^{n}(X, M) \cong \pi^{n}(\Gamma(X, F_{\bullet}))$</span>。两个超覆盖之间的比较给出链同伦（投射性 / 已有的 Ext 论证），所以右边与超覆盖的选取无关。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.simplicial-cohomology">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/method.simplicial-cohomology.html#e-imp.simplicial-cohomology">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.simplicial-cohomology.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

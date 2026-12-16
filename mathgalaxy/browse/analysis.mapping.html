@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>共形映射与正规族（Conformal Maps and Normal Families）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="共形映射与正规族 / Conformal Maps and Normal Families：21 个概念。一套回答「两块区域什么时候共形等价」的装置：最大模原理 → Schwarz 引理与 Schwarz–Pick → 开映射 → Arzelà–Ascoli 与 Montel（正规族）→ Riemann 映射定理…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.mapping.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#complex">复变函数</a><span class="sep">›</span><span aria-current="page">共形映射与正规族</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3E7FB8">
+  <p class="eyebrow">复变函数 · Complex Analysis · 星团 cluster</p>
+  <h1>共形映射与正规族 <span lang="en">Conformal Maps and Normal Families</span></h1>
+  <p class="lede">一套回答「两块区域什么时候共形等价」的装置：最大模原理 → Schwarz 引理与 Schwarz–Pick → 开映射 → Arzelà–Ascoli 与 Montel（正规族）→ Riemann 映射定理 → Poincaré 圆盘上的双曲度量。</p>
+  <p class="at-meta"><code>analysis.mapping</code> · 21 个概念 concepts · 23 个证明页 proof pages ·
+    <a href="../#c=analysis.mapping">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="thm.arzela-ascoli">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a><span class="an-en" lang="en">Arzelà–Ascoli theorem</span><code>thm.arzela-ascoli</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧距离空间，<span class="mx">$\mathcal{F} \subset C(X)$</span>（连续函数，取一致范数）满足</p><ol><li value="1"><strong>一致有界</strong>：存在 <span class="mx">$M$</span> 使 <span class="mx">$|f(x)| \le M$</span> 对一切 <span class="mx">$f \in \mathcal{F}$</span>、<span class="mx">$x \in X$</span> 成立；</li><li value="2"><strong>等度连续</strong>：<span class="mx">$\forall \varepsilon &gt; 0$</span> 存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$d(x, y) &lt; \delta$</span> 时 <span class="mx">$|f(x) - f(y)| &lt; \varepsilon$</span> 对<strong>一切</strong> <span class="mx">$f \in \mathcal{F}$</span> 同时成立。</li></ol><p>则 <span class="mx">$\mathcal{F}$</span> 在 <span class="mx">$C(X)$</span> 中<strong>相对紧</strong>：<span class="mx">$\mathcal{F}$</span> 中每个序列都有在一致范数下收敛的子列。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> + <a href="../nodes/def.uniform-convergence.html">一致收敛</a> <a class="pf" href="../proofs/e12.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.cross-ratio">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cross-ratio.html">交比</a><span class="an-en" lang="en">Cross ratio</span><code>def.cross-ratio</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>对互不相同的 <span class="mx">$z_{1}, z_{2}, z_{3}, z_{4} \in \widehat{\mathbb{C}}$</span>，定义它们的<strong>交比</strong></p><div class="mx mx-d">$$(z_{1}, z_{2}; z_{3}, z_{4}) := \frac{N}{D},$$</div><p>其中 <span class="mx">$N := (z_{3} - z_{1})(z_{4} - z_{2})$</span>、<span class="mx">$D := (z_{3} - z_{2})(z_{4} - z_{1})$</span>。</p><p>遇到 <span class="mx">$\infty$</span> 时按极限理解（含 <span class="mx">$\infty$</span> 的因子约掉即可）。</p><p><strong>性质</strong>：对任何分式线性变换 <span class="mx">$T$</span> 有 <span class="mx">$(Tz_{1}, Tz_{2}; Tz_{3}, Tz_{4}) = (z_{1}, z_{2}; z_{3}, z_{4})$</span> —— 交比是分式线性变换下的<strong>完全不变量</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.mobius.html">分式线性变换</a> <a class="pf" href="../proofs/e94.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.joukowski">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.joukowski.html">Joukowski 映射</a><span class="an-en" lang="en">The Joukowski map</span><code>prop.joukowski</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p><strong>Joukowski 映射</strong> <span class="mx">$w = \dfrac{1}{2}\left(z + \dfrac{1}{z}\right)$</span> 把</p><ol><li value="1">单位圆 <span class="mx">$|z| = 1$</span> 映成线段 <span class="mx">$[-1, 1]$</span>（二重覆盖）；</li><li value="2"><span class="mx">$|z| = r &gt; 1$</span> 映成以 <span class="mx">$\pm 1$</span> 为焦点的椭圆；</li><li value="3"><span class="mx">$\mathbb{D}$</span> 的外部映成 <span class="mx">$\mathbb{C} \setminus [-1, 1]$</span>；</li><li value="4">过 <span class="mx">$z = 1$</span> 的圆（圆心稍偏）映成<strong>机翼剖面</strong>（Joukowski 翼型）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.mobius.html">分式线性变换</a> <a class="pf" href="../proofs/e104.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.mobius-group">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.mobius-group.html">分式线性变换成群</a><span class="an-en" lang="en">Möbius transformations form a group</span><code>prop.mobius-group</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>所有分式线性变换在复合下构成一个群，记作 <span class="mx">$\operatorname{PGL}(2, \mathbb{C})$</span>，它同构于 <span class="mx">$2 \times 2$</span> 复矩阵群模去非零纯量：</p><p>并且它<strong>恰好</strong>是扩充平面 <span class="mx">$\widehat{\mathbb{C}}$</span> 的全纯自同构群：每个双全纯 <span class="mx">$\widehat{\mathbb{C}} \to \widehat{\mathbb{C}}$</span> 都是分式线性的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.mobius.html">分式线性变换</a> <a class="pf" href="../proofs/e100.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.cross-ratio-real">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a><span class="an-en" lang="en">Real cross ratio iff concyclic</span><code>prop.cross-ratio-real</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$z_{1}, z_{2}, z_{3}, z_{4}$</span> 互不相同。则</p><div class="mx mx-d">$$(z_{1}, z_{2}; z_{3}, z_{4}) \in \mathbb{R}$$</div><p>当且仅当 <span class="mx">$z_{1}, z_{2}, z_{3}, z_{4}$</span> <strong>四点共圆或共线</strong>。</p><p>（在扩充平面上「圆」与「直线」是同一类对象，所以这句话不必分两种情形。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.cross-ratio.html">交比</a> + <a href="../nodes/prop.mobius-three-points.html">三点决定分式线性变换</a> <a class="pf" href="../proofs/e95.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cross-ratio.html">交比</a></p>
+</li>
+<li class="an" id="prop.mobius-classification">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.mobius-classification.html">分式线性变换的分类</a><span class="an-en" lang="en">Classification of Möbius transformations</span><code>prop.mobius-classification</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$T(z) = (az + b)/(cz + d)$</span>，<span class="mx">$ad - bc \ne 0$</span>，且 <span class="mx">$T$</span> 不是恒等。记 <span class="mx">$\tau := a + d$</span>、<span class="mx">$\Delta := ad - bc$</span>。按 <span class="mx">$\tau^{2}/\Delta$</span> 分类：</p><ol><li value="1"><span class="mx">$\tau^{2}/\Delta \in [0, 4)$</span>：<strong>椭圆型</strong> —— 两个不动点，<span class="mx">$T$</span> 在它们之间「旋转」；</li><li value="2"><span class="mx">$\tau^{2}/\Delta \in (4, \infty)$</span>：<strong>双曲型</strong> —— 两个不动点，<span class="mx">$T$</span> 沿测地线平移；</li><li value="3"><span class="mx">$\tau^{2}/\Delta = 4$</span>：<strong>抛物型</strong> —— 只有一个不动点（重根）。</li></ol><p>（把 <span class="mx">$\widehat{\mathbb{C}}$</span> 上的分式线性变换看成双曲三维空间里的等距，这三类就是等距的三种运动学类型。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.mobius.html">分式线性变换</a> + <a href="../nodes/prop.mobius-group.html">分式线性变换成群</a> <a class="pf" href="../proofs/e102.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.mobius-three-points">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.mobius-three-points.html">三点决定分式线性变换</a><span class="an-en" lang="en">Three points determine a Möbius transformation</span><code>prop.mobius-three-points</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$z_{1}, z_{2}, z_{3}$</span> 与 <span class="mx">$w_{1}, w_{2}, w_{3}$</span> 分别是 <span class="mx">$\widehat{\mathbb{C}}$</span> 中三个互不相同的点。则存在<strong>唯一</strong>的分式线性变换 <span class="mx">$T$</span> 使 <span class="mx">$T(z_{k}) = w_{k}$</span>（<span class="mx">$k = 1, 2, 3$</span>）。</p><p>显式写法就是让交比相等：</p><div class="mx mx-d">$$(z, z_{1}; z_{2}, z_{3}) = (Tz, w_{1}; w_{2}, w_{3}).$$</div><p>把右端看成 <span class="mx">$w$</span>、左端看成 <span class="mx">$z$</span> 的一次分式方程，解出 <span class="mx">$w = T(z)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.cross-ratio.html">交比</a> <a class="pf" href="../proofs/e96.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.mobius-circle">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.mobius-circle.html">保圆性</a><span class="an-en" lang="en">Möbius transformations preserve circles</span><code>prop.mobius-circle</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>分式线性变换把 <span class="mx">$\widehat{\mathbb{C}}$</span> 中的<strong>圆与直线</strong>（合称「圆」）映成圆或直线。等价说法：把 <span class="mx">$\mathbb{R} \cup \{\infty\}$</span> 的像总是一个圆或一条直线。</p><p>推论：任意两个圆盘（或半平面）之间都有分式线性变换把它们互相映过去；特别地，任意圆盘都共形等价于上半平面，也等价于单位圆盘。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a> + <a href="../nodes/def.mobius.html">分式线性变换</a> <a class="pf" href="../proofs/e97.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cross-ratio.html">交比</a></p>
+</li>
+<li class="an" id="def.symmetric-point">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.symmetric-point.html">关于圆的对称点</a><span class="an-en" lang="en">Symmetric point with respect to a circle</span><code>def.symmetric-point</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设圆 <span class="mx">$C$</span> 的圆心为 <span class="mx">$a$</span>、半径为 <span class="mx">$R$</span>。称 <span class="mx">$z$</span> 与 <span class="mx">$z^{*}$</span> <strong>关于 <span class="mx">$C$</span> 对称</strong>，如果</p><div class="mx mx-d">$$(z - a)(\overline{z^{*}} - \bar a) = R^{2},$$</div><p>并且 <span class="mx">$\arg(z - a) = \arg(z^{*} - a)$</span>（即 <span class="mx">$a, z, z^{*}$</span> 三点共线且同向）。</p><p>（等价地：<span class="mx">$z^{*}$</span> 在射线 <span class="mx">$a + t(z - a)$</span>（<span class="mx">$t &gt; 0$</span>）上，且 <span class="mx">$|z - a|\,|z^{*} - a| = R^{2}$</span>。）</p><p>关于<strong>直线</strong> <span class="mx">$L$</span> 的对称就是通常的镜像；把 <span class="mx">$L$</span> 看成过 <span class="mx">$\infty$</span> 的圆，两种情形可以合成一句：「<span class="mx">$z, z^{*}$</span> 关于圆 <span class="mx">$C$</span> 对称 <span class="mx">$\iff$</span> 每个过 <span class="mx">$z, z^{*}$</span> 的圆都与 <span class="mx">$C$</span> 正交」。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.mobius.html">分式线性变换</a> + <a href="../nodes/prop.conformal-iff.html">保角性</a> <a class="pf" href="../proofs/e98.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.standard-maps">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.standard-maps.html">标准共形映射</a><span class="an-en" lang="en">Standard conformal maps</span><code>prop.standard-maps</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>常用的一批「把区域搬到标准位置」的映射（<span class="mx">$\mathbb{H}$</span> = 上半平面，<span class="mx">$\mathbb{D}$</span> = 单位圆盘）：</p><ol><li value="1"><span class="mx">$\mathbb{H} \to \mathbb{D}$</span>：<span class="mx">$z \mapsto \dfrac{z - i}{z + i}$</span>；</li><li value="2">角域 <span class="mx">$\{\, 0 &lt; \arg z &lt; \alpha \,\}$</span> <span class="mx">$\to \mathbb{H}$</span>：<span class="mx">$z \mapsto z^{\pi/\alpha}$</span>；</li><li value="3">带域 <span class="mx">$\{\, 0 &lt; \operatorname{Im} z &lt; \pi \,\}$</span> <span class="mx">$\to \mathbb{H}$</span>：<span class="mx">$z \mapsto e^{z}$</span>；</li><li value="4">割平面 <span class="mx">$\mathbb{C} \setminus (-\infty, 0]$</span> <span class="mx">$\to \mathbb{H}$</span>：主值 <span class="mx">$\sqrt{z}$</span> 或 <span class="mx">$\log z$</span>；</li><li value="5"><span class="mx">$\mathbb{D} \to \mathbb{D}$</span> 的自同构：<span class="mx">$z \mapsto e^{i\theta}\dfrac{z - a}{1 - \bar a z}$</span>，<span class="mx">$|a| &lt; 1$</span>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.mobius.html">分式线性变换</a> + <a href="../nodes/prop.mobius-circle.html">保圆性</a> + <a href="../nodes/prop.exp-local-inverse.html">指数函数的局部逆</a> <a class="pf" href="../proofs/e101.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex-elementary.html">复数初等函数</a></p>
+</li>
+<li class="an" id="prop.mobius-symmetry">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.mobius-symmetry.html">分式线性变换保对称点</a><span class="an-en" lang="en">Möbius transformations preserve symmetric points</span><code>prop.mobius-symmetry</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$T$</span> 是分式线性变换，<span class="mx">$z, z^{*}$</span> 关于圆（或直线）<span class="mx">$C$</span> 对称。则 <span class="mx">$Tz, Tz^{*}$</span> 关于圆 <span class="mx">$T(C)$</span> 对称。</p><p>换句话说：<strong>对称关系与分式线性变换可交换</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.symmetric-point.html">关于圆的对称点</a> + <a href="../nodes/prop.conformal-iff.html">保角性</a> <a class="pf" href="../proofs/e99.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.max-modulus">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.max-modulus.html">最大模原理</a><span class="an-en" lang="en">Maximum Modulus Principle</span><code>thm.max-modulus</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数的模，不可能在区域内部取到最大值 —— 除非它是常数。最大值只可能出现在边界上。</p><p>设 <span class="mx">$\Omega$</span> 是平面区域（连通开集），<span class="mx">$f$</span> 在 <span class="mx">$\Omega$</span> 上全纯。则或者 <span class="mx">$f$</span> 是常数，或者</p><div class="mx mx-d">$$|f(z)| &lt; \|f\|_{\Omega} := \sup_{\zeta \in \Omega} |f(\zeta)|, \qquad \forall z \in \Omega.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <a class="pf" href="../proofs/imp.max-modulus.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="lem.schwarz">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.schwarz.html">Schwarz 引理</a><span class="an-en" lang="en">Schwarz lemma</span><code>lem.schwarz</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：把单位圆盘映到自身、并且固定原点的全纯映射，一定被 <span class="mx">$z \mapsto z$</span> 压住：像点比原像更靠近圆心。</p><p>设 <span class="mx">$\mathbb{D} = \{\, z : |z| &lt; 1 \,\}$</span>，<span class="mx">$f: \mathbb{D} \to \mathbb{D}$</span> 全纯且 <span class="mx">$f(0) = 0$</span>。则</p><p>(1) <span class="mx">$|f(z)| \le |z|$</span> 对一切 <span class="mx">$z \in \mathbb{D}$</span> 成立；</p><p>(2) <span class="mx">$|f'(0)| \le 1$</span>；</p><p>(3) 若存在 <span class="mx">$z_0 \ne 0$</span> 使 <span class="mx">$|f(z_0)| = |z_0|$</span>，或者 <span class="mx">$|f'(0)| = 1$</span>，则 <span class="mx">$f$</span> 是旋转 <span class="mx">$f(z) = e^{i\theta} z$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.holomorphic.html">全纯函数</a> + <a href="../nodes/thm.max-modulus.html">最大模原理</a> <a class="pf" href="../proofs/imp.schwarz.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a> <a class="pf" href="../proofs/imp.derived-schwarz-from-pick.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.open-mapping.html">开映射定理</a> + <a href="../nodes/thm.max-modulus.html">最大模原理</a> <a class="pf" href="../proofs/e21.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.montel">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.montel.html">Montel 定理</a><span class="an-en" lang="en">Montel's theorem</span><code>thm.montel</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{F}$</span> 是区域 <span class="mx">$\Omega$</span> 上的全纯函数族，且<strong>局部一致有界</strong>：每个点有邻域，族在其上一致有界（等价地：在每个紧集 <span class="mx">$K \subset \Omega$</span> 上一致有界）。则 <span class="mx">$\mathcal{F}$</span> 是<strong>正规族</strong>：每个序列 <span class="mx">$f_{n} \in \mathcal{F}$</span> 都有子列在内闭一致收敛（极限全纯）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> + <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <a class="pf" href="../proofs/imp.derived-montel-from-ascoli.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> + <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> + <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <a class="pf" href="../proofs/e13.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.open-mapping">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.open-mapping.html">开映射定理</a><span class="an-en" lang="en">Open mapping theorem</span><code>thm.open-mapping</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区域 <span class="mx">$\Omega$</span> 上全纯且<strong>不是常数</strong>。则 <span class="mx">$f$</span> 是开映射：<span class="mx">$\Omega$</span> 中每个开集的像都是开集。</p><p>推论：</p><ol><li value="1"><strong>最大模原理的另一种说法</strong>：<span class="mx">$|f|$</span> 在 <span class="mx">$\Omega$</span> 内部取不到最大值（否则像不是开集）；</li><li value="2">全纯<strong>单射</strong>必是到像上的双全纯（逆也全纯）；</li><li value="3"><span class="mx">$f$</span> 的像若含于某个开集，则「<span class="mx">$\operatorname{Im} f$</span> 没有内点」与「<span class="mx">$f$</span> 常数」等价。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.rouche.html">Rouché 定理</a> + <a href="../nodes/thm.max-modulus.html">最大模原理</a> + <a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> <a class="pf" href="../proofs/e14.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.schwarz-pick">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a><span class="an-en" lang="en">Schwarz–Pick theorem</span><code>thm.schwarz-pick</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：把「圆盘到圆盘」的全纯映射用分式线性变换把两个点各自挪到原点之后，Schwarz 引理就成了一条不含原点的、对任意基准点都成立的估计。</p><p>设 <span class="mx">$f: \mathbb{D} \to \mathbb{D}$</span> 全纯，<span class="mx">$z_0 \in \mathbb{D}$</span>。则对一切 <span class="mx">$z \in \mathbb{D}$</span>，</p><div class="mx mx-d">$$\left| \frac{f(z) - f(z_0)}{1 - \overline{f(z_0)}\, f(z)} \right| \le \left| \frac{z - z_0}{1 - \overline{z_0}\, z} \right|,$$</div><p>微分形式（双曲度量的压缩性）：</p><div class="mx mx-d">$$\frac{|f'(z_0)|}{1 - |f(z_0)|^2} \le \frac{1}{1 - |z_0|^2}.$$</div><p>两处等号（对某个 <span class="mx">$z \ne z_0$</span>，或对导数）成立当且仅当 <span class="mx">$f$</span> 是 <span class="mx">$\mathbb{D}$</span> 的分式线性自同构。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.schwarz.html">Schwarz 引理</a> + <a href="../nodes/def.mobius.html">分式线性变换</a> <a class="pf" href="../proofs/imp.schwarz-pick.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.mobius.html">分式线性变换</a></p>
+</li>
+<li class="an" id="thm.riemann-mapping">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.riemann-mapping.html">Riemann 映射定理</a><span class="an-en" lang="en">Riemann mapping theorem</span><code>thm.riemann-mapping</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\Omega \subset \mathbb{C}$</span> 是<strong>单连通</strong>区域且 <span class="mx">$\Omega \ne \mathbb{C}$</span>，<span class="mx">$z_{0} \in \Omega$</span>。则存在唯一的双全纯映射</p><div class="mx mx-d">$$f : \Omega \longrightarrow \mathbb{D} = \{\, |z| &lt; 1 \,\}$$</div><p>且 <span class="mx">$f(z_{0}) = 0$</span>、<span class="mx">$f'(z_{0}) &gt; 0$</span>。</p><p>于是「<span class="mx">$\mathbb{C}$</span> 的任意单连通真子区域」在共形等价意义下<strong>只有单位圆盘一个</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.montel.html">Montel 定理</a> + <a href="../nodes/thm.hurwitz.html">Hurwitz 定理</a> + <a href="../nodes/lem.schwarz.html">Schwarz 引理</a> + <a href="../nodes/prop.single-valued-branch.html">单值支的存在判据</a> + <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> + <a href="../nodes/def.mobius.html">分式线性变换</a> + <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <a class="pf" href="../proofs/e15.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.prime-end">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.prime-end.html">素端</a><span class="an-en" lang="en">Prime end</span><code>def.prime-end</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\Omega\subset\mathbb{C}$</span> 是单连通真区域。<span class="mx">$\Omega$</span> 中的<strong>横截弧</strong>是端点落在 <span class="mx">$\partial\Omega$</span> 上、内部含于 <span class="mx">$\Omega$</span> 的简单弧。横截弧把 <span class="mx">$\Omega$</span> 分成两个区域；按包含关系取这些区域的极限，得到 <span class="mx">$\Omega$</span> 的<strong>素端</strong>（prime end）的等价类。素端集合记 <span class="mx">$\partial_{p}\Omega$</span>，配以自然的极限拓扑（Carathéodory 紧化），使 <span class="mx">$\overline{\Omega}^{p}=\Omega\cup\partial_{p}\Omega$</span> 紧。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simply-connected.html">单连通</a> · <a href="../nodes/thm.riemann-mapping.html">Riemann 映射定理</a></p>
+</li>
+<li class="an" id="prop.poincare-disk">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.poincare-disk.html">Poincaré 圆盘与双曲几何</a><span class="an-en" lang="en">Poincaré disk and hyperbolic geometry</span><code>prop.poincare-disk</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbb{D}$</span> 上赋<strong>Poincaré 度量</strong></p><div class="mx mx-d">$$\mathrm{d}s^{2} = \frac{4\,|\mathrm{d}z|^{2}}{\left(1 - |z|^{2}\right)^{2}}.$$</div><p>则：(1) 它的曲率恒为 <span class="mx">$-1$</span>；(2) 测地线是<strong>与边界圆周正交</strong>的圆弧（直径是特例）；(3) 双全纯 <span class="mx">$\varphi : \mathbb{D} \to \mathbb{D}$</span> 恰是这个度量的<strong>等距</strong>，而 <strong>Schwarz–Pick 定理</strong>正是这句话的微分形式。</p><p>经 <a class="pn-xlink" data-xlink="thm.riemann-mapping" href="#" title="thm.riemann-mapping">Riemann 映射定理</a>，任何单连通真区域 <span class="mx">$\Omega \subset \mathbb{C}$</span> 都由此获得一个曲率 <span class="mx">$-1$</span> 的完备度量。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.riemann-mapping.html">Riemann 映射定理</a> + <a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a> <a class="pf" href="../proofs/e16.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.geodesic.html">测地线</a></p>
+</li>
+<li class="an" id="thm.boundary-correspondence">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.boundary-correspondence.html">边界对应定理</a><span class="an-en" lang="en">Boundary correspondence theorem</span><code>thm.boundary-correspondence</code><span class="lay" title="依赖深度 dependency depth">L35</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\Omega \subset \mathbb{C}$</span> 是<strong>单连通</strong>区域，且边界 <span class="mx">$\partial\Omega$</span> 是一条<strong>Jordan 曲线</strong>（简单闭曲线）。则 <a class="pn-xlink" data-xlink="thm.riemann-mapping" href="#" title="thm.riemann-mapping">Riemann 映射定理</a> 给出的双全纯</p><div class="mx mx-d">$$f : \Omega \longrightarrow \mathbb{D}$$</div><p>可以连续延拓到闭包 <span class="mx">$\overline{\Omega}$</span>，且延拓后的 <span class="mx">$f : \overline{\Omega} \to \overline{\mathbb{D}}$</span> 是<strong>同胚</strong>，把边界同胚地映到单位圆周。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simply-connected.html">单连通</a> · <a href="../nodes/def.jordan-curve.html">Jordan 曲线</a> · <a href="../nodes/thm.riemann-mapping.html">Riemann 映射定理</a></p>
+</li>
+<li class="an" id="thm.schwarz-christoffel">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.schwarz-christoffel.html">Schwarz–Christoffel 公式</a><span class="an-en" lang="en">Schwarz–Christoffel formula</span><code>thm.schwarz-christoffel</code><span class="lay" title="依赖深度 dependency depth">L36</span><span class="sk" title="骨架 skeleton: proof incomplete">骨架 skeleton</span></div>
+  <div class="an-stm"><p>设多边形的内角为 <span class="mx">$\alpha_{1}\pi, \ldots, \alpha_{n}\pi$</span>（<span class="mx">$0 &lt; \alpha_{k} &lt; 2$</span>），顶点按逆时针排列，对应实轴上的点 <span class="mx">$x_{1} &lt; x_{2} &lt; \cdots &lt; x_{n}$</span>。则</p><div class="mx mx-d">$$f(z) = A\int^{z}_{z_{0}} g(\zeta)\,\mathrm{d}\zeta + B,\qquad g(\zeta) := \prod_{k=1}^{n} (\zeta - x_{k})^{\alpha_{k} - 1},$$</div><p>把 <span class="mx">$\mathbb{H}$</span> 共形地映成该多边形内部，且 <span class="mx">$f(x_{k})$</span> 是第 <span class="mx">$k$</span> 个顶点（取 <span class="mx">$A \ne 0$</span>，否则 <span class="mx">$f \equiv B$</span> 是常值、谈不上共形）。 常数 <span class="mx">$A, B$</span> 决定大小、旋转与位置。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.standard-maps.html">标准共形映射</a> + <a href="../nodes/thm.schwarz-reflection.html">Schwarz 反射原理</a> <a class="pf" href="../proofs/e103.implication.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.boundary-correspondence.html">边界对应定理</a> <a class="pf" href="../proofs/dep.sc-caratheodory.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">23</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.max-modulus.html">imp.max-modulus</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">⟹</span> <a href="../nodes/thm.max-modulus.html">最大模原理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.schwarz.html">imp.schwarz</a> <span class="pf-rel"><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">+</span> <a href="../nodes/thm.max-modulus.html">最大模原理</a> <span class="op">⟹</span> <a href="../nodes/lem.schwarz.html">Schwarz 引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.schwarz-pick.html">imp.schwarz-pick</a> <span class="pf-rel"><a href="../nodes/lem.schwarz.html">Schwarz 引理</a> <span class="op">+</span> <a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-schwarz-from-pick.html">imp.derived-schwarz-from-pick</a> <span class="pf-rel"><a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a> <span class="op">⟹</span> <a href="../nodes/lem.schwarz.html">Schwarz 引理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-montel-from-ascoli.html">imp.derived-montel-from-ascoli</a> <span class="pf-rel"><a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.montel.html">Montel 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e12.implication.html">e12.implication</a> <span class="pf-rel"><a href="../nodes/thm.bolzano-weierstrass.html">Bolzano–Weierstrass 定理</a> <span class="op">+</span> <a href="../nodes/def.uniform-convergence.html">一致收敛</a> <span class="op">⟹</span> <a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e13.implication.html">e13.implication</a> <span class="pf-rel"><a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="op">+</span> <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.montel.html">Montel 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e14.implication.html">e14.implication</a> <span class="pf-rel"><a href="../nodes/thm.rouche.html">Rouché 定理</a> <span class="op">+</span> <a href="../nodes/thm.max-modulus.html">最大模原理</a> <span class="op">+</span> <a href="../nodes/prop.zero-isolated.html">零点的孤立性与阶</a> <span class="op">⟹</span> <a href="../nodes/thm.open-mapping.html">开映射定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e15.implication.html">e15.implication</a> <span class="pf-rel"><a href="../nodes/thm.montel.html">Montel 定理</a> <span class="op">+</span> <a href="../nodes/thm.hurwitz.html">Hurwitz 定理</a> <span class="op">+</span> <a href="../nodes/lem.schwarz.html">Schwarz 引理</a> <span class="op">+</span> <a href="../nodes/prop.single-valued-branch.html">单值支的存在判据</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">+</span> <a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">+</span> <a href="../nodes/thm.weierstrass-convergence.html">Weierstrass 收敛性定理</a> <span class="op">⟹</span> <a href="../nodes/thm.riemann-mapping.html">Riemann 映射定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e16.implication.html">e16.implication</a> <span class="pf-rel"><a href="../nodes/thm.riemann-mapping.html">Riemann 映射定理</a> <span class="op">+</span> <a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.poincare-disk.html">Poincaré 圆盘与双曲几何</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/e21.implication.html">e21.implication</a> <span class="pf-rel"><a href="../nodes/thm.open-mapping.html">开映射定理</a> <span class="op">+</span> <a href="../nodes/thm.max-modulus.html">最大模原理</a> <span class="op">⟹</span> <a href="../nodes/lem.schwarz.html">Schwarz 引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e94.implication.html">e94.implication</a> <span class="pf-rel"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/def.cross-ratio.html">交比</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/e95.implication.html">e95.implication</a> <span class="pf-rel"><a href="../nodes/def.cross-ratio.html">交比</a> <span class="op">+</span> <a href="../nodes/prop.mobius-three-points.html">三点决定分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e96.implication.html">e96.implication</a> <span class="pf-rel"><a href="../nodes/def.cross-ratio.html">交比</a> <span class="op">⟹</span> <a href="../nodes/prop.mobius-three-points.html">三点决定分式线性变换</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e97.implication.html">e97.implication</a> <span class="pf-rel"><a href="../nodes/prop.cross-ratio-real.html">交比为实 ⟺ 四点共圆</a> <span class="op">+</span> <a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/prop.mobius-circle.html">保圆性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e98.implication.html">e98.implication</a> <span class="pf-rel"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">+</span> <a href="../nodes/prop.conformal-iff.html">保角性</a> <span class="op">⟹</span> <a href="../nodes/def.symmetric-point.html">关于圆的对称点</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e99.implication.html">e99.implication</a> <span class="pf-rel"><a href="../nodes/def.symmetric-point.html">关于圆的对称点</a> <span class="op">+</span> <a href="../nodes/prop.conformal-iff.html">保角性</a> <span class="op">⟹</span> <a href="../nodes/prop.mobius-symmetry.html">分式线性变换保对称点</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e100.implication.html">e100.implication</a> <span class="pf-rel"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/prop.mobius-group.html">分式线性变换成群</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e101.implication.html">e101.implication</a> <span class="pf-rel"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">+</span> <a href="../nodes/prop.mobius-circle.html">保圆性</a> <span class="op">+</span> <a href="../nodes/prop.exp-local-inverse.html">指数函数的局部逆</a> <span class="op">⟹</span> <a href="../nodes/prop.standard-maps.html">标准共形映射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e102.implication.html">e102.implication</a> <span class="pf-rel"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">+</span> <a href="../nodes/prop.mobius-group.html">分式线性变换成群</a> <span class="op">⟹</span> <a href="../nodes/prop.mobius-classification.html">分式线性变换的分类</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e103.implication.html">e103.implication</a> <span class="pf-rel"><a href="../nodes/prop.standard-maps.html">标准共形映射</a> <span class="op">+</span> <a href="../nodes/thm.schwarz-reflection.html">Schwarz 反射原理</a> <span class="op">⟹</span> <a href="../nodes/thm.schwarz-christoffel.html">Schwarz–Christoffel 公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e104.implication.html">e104.implication</a> <span class="pf-rel"><a href="../nodes/def.mobius.html">分式线性变换</a> <span class="op">⟹</span> <a href="../nodes/prop.joukowski.html">Joukowski 映射</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.sc-caratheodory.html">dep.sc-caratheodory</a> <span class="pf-rel"><a href="../nodes/thm.boundary-correspondence.html">边界对应定理</a> <span class="op">⟹</span> <a href="../nodes/thm.schwarz-christoffel.html">Schwarz–Christoffel 公式</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.residue.html">← 留数与辐角原理</a><a href="./">目录 Atlas</a><a href="analysis.harmonic.html">调和函数 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>奇异同调 单纯同调 与三角剖分无关 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单纯逼近 ⟹ Euler 示性数。设 X = |K| = |K'| 是同一个空间的两个有限三角剖分。由 thm.simplicial-approximation， Hp(K) ≅ Hp(X) ≅ Hp(K'), 故两个剖分的 Betti 数 βp 完全相同。秩公式（对任一有限链复形…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e92.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.homology.html#proofs">同调群</a><span class="sep">›</span><span aria-current="page">e92.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e92.implication</code></p>
+  <h1>奇异同调 <span class="mx">$=$</span> 单纯同调 <span class="mx">$\implies$</span> <span class="mx">$\chi$</span> 与三角剖分无关</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.simplicial-approximation.html">单纯逼近</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.simplicial-approximation.html">单纯逼近</a> <span class="an-en" lang="en">Simplicial approximation</span> <code>thm.simplicial-approximation</code>
+  <div class="an-stm"><p>设 <span class="mx">$K, L$</span> 是单纯复形，<span class="mx">$K$</span> <strong>有限</strong>，<span class="mx">$f : |K| \to |L|$</span> 连续。记 <span class="mx">$K^{(m)}$</span> 为 <span class="mx">$K$</span> 的 <span class="mx">$m$</span> 次<strong>重心重分</strong>（<span class="mx">$|K^{(m)}| = |K|$</span>，单纯形直径按固定比例缩小）。则存在 <span class="mx">$m \ge 1$</span> 与<strong>单纯映射</strong></p><div class="mx mx-d">$$g : K^{(m)} \longrightarrow L$$</div><p>使 <span class="mx">$|g| \simeq f$</span>（<span class="mx">$|g|$</span> 与 <span class="mx">$f$</span> 同伦）。这样的 <span class="mx">$g$</span> 叫 <span class="mx">$f$</span> 的一个<strong>单纯逼近</strong>。</p><p><strong>推论</strong>：设 <span class="mx">$K$</span> 是有限单纯复形。则包含映射 <span class="mx">$C_{*}(K) \hookrightarrow S_{*}(|K|)$</span> 诱导同构</p><div class="mx mx-d">$$H_{p}(K) \;\cong\; H_{p}(|K|) \qquad \forall p.$$</div><p>于是「多面体的奇异同调可以只按某个三角剖分算成单纯同调」，而后者是<strong>有限矩阵</strong>问题。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a> <span class="an-en" lang="en">Euler characteristic</span> <code>thm.euler-characteristic</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<strong>有限</strong>单纯复形，<span class="mx">$\alpha_{p}$</span> 是它的 <span class="mx">$p$</span>-单纯形个数，<span class="mx">$\beta_{p} := \operatorname{rank} H_{p}(K)$</span> 是第 <span class="mx">$p$</span> 个 <strong>Betti 数</strong>（自由部分的秩）。则</p><div class="mx mx-d">$$\chi(K) = \sum_{p} (-1)^{p} \alpha_{p} = \sum_{p} (-1)^{p} \beta_{p}.$$</div><p>也就是说：<strong>左边只是数单纯形的个数，右边只依赖同调群</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$X = |K| = |K'|$</span> 是同一个空间的两个<strong>有限</strong>三角剖分。由 <a class="pn-xlink" data-xlink="thm.simplicial-approximation" href="#" title="thm.simplicial-approximation">单纯逼近</a>，</p><div class="mx mx-d">$$H_{p}(K) \cong H_{p}(X) \cong H_{p}(K'),$$</div><p>故两个剖分的 Betti 数 <span class="mx">$\beta_{p}$</span> 完全相同。<strong>秩公式</strong>（对任一有限链复形）：记 <span class="mx">$c_{p} = \operatorname{rank} C_{p}$</span>、<span class="mx">$b_{p} = \operatorname{rank} B_{p}$</span>、<span class="mx">$z_{p} = \operatorname{rank} Z_{p}$</span>，则 <span class="mx">$c_{p} = b_{p} + z_{p}$</span> 且 <span class="mx">$z_{p} = b_{p-1} + \beta_{p}$</span>（<span class="mx">$0 \to Z_{p} \to B_{p-1} \to 0$</span> 正合），于是 <span class="mx">$c_{p} = b_{p} + b_{p-1} + \beta_{p}$</span>。交错求和时 <span class="mx">$\sum (-1)^{p}(b_{p} + b_{p-1}) = 0$</span> 抵消，故 <span class="mx">$\sum_{p} (-1)^{p}\alpha_{p} = \sum_{p} (-1)^{p}\beta_{p}$</span> —— 这条只用到链复形的秩关系，不依赖要证的结论。</p><div class="mx mx-d">$$\sum_{p} (-1)^{p}\alpha_{p}(K) = \sum_{p} (-1)^{p}\beta_{p},$$</div><div class="mx mx-d">$$\sum_{p} (-1)^{p}\alpha_{p}(K') = \sum_{p} (-1)^{p}\beta_{p}.$$</div><p>所以 <span class="mx">$\chi$</span> 只依赖 <span class="mx">$X$</span> 本身，可以记作 <span class="mx">$\chi(X)$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>没有这一条，<span class="mx">$\chi$</span> 只是「某个三角剖分上数单纯形」的结果，换个剖分就可能有别的值。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e92.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.euler-characteristic.html#e-e92.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.homology.html#proofs">同调群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e92.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

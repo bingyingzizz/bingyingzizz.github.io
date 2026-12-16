@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>极大定理 + 连续函数逼近 Lebesgue 微分定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：极大定理 + L¹ 里的逼近 + 平均算子联合连续 ⟹ Lebesgue 微分定理。① 先局部化。 由 L^1loc 的定义与测度的可数可加性，只需对每个 N ∈ ℕ 证明在球 {|x| ≤ N} 上几乎处处成立；把 f 换成 f·χB(N+1, 0) 后即可设 f ∈ L^1 。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lebesgue-differentiation.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.differentiation.html#proofs">微分定理</a><span class="sep">›</span><span aria-current="page">imp.lebesgue-differentiation</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.lebesgue-differentiation</code></p>
+  <h1>极大定理 + 连续函数逼近 <span class="mx">$\implies$</span> Lebesgue 微分定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.maximal-theorem.html">极大定理</a> <span class="op">+</span> <a href="../nodes/thm.approximation-L1.html">L¹ 里的逼近</a> <span class="op">+</span> <a href="../nodes/lem.average-continuous.html">平均算子联合连续</a> <span class="op">⟹</span> <a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.maximal-theorem.html">极大定理</a> <span class="an-en" lang="en">Maximal theorem</span> <code>thm.maximal-theorem</code>
+  <div class="an-stm"><p>存在常数 <span class="mx">$C &gt; 0$</span>（只依赖维数 <span class="mx">$n$</span>），使对一切 <span class="mx">$f \in L^1$</span> 与一切 <span class="mx">$\alpha &gt; 0$</span>：</p><div class="mx mx-d">$$m(\{x : Hf(x) &gt; \alpha\}) \le (C/\alpha)\cdot\int |f(x)| dx$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.approximation-L1.html">L¹ 里的逼近</a> <span class="an-en" lang="en">Approximation in L1</span> <code>thm.approximation-L1</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1(\mu)$</span>。则对任意 <span class="mx">$\varepsilon &gt; 0$</span>，存在简单函数 <span class="mx">$\varphi = \sum_j a_j \chi_{E_j}$</span> 使</p><div class="mx mx-d">$$\int |f - \varphi| d\mu &lt; \varepsilon$$</div><p>进一步，若 <span class="mx">$\mu$</span> 是 <strong><span class="mx">$\mathbb{R}$</span> 上的 Lebesgue–Stieltjes 测度</strong>，还可以要求 <span class="mx">$E_{j}$</span> 是开区间的有限并；甚至可以取一个<strong>连续函数</strong> <span class="mx">$g$</span>（在某个有界区间外恒为 0）使</p><div class="mx mx-d">$$\int |f - g| d\mu &lt; \varepsilon$$</div></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.average-continuous.html">平均算子联合连续</a> <span class="an-en" lang="en">The averaging operator is jointly continuous</span> <code>lem.average-continuous</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>。则 <span class="mx">$A_r f(x)$</span> 作为 <span class="mx">$(r, x)$</span> 的函数是<strong>联合连续</strong>的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lebesgue-differentiation.html">Lebesgue 微分定理</a> <span class="an-en" lang="en">Differentiation theorem</span> <code>thm.lebesgue-differentiation</code>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1_{loc}$</span>。则</p><div class="mx mx-d">$$\lim_{r\to0} A_r f(x) = f(x)\quad \text{for a.e. } x \in \mathbb{R}^n$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 先局部化。</strong> 由 <span class="mx">$L^{1}_{loc}$</span> 的定义与测度的可数可加性，只需对每个 <span class="mx">$N \in \mathbb{N}$</span> 证明在球 <span class="mx">$\{|x| \le N\}$</span> 上几乎处处成立；把 <span class="mx">$f$</span> 换成 <span class="mx">$f\cdot\chi_{B(N+1, 0)}$</span> 后即可<strong>设 <span class="mx">$f \in L^1$</span></strong>。</p><p><strong>② 用连续函数逼近。</strong> 给定 <span class="mx">$\varepsilon &gt; 0$</span>，由「<span class="mx">$L^{1}$</span> 里的逼近」，取<strong>连续函数</strong> <span class="mx">$g$</span> 使</p><div class="mx mx-d">$$\int |g(y) - f(y)| dy &lt; \varepsilon$$</div><p><strong>③ 连续情形是白送的。</strong> 若 <span class="mx">$g$</span> 连续，则对<strong>每一个</strong> <span class="mx">$x$</span> 都有 <span class="mx">$A_r g(x) \to g(x)$</span>（<span class="mx">$r \to 0$</span>）—— 因为 <span class="mx">$g$</span> 在 <span class="mx">$x$</span> 附近近似为常数。</p><p><strong>④ 把差值压住。</strong> 对任意 <span class="mx">$x$</span>，</p><div class="mx mx-d">$$\limsup_{r\to0^{+}} |A_{r}f(x) - f(x)| \le \limsup_{r\to0^{+}}\bigl(|A_{r}(f-g)(x)| + |A_{r}g(x)-g(x)| + |(g-f)(x)|\bigr) \le H(f-g)(x) + |f-g|(x),$$</div><p>（第一项用 <span class="mx">$|A_r(f-g)| \le A_r|f-g| \le H(f-g)$</span>，它对<strong>一切</strong> <span class="mx">$r&gt;0$</span> 成立；第二项由 ③ 得 <span class="mx">$A_r g(x) \to g(x)$</span>（<span class="mx">$r \to 0^{+}$</span>），于是在 <span class="mx">$\limsup$</span> 里消失）。⚠️ 这里必须是 <span class="mx">$\limsup_{r\to0^{+}}$</span> 而<strong>不是</strong> <span class="mx">$\sup_{r&gt;0}$</span>：<span class="mx">$r$</span> 大时 <span class="mx">$A_r g(x)$</span> 与 <span class="mx">$g(x)$</span> 没有关系，<span class="mx">$\sup$</span> 版本的上界是假的。</p><p><strong>⑤ 估计坏集。</strong> 令</p><div class="mx mx-d">$$E_{\alpha} = \bigl\{x : \limsup_{r\to0^{+}} |A_{r}f(x) - f(x)| &gt; \alpha\bigr\}$$</div><p>由 ④，<span class="mx">$E_\alpha \subseteq F_{\alpha/2} \cup \{x : H(f-g)(x) &gt; \alpha/2\}$</span>，其中 <span class="mx">$F_{\alpha/2} = \{|f - g| &gt; \alpha/2\}$</span>。于是</p><div class="mx mx-d">$$m(E_\alpha) \le 2\varepsilon / \alpha + 2C\varepsilon / \alpha$$</div><p>（第一项用 Markov 不等式，第二项用<strong>极大定理</strong>。）</p><p><strong>⑥ 令 <span class="mx">$\varepsilon \to 0$</span>。</strong> 右边对<strong>任意</strong> <span class="mx">$\varepsilon &gt; 0$</span> 成立，故 <span class="mx">$m(E_\alpha) = 0$</span> 对一切 <span class="mx">$\alpha &gt; 0$</span> 成立。于是</p><div class="mx mx-d">$$\lim_{r\to0} A_r f(x) = f(x)\quad \text{ 对一切} x \notin \bigcup_{m\in\mathbb{N}} E_{1/m}$$</div><p>而右边是可数个零集之并，仍是零集。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>⭐ 这是分析里最漂亮的标准套路之一：<strong>用「连续函数是稠密的」把问题搬到好情形，再用极大不等式把误差控制住</strong>。两边一夹，坏集测度为零。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lebesgue-differentiation">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lebesgue-differentiation.html#e-imp.lebesgue-differentiation">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.differentiation.html#proofs">微分定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lebesgue-differentiation.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

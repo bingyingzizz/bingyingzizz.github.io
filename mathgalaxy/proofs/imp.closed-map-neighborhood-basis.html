@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.closed-map-neighborhood-basis · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：闭集与闭包 + 连续映射 ⟹ 闭映射的邻域基。证明。 设 V ⊆ Y 是 π^-1(A) 的开邻域。取 U := X ∖ π(Y ∖ V). π 闭说明 π(Y∖ V) 闭，故 U 是开集 ✓。逐条验： A ⊆ U ：若 a ∈ A ，则 π^-1(a) ⊆ π^-1(A) ⊆ V…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.closed-map-neighborhood-basis.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇</a><span class="sep">›</span><span aria-current="page">imp.closed-map-neighborhood-basis</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.closed-map-neighborhood-basis</code></p>
+  <h1><a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.continuous-map.html">连续映射</a> <span class="op">⟹</span> <a href="../nodes/prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.continuous-map.html">连续映射</a> <span class="op">⟹</span> <a href="../nodes/prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="an-en" lang="en">Closed set and closure</span> <code>def.closed-set</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{T})$</span> 是拓扑空间。</p><ul><li><span class="mx">$F \subseteq X$</span> 是<strong>闭集</strong>：<span class="mx">$X \setminus F$</span> 是开集；</li><li><span class="mx">$A \subseteq X$</span> 的<strong>闭包</strong> <span class="mx">$\overline{A}$</span>：一切包含 <span class="mx">$A$</span> 的闭集之交（最小的那个闭集）；</li><li><span class="mx">$A$</span> <strong>稠密</strong>：<span class="mx">$\overline{A} = X$</span>；</li><li><span class="mx">$x$</span> 的<strong>邻域</strong>：任何含 <span class="mx">$x$</span> 的开集（的包含者）。</li></ul><p>由 De Morgan 律，开集的三条公理翻译成闭集就是：<span class="mx">$\emptyset, X$</span> 闭；<strong>任意</strong>交闭；<strong>有限</strong>并闭。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.continuous-map.html">连续映射</a> <span class="an-en" lang="en">Continuous map</span> <code>def.continuous-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span>、<span class="mx">$Y$</span> 是拓扑空间。映射 <span class="mx">$f : X \to Y$</span> <strong>连续</strong>，当且仅当<strong>每个开集的原像是开集</strong>：</p><div class="mx mx-d">$$V \in \mathcal{T}_Y \implies f^{-1}(V) \in \mathcal{T}_X$$</div><p>只需对某一组<strong>基</strong>（或子基）验证即可。</p><p>连续的复合仍连续：<span class="mx">$f$</span>、<span class="mx">$g$</span> 连续 <span class="mx">$\implies g \circ f$</span> 连续。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.closed-map-neighborhood-basis.html">闭映射的邻域基</a> <span class="an-en" lang="en">Neighbourhood basis for closed maps</span> <code>prop.closed-map-neighborhood-basis</code>
+  <div class="an-stm"><p>设 <span class="mx">$\pi : Y \to X$</span> 是<strong>闭</strong>连续映射，<span class="mx">$A \subseteq X$</span>。则「<span class="mx">$A$</span> 的邻域的原像」</p><p><span class="mx">$U$</span> 取遍 <span class="mx">$A$</span> 在 <span class="mx">$X$</span> 中的<strong>邻域</strong>，对应的 <span class="mx">$\pi^{-1}(U)$</span> 全体是</p><div class="mx mx-d">$$\bigl\{\, \pi^{-1}(U) \;:\; U \in \mathcal{N}_{X}(A) \, \bigr\}$$</div><p>构成 <span class="mx">$\pi^{-1}(A)$</span> 在 <span class="mx">$Y$</span> 中的一个<strong>邻域基</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 设 <span class="mx">$V \subseteq Y$</span> 是 <span class="mx">$\pi^{-1}(A)$</span> 的开邻域。取</p><div class="mx mx-d">$$U := X \setminus \pi(Y \setminus V).$$</div><p><span class="mx">$\pi$</span> <strong>闭</strong>说明 <span class="mx">$\pi(Y\setminus V)$</span> 闭，故 <span class="mx">$U$</span> 是开集 ✓。逐条验：</p><ul><li><strong><span class="mx">$A \subseteq U$</span></strong>：若 <span class="mx">$a \in A$</span>，则 <span class="mx">$\pi^{-1}(a) \subseteq \pi^{-1}(A) \subseteq V$</span>，故 <span class="mx">$\pi^{-1}(a) \cap (Y\setminus V) = \emptyset$</span>，即 <span class="mx">$a \notin \pi(Y\setminus V)$</span>，于是 <span class="mx">$a \in U$</span> ✓；</li></ul><ul><li><strong><span class="mx">$\pi^{-1}(U) \subseteq V$</span></strong>：若 <span class="mx">$y \in \pi^{-1}(U)$</span>，则 <span class="mx">$\pi(y) \notin \pi(Y\setminus V)$</span>，特别地 <span class="mx">$y \notin Y \setminus V$</span>，即 <span class="mx">$y \in V$</span> ✓。</li></ul><p>于是每个 <span class="mx">$\pi^{-1}(A)$</span> 的开邻域 <span class="mx">$V$</span> 都含着一个形如 <span class="mx">$\pi^{-1}(U)$</span> 的邻域，即这一族构成邻域基 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.closed-map-neighborhood-basis">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.closed-map-neighborhood-basis.html#e-imp.closed-map-neighborhood-basis">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.general.html#proofs">拓扑空间的基本语汇 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.closed-map-neighborhood-basis.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>截面公式（ ） 凝聚态集的版本 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Stonean 上 Ext 的截面公式 ⟹ Ext 的截面公式。把截面公式里的 M 取成自由凝聚态阿贝尔群 ℤ· X （ X 是凝聚态集）。此时 M · S = ℤ· X ⊗ℤ ℤ[S] = ℤ·(X × S), 代回 Ext^n(M,N)(S) ≅ Ext^n(M· S, N)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.section-formula-condset.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算</a><span class="sep">›</span><span aria-current="page">imp.section-formula-condset</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.section-formula-condset</code></p>
+  <h1>截面公式（<span class="mx">$M = \mathbb{Z}\cdot X$</span>）<span class="mx">$\implies$</span> 凝聚态集的版本</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <span class="op">⟹</span> <a href="../nodes/cor.ext-cond-set-section.html">Ext 的截面公式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.ext-stonean-section.html">Stonean 上 Ext 的截面公式</a> <span class="an-en" lang="en">Sections of Ext on Stonean Spaces</span> <code>lem.ext-stonean-section</code>
+  <div class="an-stm"><p>设 <span class="mx">$M,N$</span> 是凝聚态阿贝尔群，<span class="mx">$S$</span> 是 Stonean 空间，<span class="mx">$M\cdot S:=M\otimes_{\mathbb{Z}}\mathbb{Z}[S]$</span>，其中 <span class="mx">$\mathbb{Z}[S]$</span> 是自由凝聚态阿贝尔群。记 <span class="mx">$\underline{\operatorname{Ext}}^n$</span> 为内 Hom 关于第二变量的右导出函子，<span class="mx">$\operatorname{Ext}^n$</span> 为普通 Hom 的右导出函子。则对 <span class="mx">$n\ge0$</span> 有自然同构</p><div class="mx mx-d">$$\underline{\operatorname{Ext}}^n_{\mathbb{Z}}(M,N)(S)\cong\operatorname{Ext}^n_{\mathbb{Z}}(M\cdot S,N).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.ext-cond-set-section.html">Ext 的截面公式</a> <span class="an-en" lang="en">Section Formula for Ext</span> <code>cor.ext-cond-set-section</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是凝聚态集、<span class="mx">$N$</span> 是凝聚态阿贝尔群、<span class="mx">$S$</span> 是 <strong>Stonean</strong> 空间。则对一切 <span class="mx">$n \ge 0$</span></p><div class="mx mx-d">$$\operatorname{Ext}^{n}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot X,\ N\bigr)(S) \;\cong\; H^{n}\bigl(X \times S,\ N\bigr).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>把截面公式里的 <span class="mx">$M$</span> 取成自由凝聚态阿贝尔群 <span class="mx">$\mathbb{Z}\cdot X$</span>（<span class="mx">$X$</span> 是凝聚态集）。此时</p><div class="mx mx-d">$$M \cdot S = \mathbb{Z}\cdot X \otimes_{\mathbb{Z}} \mathbb{Z}[S] = \mathbb{Z}\cdot(X \times S),$$</div><p>代回 <span class="mx">$\operatorname{Ext}^{n}(M,N)(S) \cong \operatorname{Ext}^{n}(M\cdot S, N)$</span> 得</p><div class="mx mx-d">$$\operatorname{Ext}^{n}_{\mathbb{Z}}(\mathbb{Z}\cdot X,\ N)(S) \;\cong\; \operatorname{Ext}^{n}_{\mathbb{Z}}(\mathbb{Z}\cdot(X \times S),\ N) \;=\; H^{n}(X \times S,\ N),$$</div><p>最后一步是凝聚态上同调的定义（<span class="mx">$H^{n}(T,M) := \operatorname{Ext}^{n}(\mathbb{Z}\cdot T, M)$</span>，即「<span class="mx">$T$</span> 上的层」的余同调）。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.section-formula-condset">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.ext-cond-set-section.html#e-imp.section-formula-condset">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.compute.html#proofs">导出 Hom 的具体计算 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.section-formula-condset.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

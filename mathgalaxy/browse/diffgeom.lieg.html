@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lie 群（Lie Groups）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="Lie 群 / Lie Groups：6 个概念。把群结构与流形结构绑在一起：Lie 群 → 左不变向量场与左不变形式 → Maurer–Cartan 方程 → Lie 第三定理（每个有限维 Lie 代数都来自一个 Lie 群）。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/diffgeom.lieg.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#diffgeom">微分几何</a><span class="sep">›</span><span aria-current="page">Lie 群</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C2703F">
+  <p class="eyebrow">微分几何 · Differential Geometry · 星团 cluster</p>
+  <h1>Lie 群 <span lang="en">Lie Groups</span></h1>
+  <p class="lede">把群结构与流形结构绑在一起：Lie 群 → 左不变向量场与左不变形式 → Maurer–Cartan 方程 → Lie 第三定理（每个有限维 Lie 代数都来自一个 Lie 群）。</p>
+  <p class="at-meta"><code>diffgeom.lieg</code> · 6 个概念 concepts · 4 个证明页 proof pages ·
+    <a href="../#c=diffgeom.lieg">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.lie-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.lie-group.html">Lie 群</a><span class="an-en" lang="en">Lie Group</span><code>def.lie-group</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>在说什么</strong>：既是群又是光滑流形，而且两种结构互相尊重 —— 乘法与取逆都光滑。于是「群运算」可以用微积分研究。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.smooth-manifold.html">光滑流形</a> · <a href="../nodes/thm.implicit-function.html">隐函数定理</a></p>
+</li>
+<li class="an" id="def.left-invariant-form">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.left-invariant-form.html">左不变形式</a><span class="an-en" lang="en">Left-invariant form</span><code>def.left-invariant-form</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：Lie 群上的微分形式如果对左平移「纹丝不动」，它就被单位元处的一个多重线性型完全决定 —— 于是 <span class="mx">$G$</span> 上的左不变 <span class="mx">$k$</span>-形式与 <span class="mx">$\bigwedge^{k}\mathfrak{g}^{\ast}$</span> 是同一个东西。</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lie-group.html">Lie 群</a> · <a href="../nodes/def.differential-form.html">微分形式（欧氏开集）</a> · <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a> · <a href="../nodes/def.form-on-manifold.html">微分形式</a> · <a href="../nodes/prop.pullback-form-manifold.html">拉回</a></p>
+</li>
+<li class="an" id="prop.left-invariant-fields">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.left-invariant-fields.html">左不变向量场</a><span class="an-en" lang="en">Left-Invariant Vector Fields</span><code>prop.left-invariant-fields</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 Lie 群「在单位元处求导」—— 左平移让单位元处的每个切向量长成一个整体向量场，而这些向量场恰好构成一个 Lie 代数。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.lie-group.html">Lie 群</a> + <a href="../nodes/def.lie-bracket.html">Lie 括号</a> <a class="pf" href="../proofs/imp.mf-left-invariant.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lie-group.html">Lie 群</a> · <a href="../nodes/def.lie-bracket.html">Lie 括号</a> · <a href="../nodes/def.tangent-space-manifold.html">切空间</a></p>
+</li>
+<li class="an" id="prop.lie-group-orientable">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.lie-group-orientable.html">Lie 群可定向</a><span class="an-en" lang="en">Lie groups are orientable</span><code>prop.lie-group-orientable</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是 <span class="mx">$n$</span> 维 Lie 群（<span class="mx">$n \ge 1$</span>）。则 <span class="mx">$G$</span> <strong>可定向</strong>，而且定向可选成左不变的：取 <span class="mx">$\mathfrak{g}^{\ast}$</span> 中任一非零的 <span class="mx">$n$</span>-形式 <span class="mx">$\alpha$</span>，左平移到 <span class="mx">$G$</span> 上得 <span class="mx">$\omega$</span>（<a class="pn-xlink" data-xlink="def.left-invariant-form" href="#" title="def.left-invariant-form">左不变形式</a>），则 <span class="mx">$\omega$</span> 处处非零，故给出一个定向。</p><p>也就是说，在 Lie 群上「可定向」是<strong>免费</strong>的：不管它紧不紧、单不单连通，都自带一个定向。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.lie-group.html">Lie 群</a> + <a href="../nodes/def.left-invariant-form.html">左不变形式</a> + <a href="../nodes/prop.volume-form-orientation.html">体积与定向</a> <a class="pf" href="../proofs/imp.lieg-orientable.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.orientable-manifold.html">可定向流形</a></p>
+</li>
+<li class="an" id="thm.lie-third">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lie-third.html">Lie 第三定理</a><span class="an-en" lang="en">Lie's third theorem</span><code>thm.lie-third</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：反过来也成立 —— 随便给一个有限维 Lie 代数，总能找到一个 Lie 群以它为 Lie 代数。这条保证了「Lie 代数」不是凭空造出来的对象。</p><p>设 <span class="mx">$\mathfrak{g}$</span> 是有限维<strong>实</strong> Lie 代数。则存在连通且单连通的 Lie 群 <span class="mx">$G$</span> 与 Lie 代数同构</p><div class="mx mx-d">$$\operatorname{Lie}(G) \cong \mathfrak{g},$$</div><p>其中 <span class="mx">$\operatorname{Lie}(G) := T_{e}G$</span> 配上左不变向量场的括号（<a class="pn-xlink" data-xlink="prop.left-invariant-fields" href="#" title="prop.left-invariant-fields">左不变向量场</a>）。</p><p><strong>唯一性（配套的一半）</strong>：若 <span class="mx">$G_{1}, G_{2}$</span> 都连通单连通且 <span class="mx">$\operatorname{Lie}(G_{i}) \cong \mathfrak{g}$</span>，则存在唯一同构 <span class="mx">$G_{1} \to G_{2}$</span>。所以「连通单连通 Lie 群」与「有限维实 Lie 代数」在这一层上是同一个东西的两副样子。</p><p><strong>本图只陈述，不证。</strong></p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.left-invariant-fields.html">左不变向量场</a> <a class="pf" href="../proofs/dep.mf2-leftinv-liethird.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.lie-algebra.html">Lie 代数</a> · <a href="../nodes/def.lie-group.html">Lie 群</a></p>
+</li>
+<li class="an" id="thm.maurer-cartan">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.maurer-cartan.html">Maurer–Cartan 方程</a><span class="an-en" lang="en">Maurer–Cartan equation</span><code>thm.maurer-cartan</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p><strong>白话</strong>：Lie 群上那组「随群一起平移」的 <span class="mx">$1$</span>-形式，其外微分完全由结构常数决定 —— 一条公式把群的乘法（结构常数）和流形的微分（<span class="mx">$\mathrm{d}$</span>）扣在一起。</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.left-invariant-form.html">左不变形式</a> + <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> + <a href="../nodes/prop.left-invariant-fields.html">左不变向量场</a> + <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a> <a class="pf" href="../proofs/imp.mf2-maurer-cartan.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.left-invariant-form.html">左不变形式</a> · <a href="../nodes/def.lie-algebra.html">Lie 代数</a> · <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> · <a href="../nodes/prop.exterior-derivative-manifold.html">外微分</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">4</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf-left-invariant.html">imp.mf-left-invariant</a> <span class="pf-rel"><a href="../nodes/def.lie-group.html">Lie 群</a> <span class="op">+</span> <a href="../nodes/def.lie-bracket.html">Lie 括号</a> <span class="op">⟹</span> <a href="../nodes/prop.left-invariant-fields.html">左不变向量场</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.mf2-leftinv-liethird.html">dep.mf2-leftinv-liethird</a> <span class="pf-rel"><a href="../nodes/prop.left-invariant-fields.html">左不变向量场</a> <span class="op">⟹</span> <a href="../nodes/thm.lie-third.html">Lie 第三定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mf2-maurer-cartan.html">imp.mf2-maurer-cartan</a> <span class="pf-rel"><a href="../nodes/def.left-invariant-form.html">左不变形式</a> <span class="op">+</span> <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="op">+</span> <a href="../nodes/prop.left-invariant-fields.html">左不变向量场</a> <span class="op">+</span> <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a> <span class="op">⟹</span> <a href="../nodes/thm.maurer-cartan.html">Maurer–Cartan 方程</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lieg-orientable.html">imp.lieg-orientable</a> <span class="pf-rel"><a href="../nodes/def.lie-group.html">Lie 群</a> <span class="op">+</span> <a href="../nodes/def.left-invariant-form.html">左不变形式</a> <span class="op">+</span> <a href="../nodes/prop.volume-form-orientation.html">体积与定向</a> <span class="op">⟹</span> <a href="../nodes/prop.lie-group-orientable.html">Lie 群可定向</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="diffgeom.symplectic.html">← 辛流形与 Hamilton 力学</a><a href="./">目录 Atlas</a><a href="topology.fg.html">基本群 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

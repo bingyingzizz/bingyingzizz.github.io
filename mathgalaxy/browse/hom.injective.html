@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内射模与可除群（Injective Modules and Divisible Groups）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="内射模与可除群 / Injective Modules and Divisible Groups：9 个概念。造出「足够多内射」这件事：内射对象与提升性质 → Baer 判据（只需对理想检验）→ ℤ -模即阿贝尔群时内射等价于可除 → R -Mod 有足够多内射（嵌入 Homℤ(R,ℚ/ℤ) 的对偶）。这是层上同…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.injective.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">内射模与可除群</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>内射模与可除群 <span lang="en">Injective Modules and Divisible Groups</span></h1>
+  <p class="lede">造出「足够多内射」这件事：内射对象与提升性质 → Baer 判据（只需对理想检验）→ <span class="mx">$\mathbb{Z}$</span>-模即阿贝尔群时内射等价于可除 → <span class="mx">$R$</span>-Mod 有足够多内射（嵌入 <span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(R,\mathbb{Q}/\mathbb{Z})$</span> 的对偶）。这是层上同调能定义的地基。</p>
+  <p class="at-meta"><code>hom.injective</code> · 9 个概念 concepts · 8 个证明页 proof pages ·
+    <a href="../#c=hom.injective">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.divisible-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.divisible-group.html">可除群</a><span class="an-en" lang="en">Divisible Group</span><code>def.divisible-group</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>阿贝尔群 <span class="mx">$D$</span> 叫<strong>可除的</strong>（divisible），如果对每个 <span class="mx">$d \in D$</span> 与每个 <span class="mx">$0 \ne n \in \mathbb{Z}$</span>，方程</p><div class="mx mx-d">$$n x = d$$</div><p>在 <span class="mx">$D$</span> 中有解；等价地：乘法映射 <span class="mx">$n \cdot : D \to D$</span> 对每个 <span class="mx">$n \ne 0$</span> 都<strong>满射</strong>。</p><p><span class="mx">$\mathbb{Z}$</span>-模就是阿贝尔群（<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="#" title="prop.zmod-is-ab">Z-模就是阿贝尔群</a>），所以「可除群」正是「可除 <span class="mx">$\mathbb{Z}$</span>-模」，它也可以对任意环上的模照搬定义（把 <span class="mx">$\mathbb{Z}$</span> 换成 <span class="mx">$R$</span>、<span class="mx">$n$</span> 换成非零因子）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a></p>
+</li>
+<li class="an" id="prop.divisible-quotient">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.divisible-quotient.html">可除群的商</a><span class="an-en" lang="en">Quotients of Divisible Groups</span><code>prop.divisible-quotient</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$D$</span> 是可除群、<span class="mx">$H \subseteq D$</span> 是子群，则 <span class="mx">$D/H$</span> 可除。</p><p>（同一条论证对任意环上的可除模成立；在 <span class="mx">$\mathbb{Z}$</span> 上「可除」即「内射」，所以这同时说明 <span class="mx">$\mathbb{Z}$</span>-模里内射对象的商仍内射。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.divisible-group.html">可除群</a> <a class="pf" href="../proofs/imp.divisible-quotient.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.injective-module">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.injective-module.html">内射模</a><span class="an-en" lang="en">Injective Module</span><code>def.injective-module</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环。左 <span class="mx">$R$</span>-模 <span class="mx">$I$</span> 叫<strong>内射的</strong>（injective），如果对每个单射 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$A \to I$</span>，都存在（一般<strong>不唯一</strong>）<span class="mx">$R$</span>-线性映射 <span class="mx">$B \to I$</span> 使下图交换：</p><div class="mx mx-d">$$\begin{array}{ccc} A &amp; \subseteq &amp; B \\[2pt] {\scriptstyle f}\downarrow &amp; &amp; \downarrow{\scriptstyle \exists\, \widetilde{f}} \\[2pt] I &amp; = &amp; I \end{array}$$</div><p>等价说法（对偶于投射对象）：函子 <span class="mx">$\operatorname{Hom}_{R}(-, I)$</span> 把单射送到<strong>满射</strong>，即它正合。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.submodule.html">子模</a> · <a href="../nodes/def.projective-object.html">投射 / 内射对象</a></p>
+</li>
+<li class="an" id="prop.injective-splitting">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.injective-splitting.html">内射的单射可裂</a><span class="an-en" lang="en">Splitting of Monomorphisms into an Injective</span><code>prop.injective-splitting</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模。则下列等价：</p><ol><li value="1"><span class="mx">$I$</span> <strong>内射</strong>；</li><li value="2">每个单射 <span class="mx">$I \rightarrowtail M$</span> 都<strong>可裂</strong>，即存在收缩 <span class="mx">$r : M \to I$</span>、<span class="mx">$r \circ i = \mathrm{id}_{I}$</span>；</li><li value="3">每个短正合列 <span class="mx">$0 \to I \to M \to M_{2} \to 0$</span> 都<strong>分裂</strong>。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.injective-module.html">内射模</a> + <a href="../nodes/def.split-exact.html">分裂短正合列</a> <a class="pf" href="../proofs/imp.injective-splitting.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.split-exact.html">分裂短正合列</a></p>
+</li>
+<li class="an" id="thm.mod-enough-projectives">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mod-enough-projectives.html">足够多投射对象</a><span class="an-en" lang="en">Modules Have Enough Projectives</span><code>thm.mod-enough-projectives</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p><span class="mx">$R\text{-}\mathbf{Mod}$</span> <strong>有足够多的投射对象</strong>：每个左 <span class="mx">$R$</span>-模都是某个自由模的商。取一组生成元 <span class="mx">$(m_{i})_{i \in I}$</span>（例如 <span class="mx">$I = M$</span>、<span class="mx">$m_{i} = i$</span>），则</p><div class="mx mx-d">$$R^{(I)} \twoheadrightarrow M, \qquad (r_{i})_{i} \longmapsto \sum_{i} r_{i} m_{i}$$</div><p>是满的 <span class="mx">$R$</span>-模同态，而自由模是投射的。于是每个模都有<strong>投射消解</strong></p><div class="mx mx-d">$$\cdots \longrightarrow P_{2} \longrightarrow P_{1} \longrightarrow P_{0} \longrightarrow M \longrightarrow 0 .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.enough-projectives.html">足够多投射对象</a> <a class="pf" href="../proofs/imp.enough-projectives.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module-category.html">模范畴</a></p>
+</li>
+<li class="an" id="thm.baer-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.baer-criterion.html">内射的理想判据</a><span class="an-en" lang="en">Baer's Criterion</span><code>thm.baer-criterion</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模。则 <span class="mx">$I$</span> <strong>内射</strong>当且仅当：对每个<strong>左理想</strong> <span class="mx">$J \subseteq R$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$f : J \to I$</span>，都存在 <span class="mx">$x \in I$</span> 使</p><div class="mx mx-d">$$f(a) = a x \qquad (\forall a \in J),$$</div><p>即 <span class="mx">$f$</span> 总能延拓成 <span class="mx">$R \to I$</span>、<span class="mx">$1 \mapsto x$</span>。</p><p>也就是说：检验内射性时，「<span class="mx">$A \rightarrowtail B$</span>」可以只取「理想含入 <span class="mx">$J \rightarrowtail R$</span>」。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.injective-module.html">内射模</a> + <a href="../nodes/prop.injective-splitting.html">内射的单射可裂</a> <a class="pf" href="../proofs/imp.baer-criterion.html" title="证明 · proof">⊢</a> · <a href="../nodes/lem.zorn.html">Zorn 引理</a> <a class="pf" href="../proofs/imp.zorn-baer.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ideal.html">理想</a></p>
+</li>
+<li class="an" id="thm.pid-injective-divisible">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a><span class="an-en" lang="en">Injective and Divisible Modules over a PID</span><code>thm.pid-injective-divisible</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>主理想整环</strong>（例如 <span class="mx">$\mathbb{Z}$</span> 或 <span class="mx">$k[x]$</span>），<span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模。则 <span class="mx">$M$</span> 内射，当且仅当 <span class="mx">$M$</span> <strong>可除</strong>，即</p><div class="mx mx-d">$$\forall a \ne 0,\ \forall y \in M,\ \exists x \in M, \qquad a x = y .$$</div><p>特别地：<span class="mx">$\mathbb{Z}$</span>-模内射当且仅当它是可除群。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> + <a href="../nodes/def.divisible-group.html">可除群</a> + <a href="../nodes/prop.zmod-is-ab.html">Z-模就是阿贝尔群</a> <a class="pf" href="../proofs/imp.pid-injective-divisible.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.divisible-group.html">可除群</a></p>
+</li>
+<li class="an" id="thm.mod-enough-injectives">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mod-enough-injectives.html">足够多内射对象</a><span class="an-en" lang="en">Modules Have Enough Injectives</span><code>thm.mod-enough-injectives</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><span class="mx">$R\text{-}\mathbf{Mod}$</span> <strong>有足够多的内射对象</strong>：每个左 <span class="mx">$R$</span>-模都能嵌入某个内射左 <span class="mx">$R$</span>-模。构造分三步：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a> + <a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> <a class="pf" href="../proofs/imp.enough-injectives.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.module.html">模</a> · <a href="../nodes/def.module-category.html">模范畴</a></p>
+</li>
+<li class="an" id="ex.divisible-groups">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.divisible-groups.html">可除群的例子</a><span class="an-en" lang="en">Examples of Divisible Groups</span><code>ex.divisible-groups</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>三个可除群的典型例子：</p><ol><li value="1"><span class="mx">$\mathbb{Q}$</span>：给定 <span class="mx">$q = a/b$</span> 与 <span class="mx">$n \ne 0$</span>，取 <span class="mx">$x = a/(b n)$</span>；</li><li value="2"><span class="mx">$\mathbb{Q}/\mathbb{Z}$</span>：<span class="mx">$\mathbb{Q}$</span> 可除，商可除（<a class="pn-xlink" data-xlink="prop.divisible-quotient" href="#" title="prop.divisible-quotient">可除群的商</a>）；</li><li value="3"><strong>Prüfer <span class="mx">$p$</span>-群</strong> <span class="mx">$\mathbb{Z}[1/p]/\mathbb{Z}$</span>（<span class="mx">$p^{k}$</span> 次单位根全体），它同构于余极限 <span class="mx">$\varinjlim_{k} \mathbb{Z}/p^{k}$</span>。</li></ol><p>三者作为 <span class="mx">$\mathbb{Z}$</span>-模都是<strong>内射</strong>的（<a class="pn-xlink" data-xlink="thm.pid-injective-divisible" href="#" title="thm.pid-injective-divisible">内射等价于可除</a>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.divisible-group.html">可除群</a> + <a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a> + <a href="../nodes/prop.divisible-quotient.html">可除群的商</a> <a class="pf" href="../proofs/imp.divisible-examples.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.roots-of-unity.html">单位根</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">8</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.injective-splitting.html">imp.injective-splitting</a> <span class="pf-rel"><a href="../nodes/def.injective-module.html">内射模</a> <span class="op">+</span> <a href="../nodes/def.split-exact.html">分裂短正合列</a> <span class="op">⟹</span> <a href="../nodes/prop.injective-splitting.html">内射的单射可裂</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.baer-criterion.html">imp.baer-criterion</a> <span class="pf-rel"><a href="../nodes/def.injective-module.html">内射模</a> <span class="op">+</span> <a href="../nodes/prop.injective-splitting.html">内射的单射可裂</a> <span class="op">⟹</span> <a href="../nodes/thm.baer-criterion.html">内射的理想判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pid-injective-divisible.html">imp.pid-injective-divisible</a> <span class="pf-rel"><a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> <span class="op">+</span> <a href="../nodes/def.divisible-group.html">可除群</a> <span class="op">+</span> <a href="../nodes/prop.zmod-is-ab.html">Z-模就是阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.divisible-quotient.html">imp.divisible-quotient</a> <span class="pf-rel"><a href="../nodes/def.divisible-group.html">可除群</a> <span class="op">⟹</span> <a href="../nodes/prop.divisible-quotient.html">可除群的商</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.divisible-examples.html">imp.divisible-examples</a> <span class="pf-rel"><a href="../nodes/def.divisible-group.html">可除群</a> <span class="op">+</span> <a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a> <span class="op">+</span> <a href="../nodes/prop.divisible-quotient.html">可除群的商</a> <span class="op">⟹</span> <a href="../nodes/ex.divisible-groups.html">可除群的例子</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.enough-injectives.html">imp.enough-injectives</a> <span class="pf-rel"><a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a> <span class="op">+</span> <a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> <span class="op">⟹</span> <a href="../nodes/thm.mod-enough-injectives.html">足够多内射对象</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.enough-projectives.html">imp.enough-projectives</a> <span class="pf-rel"><a href="../nodes/def.enough-projectives.html">足够多投射对象</a> <span class="op">⟹</span> <a href="../nodes/thm.mod-enough-projectives.html">足够多投射对象</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.zorn-baer.html">imp.zorn-baer</a> <span class="pf-rel"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.baer-criterion.html">内射的理想判据</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="hom.flat.html">← 平坦模</a><a href="./">目录 Atlas</a><a href="hom.resolution.html">消解与维数 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

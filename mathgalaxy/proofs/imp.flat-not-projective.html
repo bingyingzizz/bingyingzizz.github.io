@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PID 上无挠即平坦 平坦但不投射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：平坦模无挠 + 只需有限生成理想 ⟹ 平坦但不投射。平坦： ℤ 是主理想整环、 ℚ 无挠，由 prop.flat-domain-torsionfree 的反向得平坦。 也可以直接对有限生成理想用 Lambek： ℤ 的理想都是 (n) ，而 n · : ℚ → ℚ 是单射 ✓。 不…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.flat-not-projective.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.flat.html#proofs">平坦模</a><span class="sep">›</span><span aria-current="page">imp.flat-not-projective</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.flat-not-projective</code></p>
+  <h1>PID 上无挠即平坦 <span class="mx">$\implies$</span> <span class="mx">$\mathbb{Q}$</span> 平坦但不投射</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.flat-domain-torsionfree.html">平坦模无挠</a> <span class="op">+</span> <a href="../nodes/thm.lambek.html">只需有限生成理想</a> <span class="op">⟹</span> <a href="../nodes/ex.flat-not-projective.html">平坦但不投射</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.flat-domain-torsionfree.html">平坦模无挠</a> <span class="an-en" lang="en">Flatness and Torsion-Freeness over a Domain</span> <code>prop.flat-domain-torsionfree</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>整环</strong>，<span class="mx">$M$</span> 是平坦 <span class="mx">$R$</span>-模。则 <span class="mx">$M$</span> <strong>无挠</strong>：对 <span class="mx">$r \ne 0$</span> 与 <span class="mx">$m \in M$</span>，<span class="mx">$r m = 0$</span> 蕴含 <span class="mx">$m = 0$</span>。等价地，乘 <span class="mx">$r$</span> 的映射 <span class="mx">$M \xrightarrow{\;\cdot r\;} M$</span> 单射。</p><p>反之，若 <span class="mx">$R$</span> 是<strong>主理想整环</strong>，则无挠 <span class="mx">$\iff$</span> 平坦。一般整环上「无挠」严格弱于「平坦」。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lambek.html">只需有限生成理想</a> <span class="an-en" lang="en">Lambek's Criterion</span> <code>thm.lambek</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>含幺 Noether 环</strong>，<span class="mx">$M$</span> 是<strong>左</strong> <span class="mx">$R$</span>-模。（一般含幺环上判据仍成立，但下面的归纳证明要用「子模仍有限生成」；非 Noether 情形需改用滤过余极限，本节点不展开。）则 <span class="mx">$M$</span> 平坦，当且仅当：对每个<strong>有限生成右理想</strong> <span class="mx">$I \subseteq R$</span>，乘法映射</p><div class="mx mx-d">$$I \otimes_{R} M \longrightarrow M, \qquad a \otimes m \longmapsto a m$$</div><p>都是单射；也等价于 <span class="mx">$\operatorname{Tor}_{1}^{R}(R/I,\ M) = 0$</span> 对每个有限生成右理想 <span class="mx">$I$</span> 成立。</p><p>（交换环上不必区分左右理想。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.flat-not-projective.html">平坦但不投射</a> <span class="an-en" lang="en">Flat but Not Projective</span> <code>ex.flat-not-projective</code>
+  <div class="an-stm"><p><span class="mx">$\mathbb{Q}$</span> 是<strong>平坦</strong>的 <span class="mx">$\mathbb{Z}$</span>-模，但<strong>不是投射</strong>的。于是「平坦」严格弱于「投射」。</p><p>附带两条事实：<span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Q}, \mathbb{Z}) = 0$</span>；<span class="mx">$\mathbb{Q}$</span> 的任意两个元素都 <span class="mx">$\mathbb{Z}$</span>-线性相关，所以 <span class="mx">$\mathbb{Q}$</span> 不是自由 <span class="mx">$\mathbb{Z}$</span>-模。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>平坦</strong>：<span class="mx">$\mathbb{Z}$</span> 是主理想整环、<span class="mx">$\mathbb{Q}$</span> 无挠，由 <a class="pn-xlink" data-xlink="prop.flat-domain-torsionfree" href="#" title="prop.flat-domain-torsionfree">平坦模无挠</a> 的反向得平坦。</p><p>也可以直接对有限生成理想用 Lambek：<span class="mx">$\mathbb{Z}$</span> 的理想都是 <span class="mx">$(n)$</span>，而 <span class="mx">$n \cdot : \mathbb{Q} \to \mathbb{Q}$</span> 是单射 ✓。</p><p><strong>不投射</strong>：设 <span class="mx">$\mathbb{Q}$</span> 投射。取满射 <span class="mx">$F = \bigoplus_{i \in I} \mathbb{Z} \twoheadrightarrow \mathbb{Q}$</span>，投射性给出截面 <span class="mx">$s$</span>，于是 <span class="mx">$\mathbb{Q}$</span> 是 <span class="mx">$F$</span> 的直和项、特别地是 <span class="mx">$F$</span> 的子群。</p><p>但 <span class="mx">$F$</span> 没有非平凡可除子群：<span class="mx">$F$</span> 的元素只有有限多个非零坐标，<span class="mx">$n$</span> 倍映射逐坐标作用；若 <span class="mx">$x$</span> 能被所有 <span class="mx">$n \ge 1$</span> 整除，则每个坐标都被所有 <span class="mx">$n$</span> 整除，而 <span class="mx">$\mathbb{Z}$</span> 中只有 <span class="mx">$0$</span> 满足这一点，故 <span class="mx">$x = 0$</span>。与 <span class="mx">$\mathbb{Q} \ne 0$</span> 矛盾 ✓。</p><p><strong>另一条路</strong>：<span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Q}, \mathbb{Z}) = 0$</span>。</p><p>若 <span class="mx">$\mathbb{Q}$</span> 投射，<span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(\mathbb{Q}, -)$</span> 保满射，于是满射 <span class="mx">$F \twoheadrightarrow \mathbb{Q}$</span> 被送到满射 <span class="mx">$\operatorname{Hom}(\mathbb{Q}, F) \to \operatorname{Hom}(\mathbb{Q}, \mathbb{Q})$</span>，而左边逐个直和项都是 <span class="mx">$0$</span>、右边含 <span class="mx">$\mathrm{id}$</span>，矛盾 ✓。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条把「平坦」与「投射」的差距钉在一个具体例子上：<span class="mx">$\mathbb{Q}$</span> 的平坦性来自「能除」，非投射性来自「不是自由模的直和项」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.flat-not-projective">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/ex.flat-not-projective.html#e-imp.flat-not-projective">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.flat.html#proofs">平坦模 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.flat-not-projective.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

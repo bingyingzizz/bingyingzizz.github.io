@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>反演：交换求和次序，内层只剩 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Möbius 和的恒等式 ⟹ Möbius 反演。设 g(n) = ∑d mid n f(d) 对一切 n 。要证 f(n) = ∑dmid nμ(d)g(n/d) 。 代进去： ∑dmid nμ(d) g ((n)/(d)) = ∑dmid nμ(d)∑e mid (n/d) f…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.nt-mobius-inversion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/number.functions.html#proofs">数论函数与素数分布</a><span class="sep">›</span><span aria-current="page">imp.nt-mobius-inversion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.nt-mobius-inversion</code></p>
+  <h1>反演：交换求和次序，内层只剩 <span class="mx">$n/m=1$</span></h1>
+  <p class="pf-rel big"><a href="../nodes/thm.mu-sum.html">Möbius 和的恒等式</a> <span class="op">⟹</span> <a href="../nodes/thm.mobius-inversion.html">Möbius 反演</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mu-sum.html">Möbius 和的恒等式</a> <span class="an-en" lang="en">Sum of the Möbius function over divisors</span> <code>thm.mu-sum</code>
+  <div class="an-stm"><p>对 <span class="mx">$n \ge 1$</span>，</p><div class="mx mx-d">$$\sum_{d \mid n} \mu(d) = \begin{cases} 1, &amp; n = 1, \\ 0, &amp; n &gt; 1 . \end{cases}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.mobius-inversion.html">Möbius 反演</a> <span class="an-en" lang="en">Möbius inversion</span> <code>thm.mobius-inversion</code>
+  <div class="an-stm"><p>设 <span class="mx">$f, g : \mathbb{N}^{+} \to \mathbb{C}$</span>。则</p><div class="mx mx-d">$$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$g(n) = \sum_{d \mid n} f(d)$</span> 对一切 <span class="mx">$n$</span>。要证 <span class="mx">$f(n) = \sum_{d\mid n}\mu(d)g(n/d)$</span>。</p><p>代进去：</p><div class="mx mx-d">$$\sum_{d\mid n}\mu(d)\,g\!\left(\frac{n}{d}\right) = \sum_{d\mid n}\mu(d)\sum_{e \mid (n/d)} f(e) .$$</div><p>令 <span class="mx">$e\,d = n/m$</span>，即 <span class="mx">$m = n/(de)$</span>；交换求和次序（有限和，可换）：</p><div class="mx mx-d">$$= \sum_{m \mid n} f(m)\sum_{d \mid (n/m)}\mu(d) .$$</div><p>内层由 <span class="mx">$\sum_{d\mid t}\mu(d) = [t = 1]$</span> 只在 <span class="mx">$t = n/m = 1$</span> 时为 <span class="mx">$1$</span>，其余为 <span class="mx">$0$</span>。故整个和为 <span class="mx">$f(n)$</span>。</p><p>反方向把上面这段反过来用（或对「<span class="mx">$\mu$</span> 反演也成立」再套一次）即得。所以反演是 <span class="mx">$\mu * 1 = \delta$</span> 的同义反复。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.nt-mobius-inversion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.mobius-inversion.html#e-imp.nt-mobius-inversion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/number.functions.html#proofs">数论函数与素数分布 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.nt-mobius-inversion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

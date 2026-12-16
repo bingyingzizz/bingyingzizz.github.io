@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.t1-t0 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：T1 空间 ⟹ T0 空间。设 x ≠ y ∈ X 。由 T1 ，单点集 {y} 是闭集，于是 U := X ∖ {y} 是开集，且 x ∈ U 、 y ∉ U 。 这正是 T0 要求的「存在开集恰好只含其中一个…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.t1-t0.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.separation.html#proofs">分离公理</a><span class="sep">›</span><span aria-current="page">imp.t1-t0</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.t1-t0</code></p>
+  <h1><a href="../nodes/def.t1-space.html">T1 空间</a> <span class="op">⟹</span> <a href="../nodes/def.t0-space.html">T0 空间</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.t1-space.html">T1 空间</a> <span class="op">⟹</span> <a href="../nodes/def.t0-space.html">T0 空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.t1-space.html">T1 空间</a> <span class="an-en" lang="en">T1 Space</span> <code>def.t1-space</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：<span class="mx">$T_{1}$</span> 的判据极其好用，只有五个字：<strong>单点是闭集</strong>。等价地说，两个不同点各自都有一个不含对方的开邻域（但两个邻域<strong>不必</strong>不交）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.t0-space.html">T0 空间</a> <span class="an-en" lang="en">T0 Space</span> <code>def.t0-space</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：分离公理里最弱的一条 —— 只要求「任意两个不同点，存在某个开集恰好只含其中一个」。它保证拓扑能<strong>看见</strong>点是不同的。</p><p>拓扑空间 <span class="mx">$X$</span> 叫 <strong><span class="mx">$T_{0}$</span> 空间</strong>（或 <strong>Kolmogorov 空间</strong>），若对任意 <span class="mx">$x \ne y \in X$</span>，存在开集 <span class="mx">$U$</span> 使</p><div class="mx mx-d">$$x \in U,\ y \notin U \qquad \text{或} \qquad y \in U,\ x \notin U .$$</div><p><strong>等价说法</strong>：任意两个不同点的<strong>邻域族不同</strong>，即 <span class="mx">$x, y$</span> 不可能有完全相同的开邻域集。</p><p>所以 <span class="mx">$T_{0}$</span> 的含义是：<strong>拓扑能分辨点</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$x \ne y \in X$</span>。由 <span class="mx">$T_{1}$</span>，单点集 <span class="mx">$\{y\}$</span> 是<strong>闭集</strong>，于是 <span class="mx">$U := X \setminus \{y\}$</span> 是<strong>开集</strong>，且 <span class="mx">$x \in U$</span>、<span class="mx">$y \notin U$</span>。</p><p>这正是 <span class="mx">$T_{0}$</span> 要求的「存在开集恰好只含其中一个点」✓。∎</p><p>⭐ 这条几乎不需要证明 —— 它说明 <span class="mx">$T_{1}$</span> 比 <span class="mx">$T_{0}$</span> 多的那点内容是「每个点都能被自己单独关进闭集」。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「强 <span class="mx">$\implies$</span> 弱」的推出：用更强的分离公理去证更弱的，若参与分层会与定义边形成层号倒置（正则 L18 vs T3.5 L6）。按<strong>推论边</strong>处理：真推得通，但不是建造顺序。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.t1-t0">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.t0-space.html#e-imp.t1-t0">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.separation.html#proofs">分离公理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.t1-t0.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

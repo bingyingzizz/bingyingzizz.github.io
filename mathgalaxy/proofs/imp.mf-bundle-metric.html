@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>局部内积做凸组合 每个向量丛都有纤维度量 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：向量丛 + 光滑单位分解 ⟹ 纤维度量。局部内积。 取 E 的局部平凡化 Φα : π^-1(Uα) → Uα × ℝ^k ， α ∈ A 。对 p ∈ Uα 、 s, t ∈ Ep 令 ⟨ s,t⟩α := ⟨ pr2Φα(s), pr2Φα(t)⟩ℝ^k . 这是 Uα 上的纤…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-bundle-metric.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">imp.mf-bundle-metric</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf-bundle-metric</code></p>
+  <h1>局部内积做凸组合 <span class="mx">$\implies$</span> 每个向量丛都有纤维度量</h1>
+  <p class="pf-rel big"><a href="../nodes/def.vector-bundle.html">向量丛</a> <span class="op">+</span> <a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="op">⟹</span> <a href="../nodes/prop.bundle-metric.html">纤维度量</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.vector-bundle.html">向量丛</a> <span class="an-en" lang="en">Vector Bundle</span> <code>def.vector-bundle</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：把「每点挂一个向量空间、并且挂得光滑」这件事公理化 —— 切丛、余切丛、张量丛都是它的例子。判据是「局部长得像 <span class="mx">$U \times \mathbb{R}^{k}$</span>」。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.smooth-partition-unity.html">光滑单位分解</a> <span class="an-en" lang="en">Smooth Partition of Unity</span> <code>thm.smooth-partition-unity</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「局部造出来的东西」粘成整体的通用工具：每块地皮上各造一份，乘上权重函数加起来，权重由光滑单位分解提供。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.bundle-metric.html">纤维度量</a> <span class="an-en" lang="en">Fiber Metric on a Vector Bundle</span> <code>prop.bundle-metric</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把「每根纤维上装一个内积」整体地做出来 —— 局部总有，用单位分解粘成整体。这是「每个流形都能配黎曼度量」的一般版本。</p><p>设 <span class="mx">$\pi : E \to M$</span> 是秩 <span class="mx">$k$</span> 的光滑向量丛。<strong>纤维度量</strong>是每根纤维 <span class="mx">$E_{p}$</span> 上的内积 <span class="mx">$\langle\cdot,\cdot\rangle_{p}$</span>，使对任意两个光滑截面 <span class="mx">$s, t \in \Gamma(E)$</span>，函数</p><div class="mx mx-d">$$p \longmapsto \langle s(p), t(p)\rangle_{p}$$</div><p>光滑。则<strong>每个光滑向量丛都存在纤维度量</strong>。</p><p>特例：<span class="mx">$E = TM$</span> 时纤维度量就是黎曼度量（<a class="pn-xlink" data-xlink="def.riemannian-metric" href="#" title="def.riemannian-metric">Riemann 度量</a>）；<span class="mx">$E$</span> 为线丛时它就是「处处正定的对称双线性型」。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>局部内积。</strong> 取 <span class="mx">$E$</span> 的局部平凡化 <span class="mx">$\Phi_{\alpha} : \pi^{-1}(U_{\alpha}) \to U_{\alpha} \times \mathbb{R}^{k}$</span>，<span class="mx">$\alpha \in A$</span>。对 <span class="mx">$p \in U_{\alpha}$</span>、<span class="mx">$s, t \in E_{p}$</span> 令</p><div class="mx mx-d">$$\langle s,t\rangle_{\alpha} := \bigl\langle \operatorname{pr}_{2}\Phi_{\alpha}(s),\ \operatorname{pr}_{2}\Phi_{\alpha}(t)\bigr\rangle_{\mathbb{R}^{k}} .$$</div><p>这是 <span class="mx">$U_{\alpha}$</span> 上的纤维内积，且对 <span class="mx">$p$</span> 光滑（<span class="mx">$\Phi_{\alpha}$</span> 是微分同胚）。</p><p><strong>加细成局部有限。</strong> 把 <span class="mx">$\{U_{\alpha}\}$</span> 换成局部有限的开加细（流形仿紧），必要时重编号，仍记 <span class="mx">$\{U_{\alpha}\}_{\alpha \in A}$</span>；</p><p>取从属于它的光滑单位分解 <span class="mx">$\{\rho_{\alpha}\}$</span>（<a class="pn-xlink" data-xlink="thm.smooth-partition-unity" href="#" title="thm.smooth-partition-unity">光滑单位分解</a>），在 <span class="mx">$A$</span> 外延拓 <span class="mx">$\rho_{\alpha} \equiv 0$</span>。</p><p><strong>凸组合。</strong> 令</p><div class="mx mx-d">$$\langle s,t\rangle_{p} := \sum_{\alpha}\rho_{\alpha}(p)\,\bigl\langle s(p), t(p)\bigr\rangle_{\alpha} .$$</div><p>每点附近只有有限项非零，故和有意义且对 <span class="mx">$p$</span> 光滑。逐条验证：</p><ul><li><strong>双线性</strong>：每个 <span class="mx">$\langle\cdot,\cdot\rangle_{\alpha}$</span> 双线性、系数为常数（对固定的 <span class="mx">$p$</span>），故线性组合双线性；</li><li><strong>对称</strong>：每项对称；</li><li><strong>正定</strong>：<span class="mx">$\langle s,s\rangle_{p} = \sum_{\alpha}\rho_{\alpha}(p)\lVert\cdot\rVert^{2}_{\alpha} \ge 0$</span>；</li></ul><p>等号成立需每个 <span class="mx">$\rho_{\alpha}(p) &gt; 0$</span> 对应的项都为零。</p><p>因 <span class="mx">$\sum_{\alpha}\rho_{\alpha}(p) = 1$</span>，至少一个 <span class="mx">$\rho_{\alpha}(p) &gt; 0$</span>，而那一项 <span class="mx">$\lVert s\rVert_{\alpha} = 0$</span> 迫使 <span class="mx">$s = 0$</span>。</p><p><strong>为什么这条对极性敏感。</strong> 上面只用到两件事：<strong>内积的全体是凸集</strong>（非负权重的加权平均仍是内积），以及<strong>局部总存在</strong>。复结构要求 <span class="mx">$J^{2} = -\operatorname{id}$</span>（不是凸条件）、辛结构要求 <span class="mx">$\omega$</span> 闭（闭性对凸组合仍保持，但非退化不保持），所以它们不能靠这一招造出来。∎</p><p>⭐ 这条与 <a class="pn-xlink" data-xlink="def.riemannian-metric" href="#" title="def.riemannian-metric">Riemann 度量</a> 的 notes 里那句「每个光滑流形都能配黎曼度量」是同一个证明，只是把 <span class="mx">$E$</span> 从 <span class="mx">$TM$</span> 换成任意丛。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-bundle-metric">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.bundle-metric.html#e-imp.mf-bundle-metric">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-bundle-metric.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

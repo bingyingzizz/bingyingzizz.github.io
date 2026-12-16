@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>天际线层 + 取茎 系数内射则层内射 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：天际线层 + 天际线层的茎 ⟹ 天际线层是内射层。第一步：把 Hom 搬到茎上。 由伴随 ix^-1 ⊣ ix, （ ix^-1 在单点情形等于取茎，这正是上一条算清楚的东西），对任意层 F 有自然同构 HomAb(X)(F, ix,A) ≅ HomAb(Fx, A), φ ⟼ φ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.skyscraper-injective.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.skyscraper-injective</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.skyscraper-injective</code></p>
+  <h1>天际线层 + 取茎 <span class="mx">$\implies$</span> 系数内射则层内射</h1>
+  <p class="pf-rel big"><a href="../nodes/def.skyscraper-sheaf.html">天际线层</a> <span class="op">+</span> <a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a> <span class="op">⟹</span> <a href="../nodes/prop.skyscraper-injective.html">天际线层是内射层</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.skyscraper-sheaf.html">天际线层</a> <span class="an-en" lang="en">Skyscraper Sheaf</span> <code>def.skyscraper-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群，<span class="mx">$i_{x} : \{x\} \hookrightarrow X$</span> 是含入。<strong><span class="mx">$x$</span> 处取值 <span class="mx">$A$</span> 的天际线层</strong>（skyscraper sheaf）是推前层</p><div class="mx mx-d">$$i_{x,*}A : \quad U \;\longmapsto\; \begin{cases} A, &amp; x \in U, \\ 0, &amp; x \notin U . \end{cases}$$</div><p>限制映射：<span class="mx">$x \in U \subseteq V$</span> 时是 <span class="mx">$\mathrm{id}_{A}$</span>，其余情形是零映射。等价地，<span class="mx">$i_{x,*}A$</span> 是把 <span class="mx">$A$</span> <strong>架在单点</strong> <span class="mx">$x$</span> 上、别处一点也不留的层。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.skyscraper-stalks.html">天际线层的茎</a> <span class="an-en" lang="en">Stalks of a Skyscraper Sheaf</span> <code>prop.skyscraper-stalks</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群。则天际线层 <span class="mx">$i_{x,*}A$</span> 在 <span class="mx">$y \in X$</span> 处的茎是</p><div class="mx mx-d">$$(i_{x,*}A)_{y} \;=\; \begin{cases} A, &amp; y \in \overline{\{x\}}, \\ 0, &amp; y \notin \overline{\{x\}} . \end{cases}$$</div><p>特别地 <span class="mx">$(i_{x,*}A)_{x} = A$</span>；若 <span class="mx">$X$</span> 是 <span class="mx">$T_{1}$</span> 空间（Hausdorff 就够），则 <span class="mx">$y \ne x$</span> 时 <span class="mx">$(i_{x,*}A)_{y} = 0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.skyscraper-injective.html">天际线层是内射层</a> <span class="an-en" lang="en">Skyscraper Sheaves Are Injective</span> <code>prop.skyscraper-injective</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是拓扑空间、<span class="mx">$x \in X$</span>、<span class="mx">$A$</span> 是阿贝尔群。若 <span class="mx">$A$</span> 在 <span class="mx">$\mathbf{Ab}$</span> 中是<strong>内射对象</strong>（即 <span class="mx">$A$</span> 是可除群），则天际线层 <span class="mx">$i_{x,*}A$</span> 在阿贝尔层范畴 <span class="mx">$\mathbf{Ab}(X)$</span> 中是<strong>内射对象</strong>。</p><p>反过来，若 <span class="mx">$i_{x,*}A$</span> 在 <span class="mx">$\mathbf{Ab}(X)$</span> 中内射，则 <span class="mx">$A$</span> 在 <span class="mx">$\mathbf{Ab}$</span> 中内射。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：把 Hom 搬到茎上。</strong> 由伴随 <span class="mx">$i_{x}^{-1} \dashv i_{x,*}$</span>（<span class="mx">$i_{x}^{-1}$</span> 在单点情形等于取茎，这正是上一条算清楚的东西），对任意层 <span class="mx">$\mathcal{F}$</span> 有自然同构</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathbf{Ab}(X)}\bigl(\mathcal{F},\ i_{x,*}A\bigr) \;\cong\; \operatorname{Hom}_{\mathbf{Ab}}\bigl(\mathcal{F}_{x},\ A\bigr), \qquad \varphi \longmapsto \varphi_{x} .$$</div><p><strong>第二步：把内射性搬到茎上。</strong> <span class="mx">$i_{x,*}A$</span> 内射 <span class="mx">$\iff$</span> <span class="mx">$\operatorname{Hom}(-, i_{x,*}A)$</span> 正合 <span class="mx">$\iff$</span> 对每个层的单射 <span class="mx">$\mathcal{G} \rightarrowtail \mathcal{H}$</span>，映射 <span class="mx">$\operatorname{Hom}(\mathcal{H}, i_{x,*}A) \to \operatorname{Hom}(\mathcal{G}, i_{x,*}A)$</span> 满。</p><p>用第一步的同构，这等价于</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathbf{Ab}}(\mathcal{H}_{x},\ A) \longrightarrow \operatorname{Hom}_{\mathbf{Ab}}(\mathcal{G}_{x},\ A)$$</div><p>满。取茎是滤过余极限、故<strong>正合</strong>，于是 <span class="mx">$\mathcal{G}_{x} \rightarrowtail \mathcal{H}_{x}$</span> 是阿贝尔群的单射；由 <span class="mx">$A$</span> 内射，上式满。∎</p><p><strong>第三步：反之。</strong> 设 <span class="mx">$i_{x,*}A$</span> 内射。</p><p>取 <span class="mx">$\mathbf{Ab}$</span> 中的单射 <span class="mx">$B \rightarrowtail C$</span> 与任意 <span class="mx">$B \to A$</span>。</p><p><span class="mx">$i_{x,*}$</span> 正合（单点空间上无反例可坏正合性），故 <span class="mx">$i_{x,*}B \rightarrowtail i_{x,*}C$</span>；</p><p>由 <span class="mx">$i_{x,*}A$</span> 内射，<span class="mx">$\operatorname{Hom}(i_{x,*}C, i_{x,*}A) \to \operatorname{Hom}(i_{x,*}B, i_{x,*}A)$</span> 满。</p><p>而第一步的同构把这个映射认成 <span class="mx">$\operatorname{Hom}(C, A) \to \operatorname{Hom}(B, A)$</span>，故后者满 —— <span class="mx">$A$</span> 内射。</p><p>∎</p><p><strong>第四步：<span class="mx">$\mathbf{Ab}$</span> 里的翻译。</strong> <span class="mx">$\mathbf{Ab}$</span> 中内射 <span class="mx">$\iff$</span> 可除（Baer 判据）。</p><p>所以「<span class="mx">$A$</span> 内射」可以读成「<span class="mx">$A$</span> 可除」，而 <span class="mx">$\mathbb{Z}$</span> 不可除 —— 于是 <span class="mx">$i_{x,*}\mathbb{Z}$</span> <strong>不是</strong>内射层。</p><p>这一步解释了为什么造内射层必须先把每根茎用内射包撑大。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>内射性在层范畴里可以「逐点」检验：这一条只用了取茎的伴随与正合性。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.skyscraper-injective">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.skyscraper-injective.html#e-imp.skyscraper-injective">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.skyscraper-injective.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

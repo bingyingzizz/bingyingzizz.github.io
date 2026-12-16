@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>实数的运算与不等式（Arithmetic and Inequalities on the Reals）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="实数的运算与不等式 / Arithmetic and Inequalities on the Reals：15 个概念。把「在 ℝ 上算」与「比大小」的规则一次立全：域等式 → 序与四则运算 → 绝对值 → 阿基米德的 ε 形式与取整 → 整数幂 → 指数律 → n 次方根 → 有理/实数指数 → 二项式 → B…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.real-calc.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">实数的运算与不等式</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>实数的运算与不等式 <span lang="en">Arithmetic and Inequalities on the Reals</span></h1>
+  <p class="lede">把「在 ℝ 上算」与「比大小」的规则一次立全：域等式 → 序与四则运算 → 绝对值 → 阿基米德的 ε 形式与取整 → 整数幂 → 指数律 → n 次方根 → 有理/实数指数 → 二项式 → Bernoulli。这一团是后面所有 ε 估计与放缩的**许可证**。</p>
+  <p class="at-meta"><code>analysis.real-calc</code> · 15 个概念 concepts · 11 个证明页 proof pages ·
+    <a href="../#c=analysis.real-calc">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="thm.bernoulli">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bernoulli.html">Bernoulli 不等式</a><span class="an-en" lang="en">Bernoulli's inequality</span><code>thm.bernoulli</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$x \ge -1$</span>，<span class="mx">$n \in \mathbb{N}$</span>。则</p><div class="mx mx-d">$$(1 + x)^{n} \ge 1 + n x.$$</div><p>若 <span class="mx">$x \ne 0$</span> 且 <span class="mx">$n \ge 2$</span>，则不等号<strong>严格</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <a class="pf" href="../proofs/imp.bernoulli.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.power">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.power.html">整数幂</a><span class="an-en" lang="en">Integer powers</span><code>def.power</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是含幺环（如 <span class="mx">$\mathbb{Z}$</span>、<span class="mx">$\mathbb{R}$</span>），<span class="mx">$a \in A$</span>。<strong>整数幂</strong>由递推定义（<span class="mx">$a^{0} := 1$</span> 是<strong>空乘积</strong>的约定，<span class="mx">$a = 0$</span> 时也取 <span class="mx">$0^{0} := 1$</span>）：</p><div class="mx mx-d">$$a^{0} := 1, \qquad a^{n+1} := a^{n} \cdot a \quad (n \in \mathbb{N});$$</div><p>若 <span class="mx">$a$</span> 可逆（在 <span class="mx">$\mathbb{R}$</span> 中即 <span class="mx">$a \ne 0$</span>），再对 <span class="mx">$n \ge 1$</span> 定义</p><div class="mx mx-d">$$a^{-n} := (a^{-1})^{n} = \frac{1}{a^{n}}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.nat-arith.html">自然数的加法与乘法</a></p>
+</li>
+<li class="an" id="thm.binomial">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.binomial.html">二项式定理</a><span class="an-en" lang="en">Binomial theorem</span><code>thm.binomial</code><span class="lay" title="依赖深度 dependency depth">L9</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换环，<span class="mx">$a, b \in A$</span>，<span class="mx">$n \in \mathbb{N}$</span>。则</p><div class="mx mx-d">$$(a + b)^{n} = \sum_{k=0}^{n} \binom{n}{k} a^{k}\, b^{n-k}, \qquad \binom{n}{k} := \frac{n!}{k!\,(n-k)!}.$$</div><p>系数满足 <strong>Pascal 递推</strong></p><div class="mx mx-d">$$\binom{n}{k} = \binom{n-1}{k-1} + \binom{n-1}{k},$$</div><p>从而是自然数（<span class="mx">$\binom{n}{k}$</span> 就是「从 <span class="mx">$n$</span> 个里挑 <span class="mx">$k$</span> 个」的个数）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.power.html">整数幂</a> + <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <a class="pf" href="../proofs/imp.binomial.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.field-rules">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.field-rules.html">环与域的基本等式</a><span class="an-en" lang="en">Basic identities in rings and fields</span><code>prop.field-rules</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是环，<span class="mx">$a, b \in A$</span>。则</p><p><strong>(i)</strong> <span class="mx">$0 \cdot a = a \cdot 0 = 0$</span>；</p><p><strong>(ii)</strong> <span class="mx">$(-a)b = -(ab) = a(-b)$</span>，且 <span class="mx">$(-a)(-b) = ab$</span>；</p><p><strong>(iii)</strong> 若 <span class="mx">$A$</span> 含幺元 <span class="mx">$1$</span>，则 <span class="mx">$(-1)a = -a$</span>；</p><p><strong>(iv)</strong> 若 <span class="mx">$A$</span> 是整环（含幺交换、无零因子），则没有零因子、且非零元可约：</p><div class="mx mx-d">$$ab = 0 \implies a = 0 \ \vee\ b = 0, \qquad a \ne 0,\ ab = ac \implies b = c.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ring.html">环</a> <a class="pf" href="../proofs/imp.field-rules.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.abs">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.abs.html">绝对值 |x|</a><span class="an-en" lang="en">Absolute value</span><code>def.abs</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<strong>有序域</strong>（<span class="mx">$\mathbb{Q}$</span> 与 <span class="mx">$\mathbb{R}$</span> 都是），<span class="mx">$x \in K$</span>。定义</p><div class="mx mx-d">$$|x| := \begin{cases} x, &amp; x \ge 0 \\ -x, &amp; x &lt; 0 \end{cases} \qquad\text{i.e.}\qquad |x| = \max\{x, -x\}$$</div><p>于是 <span class="mx">$|x| \ge 0$</span> 恒成立，且 <span class="mx">$|x| = 0 \iff x = 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ordered-field.html">有序域</a></p>
+</li>
+<li class="an" id="prop.order-rules">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.order-rules.html">序与四则运算</a><span class="an-en" lang="en">Order and the arithmetic operations</span><code>prop.order-rules</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是有序域，<span class="mx">$a, b, c, d \in K$</span>。则</p><p><strong>(i)</strong> <span class="mx">$a &lt; b \iff a + c &lt; b + c$</span>；</p><p><strong>(ii)</strong> <span class="mx">$a &lt; b$</span> 且 <span class="mx">$c &lt; d$</span> <span class="mx">$\implies$</span> <span class="mx">$a + c &lt; b + d$</span>；</p><p><strong>(iii)</strong> <span class="mx">$c &gt; 0$</span> 时 <span class="mx">$a &lt; b \implies ac &lt; bc$</span>；<span class="mx">$c &lt; 0$</span> 时 <span class="mx">$a &lt; b \implies ac &gt; bc$</span>；</p><p><strong>(iv)</strong> <span class="mx">$0 &lt; a &lt; b \implies 0 &lt; \dfrac{1}{b} &lt; \dfrac{1}{a}$</span>；</p><p><strong>(v)</strong> <span class="mx">$0 &lt; 1$</span>；且 <span class="mx">$a \ne 0 \implies a^{2} &gt; 0$</span>；</p><p><strong>(vi)</strong> <span class="mx">$a &lt; b \implies a &lt; \dfrac{a + b}{2} &lt; b$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ordered-field.html">有序域</a> <a class="pf" href="../proofs/imp.order-rules.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.power-rules">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.power-rules.html">指数律与幂的单调性</a><span class="an-en" lang="en">Power laws and monotonicity</span><code>prop.power-rules</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换环，<span class="mx">$a, b \in A$</span>，<span class="mx">$m, n \in \mathbb{Z}$</span>（出现负指数时要求 <span class="mx">$a, b$</span> 可逆）。则</p><div class="mx mx-d">$$a^{m+n} = a^{m}\,a^{n}, \qquad (a^{m})^{n} = a^{mn}, \qquad (ab)^{n} = a^{n}\,b^{n}.$$</div><p>若 <span class="mx">$K$</span> 是有序域、<span class="mx">$a &gt; 1$</span>，则对 <span class="mx">$m, n \in \mathbb{Z}$</span>：</p><div class="mx mx-d">$$m &lt; n \iff a^{m} &lt; a^{n};$$</div><p>而 <span class="mx">$0 &lt; a &lt; 1$</span> 时不等号反向；<span class="mx">$a = 1$</span> 时 <span class="mx">$a^{n} = 1$</span> 恒成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.power.html">整数幂</a> + <a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a> <a class="pf" href="../proofs/imp.power-rules.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ordered-field.html">有序域</a></p>
+</li>
+<li class="an" id="prop.abs-properties">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.abs-properties.html">绝对值的运算性质</a><span class="an-en" lang="en">Properties of the absolute value</span><code>prop.abs-properties</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是有序域，<span class="mx">$x, y \in K$</span>，<span class="mx">$c \ge 0$</span>。则</p><p><strong>(i)</strong> <span class="mx">$|x| \ge 0$</span>，<span class="mx">$|x| = 0 \iff x = 0$</span>，<span class="mx">$|-x| = |x|$</span>，<span class="mx">$-|x| \le x \le |x|$</span>；</p><p><strong>(ii)</strong> <span class="mx">$|xy| = |x|\,|y|$</span>，且 <span class="mx">$y \ne 0 \implies \left|\dfrac{x}{y}\right| = \dfrac{|x|}{|y|}$</span>；</p><p><strong>(iii)</strong> <span class="mx">$|x|^{2} = x^{2}$</span>；</p><p><strong>(iv)</strong> <span class="mx">$|x| \le c \iff -c \le x \le c$</span>；<span class="mx">$|x| &lt; c \iff -c &lt; x &lt; c$</span>；</p><p><strong>(v)</strong> <span class="mx">$|x| &gt; c \iff x &gt; c \ \vee\ x &lt; -c$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.abs.html">绝对值 |x|</a> <a class="pf" href="../proofs/imp.abs-properties.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.triangle">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.triangle.html">三角不等式</a><span class="an-en" lang="en">Triangle inequality</span><code>thm.triangle</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是有序域（如 <span class="mx">$\mathbb{Q}$</span>、<span class="mx">$\mathbb{R}$</span>），<span class="mx">$x, y \in K$</span>。则</p><div class="mx mx-d">$$|x + y| \le |x| + |y|$$</div><p>并且由此得到两个常用的变形：</p><div class="mx mx-d">$$\big| |x| - |y| \big| \le |x - y|, \qquad |x_1 + x_2 + \cdots + x_n| \le |x_1| + |x_2| + \cdots + |x_n|$$</div><p>（后者由前者对 <span class="mx">$n$</span> 归纳。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.abs.html">绝对值 |x|</a> <a class="pf" href="../proofs/imp.triangle.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ordered-field.html">有序域</a></p>
+</li>
+<li class="an" id="lem.archimedean">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.archimedean.html">Archimedes 性质</a><span class="an-en" lang="en">Archimedean</span><code>lem.archimedean</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是一个<strong>完备有序域</strong>（比如 <span class="mx">$\mathbb{R}$</span>）。则：</p><p><strong>(i) 阿基米德性质</strong>：自然数在 <span class="mx">$K$</span> 中没有上界 ——</p><div class="mx mx-d">$$\forall x \in K,\ \exists n \in \mathbb{N} : n &gt; x$$</div><p><strong>(ii) <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中稠密</strong>：任意两个元素之间都夹着一个有理数 ——</p><div class="mx mx-d">$$\forall x, y \in K,\ x &lt; y \implies \exists q \in \mathbb{Q} : x &lt; q &lt; y$$</div><p>（这里的 <span class="mx">$\mathbb{Q}$</span> 指 <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中的嵌入像：<span class="mx">$1$</span> 在 <span class="mx">$K$</span> 中生成 <span class="mx">$\mathbb{Z}$</span>，再取分式得到 <span class="mx">$\mathbb{Q}$</span>。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <a class="pf" href="../proofs/imp.archimedean.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ordered-field.html">有序域</a> · <a href="../nodes/def.rat.html">有理数 ℚ</a></p>
+</li>
+<li class="an" id="thm.nth-root">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.nth-root.html">n 次方根</a><span class="an-en" lang="en">Nth roots</span><code>thm.nth-root</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是完备有序域（如 <span class="mx">$\mathbb{R}$</span>），<span class="mx">$a &gt; 0$</span>，<span class="mx">$n \ge 1$</span>。则存在<strong>唯一</strong>的 <span class="mx">$b &gt; 0$</span> 使</p><div class="mx mx-d">$$b^{n} = a;$$</div><p>记 <span class="mx">$b = \sqrt[n]{a} = a^{1/n}$</span>。并且：</p><ul><li><span class="mx">$a \mapsto \sqrt[n]{a}$</span> 在 <span class="mx">$(0, +\infty)$</span> 上严格递增；</li><li><span class="mx">$\sqrt[n]{ab} = \sqrt[n]{a}\,\sqrt[n]{b}$</span>，<span class="mx">$\sqrt[n]{a^{m}} = \left(\sqrt[n]{a}\right)^{m}$</span>（<span class="mx">$m \in \mathbb{Z}$</span>）。</li></ul></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> + <a href="../nodes/def.power.html">整数幂</a> + <a href="../nodes/thm.binomial.html">二项式定理</a> + <a href="../nodes/thm.bernoulli.html">Bernoulli 不等式</a> <a class="pf" href="../proofs/imp.nth-root.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.archimedean-epsilon">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a><span class="an-en" lang="en">The Archimedean property in epsilon form</span><code>cor.archimedean-epsilon</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是完备有序域（如 <span class="mx">$\mathbb{R}$</span>）。</p><p><strong>(i)</strong> 对每个 <span class="mx">$\varepsilon &gt; 0$</span> 存在 <span class="mx">$n \ge 1$</span> 使 <span class="mx">$1/n &lt; \varepsilon$</span>；等价地，那些 <span class="mx">$1/n$</span> 的下确界是零：</p><div class="mx mx-d">$$\frac{1}{n} &lt; \varepsilon; \qquad \inf\left\{ \frac{1}{n} : n \ge 1 \right\} = 0.$$</div><p><strong>(ii)</strong> 对每个 <span class="mx">$x \in K$</span> 存在<strong>唯一</strong>的整数 <span class="mx">$n$</span> 使</p><div class="mx mx-d">$$n \le x &lt; n + 1.$$</div><p>记 <span class="mx">$n = \lfloor x \rfloor$</span>，叫 <span class="mx">$x$</span> 的<strong>整数部分</strong>（取整函数）；<span class="mx">$\{x\} := x - \lfloor x \rfloor \in [0, 1)$</span> 叫<strong>小数部分</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <a class="pf" href="../proofs/imp.archimedean-epsilon.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.real-power">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.real-power.html">有理指数与实数指数幂</a><span class="an-en" lang="en">Rational and real powers</span><code>def.real-power</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a &gt; 0$</span>。</p><p><strong>(i) 有理指数。</strong> 对 <span class="mx">$r = m/n$</span>（<span class="mx">$m \in \mathbb{Z}$</span>，<span class="mx">$n \ge 1$</span>）定义</p><div class="mx mx-d">$$a^{r} := \sqrt[n]{a^{m}}.$$</div><p>这与 <span class="mx">$m/n$</span> 的表示无关：若 <span class="mx">$m/n = m'/n'$</span>，则 <span class="mx">$mn' = m'n$</span>，于是 <span class="mx">$(a^{m})^{n'} = (a^{m'})^{n}$</span>，由 n 次方根的唯一性两者相等。</p><p><strong>(ii) 实数指数。</strong> 对 <span class="mx">$x \in \mathbb{R}$</span>：当 <span class="mx">$a &gt; 1$</span> 时</p><div class="mx mx-d">$$a^{x} := \sup\{\, a^{q} : q \in \mathbb{Q},\ q &lt; x \,\};$$</div><p>当 <span class="mx">$0 &lt; a &lt; 1$</span> 时 <span class="mx">$a^{x} := 1/(1/a)^{x}$</span>；<span class="mx">$a = 1$</span> 时 <span class="mx">$a^{x} := 1$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.nth-root.html">n 次方根</a> + <a href="../nodes/lem.archimedean.html">Archimedes 性质</a> + <a href="../nodes/prop.power-rules.html">指数律与幂的单调性</a> <a class="pf" href="../proofs/imp.real-power.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.inverse-trig">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.inverse-trig.html">反三角函数</a><span class="an-en" lang="en">Inverse trigonometric functions</span><code>def.inverse-trig</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>三角函数是周期的，<strong>整体上没有反函数</strong>；但在单调区间上可以取反函数：</p><ul><li><span class="mx">$\arcsin : [-1, 1] \to [-\pi/2, \pi/2]$</span> 是 <span class="mx">$\sin$</span> 限制在 <span class="mx">$[-\pi/2, \pi/2]$</span> 上的反函数；</li><li><span class="mx">$\arccos : [-1, 1] \to [0, \pi]$</span> 是 <span class="mx">$\cos$</span> 限制在 <span class="mx">$[0, \pi]$</span> 上的反函数；</li><li><span class="mx">$\arctan : \mathbb{R} \to (-\pi/2, \pi/2)$</span> 是 <span class="mx">$\tan$</span> 限制在 <span class="mx">$(-\pi/2, \pi/2)$</span> 上的反函数。</li></ul><p>即 <span class="mx">$\sin(\arcsin x) = x$</span>（<span class="mx">$|x| \le 1$</span>），而 <span class="mx">$\arcsin(\sin x) = x$</span> <strong>只在</strong> <span class="mx">$|x| \le \pi/2$</span> 时成立。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.trig-function.html">正弦与余弦</a></p>
+</li>
+<li class="an" id="def.tan-cot-sec">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.tan-cot-sec.html">正切、余切、正割、余割</a><span class="an-en" lang="en">Tangent, cotangent, secant, cosecant</span><code>def.tan-cot-sec</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\sin,\cos$</span> 已经定义的区间上，令</p><div class="mx mx-d">$$\tan x := \frac{\sin x}{\cos x}\ (\cos x \ne 0), \qquad \cot x := \frac{\cos x}{\sin x}\ (\sin x \ne 0),$$</div><div class="mx mx-d">$$\sec x := \frac{1}{\cos x}, \qquad \csc x := \frac{1}{\sin x}.$$</div><p>定义域相应去掉分母为零的点（例如 <span class="mx">$\tan$</span> 在 <span class="mx">$x = \pi/2 + k\pi$</span> 处无定义）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.trig-function.html">正弦与余弦</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">11</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.triangle.html">imp.triangle</a> <span class="pf-rel"><a href="../nodes/def.abs.html">绝对值 |x|</a> <span class="op">⟹</span> <a href="../nodes/thm.triangle.html">三角不等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.archimedean.html">imp.archimedean</a> <span class="pf-rel"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">⟹</span> <a href="../nodes/lem.archimedean.html">Archimedes 性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.field-rules.html">imp.field-rules</a> <span class="pf-rel"><a href="../nodes/def.ring.html">环</a> <span class="op">⟹</span> <a href="../nodes/prop.field-rules.html">环与域的基本等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.order-rules.html">imp.order-rules</a> <span class="pf-rel"><a href="../nodes/def.ordered-field.html">有序域</a> <span class="op">⟹</span> <a href="../nodes/prop.order-rules.html">序与四则运算</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.abs-properties.html">imp.abs-properties</a> <span class="pf-rel"><a href="../nodes/def.abs.html">绝对值 |x|</a> <span class="op">⟹</span> <a href="../nodes/prop.abs-properties.html">绝对值的运算性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.archimedean-epsilon.html">imp.archimedean-epsilon</a> <span class="pf-rel"><a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="op">⟹</span> <a href="../nodes/cor.archimedean-epsilon.html">Archimedes 的 ε 形式与取整</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.power-rules.html">imp.power-rules</a> <span class="pf-rel"><a href="../nodes/def.power.html">整数幂</a> <span class="op">+</span> <a href="../nodes/thm.nat-arith-laws.html">自然数的运算律</a> <span class="op">⟹</span> <a href="../nodes/prop.power-rules.html">指数律与幂的单调性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nth-root.html">imp.nth-root</a> <span class="pf-rel"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">+</span> <a href="../nodes/def.power.html">整数幂</a> <span class="op">+</span> <a href="../nodes/thm.binomial.html">二项式定理</a> <span class="op">+</span> <a href="../nodes/thm.bernoulli.html">Bernoulli 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.nth-root.html">n 次方根</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.real-power.html">imp.real-power</a> <span class="pf-rel"><a href="../nodes/thm.nth-root.html">n 次方根</a> <span class="op">+</span> <a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="op">+</span> <a href="../nodes/prop.power-rules.html">指数律与幂的单调性</a> <span class="op">⟹</span> <a href="../nodes/def.real-power.html">有理指数与实数指数幂</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.binomial.html">imp.binomial</a> <span class="pf-rel"><a href="../nodes/def.power.html">整数幂</a> <span class="op">+</span> <a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">⟹</span> <a href="../nodes/thm.binomial.html">二项式定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bernoulli.html">imp.bernoulli</a> <span class="pf-rel"><a href="../nodes/thm.induction.html">归纳原理与递推定义</a> <span class="op">⟹</span> <a href="../nodes/thm.bernoulli.html">Bernoulli 不等式</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.real.html">← 实数与极限</a><a href="./">目录 Atlas</a><a href="analysis.completeness.html">实数完备性的等价刻画 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

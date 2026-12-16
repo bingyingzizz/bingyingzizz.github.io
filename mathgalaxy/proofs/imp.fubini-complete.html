@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>乘积测度通常不完备 必须补一条完备情形的 F–T · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Fubini–Tonelli 定理 + 完备化定理 + 乘积测度通常不完备 ⟹ 完备情形的 F–T。① 先证 f ≥ 0 的情形。 由于 λ 是 μ × ν 的完备化， L 中的集合可以写成 E = F ∪ G, F ∈ M ⊗ N, G ⊆ H, μ × ν(H) = 0 （取不…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fubini-complete.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini</a><span class="sep">›</span><span aria-current="page">imp.fubini-complete</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fubini-complete</code></p>
+  <h1>乘积测度通常不完备 <span class="mx">$\implies$</span> 必须补一条完备情形的 F–T</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.fubini-tonelli.html">Fubini–Tonelli 定理</a> <span class="op">+</span> <a href="../nodes/thm.completion.html">完备化定理</a> <span class="op">+</span> <a href="../nodes/prop.product-incomplete.html">乘积测度通常不完备</a> <span class="op">⟹</span> <a href="../nodes/thm.fubini-complete.html">完备情形的 F–T</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fubini-tonelli.html">Fubini–Tonelli 定理</a> <span class="an-en" lang="en">Fubini–Tonelli theorem</span> <code>thm.fubini-tonelli</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span>、<span class="mx">$(Y, \mathcal{N}, \nu )$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>的测度空间。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.completion.html">完备化定理</a> <span class="an-en" lang="en">Completion</span> <code>thm.completion</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 是测度空间。令</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.product-incomplete.html">乘积测度通常不完备</a> <span class="an-en" lang="en">Product measures are usually incomplete</span> <code>prop.product-incomplete</code>
+  <div class="an-stm"><p>即使 <span class="mx">$\mu$</span> 与 <span class="mx">$\nu$</span> 都<strong>完备</strong>，<span class="mx">$\mu \times \nu$</span> 也<strong>经常是不完备的</strong>：存在 <span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span> 使 <span class="mx">$\mu \times \nu(E) = 0$</span>，但 <span class="mx">$E$</span> 有子集不属于 <span class="mx">$\mathcal{M} \otimes  \mathcal{N}$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fubini-complete.html">完备情形的 F–T</a> <span class="an-en" lang="en">Fubini–Tonelli theorem in the complete case</span> <code>thm.fubini-complete</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span>、<span class="mx">$(Y, \mathcal{N}, \nu )$</span> 都是<strong>完备</strong>的 <span class="mx">$\sigma$</span>有限测度空间，<span class="mx">$(X \times Y, \mathcal{L}, \lambda)$</span> 是</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 先证 <span class="mx">$f \ge 0$</span> 的情形。</strong> 由于 <span class="mx">$\lambda$</span> 是 <span class="mx">$\mu \times \nu$</span> 的完备化，<span class="mx">$\mathcal{L}$</span> 中的集合可以写成</p><div class="mx mx-d">$$E = F \cup G, \quad  F \in \mathcal{M} \otimes  \mathcal{N}, \quad  G \subseteq H, \quad  \mu \times \nu(H) = 0$$</div><p>（取不交化后即 <span class="mx">$E = F \sqcup  G$</span>，于是 <span class="mx">$\chi_E = \chi_F + \chi_G$</span>。）</p><p><strong>② <span class="mx">$\chi_F$</span> 那一半没问题</strong> —— 直接归 Fubini–Tonelli（<span class="mx">$F \in \mathcal{M}\otimes\mathcal{N}$</span>）。</p><p><strong>③ <span class="mx">$\chi_G$</span> 那一半也没问题</strong> —— 因为 <span class="mx">$G \subseteq H$</span> 而 <span class="mx">$\mu \times \nu (H) = 0$</span>，所以对<strong>每一个</strong> <span class="mx">$x$</span> 都有 <span class="mx">$\nu(G_x) \le \nu(H_x) = 0$</span>（<span class="mx">$H$</span> 的截口是 <span class="mx">$\nu$</span>零集，这一步用截口公式对 <span class="mx">$H$</span> 本身成立），于是</p><div class="mx mx-d">$$\int \chi_G d\lambda = 0 = \int ( \int \chi_G d\nu ) d\mu$$</div><p>两边都是 0。（对 a.e. 的 <span class="mx">$x$</span>，<span class="mx">$G_x$</span> 是 <span class="mx">$\nu$</span>零集。）</p><p><strong>④ 由线性推广到非负简单函数，再用 MCT 推广到一切 <span class="mx">$f \ge 0$</span>。</strong> 关键点：完备化只多出「含在零集里的部分」，而这部分对积分的贡献恒为 0，所以整段论证不会被破坏。</p><p><strong>⑤ 一般情形</strong>：把 <span class="mx">$f$</span> 拆成 <span class="mx">$\operatorname{Re} f^\pm , \operatorname{Im} f^\pm $</span> 四个非负部分，逐块用 ④ —— 但此时所有断言都退化成「对 a.e. 的 x / y」，因为零集上的截口行为不再逐一可控。∎</p><p><span class="mx">$&gt;$</span> 要点：<strong>核心就是把 <span class="mx">$E$</span> 拆成 <span class="mx">$F \sqcup G$</span></strong> —— <span class="mx">$F$</span> 归老定理、<span class="mx">$G$</span> 归「截口都是零集」。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fubini-complete">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.fubini-complete.html#e-imp.fubini-complete">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fubini-complete.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

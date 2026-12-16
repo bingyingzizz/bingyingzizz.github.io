@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>de Rham 定理的 情形：上同调数连通分支 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：de Rham 定理 ⟹ 零次上同调。de Rham 定理给 k = 0 的自然同构 Φ^0 : H^0dR(M) ⟶ H^0sing(M;ℝ), [ω] ⟼ ([c]↦ ∫cω). 右边直接算。 奇异 0 -链…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-h0-from-de-rham.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham</a><span class="sep">›</span><span aria-current="page">imp.derived-h0-from-de-rham</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-h0-from-de-rham</code></p>
+  <h1>de Rham 定理的 <span class="mx">$k=0$</span> 情形：上同调数连通分支</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.de-rham.html">de Rham 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.de-rham-h0.html">零次上同调</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.de-rham.html">de Rham 定理</a> <span class="an-en" lang="en">De Rham theorem</span> <code>thm.de-rham</code>
+  <div class="an-stm"><p><strong>白话</strong>：用微积分造出来的上同调（闭形式模恰当形式），与用「三角形」造出来的拓扑上同调（奇异链取对偶），是同一个东西。这条定理把分析、几何、拓扑焊在一起。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.de-rham-h0.html">零次上同调</a> <span class="an-en" lang="en">Zeroth de Rham Cohomology</span> <code>thm.de-rham-h0</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把最低那一格算出来 —— <span class="mx">$0$</span>-形式是函数，「闭」就是「局部常」，于是 <span class="mx">$H^{0}$</span> 精确地数连通分支的个数。</p><p>设 <span class="mx">$M$</span> 是光滑流形，<span class="mx">$c$</span> 是它的连通分支个数。则</p><div class="mx mx-d">$$H^{0}_{\mathrm{dR}}(M) \cong \mathbb{R}^{c}.$$</div><p>特别地，<span class="mx">$M$</span> 连通当且仅当 <span class="mx">$\dim H^{0}_{\mathrm{dR}}(M) = 1$</span>（<span class="mx">$M \ne \emptyset$</span>）。</p><p><span class="mx">$0$</span>-形式就是光滑函数，<span class="mx">$\mathrm{d}f = 0$</span> 等价于 <span class="mx">$f$</span> 在每张连通卡上是常数；而 <span class="mx">$B^{0} = 0$</span>，所以 <span class="mx">$H^{0} = Z^{0}$</span>，没有商可做。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>de Rham 定理给 <span class="mx">$k = 0$</span> 的自然同构</p><div class="mx mx-d">$$\Phi^{0} : H^{0}_{\mathrm{dR}}(M) \longrightarrow H^{0}_{\mathrm{sing}}(M;\mathbb{R}), \qquad [\omega] \longmapsto \Bigl([c]\mapsto \int_{c}\omega\Bigr).$$</div><p><strong>右边直接算。</strong> 奇异 <span class="mx">$0$</span>-链是点的形式和，所以 <span class="mx">$0$</span>-上链就是「给每个点一个实数」的函数；对一条道路 <span class="mx">$\sigma$</span>，</p><div class="mx mx-d">$$\delta^{0}f(\sigma) = f\bigl(\sigma(1)\bigr) - f\bigl(\sigma(0)\bigr).$$</div><p>于是 <span class="mx">$f$</span> 是上循环当且仅当它在每条道路两端取值相同，即 <span class="mx">$f$</span> 在<strong>道路连通分支</strong>上常值；又因为没有 <span class="mx">$-1$</span>-单形，上边缘群为零。流形局部道路连通，连通与道路连通一致，设连通分支有 <span class="mx">$c$</span> 个，则</p><div class="mx mx-d">$$H^{0}_{\mathrm{sing}}(M;\mathbb{R}) \cong \mathbb{R}^{c},$$</div><p>再由 <span class="mx">$\Phi^{0}$</span> 得 <span class="mx">$H^{0}_{\mathrm{dR}}(M) \cong \mathbb{R}^{c}$</span>；特别地 <span class="mx">$M \ne \emptyset$</span> 时 <span class="mx">$M$</span> 连通当且仅当 <span class="mx">$\dim H^{0}_{\mathrm{dR}}(M) = 1$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这里没有任何「形式」的计算：<span class="mx">$H^{0}$</span> 的整条结论都是从 de Rham 定理借来的，<span class="mx">$k \ge 1$</span> 才需要 Poincaré 引理那一套。 ⚠ 本边证明条件于 <a class="pn-xlink" data-xlink="thm.de-rham" href="#" title="thm.de-rham">de Rham 定理</a>（<a class="pn-xlink" data-xlink="thm.de-rham" href="#" title="thm.de-rham">de Rham 定理</a> 仍 skeleton）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-h0-from-de-rham">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.de-rham-h0.html#e-imp.derived-h0-from-de-rham">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.form.html#proofs">微分形式、积分与 de Rham 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-h0-from-de-rham.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

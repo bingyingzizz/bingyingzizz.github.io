@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图与极限（Diagrams and Limits）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="图与极限 / Diagrams and Limits：26 个概念。造出「在图上取值」这件事：交换图 → 锥 → 极限（泛锥）→ 积 / 纤维积 / 等化子。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/cat.limit.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#category">范畴论</a><span class="sep">›</span><span aria-current="page">图与极限</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#B03A5B">
+  <p class="eyebrow">范畴论 · Category Theory · 星团 cluster</p>
+  <h1>图与极限 <span lang="en">Diagrams and Limits</span></h1>
+  <p class="lede">造出「在图上取值」这件事：交换图 → 锥 → 极限（泛锥）→ 积 / 纤维积 / 等化子。</p>
+  <p class="at-meta"><code>cat.limit</code> · 26 个概念 concepts · 7 个证明页 proof pages ·
+    <a href="../#c=cat.limit">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.simplex-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simplex-category.html">单纯形范畴</a><span class="an-en" lang="en">Simplex category</span><code>def.simplex-category</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p><strong>单纯形范畴</strong> <span class="mx">$\Delta$</span> 的对象是正整数</p><div class="mx mx-d">$$[n] := n + 1 := \{\, 0, 1, \ldots, n \,\} \qquad (n \in \mathbb{N}),$$</div><p>态射是<strong>保序映射</strong> <span class="mx">$[m] \to [n]$</span>。它由两类基本的态射生成：</p><ul><li><strong>面映射</strong> <span class="mx">$\delta^{i} : [n-1] \to [n]$</span>：跳过 <span class="mx">$i$</span>（<span class="mx">$i = 0, \ldots, n$</span>），不取 <span class="mx">$i$</span> 的保序单射；</li><li><strong>退化映射</strong> <span class="mx">$\sigma^{i} : [n+1] \to [n]$</span>：把 <span class="mx">$i$</span> 与 <span class="mx">$i+1$</span> 撞在一起（<span class="mx">$i = 0, \ldots, n$</span>），保序满射。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="def.connected-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.connected-category.html">连通范畴</a><span class="an-en" lang="en">Connected category</span><code>def.connected-category</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 叫<strong>连通的</strong>，如果对任意两个对象 <span class="mx">$A, B \in \mathcal{C}$</span>，都存在一条<strong>有限锯齿</strong></p><div class="mx mx-d">$$A = X_{0} \longrightarrow X_{1} \longleftarrow X_{2} \longrightarrow \cdots \longleftarrow X_{n} = B,$$</div><p>或同样一条但箭头方向相反（<span class="mx">$A = X_{0} \leftarrow X_{1} \to X_{2} \leftarrow \cdots \to X_{n} = B$</span>）把 <span class="mx">$A$</span> 与 <span class="mx">$B$</span> 连起来。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a></p>
+</li>
+<li class="an" id="def.commutative-diagram">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.commutative-diagram.html">图与交换图</a><span class="an-en" lang="en">Diagram and commutative diagram</span><code>def.commutative-diagram</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 是一个<strong>小范畴</strong>（只有一个小集合那么多对象与态射）。<span class="mx">$\mathcal{C}$</span> 中<strong>以 <span class="mx">$I$</span> 为索引范畴的图</strong>就是一个函子</p><div class="mx mx-d">$$D : I \longrightarrow \mathcal{C}$$</div><p>所有这样的图以自然变换为态射，组成范畴</p><div class="mx mx-d">$$\mathcal{C}^{I} := \operatorname{Hom}(I, \mathcal{C})$$</div><p>若 <span class="mx">$I$</span> 里任意两个对象之间<strong>至多一个态射</strong>（这样的 <span class="mx">$I$</span> 叫<strong>预序</strong>），则称 <span class="mx">$D$</span> 为 <span class="mx">$I$</span> 上的<strong>交换图</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.natural-transformation.html">自然变换</a> · <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="def.cone">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cone.html">锥</a><span class="an-en" lang="en">Cone and cocone</span><code>def.cone</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$D : I \to \mathcal{C}$</span> 是一个图。<span class="mx">$D$</span> 上的<strong>锥</strong>是一个对象 <span class="mx">$X \in \mathcal{C}$</span> 连同一族态射</p><div class="mx mx-d">$$p_i : X \longrightarrow D(i) \qquad (i \in I)$$</div><p>使得对 <span class="mx">$I$</span> 中每条 <span class="mx">$\alpha : i \to j$</span> 都有</p><div class="mx mx-d">$$D(\alpha) \circ p_i = p_j$$</div><p>等价地说，锥就是从常图 <span class="mx">$\Delta X$</span> 到 <span class="mx">$D$</span> 的一个自然变换。把其中的箭头全部反向，得到<strong>余锥</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a></p>
+</li>
+<li class="an" id="def.filtered-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.filtered-category.html">滤过范畴</a><span class="an-en" lang="en">Filtered category</span><code>def.filtered-category</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$I$</span> 叫<strong>滤过的</strong>（filtered），如果：</p><ol><li value="1"><strong>非空</strong>：<span class="mx">$I$</span> 至少有一个对象；</li><li value="2"><strong>上界</strong>：对任意 <span class="mx">$i, j \in I$</span>，存在 <span class="mx">$k \in I$</span> 与态射 <span class="mx">$i \to k$</span>、<span class="mx">$j \to k$</span>；</li><li value="3"><strong>余等化</strong>：对任意平行的 <span class="mx">$u, v : i \rightrightarrows j$</span>，存在 <span class="mx">$w : j \to k$</span> 使 <span class="mx">$w \circ u = w \circ v$</span>。</li></ol><p>等价的说法是：<strong><span class="mx">$I$</span> 中每个有限图都有余锥。</strong> 沿滤过范畴取的余极限叫<strong>滤过余极限</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.commutative-diagram.html">图与交换图</a></p>
+</li>
+<li class="an" id="def.limit">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.limit.html">极限</a><span class="an-en" lang="en">Limit and colimit</span><code>def.limit</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>图 <span class="mx">$D : I \to \mathcal{C}$</span> 的<strong>极限</strong>是对 <span class="mx">$D$</span> 上的锥具有泛性质的那一个：锥 <span class="mx">$(\lim D,\ p_i)$</span> 使得对任意锥 <span class="mx">$(Y,\ g_i)$</span>，存在<strong>唯一</strong>的态射 <span class="mx">$g : Y \to \lim D$</span> 使</p><div class="mx mx-d">$$p_i \circ g = g_i \qquad (i \in I)$$</div><p>等价地，锥函子被 <span class="mx">$\lim D$</span> 表示：</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}^{I}}(\Delta Y, D) \;\cong\; \operatorname{Hom}_{\mathcal{C}}(Y, \lim D)$$</div><p>对偶地，<span class="mx">$D$</span> 的<strong>余极限</strong> <span class="mx">$\operatorname{colim} D$</span> 满足 <span class="mx">$\operatorname{Hom}_{\mathcal{C}^{I}}(D, \Delta Y) \cong \operatorname{Hom}_{\mathcal{C}}(\operatorname{colim} D, Y)$</span>。</p><p><span class="mx">$I$</span> 有限时叫<strong>有限极限</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.commutative-diagram.html">图与交换图</a> · <a href="../nodes/def.cone.html">锥</a> · <a href="../nodes/def.category.html">范畴</a></p>
+</li>
+<li class="an" id="def.simplicial">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simplicial.html">单纯对象</a><span class="an-en" lang="en">Simplicial object</span><code>def.simplicial</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p><strong>单纯形范畴</strong> <span class="mx">$\Delta$</span> 的对象是</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simplex-category.html">单纯形范畴</a> · <a href="../nodes/def.commutative-diagram.html">图与交换图</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="def.cofiltered-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cofiltered-category.html">余滤过范畴</a><span class="an-en" lang="en">Cofiltered category</span><code>def.cofiltered-category</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>小范畴 <span class="mx">$I$</span> 叫<strong>余滤过</strong>的，如果它的对偶 <span class="mx">$I^{\mathrm{op}}$</span> 是滤过范畴（<a class="pn-xlink" data-xlink="def.filtered-category" href="#" title="def.filtered-category">滤过范畴</a>）：</p><ol><li value="1"><span class="mx">$I$</span> 非空；</li><li value="2">任意 <span class="mx">$X, Y \in I$</span> 有<strong>共同下界</strong>：存在 <span class="mx">$Z \in I$</span> 与态射 <span class="mx">$Z \to X$</span>、<span class="mx">$Z \to Y$</span>；</li><li value="3">任意平行态射 <span class="mx">$f, g : X \rightrightarrows Y$</span> 有<strong>共同右消解</strong>：存在 <span class="mx">$h : Z \to X$</span> 使 <span class="mx">$f \circ h = g \circ h$</span>。</li></ol><p>等价地，以 <span class="mx">$I$</span> 为指标的<strong>余滤过图</strong>就是 <span class="mx">$I^{\mathrm{op}}$</span> 上的滤过图。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.filtered-category.html">滤过范畴</a></p>
+</li>
+<li class="an" id="def.equalizer">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.equalizer.html">等化子 / 余等化子</a><span class="an-en" lang="en">Equalizer and coequalizer</span><code>def.equalizer</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>平行对 <span class="mx">$f, g : X \rightrightarrows Y$</span> 的极限叫<strong>等化子</strong>，记 <span class="mx">$\operatorname{eq}(f,g) = \ker(f,g)$</span>；余极限叫<strong>余等化子</strong>，记 <span class="mx">$\operatorname{coker}(f,g)$</span>。它们接成</p><div class="mx mx-d">$$\ker(f,g) \longrightarrow X \overset{f}{\underset{g}{\rightrightarrows}} Y \longrightarrow \operatorname{coker}(f,g)$$</div><p>且中间的 <span class="mx">$\ker(f,g) \to X$</span> 是单态射、右端的 <span class="mx">$Y \to \operatorname{coker}(f,g)$</span> 是满态射。这一段叫<strong>左正合</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="def.fibered-product">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a><span class="an-en" lang="en">Pullback and pushout</span><code>def.fibered-product</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>形状为 <span class="mx">$X_1 \xrightarrow{f_1} X_0 \xleftarrow{f_2} X_2$</span> 的图的极限叫<strong>纤维积</strong>，记 <span class="mx">$X_1 \times_{X_0} X_2$</span>，也叫 <span class="mx">$f_1$</span> 沿 <span class="mx">$f_2$</span> 的<strong>拉回</strong>。它补成一个交换方块</p><div class="mx mx-d">$$\begin{array}{ccc} X_1 \times_{X_0} X_2 &amp; \longrightarrow &amp; X_2 \\ \downarrow &amp; &amp; \downarrow f_2 \\ X_1 &amp; \xrightarrow{f_1} &amp; X_0 \end{array}$$</div><p>这样的方块叫<strong>笛卡尔的</strong>。对偶地，图的余极限叫<strong>纤维余积</strong>，也叫<strong>推出</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="def.final-initial">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.final-initial.html">终对象 / 始对象</a><span class="an-en" lang="en">Terminal and Initial Objects</span><code>def.final-initial</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathcal{C}$</span> 的<strong>终对象</strong> <span class="mx">$\mathbf{1}_{\mathcal{C}}$</span> 是空图 <span class="mx">$\emptyset \to \mathcal{C}$</span> 的极限，<strong>始对象</strong> <span class="mx">$\mathbf{0}_{\mathcal{C}}$</span> 是它的余极限。用同构集来刻画：</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}(X, \mathbf{1}_{\mathcal{C}}) = \{*\}, \qquad \operatorname{Hom}_{\mathcal{C}}(\mathbf{0}_{\mathcal{C}}, X) = \{*\}$$</div><p>（对每个对象 <span class="mx">$X$</span> 都恰好只有一个态射）。二者同时存在且同构时，叫<strong>零对象</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.empty.html">空集 ∅</a> · <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="def.ind-object">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.ind-object.html">Ind-对象</a><span class="an-en" lang="en">Ind-object</span><code>def.ind-object</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 的一个 <strong>Ind-对象</strong>「<span class="mx">$\varinjlim_{i \in I} X_{i}$</span>」是一个<strong>滤过图</strong> <span class="mx">$(X_{i})_{i \in I}$</span>。它们组成范畴 <span class="mx">$\operatorname{Ind}(\mathcal{C})$</span>，其 Hom 为</p><div class="mx mx-d">$$\operatorname{Hom}_{\operatorname{Ind}(\mathcal{C})}\Bigl(\text{“}\varinjlim_{i \in I} X_{i}\text{”},\ \text{“}\varinjlim_{j \in J} Y_{j}\text{”}\Bigr) \;=\; \varprojlim_{i \in I}\ \varinjlim_{j \in J}\ \operatorname{Hom}_{\mathcal{C}}(X_{i}, Y_{j}).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.filtered-category.html">滤过范畴</a></p>
+</li>
+<li class="an" id="def.product">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.product.html">积 / 余积</a><span class="an-en" lang="en">Product and coproduct</span><code>def.product</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>取 <span class="mx">$I$</span> 为<strong>离散范畴</strong>（只有对象，没有非恒等的态射），图 <span class="mx">$D : I \to \mathcal{C}$</span> 就只是一族对象 <span class="mx">$(X_i)_{i \in I}$</span>。它的极限叫<strong>积</strong> <span class="mx">$\prod_{i} X_i$</span>，余极限叫<strong>余积</strong> <span class="mx">$\coprod_{i} X_i$</span>。泛性质写成同构集就是</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathcal{C}}\Bigl(Y, \prod_{i} X_i\Bigr) \;\cong\; \prod_{i} \operatorname{Hom}_{\mathcal{C}}(Y, X_i)$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/thm.product.html">笛卡尔积存在</a></p>
+</li>
+<li class="an" id="prop.filtered-finite-colimits">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.filtered-finite-colimits.html">滤过 + 有限余极限 ⟹ 所有余极限</a><span class="an-en" lang="en">Filtered plus finite colimits implies all colimits</span><code>prop.filtered-finite-colimits</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>有<strong>滤过余极限</strong>与<strong>有限余极限</strong>的范畴有<strong>所有余极限</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.filtered-category.html">滤过范畴</a> + <a href="../nodes/def.limit.html">极限</a> <a class="pf" href="../proofs/imp.filtered-finite-colimits.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.filtered-category.html">滤过范畴</a> · <a href="../nodes/def.limit.html">极限</a></p>
+</li>
+<li class="an" id="prop.poset-limit-join">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.poset-limit-join.html">偏序集里的极限是交</a><span class="an-en" lang="en">Limits in a poset are joins</span><code>prop.poset-limit-join</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>把偏序集 <span class="mx">$(P, \preceq)$</span> 看作范畴（对象是元素，<span class="mx">$x \to y \iff x \preceq y$</span>）。则对任何图 <span class="mx">$D : I \to P$</span>：</p><div class="mx mx-d">$$\lim D = \inf D, \qquad \varinjlim D = \sup D,$$</div><p>即极限是<strong>下确界</strong>、余极限是<strong>上确界</strong>。</p><p>只要它们存在。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.poset.html">偏序集</a> <a class="pf" href="../proofs/imp.poset-limit-join.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.poset.html">偏序集</a></p>
+</li>
+<li class="an" id="thm.lim-functor">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lim-functor.html">极限的函子性</a><span class="an-en" lang="en">Lim functor</span><code>thm.lim-functor</code><span class="lay" title="依赖深度 dependency depth">L14</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 具有所有以 <span class="mx">$I$</span> 为索引的极限。给定图 <span class="mx">$F, G : I \to \mathcal{C}$</span> 与自然变换 <span class="mx">$\alpha : F \implies G$</span>，族</p><div class="mx mx-d">$$\{\, \alpha_i \circ \pi^{F}_{i} : \lim F \to G(i) \,\}_{i \in I}$$</div><p>是 <span class="mx">$\lim F$</span> 到 <span class="mx">$G$</span> 的一个锥，于是泛性给出<strong>唯一</strong>的态射</p><div class="mx mx-d">$$\lim \alpha : \lim F \longrightarrow \lim G, \qquad \pi^{G}_{i} \circ \lim \alpha = \alpha_i \circ \pi^{F}_{i}$$</div><p>这样得到的 <span class="mx">$\lim : \mathcal{C}^{I} \to \mathcal{C}$</span> 是一个函子。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.natural-transformation.html">自然变换</a> <a class="pf" href="../proofs/imp.lim-functor.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.natural-transformation.html">自然变换</a></p>
+</li>
+<li class="an" id="def.cartesian-closed-category">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cartesian-closed-category.html">笛卡尔闭范畴</a><span class="an-en" lang="en">Cartesian closed category</span><code>def.cartesian-closed-category</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal C$</span> 称为<strong>笛卡尔闭</strong>，若它有有限积（终对象与二元积），且对每个 <span class="mx">$X$</span>，函子 <span class="mx">$(-)\times X:\mathcal C\to\mathcal C$</span> 有右伴随 <span class="mx">$(-)^X$</span>。等价地，存在求值态射 <span class="mx">$\mathrm{ev}:Y^X\times X\to Y$</span> 与自然双射 <span class="mx">$\hom_{\mathcal C}(Z\times X,Y)\cong\hom_{\mathcal C}(Z,Y^X)$</span>，称为 curry 化。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/def.category.html">范畴</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-g-sets.html">G-集范畴</a></p>
+</li>
+<li class="an" id="def.cofinal-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cofinal-functor.html">共尾函子</a><span class="an-en" lang="en">Cofinal functor</span><code>def.cofinal-functor</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : J \to I$</span> 是函子。对 <span class="mx">$i \in I$</span>，记 <span class="mx">$i \downarrow F$</span> 为逗号范畴，它的对象是 <span class="mx">$\{\, f : i \to F(j) \,\}$</span>（<span class="mx">$j \in J$</span>）。</p><p>称 <span class="mx">$F$</span> 是<strong>共尾的</strong>（cofinal，也写作 <strong>final</strong>），如果对每个 <span class="mx">$i \in I$</span>：</p><p><span class="mx">$i \downarrow F$</span> <strong>非空，且连通</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.comma-category.html">逗号范畴</a> · <a href="../nodes/def.connected-category.html">连通范畴</a> · <a href="../nodes/def.functor.html">函子</a></p>
+</li>
+<li class="an" id="def.pro-object">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.pro-object.html">Pro-对象</a><span class="an-en" lang="en">Pro-object</span><code>def.pro-object</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 的一个 <strong>Pro-对象</strong>「<span class="mx">$\varprojlim_{i \in I} X_{i}$</span>」是一个<strong>余滤过图</strong> <span class="mx">$(X_{i})_{i \in I}$</span>（指标范畴余滤过，见 <a class="pn-xlink" data-xlink="def.cofiltered-category" href="#" title="def.cofiltered-category">余滤过范畴</a>；等价地，<span class="mx">$I^{\mathrm{op}}$</span> 上的滤过图）。它们组成范畴 <span class="mx">$\operatorname{Pro}(\mathcal{C})$</span>，其 Hom 为</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ind-object.html">Ind-对象</a> · <a href="../nodes/def.cofiltered-category.html">余滤过范畴</a></p>
+</li>
+<li class="an" id="def.zero-object">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.zero-object.html">零对象与直和</a><span class="an-en" lang="en">Zero object and biproduct</span><code>def.zero-object</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 里的对象 <span class="mx">$0$</span> 叫<strong>零对象</strong>，如果它<strong>既是终对象又是始对象</strong>。</p><p>一族对象 <span class="mx">$(M_{i})_{i \in I}$</span> 的<strong>双积</strong>（biproduct）是「积与余积恰好重合」的对象，记 <span class="mx">$\bigoplus_{i \in I} M_{i}$</span>；代数里就叫<strong>直和</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.final-initial.html">终对象 / 始对象</a></p>
+</li>
+<li class="an" id="prop.cartesian-product-is-set-product">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.cartesian-product-is-set-product.html">笛卡尔积是集合范畴的积</a><span class="an-en" lang="en">Cartesian product is the product in Set</span><code>prop.cartesian-product-is-set-product</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>在 <span class="mx">$\mathbf{Set}$</span> 中，<strong>范畴论积就是笛卡尔积</strong>：积对象是 <span class="mx">$X\times Y$</span>，两条投影 <span class="mx">$\pi_1,\pi_2$</span> 是两个分量映射。 对任意集合 <span class="mx">$Z$</span> 与函数 <span class="mx">$f:Z\to X$</span>、<span class="mx">$g:Z\to Y$</span>，配对映射 <span class="mx">$\langle f,g\rangle:Z\to X\times Y$</span>（<span class="mx">$z\mapsto(f(z),g(z))$</span>）是唯一使 <span class="mx">$\pi_1\circ\langle f,g\rangle=f$</span>、<span class="mx">$\pi_2\circ\langle f,g\rangle=g$</span> 的映射。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.product.html">笛卡尔积存在</a> <a class="pf" href="../proofs/imp.cartesian-set-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a></p>
+</li>
+<li class="an" id="prop.ind-reflective">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ind-reflective.html">C 是 Ind(C) 的反射子范畴</a><span class="an-en" lang="en">C is a reflective subcategory of Ind(C)</span><code>prop.ind-reflective</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{C}$</span> 有滤过余极限，则 <span class="mx">$\mathcal{C}$</span> 是 <span class="mx">$\operatorname{Ind}(\mathcal{C})$</span> 的<strong>反射子范畴</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.ind-object.html">Ind-对象</a> + <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> <a class="pf" href="../proofs/imp.ind-reflective.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.ind-object.html">Ind-对象</a> · <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a></p>
+</li>
+<li class="an" id="prop.limit-construction">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.limit-construction.html">极限的构造</a><span class="an-en" lang="en">Construction of limits</span><code>prop.limit-construction</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$D : I \to \mathcal{C}$</span> 是<strong>小</strong>图。若 <span class="mx">$\mathcal{C}$</span> 有 <span class="mx">$I$</span> 中对象为指标的所有<strong>积</strong>、以及一对平行映射的<strong>等化子</strong>，则 <span class="mx">$\lim D$</span> 存在，并且可以具体地造出来：</p><div class="mx mx-d">$$X' := \prod_{i \in I} D(i), \qquad X'' := \prod_{\alpha : i \to j} D(j),$$</div><div class="mx mx-d">$$X = \lim D \;\cong\; \operatorname{eq}\Bigl(\; X' \xrightarrow[\;p\;]{\;q\;} X'' \;\Bigr),$$</div><p>其中两条映射 <span class="mx">$p, q : X' \to X''$</span> 按分量定义为：<span class="mx">$p$</span> 在 <span class="mx">$\alpha$</span>-分量上取<strong>投影</strong> <span class="mx">$X' \to D(j)$</span>，<span class="mx">$q$</span> 在 <span class="mx">$\alpha$</span>-分量上取<strong>投影再复合 <span class="mx">$D(\alpha)$</span></strong>：</p><div class="mx mx-d">$$p_{\alpha} := \mathrm{pr}_{j}, \qquad q_{\alpha} := D(\alpha) \circ \mathrm{pr}_{i}.$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/def.equalizer.html">等化子 / 余等化子</a></p>
+</li>
+<li class="an" id="prop.set-top-ab-complete">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.set-top-ab-complete.html">Set、Top、Ab 的完备性</a><span class="an-en" lang="en">Set, Top and Ab are complete</span><code>prop.set-top-ab-complete</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p><span class="mx">$\mathbf{Set}$</span>、<span class="mx">$\mathbf{Top}$</span>、<span class="mx">$\mathbf{Ab}$</span> 都有<strong>所有小极限与小余极限</strong>。</p><p>遗忘函子 <span class="mx">$\mathbf{Top} \to \mathbf{Set}$</span> <strong>既保所有极限又保所有余极限</strong>；而 <span class="mx">$\mathbf{Ab} \to \mathbf{Set}$</span> <strong>保所有极限，但不保余积</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.arbitrary-product.html">任意族笛卡尔积存在</a> <a class="pf" href="../proofs/imp.set-top-ab-cartesian.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.product.html">积 / 余积</a> · <a href="../nodes/def.category-of-sets.html">集合范畴</a> · <a href="../nodes/def.category-of-topological-spaces.html">拓扑空间范畴</a> · <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a></p>
+</li>
+<li class="an" id="prop.filtered-directed">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.filtered-directed.html">滤过范畴可换成有向集</a><span class="an-en" lang="en">Directed set</span><code>prop.filtered-directed</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$I$</span> 是<strong>滤过</strong>范畴，则存在<strong>有向集</strong> <span class="mx">$J$</span> 与函子 <span class="mx">$u : J \to I$</span>，使得对任何图 <span class="mx">$D : I \to \mathcal{C}$</span>：</p><p>若 <span class="mx">$\varinjlim_{J} D \circ u$</span> 存在，则 <span class="mx">$\varinjlim_{I} D$</span> 存在，且 <span class="mx">$\varinjlim_{J} D\circ u \cong \varinjlim_{I} D$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.filtered-category.html">滤过范畴</a> · <a href="../nodes/def.chain.html">链</a> · <a href="../nodes/def.cofinal-functor.html">共尾函子</a></p>
+</li>
+<li class="an" id="thm.cofinal-colimit">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cofinal-colimit.html">共尾函子不改变余极限</a><span class="an-en" lang="en">Cofinal colimit</span><code>thm.cofinal-colimit</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F : J \to I$</span> <strong>共尾</strong>，<span class="mx">$D : I \to \mathcal{C}$</span> 是图。若 <span class="mx">$\varinjlim_{j \in J} D(F(j))$</span> 存在，则 <span class="mx">$\varinjlim_{i \in I} D(i)$</span> 存在，并且</p><div class="mx mx-d">$$\varinjlim_{j \in J} D\bigl(F(j)\bigr) \;\cong\; \varinjlim_{i \in I} D(i).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.limit.html">极限</a> + <a href="../nodes/def.cofinal-functor.html">共尾函子</a> <a class="pf" href="../proofs/imp.cofinal-colimit.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.limit.html">极限</a> · <a href="../nodes/def.cofinal-functor.html">共尾函子</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">7</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cartesian-set-product.html">imp.cartesian-set-product</a> <span class="pf-rel"><a href="../nodes/thm.product.html">笛卡尔积存在</a> <span class="op">⟹</span> <a href="../nodes/prop.cartesian-product-is-set-product.html">笛卡尔积是集合范畴的积</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.set-top-ab-cartesian.html">imp.set-top-ab-cartesian</a> <span class="pf-rel"><a href="../nodes/thm.arbitrary-product.html">任意族笛卡尔积存在</a> <span class="op">⟹</span> <a href="../nodes/prop.set-top-ab-complete.html">Set、Top、Ab 的完备性</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.filtered-finite-colimits.html">imp.filtered-finite-colimits</a> <span class="pf-rel"><a href="../nodes/def.filtered-category.html">滤过范畴</a> <span class="op">+</span> <a href="../nodes/def.limit.html">极限</a> <span class="op">⟹</span> <a href="../nodes/prop.filtered-finite-colimits.html">滤过 + 有限余极限 ⟹ 所有余极限</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ind-reflective.html">imp.ind-reflective</a> <span class="pf-rel"><a href="../nodes/def.ind-object.html">Ind-对象</a> <span class="op">+</span> <a href="../nodes/def.reflective-subcategory.html">反射子范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.ind-reflective.html">C 是 Ind(C) 的反射子范畴</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.poset-limit-join.html">imp.poset-limit-join</a> <span class="pf-rel"><a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.poset.html">偏序集</a> <span class="op">⟹</span> <a href="../nodes/prop.poset-limit-join.html">偏序集里的极限是交</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cofinal-colimit.html">imp.cofinal-colimit</a> <span class="pf-rel"><a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.cofinal-functor.html">共尾函子</a> <span class="op">⟹</span> <a href="../nodes/thm.cofinal-colimit.html">共尾函子不改变余极限</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lim-functor.html">imp.lim-functor</a> <span class="pf-rel"><a href="../nodes/def.limit.html">极限</a> <span class="op">+</span> <a href="../nodes/def.natural-transformation.html">自然变换</a> <span class="op">⟹</span> <a href="../nodes/thm.lim-functor.html">极限的函子性</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="cat.functor.html">← 函子与自然变换</a><a href="./">目录 Atlas</a><a href="cat.structure.html">单满、子对象与像 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cgwh-fiber-product · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：纤维积 / 纤维余积 + 弱 Hausdorff 空间 ⟹ 紧块的纤维积还是紧的。证明。 记两个映射为 f : S→ X 、 g : S'→ X 。关键是把纤维积写成对角线的原像： S ×X S' = {(s, s') : f(s) = g(s')} = (f, g)^-1(ΔX)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cgwh-fiber-product.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff</a><span class="sep">›</span><span aria-current="page">imp.cgwh-fiber-product</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.cgwh-fiber-product</code></p>
+  <h1><a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.cgwh-fiber-product.html">紧块的纤维积还是紧的</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="op">+</span> <a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/prop.cgwh-fiber-product.html">紧块的纤维积还是紧的</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.fibered-product.html">纤维积 / 纤维余积</a> <span class="an-en" lang="en">Pullback and pushout</span> <code>def.fibered-product</code>
+  <div class="an-stm"><p>形状为 <span class="mx">$X_1 \xrightarrow{f_1} X_0 \xleftarrow{f_2} X_2$</span> 的图的极限叫<strong>纤维积</strong>，记 <span class="mx">$X_1 \times_{X_0} X_2$</span>，也叫 <span class="mx">$f_1$</span> 沿 <span class="mx">$f_2$</span> 的<strong>拉回</strong>。它补成一个交换方块</p><div class="mx mx-d">$$\begin{array}{ccc} X_1 \times_{X_0} X_2 &amp; \longrightarrow &amp; X_2 \\ \downarrow &amp; &amp; \downarrow f_2 \\ X_1 &amp; \xrightarrow{f_1} &amp; X_0 \end{array}$$</div><p>这样的方块叫<strong>笛卡尔的</strong>。对偶地，图的余极限叫<strong>纤维余积</strong>，也叫<strong>推出</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.weak-hausdorff.html">弱 Hausdorff 空间</a> <span class="an-en" lang="en">Weak Hausdorff</span> <code>def.weak-hausdorff</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$X$</span> 叫<strong>弱 Hausdorff</strong> 的，如果对每个连续映射 <span class="mx">$f : S \to X$</span>（<span class="mx">$S$</span> 紧 Hausdorff），像 <span class="mx">$f(S)$</span> 都在 <span class="mx">$X$</span> 中<strong>闭</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cgwh-fiber-product.html">紧块的纤维积还是紧的</a> <span class="an-en" lang="en">Fiber product compact</span> <code>prop.cgwh-fiber-product</code>
+  <div class="an-stm"><p>若 <span class="mx">$S, S'$</span> 是紧 Hausdorff 空间、<span class="mx">$X$</span> 弱 Hausdorff，且给定了连续映射 <span class="mx">$S \to X$</span>、<span class="mx">$S' \to X$</span>，则纤维积 <span class="mx">$S \times_{X} S'$</span> 紧 Hausdorff。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记两个映射为 <span class="mx">$f : S\to X$</span>、<span class="mx">$g : S'\to X$</span>。关键是把纤维积写成<strong>对角线的原像</strong>：</p><div class="mx mx-d">$$S \times_{X} S' = \{(s, s') : f(s) = g(s')\} = (f, g)^{-1}\bigl(\Delta_{X}\bigr), \qquad (f,g) : S\times S' \longrightarrow X\times X .$$</div><ul><li><span class="mx">$S\times S'$</span> <strong>紧 Hausdorff</strong> ✓；</li><li>由「弱 Hausdorff <span class="mx">$\implies$</span> 对角是 <span class="mx">$k$</span>-闭的」，<span class="mx">$\Delta_{X}$</span> 是 <span class="mx">$k$</span>-闭的；</li><li>而 <span class="mx">$k$</span>-闭集沿<strong>从紧 Hausdorff 空间出发</strong>的连续映射的拉回是<strong>闭</strong>集（这就是 <span class="mx">$k$</span>-闭的定义）：<span class="mx">$(f,g)^{-1}(\Delta_{X})$</span> 在 <span class="mx">$S\times S'$</span> 中闭 ✓。</li></ul><p>于是 <span class="mx">$S\times_{X} S'$</span> 是紧 Hausdorff 空间的<strong>闭子空间</strong>，故紧 Hausdorff（闭子空间紧、Hausdorff 的闭子空间 Hausdorff）。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cgwh-fiber-product">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cgwh-fiber-product.html#e-imp.cgwh-fiber-product">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topo.cg.html#proofs">紧生成空间与弱 Hausdorff 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cgwh-fiber-product.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

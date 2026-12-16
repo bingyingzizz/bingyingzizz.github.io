@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>微分中值定理与 Taylor（Mean Value Theorems and Taylor）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="微分中值定理与 Taylor / Mean Value Theorems and Taylor：16 个概念。造出「把函数的增量翻译成导数」这套工具：Fermat 引理 → Rolle → Lagrange → Cauchy → L'Hôpital，顶点是 Taylor 公式 —— 用导数把一个函数局部地重写成多…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.mvt.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis">数学分析</a><span class="sep">›</span><span aria-current="page">微分中值定理与 Taylor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#3AA8D8">
+  <p class="eyebrow">数学分析 · Mathematical Analysis · 星团 cluster</p>
+  <h1>微分中值定理与 Taylor <span lang="en">Mean Value Theorems and Taylor</span></h1>
+  <p class="lede">造出「把函数的增量翻译成导数」这套工具：Fermat 引理 → Rolle → Lagrange → Cauchy → L&#39;Hôpital，顶点是 Taylor 公式 —— 用导数把一个函数局部地重写成多项式。</p>
+  <p class="at-meta"><code>analysis.mvt</code> · 16 个概念 concepts · 15 个证明页 proof pages ·
+    <a href="../#c=analysis.mvt">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.convex-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.convex-function.html">凸函数</a><span class="an-en" lang="en">Convex function</span><code>def.convex-function</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 是区间，<span class="mx">$f : I \to \mathbb{R}$</span>。称 <span class="mx">$f$</span> <strong>凸</strong>，当且仅当对一切 <span class="mx">$x, y \in I$</span> 与一切 <span class="mx">$t \in [0, 1]$</span>，</p><div class="mx mx-d">$$f\bigl( (1 - t) x + t y \bigr) \le (1 - t) f(x) + t f(y)$$</div><p>即图像总在弦的<strong>下方</strong>。把 <span class="mx">$\le$</span> 换成 <span class="mx">$\ge$</span> 得<strong>凹函数</strong>（concave）。</p><p>由此归纳得到 <strong>Jensen 不等式</strong>：若 <span class="mx">$\lambda_i \ge 0$</span>、<span class="mx">$\sum_i \lambda_i = 1$</span>，则</p><div class="mx mx-d">$$f\Bigl( \sum_i \lambda_i x_i \Bigr) \le \sum_i \lambda_i f(x_i)$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.interval.html">区间</a></p>
+</li>
+<li class="an" id="def.higher-derivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.higher-derivative.html">高阶导数与 C^k</a><span class="an-en" lang="en">Higher derivatives and C-k functions</span><code>def.higher-derivative</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$f'$</span> 在 <span class="mx">$x_0$</span> 处可导，记</p><div class="mx mx-d">$$f''(x_0) := (f')'(x_0), \qquad f^{(n+1)}(x_0) := \bigl( f^{(n)} \bigr)'(x_0)$$</div><p>称 <span class="mx">$f^{(n)}$</span> 为 <span class="mx">$f$</span> 的 <strong><span class="mx">$n$</span> 阶导数</strong>。约定 <span class="mx">$f^{(0)} := f$</span>。</p><p><strong>连续可导类</strong>：<span class="mx">$f \in C^{0}(I)$</span> 表示 <span class="mx">$f$</span> 在 <span class="mx">$I$</span> 上连续；递归地，<span class="mx">$f \in C^{k}(I)$</span> 表示 <span class="mx">$f$</span> 可导且 <span class="mx">$f' \in C^{k-1}(I)$</span>；<span class="mx">$f \in C^{\infty}(I)$</span> 表示对一切 <span class="mx">$k$</span> 都有 <span class="mx">$f \in C^{k}(I)$</span>（称光滑）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.derivative.html">导数</a></p>
+</li>
+<li class="an" id="def.local-extremum">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.local-extremum.html">局部极值</a><span class="an-en" lang="en">Local extremum</span><code>def.local-extremum</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 的某个邻域上有定义。称 <span class="mx">$x_0$</span> 是 <span class="mx">$f$</span> 的</p><ul><li><strong>局部极大值点</strong>：存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$|x - x_0| &lt; \delta$</span> 时 <span class="mx">$f(x) \le f(x_0)$</span>；</li><li><strong>局部极小值点</strong>：存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$|x - x_0| &lt; \delta$</span> 时 <span class="mx">$f(x) \ge f(x_0)$</span>。</li></ul><p>两者统称<strong>局部极值点</strong>。把 <span class="mx">$\le$</span>、<span class="mx">$\ge$</span> 换成 <span class="mx">$&lt;$</span>、<span class="mx">$&gt;$</span>（对 <span class="mx">$x \ne x_0$</span>）就得到<strong>严格</strong>局部极值。</p><p>若 <span class="mx">$x_0$</span> 在定义域<strong>内部</strong>且是局部极值点，则称它是<strong>内点极值点</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.derivative.html">导数</a></p>
+</li>
+<li class="an" id="prop.differentiable-implies-continuous">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a><span class="an-en" lang="en">Differentiable implies continuous</span><code>prop.differentiable-implies-continuous</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 可导，则 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 连续。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.derivative.html">导数</a> + <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <a class="pf" href="../proofs/imp.differentiable-continuous.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.derivative-rules">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.derivative-rules.html">求导法则</a><span class="an-en" lang="en">Rules for differentiation</span><code>thm.derivative-rules</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 可导、<span class="mx">$g$</span> 在 <span class="mx">$f(x_0)$</span> 可导（下面前四条只需 <span class="mx">$f, g$</span> 各自在 <span class="mx">$x_0$</span> 可导），<span class="mx">$c \in \mathbb{R}$</span>。则</p><div class="mx mx-d">$$(f \pm g)'(x_0) = f'(x_0) \pm g'(x_0), \qquad (cf)'(x_0) = c\,f'(x_0),$$</div><div class="mx mx-d">$$(fg)'(x_0) = f'(x_0)\,g(x_0) + f(x_0)\,g'(x_0),$$</div><div class="mx mx-d">$$\left(\frac{f}{g}\right)'(x_0) = \frac{f'(x_0)\,g(x_0) - f(x_0)\,g'(x_0)}{g(x_0)^{2}} \quad (g(x_0) \ne 0),$$</div><div class="mx mx-d">$$(g \circ f)'(x_0) = g'(f(x_0))\,f'(x_0).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.derivative.html">导数</a> + <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> + <a href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> <a class="pf" href="../proofs/imp.derivative-rules.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.fermat">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.fermat.html">Fermat 引理</a><span class="an-en" lang="en">Fermat's lemma on interior extrema</span><code>thm.fermat</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 的某个邻域上有定义、在 <span class="mx">$x_0$</span> 处可导，且 <span class="mx">$x_0$</span> 是 <span class="mx">$f$</span> 的<strong>内点</strong>局部极值点。则</p><div class="mx mx-d">$$f'(x_0) = 0$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.local-extremum.html">局部极值</a> + <a href="../nodes/def.derivative.html">导数</a> <a class="pf" href="../proofs/imp.fermat.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.rolle">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.rolle.html">Rolle 中值定理</a><span class="an-en" lang="en">Rolle's theorem</span><code>thm.rolle</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f$</span> 在闭区间 <span class="mx">$[a, b]$</span> 上连续、在开区间 <span class="mx">$(a, b)$</span> 内可导，且 <span class="mx">$f(a) = f(b)$</span>。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f'(\xi) = 0$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.fermat.html">Fermat 引理</a> + <a href="../nodes/thm.evt.html">最值定理</a> <a class="pf" href="../proofs/imp.rolle.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.cauchy-mvt">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a><span class="an-en" lang="en">Cauchy's mean value theorem</span><code>thm.cauchy-mvt</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f, g$</span> 在 <span class="mx">$[a, b]$</span> 上连续、在 <span class="mx">$(a, b)$</span> 内可导，且 <span class="mx">$g'(x) \ne 0$</span> 在 <span class="mx">$(a, b)$</span> 内处处成立。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$\frac{f(b) - f(a)}{g(b) - g(a)} = \frac{f'(\xi)}{g'(\xi)}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <a class="pf" href="../proofs/imp.cauchy-mvt.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.mvt">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mvt.html">Lagrange 中值定理</a><span class="an-en" lang="en">Mean value theorem</span><code>thm.mvt</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上连续、在 <span class="mx">$(a, b)$</span> 内可导。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f(b) - f(a) = f'(\xi)\,(b - a)$$</div><p>等价地 <span class="mx">$f'(\xi) = \dfrac{f(b) - f(a)}{b - a}$</span>：<strong>平均变化率必在某点被瞬时变化率取到</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <a class="pf" href="../proofs/imp.mvt.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.taylor.html">Taylor 公式</a> <a class="pf" href="../proofs/imp.derived-mvt-from-taylor.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a> <a class="pf" href="../proofs/imp.derived-lagrange-mvt-from-cauchy.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.constant-iff-zero-derivative">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.constant-iff-zero-derivative.html">导数为零 ⟺ 常函数</a><span class="an-en" lang="en">Zero derivative iff constant</span><code>cor.constant-iff-zero-derivative</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区间 <span class="mx">$I$</span> 上可导。则 <span class="mx">$f$</span> 在 <span class="mx">$I$</span> 上恒为常数，当且仅当对一切 <span class="mx">$x \in I$</span> 有</p><div class="mx mx-d">$$f'(x) = 0$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <a class="pf" href="../proofs/imp.constant-derivative.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.derivative-monotone">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.derivative-monotone.html">导数符号 ⟹ 单调性</a><span class="an-en" lang="en">Sign of the derivative implies monotonicity</span><code>prop.derivative-monotone</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区间 <span class="mx">$I$</span> 上可导。</p><ul><li><span class="mx">$f' \ge 0$</span> 在 <span class="mx">$I$</span> 上处处成立 <span class="mx">$\implies$</span> <span class="mx">$f$</span> 在 <span class="mx">$I$</span> 上递增；</li><li><span class="mx">$f' \le 0$</span> 处处成立 <span class="mx">$\implies$</span> <span class="mx">$f$</span> 递减；</li><li><span class="mx">$f' &gt; 0$</span> 处处成立 <span class="mx">$\implies$</span> <span class="mx">$f$</span> <strong>严格</strong>递增。</li></ul><p>反之：若 <span class="mx">$f$</span> 递增且可导，则 <span class="mx">$f' \ge 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <a class="pf" href="../proofs/imp.derivative-monotone.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.convex-criterion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.convex-criterion.html">凸性的导数判据</a><span class="an-en" lang="en">Derivative criterion for convexity</span><code>thm.convex-criterion</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在区间 <span class="mx">$I$</span> 上可导。则 <span class="mx">$f$</span> 是凸函数，当且仅当 <span class="mx">$f'$</span> 在 <span class="mx">$I$</span> 上递增。</p><p>若 <span class="mx">$f$</span> 二阶可导，则 <span class="mx">$f$</span> 凸 <span class="mx">$\iff f''(x) \ge 0$</span> 对一切 <span class="mx">$x \in I$</span> 成立。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <a class="pf" href="../proofs/imp.convex-criterion.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.lhopital">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lhopital.html">L&#39;Hôpital 法则</a><span class="an-en" lang="en">L'Hôpital's rule</span><code>thm.lhopital</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f, g$</span> 在 <span class="mx">$x_0$</span> 的某去心邻域内可导、<span class="mx">$g' \ne 0$</span>，且</p><div class="mx mx-d">$$\lim_{x \to x_0} f(x) = \lim_{x \to x_0} g(x) = 0$$</div><p>（或两者都趋于 <span class="mx">$\pm\infty$</span>）。若 <span class="mx">$\lim_{x \to x_0} \dfrac{f'(x)}{g'(x)}$</span> 存在（允许 <span class="mx">$\pm\infty$</span>），则</p><div class="mx mx-d">$$\lim_{x \to x_0} \frac{f(x)}{g(x)} = \lim_{x \to x_0} \frac{f'(x)}{g'(x)}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a> <a class="pf" href="../proofs/imp.lhopital.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.taylor">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.taylor.html">Taylor 公式</a><span class="an-en" lang="en">Taylor's formula</span><code>thm.taylor</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有 <span class="mx">$n$</span> 阶连续导数、在 <span class="mx">$(a, b)$</span> 内 <span class="mx">$n+1$</span> 阶可导，取 <span class="mx">$x_0 \in [a, b]$</span>。则对每个 <span class="mx">$x \in [a, b]$</span>，<span class="mx">$x \ne x_0$</span>，存在介于 <span class="mx">$x_0$</span> 与 <span class="mx">$x$</span> 之间的 <span class="mx">$\xi$</span>，使</p><div class="mx mx-d">$$f(x) = \sum_{k=0}^{n} \frac{f^{(k)}(x_0)}{k!}\,(x - x_0)^{k} + \frac{f^{(n+1)}(\xi)}{(n+1)!}\,(x - x_0)^{n+1}$$</div><p>右边第二项叫 <strong>Lagrange 余项</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.rolle.html">Rolle 中值定理</a> + <a href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a> <a class="pf" href="../proofs/imp.taylor.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="prop.taylor-peano">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.taylor-peano.html">Taylor 公式（Peano 余项）</a><span class="an-en" lang="en">Taylor's formula with Peano remainder</span><code>prop.taylor-peano</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 的邻域内有 <span class="mx">$n$</span> 阶导数（第 <span class="mx">$n$</span> 阶在 <span class="mx">$x_0$</span> 处连续即可），则当 <span class="mx">$x \to x_0$</span> 时</p><div class="mx mx-d">$$f(x) = \sum_{k=0}^{n} \frac{f^{(k)}(x_0)}{k!}\,(x - x_0)^{k} + o\bigl( (x - x_0)^{n} \bigr)$$</div><p>即余项关于 <span class="mx">$(x - x_0)^{n}$</span> 是<strong>高阶无穷小</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.lhopital.html">L&#39;Hôpital 法则</a> <a class="pf" href="../proofs/imp.taylor-peano.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.elementary-derivatives">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.elementary-derivatives.html">初等函数的导数</a><span class="an-en" lang="en">Derivatives of elementary functions</span><code>thm.elementary-derivatives</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>在各自的定义域内：</p><div class="mx mx-d">$$(x^{n})' = n x^{n-1} \quad (n \in \mathbb{Z}), \qquad (\sqrt{x})' = \frac{1}{2\sqrt{x}} \quad (x &gt; 0),$$</div><div class="mx mx-d">$$(\sin x)' = \cos x, \qquad (\cos x)' = -\sin x,$$</div><div class="mx mx-d">$$(\exp x)' = \exp x, \qquad (\ln x)' = \frac{1}{x} \quad (x &gt; 0).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.power.html">整数幂</a> + <a href="../nodes/thm.derivative-rules.html">求导法则</a> + <a href="../nodes/thm.power-series-analytic.html">幂级数的逐项运算</a> + <a href="../nodes/def.log-function.html">对数函数与 e</a> <a class="pf" href="../proofs/imp.elementary-derivatives.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">15</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fermat.html">imp.fermat</a> <span class="pf-rel"><a href="../nodes/def.local-extremum.html">局部极值</a> <span class="op">+</span> <a href="../nodes/def.derivative.html">导数</a> <span class="op">⟹</span> <a href="../nodes/thm.fermat.html">Fermat 引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rolle.html">imp.rolle</a> <span class="pf-rel"><a href="../nodes/thm.fermat.html">Fermat 引理</a> <span class="op">+</span> <a href="../nodes/thm.evt.html">最值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.rolle.html">Rolle 中值定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.mvt.html">imp.mvt</a> <span class="pf-rel"><a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.cauchy-mvt.html">imp.cauchy-mvt</a> <span class="pf-rel"><a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.constant-derivative.html">imp.constant-derivative</a> <span class="pf-rel"><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">⟹</span> <a href="../nodes/cor.constant-iff-zero-derivative.html">导数为零 ⟺ 常函数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.derivative-monotone.html">imp.derivative-monotone</a> <span class="pf-rel"><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">⟹</span> <a href="../nodes/prop.derivative-monotone.html">导数符号 ⟹ 单调性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lhopital.html">imp.lhopital</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lhopital.html">L&#39;Hôpital 法则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.convex-criterion.html">imp.convex-criterion</a> <span class="pf-rel"><a href="../nodes/thm.mvt.html">Lagrange 中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.convex-criterion.html">凸性的导数判据</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.taylor.html">imp.taylor</a> <span class="pf-rel"><a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.taylor.html">Taylor 公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.taylor-peano.html">imp.taylor-peano</a> <span class="pf-rel"><a href="../nodes/thm.lhopital.html">L&#39;Hôpital 法则</a> <span class="op">⟹</span> <a href="../nodes/prop.taylor-peano.html">Taylor 公式（Peano 余项）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.differentiable-continuous.html">imp.differentiable-continuous</a> <span class="pf-rel"><a href="../nodes/def.derivative.html">导数</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">⟹</span> <a href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.derivative-rules.html">imp.derivative-rules</a> <span class="pf-rel"><a href="../nodes/def.derivative.html">导数</a> <span class="op">+</span> <a href="../nodes/prop.limit-arithmetic.html">极限的四则运算与保序性</a> <span class="op">+</span> <a href="../nodes/prop.differentiable-implies-continuous.html">可导 ⟹ 连续</a> <span class="op">⟹</span> <a href="../nodes/thm.derivative-rules.html">求导法则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.elementary-derivatives.html">imp.elementary-derivatives</a> <span class="pf-rel"><a href="../nodes/def.power.html">整数幂</a> <span class="op">+</span> <a href="../nodes/thm.derivative-rules.html">求导法则</a> <span class="op">+</span> <a href="../nodes/thm.power-series-analytic.html">幂级数的逐项运算</a> <span class="op">+</span> <a href="../nodes/def.log-function.html">对数函数与 e</a> <span class="op">⟹</span> <a href="../nodes/thm.elementary-derivatives.html">初等函数的导数</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-mvt-from-taylor.html">imp.derived-mvt-from-taylor</a> <span class="pf-rel"><a href="../nodes/thm.taylor.html">Taylor 公式</a> <span class="op">⟹</span> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-lagrange-mvt-from-cauchy.html">imp.derived-lagrange-mvt-from-cauchy</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.mvt.html">Lagrange 中值定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.continuity.html">← 连续与紧性</a><a href="./">目录 Atlas</a><a href="analysis.riemann.html">Riemann 积分 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

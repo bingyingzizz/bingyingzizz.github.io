@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>单调类定理 乘积测度由截口积分给出 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：单调类定理 + 截口可测 ⟹ 乘积测度由截口给出。① 先设 μ 、 ν 有限。 令 C = {E ∈ M ⊗ N : x ↦ ν(Ex) 可测, y ↦ μ(E^y) 可测, 且 μ×ν(E) = ∫ν(Ex)dμ = ∫μ(E^y)dν} 。 ② 矩形在 C 里。 若 E = A…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.product-sections.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini</a><span class="sep">›</span><span aria-current="page">imp.product-sections</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.product-sections</code></p>
+  <h1>单调类定理 <span class="mx">$\implies$</span> 乘积测度由截口积分给出</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.monotone-class.html">单调类定理</a> <span class="op">+</span> <a href="../nodes/prop.section-measurable.html">截口可测</a> <span class="op">⟹</span> <a href="../nodes/thm.product-measure-sections.html">乘积测度由截口给出</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.monotone-class.html">单调类定理</a> <span class="an-en" lang="en">Monotone class theorem</span> <code>thm.monotone-class</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{E} \subseteq \mathcal{P}(X)$</span> 且 <span class="mx">$\mathcal{E} \ne \emptyset$</span>。则</p><div class="mx mx-d">$$\mathcal{M}(\mathcal{E}) = \mathfrak{m}(\mathcal{E}) \iff \forall A \in \mathcal{E} : A^c \in \mathfrak{m}(\mathcal{E})\ \wedge\ \forall A, B \in \mathcal{E} : A \cup B \in \mathfrak{m}(\mathcal{E})$$</div></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.section-measurable.html">截口可测</a> <span class="an-en" lang="en">Sections of measurable sets and functions</span> <code>prop.section-measurable</code>
+  <div class="an-stm"><p><strong>(a)</strong> 若 <span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span>，则对一切 <span class="mx">$x \in X$</span> 有 <span class="mx">$E_x \in \mathcal{N}$</span>，对一切 <span class="mx">$y \in Y$</span> 有 <span class="mx">$E^y \in \mathcal{M}$</span>。</p><p><strong>(b)</strong> 若 <span class="mx">$f$</span> 是 <span class="mx">$\mathcal{M} \otimes  \mathcal{N}$</span>-可测的，则对一切 <span class="mx">$x$</span> 有 <span class="mx">$f_x$</span> 是 <span class="mx">$\mathcal{N}$</span>-可测的，对一切 <span class="mx">$y$</span> 有 <span class="mx">$f^y$</span> 是 <span class="mx">$\mathcal{M}$</span>-可测的。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.product-measure-sections.html">乘积测度由截口给出</a> <span class="an-en" lang="en">Product measure via sections</span> <code>thm.product-measure-sections</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span>、<span class="mx">$(Y, \mathcal{N}, \nu )$</span> 都是 <strong><span class="mx">$\sigma$</span>有限</strong>的，<span class="mx">$E \in \mathcal{M} \otimes  \mathcal{N}$</span>。则</p><ul><li><span class="mx">$x \mapsto \nu(E_x)$</span> 在 <span class="mx">$X$</span> 上可测；</li><li><span class="mx">$y \mapsto \mu(E^y)$</span> 在 <span class="mx">$Y$</span> 上可测；</li></ul><p>并且</p><div class="mx mx-d">$$\mu \times \nu(E) = \int_X \nu(E_x) d\mu(x) = \int_Y \mu(E^y) d\nu(y)$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① 先设 <span class="mx">$\mu$</span>、<span class="mx">$\nu$</span> 有限。</strong> 令 <span class="mx">$\mathcal{C} = \{E \in \mathcal{M} \otimes  \mathcal{N} : x \mapsto \nu(E_x)\text{ 可测}, y \mapsto \mu(E^y)\text{ 可测},\text{ 且} \mu\times\nu(E) = \int\nu(E_x)d\mu = \int\mu(E^y)d\nu\}$</span>。</p><p><strong>② 矩形在 <span class="mx">$\mathcal{C}$</span> 里。</strong> 若 <span class="mx">$E = A \times B$</span>，则 <span class="mx">$\nu(E_x) = \chi_A(x)\cdot\nu(B)$</span>，它是可测的（指示函数 <span class="mx">$\times$</span> 常数），且</p><div class="mx mx-d">$$\int \nu(E_x) d\mu(x) = \nu(B)\cdot\mu(A) = \mu \times \nu(A \times B)$$</div><p><strong>③ <span class="mx">$\mathcal{C}$</span> 对递增并封闭。</strong> 若 <span class="mx">$E_1 \subseteq E_2 \subseteq \cdots$</span> 都在 <span class="mx">$\mathcal{C}$</span> 中、<span class="mx">$E = \bigcup E_n$</span>：则 <span class="mx">$\nu((E_n)_x) \nearrow  \nu(E_x)$</span>（测度的下连续性），由 MCT 得 <span class="mx">$x \mapsto \nu(E_x)$</span> 可测且 <span class="mx">$\int\nu(E_x)d\mu = \lim \int\nu((E_n)_x)d\mu = \lim \mu\times\nu(E_n) = \mu\times\nu(E)$</span>。</p><p><strong>④ <span class="mx">$\mathcal{C}$</span> 对递减交封闭。</strong> 若 <span class="mx">$E_1 \supseteq E_2 \supseteq \cdots$</span>、<span class="mx">$E = \bigcap E_n$</span>：因为测度有限，可以用 DCT（控制函数是常数 <span class="mx">$\nu(Y) &lt; \infty$</span>）得到同样的等式。</p><p><strong>⑤ 用单调类定理。</strong> 由 ①②③④，<span class="mx">$\mathcal{C}$</span> 是含所有矩形的一个<strong>单调类</strong>。</p><p>矩形族生成的<strong>代数</strong>再由矩形构成，所以 <span class="mx">$\mathcal{C}$</span> 含这个代数；</p><p>由单调类定理，<span class="mx">$\mathfrak{m}(\text{代数}) = \mathcal{M}(\text{代数}) = \mathcal{M} \otimes  \mathcal{N}$</span>，于是 <span class="mx">$\mathcal{C} = \mathcal{M} \otimes \mathcal{N}$</span>。</p><p><strong>⑥ 推广到 <span class="mx">$\sigma$</span>有限。</strong> 取 <span class="mx">$X = \bigcup_i X_i$</span>、<span class="mx">$Y = \bigcup_i Y_i$</span>（各自测度有限），则 <span class="mx">$X \times Y = \bigcup_i (X_i \times Y_i)$</span>。</p><p>对每个 <span class="mx">$i$</span>，把 ⑤ 用在 <span class="mx">$E \cap (X_i \times Y_i)$</span> 上（这一步只用到<strong>有限</strong>测度）；</p><p>再把 <span class="mx">$i$</span> 加起来，用 MCT 对 <span class="mx">$i$</span> 求极限即可。</p><p>∎</p><p><span class="mx">$&gt;$</span> ⚠ <span class="mx">$\sigma$</span>有限正是在 ⑥ 用掉的：没有它，就没法把无穷测度的空间切成可数块有限块。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.product-sections">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.product-measure-sections.html#e-imp.product-sections">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.product-sections.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

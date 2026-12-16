@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.cech-properties · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Čech 函子 + Grothendieck 拓扑 + Čech 上同调 ⟹ Čech 函子的性质。证明。 记 H(T) := varinjlim(Xi→ X)checkH^0((Xi),T) ，其中 check…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.cech-properties.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.sheaf.html#proofs">层与拓扑</a><span class="sep">›</span><span aria-current="page">imp.cech-properties</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.cech-properties</code></p>
+  <h1><a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="op">+</span> <a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-properties.html">Čech 函子的性质</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="op">+</span> <a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="op">+</span> <a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.cech-properties.html">Čech 函子的性质</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-functor.html">Čech 函子</a> <span class="an-en" lang="en">Čech Functor</span> <code>def.cech-functor</code>
+  <div class="an-stm"><p>景 <span class="mx">$\mathcal{C}$</span> 上的 <strong>Čech 函子</strong> <span class="mx">$\widehat{H}$</span> 定义在预层上：</p><div class="mx mx-d">$$\widehat{H}(T)(X) \;:=\; \varinjlim_{R \in J(X)} \operatorname{Hom}(R, T)$$</div><p>（因为 <span class="mx">$J(X)$</span> 是滤子，这是一个<strong>滤过余极限</strong>。）由 <span class="mx">$h_{X} \in J(X)$</span> 与 <span class="mx">$\operatorname{Hom}(h_{X}, T) \cong T(X)$</span>，得到自然映射 <span class="mx">$T \to \widehat{H}(T)$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.grothendieck-topology.html">Grothendieck 拓扑</a> <span class="an-en" lang="en">Grothendieck Topology</span> <code>def.grothendieck-topology</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 上的 <strong>Grothendieck 拓扑</strong>是对每个 <span class="mx">$X$</span> 指定一族<strong>覆盖筛</strong> <span class="mx">$J(X)$</span>，满足：</p><ol><li value="1"><span class="mx">$h_{X} \in J(X)$</span>；</li><li value="2"><strong>拉回稳定</strong>：<span class="mx">$R \in J(X)$</span>、<span class="mx">$f : Y \to X$</span> <span class="mx">$\implies$</span> <span class="mx">$f^{*}(R) := R \times_{h_{X}} h_{Y} \in J(Y)$</span>；</li><li value="3"><strong>传递</strong>：<span class="mx">$R, R' \subseteq h_{X}$</span>，若 <span class="mx">$R' \in J(X)$</span> 且对每个 <span class="mx">$f \in R'(Y)$</span> 有 <span class="mx">$f^{*}(R) \in J(Y)$</span>，则 <span class="mx">$R \in J(X)$</span>。</li></ol><p>带 Grothendieck 拓扑的范畴叫 <strong>景</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.cech-cohomology.html">Čech 上同调</a> <span class="an-en" lang="en">Čech Cohomology</span> <code>def.cech-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔预层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它的第 <span class="mx">$n$</span> 个 <strong>Čech 上同调群</strong>是</p><div class="mx mx-d">$$\check{H}^{n}(X, M^{\bullet}) := \Gamma\bigl(X,\ \check{H}^{n}(M^{\bullet})\bigr).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.cech-properties.html">Čech 函子的性质</a> <span class="an-en" lang="en">Properties of the Čech Functor</span> <code>prop.cech-properties</code>
+  <div class="an-stm"><ol><li value="1"><span class="mx">$\widehat{H}$</span> <strong>左正合</strong>（保有限极限）；</li><li value="2"><span class="mx">$T$</span> 是预层 <span class="mx">$\implies$</span> <span class="mx">$\widehat{H}(T)$</span> <strong>分离</strong>；<span class="mx">$T$</span> 分离 <span class="mx">$\implies$</span> <span class="mx">$\widehat{H}(T)$</span> 是<strong>层</strong>；</li><li value="3"><span class="mx">$T$</span> 是分离的（层）<span class="mx">$\iff$</span> <span class="mx">$T \to \widehat{H}(T)$</span> 是单态射（同构）。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记 <span class="mx">$\widehat{H}(T) := \varinjlim_{(X_{i}\to X)}\check{H}^{0}\bigl((X_{i}),T\bigr)$</span>，其中 <span class="mx">$\check{H}^{0}$</span> 是 <span class="mx">$\prod_{i}T(X_{i}) \rightrightarrows \prod_{i,j}T(X_{i}\times_{X}X_{j})$</span> 的等化子。 <strong>1.（左正合）</strong> <span class="mx">$T \mapsto \check{H}^{0}((X_{i}),T)$</span> 只用到 <span class="mx">$T$</span> 的取值与拉回，是有限极限（积 + 等化子）的复合，故保有限极限；而 <span class="mx">$\mathbf{Set}$</span> 里的<strong>滤过余极限正合</strong>（与有限极限交换）✓。两者合起来给出 <span class="mx">$\widehat{H}$</span> 左正合 ✓。 <strong>2.（分离 / 层）</strong> <span class="mx">$\widehat{H}(T)(X)$</span> 的元素是「某个覆盖上的相容族」，两个元素相等 <span class="mx">$\iff$</span> 存在公共细化使它们在那上面一致（滤过性）。</p><p>于是：若它们在某个覆盖的每支上相等，则在该覆盖上就已经相等，故 <span class="mx">$\widehat{H}(T) \to \prod_{i}\widehat{H}(T)(X_{i})$</span> 单 —— 即 <span class="mx">$\widehat{H}(T)$</span> <strong>分离</strong> ✓。</p><p>进一步，若 <span class="mx">$T$</span> 分离，任何 <span class="mx">$\widehat{H}(T)$</span> 上的相容族可以逐层提升到 <span class="mx">$T$</span>（分离性保证提升唯一），从而粘成 <span class="mx">$\widehat{H}(T)$</span> 的一个元素，故 <span class="mx">$\widehat{H}(T)$</span> 是<strong>层</strong> ✓。 <strong>3.（与嵌入的关系）</strong> 由 <span class="mx">$\check{H}^{0}$</span> 是等化子，<span class="mx">$T(X) \to \widehat{H}(T)(X)$</span> 总是单 <span class="mx">$\iff$</span> 「<span class="mx">$T$</span> 上两个元素若在某个覆盖上一致则相等」，即 <span class="mx">$T$</span> 分离 ✓；</p><p>这个映射还是满的 <span class="mx">$\iff$</span> 每个相容族都能粘合，即 <span class="mx">$T$</span> 是层 ✓。</p><p>于是 <span class="mx">$T$</span> 分离 <span class="mx">$\iff T \to \widehat{H}(T)$</span> 单、<span class="mx">$T$</span> 是层 <span class="mx">$\iff$</span> 它是同构 ✓。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>补景与 Čech 上同调节点（层 19，等于目标 19）；证明用的余极限/正合性作为外部入口，不参与分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.cech-properties">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.cech-properties.html#e-imp.cech-properties">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.sheaf.html#proofs">层与拓扑 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.cech-properties.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

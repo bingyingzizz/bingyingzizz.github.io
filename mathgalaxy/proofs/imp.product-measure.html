@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>矩形上的预测度 Carathéodory 扩张得到乘积测度 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：预测度 + Carathéodory 定理 ⟹ 乘积测度。① μ0 是良定义的。 设 E 有两种矩形不交并的写法。把两边的矩形再交叉细分成最小的那些块（ Aj ∩ Ak' × Bj ∩ Bk' ）， μ0 的值不变 —— 因为 μ 、 ν 在各自那一侧都是有限可加的。 ② μ0 是…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.product-measure.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini</a><span class="sep">›</span><span aria-current="page">imp.product-measure</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.product-measure</code></p>
+  <h1>矩形上的预测度 <span class="mx">$\implies$</span> Carathéodory 扩张得到乘积测度</h1>
+  <p class="pf-rel big"><a href="../nodes/def.premeasure.html">预测度</a> <span class="op">+</span> <a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="op">⟹</span> <a href="../nodes/def.product-measure.html">乘积测度</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.premeasure.html">预测度</a> <span class="an-en" lang="en">Premeasure</span> <code>def.premeasure</code>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{M}$</span> 只是一个<strong>环</strong>（不必是 <span class="mx">$\sigma$</span>代数），而 <span class="mx">$\mu : \mathcal{M} \to [0, +\infty]$</span> 仍满足测度的两条：</p><div class="mx mx-d">$$\mu(\emptyset) = 0, \quad E_j \cap E_k = \emptyset\ (j \ne k),\ \bigcup_j E_j \in \mathcal{M} \implies \mu\Bigl(\bigcup_j E_j\Bigr) = \sum_j \mu(E_j)$$</div><p>则称 <span class="mx">$\mu$</span> 是 <span class="mx">$\mathcal{M}$</span> 上的<strong>预测度</strong>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="an-en" lang="en">Carathéodory's extension theorem</span> <code>thm.caratheodory</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的外测度，<span class="mx">$\mathcal{M}$</span> 是全体 <span class="mx">$\mu^{*}$</span>-可测集。则</p><ol><li value="1"><strong><span class="mx">$\mathcal{M}$</span> 是一个 <span class="mx">$\sigma$</span>代数</strong>；</li><li value="2"><strong><span class="mx">$\mu^*|_\mathcal{M}$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的一个测度</strong>（即 <span class="mx">$\mu^{*}$</span> 在 <span class="mx">$\mathcal{M}$</span> 上真的可加）；</li><li value="3">这个测度是<strong>完备</strong>的。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.product-measure.html">乘积测度</a> <span class="an-en" lang="en">Product measure</span> <code>def.product-measure</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M}, \mu )$</span> 与 <span class="mx">$(Y, \mathcal{N}, \nu )$</span> 是测度空间。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>① <span class="mx">$\mu_{0}$</span> 是良定义的。</strong> 设 <span class="mx">$E$</span> 有两种矩形不交并的写法。把两边的矩形再交叉细分成最小的那些块（<span class="mx">$A_j \cap A_k'$</span> <span class="mx">$\times$</span> <span class="mx">$B_j \cap B_k'$</span>），<span class="mx">$\mu_{0}$</span> 的值不变 —— 因为 <span class="mx">$\mu$</span>、<span class="mx">$\nu$</span> 在各自那一侧都是有限可加的。</p><p><strong>② <span class="mx">$\mu_{0}$</span> 是 <span class="mx">$\mathcal{A}$</span> 上的预测度。</strong> <span class="mx">$\mathcal{A} =$</span> 矩形的有限不交并，是代数（矩形的不交并再取差仍是有限个矩形块）。可数可加性由 <span class="mx">$\mu$</span>、<span class="mx">$\nu$</span> 各自的可数可加性得到：把可数个不交的矩形块按两个方向分别整理成不交并。</p><p><strong>③ 用 Carathéodory 扩张。</strong> 由「预测度 <span class="mx">$\to$</span> 外测度 <span class="mx">$\to$</span> 可测集 <span class="mx">$\to$</span> 扩张测度」那一整套：<span class="mx">$\mu_{0}$</span> 诱导出 <span class="mx">$X \times Y$</span> 上的外测度 <span class="mx">$\mu^{*}$</span>，全体 <span class="mx">$\mu^{*}$</span>-可测集构成 <span class="mx">$\sigma$</span>代数，<span class="mx">$\mu^{*}$</span> 在其上成为测度；</p><p>而代数 <span class="mx">$\mathcal{A}$</span> 中每个集合都是 <span class="mx">$\mu^{*}$</span>-可测的，且 <span class="mx">$\mu^{*}|_\mathcal{A} = \mu_{0}$</span>。</p><p><strong>④ 落到 <span class="mx">$\mathcal{M} \otimes \mathcal{N}$</span> 上。</strong> <span class="mx">$\mathcal{A}$</span> 含所有矩形，故 <span class="mx">$\mathcal{A}$</span> 生成 <span class="mx">$\mathcal{M} \otimes \mathcal{N} \subseteq (\mu^{*}$</span>-可测集)；</p><p>把 <span class="mx">$\mu^{*}$</span> 限制在 <span class="mx">$\mathcal{M} \otimes \mathcal{N}$</span> 上，就是所要的测度 <span class="mx">$\mu \times \nu$</span>，它在矩形上取值 <span class="mx">$\mu \times \nu(A \times B) = \mu(A) \nu(B)$</span>。</p><p>∎</p><p><span class="mx">$&gt;$</span> ⭐ 这一段没有任何新东西 —— 全是把「测度的构造」那个星团的机器搬过来用一次。这也正是那个星团存在的理由：<strong>它是所有具体测度的生产线</strong>。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.product-measure">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.product-measure.html#e-imp.product-measure">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.product.html#proofs">乘积测度与 Fubini 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.product-measure.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

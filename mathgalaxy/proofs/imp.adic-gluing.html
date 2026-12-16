@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>结构层 + 局部化的全忠实 -范畴粘合 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：adic 结构层是层 + 解析环的 base change ⟹ 导出范畴按无穷范畴粘合。⚠️ 先摆清这条边证的是什么（本图自查）：陈述（thm.adic-gluing）要的是 U ↦ D((OX(U),OX^+(U))■) 是 ∞ -范畴层（导出范畴的下降）；而下面的论证是普通（1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.adic-gluing.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analytic.adic.html#proofs">adic 空间</a><span class="sep">›</span><span aria-current="page">imp.adic-gluing</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.adic-gluing</code></p>
+  <h1>结构层 + 局部化的全忠实 <span class="mx">$\implies$</span> <span class="mx">$\infty$</span>-范畴粘合</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a> <span class="op">+</span> <a href="../nodes/prop.analytic-base-change.html">解析环的 base change</a> <span class="op">⟹</span> <a href="../nodes/thm.adic-gluing.html">导出范畴按无穷范畴粘合</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.adic-structure-sheaf.html">adic 结构层是层</a> <span class="an-en" lang="en">The adic structure sheaf is a sheaf</span> <code>thm.adic-structure-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$X = \operatorname{Spa}(A,A^+)$</span>。在有理开集上定义</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.analytic-base-change.html">解析环的 base change</a> <span class="an-en" lang="en">Base change for analytic rings</span> <code>prop.analytic-base-change</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : \mathcal{A} \to \mathcal{B}$</span> 是解析环之间的映射（即凝聚态环映射，且每个 <span class="mx">$\mathcal{B}[S]$</span> 作为 <span class="mx">$A$</span>-模落在 <span class="mx">$\operatorname{Mod}^{\mathrm{cond}}_{\mathcal{A}}$</span> 里）。则：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.adic-gluing.html">导出范畴按无穷范畴粘合</a> <span class="an-en" lang="en">Gluing derived categories via infinity categories</span> <code>thm.adic-gluing</code>
+  <div class="an-stm"><p>白话：<strong>在 adic 空间上，「层」这件事要按无穷范畴来做，不能按普通层（阿贝尔范畴）做</strong>。原因很具体：把「在每个仿射开集上给出的导出范畴」沿开集粘起来时，阿贝尔层面的基变换不保持正合，粘不上；只有把同伦也留住（<span class="mx">$\infty$</span>-范畴层）才能粘。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>⚠️ <strong>先摆清这条边证的是什么</strong>（本图自查）：<strong>陈述（<a class="pn-xlink" data-xlink="thm.adic-gluing" href="#" title="thm.adic-gluing">导出范畴按无穷范畴粘合</a>）要的是 <span class="mx">$U \mapsto D((\mathcal{O}_X(U),\mathcal{O}_X^+(U))_\blacksquare)$</span> 是 <span class="mx">$\infty$</span>-范畴层</strong>（导出范畴的下降）；而下面的论证是<strong>普通（1-范畴）层面</strong>的粘合 —— adic 空间的层性、全忠实、纤维积、覆盖细化。两者<strong>不是同一件事</strong>：从「仿射开集的导出范畴能粘」到「整个 <span class="mx">$X$</span> 上的 <span class="mx">$D$</span> 是 <span class="mx">$\infty$</span>-范畴层」，要额外做<strong>导出下降</strong>（把 Čech 神经每个交叠处的基变换换成导出张量，并证明那个 <span class="mx">$\infty$</span>-极限确实算作 <span class="mx">$D(\mathcal{O}_{X,\blacksquare})$</span>），这一步本图<strong>没有证</strong> —— 陈述所引的那条定理就是它，而本图手上没有那一节的原文。所以本边只算「几何侧的准备」，不是那条定理的证明。</p><p><strong>记号。</strong> <span class="mx">$\mathcal{C}$</span> = 离散 Huber 对构成的景，覆盖取「标准覆盖」；<span class="mx">$\operatorname{Spec}(A,A^+)$</span> 表示对应的 adic 谱。</p><p>函子 <span class="mx">$\Phi : X \mapsto (|X|, \mathcal{O}_X)$</span> 从离散 adic 空间到 <span class="mx">$\mathcal{C}$</span> 上的「空间」（局部模型层 + 环层）之范畴。</p><p><strong>第一步：<span class="mx">$\operatorname{Spec}$</span> 是层。</strong> 对标准覆盖 <span class="mx">$\{(A,A^+) \to (A_i,A_i^+)\}$</span>，<span class="mx">$\operatorname{Spec}$</span> 的粘合条件逐点验证：覆盖在拓扑空间层面是开覆盖，结构层由 <span class="mx">$A \to \varprojlim A_i$</span> 的完全性给出（Prop 10.1(a)）。</p><p><strong>第二步：全忠实。</strong> 对 adic 空间 <span class="mx">$X, Y$</span>，</p><div class="mx mx-d">$$\operatorname{Hom}(X,Y) \longrightarrow \operatorname{Hom}\big((|X|,\mathcal{O}_X), (|Y|,\mathcal{O}_Y)\big)$$</div><p>是双射（Prop 10.1(b)）。</p><p>化到 <span class="mx">$Y = \operatorname{Spec}(A,A^+)$</span> 仿射：一个「空间」映射 <span class="mx">$X \to \operatorname{Spec}(A,A^+)$</span> 等价于 Huber 对映射 <span class="mx">$(A,A^+) \to (\mathcal{O}_X(X), \mathcal{O}_X(X)^\circ)$</span> —— 由第一步的层性，<span class="mx">$\mathcal{O}_X(X)$</span> 上带自然的拓扑与整环，逐点取局部化即得 adic 空间映射。</p><p>反方向显然。</p><p>于是 <span class="mx">$\Phi$</span> 全忠实。</p><p><strong>第三步：仿射的纤维积。</strong> 对 Huber 对映射 <span class="mx">$A \to B$</span>、<span class="mx">$A \to C$</span>（<span class="mx">$A^+$</span> 的情形同），</p><div class="mx mx-d">$$\begin{aligned}
+&amp;\operatorname{Spec}(B,B^+) \times_{\operatorname{Spec}(A,A^+)} \operatorname{Spec}(C,C^+) \\
+&amp;\qquad \cong \operatorname{Spec}\big((B,B^+) \hat\otimes_{(A,A^+)} (C,C^+)\big),
+\end{aligned}$$</div><p>即基变换方块是笛卡尔方块（Prop 10.2）；其中 <span class="mx">$\hat\otimes$</span> 是 Huber 对的完备张量积。</p><p><strong>第四步：覆盖可细化。</strong> 任一 <span class="mx">$\mathcal{C}$</span> 的覆盖都能被标准覆盖细化（Lemma 10.4，Huber 的逼近论证）：把每个 <span class="mx">$A \to A_i$</span> 换成有理局部化 <span class="mx">$A \to A\langle T_1,\ldots,T_n\rangle/(\ldots)$</span> 的复合，用强 Noether 性与「开浸入的复合仍是开浸入」逐项对齐。</p><p><strong>第五步：范畴判据。</strong> 设 <span class="mx">$F$</span> 是 <span class="mx">$\mathcal{C}$</span> 上的层。<span class="mx">$F$</span> 落在 <span class="mx">$\Phi$</span> 的本质像中，当且仅当</p><ol><li value="1"><span class="mx">$F$</span> 有覆盖 <span class="mx">$\{F_i \to F\}$</span>，每个 <span class="mx">$F_i \cong \operatorname{Spec}(A_i,A_i^+)$</span>；</li><li value="2">对每个 <span class="mx">$i$</span>，<span class="mx">$F_i \times_F F_i$</span> 也是仿射的（<span class="mx">$\cong \operatorname{Spec}$</span> 的某个有理局部化），且两个投影是开浸入。</li></ol><p>（Prop 10.5 的一般判据；这里用在 <span class="mx">$\mathcal{C}$</span> 上。）条件 1 给出一族仿射；条件 2 保证胶合数据一致：由第三步，纤维积存在且仍是仿射；由第四步，可用标准覆盖细化；由第一步，胶合出的层与 <span class="mx">$\Phi$</span> 的像一致。</p><p><strong>第六步：构造逆函子。</strong> 给定满足 1、2 的 <span class="mx">$F$</span>，取所有 <span class="mx">$F_i \to F$</span>，按第四步把覆盖细化为标准覆盖，用第三步的笛卡尔方块作转移映射。</p><p>第五步的 2 保证 cocycle 条件；</p><p>第一步的层性保证粘合唯一。</p><p>所得 adic 空间 <span class="mx">$X$</span> 满足 <span class="mx">$\Phi(X) \cong F$</span>，且由第二步全忠实，<span class="mx">$X$</span> 在等价意义下唯一。</p><p>于是 <span class="mx">$\Phi$</span> 本质满，因而是范畴等价。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.adic-gluing">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.adic-gluing.html#e-imp.adic-gluing">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analytic.adic.html#proofs">adic 空间 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.adic-gluing.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

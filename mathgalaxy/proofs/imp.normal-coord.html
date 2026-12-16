@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.normal-coord · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：指数映射 ⟹ 法坐标的欧氏性。gij(p) = δij 就是 (dexpp)0 = id 在坐标下的写法：基向量 ei 被送到 ∂i|p 。 Γ^kij(p) = 0 。 TpS 中过原点的直线 t↦ tv 在 expp 下是测地线，其中 v = cosθ0 e1+sinθ0 e2…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.normal-coord.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.normal-coord</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.normal-coord</code></p>
+  <h1><a href="../nodes/def.exponential-map.html">指数映射</a> <span class="op">⟹</span> <a href="../nodes/lem.normal-coord-euclidean.html">法坐标的欧氏性</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.exponential-map.html">指数映射</a> <span class="op">⟹</span> <a href="../nodes/lem.normal-coord-euclidean.html">法坐标的欧氏性</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exponential-map.html">指数映射</a> <span class="an-en" lang="en">Exponential Map</span> <code>def.exponential-map</code>
+  <div class="an-stm"><p>白话：<strong>指数映射把「朝哪个方向走多远」变成「最后落在哪一点」</strong> —— 从一个切向量 <span class="mx">$v$</span> 出发、沿测地线走 <span class="mx">$1$</span> 秒，落点就是 <span class="mx">$\exp_{p}(v)$</span>。有了它，弯曲曲面在 <span class="mx">$p$</span> 附近就能用平面上的极坐标 <span class="mx">$(\rho,\theta)$</span> 记账。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.normal-coord-euclidean.html">法坐标的欧氏性</a> <span class="an-en" lang="en">Normal Coordinates Are Euclidean to First Order</span> <code>lem.normal-coord-euclidean</code>
+  <div class="an-stm"><p>设 <span class="mx">$(x^{1},x^{2})$</span> 是 <span class="mx">$p$</span> 处的法坐标。则在该点</p><div class="mx mx-d">$$g_{ij}(p) = \delta_{ij},\qquad \Gamma^{k}_{ij}(p) = 0,\qquad \partial_{k}g_{ij}(p) = 0 .$$</div><p>即：度量在<strong>任意一点</strong>都可以被坐标一阶拉直。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong><span class="mx">$g_{ij}(p) = \delta_{ij}$</span></strong> 就是 <span class="mx">$(\mathrm{d}\exp_{p})_{0} = \mathrm{id}$</span> 在坐标下的写法：基向量 <span class="mx">$e_{i}$</span> 被送到 <span class="mx">$\partial_{i}|_{p}$</span>。 <strong><span class="mx">$\Gamma^{k}_{ij}(p) = 0$</span>。</strong> <span class="mx">$T_{p}S$</span> 中过原点的直线 <span class="mx">$t\mapsto tv$</span> 在 <span class="mx">$\exp_{p}$</span> 下是测地线，其中 <span class="mx">$v = \cos\theta_{0}\,e_{1}+\sin\theta_{0}\,e_{2}$</span>。</p><p>它在法坐标下的分量就是 <span class="mx">$x^{k}(t) = tv^{k}$</span>，于是 <span class="mx">$\dot x^{i} = v^{i}$</span>、<span class="mx">$\ddot x^{k} = 0$</span>。</p><p>代入测地线方程得</p><div class="mx mx-d">$$\Gamma^{k}_{ij}(p)v^{i}v^{j} = 0,$$</div><p>对一切方向 <span class="mx">$v$</span> 都要成立。 把 <span class="mx">$v$</span> 换成 <span class="mx">$v+w$</span> 再与 <span class="mx">$v$</span>、<span class="mx">$w$</span> 两式相减，得 <span class="mx">$\Gamma^{k}_{ij}(p)(v^{i}w^{j}+w^{i}v^{j}) = 0$</span>；任取单位方向即得 <span class="mx">$\Gamma^{k}_{ij}(p)+\Gamma^{k}_{ji}(p) = 0$</span>，也就是说 <span class="mx">$\Gamma^{k}_{ij}(p)$</span> 的对称部分为零。</p><p>而 <span class="mx">$\Gamma^{k}_{ij}$</span> 本来就关于 <span class="mx">$i,j$</span> 对称（无挠），故 <span class="mx">$\Gamma^{k}_{ij}(p) = 0$</span>。 <strong><span class="mx">$\partial_{k}g_{ij}(p) = 0$</span>。</strong></p><div class="mx mx-d">$$\partial_{k}g_{ij} = \langle \nabla_{\partial_{k}}\partial_{i},\partial_{j}\rangle+\langle \partial_{i},\nabla_{\partial_{k}}\partial_{j}\rangle = \Gamma^{\ell}_{ki}g_{\ell j}+\Gamma^{\ell}_{kj}g_{i\ell},$$</div><p>在 <span class="mx">$p$</span> 处两个 <span class="mx">$\Gamma$</span> 都为零，右端为零。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.normal-coord">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.normal-coord-euclidean.html#e-imp.normal-coord">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.normal-coord.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

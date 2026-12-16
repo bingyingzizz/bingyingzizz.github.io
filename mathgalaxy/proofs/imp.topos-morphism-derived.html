@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.topos-morphism-derived · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：拓扑斯 + 层 + 右导出函子 + 层上同调 ⟹ 拓扑斯态射的导出函子。证明。 记 f = (f^-1 ⊣ f) ，并把 f^-1 、 f 在预层上的版本记作 f^-1 、 f 。两个关键事实： f^-1 与层化都是正合的（拓扑斯态射的定义要求 f^-1 正合；层化左正合且右正合…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.topos-morphism-derived.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheafcoh.html#proofs">层上同调</a><span class="sep">›</span><span aria-current="page">imp.topos-morphism-derived</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.topos-morphism-derived</code></p>
+  <h1><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-morphism-derived.html">拓扑斯态射的导出函子</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.topos.html">拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.sheaf.html">层</a> <span class="op">+</span> <a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="op">+</span> <a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.topos-morphism-derived.html">拓扑斯态射的导出函子</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.topos.html">拓扑斯</a> <span class="an-en" lang="en">Topos</span> <code>def.topos</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{T}$</span> 叫<strong>拓扑斯</strong>，如果</p><ol><li value="1">存在一个<strong>小</strong>的生成元集；</li><li value="2">有限极限存在；</li><li value="3">余积存在，并且是不交的、万有的（等价地说：所有余极限存在）；</li><li value="4">等价关系是有效的且万有的。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sheaf.html">层</a> <span class="an-en" lang="en">Sheaf</span> <code>def.sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是景，<span class="mx">$F : \mathcal{C}^{\mathrm{op}} \to \mathbf{Set}$</span> 是预层。</p><ul><li><span class="mx">$F$</span> 叫<strong>分离的</strong>，如果对每个 <span class="mx">$X$</span> 与每个 <span class="mx">$R \in J(X)$</span>，限制映射</li></ul><div class="mx mx-d">$$\operatorname{Hom}(h_{X}, F) \longrightarrow \operatorname{Hom}(R, F)$$</div><p>是<strong>单射</strong>；</p><ul><li><span class="mx">$F$</span> 叫<strong>层</strong>，如果这个映射是<strong>双射</strong>。</li></ul></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.right-derived-functor.html">右导出函子</a> <span class="an-en" lang="en">Right derived functor</span> <code>def.right-derived-functor</code>
+  <div class="an-stm"><p>设 <span class="mx">$F : \mathcal{A} \to \mathcal{A}'$</span> 是<strong>加法函子</strong>、<span class="mx">$\mathcal{A}$</span> 有足够多内射对象。<span class="mx">$F$</span> 的<strong>右导出函子</strong> <span class="mx">$RF$</span> 是（在同构意义下唯一的）使下图交换的函子</p><div class="mx mx-d">$$\begin{array}{ccc} K^{+}(\mathcal{A}) &amp; \xrightarrow{\;F\;} &amp; K^{+}(\mathcal{A}') \\[2pt] \big\downarrow &amp; &amp; \\[2pt] K^{+}(\mathcal{I}) &amp; \xrightarrow[\;RF\;]{} &amp; \end{array}$$</div><p>其中竖直箭头表示把对象<strong>换成内射复形</strong>（取内射消解）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sheaf-cohomology.html">层上同调</a> <span class="an-en" lang="en">Sheaf cohomology</span> <code>def.sheaf-cohomology</code>
+  <div class="an-stm"><p>设 <span class="mx">$M^{\bullet}$</span> 是景 <span class="mx">$\mathcal{C}$</span> 上的<strong>阿贝尔层复形</strong>，<span class="mx">$X \in \mathcal{C}$</span>。它在 <span class="mx">$X$</span> 上的<strong>第 <span class="mx">$n$</span> 个上同调群</strong>是</p><div class="mx mx-d">$$H^{n}(X, M^{\bullet}) := R^{n}\Gamma(X, M^{\bullet}),$$</div><p>其中 <span class="mx">$\Gamma(X, -)$</span> 是 <span class="mx">$X$</span> 处的<strong>截面函子</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.topos-morphism-derived.html">拓扑斯态射的导出函子</a> <span class="an-en" lang="en">Derived Functors of a Topos Morphism</span> <code>prop.topos-morphism-derived</code>
+  <div class="an-stm"><p>若 <span class="mx">$f : \mathcal{T} \to \mathcal{T}'$</span> 是<strong>拓扑斯的态射</strong>，则 <span class="mx">$R^{n}f_{*}M$</span> 是预层 <span class="mx">$X' \mapsto H^{n}\bigl(f^{-1}(X'),\ M\bigr)$</span> 所<strong>层化</strong>得到的层。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 记 <span class="mx">$f = (f^{-1} \dashv f_{*})$</span>，并把 <span class="mx">$f^{-1}$</span>、<span class="mx">$f_{*}$</span> 在<strong>预层</strong>上的版本记作 <span class="mx">$\hat{f}^{-1}$</span>、<span class="mx">$\hat{f}_{*}$</span>。两个关键事实：</p><ul><li><span class="mx">$f^{-1}$</span> 与<strong>层化</strong>都是正合的（拓扑斯态射的定义要求 <span class="mx">$f^{-1}$</span> 正合；层化左正合且右正合，因为它是伴随）。</li><li><span class="mx">$f_{*} = \sharp \circ \hat{f}_{*}$</span>（先按预层推，再层化）。</li></ul><p>于是 <span class="mx">$R f_{*} = \sharp \circ \hat{f}_{*} \circ R H$</span>（记 <span class="mx">$H$</span> 为「把层看成预层」，它是左正合且正合的嵌入）。取第 <span class="mx">$n$</span> 阶：<strong><span class="mx">$R^{n}f_{*}M$</span> 就是预层 <span class="mx">$\hat{f}_{*}H^{n}(M)$</span> 的层化</strong>。 最后认这个预层：由伴随 <span class="mx">$f^{-1} \dashv \hat{f}_{*}$</span>，对每个 <span class="mx">$X' \in \mathcal{T}'$</span></p><div class="mx mx-d">$$\bigl(\hat{f}_{*}H^{n}(M)\bigr)(X') = H^{n}(M)\bigl(f^{-1}(X')\bigr) = H^{n}\bigl(f^{-1}(X'),\ M\bigr).$$</div><p>两边一合就是要证的。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.topos-morphism-derived">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.topos-morphism-derived.html#e-imp.topos-morphism-derived">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheafcoh.html#proofs">层上同调 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.topos-morphism-derived.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

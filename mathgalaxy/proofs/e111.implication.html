@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同伦的定义就是这里要用的那条形变 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：同伦 ⟹ 同伦不变性。由 def.homotopy， f ≃ g 指存在连续 F : X × [0,1] → Y 使 F(·, 0) = f 、 F(·, 1) = g 。 这条 F 同时是「棱柱」的原料： F ∘ (σ × id) 把 Δ^n × [0,1] 送进 Y ，于是任何…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e111.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.homology.html#proofs">同调群</a><span class="sep">›</span><span aria-current="page">e111.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e111.implication</code></p>
+  <h1>同伦的定义就是这里要用的那条形变</h1>
+  <p class="pf-rel big"><a href="../nodes/def.homotopy.html">同伦</a> <span class="op">⟹</span> <a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.homotopy.html">同伦</a> <span class="an-en" lang="en">Homotopy</span> <code>def.homotopy</code>
+  <div class="an-stm"><p>复形态射 <span class="mx">$f, g : K \to L$</span> 叫<strong>同伦的</strong>，如果存在一族态射</p><div class="mx mx-d">$$s^{n} : K^{n} \longrightarrow L^{n-1}$$</div><p>使得对每个 <span class="mx">$n$</span>，</p><div class="mx mx-d">$$f^{n} - g^{n} \;=\; s^{n+1} \circ d_{K}^{n} + d_{L}^{n-1} \circ s^{n}$$</div><p>记 <span class="mx">$f \sim g$</span>，<span class="mx">$s$</span> 叫一个<strong>同伦</strong>。与 <span class="mx">$0$</span> 同伦的态射叫<strong>零伦的</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a> <span class="an-en" lang="en">Homotopy invariance</span> <code>thm.homotopy-invariance</code>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y$</span> 是拓扑空间，<span class="mx">$f, g : X \to Y$</span> 连续且<strong>同伦</strong>：存在连续 <span class="mx">$F : X \times [0,1] \to Y$</span> 使 <span class="mx">$F(\cdot, 0) = f$</span>、<span class="mx">$F(\cdot, 1) = g$</span>。则对每个 <span class="mx">$n$</span>，</p><div class="mx mx-d">$$f_{*} = g_{*} : H_{n}(X) \to H_{n}(Y).$$</div><p>推论：同伦等价的空间有同构的同调群（同调是<strong>同伦不变量</strong>）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>由 <a class="pn-xlink" data-xlink="def.homotopy" href="#" title="def.homotopy">同伦</a>，<span class="mx">$f \simeq g$</span> 指存在连续 <span class="mx">$F : X \times [0,1] \to Y$</span> 使 <span class="mx">$F(\cdot, 0) = f$</span>、<span class="mx">$F(\cdot, 1) = g$</span>。</p><p>这条 <span class="mx">$F$</span> 同时是「棱柱」的原料：<span class="mx">$F \circ (\sigma \times \mathrm{id})$</span> 把 <span class="mx">$\Delta^{n} \times [0,1]$</span> 送进 <span class="mx">$Y$</span>，于是任何能把乘积剖分成单形的构造都能用。（这正是为什么同调要比同伦群好算：同伦群没有这种「线性」的搬运。）∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>同伦给形变，链同伦给代数：<span class="mx">$F$</span> 就是那根桥。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e111.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.homotopy-invariance.html#e-e111.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.homology.html#proofs">同调群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e111.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

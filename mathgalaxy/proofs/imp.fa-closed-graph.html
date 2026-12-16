@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逆算子定理 闭图像定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：逆算子定理 ⟹ 闭图像定理。G(u) ⊆ E × F 是闭子空间， E × F 按 |(x,y)| = |x| + |y| 是 Banach，故 G(u) 是 Banach 空间。 两个投影 π1(x, u(x)) = x 、 π2(x, u(x)) = u(x) 都有界。 π1…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-closed-graph.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">imp.fa-closed-graph</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-closed-graph</code></p>
+  <h1>逆算子定理 <span class="mx">$\implies$</span> 闭图像定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.bounded-inverse.html">逆算子定理</a> <span class="op">⟹</span> <a href="../nodes/thm.closed-graph.html">闭图像定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.bounded-inverse.html">逆算子定理</a> <span class="an-en" lang="en">Bounded inverse theorem</span> <code>thm.bounded-inverse</code>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是 Banach 空间，<span class="mx">$u \in B(E, F)$</span> 是<strong>双射</strong>。则 <span class="mx">$u^{-1} : F \to E$</span> 也是有界线性算子，即 <span class="mx">$u$</span> 是同胚。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.closed-graph.html">闭图像定理</a> <span class="an-en" lang="en">Closed graph theorem</span> <code>thm.closed-graph</code>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是 Banach 空间，<span class="mx">$u : E \to F$</span> 线性。若 <span class="mx">$u$</span> 的图像</p><div class="mx mx-d">$$G(u) := \{(x, u(x)) : x \in E\}$$</div><p>在乘积空间 <span class="mx">$E \times F$</span> 中<strong>闭</strong>，则 <span class="mx">$u$</span> 有界（从而连续）。 把乘积拓扑的收敛展开，判据就是一句话：对任意序列 <span class="mx">$x_n \to x$</span>，若 <span class="mx">$u(x_n) \to y$</span>，则必有 <span class="mx">$y = u(x)$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$G(u) \subseteq E \times F$</span> 是闭子空间，<span class="mx">$E \times F$</span> 按 <span class="mx">$\|(x,y)\| = \|x\| + \|y\|$</span> 是 Banach，故 <span class="mx">$G(u)$</span> 是 Banach 空间。 两个投影 <span class="mx">$\pi_1(x, u(x)) = x$</span>、<span class="mx">$\pi_2(x, u(x)) = u(x)$</span> 都有界。</p><p><span class="mx">$\pi_1$</span> 是双射（满射显然；单射：<span class="mx">$\pi_1(x, u(x)) = 0 \implies x = 0$</span>），故由逆算子定理 <span class="mx">$\pi_1^{-1} : E \to G(u)$</span> 有界。</p><p>于是 <span class="mx">$u = \pi_2 \circ \pi_1^{-1}$</span> 有界，<span class="mx">$\|u\| \le \|\pi_2\|\,\|\pi_1^{-1}\|$</span>。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>思路极干净：把「<span class="mx">$u$</span> 的图像」当成空间，把「<span class="mx">$u$</span> 有界」化成「<span class="mx">$G(u)$</span> 上的投影有界」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-closed-graph">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.closed-graph.html#e-imp.fa-closed-graph">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-closed-graph.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

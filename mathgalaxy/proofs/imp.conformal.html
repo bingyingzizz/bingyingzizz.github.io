@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cauchy–Riemann 方程 保角性即全纯且导数非零 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Cauchy–Riemann 方程 + 全纯函数 ⟹ 保角性。(i) 全纯 + 导数非零推出保角。 设 γ1, γ2 是过 z0 的两条光滑曲线，切向量 γ1'(0), γ2'(0) 都非零。由复可微， (f ∘ γj)'(0) = f'(z0) γj'(0). 两式相除（ f'(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.conformal.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">imp.conformal</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.conformal</code></p>
+  <h1>Cauchy–Riemann 方程 <span class="mx">$\implies$</span> 保角性即全纯且导数非零</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="op">+</span> <a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">⟹</span> <a href="../nodes/prop.conformal-iff.html">保角性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="an-en" lang="en">Cauchy–Riemann Equations</span> <code>thm.cauchy-riemann</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$f = u + iv$</span> 复可微，当且仅当它实可微、且两个偏导满足一对很具体的方程 —— 「二维的极限条件」被两个一维方程完全替代。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="an-en" lang="en">Holomorphic Function</span> <code>def.holomorphic</code>
+  <div class="an-stm"><p><strong>白话</strong>：复可微就是「差商在复意义下收敛」—— <span class="mx">$h$</span> 可以从<strong>任何方向、任何方式</strong>趋于 <span class="mx">$0$</span>，但差商必须落到同一个复数。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.conformal-iff.html">保角性</a> <span class="an-en" lang="en">Nonvanishing Derivative and Conformality</span> <code>prop.conformal-iff</code>
+  <div class="an-stm"><p><strong>白话</strong>：全纯函数在导数不为零的地方「保角」—— 两条曲线在那里相交的角度，像里还是同样的角度；反过来，实可微又保角的映射一定是全纯的。</p><p><strong>(i)</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 的邻域内全纯且 <span class="mx">$f'(z_0) \ne 0$</span>。则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 处<strong>保角</strong>：任意两条过 <span class="mx">$z_0$</span> 且<strong>在 <span class="mx">$z_0$</span> 处速度非零</strong>的光滑曲线，其像曲线在 <span class="mx">$f(z_0)$</span> 处的夹角与原来<strong>大小相同、方向相同</strong>。（⚠「速度非零」不能省：<span class="mx">$\gamma_{1}(t) = t^{2}$</span>、<span class="mx">$\gamma_{2}(t) = i t^{2}$</span> 在 <span class="mx">$t = 0$</span> 处切向不存在，夹角无从谈起。）</p><p><strong>(ii)</strong> 反之，若 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 实可微、在 <span class="mx">$z_0$</span> 处保角（保向），则 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 满足 Cauchy–Riemann 方程，从而复可微。</p><p>因此<strong>共形映射 = 全纯且导数处处非零</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>(i) 全纯 + 导数非零推出保角。</strong> 设 <span class="mx">$\gamma_1, \gamma_2$</span> 是过 <span class="mx">$z_0$</span> 的两条光滑曲线，切向量 <span class="mx">$\gamma_1'(0), \gamma_2'(0)$</span> 都非零。由复可微，</p><div class="mx mx-d">$$(f \circ \gamma_j)'(0) = f'(z_0)\,\gamma_j'(0).$$</div><p>两式相除（<span class="mx">$f'(z_0) \ne 0$</span>）：</p><div class="mx mx-d">$$\frac{(f \circ \gamma_1)'(0)}{(f \circ \gamma_2)'(0)} = \frac{\gamma_1'(0)}{\gamma_2'(0)}.$$</div><p>两个复数的商相等，当且仅当它们相差一个正实数倍；而商的辐角就是两切向量的夹角。所以像曲线的夹角与原来<strong>大小和方向都相同</strong> —— 保角。</p><p><strong>(ii) 保角推出 CR。</strong> 设 <span class="mx">$f$</span> 在 <span class="mx">$z_0$</span> 实可微，增量映射是实线性的 <span class="mx">$T(\Delta z) = A\Delta z + B\overline{\Delta z}$</span>。</p><p><span class="mx">$T$</span> 保持（有向）夹角，等价于 <span class="mx">$T$</span> 是「乘一个非零复数」，即 <span class="mx">$B = 0$</span>。</p><p>若 <span class="mx">$B \ne 0$</span>，<span class="mx">$T$</span> 会把圆映成椭圆，两条互相垂直的直径像的长度比不再是 <span class="mx">$1$</span>，夹角也会变。</p><p>而 <span class="mx">$B = \partial f/\partial \bar z(z_0) = 0$</span> 正是 CR 方程。</p><p><strong>(iii) 反例。</strong> <span class="mx">$f(z) = z^2$</span> 在 <span class="mx">$0$</span> 处：<span class="mx">$f'(0) = 0$</span>，取过 <span class="mx">$0$</span> 的两条射线 <span class="mx">$\arg z = 0$</span> 与 <span class="mx">$\arg z = \pi/4$</span>，像的辐角变成 <span class="mx">$0$</span> 与 <span class="mx">$\pi/2$</span> —— 夹角从 <span class="mx">$\pi/4$</span> 变成 <span class="mx">$\pi/2$</span>，<strong>加倍</strong>。</p><p><span class="mx">$f(z) = \bar z$</span> 保角但把定向翻过来（<span class="mx">$\partial f/\partial \bar z = 1 \ne 0$</span>），所以不在「保向」含义的保角范围内。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.conformal">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.conformal-iff.html#e-imp.conformal">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.conformal.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>换元公式与链式法则 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：积分给出绝对连续测度 + 何时两个函数积分处处相同 ⟹ Radon–Nikodym 导数的链式法则。设 ν ≪ μ ≪ λ 。 (a) 换元公式 ∫ g dν = ∫ g (dν)/(dμ) dμ 。 分四步爬： · g = χE ：左边是 ν(E) = ∫E (dν)/(dμ)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.rn-chain-rule.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.signed.html#proofs">符号测度与分解</a><span class="sep">›</span><span aria-current="page">imp.rn-chain-rule</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.rn-chain-rule</code></p>
+  <h1>换元公式与链式法则</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.integral-gives-ac.html">积分给出绝对连续测度</a> <span class="op">+</span> <a href="../nodes/prop.integrals-equal-iff.html">何时两个函数积分处处相同</a> <span class="op">⟹</span> <a href="../nodes/prop.rn-chain-rule.html">Radon–Nikodym 导数的链式法则</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integral-gives-ac.html">积分给出绝对连续测度</a> <span class="an-en" lang="en">The integral gives an absolutely continuous measure</span> <code>prop.integral-gives-ac</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu$</span> 是测度，<span class="mx">$f$</span> 是广义 <span class="mx">$\mu$</span>可积函数，定义</p><div class="mx mx-d">$$\nu(E) := \int_E f d\mu$$</div><p>则 <span class="mx">$\nu$</span> 是符号测度，且 <span class="mx">$\nu \ll  \mu$</span>。并且</p><p><span class="mx">$\nu$</span> <strong>有限</strong> <span class="mx">$\iff f \in L^1(\mu)$</span></p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.integrals-equal-iff.html">何时两个函数积分处处相同</a> <span class="an-en" lang="en">When two functions have equal integrals everywhere</span> <code>prop.integrals-equal-iff</code>
+  <div class="an-stm"><p>设 <span class="mx">$f, g \in L^1(\mu)$</span>。则下列三条等价：</p><div class="mx mx-d">$$\int_E f d\mu = \int_E g d\mu\quad  \forall E \in \mathcal{M}; $$</div><div class="mx mx-d">$$\int |f - g| d\mu = 0; $$</div><div class="mx mx-d">$$f = g\quad  \mu-\text{a.e.}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.rn-chain-rule.html">Radon–Nikodym 导数的链式法则</a> <span class="an-en" lang="en">Chain rule for Radon–Nikodym derivatives</span> <code>prop.rn-chain-rule</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <span class="mx">$\sigma$</span>有限符号测度、<span class="mx">$\mu$</span> 与 <span class="mx">$\lambda$</span> 是 <span class="mx">$\sigma$</span>有限测度，且</p><div class="mx mx-d">$$\nu \ll  \mu, \quad  \mu \ll  \lambda$$</div><p><strong>(a)</strong> 若 <span class="mx">$g \in L^1(\nu)$</span>，则 <span class="mx">$g \frac{d\nu}{d\mu} \in L^1(\mu)$</span>，且</p><div class="mx mx-d">$$\int g d\nu = \int g \frac{d\nu}{d\mu} d\mu$$</div><p><strong>(b)</strong> 此时 <span class="mx">$\nu \ll  \lambda$</span>，且<strong>链式法则</strong>成立：</p><div class="mx mx-d">$$\frac{d\nu}{d\lambda} = \frac{d\nu}{d\mu} \cdot \frac{d\mu}{d\lambda}\quad  (\lambda-\text{a.e.})$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\nu \ll  \mu \ll  \lambda$</span>。</p><p><strong>(a) 换元公式 <span class="mx">$\int g d\nu = \int g \frac{d\nu}{d\mu} d\mu$</span>。</strong> 分四步爬：</p><p><span class="mx">$\cdot$</span> <span class="mx">$g = \chi_E$</span>：左边是 <span class="mx">$\nu(E) = \int_E \frac{d\nu}{d\mu} d\mu$</span>（这正是 RN 定理的内容），右边同； <span class="mx">$\cdot g$</span> 是简单函数：由线性； <span class="mx">$\cdot$</span> <span class="mx">$g \in L^+$</span>：取简单函数列 <span class="mx">$g_n \uparrow  g$</span>，两边各用一次 MCT； <span class="mx">$\cdot$</span> <span class="mx">$g \in L^1(\nu)$</span>：拆正负部。</p><p><strong>(b) 链式法则。</strong> 对任意可测 <span class="mx">$E$</span>，用 (a) 两次：</p><div class="mx mx-d">$$\nu(E) = \int_E \frac{d\nu}{d\mu} d\mu = \int_E \frac{d\nu}{d\mu} \cdot \frac{d\mu}{d\lambda} d\lambda$$</div><p>另一方面又有 <span class="mx">$\nu(E) = \int_E \frac{d\nu}{d\lambda} d\lambda$</span>（因为 <span class="mx">$\nu \ll \lambda$</span>）。两式对<strong>一切</strong> <span class="mx">$E$</span> 相等，由「用积分识别函数」，两个密度 <span class="mx">$\lambda -\text{a.e.}$</span> 相等：</p><div class="mx mx-d">$$\frac{d\nu}{d\lambda} = \frac{d\nu}{d\mu} \cdot \frac{d\mu}{d\lambda}\quad  \lambda-\text{a.e.}$$</div><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.rn-chain-rule">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.rn-chain-rule.html#e-imp.rn-chain-rule">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.signed.html#proofs">符号测度与分解 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.rn-chain-rule.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

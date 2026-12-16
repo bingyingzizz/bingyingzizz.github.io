@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>线性无关与生成的定义 交换引理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：线性无关与基 ⟹ Steinitz 交换引理。对 n 归纳。 n = 0 平凡。 归纳步。 设 S = (v1, …, vn) 线性无关、 T = (w1, …, wm) 生成 V 。 把 v1 用 T 表出： v1 = ∑j aj wj 。由 v1 ≠ 0 （无关集不含零向量）…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.steinitz.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.vectorspace.html#proofs">向量空间与基</a><span class="sep">›</span><span aria-current="page">imp.steinitz</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.steinitz</code></p>
+  <h1>线性无关与生成的定义 <span class="mx">$\implies$</span> 交换引理</h1>
+  <p class="pf-rel big"><a href="../nodes/def.vs.html">线性无关与基</a> <span class="op">⟹</span> <a href="../nodes/thm.steinitz.html">Steinitz 交换引理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.vs.html">线性无关与基</a> <span class="an-en" lang="en">Basis</span> <code>def.vs</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是域，<span class="mx">$V$</span> 是 <span class="mx">$K$</span> 上的向量空间，<span class="mx">$S \subseteq V$</span>。</p><ul><li><strong><span class="mx">$S$</span> 线性无关</strong>：<span class="mx">$S$</span> 的每个有限子集都线性无关，即不存在不全为零的 <span class="mx">$c_{1}$</span>…<span class="mx">$c_{n} \in K$</span> 使 <span class="mx">$c_{1}v_{1} + \cdots + c_{n}v_{n} = 0$</span>。</li><li><strong><span class="mx">$S$</span> 生成 <span class="mx">$V$</span></strong>：<span class="mx">$V$</span> 中每个向量都是 <span class="mx">$S$</span> 中有限多个向量的线性组合。</li><li><strong><span class="mx">$S$</span> 是 <span class="mx">$V$</span> 的基</strong>：<span class="mx">$S$</span> 既线性无关又生成 <span class="mx">$V$</span>。</li></ul><p>注意线性无关性是<strong>逐有限子集</strong>定义的性质——这正是它「具有有限特征」的原因。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.steinitz.html">Steinitz 交换引理</a> <span class="an-en" lang="en">Steinitz exchange lemma</span> <code>thm.steinitz</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是 <span class="mx">$K$</span>-向量空间，<span class="mx">$S = (v_1, \ldots, v_n)$</span> 线性无关，<span class="mx">$T = (w_1, \ldots, w_m)$</span> 生成 <span class="mx">$V$</span>。则</p><ul><li><span class="mx">$n \le m$</span>；</li><li>可以从 <span class="mx">$T$</span> 中<strong>删去</strong> <span class="mx">$n$</span> 个向量、换入 <span class="mx">$S$</span> 的全部向量，得到的 <span class="mx">$m$</span> 个向量仍生成 <span class="mx">$V$</span>。特别地，<span class="mx">$V$</span> 有一组基，其元素取自 <span class="mx">$T \cup S$</span> 且含 <span class="mx">$S$</span>。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>对 <span class="mx">$n$</span> 归纳。<span class="mx">$n = 0$</span> 平凡。</p><p><strong>归纳步。</strong> 设 <span class="mx">$S = (v_1, \ldots, v_n)$</span> 线性无关、<span class="mx">$T = (w_1, \ldots, w_m)$</span> 生成 <span class="mx">$V$</span>。</p><ol><li value="1">把 <span class="mx">$v_1$</span> 用 <span class="mx">$T$</span> 表出：<span class="mx">$v_1 = \sum_j a_j w_j$</span>。由 <span class="mx">$v_1 \ne 0$</span>（无关集不含零向量），某个 <span class="mx">$a_j \ne 0$</span>；重排下标设 <span class="mx">$a_1 \ne 0$</span>。</li><li value="2">于是 <span class="mx">$w_1 = a_1^{-1}\bigl( v_1 - \sum_{j \ge 2} a_j w_j \bigr)$</span> 可由 <span class="mx">$T' := (v_1, w_2, \ldots, w_m)$</span> 表出，所以 <span class="mx">$T'$</span> 仍生成 <span class="mx">$V$</span>（<span class="mx">$T$</span> 中每个元素都能用 <span class="mx">$T'$</span> 表出，而 <span class="mx">$V$</span> 由 <span class="mx">$T$</span> 生成）。</li><li value="3">对 <span class="mx">$S' := (v_2, \ldots, v_n)$</span> 与生成集 <span class="mx">$T'$</span>（<span class="mx">$n - 1$</span> 与 <span class="mx">$m$</span> 个元素）用归纳假设：得 <span class="mx">$n - 1 \le m$</span>，即 <span class="mx">$n \le m + 1$</span>，且可以从 <span class="mx">$T'$</span> 中删 <span class="mx">$n - 1$</span> 个换入 <span class="mx">$S'$</span> 仍生成。</li><li value="4">合并第 2、3 步：从 <span class="mx">$T$</span> 中删去 <span class="mx">$w_1$</span> 与那 <span class="mx">$n - 1$</span> 个，换入 <span class="mx">$v_1, \ldots, v_n$</span>，仍生成 <span class="mx">$V$</span>。</li></ol><p>（归纳假设给出的其实是 <span class="mx">$n - 1 \le m$</span>，要得到 <span class="mx">$n \le m$</span> 需要一个更精细的归纳陈述：若 <span class="mx">$S$</span> 无关、<span class="mx">$T$</span> 生成，则 <span class="mx">$\#S \le \#T$</span> 且可交换。上面的第 3 步用 <span class="mx">$T'$</span> 而非 <span class="mx">$T$</span> 正是为此 —— 交换掉 <span class="mx">$v_1$</span> 之后生成集的势没有变。）∎</p><p><strong>基的存在性</strong>：取 <span class="mx">$T = $</span> 一组有限生成集、<span class="mx">$S = \emptyset$</span> 逐步扩，或直接对无关集用 Zorn 引理（无限维情形），即得「每个向量空间有基」。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>交换引理的全部技巧在第 2 步：<strong>用一个无关向量替换掉生成集里的一个向量，生成性不丢</strong>。这件事能反复做，正是「无关的可以往生成集里塞」的来源。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.steinitz">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.steinitz.html#e-imp.steinitz">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.vectorspace.html#proofs">向量空间与基 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.steinitz.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

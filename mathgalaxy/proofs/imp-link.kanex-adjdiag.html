@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kan 延拓存在 伴随延拓到图范畴 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有余极限时 Kan 延拓总存在 ⟹ 伴随延拓到图范畴。图范畴里的 Hom 是逐点交出来的 ✓，逐点上用 F ⊣ G 的同构，再由自然性把它们拼起来即得两个 Hom 集之间的同构 ✓，即 FI ⊣ GI ✓。∎">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp-link.kanex-adjdiag.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.adjoint.html#proofs">伴随与反射</a><span class="sep">›</span><span aria-current="page">imp-link.kanex-adjdiag</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp-link.kanex-adjdiag</code></p>
+  <h1>Kan 延拓存在 <span class="mx">$\implies$</span> 伴随延拓到图范畴</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a> <span class="op">⟹</span> <a href="../nodes/prop.adjunction-extends-to-diagrams.html">伴随延拓到图范畴</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.kan-extension-exists.html">有余极限时 Kan 延拓总存在</a> <span class="an-en" lang="en">Left Kan Extensions Exist Given Colimits</span> <code>prop.kan-extension-exists</code>
+  <div class="an-stm"><p>若 <span class="mx">$\mathcal{D}$</span> 有<strong>所有小余极限</strong>，则任意 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 沿任意 <span class="mx">$p : \mathcal{C} \to \mathcal{C}'$</span> 的<strong>左 Kan 延拓总存在</strong>，并可由<strong>逐点公式</strong>算出：</p><div class="mx mx-d">$$(p_{!}F)(X') \;=\; \varinjlim_{p(X) \to X'} F(X),$$</div><p>其中的余极限沿<strong>逗号范畴</strong> <span class="mx">$p \downarrow X'$</span> 取（对象是形如 <span class="mx">$p(X) \to X'$</span> 的态射）。</p><p>对偶地：<span class="mx">$\mathcal{D}$</span> 有所有小极限 <span class="mx">$\implies$</span> 右 Kan 延拓总存在，<span class="mx">$(p_{*}F)(X') = \varprojlim_{X' \to p(X)} F(X)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.adjunction-extends-to-diagrams.html">伴随延拓到图范畴</a> <span class="an-en" lang="en">Adjunctions Extend to Diagram Categories</span> <code>prop.adjunction-extends-to-diagrams</code>
+  <div class="an-stm"><p>若 <span class="mx">$F : \mathcal{C} \to \mathcal{D}$</span> 与 <span class="mx">$G : \mathcal{D} \to \mathcal{C}$</span> 互为伴随，则对任意指标范畴 <span class="mx">$I$</span>，<strong>逐点作用</strong>给出图范畴之间的伴随</p><div class="mx mx-d">$$F_{I} \dashv G_{I}, \qquad F_{I}(D) = F \circ D,\quad G_{I}(E) = G \circ E,$$</div><p>即 <span class="mx">$\operatorname{Hom}_{\mathcal{D}^{I}}\bigl(F \circ D,\ E\bigr) \cong \operatorname{Hom}_{\mathcal{C}^{I}}\bigl(D,\ G \circ E\bigr)$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>图范畴里的 Hom 是逐点交出来的 ✓，逐点上用 <span class="mx">$F \dashv G$</span> 的同构，再由自然性把它们拼起来即得两个 Hom 集之间的同构 ✓，即 <span class="mx">$F_{I} \dashv G_{I}$</span> ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp-link.kanex-adjdiag">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.adjunction-extends-to-diagrams.html#e-imp-link.kanex-adjdiag">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.adjoint.html#proofs">伴随与反射 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp-link.kanex-adjdiag.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

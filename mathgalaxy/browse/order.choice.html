@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>选择原理（Choice Principles）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="选择原理 / Choice Principles：6 个概念。造出存在性证明的万能发动机：选择公理 ⟺ 良序定理 ⟺ 佐恩引理 ⟺ Hausdorff 极大原理 ⟺ Tukey 引理。五个说法是一个强连通块，永远同层。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/order.choice.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#order-theory">序理论</a><span class="sep">›</span><span aria-current="page">选择原理</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#2FA96B">
+  <p class="eyebrow">序理论 · Order Theory · 星团 cluster</p>
+  <h1>选择原理 <span lang="en">Choice Principles</span></h1>
+  <p class="lede">造出存在性证明的万能发动机：选择公理 ⟺ 良序定理 ⟺ 佐恩引理 ⟺ Hausdorff 极大原理 ⟺ Tukey 引理。五个说法是一个强连通块，永远同层。</p>
+  <p class="at-meta"><code>order.choice</code> · 6 个概念 concepts · 7 个证明页 proof pages ·
+    <a href="../#c=order.choice">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.choicefn">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.choicefn.html">选择函数</a><span class="an-en" lang="en">Choice function</span><code>def.choicefn</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$F$</span> 是一个集合族，且 <span class="mx">$\emptyset \notin F$</span>。</p><p><span class="mx">$f$</span> 是 <span class="mx">$F$</span> 的<strong>选择函数</strong>，当且仅当下面两条<strong>都</strong>成立：</p><p>(i) <span class="mx">$f$</span> 是函数，且 <span class="mx">$\operatorname{dom} f = F$</span>； (ii) <span class="mx">$\forall X \in F$</span>，<span class="mx">$f(X) \in X$</span>。</p><p>即：<span class="mx">$f$</span> 从 <span class="mx">$F$</span> 的每一个成员里各挑出一个元素。</p><p>于是选择公理可以简洁地写成：<strong>每个满足 <span class="mx">$\emptyset \notin F$</span> 的集合族 <span class="mx">$F$</span> 都有选择函数</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.function.html">映射</a></p>
+</li>
+<li class="an" id="ax.choice">
+  <div class="an-h"><span class="ty ty-axiom">公理<i lang="en"> Axiom</i></span><a class="an-name" href="../nodes/ax.choice.html">选择公理</a><span class="an-en" lang="en">Axiom of choice</span><code>ax.choice</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>任意一族非空集合都可以「同时」各挑出一个元素。写成选择函数的形式：</p><p><span class="mx">$\operatorname{dom}$</span> 只对函数有定义，所以这句说的是「存在函数 <span class="mx">$f$</span>，<span class="mx">$\operatorname{dom} f = F$</span>，且每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$f(X) \in X$</span>」：</p><p><span class="mx">$\forall F [ ( \forall X \in F, X \ne \emptyset ) \to \exists f ( \operatorname{dom} f = F \wedge  \forall X \in F, f(X) \in X ) ]$</span></p><p>另一种常见形式（两两不交形式）：若 <span class="mx">$F$</span> 是两两不交的非空集合族，则存在集合 <span class="mx">$C$</span>，使对每个 <span class="mx">$X \in F$</span> 都有 <span class="mx">$\#(C \cap X) = 1$</span>。</p><p>选择函数 <span class="mx">$f$</span> 就是「同时挑元素」的工具；AC 断言这种同时挑选永远做得到。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.zorn.html">Zorn 引理</a> <a class="pf" href="../proofs/imp.zorn-choice.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.choicefn.html">选择函数</a></p>
+</li>
+<li class="an" id="lem.tukey">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.tukey.html">Tukey 引理</a><span class="an-en" lang="en">Tukey's Lemma / Teichmüller–Tukey</span><code>lem.tukey</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{A}$</span> 是<strong>具有有限特征的非空集合族</strong>，则 <span class="mx">$(\mathcal{A}, \subseteq )$</span> 有极大元。</p><p>即：存在 <span class="mx">$A \in \mathcal{A}$</span>，使得不存在 <span class="mx">$B \in \mathcal{A}$</span> 满足 <span class="mx">$A \subset B$</span>。</p></div>
+  
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.finchar.html">有限特征</a></p>
+</li>
+<li class="an" id="lem.zorn">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.zorn.html">Zorn 引理</a><span class="an-en" lang="en">Zorn's Lemma</span><code>lem.zorn</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是<strong>非空</strong>偏序集。若 <span class="mx">$P$</span> 的每个链在 <span class="mx">$P$</span> 中都有上界，则 <span class="mx">$P$</span> 有<strong>极大元</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/ax.choice.html">选择公理</a> + <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <a class="pf" href="../proofs/imp.hartogs-zorn.html" title="证明 · proof">⊢</a></p>
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/thm.wellordering.html">良序定理</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.choicefn.html">选择函数</a> · <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.chain.html">链</a> · <a href="../nodes/def.bound.html">界与确界</a></p>
+</li>
+<li class="an" id="thm.hausdorff">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a><span class="an-en" lang="en">Hausdorff maximal principle</span><code>thm.hausdorff</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(P, \preceq )$</span> 是偏序集，<span class="mx">$C_{0} \subseteq P$</span> 是链。则存在 <span class="mx">$P$</span> 的<strong>极大链</strong> <span class="mx">$M$</span> 使 <span class="mx">$C_{0} \subseteq M$</span>。</p><p>其中「极大链」指在包含关系 <span class="mx">$\subseteq$</span> 下极大的链：若 <span class="mx">$M \subseteq M' \subseteq P$</span> 且 <span class="mx">$M'$</span> 也是链，则 <span class="mx">$M' = M$</span>。</p><p>取 <span class="mx">$C_{0} = \emptyset$</span> 即得：<strong>每个非空偏序集都有极大链。</strong></p></div>
+  
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/lem.zorn.html">Zorn 引理</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.poset.html">偏序集</a> · <a href="../nodes/def.chain.html">链</a></p>
+</li>
+<li class="an" id="thm.wellordering">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.wellordering.html">良序定理</a><span class="an-en" lang="en">Well-ordering theorem</span><code>thm.wellordering</code><span class="lay" title="依赖深度 dependency depth">L10</span></div>
+  <div class="an-stm"><p>每个集合都能被赋予一个良序：对任何集合 <span class="mx">$X$</span>，都存在 <span class="mx">$X$</span> 上的良序关系 <span class="mx">$\preceq$</span>。</p><p>换句话说：任何集合 <span class="mx">$X$</span> 都与某个序数等势。</p><p>特别地，每个集合都有基数；实数集上存在良序（但这个良序无法被显式写出）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.recursion-wellorder.html">超限递归</a> <a class="pf" href="../proofs/def-link.recursion-wellordering.html" title="证明 · proof">⊢</a></p>
+  <p class="an-rel"><b>等价 · iff</b> <a href="../nodes/ax.choice.html">选择公理</a></p>
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.wellorder.html">良序集</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">7</span></h2>
+<ul class="pf-list">
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.ac-wo.html">eq.ac-wo</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">⟺</span> <a href="../nodes/thm.wellordering.html">良序定理</a></span></li>
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.wo-zorn.html">eq.wo-zorn</a> <span class="pf-rel"><a href="../nodes/thm.wellordering.html">良序定理</a> <span class="op">⟺</span> <a href="../nodes/lem.zorn.html">Zorn 引理</a></span></li>
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.zorn-hausdorff.html">eq.zorn-hausdorff</a> <span class="pf-rel"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟺</span> <a href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a></span></li>
+<li data-kind="equivalence"><a class="pf-id" href="../proofs/eq.hausdorff-tukey.html">eq.hausdorff-tukey</a> <span class="pf-rel"><a href="../nodes/thm.hausdorff.html">Hausdorff 极大原理</a> <span class="op">⟺</span> <a href="../nodes/lem.tukey.html">Tukey 引理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.hartogs-zorn.html">imp.hartogs-zorn</a> <span class="pf-rel"><a href="../nodes/ax.choice.html">选择公理</a> <span class="op">+</span> <a href="../nodes/thm.hartogs.html">Hartogs 定理</a> <span class="op">⟹</span> <a href="../nodes/lem.zorn.html">Zorn 引理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.zorn-choice.html">imp.zorn-choice</a> <span class="pf-rel"><a href="../nodes/lem.zorn.html">Zorn 引理</a> <span class="op">⟹</span> <a href="../nodes/ax.choice.html">选择公理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/def-link.recursion-wellordering.html">def-link.recursion-wellordering</a> <span class="pf-rel"><a href="../nodes/thm.recursion-wellorder.html">超限递归</a> <span class="op">⟹</span> <a href="../nodes/thm.wellordering.html">良序定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="order.structure.html">← 序结构</a><a href="./">目录 Atlas</a><a href="algebra.structures.html">代数结构 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

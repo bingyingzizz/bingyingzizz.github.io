@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.free-sheaf-tensor · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：阿贝尔层的张量积 + 自由阿贝尔群层 ⟹ 自由对象的张量积。证明（米田）。 对任意 N ∈ T(Ab) ， Homℤ(ℤ· X ⊗ ℤ· Y, N) ≅ Homℤ(ℤ· X, Homℤ(ℤ· Y, N)) ≅ H…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.free-sheaf-tensor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.sheaf.html#proofs">阿贝尔层</a><span class="sep">›</span><span aria-current="page">imp.free-sheaf-tensor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.free-sheaf-tensor</code></p>
+  <h1><a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="op">+</span> <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a> <span class="op">⟹</span> <a href="../nodes/prop.free-sheaf-tensor.html">自由对象的张量积</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="op">+</span> <a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a> <span class="op">⟹</span> <a href="../nodes/prop.free-sheaf-tensor.html">自由对象的张量积</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tensor-abelian-sheaf.html">阿贝尔层的张量积</a> <span class="an-en" lang="en">Tensor Product of Abelian Sheaves</span> <code>def.tensor-abelian-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$M, N \in \mathcal{T}(\mathbf{Ab})$</span>。函子</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.free-abelian-sheaf.html">自由阿贝尔群层</a> <span class="an-en" lang="en">Free Abelian Sheaf</span> <code>def.free-abelian-sheaf</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯。遗忘函子</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.free-sheaf-tensor.html">自由对象的张量积</a> <span class="an-en" lang="en">Tensor Product of Free Sheaves</span> <code>prop.free-sheaf-tensor</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{T}$</span> 是拓扑斯、<span class="mx">$X, Y \in \mathcal{T}$</span>。则</p><div class="mx mx-d">$$\mathbb{Z}\cdot X \;\otimes_{\mathbb{Z}}\; \mathbb{Z}\cdot Y \;\cong\; \mathbb{Z}\cdot (X \times Y).$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（米田）。</strong> 对任意 <span class="mx">$N \in \mathcal{T}(\mathbf{Ab})$</span>，</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot X \otimes \mathbb{Z}\cdot Y,\ N\bigr) \cong \operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot X,\ \operatorname{Hom}_{\mathbb{Z}}(\mathbb{Z}\cdot Y, N)\bigr) \cong \operatorname{Hom}\bigl(X,\ \operatorname{Hom}(Y, N)\bigr) \cong \operatorname{Hom}(X \times Y,\ N) \cong \operatorname{Hom}_{\mathbb{Z}}\bigl(\mathbb{Z}\cdot(X \times Y),\ N\bigr) ✓$$</div><p>（第一、三步是张量–内 Hom 伴随，第二、四步是自由对象的万有性质，中间一步是 <span class="mx">$X \times Y$</span> 的泛性质。）对一切 <span class="mx">$N$</span> 成立，由米田引理即得同构 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.free-sheaf-tensor">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.free-sheaf-tensor.html#e-imp.free-sheaf-tensor">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.sheaf.html#proofs">阿贝尔层 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.free-sheaf-tensor.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

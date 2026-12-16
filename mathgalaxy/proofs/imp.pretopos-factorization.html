@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>预拓扑斯 满-单分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：预拓扑斯 + 有效等价关系 + 正则满态射 ⟹ 满-单分解。设 f : X → Y 。取核对 R := X ×Y X ，它是 X 上的等价关系。由预拓扑斯第 3 条，等价关系有效，所以可以取商 X := X/R = coker(R rightarrows X) 两条投影在 f 下相…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pretopos-factorization.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cat.topos.html#proofs">拓扑斯</a><span class="sep">›</span><span aria-current="page">imp.pretopos-factorization</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pretopos-factorization</code></p>
+  <h1>预拓扑斯 <span class="mx">$\implies$</span> 满-单分解</h1>
+  <p class="pf-rel big"><a href="../nodes/def.pretopos.html">预拓扑斯</a> <span class="op">+</span> <a href="../nodes/def.effective-equivalence.html">有效等价关系</a> <span class="op">+</span> <a href="../nodes/def.regular-epi.html">正则满态射</a> <span class="op">⟹</span> <a href="../nodes/prop.pretopos-factorization.html">满-单分解</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.pretopos.html">预拓扑斯</a> <span class="an-en" lang="en">Pretopos</span> <code>def.pretopos</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> 叫<strong>预拓扑斯</strong>，如果</p><ol><li value="1"><strong>有限极限存在</strong>；</li><li value="2"><strong>有限余积存在</strong>，并且是<strong>不交的</strong>与<strong>万有的</strong>；</li><li value="3"><strong>等价关系是有效的且万有的</strong>；</li><li value="4"><strong>满态射是正则的且万有的</strong>。</li></ol></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.effective-equivalence.html">有效等价关系</a> <span class="an-en" lang="en">Effective equivalence relation</span> <code>def.effective-equivalence</code>
+  <div class="an-stm"><p>对象 <span class="mx">$X$</span> 上的<strong>等价关系</strong>是一个图 <span class="mx">$R \rightrightarrows X$</span>，使得对每个 <span class="mx">$Y$</span>，<span class="mx">$\operatorname{Hom}(Y, R) \to \operatorname{Hom}(Y, X) \times \operatorname{Hom}(Y, X)$</span> 是等价关系（在 <span class="mx">$\mathbf{Set}$</span> 里取）。</p><p>它叫<strong>有效的</strong>，如果</p><div class="mx mx-d">$$R \;\cong\; X \times_{\overline{X}} X, \qquad \overline{X} := \operatorname{coker}(R \rightrightarrows X)$$</div><p>即 <span class="mx">$R$</span> 恰好就是商映射的核对。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.regular-epi.html">正则满态射</a> <span class="an-en" lang="en">Regular epimorphism</span> <code>def.regular-epi</code>
+  <div class="an-stm"><p>态射 <span class="mx">$f : X \to Y$</span> 叫<strong>正则满态射</strong>，如果它是某个平行对的<strong>余等化子</strong>：存在 <span class="mx">$u, v : W \rightrightarrows X$</span> 使 <span class="mx">$f = \operatorname{coker}(u, v)$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pretopos-factorization.html">满-单分解</a> <span class="an-en" lang="en">Balanced</span> <code>prop.pretopos-factorization</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是预拓扑斯。则</p><ol><li value="1"><span class="mx">$\mathcal{C}$</span> 是<strong>平衡的</strong>：既单又满的态射一定是同构；</li><li value="2">每个态射都是<strong>严格的</strong>：<span class="mx">$\operatorname{im} f \cong \operatorname{coim} f$</span>；</li><li value="3">每个态射都有<strong>唯一</strong>的满-单分解</li></ol><div class="mx mx-d">$$f : X \twoheadrightarrow \overline{X} \rightarrowtail Y, \qquad \overline{X} := X / R,\quad R := X \times_{Y} X$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$f : X \to Y$</span>。取核对 <span class="mx">$R := X \times_{Y} X$</span>，它是 <span class="mx">$X$</span> 上的等价关系。由预拓扑斯第 3 条，等价关系<strong>有效</strong>，所以可以取商</p><div class="mx mx-d">$$\overline{X} := X/R = \operatorname{coker}(R \rightrightarrows X)$$</div><p>两条投影在 <span class="mx">$f$</span> 下相等，故 <span class="mx">$f$</span> 穿过商，得到分解</p><div class="mx mx-d">$$f : X \twoheadrightarrow \overline{X} \xrightarrow{\ l\ } Y$$</div><p><strong><span class="mx">$l$</span> 是单态射。</strong> 设 <span class="mx">$g, h : Z \to \overline{X}$</span> 且 <span class="mx">$l \circ g = l \circ h$</span>。因为 <span class="mx">$\overline{X} = X/R$</span>，把 <span class="mx">$g, h$</span> 与商映射 <span class="mx">$\pi$</span> 一起拉回：考虑 <span class="mx">$V$</span> 使方块</p><div class="mx mx-d">$$\begin{array}{ccc} V &amp; \longrightarrow &amp; Z \\ \downarrow\scriptstyle{(g_0,h_0)} &amp; &amp; \downarrow\scriptstyle{(g,h)} \\ X \times_{X} X &amp; \xrightarrow{\ \pi \times \pi\ } &amp; \overline{X} \times \overline{X} \end{array}$$</div><p>笛卡尔。</p><p>由 <span class="mx">$l \circ g = l \circ h$</span> 得 <span class="mx">$l \circ \pi \circ g_{0} = l \circ \pi \circ h_{0}$</span>，即 <span class="mx">$f \circ g_{0} = f \circ h_{0}$</span>。</p><p>于是 <span class="mx">$(g_{0}, h_{0})$</span> 的像整个落在 <span class="mx">$R = X \times_{Y} X$</span> 里 —— 换句话说 <span class="mx">$(g_{0}, h_{0})$</span> 穿过 <span class="mx">$R$</span>。</p><p>再由 <span class="mx">$\overline{X} = \operatorname{coker}(R \rightrightarrows X)$</span> 的泛性质（两条投影的余等化子），<span class="mx">$\pi \circ g_{0} = \pi \circ h_{0}$</span>，于是 <span class="mx">$g = h$</span>。所以 <span class="mx">$l$</span> 是单态射。</p><p><strong>唯一性。</strong> 若 <span class="mx">$f = X \xrightarrow{\ \pi'\ } X' \xrightarrow{\ l'\ } Y$</span> 是另一个满-单分解，则由 <span class="mx">$l'$</span> 是单态射得 <span class="mx">$R = X \times_{X'} X$</span>。</p><p>记 <span class="mx">$\pi'$</span> 为满态射，由第 4 条它是<strong>正则</strong>的，即 <span class="mx">$\pi' = \operatorname{coker}(X \times_{X'} X \rightrightarrows X)$</span>；</p><p>把 <span class="mx">$X \times_{X'} X = R$</span> 代进去得 <span class="mx">$\pi'$</span> 与 <span class="mx">$\pi$</span> 是同一个余等化子。</p><p>于是存在互逆的 <span class="mx">$\overline{X} \rightleftarrows X'$</span>，<span class="mx">$X' \cong \overline{X}$</span>。</p><p>∎</p><p><strong>平衡性。</strong> 若 <span class="mx">$f$</span> 既满又单，则 <span class="mx">$R = X \times_{Y} X \cong X$</span>（单态射的等价刻画），故 <span class="mx">$\overline{X} \cong X$</span>，<span class="mx">$f \cong l$</span> 是单态射；又 <span class="mx">$f$</span> 已是单态射，故 <span class="mx">$f$</span> 是同构。∎</p><p><strong>严格性。</strong> 上面的分解把 <span class="mx">$\operatorname{im} f$</span> 与 <span class="mx">$\operatorname{coim} f$</span> 都算成了 <span class="mx">$\overline{X}$</span>，所以它们同构。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整条证明只用了一个构造「取核对再取商」和一组事实「等价关系有效 + 满态射正则」。这正是预拓扑斯那四条公理想换来的东西。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pretopos-factorization">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.pretopos-factorization.html#e-imp.pretopos-factorization">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cat.topos.html#proofs">拓扑斯 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pretopos-factorization.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>秩-零化度 线性方程组的解结构 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：秩-零化度定理 + 核与像 ⟹ 线性方程组的解结构。记 T : K^n → K^m 、 x ↦ Ax 。 有解判据： Ax = b 有解 ⟺ b ∈ im T 。 而 im T 就是 A 的列空间，其维数是列秩； 把 b 添成一列不改变列空间的维数当且仅当 b 落在其中 —— 即…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.linear-system-solutions.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.matrix.html#proofs">矩阵与行列式</a><span class="sep">›</span><span aria-current="page">imp.linear-system-solutions</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.linear-system-solutions</code></p>
+  <h1>秩-零化度 <span class="mx">$\implies$</span> 线性方程组的解结构</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a> <span class="op">+</span> <a href="../nodes/def.kernel-image-vs.html">核与像</a> <span class="op">⟹</span> <a href="../nodes/thm.linear-system-solutions.html">线性方程组的解结构</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rank-nullity.html">秩-零化度定理</a> <span class="an-en" lang="en">Rank-nullity theorem</span> <code>thm.rank-nullity</code>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是有限维 <span class="mx">$K$</span>-向量空间，<span class="mx">$T : V \to W$</span> 线性。则</p><div class="mx mx-d">$$\dim V = \operatorname{rank} T + \operatorname{null} T = \dim \operatorname{im} T + \dim \ker T$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.kernel-image-vs.html">核与像</a> <span class="an-en" lang="en">Kernel and image</span> <code>def.kernel-image-vs</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to W$</span> 线性。定义</p><div class="mx mx-d">$$\ker T := \{\, v \in V : T(v) = 0 \,\} \subseteq V, \qquad \operatorname{im} T := \{\, T(v) : v \in V \,\} \subseteq W$$</div><p>分别叫 <span class="mx">$T$</span> 的<strong>核</strong>与<strong>像</strong>。两者都是子空间，并且</p><p><span class="mx">$T$</span> <strong>单射</strong>，当且仅当</p><div class="mx mx-d">$$\ker T = \{0\}$$</div><p><span class="mx">$T$</span> <strong>满射</strong>，当且仅当 <span class="mx">$\operatorname{im} T = W$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.linear-system-solutions.html">线性方程组的解结构</a> <span class="an-en" lang="en">Structure of the solutions of a linear system</span> <code>thm.linear-system-solutions</code>
+  <div class="an-stm"><p>设 <span class="mx">$A \in M_{m \times n}(K)$</span>、<span class="mx">$b \in K^{m}$</span>，考虑方程组 <span class="mx">$Ax = b$</span>。</p><ul><li><strong>有解</strong> <span class="mx">$\iff$</span> <span class="mx">$\operatorname{rank} A = \operatorname{rank}(A \mid b)$</span>（把 <span class="mx">$b$</span> 添成第 <span class="mx">$n+1$</span> 列）；</li><li>有解时，解集是<strong>仿射子空间</strong></li></ul><div class="mx mx-d">$$x_0 + \ker A = \{\, x_0 + u : u \in \ker A \,\}$$</div><p>其中 <span class="mx">$x_0$</span> 是任一特解；于是解空间的维数是 <span class="mx">$n - \operatorname{rank} A$</span>；</p><ul><li>齐次方程组 <span class="mx">$Ax = 0$</span> 的解空间就是 <span class="mx">$\ker A$</span>，维数 <span class="mx">$= n - \operatorname{rank} A$</span>；</li><li>特别地：<span class="mx">$m = n$</span> 且 <span class="mx">$\det A \ne 0$</span> 时解<strong>唯一</strong>，<span class="mx">$x = A^{-1}b$</span>。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$T : K^{n} \to K^{m}$</span>、<span class="mx">$x \mapsto Ax$</span>。</p><p><strong>有解判据</strong>：<span class="mx">$Ax = b$</span> 有解 <span class="mx">$\iff$</span> <span class="mx">$b \in \operatorname{im} T$</span>。</p><p>而 <span class="mx">$\operatorname{im} T$</span> 就是 <span class="mx">$A$</span> 的列空间，其维数是列秩；</p><p>把 <span class="mx">$b$</span> 添成一列不改变列空间的维数当且仅当 <span class="mx">$b$</span> 落在其中 —— 即 <span class="mx">$\operatorname{rank} A = \operatorname{rank}(A \mid b)$</span>。</p><p><strong>解的结构</strong>：若 <span class="mx">$x_0$</span> 是一个解，则对任意 <span class="mx">$u \in \ker T$</span>，<span class="mx">$A(x_0 + u) = b$</span>，所以 <span class="mx">$x_0 + \ker T \subseteq$</span> 解集。</p><p>反之若 <span class="mx">$x$</span> 也是解，则 <span class="mx">$A(x - x_0) = 0$</span>，即 <span class="mx">$x - x_0 \in \ker T$</span>，故 <span class="mx">$x \in x_0 + \ker T$</span>。</p><p>两边相等。</p><p><strong>维数</strong>：由秩-零化度定理，<span class="mx">$\dim \ker T = n - \operatorname{rank} A$</span>；平移不改变「维数」（仿射子空间与 <span class="mx">$\ker T$</span> 同维）。</p><p><strong>唯一性</strong>：<span class="mx">$\det A \ne 0$</span> 时 <span class="mx">$\ker T = \{0\}$</span>，解集是单点集 <span class="mx">$\{A^{-1}b\}$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>第 2 段是<strong>纯集合论</strong>的：解集 = 一个特解 + 全体齐次解。它对任何群同态、任何环同态都成立 —— 「非齐次解 = 特解 + 齐次解」是这一招的通用形态。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.linear-system-solutions">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.linear-system-solutions.html#e-imp.linear-system-solutions">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.matrix.html#proofs">矩阵与行列式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.linear-system-solutions.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

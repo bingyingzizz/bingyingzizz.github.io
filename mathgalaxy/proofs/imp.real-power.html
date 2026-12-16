@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>n 次方根 有理指数良定义；确界 实数指数 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：n 次方根 + Archimedes 性质 + 指数律与幂的单调性 ⟹ 有理指数与实数指数幂。有理指数良定义。 设 m/n = m'/n' （ n, n' ≥ 1 ），则 mn' = m'n 。取 n n' 次方根： (a^m)^n' = a^mn' = a^m'n = (a^m'…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.real-power.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式</a><span class="sep">›</span><span aria-current="page">imp.real-power</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.real-power</code></p>
+  <h1>n 次方根 <span class="mx">$\implies$</span> 有理指数良定义；确界 <span class="mx">$\implies$</span> 实数指数</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.nth-root.html">n 次方根</a> <span class="op">+</span> <a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="op">+</span> <a href="../nodes/prop.power-rules.html">指数律与幂的单调性</a> <span class="op">⟹</span> <a href="../nodes/def.real-power.html">有理指数与实数指数幂</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.nth-root.html">n 次方根</a> <span class="an-en" lang="en">Nth roots</span> <code>thm.nth-root</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是完备有序域（如 <span class="mx">$\mathbb{R}$</span>），<span class="mx">$a &gt; 0$</span>，<span class="mx">$n \ge 1$</span>。则存在<strong>唯一</strong>的 <span class="mx">$b &gt; 0$</span> 使</p><div class="mx mx-d">$$b^{n} = a;$$</div><p>记 <span class="mx">$b = \sqrt[n]{a} = a^{1/n}$</span>。并且：</p><ul><li><span class="mx">$a \mapsto \sqrt[n]{a}$</span> 在 <span class="mx">$(0, +\infty)$</span> 上严格递增；</li><li><span class="mx">$\sqrt[n]{ab} = \sqrt[n]{a}\,\sqrt[n]{b}$</span>，<span class="mx">$\sqrt[n]{a^{m}} = \left(\sqrt[n]{a}\right)^{m}$</span>（<span class="mx">$m \in \mathbb{Z}$</span>）。</li></ul></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.archimedean.html">Archimedes 性质</a> <span class="an-en" lang="en">Archimedean</span> <code>lem.archimedean</code>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是一个<strong>完备有序域</strong>（比如 <span class="mx">$\mathbb{R}$</span>）。则：</p><p><strong>(i) 阿基米德性质</strong>：自然数在 <span class="mx">$K$</span> 中没有上界 ——</p><div class="mx mx-d">$$\forall x \in K,\ \exists n \in \mathbb{N} : n &gt; x$$</div><p><strong>(ii) <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中稠密</strong>：任意两个元素之间都夹着一个有理数 ——</p><div class="mx mx-d">$$\forall x, y \in K,\ x &lt; y \implies \exists q \in \mathbb{Q} : x &lt; q &lt; y$$</div><p>（这里的 <span class="mx">$\mathbb{Q}$</span> 指 <span class="mx">$\mathbb{Q}$</span> 在 <span class="mx">$K$</span> 中的嵌入像：<span class="mx">$1$</span> 在 <span class="mx">$K$</span> 中生成 <span class="mx">$\mathbb{Z}$</span>，再取分式得到 <span class="mx">$\mathbb{Q}$</span>。）</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.power-rules.html">指数律与幂的单调性</a> <span class="an-en" lang="en">Power laws and monotonicity</span> <code>prop.power-rules</code>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是交换环，<span class="mx">$a, b \in A$</span>，<span class="mx">$m, n \in \mathbb{Z}$</span>（出现负指数时要求 <span class="mx">$a, b$</span> 可逆）。则</p><div class="mx mx-d">$$a^{m+n} = a^{m}\,a^{n}, \qquad (a^{m})^{n} = a^{mn}, \qquad (ab)^{n} = a^{n}\,b^{n}.$$</div><p>若 <span class="mx">$K$</span> 是有序域、<span class="mx">$a &gt; 1$</span>，则对 <span class="mx">$m, n \in \mathbb{Z}$</span>：</p><div class="mx mx-d">$$m &lt; n \iff a^{m} &lt; a^{n};$$</div><p>而 <span class="mx">$0 &lt; a &lt; 1$</span> 时不等号反向；<span class="mx">$a = 1$</span> 时 <span class="mx">$a^{n} = 1$</span> 恒成立。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.real-power.html">有理指数与实数指数幂</a> <span class="an-en" lang="en">Rational and real powers</span> <code>def.real-power</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &gt; 0$</span>。</p><p><strong>(i) 有理指数。</strong> 对 <span class="mx">$r = m/n$</span>（<span class="mx">$m \in \mathbb{Z}$</span>，<span class="mx">$n \ge 1$</span>）定义</p><div class="mx mx-d">$$a^{r} := \sqrt[n]{a^{m}}.$$</div><p>这与 <span class="mx">$m/n$</span> 的表示无关：若 <span class="mx">$m/n = m'/n'$</span>，则 <span class="mx">$mn' = m'n$</span>，于是 <span class="mx">$(a^{m})^{n'} = (a^{m'})^{n}$</span>，由 n 次方根的唯一性两者相等。</p><p><strong>(ii) 实数指数。</strong> 对 <span class="mx">$x \in \mathbb{R}$</span>：当 <span class="mx">$a &gt; 1$</span> 时</p><div class="mx mx-d">$$a^{x} := \sup\{\, a^{q} : q \in \mathbb{Q},\ q &lt; x \,\};$$</div><p>当 <span class="mx">$0 &lt; a &lt; 1$</span> 时 <span class="mx">$a^{x} := 1/(1/a)^{x}$</span>；<span class="mx">$a = 1$</span> 时 <span class="mx">$a^{x} := 1$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>有理指数良定义。</strong> 设 <span class="mx">$m/n = m'/n'$</span>（<span class="mx">$n, n' \ge 1$</span>），则 <span class="mx">$mn' = m'n$</span>。取 <span class="mx">$n n'$</span> 次方根：</p><div class="mx mx-d">$$(a^{m})^{n'} = a^{mn'} = a^{m'n} = (a^{m'})^{n}.$$</div><p>由 <a class="pn-xlink" data-xlink="thm.nth-root" href="#" title="thm.nth-root">n 次方根</a> 的唯一性（两边都为正），<span class="mx">$\sqrt[nn']{(a^{m})^{n'}} = \sqrt[nn']{(a^{m'})^{n}}$</span>，即 <span class="mx">$\sqrt[n]{a^{m}} = \sqrt[n']{a^{m'}}$</span>。所以 <span class="mx">$a^{r}$</span> 只依赖 <span class="mx">$r$</span>。</p><p><strong>实数指数。</strong> 设 <span class="mx">$a &gt; 1$</span>、<span class="mx">$x \in \mathbb{R}$</span>。</p><p>集合 <span class="mx">$T := \{a^{q} : q \in \mathbb{Q},\ q &lt; x\}$</span> 非空（有理数稠密取 <span class="mx">$q &lt; x$</span>）且有上界：取有理 <span class="mx">$q_{1}$</span> 使 <span class="mx">$x &lt; q_{1}$</span>，由 <span class="mx">$a &gt; 1$</span> 时 <span class="mx">$a^{q}$</span> 关于 <span class="mx">$q$</span> 递增（<a class="pn-xlink" data-xlink="prop.power-rules" href="#" title="prop.power-rules">指数律与幂的单调性</a> 的有理版本）知 <span class="mx">$a^{q} &lt; a^{q_{1}}$</span> 对一切 <span class="mx">$q &lt; x$</span> 成立。</p><p>故 <span class="mx">$a^{x} := \sup T$</span> 存在。</p><p><span class="mx">$0 &lt; a &lt; 1$</span> 与 <span class="mx">$a = 1$</span> 的情形按定义化归。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.real-power">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.real-power.html#e-imp.real-power">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.real-calc.html#proofs">实数的运算与不等式 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.real-power.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

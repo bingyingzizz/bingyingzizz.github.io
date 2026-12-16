@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>比较判别法 + 一致 Cauchy Weierstrass 判别法 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：比较判别法 + 一致 Cauchy 列 ⟹ Weierstrass 判别法。设 |fn(x)| ≤ Mn 、 ∑ Mn 收敛。记部分和 SN(x) := ∑n ≤ N fn(x) 。 对 N' N ， |SN'(x) - SN(x)| ≤ ∑n = N+1^N' |fn(x)| ≤…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.weierstrass-m-test.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数</a><span class="sep">›</span><span aria-current="page">imp.weierstrass-m-test</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.weierstrass-m-test</code></p>
+  <h1>比较判别法 + 一致 Cauchy <span class="mx">$\implies$</span> Weierstrass 判别法</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="op">+</span> <a href="../nodes/def.uniform-cauchy.html">一致 Cauchy 列</a> <span class="op">⟹</span> <a href="../nodes/prop.weierstrass-m-test.html">Weierstrass 判别法</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.comparison-test.html">比较判别法</a> <span class="an-en" lang="en">Comparison test</span> <code>thm.comparison-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$0 \le a_n \le b_n$</span> 对充分大的 <span class="mx">$n$</span> 成立。则</p><ul><li><span class="mx">$\sum b_n$</span> 收敛 <span class="mx">$\implies$</span> <span class="mx">$\sum a_n$</span> 收敛；</li><li><span class="mx">$\sum a_n$</span> 发散 <span class="mx">$\implies$</span> <span class="mx">$\sum b_n$</span> 发散。</li></ul><p><strong>极限形式</strong>：若 <span class="mx">$a_n, b_n &gt; 0$</span> 且 <span class="mx">$\dfrac{a_n}{b_n} \to L$</span>，则 <span class="mx">$L \in (0, +\infty)$</span> 时两者<strong>同敛散</strong>；<span class="mx">$L = 0$</span> 时由 <span class="mx">$\sum b_n$</span> 收敛推出 <span class="mx">$\sum a_n$</span> 收敛。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.uniform-cauchy.html">一致 Cauchy 列</a> <span class="an-en" lang="en">Uniformly Cauchy sequence</span> <code>def.uniform-cauchy</code>
+  <div class="an-stm"><p>称 <span class="mx">$\{f_n\}$</span> 是<strong>一致 Cauchy 列</strong>，当且仅当</p><div class="mx mx-d">$$\forall \varepsilon &gt; 0,\ \exists N,\ \forall m, n \ge N,\ \forall x \in X :\ |f_m(x) - f_n(x)| &lt; \varepsilon$$</div><p>即 <span class="mx">$\sup_{x} |f_m(x) - f_n(x)| \to 0$</span>（<span class="mx">$m, n \to \infty$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.weierstrass-m-test.html">Weierstrass 判别法</a> <span class="an-en" lang="en">Weierstrass M-test</span> <code>prop.weierstrass-m-test</code>
+  <div class="an-stm"><p>设 <span class="mx">$f_n : X \to \mathbb{R}$</span> 满足 <span class="mx">$|f_n(x)| \le M_n$</span> 对一切 <span class="mx">$x \in X$</span> 成立，且<strong>正项级数</strong> <span class="mx">$\sum M_n$</span> 收敛。则函数项级数</p><div class="mx mx-d">$$\sum_{n=1}^{\infty} f_n(x)$$</div><p>在 <span class="mx">$X$</span> 上<strong>一致收敛</strong>（并且绝对收敛）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$|f_n(x)| \le M_n$</span>、<span class="mx">$\sum M_n$</span> 收敛。记部分和 <span class="mx">$S_N(x) := \sum_{n \le N} f_n(x)$</span>。</p><p>对 <span class="mx">$N' &gt; N$</span>，</p><div class="mx mx-d">$$|S_{N'}(x) - S_N(x)| \le \sum_{n = N+1}^{N'} |f_n(x)| \le \sum_{n = N+1}^{N'} M_n$$</div><p>右端与 <span class="mx">$x$</span> 无关，而 <span class="mx">$\sum M_n$</span> 收敛（由数项级数的 Cauchy 准则）使它可以任意小 —— 所以 <span class="mx">$\{S_N\}$</span> 是<strong>一致 Cauchy 列</strong>，因而一致收敛。绝对收敛同理（<span class="mx">$\sum |f_n(x)| \le \sum M_n$</span>）。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>证明的要害是「右端与 <span class="mx">$x$</span> 无关」这一步：把 <span class="mx">$x$</span> 从估计里彻底消掉，就得到了一致性。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.weierstrass-m-test">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.weierstrass-m-test.html#e-imp.weierstrass-m-test">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.uniform.html#proofs">函数列、幂级数与初等函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.weierstrass-m-test.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

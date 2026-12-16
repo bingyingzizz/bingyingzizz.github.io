@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>谱定理 Euler 公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：主曲率 + Weingarten 变换 + Rodrigues 定理 ⟹ Euler 公式。主方向标架下 W(e1) = k1e1 、 W(e2) = k2e2 ，且 e1⊥ e2 、 lVert e1rVert…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.dg-euler.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.surface.html#proofs">曲面论</a><span class="sep">›</span><span aria-current="page">imp.dg-euler</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.dg-euler</code></p>
+  <h1>谱定理 <span class="mx">$\implies$</span> Euler 公式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.principal-curvature.html">主曲率</a> <span class="op">+</span> <a href="../nodes/def.weingarten-map.html">Weingarten 变换</a> <span class="op">+</span> <a href="../nodes/thm.rodrigues.html">Rodrigues 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-formula-surface.html">Euler 公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.principal-curvature.html">主曲率</a> <span class="an-en" lang="en">Principal Curvatures</span> <code>def.principal-curvature</code>
+  <div class="an-stm"><p><span class="mx">$W$</span>（等价地对称矩阵 <span class="mx">$(h_{ij})$</span>）的特征值叫<strong>主曲率</strong>，记 <span class="mx">$k_{1} \ge k_{2}$</span>；对应的单位特征方向叫<strong>主方向</strong>。它们由特征方程给出：</p><div class="mx mx-d">$$\det(h_{ij}-k\,g_{ij}) = 0,\qquad \det(W-k\,\mathrm{id}) = 0 .$$</div><p>正交标架下 <span class="mx">$g_{ij} = \delta_{ij}$</span>，特征多项式是 <span class="mx">$k^{2}-2Hk+K$</span>，其中 <span class="mx">$H = \tfrac{1}{2}\operatorname{tr}W$</span>、<span class="mx">$K = \det W$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.weingarten-map.html">Weingarten 变换</a> <span class="an-en" lang="en">Weingarten Map (Shape Operator)</span> <code>def.weingarten-map</code>
+  <div class="an-stm"><p>设 <span class="mx">$e_{3} = n$</span>。<strong>Weingarten 变换</strong>定义为 Gauss 映射微分的相反数：</p><div class="mx mx-d">$$W(v) := -\mathrm{d}n(v) = -\mathrm{d}e_{3}(v),\qquad W\colon T_{p}S \to T_{p}S .$$</div><p>它确实落在切平面里（因为 <span class="mx">$\langle \mathrm{d}n(v), n\rangle = 0$</span>）。相对标架 <span class="mx">$e_{1}, e_{2}$</span>：</p><div class="mx mx-d">$$W(e_{j}) = \sum_{i=1}^{2}h_{ij}\,e_{i},\qquad h_{ij} := -c_{ij} = -\omega^{i}_{\ 3}(e_{j}),$$</div><p>并且 <span class="mx">$W$</span> 自伴：<span class="mx">$\langle W(v), w\rangle = \langle v, W(w)\rangle$</span>，即 <span class="mx">$(h_{ij})$</span> 对称。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rodrigues.html">Rodrigues 定理</a> <span class="an-en" lang="en">Rodrigues' Theorem</span> <code>thm.rodrigues</code>
+  <div class="an-stm"><p>设 <span class="mx">$v \in T_{p}U$</span>，<span class="mx">$v \ne 0$</span>，<span class="mx">$k := k_{n}(v)$</span>。则下列三条等价：</p><ol><li value="1"><span class="mx">$\mathrm{d}r(v)$</span> 是<strong>主方向</strong>，对应的主曲率就是 <span class="mx">$k$</span>；</li><li value="2"><span class="mx">$\mathrm{d}n(v) = -k\,\mathrm{d}r(v)$</span>，即 <span class="mx">$W(\mathrm{d}r(v)) = k\,\mathrm{d}r(v)$</span>；</li><li value="3"><span class="mx">$k_{n}$</span> 在 <span class="mx">$v$</span> 方向取驻值。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.euler-formula-surface.html">Euler 公式</a> <span class="an-en" lang="en">Euler's Formula for Principal Curvatures</span> <code>thm.euler-formula-surface</code>
+  <div class="an-stm"><p>取主方向标架：<span class="mx">$e_{1}, e_{2}$</span> 是单位正交主方向，<span class="mx">$W(e_{i}) = k_{i}e_{i}$</span>。设单位向量 <span class="mx">$V = \cos\theta\,e_{1}+\sin\theta\,e_{2}$</span>，则</p><div class="mx mx-d">$$k_{n}(V) = k_{1}\cos^{2}\theta+k_{2}\sin^{2}\theta .$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>主方向标架下 <span class="mx">$W(e_{1}) = k_{1}e_{1}$</span>、<span class="mx">$W(e_{2}) = k_{2}e_{2}$</span>，且 <span class="mx">$e_{1}\perp e_{2}$</span>、<span class="mx">$\lVert e_{1}\rVert = \lVert e_{2}\rVert = 1$</span>（<a class="pn-xlink" data-xlink="thm.rodrigues" href="#" title="thm.rodrigues">Rodrigues 定理</a> 给出特征向量的几何意义）。</p><p>设单位向量 <span class="mx">$V = \cos\theta\,e_{1}+\sin\theta\,e_{2}$</span>，则</p><div class="mx mx-d">$$k_{n}(V) = \langle W(V), V\rangle = \Bigl\langle k_{1}\cos\theta\,e_{1}+k_{2}\sin\theta\,e_{2},\ \cos\theta\,e_{1}+\sin\theta\,e_{2}\Bigr\rangle = k_{1}\cos^{2}\theta+k_{2}\sin^{2}\theta .$$</div><p>最后一步只用 <span class="mx">$e_{1}, e_{2}$</span> 的单位正交性：<span class="mx">$\langle e_{1}, e_{2}\rangle = 0$</span> 把交叉项消掉。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.dg-euler">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.euler-formula-surface.html#e-imp.dg-euler">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.surface.html#proofs">曲面论 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.dg-euler.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

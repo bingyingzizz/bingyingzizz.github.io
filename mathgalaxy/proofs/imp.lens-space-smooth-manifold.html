@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>透镜空间是光滑三维流形 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：透镜空间 + 自由真不连续作用的光滑商 ⟹ 光滑流形。S^3⊂ℂ^2 由 |z1|^2+|z2|^2=1 定义，梯度 (2bar z1,2bar z2) 在球面上不为零，故 S^3 是光滑三维流形。 Γ=ℤ/p…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.lens-space-smooth-manifold.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.lens-space-smooth-manifold</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.lens-space-smooth-manifold</code></p>
+  <h1>透镜空间是光滑三维流形</h1>
+  <p class="pf-rel big"><a href="../nodes/def.lens-space.html">透镜空间</a> <span class="op">+</span> <a href="../nodes/lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a> <span class="op">⟹</span> <a href="../nodes/def.smooth-manifold.html">光滑流形</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lens-space.html">透镜空间</a> <span class="an-en" lang="en">Lens space</span> <code>def.lens-space</code>
+  <div class="an-stm"><p>设 <span class="mx">$p\ge 2$</span>，<span class="mx">$q$</span> 是与 <span class="mx">$p$</span> 互素的整数。<strong>透镜空间</strong> <span class="mx">$L(p,q)$</span> 是三维球面 <span class="mx">$S^{3}=\{(z_{1},z_{2})\in\mathbb{C}^{2}:|z_{1}|^{2}+|z_{2}|^{2}=1\}$</span> 在自由作用 <span class="mx">$(z_{1},z_{2})\mapsto(\zeta z_{1},\zeta^{q}z_{2})$</span>（<span class="mx">$\zeta=e^{2\pi i/p}$</span>）下的轨道空间，即 <span class="mx">$L(p,q)=S^{3}/(\mathbb{Z}/p)$</span>。</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.free-proper-quotient-manifold.html">自由真不连续作用的光滑商</a> <span class="an-en" lang="en">Free proper discontinuous quotient manifold</span> <code>lem.free-proper-quotient-manifold</code>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$n$</span> 维光滑流形，有限群 <span class="mx">$\Gamma$</span> 光滑地作用在 <span class="mx">$M$</span> 上，且作用<strong>自由</strong>（<span class="mx">$g\ne e$</span> 时 <span class="mx">$gx\ne x$</span>）、<strong>真不连续</strong>（每个 <span class="mx">$x$</span> 有开邻域 <span class="mx">$U$</span> 使 <span class="mx">$gU\cap U=\emptyset$</span> 对所有 <span class="mx">$g\ne e$</span>）。则轨道空间 <span class="mx">$M/\Gamma$</span> 有唯一的光滑结构使商映射 <span class="mx">$\pi:M\to M/\Gamma$</span> 是局部微分同胚；特别地 <span class="mx">$M/\Gamma$</span> 是 <span class="mx">$n$</span> 维光滑流形。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.smooth-manifold.html">光滑流形</a> <span class="an-en" lang="en">Smooth Manifold</span> <code>def.smooth-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把 <span class="mx">$\mathbb{R}^{n}$</span> 上的微积分搬到「局部看起来像 <span class="mx">$\mathbb{R}^{n}$</span>」的空间上 —— 造一叠坐标卡，规定换卡时必须是光滑的，此后「光滑函数」才有意义。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><span class="mx">$S^{3}\subset\mathbb{C}^{2}$</span> 由 <span class="mx">$|z_{1}|^{2}+|z_{2}|^{2}=1$</span> 定义，梯度 <span class="mx">$(2\bar z_{1},2\bar z_{2})$</span> 在球面上不为零，故 <span class="mx">$S^{3}$</span> 是光滑三维流形。</p><p><span class="mx">$\Gamma=\mathbb{Z}/p$</span> 以 <span class="mx">$(z_{1},z_{2})\mapsto(\zeta z_{1},\zeta^{q}z_{2})$</span> 光滑作用。<span class="mx">$\gcd(p,q)=1$</span> 时作用自由：若 <span class="mx">$\zeta z_{1}=z_{1}$</span> 且 <span class="mx">$\zeta^{q}z_{2}=z_{2}$</span>，则 <span class="mx">$z_{1}=0$</span> 或 <span class="mx">$\zeta=1$</span>，<span class="mx">$z_{2}=0$</span> 或 <span class="mx">$\zeta^{q}=1$</span>；结合 <span class="mx">$|z_{1}|^{2}+|z_{2}|^{2}=1$</span> 可知 <span class="mx">$\zeta=1$</span>。</p><p>有限群在 Hausdorff 空间上的自由作用自动真不连续：每个点有开邻域与所有非平凡像不交（即上一引理证明的第一段）。</p><p>于是引理给出：轨道空间 <span class="mx">$L(p,q)=S^{3}/\Gamma$</span> 有唯一光滑结构使商映射为局部微分同胚，从而是三维光滑流形。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>透镜空间是光滑三维流形的特例；这一条只作逻辑包含、不分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.lens-space-smooth-manifold">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.smooth-manifold.html#e-imp.lens-space-smooth-manifold">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.lens-space-smooth-manifold.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

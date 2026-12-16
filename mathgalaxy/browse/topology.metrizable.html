@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>可度量化（Metrizability）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="可度量化 / Metrizability：6 个概念。回答「这个拓扑能不能由一个度量给出」：正则 + 第二可数 ⇒ 可度量化（Urysohn）→ Nagata–Smirnov 与 Bing 的充要条件（局部有限/离散的基）→ 度量化与仿紧、紧性的关系。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topology.metrizable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">可度量化</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>可度量化 <span lang="en">Metrizability</span></h1>
+  <p class="lede">回答「这个拓扑能不能由一个度量给出」：正则 + 第二可数 ⇒ 可度量化（Urysohn）→ Nagata–Smirnov 与 Bing 的充要条件（局部有限/离散的基）→ 度量化与仿紧、紧性的关系。</p>
+  <p class="at-meta"><code>topology.metrizable</code> · 6 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=topology.metrizable">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.metrizable">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.metrizable.html">可度量化空间</a><span class="an-en" lang="en">Metrizable Space</span><code>def.metrizable</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$(X, \mathcal{T})$</span> 叫<strong>可度量化的</strong>，如果存在 <span class="mx">$X$</span> 上的距离 <span class="mx">$d$</span>，使 <span class="mx">$d$</span> 诱导的拓扑恰是 <span class="mx">$\mathcal{T}$</span>：</p><div class="mx mx-d">$$\mathcal{T}_{d} = \mathcal{T},\qquad \mathcal{T}_{d} := \{\, U \subseteq X : \forall x \in U\ \exists r &gt; 0,\ B_{d}(x, r) \subseteq U \,\}.$$</div><p>等价地说：<span class="mx">$X$</span> 与某个距离空间<strong>同胚</strong>，即存在一个与 <span class="mx">$\mathcal{T}$</span> 相容的度量（compatible metric）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.metric-space.html">距离空间</a> <a class="pf" href="../proofs/imp.pcp-metric-metrizable.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a></p>
+</li>
+<li class="an" id="thm.metric-paracompact">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.metric-paracompact.html">Stone 定理</a><span class="an-en" lang="en">A. H. Stone's Theorem</span><code>thm.metric-paracompact</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, d)$</span> 是距离空间。则 <span class="mx">$X$</span>（带 <span class="mx">$d$</span> 诱导的拓扑）是<strong>仿紧</strong>的：它的每个开覆盖都有局部有限的开加细。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.metric-space.html">距离空间</a> <a class="pf" href="../proofs/imp.metric-paracompact-b5.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a></p>
+</li>
+<li class="an" id="prop.metrizable-normal">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.metrizable-normal.html">可度量化空间的性质</a><span class="an-en" lang="en">Properties of Metrizable Spaces</span><code>prop.metrizable-normal</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>可度量化的</strong>拓扑空间。则 <span class="mx">$X$</span></p><ol><li value="1">是 <strong>Hausdorff</strong> 的，且是<strong>第一可数</strong>的；</li><li value="2">是<strong>正规</strong>的（因此正则，Urysohn 引理与 Tietze 扩张定理都可用）；</li><li value="3">是<strong>仿紧</strong>的（Stone 定理）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.metric-paracompact.html">Stone 定理</a> <a class="pf" href="../proofs/imp.pcp-stone-metrizable-paracompact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metrizable.html">可度量化空间</a> · <a href="../nodes/def.first-countable.html">第一可数空间</a> · <a href="../nodes/def.normal-space.html">正规空间</a></p>
+</li>
+<li class="an" id="thm.nagata-smirnov">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a><span class="an-en" lang="en">Nagata–Smirnov Metrization Theorem</span><code>thm.nagata-smirnov</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正则</strong>（含 <span class="mx">$T_{1}$</span>）空间，且它的拓扑有一个 <strong><span class="mx">$\sigma$</span>-局部有限的基</strong>（基可以写成可数多个局部有限的子族之并）。则 <span class="mx">$X$</span> 是<strong>可度量化的</strong>。</p><p>反过来，每个可度量化的空间都有 <span class="mx">$\sigma$</span>-局部有限的基，所以这是<strong>充要条件</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metrizable.html">可度量化空间</a> · <a href="../nodes/def.sigma-locally-finite.html">可数并的局部有限族</a></p>
+</li>
+<li class="an" id="thm.bing-metrization">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bing-metrization.html">离散基度量化定理</a><span class="an-en" lang="en">Bing Metrization Theorem</span><code>thm.bing-metrization</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正则</strong>（含 <span class="mx">$T_{1}$</span>）空间，且它的拓扑有 <strong><span class="mx">$\sigma$</span>-离散的基</strong>。则 <span class="mx">$X$</span> 是<strong>可度量化的</strong>。</p><p>反过来，每个可度量化的空间都有 <span class="mx">$\sigma$</span>-离散的基，所以这也是<strong>充要条件</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a> + <a href="../nodes/def.sigma-locally-finite.html">可数并的局部有限族</a> <a class="pf" href="../proofs/imp.pcp-bing-from-ns.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.sigma-locally-finite.html">可数并的局部有限族</a></p>
+</li>
+<li class="an" id="thm.urysohn-metrization">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.urysohn-metrization.html">Урысон 度量化定理</a><span class="an-en" lang="en">Urysohn Metrization Theorem</span><code>thm.urysohn-metrization</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>正则</strong>（含 <span class="mx">$T_{1}$</span>）的<strong>第二可数</strong>空间。则 <span class="mx">$X$</span> 是<strong>可度量化的</strong>：存在与 <span class="mx">$X$</span> 的拓扑相容的距离。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.urysohn.html">Урысон 引理</a> <a class="pf" href="../proofs/dep.pcp-urysohn-lemma-metrization.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a> + <a href="../nodes/def.second-countable.html">第二可数空间</a> <a class="pf" href="../proofs/imp.pcp-urysohn-from-ns.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.second-countable.html">第二可数空间</a> · <a href="../nodes/def.metrizable.html">可度量化空间</a> · <a href="../nodes/def.normal-space.html">正规空间</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/dep.pcp-urysohn-lemma-metrization.html">dep.pcp-urysohn-lemma-metrization</a> <span class="pf-rel"><a href="../nodes/lem.urysohn.html">Урысон 引理</a> <span class="op">⟹</span> <a href="../nodes/thm.urysohn-metrization.html">Урысон 度量化定理</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.pcp-metric-metrizable.html">imp.pcp-metric-metrizable</a> <span class="pf-rel"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/def.metrizable.html">可度量化空间</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pcp-stone-metrizable-paracompact.html">imp.pcp-stone-metrizable-paracompact</a> <span class="pf-rel"><a href="../nodes/thm.metric-paracompact.html">Stone 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.metrizable-normal.html">可度量化空间的性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pcp-bing-from-ns.html">imp.pcp-bing-from-ns</a> <span class="pf-rel"><a href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a> <span class="op">+</span> <a href="../nodes/def.sigma-locally-finite.html">可数并的局部有限族</a> <span class="op">⟹</span> <a href="../nodes/thm.bing-metrization.html">离散基度量化定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pcp-urysohn-from-ns.html">imp.pcp-urysohn-from-ns</a> <span class="pf-rel"><a href="../nodes/thm.nagata-smirnov.html">局部有限基度量化定理</a> <span class="op">+</span> <a href="../nodes/def.second-countable.html">第二可数空间</a> <span class="op">⟹</span> <a href="../nodes/thm.urysohn-metrization.html">Урысон 度量化定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.metric-paracompact-b5.html">imp.metric-paracompact-b5</a> <span class="pf-rel"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/thm.metric-paracompact.html">Stone 定理</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topology.paracompact.html">← 仿紧与单位分解</a><a href="./">目录 Atlas</a><a href="diffgeom.frame.html">活动标架与结构方程 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

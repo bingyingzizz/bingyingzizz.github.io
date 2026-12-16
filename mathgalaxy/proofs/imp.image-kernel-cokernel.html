@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.image-kernel-cokernel · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：像 / 余像 + 核与余核 + 阿贝尔范畴 ⟹ 像就是余核的核。证明（两条基本事实：阿贝尔范畴里每个单态射都是它余核的核、每个满态射都是它核的余核）。 记 m := ker(N → coker f) ，它按定义是单态射 ✓。 （一） f 穿过 m 。 因为 (coker f) ∘…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.image-kernel-cokernel.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴</a><span class="sep">›</span><span aria-current="page">imp.image-kernel-cokernel</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.image-kernel-cokernel</code></p>
+  <h1><a href="../nodes/def.image.html">像 / 余像</a> <span class="op">+</span> <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.image-kernel-cokernel.html">像就是余核的核</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.image.html">像 / 余像</a> <span class="op">+</span> <a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="op">+</span> <a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.image-kernel-cokernel.html">像就是余核的核</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.image.html">像 / 余像</a> <span class="an-en" lang="en">Image and coimage</span> <code>def.image</code>
+  <div class="an-stm"><p>态射 <span class="mx">$f : X \to Y$</span> 的<strong>像</strong> <span class="mx">$\operatorname{im} f$</span> 是 <span class="mx">$Y$</span> 的一个子对象，它在一切分解 <span class="mx">$f : X \to I \rightarrowtail Y$</span> 组成的范畴中是<strong>始对象</strong>（即：任何别的分解都唯一地穿过它）。</p><p>对偶地，<span class="mx">$\operatorname{coim} f$</span> 是分解 <span class="mx">$X \twoheadrightarrow I \to Y$</span> 的余泛对象。</p><p>总有一个态射</p><div class="mx mx-d">$$\operatorname{coim} f \longrightarrow \operatorname{im} f$$</div><p>它是同构时，称 <span class="mx">$f$</span> 是<strong>严格的</strong>（strict）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.kernel-cokernel.html">核与余核</a> <span class="an-en" lang="en">Kernel and Cokernel</span> <code>def.kernel-cokernel</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是（预）加法范畴，<span class="mx">$f : M \to N$</span>。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.abelian-category.html">阿贝尔范畴</a> <span class="an-en" lang="en">Abelian category</span> <code>def.abelian-category</code>
+  <div class="an-stm"><p><strong>阿贝尔范畴</strong>是满足下列等价条件之一的预阿贝尔范畴：</p><ol><li value="1">每个单态射都是核，每个满态射都是余核（即两类态射都是正则的）。</li><li value="2">对每个单态射 <span class="mx">$i$</span>，它是自身余核的核；对每个满态射 <span class="mx">$e$</span>，它是自身核的余核。</li><li value="3">对每个态射 <span class="mx">$f$</span>，典范比较态射 <span class="mx">$\operatorname{coim} f\to\operatorname{im} f$</span> 是同构，其中 <span class="mx">$\operatorname{coim} f=\operatorname{coker}(\ker f)$</span>，<span class="mx">$\operatorname{im} f=\ker(\operatorname{coker} f)$</span>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.image-kernel-cokernel.html">像就是余核的核</a> <span class="an-en" lang="en">The Image Is the Kernel of the Cokernel</span> <code>prop.image-kernel-cokernel</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{C}$</span> 是阿贝尔范畴，<span class="mx">$f : M \to N$</span>。则</p><div class="mx mx-d">$$\operatorname{im} f \;=\; \ker\bigl(N \longrightarrow \operatorname{coker} f\bigr), \qquad \operatorname{coim} f \;=\; \operatorname{coker}\bigl(\ker f \longrightarrow M\bigr).$$</div><p>特别地典范态射 <span class="mx">$\operatorname{coim} f \to \operatorname{im} f$</span> 是同构 —— <strong>阿贝尔范畴里每个态射都是严格的</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明（两条基本事实：阿贝尔范畴里每个单态射都是它余核的核、每个满态射都是它核的余核）。</strong> 记 <span class="mx">$m := \ker\bigl(N \to \operatorname{coker} f\bigr)$</span>，它按定义是单态射 ✓。 <strong>（一）<span class="mx">$f$</span> 穿过 <span class="mx">$m$</span>。</strong> 因为 <span class="mx">$(\operatorname{coker} f) \circ f = 0$</span> ✓，而 <span class="mx">$m$</span> 正是这个映射的核，所以 <span class="mx">$f$</span> 唯一地分解为 <span class="mx">$f = m \circ e$</span> ✓。 <strong>（二）<span class="mx">$m$</span> 最小。</strong> 设 <span class="mx">$f = m' \circ e'$</span> 是任意分解且 <span class="mx">$m'$</span> 是单态射。</p><p>因为 <span class="mx">$(\operatorname{coker} m') \circ m' = 0$</span> ✓，得 <span class="mx">$(\operatorname{coker} m') \circ f = 0$</span>，于是由 <span class="mx">$\operatorname{coker} f$</span> 的泛性质，<span class="mx">$\operatorname{coker} m'$</span> 穿过 <span class="mx">$\operatorname{coker} f$</span> ✓，特别地</p><div class="mx mx-d">$$(\operatorname{coker} m') \circ m = 0.$$</div><p>再用「单态射 <span class="mx">$m'$</span> 是它自己余核的核」：<span class="mx">$m' = \ker(\operatorname{coker} m')$</span> ✓，于是 <span class="mx">$m$</span> 唯一地穿过 <span class="mx">$m'$</span> —— 即 <span class="mx">$m$</span> 是「<span class="mx">$f$</span> 能穿过的各种单态射」里最小的那个 ✓。 （一）（二）合起来，<span class="mx">$m$</span> 连同分解 <span class="mx">$f = m \circ e$</span> 正是<strong>像</strong>的泛性质 ✓，所以 <span class="mx">$\operatorname{im} f = \ker(\operatorname{coker} f)$</span> ✓。 对偶地把箭头反过来（在 <span class="mx">$\mathcal{C}^{\mathrm{op}}$</span> 里做同一件事）即得余像那条 ✓。 <strong>（三）严格性。</strong> 由 (一) 的分解 <span class="mx">$f = m \circ e$</span> 与它的对偶分解，<span class="mx">$\operatorname{coim} f \to \operatorname{im} f$</span> 两边都是同一个中间对象，于是它是同构 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.image-kernel-cokernel">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.image-kernel-cokernel.html#e-imp.image-kernel-cokernel">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.ab.html#proofs">加法与阿贝尔范畴 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.image-kernel-cokernel.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

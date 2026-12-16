@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数论函数与素数分布（Arithmetic Functions and Distribution of Primes）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="数论函数与素数分布 / Arithmetic Functions and Distribution of Primes：20 个概念。把「算术函数」做成一套可算的东西：积性函数 → 除数函数 τ、σ → Möbius 函数 μ → Möbius 反演 → 素数计数 π、θ、ψ → Чебышёв 估计 → Ber…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/number.functions.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#number">数论</a><span class="sep">›</span><span aria-current="page">数论函数与素数分布</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#6E8B3D">
+  <p class="eyebrow">数论 · Number Theory · 星团 cluster</p>
+  <h1>数论函数与素数分布 <span lang="en">Arithmetic Functions and Distribution of Primes</span></h1>
+  <p class="lede">把「算术函数」做成一套可算的东西：积性函数 → 除数函数 τ、σ → Möbius 函数 μ → Möbius 反演 → 素数计数 π、θ、ψ → Чебышёв 估计 → Bertrand 假设 → 素数定理（只给陈述与骨架）。</p>
+  <p class="at-meta"><code>number.functions</code> · 20 个概念 concepts · 15 个证明页 proof pages ·
+    <a href="../#c=number.functions">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.prime-counting">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.prime-counting.html">素数计数函数</a><span class="an-en" lang="en">Prime counting functions</span><code>def.prime-counting</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$x &gt; 0$</span> 定义</p><div class="mx mx-d">$$\pi(x) := \sum_{p \le x} 1, \qquad \theta(x) := \sum_{p \le x} \log p, \qquad \psi(x) := \sum_{p^{k} \le x} \log p .$$</div><p><span class="mx">$\pi$</span> 数素数个数，<span class="mx">$\theta$</span> 按对数加权，<span class="mx">$\psi$</span>（<strong>Чебышёв 函数</strong>）把所有素数幂一起数。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.prime.html">素数</a></p>
+</li>
+<li class="an" id="lem.abel-theta-pi">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a><span class="an-en" lang="en">Abel transform for theta and pi</span><code>lem.abel-theta-pi</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p><span class="mx">$\theta(x)=\pi(x)\log x-\int_{2}^{x}\frac{\pi(t)}{t}\,\mathrm{d}t$</span>，<span class="mx">$\pi(x)=\frac{\theta(x)}{\log x}+\int_{2}^{x}\frac{\theta(t)}{t\log^{2}t}\,\mathrm{d}t$</span>（<span class="mx">$x\ge2$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.prime-counting.html">素数计数函数</a> <a class="pf" href="../proofs/imp.pnt-lemma3.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="lem.psi-theta-sum">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a><span class="an-en" lang="en">Chebyshev psi–theta relation</span><code>lem.psi-theta-sum</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$x\ge1$</span>，<span class="mx">$\psi(x)=\sum_{k\ge1}\theta\bigl(x^{1/k}\bigr)$</span>。和式有限：<span class="mx">$p^{k}\le x$</span> 迫使 <span class="mx">$k\le\log_{2}x$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.prime-counting.html">素数计数函数</a> <a class="pf" href="../proofs/imp.pnt-lemma1.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="lem.theta-pi-equivalence">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a><span class="an-en" lang="en">Equivalence of theta and pi asymptotics</span><code>lem.theta-pi-equivalence</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p><span class="mx">$\theta(x)\sim x$</span> 当且仅当 <span class="mx">$\pi(x)\sim x/\log x$</span>（<span class="mx">$x\to\infty$</span>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a> <a class="pf" href="../proofs/imp.pnt-lemma4.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.divisor-formula">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.divisor-formula.html">τ 与 σ 的乘积公式</a><span class="an-en" lang="en">Product formula for divisor functions</span><code>thm.divisor-formula</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n = p_{1}^{e_{1}} \cdots p_{r}^{e_{r}}$</span>。则</p><div class="mx mx-d">$$\tau(n) = \prod_{i=1}^{r} (e_{i} + 1), \qquad \sigma(n) = \prod_{i=1}^{r} \frac{p_{i}^{\,e_{i}+1} - 1}{p_{i} - 1} .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <a class="pf" href="../proofs/imp.nt-divisor-formula.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.chebyshev-estimate">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a><span class="an-en" lang="en">Chebyshev estimate</span><code>thm.chebyshev-estimate</code><span class="lay" title="依赖深度 dependency depth">L16</span></div>
+  <div class="an-stm"><p>存在常数 <span class="mx">$0 &lt; c_{1} &lt; c_{2}$</span> 使对一切 <span class="mx">$x \ge 2$</span>，</p><div class="mx mx-d">$$c_{1}\,\frac{x}{\log x} &lt; \pi(x) &lt; c_{2}\,\frac{x}{\log x} .$$</div><p>（<span class="mx">$\pi(x) \asymp x/\log x$</span>；初等证明给出的常数例如 <span class="mx">$0.28$</span> 与 <span class="mx">$6$</span>。）</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.divisor-formula.html">τ 与 σ 的乘积公式</a> <a class="pf" href="../proofs/imp.nt-chebyshev.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.prime-counting.html">素数计数函数</a></p>
+</li>
+<li class="an" id="lem.psi-theta-asymptotic">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a><span class="an-en" lang="en">Psi minus theta is little-o of x</span><code>lem.psi-theta-asymptotic</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p><span class="mx">$\psi(x)-\theta(x)=O(\sqrt{x}\log x)=o(x)$</span>。因此 <span class="mx">$\psi(x)\sim x\iff\theta(x)\sim x$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a> + <a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <a class="pf" href="../proofs/imp.pnt-lemma2.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.bertrand">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bertrand.html">Bertrand 假设</a><span class="an-en" lang="en">Bertrand postulate</span><code>thm.bertrand</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p>对每个整数 <span class="mx">$n &gt; 1$</span>，存在素数 <span class="mx">$p$</span> 使 <span class="mx">$n &lt; p &lt; 2n$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <a class="pf" href="../proofs/imp.nt-bertrand.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.multiplicative-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.multiplicative-function.html">积性函数</a><span class="an-en" lang="en">Multiplicative function</span><code>def.multiplicative-function</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>称 <span class="mx">$f : \mathbb{N}^{+} \to \mathbb{C}$</span> 是<strong>积性函数</strong>，若 <span class="mx">$f(1) = 1$</span> 且对互素的 <span class="mx">$m, n$</span>（即 <span class="mx">$\gcd(m,n) = 1$</span>）有</p><div class="mx mx-d">$$f(mn) = f(m)\,f(n) .$$</div><p>若上式对<strong>一切</strong> <span class="mx">$m, n$</span> 都成立（不要求互素），称 <span class="mx">$f$</span> 是<strong>完全积性</strong>的。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <a class="pf" href="../proofs/imp.nt-multiplicative-from-fta.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.divisor-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.divisor-function.html">除数函数 τ 与 σ</a><span class="an-en" lang="en">Divisor functions</span><code>def.divisor-function</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$n \ge 1$</span> 定义</p><div class="mx mx-d">$$\tau(n) := \#\{\, d \ge 1 : d \mid n \,\}, \qquad \sigma(n) := \sum_{d \mid n} d .$$</div><p><span class="mx">$\tau(n)$</span> 是 <span class="mx">$n$</span> 的正因数个数，<span class="mx">$\sigma(n)$</span> 是它们之和。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.multiplicative-function.html">积性函数</a></p>
+</li>
+<li class="an" id="def.mobius-function">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.mobius-function.html">Möbius 函数</a><span class="an-en" lang="en">Möbius function</span><code>def.mobius-function</code><span class="lay" title="依赖深度 dependency depth">L23</span></div>
+  <div class="an-stm"><p>定义</p><p><span class="mx">$\mu : \mathbb{N} \to \mathbb{Z}$</span> 按 <span class="mx">$n$</span> 的素因子结构定义：</p><ul><li><span class="mx">$n = 1$</span> 时 <span class="mx">$\mu(1) = 1$</span>；</li><li><span class="mx">$n$</span> 是 <span class="mx">$r$</span> 个<strong>互不相同</strong>素数之积（<span class="mx">$n = p_{1}p_{2}\cdots p_{r}$</span>）时 <span class="mx">$\mu(n) = (-1)^{r}$</span>；</li><li><span class="mx">$n$</span> <strong>含平方因子</strong>（存在素数 <span class="mx">$p$</span> 使 <span class="mx">$p^{2} \mid n$</span>）时 <span class="mx">$\mu(n) = 0$</span>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.multiplicative-function.html">积性函数</a></p>
+</li>
+<li class="an" id="thm.mu-sum">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mu-sum.html">Möbius 和的恒等式</a><span class="an-en" lang="en">Sum of the Möbius function over divisors</span><code>thm.mu-sum</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$n \ge 1$</span>，</p><div class="mx mx-d">$$\sum_{d \mid n} \mu(d) = \begin{cases} 1, &amp; n = 1, \\ 0, &amp; n &gt; 1 . \end{cases}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.mobius-function.html">Möbius 函数</a> <a class="pf" href="../proofs/imp.nt-mu-sum.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.mobius-function.html">Möbius 函数</a></p>
+</li>
+<li class="an" id="thm.mobius-inversion">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mobius-inversion.html">Möbius 反演</a><span class="an-en" lang="en">Möbius inversion</span><code>thm.mobius-inversion</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f, g : \mathbb{N}^{+} \to \mathbb{C}$</span>。则</p><div class="mx mx-d">$$g(n) = \sum_{d \mid n} f(d)\quad \forall n \qquad \iff \qquad f(n) = \sum_{d \mid n} \mu(d)\, g\!\left(\frac{n}{d}\right) \quad \forall n .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mu-sum.html">Möbius 和的恒等式</a> <a class="pf" href="../proofs/imp.nt-mobius-inversion.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a></p>
+</li>
+<li class="an" id="def.riemann-zeta">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a><span class="an-en" lang="en">Riemann zeta function</span><code>def.riemann-zeta</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$\operatorname{Re} s &gt; 1$</span> 定义</p><div class="mx mx-d">$$\zeta(s) := \sum_{n=1}^{\infty} \frac{1}{n^{s}} = \sum_{n=1}^{\infty} e^{-s\log n}.$$</div><p>这个级数在该半平面上<strong>绝对收敛且内闭一致收敛</strong>，所以 <span class="mx">$\zeta$</span> 在 <span class="mx">$\{\operatorname{Re} s &gt; 1\}$</span> 上全纯。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.series.html">级数收敛</a> · <a href="../nodes/def.absolute-convergence.html">绝对收敛</a> · <a href="../nodes/def.holomorphic.html">全纯函数</a> · <a href="../nodes/def.analytic-continuation.html">解析延拓</a></p>
+</li>
+<li class="an" id="lem.newman-tauberian">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.newman-tauberian.html">Newman 解析定理</a><span class="an-en" lang="en">Newman's Tauberian lemma</span><code>lem.newman-tauberian</code><span class="lay" title="依赖深度 dependency depth">L33</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f:[0,\infty)\to\mathbb{C}$</span> 有界、局部可积，且其 Laplace 变换</p><div class="mx mx-d">$$g(z)=\int_{0}^{\infty}f(t)\,e^{-zt}\,\mathrm{d}t\qquad(\operatorname{Re}z&gt;0)$$</div><p>解析延拓到包含闭半平面 <span class="mx">$\{\operatorname{Re}z\ge0\}$</span> 的某个开集上。则反常积分 <span class="mx">$\int_{0}^{\infty}f(t)\,\mathrm{d}t$</span> 收敛，且等于 <span class="mx">$g(0)$</span>。</p><p>这是 Newman 为素数定理给出的 Tauber 引理；它把「<span class="mx">$\psi(x)\sim x$</span>」的分析核心压成一条围道估计，见 <a class="pn-xlink" data-xlink="thm.prime-number-theorem" href="#" title="thm.prime-number-theorem">素数定理</a>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> + <a href="../nodes/thm.residue.html">留数定理</a> + <a href="../nodes/def.contour-integral.html">复围道积分</a> + <a href="../nodes/def.analytic-continuation.html">解析延拓</a> + <a href="../nodes/def.holomorphic.html">全纯函数</a> <a class="pf" href="../proofs/imp.newman-contour.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.analytic-continuation.html">解析延拓</a> · <a href="../nodes/def.holomorphic.html">全纯函数</a> · <a href="../nodes/def.locally-integrable.html">局部可积</a> · <a href="../nodes/def.contour-integral.html">复围道积分</a></p>
+</li>
+<li class="an" id="def.dirichlet-character">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.dirichlet-character.html">狄利克雷特征标</a><span class="an-en" lang="en">Dirichlet character</span><code>def.dirichlet-character</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p>固定 <span class="mx">$n \ge 1$</span>。<strong>狄利克雷特征标</strong>（mod <span class="mx">$n$</span>）是一个群同态</p><div class="mx mx-d">$$\chi : \bigl(\mathbb{Z}/n\mathbb{Z}\bigr)^{\times} \longrightarrow \mathbb{C}^{\times},$$</div><p>再把它<strong>延拓</strong>成 <span class="mx">$\mathbb{Z}$</span> 上的函数：<span class="mx">$\chi(a) := \chi(a \bmod n)$</span> 当 <span class="mx">$\gcd(a,n) = 1$</span>，否则 <span class="mx">$\chi(a) := 0$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.gcd.html">最大公因数</a> · <a href="../nodes/def.group-hom.html">群同态、核与像</a> · <a href="../nodes/def.congruence.html">同余</a> · <a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a></p>
+</li>
+<li class="an" id="prop.zeta-continuation">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a><span class="an-en" lang="en">Meromorphic continuation of zeta</span><code>prop.zeta-continuation</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p><span class="mx">$\zeta$</span> 延拓为 <span class="mx">$\operatorname{Re}s&gt;0$</span> 上的亚纯函数，唯一极点是 <span class="mx">$s=1$</span> 的单极点、留数 <span class="mx">$1$</span>；在 <span class="mx">$\operatorname{Re}s&gt;0$</span> 上有 <span class="mx">$\zeta(s)=\frac{s}{s-1}-s\int_{1}^{\infty}\{x\}\,x^{-s-1}\,\mathrm{d}x$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> <a class="pf" href="../proofs/imp.pnt-zeta-cont.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.euler-product">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.euler-product.html">Euler 乘积</a><span class="an-en" lang="en">Euler product</span><code>thm.euler-product</code><span class="lay" title="依赖深度 dependency depth">L34</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$\operatorname{Re} s &gt; 1$</span>，</p><div class="mx mx-d">$$\zeta(s) \;=\; \prod_{p\ \text{素数}} \frac{1}{1 - p^{-s}},$$</div><p>右端的无穷乘积绝对收敛。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> + <a href="../nodes/def.prime.html">素数</a> + <a href="../nodes/thm.geometric-series.html">几何级数</a> + <a href="../nodes/def.absolute-convergence.html">绝对收敛</a> <a class="pf" href="../proofs/imp.euler-product.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> · <a href="../nodes/def.prime.html">素数</a></p>
+</li>
+<li class="an" id="thm.zeta-no-zeros-line1">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a><span class="an-en" lang="en">Zeta has no zeros on the line Re(s)=1</span><code>thm.zeta-no-zeros-line1</code><span class="lay" title="依赖深度 dependency depth">L35</span></div>
+  <div class="an-stm"><p>对一切 <span class="mx">$t\in\mathbb{R}$</span>，<span class="mx">$\zeta(1+it)\ne0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.euler-product.html">Euler 乘积</a> + <a href="../nodes/prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a> + <a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> <a class="pf" href="../proofs/imp.pnt-zeta-nozeros.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.prime-number-theorem">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.prime-number-theorem.html">素数定理</a><span class="an-en" lang="en">Prime number theorem</span><code>thm.prime-number-theorem</code><span class="lay" title="依赖深度 dependency depth">L36</span></div>
+  <div class="an-stm"><div class="mx mx-d">$$\lim_{x \to \infty} \frac{\pi(x)}{x / \log x} = 1 .$$</div><p>等价形式：<span class="mx">$\theta(x) \sim x$</span>、<span class="mx">$\psi(x) \sim x$</span>、<span class="mx">$p_{n} \sim n\log n$</span>（<span class="mx">$p_{n}$</span> 是第 <span class="mx">$n$</span> 个素数）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.newman-tauberian.html">Newman 解析定理</a> + <a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> + <a href="../nodes/thm.euler-product.html">Euler 乘积</a> + <a href="../nodes/prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a> + <a href="../nodes/thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a> + <a href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a> + <a href="../nodes/lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a> <a class="pf" href="../proofs/imp.nt-newman.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.prime-counting.html">素数计数函数</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">15</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pnt-lemma1.html">imp.pnt-lemma1</a> <span class="pf-rel"><a href="../nodes/def.prime-counting.html">素数计数函数</a> <span class="op">⟹</span> <a href="../nodes/lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pnt-lemma2.html">imp.pnt-lemma2</a> <span class="pf-rel"><a href="../nodes/lem.psi-theta-sum.html">ψ 与 θ 的分组恒等式</a> <span class="op">+</span> <a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="op">⟹</span> <a href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pnt-lemma3.html">imp.pnt-lemma3</a> <span class="pf-rel"><a href="../nodes/def.prime-counting.html">素数计数函数</a> <span class="op">⟹</span> <a href="../nodes/lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pnt-lemma4.html">imp.pnt-lemma4</a> <span class="pf-rel"><a href="../nodes/lem.abel-theta-pi.html">θ 与 π 的 Abel 变换</a> <span class="op">⟹</span> <a href="../nodes/lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pnt-zeta-cont.html">imp.pnt-zeta-cont</a> <span class="pf-rel"><a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> <span class="op">⟹</span> <a href="../nodes/prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.pnt-zeta-nozeros.html">imp.pnt-zeta-nozeros</a> <span class="pf-rel"><a href="../nodes/thm.euler-product.html">Euler 乘积</a> <span class="op">+</span> <a href="../nodes/prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a> <span class="op">+</span> <a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> <span class="op">⟹</span> <a href="../nodes/thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.newman-contour.html">imp.newman-contour</a> <span class="pf-rel"><a href="../nodes/thm.cauchy-integral-formula.html">Cauchy 积分公式</a> <span class="op">+</span> <a href="../nodes/thm.residue.html">留数定理</a> <span class="op">+</span> <a href="../nodes/def.contour-integral.html">复围道积分</a> <span class="op">+</span> <a href="../nodes/def.analytic-continuation.html">解析延拓</a> <span class="op">+</span> <a href="../nodes/def.holomorphic.html">全纯函数</a> <span class="op">⟹</span> <a href="../nodes/lem.newman-tauberian.html">Newman 解析定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-newman.html">imp.nt-newman</a> <span class="pf-rel"><a href="../nodes/lem.newman-tauberian.html">Newman 解析定理</a> <span class="op">+</span> <a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="op">+</span> <a href="../nodes/thm.euler-product.html">Euler 乘积</a> <span class="op">+</span> <a href="../nodes/prop.zeta-continuation.html">ζ 的亚纯延拓（到 Re s&gt;0）</a> <span class="op">+</span> <a href="../nodes/thm.zeta-no-zeros-line1.html">ζ 在 Re s=1 上无零点</a> <span class="op">+</span> <a href="../nodes/lem.psi-theta-asymptotic.html">ψ 与 θ 的差是 o(x)</a> <span class="op">+</span> <a href="../nodes/lem.theta-pi-equivalence.html">θ~x 与 π~x/log x 等价</a> <span class="op">⟹</span> <a href="../nodes/thm.prime-number-theorem.html">素数定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-multiplicative-from-fta.html">imp.nt-multiplicative-from-fta</a> <span class="pf-rel"><a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="op">⟹</span> <a href="../nodes/def.multiplicative-function.html">积性函数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-divisor-formula.html">imp.nt-divisor-formula</a> <span class="pf-rel"><a href="../nodes/thm.fundamental-arithmetic.html">算术基本定理</a> <span class="op">⟹</span> <a href="../nodes/thm.divisor-formula.html">τ 与 σ 的乘积公式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-mu-sum.html">imp.nt-mu-sum</a> <span class="pf-rel"><a href="../nodes/def.mobius-function.html">Möbius 函数</a> <span class="op">⟹</span> <a href="../nodes/thm.mu-sum.html">Möbius 和的恒等式</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-mobius-inversion.html">imp.nt-mobius-inversion</a> <span class="pf-rel"><a href="../nodes/thm.mu-sum.html">Möbius 和的恒等式</a> <span class="op">⟹</span> <a href="../nodes/thm.mobius-inversion.html">Möbius 反演</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-chebyshev.html">imp.nt-chebyshev</a> <span class="pf-rel"><a href="../nodes/thm.divisor-formula.html">τ 与 σ 的乘积公式</a> <span class="op">⟹</span> <a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.nt-bertrand.html">imp.nt-bertrand</a> <span class="pf-rel"><a href="../nodes/thm.chebyshev-estimate.html">Чебышёв 估计</a> <span class="op">⟹</span> <a href="../nodes/thm.bertrand.html">Bertrand 假设</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.euler-product.html">imp.euler-product</a> <span class="pf-rel"><a href="../nodes/def.riemann-zeta.html">黎曼 ζ 函数</a> <span class="op">+</span> <a href="../nodes/def.prime.html">素数</a> <span class="op">+</span> <a href="../nodes/thm.geometric-series.html">几何级数</a> <span class="op">+</span> <a href="../nodes/def.absolute-convergence.html">绝对收敛</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-product.html">Euler 乘积</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="algebra.rings.html">← 整环与分解</a><a href="./">目录 Atlas</a><a href="number.quadratic.html">二次剩余与原根 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

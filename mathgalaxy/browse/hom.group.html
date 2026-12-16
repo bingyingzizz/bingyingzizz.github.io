@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>群上同调（Group Cohomology）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="群上同调 / Group Cohomology：13 个概念。从群作用造出不变量：群环与 G -模 → 不变量函子 (-)^G 及其导出函子 H^n(G,-) → 标准（bar）消解 → H^1 与半直积、 H^2 与群扩张、 2 -上圈 → 低次正合序列。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/hom.group.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#homology">同调代数</a><span class="sep">›</span><span aria-current="page">群上同调</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#C89A2B">
+  <p class="eyebrow">同调代数 · Homological Algebra · 星团 cluster</p>
+  <h1>群上同调 <span lang="en">Group Cohomology</span></h1>
+  <p class="lede">从群作用造出不变量：群环与 <span class="mx">$G$</span>-模 → 不变量函子 <span class="mx">$(-)^G$</span> 及其导出函子 <span class="mx">$H^n(G,-)$</span> → 标准（bar）消解 → <span class="mx">$H^1$</span> 与半直积、<span class="mx">$H^2$</span> 与群扩张、<span class="mx">$2$</span>-上圈 → 低次正合序列。</p>
+  <p class="at-meta"><code>hom.group</code> · 13 个概念 concepts · 6 个证明页 proof pages ·
+    <a href="../#c=hom.group">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.group-extension">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-extension.html">群扩张</a><span class="an-en" lang="en">Group Extension</span><code>def.group-extension</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是阿贝尔群。<span class="mx">$A$</span> 被 <span class="mx">$G$</span> 的<strong>扩张</strong>是短正合列</p><div class="mx mx-d">$$1 \longrightarrow A \xrightarrow{\ i\ } E \xrightarrow{\ \pi\ } G \longrightarrow 1 .$$</div><p>于是 <span class="mx">$i(A) \trianglelefteq E$</span> 是 <span class="mx">$E$</span> 的正规阿贝尔子群、<span class="mx">$G \cong E/i(A)$</span>。<span class="mx">$A$</span> 上的 <span class="mx">$G$</span>-模结构取<strong>共轭作用</strong></p><div class="mx mx-d">$$g \cdot a := \tilde g\, a\, \tilde g^{-1}, \qquad \tilde g \in \pi^{-1}(g),$$</div><p>它与 <span class="mx">$\tilde g$</span> 的选取无关（因为 <span class="mx">$A$</span> 交换）。两个扩张<strong>等价</strong>，如果存在群同构 <span class="mx">$E \to E^{\prime}$</span> 使整条三角交换。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.normal-subgroup.html">正规子群</a></p>
+</li>
+<li class="an" id="def.group-ring">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-ring.html">群环</a><span class="an-en" lang="en">Group Ring</span><code>def.group-ring</code><span class="lay" title="依赖深度 dependency depth">L11</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是有 <span class="mx">$1$</span> 的交换环、<span class="mx">$G$</span> 是群。<strong>群环</strong> <span class="mx">$R[G]$</span> 的元素是<strong>形式有限和</strong></p><div class="mx mx-d">$$\sum_{g \in G} a_{g}\, g ,$$</div><p>其中 <span class="mx">$a_{g} \in R$</span>，且 <span class="mx">$a_{g} = 0$</span> 对除有限多个 <span class="mx">$g$</span> 之外的所有 <span class="mx">$g$</span> 成立。加法逐分量，乘法按双线性展开：</p><div class="mx mx-d">$$\Bigl(\sum_{g} a_{g} g\Bigr)\Bigl(\sum_{h} b_{h} h\Bigr) := \sum_{g,h}\, a_{g} b_{h}\, (gh) .$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.ring.html">环</a></p>
+</li>
+<li class="an" id="def.bar-resolution">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.bar-resolution.html">标准消解</a><span class="an-en" lang="en">Bar Resolution</span><code>def.bar-resolution</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是有 <span class="mx">$1$</span> 的交换环、<span class="mx">$G$</span> 是群，<span class="mx">$R$</span> 带平凡 <span class="mx">$G$</span>-作用。<strong>标准消解</strong>（bar resolution）是 <span class="mx">$R$</span> 的一个自由 <span class="mx">$R[G]$</span>-模消解</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-ring.html">群环</a></p>
+</li>
+<li class="an" id="def.g-module">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.g-module.html">群模</a><span class="an-en" lang="en">G-Module</span><code>def.g-module</code><span class="lay" title="依赖深度 dependency depth">L12</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是有 <span class="mx">$1$</span> 的交换环、<span class="mx">$G$</span> 是群。一个<strong>左 <span class="mx">$G$</span>-模</strong>是一个 <span class="mx">$R$</span>-模 <span class="mx">$M$</span> 配上一个作用映射 <span class="mx">$G \times M \to M$</span>，<span class="mx">$(g, m) \mapsto g \cdot m$</span>，满足</p><ul><li>对每个 <span class="mx">$g \in G$</span>，<span class="mx">$m \mapsto g \cdot m$</span> 是 <span class="mx">$R$</span>-线性的，即 <span class="mx">$g \cdot (m + n) = g \cdot m + g \cdot n$</span>、<span class="mx">$g \cdot (r m) = r\, (g \cdot m)$</span>；</li><li><span class="mx">$(g h) \cdot m = g \cdot (h \cdot m)$</span> 且 <span class="mx">$1 \cdot m = m$</span>（对一切 <span class="mx">$g, h \in G$</span>、<span class="mx">$m, n \in M$</span>、<span class="mx">$r \in R$</span>）。</li></ul><p>三种说法完全等价：<span class="mx">$G$</span> 在 <span class="mx">$M$</span> 上的一个作用 <span class="mx">$\iff$</span> <span class="mx">$M$</span> 是左 <span class="mx">$R[G]$</span>-模 <span class="mx">$\iff$</span> 有群同态 <span class="mx">$G \to \operatorname{Aut}_{R}(M)$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-ring.html">群环</a></p>
+</li>
+<li class="an" id="def.semidirect-product">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.semidirect-product.html">半直积</a><span class="an-en" lang="en">Semidirect Product</span><code>def.semidirect-product</code><span class="lay" title="依赖深度 dependency depth">L13</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$H$</span>、<span class="mx">$G$</span> 是群，<span class="mx">$\varphi : G \to \operatorname{Aut}(H)$</span> 是群同态。<strong>半直积</strong> <span class="mx">$H \rtimes_{\varphi} G$</span> 的底层集合是 <span class="mx">$H \times G$</span>，乘法取</p><div class="mx mx-d">$$(h_{1}, g_{1})(h_{2}, g_{2}) := \bigl(h_{1}\, \varphi(g_{1})(h_{2}),\ g_{1} g_{2}\bigr).$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.group-action.html">群作用</a></p>
+</li>
+<li class="an" id="def.invariant-functor">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.invariant-functor.html">不变量函子</a><span class="an-en" lang="en">Invariant Functor</span><code>def.invariant-functor</code><span class="lay" title="依赖深度 dependency depth">L15</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模。对 <span class="mx">$g \in G$</span> 记 <span class="mx">$g - 1 : M \to M$</span> 为 <span class="mx">$R$</span>-线性映射 <span class="mx">$m \mapsto g \cdot m - m$</span>。<span class="mx">$M$</span> 的<strong>不变量子模</strong>是</p><div class="mx mx-d">$$M^{G} := \bigcap_{g \in G} \ker\bigl(g - 1\bigr) \;\subseteq\; M .$$</div><p><span class="mx">$M \mapsto M^{G}$</span>、<span class="mx">$f \mapsto f|_{M^{G}}$</span> 构成<strong>不变量函子</strong></p><div class="mx mx-d">$$(-)^{G} : R[G]\text{-}\mathbf{Mod} \longrightarrow R\text{-}\mathbf{Mod} .$$</div><p>它自然同构于 <span class="mx">$\operatorname{Hom}_{R[G]}(R, -)$</span>（<span class="mx">$R$</span> 带平凡 <span class="mx">$G$</span>-作用），因而<strong>左正合</strong>，但一般不右正合。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.functor.html">函子</a> · <a href="../nodes/def.g-module.html">群模</a> · <a href="../nodes/def.linear-map.html">线性映射</a></p>
+</li>
+<li class="an" id="prop.low-degree-exact">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.low-degree-exact.html">低次正合列</a><span class="an-en" lang="en">Low-Degree Exact Sequence</span><code>prop.low-degree-exact</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模。标准上链复形的低次项给出正合列</p><div class="mx mx-d">$$0 \longrightarrow M^{G} \longrightarrow M \xrightarrow{\ \delta^{0}\ } Z^{1}(G, M) \longrightarrow H^{1}(G, M) \longrightarrow 0 ,$$</div><p>其中 <span class="mx">$(\delta^{0} m)(g) = g m - m$</span>，<span class="mx">$Z^{1}(G, M)$</span> 是交叉同态的群。特别地：</p><ul><li>若 <span class="mx">$G$</span> 在 <span class="mx">$M$</span> 上作用<strong>平凡</strong>，则 <span class="mx">$\delta^{0} = 0$</span>，于是 <span class="mx">$M^{G} = M$</span> 且 <span class="mx">$H^{1}(G, M) = \operatorname{Hom}(G, M)$</span>；</li><li>对 <span class="mx">$G$</span>-模的短正合列 <span class="mx">$0 \to A \to B \to C \to 0$</span>，有正合列</li></ul><div class="mx mx-d">$$0 \to A^{G} \to B^{G} \to C^{G} \xrightarrow{\ \partial\ } H^{1}(G, A) \to H^{1}(G, B) \to H^{1}(G, C).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bar-resolution.html">标准消解</a> + <a href="../nodes/def.invariant-functor.html">不变量函子</a> <a class="pf" href="../proofs/imp.low-degree.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.long-exact.html">长正合列</a> <a class="pf" href="../proofs/imp.derived-low-degree-exact.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.cochain-complex.html">上链复形</a></p>
+</li>
+<li class="an" id="def.group-cohomology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.group-cohomology.html">群上同调</a><span class="an-en" lang="en">Group Cohomology</span><code>def.group-cohomology</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模。群 <span class="mx">$G$</span> 系数在 <span class="mx">$M$</span> 里的<strong>第 <span class="mx">$n$</span> 个上同调群</strong>是<strong>不变量函子的右导出函子</strong>：</p><div class="mx mx-d">$$H^{n}(G, M) := R^{n}(-)^{G}(M),$$</div><p>等价地</p><div class="mx mx-d">$$H^{n}(G, M) = \operatorname{Ext}^{n}_{R[G]}\bigl(R,\ M\bigr),$$</div><p>其中 <span class="mx">$R$</span> 带平凡 <span class="mx">$G$</span>-作用。特别地 <span class="mx">$H^{0}(G, M) = M^{G}$</span> 且 <span class="mx">$H^{n}(G, M) = 0$</span>（<span class="mx">$n &lt; 0$</span>）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.g-module.html">群模</a> · <a href="../nodes/def.invariant-functor.html">不变量函子</a> · <a href="../nodes/def.right-derived-functor.html">右导出函子</a></p>
+</li>
+<li class="an" id="def.cocycle-2">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cocycle-2.html">二维上圈与上边界</a><span class="an-en" lang="en">Two-Cocycles and Two-Coboundaries</span><code>def.cocycle-2</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模（记法用加法）。<strong><span class="mx">$2$</span>-上链</strong>是任意映射 <span class="mx">$c : G \times G \to M$</span>。它是 <strong><span class="mx">$2$</span>-上圈</strong>，如果对一切 <span class="mx">$g_{1}, g_{2}, g_{3} \in G$</span></p><div class="mx mx-d">$$g_{1} \cdot c(g_{2}, g_{3}) + c(g_{1}, g_{2} g_{3}) = c(g_{1}, g_{2}) + c(g_{1} g_{2}, g_{3}) .$$</div><p>它是 <strong><span class="mx">$2$</span>-上边界</strong>，如果存在映射 <span class="mx">$u : G \to M$</span> 使</p><div class="mx mx-d">$$c(g_{1}, g_{2}) = g_{1} \cdot u(g_{2}) - u(g_{1} g_{2}) + u(g_{1}) .$$</div><p>记全体 <span class="mx">$2$</span>-上圈 / <span class="mx">$2$</span>-上边界为 <span class="mx">$Z^{2}(G, M) / B^{2}(G, M)$</span>，则 <span class="mx">$B^{2} \subseteq Z^{2}$</span>，且</p><div class="mx mx-d">$$H^{2}(G, M) = Z^{2}(G, M) \big/ B^{2}(G, M) .$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-cohomology.html">群上同调</a></p>
+</li>
+<li class="an" id="prop.group-cohom-compute">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.group-cohom-compute.html">用标准消解计算群上同调</a><span class="an-en" lang="en">Computing Group Cohomology via the Bar Resolution</span><code>prop.group-cohom-compute</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <strong><span class="mx">$R[G]$</span>-模</strong>（<span class="mx">$G$</span>-模就是 <span class="mx">$\mathbb{Z}[G]$</span>-模；这里写 <span class="mx">$\operatorname{Hom}_{R[G]}$</span>，所以 <span class="mx">$M$</span> 必须是 <span class="mx">$R[G]$</span>-模 —— 取 <span class="mx">$R = \mathbb{Z}$</span> 就回到普通的 <span class="mx">$G$</span>-模）。令</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.bar-resolution.html">标准消解</a> + <a href="../nodes/def.group-cohomology.html">群上同调</a> <a class="pf" href="../proofs/imp.bar-compute.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.h1-crossed">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.h1-crossed.html">一维上同调与交叉同态</a><span class="an-en" lang="en">First Cohomology and Crossed Homomorphisms</span><code>thm.h1-crossed</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$M$</span> 是 <span class="mx">$G$</span>-模（记法用加法）。映射 <span class="mx">$d : G \to M$</span> 叫<strong>交叉同态</strong>（crossed homomorphism，也就是 <span class="mx">$1$</span>-上圈），如果</p><div class="mx mx-d">$$d(g_{1} g_{2}) = d(g_{1}) + g_{1}\, d(g_{2}) \qquad (g_{1}, g_{2} \in G).$$</div><p>由<strong>固定元素</strong>给出的那一类</p><div class="mx mx-d">$$d_{m}(g) := g\, m - m \qquad (m \in M)$$</div><p>叫<strong>主交叉同态</strong>（<span class="mx">$1$</span>-上边界）。记全体交叉同态为 <span class="mx">$Z^{1}(G, M)$</span>、全体主交叉同态为 <span class="mx">$B^{1}(G, M) \subseteq Z^{1}(G, M)$</span>。则</p><div class="mx mx-d">$$H^{1}(G, M) \;\cong\; Z^{1}(G, M) \big/ B^{1}(G, M) .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-cohomology.html">群上同调</a> + <a href="../nodes/def.bar-resolution.html">标准消解</a> <a class="pf" href="../proofs/imp.h1-crossed.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-cohomology.html">群上同调</a></p>
+</li>
+<li class="an" id="thm.h1-semidirect">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.h1-semidirect.html">一维上同调与分裂扩张</a><span class="an-en" lang="en">First Cohomology and Split Extensions</span><code>thm.h1-semidirect</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是 <span class="mx">$G$</span>-模，<span class="mx">$1 \to A \xrightarrow{i} E \xrightarrow{\pi} G \to 1$</span> 是一个固定的扩张，并且它有<strong>同态截面</strong> <span class="mx">$s : G \to E$</span>（即 <span class="mx">$\pi s = \operatorname{id}_{G}$</span>）。则：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.h1-crossed.html">一维上同调与交叉同态</a> + <a href="../nodes/def.semidirect-product.html">半直积</a> <a class="pf" href="../proofs/imp.h1-semidirect.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.semidirect-product.html">半直积</a></p>
+</li>
+<li class="an" id="thm.h2-group-extensions">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.h2-group-extensions.html">二维上同调分类群扩张</a><span class="an-en" lang="en">Second Cohomology Classifies Group Extensions</span><code>thm.h2-group-extensions</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A$</span> 是 <span class="mx">$G$</span>-模。固定这个 <span class="mx">$G$</span>-模结构后，「<span class="mx">$A$</span> 被 <span class="mx">$G$</span> 的扩张」（即短正合列 <span class="mx">$1 \to A \to E \xrightarrow{\pi} G \to 1$</span>，并带着它给出的共轭作用）的<strong>等价类</strong>与 <span class="mx">$H^{2}(G, A)$</span> 的元素<strong>一一对应</strong>：</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.group-extension.html">群扩张</a> + <a href="../nodes/def.cocycle-2.html">二维上圈与上边界</a> + <a href="../nodes/def.group-cohomology.html">群上同调</a> <a class="pf" href="../proofs/imp.h2-extensions.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group-extension.html">群扩张</a> · <a href="../nodes/def.cocycle-2.html">二维上圈与上边界</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">6</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.bar-compute.html">imp.bar-compute</a> <span class="pf-rel"><a href="../nodes/def.bar-resolution.html">标准消解</a> <span class="op">+</span> <a href="../nodes/def.group-cohomology.html">群上同调</a> <span class="op">⟹</span> <a href="../nodes/prop.group-cohom-compute.html">用标准消解计算群上同调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.h1-crossed.html">imp.h1-crossed</a> <span class="pf-rel"><a href="../nodes/def.group-cohomology.html">群上同调</a> <span class="op">+</span> <a href="../nodes/def.bar-resolution.html">标准消解</a> <span class="op">⟹</span> <a href="../nodes/thm.h1-crossed.html">一维上同调与交叉同态</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.h1-semidirect.html">imp.h1-semidirect</a> <span class="pf-rel"><a href="../nodes/thm.h1-crossed.html">一维上同调与交叉同态</a> <span class="op">+</span> <a href="../nodes/def.semidirect-product.html">半直积</a> <span class="op">⟹</span> <a href="../nodes/thm.h1-semidirect.html">一维上同调与分裂扩张</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.h2-extensions.html">imp.h2-extensions</a> <span class="pf-rel"><a href="../nodes/def.group-extension.html">群扩张</a> <span class="op">+</span> <a href="../nodes/def.cocycle-2.html">二维上圈与上边界</a> <span class="op">+</span> <a href="../nodes/def.group-cohomology.html">群上同调</a> <span class="op">⟹</span> <a href="../nodes/thm.h2-group-extensions.html">二维上同调分类群扩张</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.low-degree.html">imp.low-degree</a> <span class="pf-rel"><a href="../nodes/def.bar-resolution.html">标准消解</a> <span class="op">+</span> <a href="../nodes/def.invariant-functor.html">不变量函子</a> <span class="op">⟹</span> <a href="../nodes/prop.low-degree-exact.html">低次正合列</a></span></li>
+<li data-kind="derived"><a class="pf-id" href="../proofs/imp.derived-low-degree-exact.html">imp.derived-low-degree-exact</a> <span class="pf-rel"><a href="../nodes/thm.long-exact.html">长正合列</a> <span class="op">⟹</span> <a href="../nodes/prop.low-degree-exact.html">低次正合列</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="hom.resolution.html">← 消解与维数</a><a href="./">目录 Atlas</a><a href="topology.paracompact.html">仿紧与单位分解 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

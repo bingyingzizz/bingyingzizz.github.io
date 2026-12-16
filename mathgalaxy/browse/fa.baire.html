@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baire 纲与三大定理（Baire Category and the Three Big Theorems）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="Baire 纲与三大定理 / Baire Category and the Three Big Theorems：16 个概念。造出一把「拓扑大小」的尺子（无处稠密 → 第一/第二纲 → 剩余集），然后一次抽出三大定理：一致有界（Banach–Steinhaus）、开映射（含逆算子）、闭图像。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/fa.baire.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#functional-analysis">泛函分析</a><span class="sep">›</span><span aria-current="page">Baire 纲与三大定理</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#2C7FA8">
+  <p class="eyebrow">泛函分析 · Functional Analysis · 星团 cluster</p>
+  <h1>Baire 纲与三大定理 <span lang="en">Baire Category and the Three Big Theorems</span></h1>
+  <p class="lede">造出一把「拓扑大小」的尺子（无处稠密 → 第一/第二纲 → 剩余集），然后一次抽出三大定理：一致有界（Banach–Steinhaus）、开映射（含逆算子）、闭图像。</p>
+  <p class="at-meta"><code>fa.baire</code> · 16 个概念 concepts · 12 个证明页 proof pages ·
+    <a href="../#c=fa.baire">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.g-delta">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.g-delta.html">G_δ 与 F_σ</a><span class="an-en" lang="en">G-delta and F-sigma sets</span><code>def.g-delta</code><span class="lay" title="依赖深度 dependency depth">L5</span></div>
+  <div class="an-stm"><p><span class="mx">$A$</span> 叫 <strong><span class="mx">$G_\delta$</span> 集</strong>，若 <span class="mx">$A$</span> 是可数个开集之交；叫 <strong><span class="mx">$F_\sigma$</span> 集</strong>，若 <span class="mx">$A$</span> 是可数个闭集之并。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.topology.html">拓扑空间与开集</a></p>
+</li>
+<li class="an" id="def.nowhere-dense">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.nowhere-dense.html">无处稠密</a><span class="an-en" lang="en">Nowhere dense set</span><code>def.nowhere-dense</code><span class="lay" title="依赖深度 dependency depth">L6</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$A \subseteq X$</span> 是拓扑空间。称 <span class="mx">$A$</span> <strong>无处稠密</strong>（nowhere dense），若 <span class="mx">$(\overline{A})^\circ = \emptyset$</span>；等价地：每个非空开集都含一个非空开子集与 <span class="mx">$A$</span> 不交。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a></p>
+</li>
+<li class="an" id="def.meager-set">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.meager-set.html">第一纲 / 第二纲</a><span class="an-en" lang="en">Meager and residual sets</span><code>def.meager-set</code><span class="lay" title="依赖深度 dependency depth">L7</span></div>
+  <div class="an-stm"><p><span class="mx">$A \subseteq X$</span> 叫<strong>第一纲集</strong>（meager，贫集），若 <span class="mx">$A$</span> 可写成可数个无处稠密集之并；不是第一纲的叫<strong>第二纲集</strong>。称 <span class="mx">$A$</span> <strong>剩余</strong>（residual），若 <span class="mx">$A^c$</span> 第一纲。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.closed-set.html">闭集与闭包</a> · <a href="../nodes/def.nowhere-dense.html">无处稠密</a></p>
+</li>
+<li class="an" id="lem.countable-closed-cover">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a><span class="an-en" lang="en">A countable closed cover has dense interior union</span><code>lem.countable-closed-cover</code><span class="lay" title="依赖深度 dependency depth">L8</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是 Baire 空间，<span class="mx">$F_n \subseteq X$</span> 闭，且 <span class="mx">$X = \bigcup_n F_n$</span>。则 <span class="mx">$\bigcup_n \operatorname{int} F_n$</span> 在 <span class="mx">$X$</span> 中<strong>稠密</strong>。特别地，若 <span class="mx">$X \ne \emptyset$</span>，则至少有一个 <span class="mx">$F_n$</span> 有非空内部（空空间满足 Baire 前提，但每个 <span class="mx">$F_n$</span> 的内部都是空的）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.meager-set.html">第一纲 / 第二纲</a> + <a href="../nodes/def.closed-set.html">闭集与闭包</a> + <a href="../nodes/def.interior.html">内部</a> <a class="pf" href="../proofs/imp.countable-closed-cover-proof.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.meager-set.html">第一纲 / 第二纲</a> · <a href="../nodes/def.closed-set.html">闭集与闭包</a></p>
+</li>
+<li class="an" id="thm.baire">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.baire.html">Baire 纲定理</a><span class="an-en" lang="en">Baire category theorem</span><code>thm.baire</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是完备度量空间（或局部紧 Hausdorff 空间）。则可数个稠密开集之交仍<strong>稠密</strong>。等价地：</p><ol><li value="1">可数个无处稠密闭集之并的内部为空；</li><li value="2">每个非空开集都是<strong>第二纲</strong>的。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.meager-set.html">第一纲 / 第二纲</a> · <a href="../nodes/def.nowhere-dense.html">无处稠密</a> · <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.complete.html">完备</a> · <a href="../nodes/def.locally-compact-space.html">局部紧空间</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a></p>
+</li>
+<li class="an" id="prop.baire-characterizations">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.baire-characterizations.html">Baire 的三条等价刻画</a><span class="an-en" lang="en">Equivalent characterisations of Baire spaces</span><code>prop.baire-characterizations</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>下列<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$X$</span> 是 Baire 空间（可数个稠密开集之交稠密）；</li><li value="2"><span class="mx">$X$</span> 的每个非空开集是第二纲的；</li><li value="3">可数个无处稠密闭集之并不含非空开集（内部为空）。</li></ol></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.baire.html">Baire 纲定理</a> <a class="pf" href="../proofs/imp.fa-baire-characterizations.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.meager-set.html">第一纲 / 第二纲</a></p>
+</li>
+<li class="an" id="thm.baire-open-subset">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.baire-open-subset.html">Baire 的开子集是 Baire</a><span class="an-en" lang="en">Open subsets of Baire spaces are Baire</span><code>thm.baire-open-subset</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p><span class="mx">$X$</span> Baire、<span class="mx">$\Omega \subseteq X$</span> 开 <span class="mx">$\implies$</span> <span class="mx">$\Omega$</span>（带子空间拓扑）是 Baire 空间。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.baire.html">Baire 纲定理</a> <a class="pf" href="../proofs/imp.fa-baire-opensubset.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.locally-compact-baire">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.locally-compact-baire.html">局部紧 Hausdorff 是 Baire</a><span class="an-en" lang="en">Locally compact Hausdorff spaces are Baire</span><code>thm.locally-compact-baire</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>局部紧 Hausdorff 空间是 Baire 空间。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.baire.html">Baire 纲定理</a> + <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <a class="pf" href="../proofs/imp.fa-locallycompact-baire.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.meager-set.html">第一纲 / 第二纲</a> · <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a></p>
+</li>
+<li class="an" id="thm.pointwise-limit-continuity">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.pointwise-limit-continuity.html">连续点集是稠密 G_δ</a><span class="an-en" lang="en">Points of continuity of a pointwise limit</span><code>thm.pointwise-limit-continuity</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是 Baire 空间，<span class="mx">$f_n : X \to E$</span> 连续（<span class="mx">$E$</span> 度量），且 <span class="mx">$f_n \to f$</span> <strong>逐点</strong>。则</p><div class="mx mx-d">$$\operatorname{cont}(f) := \{x : f \text{ 在 } x \text{ 连续}\}$$</div><p>是<strong>稠密 <span class="mx">$G_\delta$</span></strong>。特别地 <span class="mx">$f$</span> 至少在一个稠密 <span class="mx">$G_\delta$</span> 上连续。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.baire.html">Baire 纲定理</a> + <a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <a class="pf" href="../proofs/imp.fa-baire-pointwise.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.g-delta.html">G_δ 与 F_σ</a></p>
+</li>
+<li class="an" id="thm.open-mapping-banach">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.open-mapping-banach.html">开映射定理（Banach 版）</a><span class="an-en" lang="en">Open mapping theorem for Banach spaces</span><code>thm.open-mapping-banach</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是 Banach 空间，<span class="mx">$u \in B(E, F)$</span> <strong>满射</strong>。则 <span class="mx">$u$</span> 是开映射：开集的像是开集。 由 <span class="mx">$u$</span> 线性，这等价于「<span class="mx">$0$</span> 的某邻域的像是 <span class="mx">$0$</span> 的邻域」，即存在 <span class="mx">$r &gt; 0$</span> 使</p><div class="mx mx-d">$$u(B_E) \supseteq r\, B_F ,$$</div><p>其中 <span class="mx">$B_E, B_F$</span> 是闭单位球。更弱的假设也够：<span class="mx">$u(E)$</span> 在 <span class="mx">$F$</span> 中第二纲即可（<span class="mx">$F$</span> 完备时满射自动满足，故通常只写满射）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> + <a href="../nodes/def.banach-space.html">Banach 空间</a> <a class="pf" href="../proofs/imp.fa-openmap.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.meager-set.html">第一纲 / 第二纲</a> · <a href="../nodes/def.nowhere-dense.html">无处稠密</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="thm.ubp">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ubp.html">共鸣定理</a><span class="an-en" lang="en">Uniform boundedness principle (Banach-Steinhaus)</span><code>thm.ubp</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是 Banach 空间，<span class="mx">$F$</span> 赋范，<span class="mx">$\{u_i\}_{i \in I} \subseteq B(E, F)$</span>。若对每个 <span class="mx">$x \in E$</span>，</p><div class="mx mx-d">$$\sup_{i \in I} \|u_i(x)\| &lt; \infty \qquad (\text{逐点有界}) ,$$</div><p>则 <span class="mx">$\displaystyle \sup_{i \in I}\|u_i\| &lt; \infty$</span>（<strong>一致</strong>有界）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <a class="pf" href="../proofs/imp.fa-closedcover-ubp.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.meager-set.html">第一纲 / 第二纲</a> · <a href="../nodes/def.banach-space.html">Banach 空间</a></p>
+</li>
+<li class="an" id="cor.ubp-pointwise-limit">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.ubp-pointwise-limit.html">逐点极限的范数界</a><span class="an-en" lang="en">Pointwise limit of uniformly bounded operators</span><code>cor.ubp-pointwise-limit</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是 Banach 空间，<span class="mx">$F$</span> 赋范，<span class="mx">$u_n \in B(E, F)$</span>，且对每个 <span class="mx">$x \in E$</span> 有 <span class="mx">$u_n x \to u x$</span>（逐点收敛）。则 <span class="mx">$u \in B(E, F)$</span>，并且</p><div class="mx mx-d">$$\|u\| \le \liminf_{n \to \infty} \|u_n\| .$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ubp.html">共鸣定理</a> <a class="pf" href="../proofs/imp.fa-ubp-pointwise.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.bounded-operator.html">有界线性算子</a></p>
+</li>
+<li class="an" id="cor.ubp-resonance">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.ubp-resonance.html">共振集是稠密 G_δ</a><span class="an-en" lang="en">The resonance set is a dense G-delta</span><code>cor.ubp-resonance</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> Banach，<span class="mx">$F$</span> 赋范，<span class="mx">$u_n \in B(E, F)$</span>，且 <span class="mx">$\sup_n \|u_n\| = \infty$</span>。则</p><div class="mx mx-d">$$R := \Bigl\{ x \in E : \sup_n \|u_n(x)\| = \infty \Bigr\}$$</div><p>是<strong>稠密 <span class="mx">$G_\delta$</span></strong>（特别地非空）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ubp.html">共鸣定理</a> <a class="pf" href="../proofs/imp.fa-ubp-resonance.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.bilinear-jointly-continuous">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bilinear-jointly-continuous.html">分别连续双线性映射联合连续</a><span class="an-en" lang="en">Separate continuity implies joint continuity for bilinear maps</span><code>thm.bilinear-jointly-continuous</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E, F, G$</span> 是赋范空间，<span class="mx">$B : E \times F \to G$</span> 双线性（对每个变量分别线性）。若 <span class="mx">$F$</span> 是 Banach 空间（<span class="mx">$E$</span> 只须赋范），且</p><div class="mx mx-d">$$\text{对每个 } x \in E,\ B(x, \cdot) \text{ 连续}; \qquad \text{对每个 } y \in F,\ B(\cdot, y) \text{ 连续},$$</div><p>则 <span class="mx">$B$</span> 在 <span class="mx">$E \times F$</span> 上<strong>联合连续</strong>；更强地，存在 <span class="mx">$C &gt; 0$</span> 使</p><div class="mx mx-d">$$\|B(x, y)\| \le C \, \|x\| \, \|y\| \qquad (x \in E,\ y \in F).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.ubp.html">共鸣定理</a> <a class="pf" href="../proofs/imp.fa-ubp-bilinear.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a> · <a href="../nodes/def.bounded-operator.html">有界线性算子</a></p>
+</li>
+<li class="an" id="thm.bounded-inverse">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.bounded-inverse.html">逆算子定理</a><span class="an-en" lang="en">Bounded inverse theorem</span><code>thm.bounded-inverse</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是 Banach 空间，<span class="mx">$u \in B(E, F)$</span> 是<strong>双射</strong>。则 <span class="mx">$u^{-1} : F \to E$</span> 也是有界线性算子，即 <span class="mx">$u$</span> 是同胚。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.open-mapping-banach.html">开映射定理（Banach 版）</a> <a class="pf" href="../proofs/imp.fa-bounded-inverse.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.closed-graph">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.closed-graph.html">闭图像定理</a><span class="an-en" lang="en">Closed graph theorem</span><code>thm.closed-graph</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是 Banach 空间，<span class="mx">$u : E \to F$</span> 线性。若 <span class="mx">$u$</span> 的图像</p><div class="mx mx-d">$$G(u) := \{(x, u(x)) : x \in E\}$$</div><p>在乘积空间 <span class="mx">$E \times F$</span> 中<strong>闭</strong>，则 <span class="mx">$u$</span> 有界（从而连续）。 把乘积拓扑的收敛展开，判据就是一句话：对任意序列 <span class="mx">$x_n \to x$</span>，若 <span class="mx">$u(x_n) \to y$</span>，则必有 <span class="mx">$y = u(x)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.bounded-inverse.html">逆算子定理</a> <a class="pf" href="../proofs/imp.fa-closed-graph.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.banach-space.html">Banach 空间</a> · <a href="../nodes/def.function.html">映射</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">12</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-baire-characterizations.html">imp.fa-baire-characterizations</a> <span class="pf-rel"><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="op">⟹</span> <a href="../nodes/prop.baire-characterizations.html">Baire 的三条等价刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-baire-opensubset.html">imp.fa-baire-opensubset</a> <span class="pf-rel"><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="op">⟹</span> <a href="../nodes/thm.baire-open-subset.html">Baire 的开子集是 Baire</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-closedcover-ubp.html">imp.fa-closedcover-ubp</a> <span class="pf-rel"><a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="op">⟹</span> <a href="../nodes/thm.ubp.html">共鸣定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-ubp-resonance.html">imp.fa-ubp-resonance</a> <span class="pf-rel"><a href="../nodes/thm.ubp.html">共鸣定理</a> <span class="op">⟹</span> <a href="../nodes/cor.ubp-resonance.html">共振集是稠密 G_δ</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-openmap.html">imp.fa-openmap</a> <span class="pf-rel"><a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="op">+</span> <a href="../nodes/def.banach-space.html">Banach 空间</a> <span class="op">⟹</span> <a href="../nodes/thm.open-mapping-banach.html">开映射定理（Banach 版）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-bounded-inverse.html">imp.fa-bounded-inverse</a> <span class="pf-rel"><a href="../nodes/thm.open-mapping-banach.html">开映射定理（Banach 版）</a> <span class="op">⟹</span> <a href="../nodes/thm.bounded-inverse.html">逆算子定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-closed-graph.html">imp.fa-closed-graph</a> <span class="pf-rel"><a href="../nodes/thm.bounded-inverse.html">逆算子定理</a> <span class="op">⟹</span> <a href="../nodes/thm.closed-graph.html">闭图像定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-locallycompact-baire.html">imp.fa-locallycompact-baire</a> <span class="pf-rel"><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="op">+</span> <a href="../nodes/def.hausdorff.html">Hausdorff 空间</a> <span class="op">⟹</span> <a href="../nodes/thm.locally-compact-baire.html">局部紧 Hausdorff 是 Baire</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-baire-pointwise.html">imp.fa-baire-pointwise</a> <span class="pf-rel"><a href="../nodes/thm.baire.html">Baire 纲定理</a> <span class="op">+</span> <a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="op">⟹</span> <a href="../nodes/thm.pointwise-limit-continuity.html">连续点集是稠密 G_δ</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-ubp-pointwise.html">imp.fa-ubp-pointwise</a> <span class="pf-rel"><a href="../nodes/thm.ubp.html">共鸣定理</a> <span class="op">⟹</span> <a href="../nodes/cor.ubp-pointwise-limit.html">逐点极限的范数界</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.fa-ubp-bilinear.html">imp.fa-ubp-bilinear</a> <span class="pf-rel"><a href="../nodes/thm.ubp.html">共鸣定理</a> <span class="op">⟹</span> <a href="../nodes/thm.bilinear-jointly-continuous.html">分别连续双线性映射联合连续</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.countable-closed-cover-proof.html">imp.countable-closed-cover-proof</a> <span class="pf-rel"><a href="../nodes/def.meager-set.html">第一纲 / 第二纲</a> <span class="op">+</span> <a href="../nodes/def.closed-set.html">闭集与闭包</a> <span class="op">+</span> <a href="../nodes/def.interior.html">内部</a> <span class="op">⟹</span> <a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="fa.ck.html">← C(K) 与 Stone–Weierstrass</a><a href="./">目录 Atlas</a><a href="cat.basic.html">范畴与图 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

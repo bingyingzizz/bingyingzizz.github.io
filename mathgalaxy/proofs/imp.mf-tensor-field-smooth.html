@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>张量积与外幂 张量场是多重线性场的统一外壳 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：向量场 + 外代数 ⟹ 张量场。先把逐点的事说清。 对固定 p ， T^(r,s)pM = (TpM)^⊗ r ⊗ (Tp^astM)^⊗ s ，而「吃了 r 个余向量与 s 个向量吐一个数」的全体与它自然同构（张量积的泛性质）。 维数 n^r+s 。 三种特例对齐。 r = 0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-tensor-field-smooth.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">imp.mf-tensor-field-smooth</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf-tensor-field-smooth</code></p>
+  <h1>张量积与外幂 <span class="mx">$\implies$</span> 张量场是多重线性场的统一外壳</h1>
+  <p class="pf-rel big"><a href="../nodes/def.vector-field.html">向量场</a> <span class="op">+</span> <a href="../nodes/def.exterior-algebra.html">外代数</a> <span class="op">⟹</span> <a href="../nodes/def.tensor-field.html">张量场</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.vector-field.html">向量场</a> <span class="an-en" lang="en">Vector Field</span> <code>def.vector-field</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：在每一点各挑一个切向量，并挑得随点光滑 —— 这就是向量场。它真正的身份是「对光滑函数求方向导数」的算子。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exterior-algebra.html">外代数</a> <span class="an-en" lang="en">Exterior algebra</span> <code>def.exterior-algebra</code>
+  <div class="an-stm"><p>把各次外幂直和起来：</p><div class="mx mx-d">$$\bigwedge^{\bullet} V := \bigoplus_{k \ge 0} \bigwedge^{k} V \qquad (\bigwedge^{0} V := K,\ \bigwedge^{1} V := V)$$</div><p>它按「先张量再取像」的乘法 <span class="mx">$\wedge$</span> 构成一个<strong>分次交换代数</strong>：</p><div class="mx mx-d">$$(u \wedge v) \wedge w = u \wedge (v \wedge w), \qquad v \wedge w = (-1)^{|v| |w|}\ w \wedge v$$</div><p>（<span class="mx">$|v|$</span> 是元素的次数。「分次交换」意味着奇次元素之间反交换。）</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tensor-field.html">张量场</a> <span class="an-en" lang="en">Tensor Field</span> <code>def.tensor-field</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：把「每点一个多重线性型」做成光滑对象 —— 张量场就是能按矩阵方式逐点记账的那类量；度量、曲率、微分形式全是它的样子。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>先把逐点的事说清。</strong> 对固定 <span class="mx">$p$</span>，<span class="mx">$T^{(r,s)}_{p}M = \bigl(T_{p}M\bigr)^{\otimes r} \otimes \bigl(T_{p}^{\ast}M\bigr)^{\otimes s}$</span>，而「吃了 <span class="mx">$r$</span> 个余向量与 <span class="mx">$s$</span> 个向量吐一个数」的全体与它自然同构（张量积的泛性质）。</p><p>维数 <span class="mx">$n^{r+s}$</span>。</p><p><strong>三种特例对齐。</strong></p><ul><li><span class="mx">$r = 0, s = 1$</span>：<span class="mx">$T_{p}^{\ast}M$</span> 的元素就是余向量，光滑截面即 <span class="mx">$1$</span>-形式；</li><li><span class="mx">$r = 1, s = 0$</span>：<span class="mx">$T_{p}M$</span> 的元素就是切向量，光滑截面即向量场；</li><li><span class="mx">$r = 0, s = k$</span> 且对调任两变元变号：就是交错 <span class="mx">$k$</span>-线性型，光滑截面即 <span class="mx">$k$</span>-形式 —— 这正是 <a class="pn-xlink" data-xlink="def.exterior-algebra" href="#" title="def.exterior-algebra">外代数</a> 里每点取的 <span class="mx">$\bigwedge^{k}$</span>（<a class="pn-xlink" data-xlink="def.alternating-form" href="#" title="def.alternating-form">交错型</a>）。</li></ul><p><strong>丛的构造。</strong> <span class="mx">$T^{(r,s)}M := \bigsqcup_{p} T^{(r,s)}_{p}M$</span> 带投影 <span class="mx">$\pi$</span>。取卡 <span class="mx">$(U,\varphi)$</span>，令</p><div class="mx mx-d">$$\Phi(T) := \bigl(\varphi(p),\ (T^{i_{1}\cdots i_{r}}_{\ \ j_{1}\cdots j_{s}})\bigr),$$</div><p>即「起点」加「全部分量」。</p><p>转移映射的作用是 <span class="mx">$(x,\xi) \mapsto \bigl(\psi\varphi^{-1}(x),\ J_{r,s}(x)\,\xi\bigr)$</span>，其中 <span class="mx">$J_{r,s}$</span> 是 Jacobi 矩阵的 <span class="mx">$r$</span> 次逆直积与 <span class="mx">$s$</span> 次直积（对称群置换指标带来的重排只是固定的线性重编号）。</p><p><span class="mx">$J_{r,s}$</span> 光滑，故与切丛（<code>imp.mf-tangent-bundle-smooth</code>）同一套论证给出光滑结构。</p><p><strong>光滑截面就是分量光滑。</strong> 由 <span class="mx">$\Phi$</span> 的定义，截面 <span class="mx">$T$</span> 光滑当且仅当每个分量函数 <span class="mx">$T^{i_{1}\cdots i_{r}}_{\ \ j_{1}\cdots j_{s}}$</span> 在卡上光滑；「只需查一个图册」与向量场情形逐字相同。∎</p><p>⭐ 于是「张量场」不是新对象，而是把函数 / 向量场 / 形式 / 度量 / 曲率放进同一个纤维里数指标的框架。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-tensor-field-smooth">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.tensor-field.html#e-imp.mf-tensor-field-smooth">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-tensor-field-smooth.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

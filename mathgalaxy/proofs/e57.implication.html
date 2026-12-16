@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把「换基点」看成沿道路的共轭，再用函子性核对 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：诱导同态 + 道路拼接 ⟹ 基点变换。先验证 Πγ 是同态（这是唯一需要动手的地方）。设 α, α' 是以 x0 为基点的闭道路。由 lem.path-product 的结合律、单位律，以及 γ γ ≃p ex1 ： Πγ([α][α']) = [γ α α' γ] = [γ α…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e57.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.fg.html#proofs">基本群</a><span class="sep">›</span><span aria-current="page">e57.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e57.implication</code></p>
+  <h1>把「换基点」看成沿道路的共轭，再用函子性核对</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.induced-homomorphism.html">诱导同态</a> <span class="op">+</span> <a href="../nodes/lem.path-product.html">道路拼接</a> <span class="op">⟹</span> <a href="../nodes/prop.pi1-basepoint.html">基点变换</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.induced-homomorphism.html">诱导同态</a> <span class="an-en" lang="en">Induced homomorphism</span> <code>prop.induced-homomorphism</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : X \to Y$</span> 连续，<span class="mx">$f(x_{0}) = y_{0}$</span>。定义</p><p class="more">…</p></div></li><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.path-product.html">道路拼接</a> <span class="an-en" lang="en">Concatenation of paths</span> <code>lem.path-product</code>
+  <div class="an-stm"><p>设 <span class="mx">$\alpha$</span> 是从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x_{1}$</span> 的道路、<span class="mx">$\beta$</span> 是从 <span class="mx">$x_{1}$</span> 到 <span class="mx">$x_{2}$</span> 的道路。它们的<strong>拼接</strong>是「先走 <span class="mx">$\alpha$</span>，再走 <span class="mx">$\beta$</span>，各用一半时间」：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pi1-basepoint.html">基点变换</a> <span class="an-en" lang="en">Change of basepoint</span> <code>prop.pi1-basepoint</code>
+  <div class="an-stm"><p>设 <span class="mx">$\gamma : [0, 1] \to X$</span> 是从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x_{1}$</span> 的道路，<span class="mx">$\bar{\gamma}$</span> 是它的反向道路。定义</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>先验证 <span class="mx">$\Pi_{\gamma}$</span> 是同态</strong>（这是唯一需要动手的地方）。设 <span class="mx">$\alpha, \alpha'$</span> 是以 <span class="mx">$x_{0}$</span> 为基点的闭道路。由 <a class="pn-xlink" data-xlink="lem.path-product" href="#" title="lem.path-product">道路拼接</a> 的结合律、单位律，以及 <span class="mx">$\gamma * \bar{\gamma} \simeq_{p} e_{x_{1}}$</span>：</p><div class="mx mx-d">$$\Pi_{\gamma}([\alpha][\alpha']) = [\bar{\gamma} * \alpha * \alpha' * \gamma]$$</div><div class="mx mx-d">$$= [\bar{\gamma} * \alpha * \gamma]\,[\bar{\gamma} * \alpha' * \gamma].$$</div><p>中间插入的 <span class="mx">$\gamma * \bar{\gamma}$</span>（或 <span class="mx">$\bar{\gamma} * \gamma$</span>）由单位律消掉，这正是需要结合律的地方。</p><p><strong>互逆</strong>：<span class="mx">$\Pi_{\bar{\gamma}} \circ \Pi_{\gamma}([\alpha]) = [\gamma * \bar{\gamma} * \alpha * \gamma * \bar{\gamma}] = [\alpha]$</span>；另一个方向同理。故 <span class="mx">$\Pi_{\gamma}$</span> 是双射，从而是同构。</p><p><strong>共轭公式</strong>：设 <span class="mx">$\gamma'$</span> 是另一条从 <span class="mx">$x_{0}$</span> 到 <span class="mx">$x_{1}$</span> 的道路，令 <span class="mx">$g := [\bar{\gamma}' * \gamma] \in \pi_{1}(X, x_{1})$</span>（它是 <span class="mx">$x_{1}$</span> 处的闭道路）。则</p><div class="mx mx-d">$$\Pi_{\gamma'}([\alpha]) = [\bar{\gamma}' * \alpha * \gamma'] = g\,[\bar{\gamma} * \alpha * \gamma]\,g^{-1},$$</div><p>因为 <span class="mx">$[\bar{\gamma}' * \alpha * \gamma'] = [\bar{\gamma}' * \gamma] * [\bar{\gamma} * \alpha * \gamma] * [\bar{\gamma} * \gamma']$</span>，而 <span class="mx">$[\bar{\gamma} * \gamma'] = g^{-1}$</span>。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「只差一个内自同构」就是<strong>不典范</strong>的精确含义；只有当 <span class="mx">$\pi_{1}$</span> 阿贝尔时它才真的与道路无关。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e57.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.pi1-basepoint.html#e-e57.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.fg.html#proofs">基本群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e57.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>把「平面与球面相交」翻译成 的方程 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：扩充复平面与球极投影 ⟹ 球极投影保圆且共形。球面上的圆是某个平面与 S^2 的交： ax + by + cw = d （ a, b, c, d ∈ ℝ ，且与球面确实相交）。 代入球极投影公式： x = 2u/(1 + |z|^2) 、 y = 2v/(1 + |z|^2)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/e106.implication.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.complex.html#proofs">复变函数基础</a><span class="sep">›</span><span aria-current="page">e106.implication</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>e106.implication</code></p>
+  <h1>把「平面与球面相交」翻译成 <span class="mx">$u, v, |z|^{2}$</span> 的方程</h1>
+  <p class="pf-rel big"><a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a> <span class="op">⟹</span> <a href="../nodes/prop.stereographic-circle.html">球极投影保圆且共形</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.riemann-sphere.html">扩充复平面与球极投影</a> <span class="an-en" lang="en">Riemann sphere</span> <code>def.riemann-sphere</code>
+  <div class="an-stm"><p><strong>扩充复平面</strong> <span class="mx">$\widehat{\mathbb{C}} := \mathbb{C} \cup \{\infty\}$</span>：在复平面上补一个点 <span class="mx">$\infty$</span>，规定它的邻域是 <span class="mx">$\{\, |z| &gt; R \,\} \cup \{\infty\}$</span>（<span class="mx">$R &gt; 0$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.stereographic-circle.html">球极投影保圆且共形</a> <span class="an-en" lang="en">Stereographic projection</span> <code>prop.stereographic-circle</code>
+  <div class="an-stm"><p>球极投影把 <span class="mx">$S^{2}$</span> 上的圆映成 <span class="mx">$\widehat{\mathbb{C}}$</span> 上的圆：</p><ol><li value="1">不过北极 <span class="mx">$N$</span> 的圆 <span class="mx">$\mapsto$</span> 复平面上真正的圆；</li><li value="2">过北极 <span class="mx">$N$</span> 的圆 <span class="mx">$\mapsto$</span> 复平面上的直线（加上 <span class="mx">$\infty$</span> 就是过 <span class="mx">$\infty$</span> 的圆）。</li></ol><p>并且它<strong>保角</strong>：两条曲线在球面上的夹角等于它们在平面上的夹角。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>球面上的圆是某个平面与 <span class="mx">$S^{2}$</span> 的交：<span class="mx">$ax + by + cw = d$</span>（<span class="mx">$a, b, c, d \in \mathbb{R}$</span>，且与球面确实相交）。</p><p>代入球极投影公式：<span class="mx">$x = 2u/(1 + |z|^{2})$</span>、<span class="mx">$y = 2v/(1 + |z|^{2})$</span>、<span class="mx">$w = (|z|^{2} - 1)/(1 + |z|^{2})$</span>，两边乘 <span class="mx">$1 + |z|^{2}$</span> 得</p><div class="mx mx-d">$$2au + 2bv + c(|z|^{2} - 1) = d(1 + |z|^{2}).$$</div><p>整理得 <span class="mx">$(c - d)|z|^{2} + 2au + 2bv + (c + d) = 0$</span>。<span class="mx">$c \ne d$</span> 时这是圆（配平方即可）；<span class="mx">$c = d$</span> 时二次项消失，剩下一次方程 —— 直线。平面过北极 <span class="mx">$N$</span> 恰好等价于 <span class="mx">$c = d$</span>（把 <span class="mx">$N$</span> 的坐标代进平面方程即得）。</p><p><strong>保角</strong>：球极投影的 Jacobi 在两个切向量上只差一个正纯量因子（算一下即知），故夹角不变。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「球面上的圆 <span class="mx">$\to$</span> 平面上的圆或直线」就是保圆性的来源。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=e106.implication">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.stereographic-circle.html#e-e106.implication">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.complex.html#proofs">复变函数基础 的全部推导 · all derivations in this cluster</a> · 
+  <a href="e106.implication.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

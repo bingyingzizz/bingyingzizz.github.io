@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有界 连续（线性） · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：有界线性算子 ⟹ 连续 ⟺ 有界。有界 ⟹ Lipschitz： |u(x) - u(y)| ≤ C|x - y| 。 在 0 连续 ⟹ 有界：反证。 若不存在 C ，则对每个 n 有 xn ≠ 0 使 |u(xn)| n|xn| ；令 yn = xn/(n|xn|) ，则 |yn…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-lincont-bounded.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.norm.html#proofs">赋范空间与有界算子</a><span class="sep">›</span><span aria-current="page">imp.fa-lincont-bounded</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-lincont-bounded</code></p>
+  <h1>有界 <span class="mx">$\iff$</span> 连续（线性）</h1>
+  <p class="pf-rel big"><a href="../nodes/def.bounded-operator.html">有界线性算子</a> <span class="op">⟹</span> <a href="../nodes/thm.linear-continuous-bounded.html">连续 ⟺ 有界</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.bounded-operator.html">有界线性算子</a> <span class="an-en" lang="en">Bounded operator and operator norm</span> <code>def.bounded-operator</code>
+  <div class="an-stm"><p>设 <span class="mx">$u : E \to F$</span> 线性。称 <span class="mx">$u$</span> <strong>有界</strong>，若存在 <span class="mx">$C$</span> 使 <span class="mx">$\|u(x)\| \le C\|x\|$</span> 对一切 <span class="mx">$x$</span> 成立。全体记 <span class="mx">$B(E, F)$</span>，并记 <span class="mx">$B(E) := B(E, E)$</span>。定义</p><div class="mx mx-d">$$\|u\| := \sup_{\|x\| \le 1} \|u(x)\| = \sup_{\|x\| = 1} \|u(x)\| = \sup_{x \ne 0} \frac{\|u(x)\|}{\|x\|} ,$$</div><p>它使 <span class="mx">$B(E, F)$</span> 成为赋范空间（<span class="mx">$E = 0$</span> 时约定 <span class="mx">$\|u\| = 0$</span>）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.linear-continuous-bounded.html">连续 ⟺ 有界</a> <span class="an-en" lang="en">A linear map is continuous iff bounded</span> <code>thm.linear-continuous-bounded</code>
+  <div class="an-stm"><p>设 <span class="mx">$E, F$</span> 是赋范空间，<span class="mx">$u : E \to F$</span> 线性。则下列<strong>等价</strong>：</p><ol><li value="1"><span class="mx">$u$</span> 连续；</li><li value="2"><span class="mx">$u$</span> 在<strong>某一点</strong>连续；</li><li value="3"><span class="mx">$u$</span> 在 <span class="mx">$0$</span> 连续；</li><li value="4"><span class="mx">$u$</span> 有界（即 <span class="mx">$\|u(x)\| \le C\|x\|$</span>）；</li><li value="5"><span class="mx">$u$</span> 是 Lipschitz 的。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>有界 <span class="mx">$\implies$</span> Lipschitz：<span class="mx">$\|u(x) - u(y)\| \le C\|x - y\|$</span>。 在 <span class="mx">$0$</span> 连续 <span class="mx">$\implies$</span> 有界：反证。</p><p>若不存在 <span class="mx">$C$</span>，则对每个 <span class="mx">$n$</span> 有 <span class="mx">$x_n \ne 0$</span> 使 <span class="mx">$\|u(x_n)\| &gt; n\|x_n\|$</span>；令 <span class="mx">$y_n = x_n/(n\|x_n\|)$</span>，则 <span class="mx">$\|y_n\| = 1/n \to 0$</span> 而 <span class="mx">$\|u(y_n)\| &gt; 1$</span>，与 <span class="mx">$u$</span> 在 <span class="mx">$0$</span> 连续矛盾。 一点连续 <span class="mx">$\implies$</span> 在 <span class="mx">$0$</span> 连续：<span class="mx">$x \to 0$</span> 时 <span class="mx">$x + x_0 \to x_0$</span>，故 <span class="mx">$u(x) = u(x + x_0) - u(x_0) \to 0$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「一点连续 <span class="mx">$\implies$</span> 处处连续」只因为线性（平移是连续双射）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-lincont-bounded">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.linear-continuous-bounded.html#e-imp.fa-lincont-bounded">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.norm.html#proofs">赋范空间与有界算子 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-lincont-bounded.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

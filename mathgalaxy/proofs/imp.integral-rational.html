@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>留数定理 实轴上有理函数的积分 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：留数定理 ⟹ 实轴上有理函数的积分。第一步：围道。 取 ΓR 为 [-R, R] 加以上半平面的半圆弧 CR （逆时针）。 R 充分大时 ΓR 围住 R(z) 的全部上半平面极点。 第二步： CR 上一致趋零。 deg Q ≥ deg P + 2 ⟹ 存在 C 、 R0 使 |R(…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.integral-rational.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.residue.html#proofs">留数与辐角原理</a><span class="sep">›</span><span aria-current="page">imp.integral-rational</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.integral-rational</code></p>
+  <h1>留数定理 <span class="mx">$\implies$</span> 实轴上有理函数的积分</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.residue.html">留数定理</a> <span class="op">⟹</span> <a href="../nodes/thm.integral-rational.html">实轴上有理函数的积分</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.residue.html">留数定理</a> <span class="an-en" lang="en">Residue Theorem</span> <code>thm.residue</code>
+  <div class="an-stm"><p><strong>白话</strong>：沿闭曲线的积分等于 <span class="mx">$2\pi i$</span> 乘上曲线内部所有奇点的留数之和 —— 一个二维的积分问题被压缩成有限个代数计算。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.integral-rational.html">实轴上有理函数的积分</a> <span class="an-en" lang="en">Integrals of rational functions on the real line</span> <code>thm.integral-rational</code>
+  <div class="an-stm"><p><strong>白话</strong>：分母比分子至少高两次、并且在实轴上没有零点的有理函数，它在整条实轴上的积分等于 <span class="mx">$2\pi i$</span> 乘上半平面所有极点的留数之和。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：围道。</strong> 取 <span class="mx">$\Gamma_R$</span> 为 <span class="mx">$[-R, R]$</span> 加以上半平面的半圆弧 <span class="mx">$C_R$</span>（逆时针）。<span class="mx">$R$</span> 充分大时 <span class="mx">$\Gamma_R$</span> 围住 <span class="mx">$R(z)$</span> 的全部上半平面极点。</p><p><strong>第二步：<span class="mx">$C_R$</span> 上一致趋零。</strong> <span class="mx">$\deg Q \ge \deg P + 2$</span> <span class="mx">$\implies$</span> 存在 <span class="mx">$C$</span>、<span class="mx">$R_0$</span> 使 <span class="mx">$|R(z)| \le C/|z|^2$</span>（<span class="mx">$|z| \ge R_0$</span>）。于是</p><div class="mx mx-d">$$\left| \int_{C_R} R(z)\,\mathrm{d}z \right| \le \frac{C}{R^2}\cdot \pi R = \frac{\pi C}{R} \to 0.$$</div><p><strong>第三步：留数定理。</strong> 由留数定理</p><div class="mx mx-d">$$\int_{-R}^{R} R(x)\,\mathrm{d}x + \int_{C_R} R(z)\,\mathrm{d}z = 2\pi i \sum_{\operatorname{Im} a_k &gt; 0} \operatorname{Res}(R, a_k).$$</div><p><strong>第四步：令 <span class="mx">$R \to \infty$</span>。</strong> 第二项趋零，第一项趋所要的积分，右端是常数 —— 于是</p><div class="mx mx-d">$$\int_{-\infty}^{\infty} R(x)\,\mathrm{d}x = 2\pi i \sum_{\operatorname{Im} a_k &gt; 0} \operatorname{Res}(R, a_k).$$</div><p><strong>第五步：为什么右边是实数。</strong> <span class="mx">$R$</span> 取实值 <span class="mx">$\implies$</span> 左边是实数；也可以从共轭对称性直接看：实系数多项式使非实极点与留数成共轭对出现，<span class="mx">$2\pi i$</span> 乘虚部就落到实数上。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两个关键条件各管一件事：<span class="mx">$\deg Q \ge \deg P + 2$</span> 让大弧上的估计有 <span class="mx">$1/R$</span> 的余量；<span class="mx">$Q$</span> 在实轴上无零点让积分真的收敛（否则要绕小半圆取主值）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.integral-rational">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.integral-rational.html#e-imp.integral-rational">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.residue.html#proofs">留数与辐角原理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.integral-rational.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

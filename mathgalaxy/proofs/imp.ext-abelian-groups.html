@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.ext-abelian-groups · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：扩展群 Ext + 足够多投射对象 + 阿贝尔群范畴 + 主理想整环 ⟹ 阿贝尔群的 Ext。证明。 1. 每个阿贝尔群都有长度 2 的自由消解：取满射 ℤ^(I) ↠ M （由生成元集 I 给出），它的核 K 是自由阿贝尔群 ℤ^(I) 的子群，因而也自由（ ℤ 是主理想整环，P…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.ext-abelian-groups.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.ext-abelian-groups</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.ext-abelian-groups</code></p>
+  <h1><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.enough-projectives.html">足够多投射对象</a> <span class="op">+</span> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> <span class="op">+</span> <a href="../nodes/def.pid.html">主理想整环</a> <span class="op">⟹</span> <a href="../nodes/prop.ext-abelian-groups.html">阿贝尔群的 Ext</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="op">+</span> <a href="../nodes/def.enough-projectives.html">足够多投射对象</a> <span class="op">+</span> <a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> <span class="op">+</span> <a href="../nodes/def.pid.html">主理想整环</a> <span class="op">⟹</span> <a href="../nodes/prop.ext-abelian-groups.html">阿贝尔群的 Ext</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.ext.html">扩展群 Ext</a> <span class="an-en" lang="en">Extension group</span> <code>def.ext</code>
+  <div class="an-stm"><p><span class="mx">$L^{\bullet}$</span> 被 <span class="mx">$K^{\bullet}$</span> 的<strong>第 <span class="mx">$n$</span> 个扩展群</strong>是</p><div class="mx mx-d">$$\operatorname{Ext}^{n}(K^{\bullet}, L^{\bullet}) := \operatorname{Hom}_{D(\mathcal{A})}\bigl(K^{\bullet},\ L^{\bullet}[n]\bigr).$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.enough-projectives.html">足够多投射对象</a> <span class="an-en" lang="en">Enough projectives</span> <code>def.enough-projectives</code>
+  <div class="an-stm"><p>范畴 <span class="mx">$\mathcal{C}$</span> <strong>有足够多的投射对象</strong>，如果对每个 <span class="mx">$X \in \mathcal{C}$</span>，都存在投射对象 <span class="mx">$P$</span> 与<strong>满态射</strong></p><div class="mx mx-d">$$P \twoheadrightarrow X.$$</div><p>对偶地：<strong>有足够多的内射对象</strong>，如果每个 <span class="mx">$X$</span> 都能<strong>单射</strong>进某个内射对象 <span class="mx">$X \hookrightarrow I$</span>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.category-of-abelian-groups.html">阿贝尔群范畴</a> <span class="an-en" lang="en">Category of abelian groups</span> <code>def.category-of-abelian-groups</code>
+  <div class="an-stm"><p><strong>阿贝尔群范畴</strong> <span class="mx">$\mathbf{Ab}$</span>：对象是阿贝尔群，态射是群同态；它是 <span class="mx">$\mathbf{Grp}$</span> 的<strong>全子范畴</strong>。</p><p>遗忘函子 <span class="mx">$\mathbf{Ab}\to\mathbf{Set}$</span> 把阿贝尔群送到其底层集合；<span class="mx">$\mathbb Z\text{-}\mathbf{Mod}$</span> 与 <span class="mx">$\mathbf{Ab}$</span> 等价。极限：积为直积、终对象为零群、等化子为子群、拉回为纤维积；余极限：余积为直和、始对象为零群、余等化子为商群、推出为粘合。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.pid.html">主理想整环</a> <span class="an-en" lang="en">Principal ideal domain</span> <code>def.pid</code>
+  <div class="an-stm"><p>整环 <span class="mx">$A$</span> 叫<strong>主理想整环</strong>（PID），若每个理想都是主理想：对任意理想 <span class="mx">$I$</span> 存在 <span class="mx">$a$</span> 使 <span class="mx">$I = (a) = aA$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.ext-abelian-groups.html">阿贝尔群的 Ext</a> <span class="an-en" lang="en">Ext of Abelian Groups</span> <code>prop.ext-abelian-groups</code>
+  <div class="an-stm"><p>取 <span class="mx">$\mathcal{A} = \mathbf{Ab}$</span>（阿贝尔群）。则</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong>1.</strong> 每个阿贝尔群都有<strong>长度 2 的自由消解</strong>：取满射 <span class="mx">$\mathbb{Z}^{(I)} \twoheadrightarrow M$</span>（由生成元集 <span class="mx">$I$</span> 给出），它的核 <span class="mx">$K$</span> 是自由阿贝尔群 <span class="mx">$\mathbb{Z}^{(I)}$</span> 的子群，<strong>因而也自由</strong>（<span class="mx">$\mathbb{Z}$</span> 是主理想整环，PID 上自由模的子模仍自由 ✓）。</p><p>取 <span class="mx">$\mathbb{Z}^{(J)} \twoheadrightarrow K$</span> 得</p><div class="mx mx-d">$$0 \longrightarrow \mathbb{Z}^{(J)} \longrightarrow \mathbb{Z}^{(I)} \longrightarrow M \longrightarrow 0.$$</div><p>只要有一条长度 2 的消解，就可以用它算 <span class="mx">$\operatorname{Ext}^{n}$</span>：复形 <span class="mx">$\operatorname{Hom}(\mathbb{Z}^{(\bullet)}, N)$</span> 只在 <span class="mx">$0$</span>、<span class="mx">$1$</span> 次非零，故上同调只在 <span class="mx">$n = 0, 1$</span> 次可能出现：<span class="mx">$\operatorname{Ext}^{n}(M,N) = 0$</span>（<span class="mx">$n \ge 2$</span>）✓，且 <span class="mx">$\operatorname{Ext}^{0} = \operatorname{Hom}(M,N)$</span> ✓。 <strong>2.</strong> 用 <span class="mx">$\mathbb{Z}/k$</span> 的标准消解</p><div class="mx mx-d">$$0 \longrightarrow \mathbb{Z} \xrightarrow{\ \times k\ } \mathbb{Z} \longrightarrow \mathbb{Z}/k \longrightarrow 0$$</div><p>作用 <span class="mx">$\operatorname{Hom}_{\mathbb{Z}}(-, N)$</span> 得长正合列</p><div class="mx mx-d">$$0 \to \operatorname{Hom}(\mathbb{Z}/k, N) \to \operatorname{Hom}(\mathbb{Z}, N) \xrightarrow{\ (\times k)^{*}\ } \operatorname{Hom}(\mathbb{Z}, N) \to \operatorname{Ext}^{1}(\mathbb{Z}/k, N) \to \underbrace{\operatorname{Ext}^{1}(\mathbb{Z}, N)}_{=\,0} \to \cdots$$</div><p>其中 <span class="mx">$\operatorname{Hom}(\mathbb{Z}, N) \cong N$</span>、<span class="mx">$(\times k)^{*}$</span> 就是「乘 <span class="mx">$k$</span>」这个自同态 ✓（<span class="mx">$\operatorname{Ext}^{1}(\mathbb{Z}, N) = 0$</span> 因为 <span class="mx">$\mathbb{Z}$</span> 投射）。于是</p><div class="mx mx-d">$$\operatorname{Hom}(\mathbb{Z}/k, N) = \ker(\times k) = N[k], \qquad \operatorname{Ext}^{1}(\mathbb{Z}/k, N) = \operatorname{coker}(\times k) = N/kN ✓$$</div><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.ext-abelian-groups">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.ext-abelian-groups.html#e-imp.ext-abelian-groups">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.ext-abelian-groups.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

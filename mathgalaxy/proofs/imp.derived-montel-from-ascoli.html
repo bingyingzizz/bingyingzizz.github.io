@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arzelà–Ascoli 在全纯函数族上就是 Montel 定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Arzelà–Ascoli 定理 + Cauchy 不等式 ⟹ Montel 定理。设 F 在区域 Ω 上局部一致有界， fn 是其中一列。 ① 一个紧集上的两条前提。 取紧的 K ⊂ Ω ，令 ρ = dist…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-montel-from-ascoli.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">imp.derived-montel-from-ascoli</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-montel-from-ascoli</code></p>
+  <h1>Arzelà–Ascoli 在全纯函数族上就是 Montel 定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="op">⟹</span> <a href="../nodes/thm.montel.html">Montel 定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.arzela-ascoli.html">Arzelà–Ascoli 定理</a> <span class="an-en" lang="en">Arzelà–Ascoli theorem</span> <code>thm.arzela-ascoli</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是紧距离空间，<span class="mx">$\mathcal{F} \subset C(X)$</span>（连续函数，取一致范数）满足</p><ol><li value="1"><strong>一致有界</strong>：存在 <span class="mx">$M$</span> 使 <span class="mx">$|f(x)| \le M$</span> 对一切 <span class="mx">$f \in \mathcal{F}$</span>、<span class="mx">$x \in X$</span> 成立；</li><li value="2"><strong>等度连续</strong>：<span class="mx">$\forall \varepsilon &gt; 0$</span> 存在 <span class="mx">$\delta &gt; 0$</span>，使 <span class="mx">$d(x, y) &lt; \delta$</span> 时 <span class="mx">$|f(x) - f(y)| &lt; \varepsilon$</span> 对<strong>一切</strong> <span class="mx">$f \in \mathcal{F}$</span> 同时成立。</li></ol><p>则 <span class="mx">$\mathcal{F}$</span> 在 <span class="mx">$C(X)$</span> 中<strong>相对紧</strong>：<span class="mx">$\mathcal{F}$</span> 中每个序列都有在一致范数下收敛的子列。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-inequality.html">Cauchy 不等式</a> <span class="an-en" lang="en">Cauchy's Inequality</span> <code>thm.cauchy-inequality</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$n$</span> 阶导数是一个半径 <span class="mx">$R$</span> 的圆周上的积分，所以它的模被「圆上 <span class="mx">$|f|$</span> 的最大值除以 <span class="mx">$R^n$</span>」卡住 —— 半径越大，导数估计越好。</p><p>设 <span class="mx">$f$</span> 在圆盘 <span class="mx">$B(z_0, R)$</span> 上全纯，记</p><div class="mx mx-d">$$M(R) := \sup_{z \in B(z_0, R)} |f(z)|.$$</div><p>则对每个 <span class="mx">$n = 0, 1, 2, \cdots$</span>，</p><div class="mx mx-d">$$\left| f^{(n)}(z_0) \right| \le \frac{n!}{R^n}\,M(R).$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.montel.html">Montel 定理</a> <span class="an-en" lang="en">Montel's theorem</span> <code>thm.montel</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{F}$</span> 是区域 <span class="mx">$\Omega$</span> 上的全纯函数族，且<strong>局部一致有界</strong>：每个点有邻域，族在其上一致有界（等价地：在每个紧集 <span class="mx">$K \subset \Omega$</span> 上一致有界）。则 <span class="mx">$\mathcal{F}$</span> 是<strong>正规族</strong>：每个序列 <span class="mx">$f_{n} \in \mathcal{F}$</span> 都有子列在内闭一致收敛（极限全纯）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\mathcal{F}$</span> 在区域 <span class="mx">$\Omega$</span> 上局部一致有界，<span class="mx">$f_{n}$</span> 是其中一列。</p><p><strong>① 一个紧集上的两条前提。</strong> 取紧的 <span class="mx">$K \subset \Omega$</span>，令 <span class="mx">$\rho = \operatorname{dist}(K, \partial \Omega) &gt; 0$</span>，取 <span class="mx">$K \subseteq \Omega$</span> 的内点集 <span class="mx">$K_{\rho/2} = \{ z : \operatorname{dist}(z, K) \le \rho/2 \}$</span>。</p><p>局部一致有界 <span class="mx">$\implies$</span> 存在 <span class="mx">$M$</span> 使 <span class="mx">$|f| \le M$</span> 在 <span class="mx">$K_{\rho/2}$</span> 上一族一致地成立。</p><p>于是</p><ul><li><strong>一致有界</strong>：<span class="mx">$|f| \le M$</span> 在 <span class="mx">$K$</span> 上；</li><li><strong>等度连续</strong>：将 Cauchy 不等式（<span class="mx">$n = 1$</span>、半径 <span class="mx">$\rho/2$</span>）作用在 <span class="mx">$K$</span> 的各点的小圆盘上，得 <span class="mx">$|f^{\prime}| \le 2M/\rho$</span> 在 <span class="mx">$K$</span> 上对<strong>一切</strong> <span class="mx">$f \in \mathcal{F}$</span> 同时成立；</li></ul><p>中值不等式遂给 <span class="mx">$|f(x) - f(y)| \le (2M/\rho)\,|x - y|$</span>，<span class="mx">$\delta = \varepsilon \rho/(2M)$</span> 与 <span class="mx">$f$</span> 无关。</p><p><strong>② 用 Arzelà–Ascoli。</strong> <span class="mx">$K$</span> 是紧距离空间，对上式那族 <span class="mx">$\{ f_{n}|_{K} \}$</span> 用 Arzelà–Ascoli：存在子列在 <span class="mx">$K$</span> 上一致收敛。</p><p><strong>③ 对角化到内闭一致收敛。</strong> 取穷尽 <span class="mx">$\Omega$</span> 的紧集列 <span class="mx">$K_{1} \subset \subset K_{2} \subset \subset \cdots$</span>（<span class="mx">$\bigcup K_{j} = \Omega$</span>，每个 <span class="mx">$K_{j}$</span> 含于下一个的内部）。</p><p>第 ② 步在 <span class="mx">$K_{1}$</span> 上抽出子列，在该子列里对 <span class="mx">$K_{2}$</span> 再抽，依此类推；</p><p>取「第 <span class="mx">$j$</span> 个子列的第 <span class="mx">$j$</span> 项」这个对角子列，它在每个 <span class="mx">$K_{j}$</span> 上从某一项起都属于第 <span class="mx">$j$</span> 个子列，故在 <span class="mx">$K_{j}$</span> 上一致收敛。</p><p><strong>④ 极限全纯。</strong> 内闭一致收敛的全纯函数列的极限全纯（Weierstrass 定理），故 <span class="mx">$\mathcal{F}$</span> 是正规族。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>两个源缺一不可：Arzelà–Ascoli 给紧性，Cauchy 不等式把「全纯」换成「等度连续」—— 一般连续函数族没有这一条。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-montel-from-ascoli">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.montel.html#e-imp.derived-montel-from-ascoli">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-montel-from-ascoli.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同调群（Homology Groups）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="同调群 / Homology Groups：21 个概念。把「这个空间有几个 n 维的洞」变成一个可计算的阿贝尔群：标准单纯形 → 单纯复形 → 链群与边缘算子（∂² = 0）→ 单纯同调 → 奇异同调 → 约化同调与 H₀ → 对的长正合列 → Mayer–Vietoris → 球面的同调 → Euler 示性…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/topology.homology.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#topology">拓扑学</a><span class="sep">›</span><span aria-current="page">同调群</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#D9649F">
+  <p class="eyebrow">拓扑学 · Topology · 星团 cluster</p>
+  <h1>同调群 <span lang="en">Homology Groups</span></h1>
+  <p class="lede">把「这个空间有几个 n 维的洞」变成一个可计算的阿贝尔群：标准单纯形 → 单纯复形 → 链群与边缘算子（∂² = 0）→ 单纯同调 → 奇异同调 → 约化同调与 H₀ → 对的长正合列 → Mayer–Vietoris → 球面的同调 → Euler 示性数；最后用单纯逼近把「奇异」与「单纯」缝成同一个东西。</p>
+  <p class="at-meta"><code>topology.homology</code> · 21 个概念 concepts · 12 个证明页 proof pages ·
+    <a href="../#c=topology.homology">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.standard-simplex">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.standard-simplex.html">标准单纯形</a><span class="an-en" lang="en">Standard simplex</span><code>def.standard-simplex</code><span class="lay" title="依赖深度 dependency depth">L17</span></div>
+  <div class="an-stm"><p><strong>标准 <span class="mx">$p$</span>-单纯形</strong>是</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.metric-space.html">距离空间</a> · <a href="../nodes/def.convex-hull.html">凸包</a></p>
+</li>
+<li class="an" id="def.simplicial-complex">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simplicial-complex.html">单纯复形</a><span class="an-en" lang="en">Simplicial complex</span><code>def.simplicial-complex</code><span class="lay" title="依赖深度 dependency depth">L18</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$V$</span> 是集合（<strong>顶点集</strong>）。<span class="mx">$V$</span> 上的一个<strong>抽象单纯复形</strong>是一个非空有限子集构成的族 <span class="mx">$K$</span>，满足：</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.subset.html">子集</a> · <a href="../nodes/def.power-set.html">幂集 𝒫(X)</a> · <a href="../nodes/def.standard-simplex.html">标准单纯形</a></p>
+</li>
+<li class="an" id="def.barycentric-subdivision">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.barycentric-subdivision.html">重心重分</a><span class="an-en" lang="en">Barycentric subdivision</span><code>def.barycentric-subdivision</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是单纯复形。<span class="mx">$K$</span> 的<strong>一阶重心重分</strong> <span class="mx">$K^{(1)}$</span> 的顶点是 <span class="mx">$K$</span> 的所有非空单纯形 <span class="mx">$\sigma$</span> 的重心 <span class="mx">$\hat\sigma$</span>；<span class="mx">$\hat\sigma_{0}, \ldots, \hat\sigma_{p}$</span> 张成 <span class="mx">$K^{(1)}$</span> 的一个 <span class="mx">$p$</span>-单纯形，当且仅当</p><div class="mx mx-d">$$\sigma_{0} \subset \sigma_{1} \subset \cdots \subset \sigma_{p}$$</div><p>是 <span class="mx">$K$</span> 中的严格链。几何实现满足 <span class="mx">$|K^{(1)}| = |K|$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simplicial-complex.html">单纯复形</a></p>
+</li>
+<li class="an" id="def.chain-group">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.chain-group.html">链群</a><span class="an-en" lang="en">Chain group</span><code>def.chain-group</code><span class="lay" title="依赖深度 dependency depth">L19</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是单纯复形，记 <span class="mx">$K_{p}$</span> 为它全体 <span class="mx">$p$</span>-单纯形之集（<span class="mx">$K$</span> <strong>有限</strong>时它是有限集；一般情形可以无限，下面的「有限支撑」条件就是为此设的）。<strong><span class="mx">$p$</span>-链群</strong> <span class="mx">$C_{p}(K)$</span> 是<strong>以 <span class="mx">$K_{p}$</span> 为基的自由阿贝尔群</strong>，它的具体构造是</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.group.html">群</a> · <a href="../nodes/def.simplicial-complex.html">单纯复形</a></p>
+</li>
+<li class="an" id="def.chain-homotopy">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.chain-homotopy.html">链同伦</a><span class="an-en" lang="en">Chain homotopy</span><code>def.chain-homotopy</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$C = \{\, C_{n}, \partial_{n} \,\}$</span>、<span class="mx">$D = \{\, D_{n}, \partial_{n}' \,\}$</span> 是两个链复形，<span class="mx">$f, g : C \to D$</span> 是链映射（即 <span class="mx">$\partial' f = f \partial$</span>）。</p><p><span class="mx">$f$</span> 与 <span class="mx">$g$</span> 之间的一个<strong>链同伦</strong>是一族同态 <span class="mx">$P_{n} : C_{n} \to D_{n+1}$</span>，满足</p><div class="mx mx-d">$$\partial_{n+1}' P_{n} + P_{n-1} \partial_{n} = g_{n} - f_{n}.$$</div><p><strong>基本事实</strong>：若存在这样的 <span class="mx">$P$</span>，则 <span class="mx">$f$</span> 与 <span class="mx">$g$</span> 在同调上诱导<strong>同一个</strong>同态，即 <span class="mx">$f_{*} = g_{*} : H_{n}(C) \to H_{n}(D)$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.chain-group.html">链群</a> <a class="pf" href="../proofs/e109.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.simplicial-boundary">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simplicial-boundary.html">边缘算子</a><span class="an-en" lang="en">Simplicial boundary operator</span><code>def.simplicial-boundary</code><span class="lay" title="依赖深度 dependency depth">L20</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\sigma = [v_{0}, \ldots, v_{p}]$</span> 是有序 <span class="mx">$p$</span>-单纯形（<span class="mx">$v_{0} &lt; \cdots &lt; v_{p}$</span>）。它的<strong>边缘</strong>定义为</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.standard-simplex.html">标准单纯形</a> · <a href="../nodes/def.chain-group.html">链群</a></p>
+</li>
+<li class="an" id="def.simplicial-homology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simplicial-homology.html">单纯同调群</a><span class="an-en" lang="en">Simplicial homology groups</span><code>def.simplicial-homology</code><span class="lay" title="依赖深度 dependency depth">L21</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是单纯复形，<span class="mx">$(C_{*}(K), \partial)$</span> 是它的链复形。由 <span class="mx">$\partial^{2} = 0$</span> 得 <span class="mx">$B_{p} \subseteq Z_{p}$</span>，而 <span class="mx">$C_{p}(K)$</span> 是阿贝尔群，所以子群都是正规的，可以取商。<strong><span class="mx">$p$</span> 维单纯同调群</strong>定义为商群</p><div class="mx mx-d">$$H_{p}(K) := Z_{p}(K)\, \big/\, B_{p}(K) \;=\; \ker\partial_{p}\, \big/\, \operatorname{im}\partial_{p+1}.$$</div><p>它的元素叫<strong>同调类</strong>，记 <span class="mx">$[z]$</span>（<span class="mx">$z \in Z_{p}$</span> 是代表闭链）。</p><div class="mx mx-d">$$[z] = 0 \iff z \in B_{p},$$</div><p>即：<strong>一个闭链在同调里是零，当且仅当它是某个 <span class="mx">$(p+1)$</span>-链的边界</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.quotient-group.html">商群</a> · <a href="../nodes/def.simplicial-boundary.html">边缘算子</a> · <a href="../nodes/def.cycle.html">闭链</a> · <a href="../nodes/def.boundary.html">边缘</a></p>
+</li>
+<li class="an" id="def.simplicial-map">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.simplicial-map.html">单纯映射</a><span class="an-en" lang="en">Simplicial map</span><code>def.simplicial-map</code><span class="lay" title="依赖深度 dependency depth">L22</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K, L$</span> 是单纯复形。映射 <span class="mx">$f : V(K) \to V(L)$</span> 叫<strong>单纯映射</strong>（simplicial map），如果</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simplicial-complex.html">单纯复形</a> · <a href="../nodes/def.simplicial-homology.html">单纯同调群</a></p>
+</li>
+<li class="an" id="def.singular-homology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.singular-homology.html">奇异同调群</a><span class="an-en" lang="en">Singular homology groups</span><code>def.singular-homology</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是任意拓扑空间。一个<strong>奇异 <span class="mx">$p$</span>-单纯形</strong>是任意连续映射</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.continuous-map.html">连续映射</a> · <a href="../nodes/def.homotopy.html">同伦</a> · <a href="../nodes/def.chain-group.html">链群</a> · <a href="../nodes/def.simplicial-homology.html">单纯同调群</a> · <a href="../nodes/def.cycle.html">闭链</a> · <a href="../nodes/def.boundary.html">边缘</a> · <a href="../nodes/def.singular-chain.html">奇异链</a></p>
+</li>
+<li class="an" id="def.reduced-homology">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.reduced-homology.html">约化同调</a><span class="an-en" lang="en">Reduced homology</span><code>def.reduced-homology</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是任意拓扑空间（<strong>不必非空</strong>：<span class="mx">$X = \emptyset$</span> 时各 <span class="mx">$S_{n} = 0$</span>，增广映射是 <span class="mx">$0 \to \mathbb{Z}$</span>，下面公式仍给出 <span class="mx">$\tilde H_{p}(\emptyset) = 0$</span>）。定义<strong>增广映射</strong>（即「把每个点都算作 <span class="mx">$1$</span>」）</p><p class="more">…</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.singular-homology.html">奇异同调群</a></p>
+</li>
+<li class="an" id="prop.h0-components">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.h0-components.html">H₀ 与分支</a><span class="an-en" lang="en">H0 and path components</span><code>prop.h0-components</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X \ne \emptyset$</span>，<span class="mx">$\pi_{0}(X)$</span> 是它的<strong>道路连通分支</strong>之集。则</p><div class="mx mx-d">$$H_{0}(X) \;\cong\; \bigoplus_{C \in \pi_{0}(X)} \mathbb{Z}.$$</div><p>更精确：从每个分支 <span class="mx">$C$</span> 中取一点 <span class="mx">$x_{C}$</span>，则类 <span class="mx">$[x_{C}]$</span> 构成 <span class="mx">$H_{0}(X)$</span> 的一组基。特别地</p><div class="mx mx-d">$$\tilde{H}_{0}(X) = 0 \iff X \text{ is path-connected}.$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.singular-homology.html">奇异同调群</a> <a class="pf" href="../proofs/e85.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.homotopy-invariance">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.homotopy-invariance.html">同伦不变性</a><span class="an-en" lang="en">Homotopy invariance</span><code>thm.homotopy-invariance</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X, Y$</span> 是拓扑空间，<span class="mx">$f, g : X \to Y$</span> 连续且<strong>同伦</strong>：存在连续 <span class="mx">$F : X \times [0,1] \to Y$</span> 使 <span class="mx">$F(\cdot, 0) = f$</span>、<span class="mx">$F(\cdot, 1) = g$</span>。则对每个 <span class="mx">$n$</span>，</p><div class="mx mx-d">$$f_{*} = g_{*} : H_{n}(X) \to H_{n}(Y).$$</div><p>推论：同伦等价的空间有同构的同调群（同调是<strong>同伦不变量</strong>）。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.singular-homology.html">奇异同调群</a> <a class="pf" href="../proofs/e110.implication.html" title="证明 · proof">⊢</a> · <a href="../nodes/def.homotopy.html">同伦</a> <a class="pf" href="../proofs/e111.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.chain-homotopy.html">链同伦</a></p>
+</li>
+<li class="an" id="thm.long-exact-pair">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.long-exact-pair.html">对的长正合列</a><span class="an-en" lang="en">Long exact sequence of a pair</span><code>thm.long-exact-pair</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>一个<strong>拓扑对</strong>就是一个子空间对 <span class="mx">$A \subseteq X$</span>。由于 <span class="mx">$A$</span> 里的奇异单纯形自动也是 <span class="mx">$X$</span> 里的，<span class="mx">$S_{*}(A) \subseteq S_{*}(X)$</span> 是<strong>子复形</strong>；定义<strong>相对链群</strong>与<strong>相对同调群</strong></p><div class="mx mx-d">$$S_{p}(X, A) := S_{p}(X) \big/ S_{p}(A),$$</div><div class="mx mx-d">$$H_{p}(X, A) := \ker\bar\partial \big/ \operatorname{im}\bar\partial.$$</div><p>则存在<strong>长正合列</strong>（每个 <span class="mx">$\cdot$</span> 处都是 <span class="mx">$\operatorname{im} = \ker$</span>）</p><div class="mx mx-d">$$\cdots \to H_{p}(A) \to H_{p}(X) \to H_{p}(X, A)$$</div><div class="mx mx-d">$$\xrightarrow{\ \partial_{*}\ } H_{p-1}(A) \to \cdots$$</div><p>其中 <span class="mx">$\partial_{*}$</span> 叫<strong>连接同态</strong>。序列对一切子空间对成立，<strong>不需要</strong> <span class="mx">$A$</span> 是闭的、开的好子空间，也不需要任何「余纤维化」条件。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.singular-homology.html">奇异同调群</a> <a class="pf" href="../proofs/e86.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.exact-sequence.html">一般正合列</a></p>
+</li>
+<li class="an" id="thm.mv-homology">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.mv-homology.html">Mayer–Vietoris（同调）</a><span class="an-en" lang="en">Mayer–Vietoris sequence in homology</span><code>thm.mv-homology</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$X = U \cup V$</span>，<span class="mx">$U, V \subseteq X$</span> 是<strong>开集</strong>（更一般：<span class="mx">$U, V$</span> 的内部覆盖 <span class="mx">$X$</span>）。记 <span class="mx">$i_{*}, j_{*}$</span> 为 <span class="mx">$U \cap V \hookrightarrow U, V$</span> 的包含映射诱导的映射。则存在长正合列</p><p class="more">…</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.long-exact-pair.html">对的长正合列</a> <a class="pf" href="../proofs/e88.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.barycentric-subdivision.html">重心重分</a></p>
+</li>
+<li class="an" id="thm.simplicial-approximation">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.simplicial-approximation.html">单纯逼近</a><span class="an-en" lang="en">Simplicial approximation</span><code>thm.simplicial-approximation</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K, L$</span> 是单纯复形，<span class="mx">$K$</span> <strong>有限</strong>，<span class="mx">$f : |K| \to |L|$</span> 连续。记 <span class="mx">$K^{(m)}$</span> 为 <span class="mx">$K$</span> 的 <span class="mx">$m$</span> 次<strong>重心重分</strong>（<span class="mx">$|K^{(m)}| = |K|$</span>，单纯形直径按固定比例缩小）。则存在 <span class="mx">$m \ge 1$</span> 与<strong>单纯映射</strong></p><div class="mx mx-d">$$g : K^{(m)} \longrightarrow L$$</div><p>使 <span class="mx">$|g| \simeq f$</span>（<span class="mx">$|g|$</span> 与 <span class="mx">$f$</span> 同伦）。这样的 <span class="mx">$g$</span> 叫 <span class="mx">$f$</span> 的一个<strong>单纯逼近</strong>。</p><p><strong>推论</strong>：设 <span class="mx">$K$</span> 是有限单纯复形。则包含映射 <span class="mx">$C_{*}(K) \hookrightarrow S_{*}(|K|)$</span> 诱导同构</p><div class="mx mx-d">$$H_{p}(K) \;\cong\; H_{p}(|K|) \qquad \forall p.$$</div><p>于是「多面体的奇异同调可以只按某个三角剖分算成单纯同调」，而后者是<strong>有限矩阵</strong>问题。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.simplicial-homology.html">单纯同调群</a> + <a href="../nodes/def.singular-homology.html">奇异同调群</a> + <a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a> <a class="pf" href="../proofs/e91.implication.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.barycentric-subdivision.html">重心重分</a> · <a href="../nodes/def.chain-homotopy.html">链同伦</a> · <a href="../nodes/def.triangulation.html">三角剖分</a></p>
+</li>
+<li class="an" id="ex.h1-circle">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.h1-circle.html">圆的 H¹</a><span class="an-en" lang="en">Homology of the circle</span><code>ex.h1-circle</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p><span class="mx">$H_{0}(S^{1}) \cong \mathbb{Z}$</span>、<span class="mx">$H_{1}(S^{1}) \cong \mathbb{Z}$</span>，其余为 <span class="mx">$0$</span>；对偶地</p><div class="mx mx-d">$$H^{1}_{\mathrm{dR}}(S^{1}) \cong \mathbb{R}, \qquad \int_{S^{1}} : H^{1}_{\mathrm{dR}}(S^{1}) \longrightarrow \mathbb{R}$$</div><p>是同构（取 <span class="mx">$\mathrm{d}\theta$</span> 为生成元）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.singular-homology.html">奇异同调群</a> · <a href="../nodes/def.de-rham-complex.html">de Rham 上同调</a></p>
+</li>
+<li class="an" id="thm.euler-characteristic">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.euler-characteristic.html">Euler 示性数</a><span class="an-en" lang="en">Euler characteristic</span><code>thm.euler-characteristic</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$K$</span> 是<strong>有限</strong>单纯复形，<span class="mx">$\alpha_{p}$</span> 是它的 <span class="mx">$p$</span>-单纯形个数，<span class="mx">$\beta_{p} := \operatorname{rank} H_{p}(K)$</span> 是第 <span class="mx">$p$</span> 个 <strong>Betti 数</strong>（自由部分的秩）。则</p><div class="mx mx-d">$$\chi(K) = \sum_{p} (-1)^{p} \alpha_{p} = \sum_{p} (-1)^{p} \beta_{p}.$$</div><p>也就是说：<strong>左边只是数单纯形的个数，右边只依赖同调群</strong>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.chain-group.html">链群</a> + <a href="../nodes/def.simplicial-homology.html">单纯同调群</a> <a class="pf" href="../proofs/e90.implication.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.simplicial-approximation.html">单纯逼近</a> <a class="pf" href="../proofs/e92.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.sphere-homology">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.sphere-homology.html">球面的同调</a><span class="an-en" lang="en">Homology of spheres</span><code>thm.sphere-homology</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>对 <span class="mx">$n \ge 1$</span>：</p><div class="mx mx-d">$$H_{0}(S^{n}) = \mathbb{Z},\qquad H_{n}(S^{n}) = \mathbb{Z},$$</div><div class="mx mx-d">$$H_{p}(S^{n}) = 0 \quad (p \ne 0, n).$$</div><p>用<strong>约化</strong>同调可以对着所有 <span class="mx">$p$</span>（含 <span class="mx">$n = 0$</span>）统一写成</p><div class="mx mx-d">$$\tilde{H}_{p}(S^{n}) = \mathbb{Z} \ (p = n),\qquad \tilde{H}_{p}(S^{n}) = 0 \ (p \ne n).$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.mv-homology.html">Mayer–Vietoris（同调）</a> + <a href="../nodes/prop.h0-components.html">H₀ 与分支</a> <a class="pf" href="../proofs/e89.implication.html" title="证明 · proof">⊢</a> · <a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a> <a class="pf" href="../proofs/e112.implication.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="def.cw-complex">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.cw-complex.html">CW 复形</a><span class="an-en" lang="en">CW complex</span><code>def.cw-complex</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p><strong>CW 复形</strong>是拓扑空间 <span class="mx">$X$</span> 连同骨架滤过 <span class="mx">$X^{(0)}\subseteq X^{(1)}\subseteq\cdots$</span>，<span class="mx">$X=\bigcup_{n}X^{(n)}$</span>，其中 <span class="mx">$X^{(n)}$</span> 由 <span class="mx">$X^{(n-1)}$</span> 粘接一族 <span class="mx">$n$</span>-胞腔得到：每个 <span class="mx">$n$</span>-胞腔是开圆盘 <span class="mx">$e_{\alpha}^{n}$</span>，粘贴映射 <span class="mx">$\varphi_{\alpha}:S^{n-1}\to X^{(n-1)}$</span>，<span class="mx">$X^{(n)}=X^{(n-1)}\sqcup_{\alpha}e_{\alpha}^{n}$</span>。要求两条：(i) <span class="mx">$X$</span> 取弱拓扑（<span class="mx">$A\subseteq X$</span> 闭当且仅当每个 <span class="mx">$A\cap\overline{e_{\alpha}^{n}}$</span> 闭）；(ii) 闭包有限（每个 <span class="mx">$\overline{e_{\alpha}^{n}}$</span> 只与有限个胞腔相交）。有限 CW 复形的 Euler 示性数为 <span class="mx">$\chi(X)=\sum_{n}(-1)^{n}c_{n}$</span>，其中 <span class="mx">$c_{n}$</span> 是 <span class="mx">$n$</span>-胞腔的个数。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.simplicial-complex.html">单纯复形</a> · <a href="../nodes/def.quotient-topology.html">商拓扑</a> · <a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a></p>
+</li>
+<li class="an" id="def.degree">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.degree.html">映射的度</a><span class="an-en" lang="en">Degree of a map</span><code>def.degree</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n \ge 1$</span>，<span class="mx">$f : S^{n-1} \to S^{n-1}$</span> 连续。取定约化同调 <span class="mx">$\tilde{H}_{n-1}(S^{n-1}; \mathbb{Z}) \cong \mathbb{Z}$</span> 的一个生成元，记作 <span class="mx">$[S^{n-1}]$</span>（等价于给 <span class="mx">$S^{n-1}$</span> 取一个<strong>定向</strong>；<span class="mx">$n \ge 2$</span> 时它就是 <span class="mx">$H_{n-1}$</span>）。则存在<strong>唯一</strong>的整数 <span class="mx">$d$</span> 使</p><p><span class="mx">$f_{*}[S^{n-1}] = d \cdot [S^{n-1}],$</span></p><p>称 <span class="mx">$d$</span> 为 <span class="mx">$f$</span> 的<strong>度</strong>，记 <span class="mx">$\deg f$</span>。</p><p>换成相反的生成元 <span class="mx">$-[S^{n-1}]$</span> 时 <span class="mx">$d$</span> 变号，所以<strong>度依赖定向的选取</strong>；<span class="mx">$|\deg f|$</span> 与定向无关。</p><p>基本值：<span class="mx">$\deg(\mathrm{id}) = 1$</span>，常值映射的度为 <span class="mx">$0$</span>，且 <span class="mx">$\deg(g \circ f) = \deg g \cdot \deg f$</span>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.singular-homology.html">奇异同调群</a> · <a href="../nodes/def.reduced-homology.html">约化同调</a> · <a href="../nodes/thm.sphere-homology.html">球面的同调</a> · <a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a> · <a href="../nodes/def.winding-number.html">绕数</a></p>
+</li>
+<li class="an" id="thm.degree-nonextendable">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.degree-nonextendable.html">度非零的映射不能延拓到球</a><span class="an-en" lang="en">Degree obstruction</span><code>thm.degree-nonextendable</code><span class="lay" title="依赖深度 dependency depth">L32</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$n \ge 1$</span>，<span class="mx">$f : S^{n-1} \to S^{n-1}$</span> 连续（度见 <a class="pn-xlink" data-xlink="def.degree" href="#" title="def.degree">映射的度</a>）。若存在连续映射 <span class="mx">$F : \overline{B^{n}} \to S^{n-1}$</span> 使 <span class="mx">$F|_{S^{n-1}} = f$</span>，则</p><p><span class="mx">$\deg f = 0.$</span></p><p>等价地：<span class="mx">$\deg f \ne 0$</span> 的映射<strong>不能</strong>延拓为 <span class="mx">$\overline{B^{n}} \to S^{n-1}$</span> 的连续映射。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a> <a class="pf" href="../proofs/imp.degreenonext-homotopy.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.degree.html">映射的度</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">12</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/e85.implication.html">e85.implication</a> <span class="pf-rel"><a href="../nodes/def.singular-homology.html">奇异同调群</a> <span class="op">⟹</span> <a href="../nodes/prop.h0-components.html">H₀ 与分支</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e86.implication.html">e86.implication</a> <span class="pf-rel"><a href="../nodes/def.singular-homology.html">奇异同调群</a> <span class="op">⟹</span> <a href="../nodes/thm.long-exact-pair.html">对的长正合列</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e88.implication.html">e88.implication</a> <span class="pf-rel"><a href="../nodes/thm.long-exact-pair.html">对的长正合列</a> <span class="op">⟹</span> <a href="../nodes/thm.mv-homology.html">Mayer–Vietoris（同调）</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e89.implication.html">e89.implication</a> <span class="pf-rel"><a href="../nodes/thm.mv-homology.html">Mayer–Vietoris（同调）</a> <span class="op">+</span> <a href="../nodes/prop.h0-components.html">H₀ 与分支</a> <span class="op">⟹</span> <a href="../nodes/thm.sphere-homology.html">球面的同调</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e90.implication.html">e90.implication</a> <span class="pf-rel"><a href="../nodes/def.chain-group.html">链群</a> <span class="op">+</span> <a href="../nodes/def.simplicial-homology.html">单纯同调群</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e91.implication.html">e91.implication</a> <span class="pf-rel"><a href="../nodes/def.simplicial-homology.html">单纯同调群</a> <span class="op">+</span> <a href="../nodes/def.singular-homology.html">奇异同调群</a> <span class="op">+</span> <a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a> <span class="op">⟹</span> <a href="../nodes/thm.simplicial-approximation.html">单纯逼近</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e92.implication.html">e92.implication</a> <span class="pf-rel"><a href="../nodes/thm.simplicial-approximation.html">单纯逼近</a> <span class="op">⟹</span> <a href="../nodes/thm.euler-characteristic.html">Euler 示性数</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.degreenonext-homotopy.html">imp.degreenonext-homotopy</a> <span class="pf-rel"><a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a> <span class="op">⟹</span> <a href="../nodes/thm.degree-nonextendable.html">度非零的映射不能延拓到球</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e109.implication.html">e109.implication</a> <span class="pf-rel"><a href="../nodes/def.chain-group.html">链群</a> <span class="op">⟹</span> <a href="../nodes/def.chain-homotopy.html">链同伦</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e110.implication.html">e110.implication</a> <span class="pf-rel"><a href="../nodes/def.singular-homology.html">奇异同调群</a> <span class="op">⟹</span> <a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e111.implication.html">e111.implication</a> <span class="pf-rel"><a href="../nodes/def.homotopy.html">同伦</a> <span class="op">⟹</span> <a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/e112.implication.html">e112.implication</a> <span class="pf-rel"><a href="../nodes/thm.homotopy-invariance.html">同伦不变性</a> <span class="op">⟹</span> <a href="../nodes/thm.sphere-homology.html">球面的同调</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="topology.fg.html">← 基本群</a><a href="./">目录 Atlas</a><a href="topology.surfaces.html">曲面的地形 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

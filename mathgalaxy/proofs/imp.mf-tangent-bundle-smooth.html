@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>转移映射的微分光滑 切丛是 维流形 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：图卡 + 切空间 ⟹ 切丛。造卡。 对 M 的图册里每张 (Uα,φα) ，令 Φα(v) := (φα(π(v)), d(φα)π(v)(v)) 。 Φα 是双射（纤维上 d(φα)p : TpM → ℝ^n 是线性同构），像集是 φα(Uα) × ℝ^n （开）。 转移映射。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf-tangent-bundle-smooth.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛</a><span class="sep">›</span><span aria-current="page">imp.mf-tangent-bundle-smooth</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf-tangent-bundle-smooth</code></p>
+  <h1>转移映射的微分光滑 <span class="mx">$\implies$</span> 切丛是 <span class="mx">$2n$</span> 维流形</h1>
+  <p class="pf-rel big"><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="op">+</span> <a href="../nodes/def.tangent-space-manifold.html">切空间</a> <span class="op">⟹</span> <a href="../nodes/def.tangent-bundle.html">切丛</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.manifold-chart.html">图卡</a> <span class="an-en" lang="en">Chart and Transition Maps</span> <code>def.manifold-chart</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：流形没有天生的坐标，所以「坐标」必须一张张地发 —— 一张卡就是「一块地皮 + 一块坐标牌」，换牌子时必须换得光滑。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tangent-space-manifold.html">切空间</a> <span class="an-en" lang="en">Tangent Space</span> <code>def.tangent-space-manifold</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：在流形上定义「某点的所有方向」。没有外围空间可用，于是改用「过该点的曲线」来抓方向：两条曲线只要在某张卡里速度相同，就规定它们同向。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.tangent-bundle.html">切丛</a> <span class="an-en" lang="en">Tangent Bundle</span> <code>def.tangent-bundle</code>
+  <div class="an-stm"><p><strong>在说什么</strong>：把所有点的切空间按「住在哪个点」摞起来，得到一个维数翻倍的新流形 —— 流形上每点长着一根切线，切丛就是这束线的全体。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>造卡。</strong> 对 <span class="mx">$M$</span> 的图册里每张 <span class="mx">$(U_{\alpha},\varphi_{\alpha})$</span>，令 <span class="mx">$\Phi_{\alpha}(v) := \bigl(\varphi_{\alpha}(\pi(v)), \mathrm{d}(\varphi_{\alpha})_{\pi(v)}(v)\bigr)$</span>。</p><p><span class="mx">$\Phi_{\alpha}$</span> 是双射（纤维上 <span class="mx">$\mathrm{d}(\varphi_{\alpha})_{p} : T_{p}M \to \mathbb{R}^{n}$</span> 是线性同构），像集是 <span class="mx">$\varphi_{\alpha}(U_{\alpha}) \times \mathbb{R}^{n}$</span>（开）。</p><p><strong>转移映射。</strong> 在 <span class="mx">$\pi^{-1}(U_{\alpha} \cap U_{\beta})$</span> 上，从 <span class="mx">$\Phi_{\alpha}$</span> 换到 <span class="mx">$\Phi_{\beta}$</span>：</p><div class="mx mx-d">$$\Phi_{\beta} \circ \Phi_{\alpha}^{-1}(x,\xi) = \bigl(\psi\varphi^{-1}(x),\ \mathrm{d}(\psi\varphi^{-1})_{x}(\xi)\bigr),$$</div><p>其中 <span class="mx">$\varphi = \varphi_{\alpha}$</span>、<span class="mx">$\psi = \varphi_{\beta}$</span>。</p><p>理由：<span class="mx">$\mathrm{d}(\psi)_{p} = \mathrm{d}(\psi\varphi^{-1})_{\varphi(p)} \circ \mathrm{d}(\varphi)_{p}$</span>（链式法则），而 <span class="mx">$\xi = \mathrm{d}(\varphi)_{p}(v)$</span>，于是 <span class="mx">$\mathrm{d}(\psi)_{p}(v) = \mathrm{d}(\psi\varphi^{-1})_{x}(\xi)$</span>。</p><p><strong>光滑。</strong> 第一分量 <span class="mx">$\psi\varphi^{-1}$</span> 光滑（图册相容）；第二分量是「光滑矩阵值函数 <span class="mx">$\mathrm{d}(\psi\varphi^{-1})$</span> 与 <span class="mx">$\xi$</span> 的乘积」，在 <span class="mx">$(x,\xi)$</span> 上光滑。</p><p>故转移映射 <span class="mx">$C^{\infty}$</span>，且它的逆（交换 <span class="mx">$\alpha,\beta$</span>）也 <span class="mx">$C^{\infty}$</span>。</p><p><strong>拓扑条件。</strong> <span class="mx">$\pi : TM \to M$</span> 的纤维是 <span class="mx">$\mathbb{R}^{n}$</span>，<span class="mx">$TM$</span> 第二可数（可数多个 <span class="mx">$\pi^{-1}(U_{\alpha})$</span> 覆盖）且 Hausdorff（起点不同可用 <span class="mx">$M$</span> 的分离性分开，起点相同则纤维内用 <span class="mx">$\mathbb{R}^{n}$</span> 的分离性）。</p><p>于是这些卡构成 <span class="mx">$2n$</span> 维图册，<span class="mx">$TM$</span> 是光滑流形。</p><p><strong>零截面。</strong> 在卡里 <span class="mx">$p \mapsto (\varphi(p), 0)$</span>，光滑。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf-tangent-bundle-smooth">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.tangent-bundle.html#e-imp.mf-tangent-bundle-smooth">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.manifold.html#proofs">流形与向量丛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf-tangent-bundle-smooth.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

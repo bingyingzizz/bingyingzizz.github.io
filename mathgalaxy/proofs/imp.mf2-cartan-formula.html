@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两者都是与 交换的次数 导子 Cartan 公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Lie 导数 + 内乘 + 外微分（欧氏开集） + 拉回（开集间） ⟹ Cartan 公式。记 D := d ιX + ιX d ，要证 D = LX 作用在 Ω^bullet(M) 上。分四步。 (1) 两者都保次数。 d 次数 +1 、 ιX 次数 -1 ，故 D 次数 0…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf2-cartan-formula.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">imp.mf2-cartan-formula</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf2-cartan-formula</code></p>
+  <h1>两者都是与 <span class="mx">$\mathrm{d}$</span> 交换的次数 <span class="mx">$0$</span> 导子 <span class="mx">$\implies$</span> Cartan 公式</h1>
+  <p class="pf-rel big"><a href="../nodes/def.lie-derivative.html">Lie 导数</a> <span class="op">+</span> <a href="../nodes/def.interior-product.html">内乘</a> <span class="op">+</span> <a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="op">+</span> <a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a> <span class="op">⟹</span> <a href="../nodes/thm.cartan-formula.html">Cartan 公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.lie-derivative.html">Lie 导数</a> <span class="an-en" lang="en">Lie derivative</span> <code>def.lie-derivative</code>
+  <div class="an-stm"><p><strong>白话</strong>：Lie 导数就是「沿 <span class="mx">$X$</span> 的流把张量拖回来，再对时间求导」—— 它量的是张量在流下的变化率；对函数它是方向导数，对向量场它就是 Lie 括号。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.interior-product.html">内乘</a> <span class="an-en" lang="en">Interior product</span> <code>def.interior-product</code>
+  <div class="an-stm"><p><strong>白话</strong>：把一个向量场塞进形式的第一个槽，次数降一 —— 这就是内乘。它是 Cartan 公式里与外微分配对的那一半。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.exterior-derivative.html">外微分（欧氏开集）</a> <span class="an-en" lang="en">Exterior Derivative: Coordinate Formula on Euclidean Open Sets</span> <code>def.exterior-derivative</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：给形式配一个导数，把 <span class="mx">$k$</span>-形式送到 <span class="mx">$(k+1)$</span>-形式，并满足 <span class="mx">$\mathrm{d}^{2} = 0$</span> —— 这一步把微积分写成不依赖坐标的样子。</p><p class="more">…</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.pullback-forms.html">拉回（开集间）</a> <span class="an-en" lang="en">Pullback: Between Open Sets</span> <code>prop.pullback-forms</code>
+  <div class="an-stm"><p><strong>在做什么</strong>：把形式沿着光滑映射「搬回去」—— 这是形式特有的能力（向量场只能正着推），也是「<span class="mx">$\mathrm{d}$</span> 与坐标无关」的正式说法。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cartan-formula.html">Cartan 公式</a> <span class="an-en" lang="en">Cartan's formula</span> <code>thm.cartan-formula</code>
+  <div class="an-stm"><p><strong>白话</strong>：Lie 导数可以拆成「先缩再外微分」加「先外微分再缩」两部分 —— 一条公式把三个算子捆在一起，代价为零。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>记 <span class="mx">$D := \mathrm{d}\,\iota_{X} + \iota_{X}\,\mathrm{d}$</span>，要证 <span class="mx">$D = \mathcal{L}_{X}$</span> 作用在 <span class="mx">$\Omega^{\bullet}(M)$</span> 上。分四步。</p><p><strong>(1) 两者都保次数。</strong> <span class="mx">$\mathrm{d}$</span> 次数 <span class="mx">$+1$</span>、<span class="mx">$\iota_{X}$</span> 次数 <span class="mx">$-1$</span>，故 <span class="mx">$D$</span> 次数 <span class="mx">$0$</span>；<span class="mx">$\mathcal{L}_{X}$</span> 由拉回定义，而拉回保次数。</p><p><strong>(2) 两者都是导子。</strong> <span class="mx">$\mathcal{L}_{X}$</span>：<span class="mx">$\varphi_{t}^{\ast}(\omega\wedge\eta) = \varphi_{t}^{\ast}\omega\wedge\varphi_{t}^{\ast}\eta$</span>，对 <span class="mx">$t$</span> 求导即得 Leibniz 律。</p><p><span class="mx">$D$</span>：<span class="mx">$\mathrm{d}$</span> 是 <span class="mx">$+1$</span> 次<strong>反导子</strong>，<span class="mx">$\iota_{X}$</span> 是 <span class="mx">$-1$</span> 次<strong>反导子</strong>（<a class="pn-xlink" data-xlink="def.interior-product" href="#" title="def.interior-product">内乘</a> 的第 1 条），两个反导子的复合是次数 <span class="mx">$0$</span> 的导子，两个导子之和仍是导子。</p><p><strong>(3) 两者都与 <span class="mx">$\mathrm{d}$</span> 交换。</strong> <span class="mx">$D\mathrm{d} = \mathrm{d}\iota_{X}\mathrm{d} + \iota_{X}\mathrm{d}^{2} = \mathrm{d}\iota_{X}\mathrm{d}$</span>，而 <span class="mx">$\mathrm{d}D = \mathrm{d}^{2}\iota_{X} + \mathrm{d}\iota_{X}\mathrm{d} = \mathrm{d}\iota_{X}\mathrm{d}$</span>（用了 <span class="mx">$\mathrm{d}^{2} = 0$</span>），故 <span class="mx">$D\mathrm{d} = \mathrm{d}D$</span>。</p><p><span class="mx">$\mathcal{L}_{X}\mathrm{d} = \mathrm{d}\mathcal{L}_{X}$</span>：两边都是对 <span class="mx">$t$</span> 求导，而 <span class="mx">$\varphi_{t}^{\ast}\mathrm{d} = \mathrm{d}\varphi_{t}^{\ast}$</span>（拉回与外微分交换，<a class="pn-xlink" data-xlink="prop.pullback-forms" href="#" title="prop.pullback-forms">拉回（开集间）</a>）。</p><p><strong>(4) 在函数上相等。</strong> 对 <span class="mx">$f \in C^{\infty}(M)$</span>：<span class="mx">$Df = \mathrm{d}\bigl(\iota_{X}f\bigr) + \iota_{X}\mathrm{d}f = 0 + \mathrm{d}f(X) = Xf = \mathcal{L}_{X}f$</span>。</p><p><strong>唯一性收尾。</strong> 一个保次数 <span class="mx">$0$</span>、与 <span class="mx">$\mathrm{d}$</span> 交换的导子，由它在 <span class="mx">$C^{\infty}(M)$</span> 上的值决定：局部任意 <span class="mx">$k$</span>-形式是 <span class="mx">$\sum f_{0}\,\mathrm{d}g_{1}\wedge\cdots\wedge\mathrm{d}g_{k}$</span> 的有限和（每个系数写成这样的形状靠 <span class="mx">$k$</span>-形式的局部展开），而导子性给出</p><div class="mx mx-d">$$D(f_{0}\,\mathrm{d}g_{1}\wedge\cdots\wedge\mathrm{d}g_{k}) = D(f_{0})\,\mathrm{d}g_{1}\wedge\cdots + f_{0}\,D(\mathrm{d}g_{1}\wedge\cdots\wedge\mathrm{d}g_{k}),$$</div><p>且 <span class="mx">$D(\mathrm{d}g_{i}) = \mathrm{d}(Dg_{i})$</span>（第 3 步），于是每一步都由 <span class="mx">$D|_{C^{\infty}(M)}$</span> 决定。由 (4)，<span class="mx">$D$</span> 与 <span class="mx">$\mathcal{L}_{X}$</span> 在所有函数上相同，故处处相同。∎</p><p>⭐ 这条定理的形状值得记住：<strong>两个「同类型的算子」在生成元上一致就整体一致</strong>。第 (2)(3) 步是「同类型」的验证，第 (4) 步是「生成元上一致」。<span class="mx">$\Omega^{\bullet}(M)$</span> 由函数与它们的外微分生成，是整个证明唯一的「几何输入」。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf2-cartan-formula">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.cartan-formula.html#e-imp.mf2-cartan-formula">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf2-cartan-formula.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

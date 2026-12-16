@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>换环的泛性质 推出与基变换 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：标量扩张与限制互为伴随 ⟹ 纤维余积与基变换。（1）余积： s ↦ s ⊗ 1 、 t ↦ 1 ⊗ t 给出 R -代数的余锥。 给定余锥 (α : S → U, β : T → U) ，映射 (s, t) ↦ α(s)β(t) 是 R -平衡的（用 α, β 保 R -作用与交换…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.scalar-extension-coproduct.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.module.html#proofs">模的张量积与标量限制</a><span class="sep">›</span><span aria-current="page">imp.scalar-extension-coproduct</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.scalar-extension-coproduct</code></p>
+  <h1>换环的泛性质 <span class="mx">$\implies$</span> 推出与基变换</h1>
+  <p class="pf-rel big"><a href="../nodes/prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a> <span class="op">⟹</span> <a href="../nodes/prop.scalar-extension-coproduct.html">纤维余积与基变换</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.scalar-extension-adjunction.html">标量扩张与限制互为伴随</a> <span class="an-en" lang="en">Extension–Restriction Adjunction</span> <code>prop.scalar-extension-adjunction</code>
+  <div class="an-stm"><p>对每个含幺环同态 <span class="mx">$f : R \to S$</span>，有伴随对</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.scalar-extension-coproduct.html">纤维余积与基变换</a> <span class="an-en" lang="en">Fiber Coproduct and Base Change</span> <code>prop.scalar-extension-coproduct</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是交换环，<span class="mx">$f : R \to S$</span>、<span class="mx">$g : R \to T$</span> 是交换 <span class="mx">$R$</span>-代数。则：</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（1）余积</strong>：<span class="mx">$s \mapsto s \otimes 1$</span>、<span class="mx">$t \mapsto 1 \otimes t$</span> 给出 <span class="mx">$R$</span>-代数的余锥。</p><p>给定余锥 <span class="mx">$(\alpha : S \to U,\ \beta : T \to U)$</span>，映射 <span class="mx">$(s, t) \mapsto \alpha(s)\beta(t)$</span> 是 <span class="mx">$R$</span>-平衡的（用 <span class="mx">$\alpha, \beta$</span> 保 <span class="mx">$R$</span>-作用与交换性），由万有性质唯一给出 <span class="mx">$R$</span>-模映射 <span class="mx">$S \otimes_{R} T \to U$</span>；</p><p>交换性保证它保乘法。</p><p>唯一性由纯张量生成给出 ✓。</p><p><strong>（2）基变换</strong>：<span class="mx">$T \otimes_{R} M$</span> 与 <span class="mx">$(S \otimes_{R} T) \otimes_{S} M$</span> 表示同一个函子：两者都满足「<span class="mx">$S$</span>-模 <span class="mx">$M$</span> 与 <span class="mx">$T$</span>-模 <span class="mx">$N$</span> 的双线性配对」这一万有性质，对应 <span class="mx">$t \otimes m \leftrightarrow (1 \otimes t) \otimes m$</span>，故同构且对 <span class="mx">$M$</span> 自然 ✓。</p><p><strong>（3）</strong>：由交换性，平衡关系允许把 <span class="mx">$r$</span> 从任一因子搬到另一个，故 <span class="mx">$(s \otimes t) \cdot (m \otimes n) := s m \otimes t n$</span> 良定义；模公理逐条验证 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>几何对偶：<span class="mx">$\operatorname{Spec}(S \otimes_{R} T) \cong \operatorname{Spec} S \times_{\operatorname{Spec} R} \operatorname{Spec} T$</span>。环的推出对应概形的纤维积，这就是「基变换」这个名字的来源。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.scalar-extension-coproduct">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.scalar-extension-coproduct.html#e-imp.scalar-extension-coproduct">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.module.html#proofs">模的张量积与标量限制 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.scalar-extension-coproduct.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

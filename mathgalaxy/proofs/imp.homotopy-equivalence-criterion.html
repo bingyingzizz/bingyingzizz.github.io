@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.homotopy-equivalence-criterion · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：同伦 + 同伦范畴 ⟹ 同伦等价的判据。证明。 两条都是把定义展开（ K(C) 的对象是复形、态射是同伦类）。 1. 若 f 在 K(C) 中同构，取它的逆 g （一个复形态射），则 gf 与 1K 在同伦范畴里相等，即 gf ∼ 1K ✓； fg ∼ 1L 同理。 反之，若存在这…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.homotopy-equivalence-criterion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.complex.html#proofs">复形与导出三角</a><span class="sep">›</span><span aria-current="page">imp.homotopy-equivalence-criterion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.homotopy-equivalence-criterion</code></p>
+  <h1><a href="../nodes/def.homotopy.html">同伦</a> <span class="op">+</span> <a href="../nodes/def.homotopy-category.html">同伦范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.homotopy-equivalence-criterion.html">同伦等价的判据</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.homotopy.html">同伦</a> <span class="op">+</span> <a href="../nodes/def.homotopy-category.html">同伦范畴</a> <span class="op">⟹</span> <a href="../nodes/prop.homotopy-equivalence-criterion.html">同伦等价的判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.homotopy.html">同伦</a> <span class="an-en" lang="en">Homotopy</span> <code>def.homotopy</code>
+  <div class="an-stm"><p>复形态射 <span class="mx">$f, g : K \to L$</span> 叫<strong>同伦的</strong>，如果存在一族态射</p><div class="mx mx-d">$$s^{n} : K^{n} \longrightarrow L^{n-1}$$</div><p>使得对每个 <span class="mx">$n$</span>，</p><div class="mx mx-d">$$f^{n} - g^{n} \;=\; s^{n+1} \circ d_{K}^{n} + d_{L}^{n-1} \circ s^{n}$$</div><p>记 <span class="mx">$f \sim g$</span>，<span class="mx">$s$</span> 叫一个<strong>同伦</strong>。与 <span class="mx">$0$</span> 同伦的态射叫<strong>零伦的</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.homotopy-category.html">同伦范畴</a> <span class="an-en" lang="en">Homotopy category</span> <code>def.homotopy-category</code>
+  <div class="an-stm"><p><strong>同伦范畴</strong> <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 的对象与 <span class="mx">$\mathcal{C}(\mathcal{C})$</span> 相同，态射取</p><div class="mx mx-d">$$\operatorname{Hom}_{\mathbf{K}(\mathcal{C})}(K, L) \;:=\; \operatorname{Hom}_{\mathcal{C}(\mathcal{C})}(K, L) \big/\ \sim,$$</div><p>其中 <span class="mx">$\sim$</span> 由<strong>零同伦</strong>的映射生成。</p><p>其中的同构叫<strong>同伦等价</strong>；在 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中变成 <span class="mx">$0$</span> 的复形叫<strong>同伦平凡的</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.homotopy-equivalence-criterion.html">同伦等价的判据</a> <span class="an-en" lang="en">Criterion for Homotopy Equivalence</span> <code>prop.homotopy-equivalence-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$f : K^{\bullet} \to L^{\bullet}$</span> 是复形态射。则</p><ol><li value="1"><span class="mx">$f$</span> 是<strong>同伦等价</strong>（即在 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中同构）<span class="mx">$\iff$</span> 存在 <span class="mx">$g : L^{\bullet} \to K^{\bullet}$</span> 使 <span class="mx">$g f \sim 1_{K}$</span>、<span class="mx">$f g \sim 1_{L}$</span>；</li><li value="2">复形 <span class="mx">$K^{\bullet}$</span> <strong>同伦平凡</strong> <span class="mx">$\iff$</span> <span class="mx">$1_{K} \sim 0_{K}$</span>。</li></ol></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> 两条都是把定义展开（<span class="mx">$\mathbf{K}(\mathcal{C})$</span> 的对象是复形、态射是<strong>同伦类</strong>）。 <strong>1.</strong> 若 <span class="mx">$f$</span> 在 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中同构，取它的逆 <span class="mx">$g$</span>（一个复形态射），则 <span class="mx">$gf$</span> 与 <span class="mx">$1_{K}$</span> 在同伦范畴里相等，即 <span class="mx">$gf \sim 1_{K}$</span> ✓；</p><p><span class="mx">$fg \sim 1_{L}$</span> 同理。</p><p>反之，若存在这样的 <span class="mx">$g$</span>，则 <span class="mx">$[f]$</span> 与 <span class="mx">$[g]$</span> 在 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中互为逆 ✓。 <strong>2.</strong> 「同伦平凡」的定义就是「与零对象同构」；而 <span class="mx">$\mathbf{K}(\mathcal{C})$</span> 中的零对象是零复形，<span class="mx">$K \to 0 \to K$</span> 的复合是 <span class="mx">$0_{K}$</span>。故存在同构 <span class="mx">$\iff$</span> <span class="mx">$1_{K} \sim 0_{K}$</span> ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.homotopy-equivalence-criterion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.homotopy-equivalence-criterion.html#e-imp.homotopy-equivalence-criterion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.complex.html#proofs">复形与导出三角 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.homotopy-equivalence-criterion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

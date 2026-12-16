@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>代数基本定理给出 上特征多项式的 个根 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：代数基本定理 ⟹ 特征多项式。设 dim V = n ， χT(x) = det(xIn - A) = x^n + an-1x^n-1 + ⋯ + a0 是 n 次首一多项式，系数在 K 里；本图取 K = ℂ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-charpoly-splits.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型</a><span class="sep">›</span><span aria-current="page">imp.derived-charpoly-splits</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-charpoly-splits</code></p>
+  <h1>代数基本定理给出 <span class="mx">$\mathbb{C}$</span> 上特征多项式的 <span class="mx">$n$</span> 个根</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.fundamental-algebra.html">代数基本定理</a> <span class="op">⟹</span> <a href="../nodes/def.char-poly.html">特征多项式</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.fundamental-algebra.html">代数基本定理</a> <span class="an-en" lang="en">Fundamental theorem of algebra</span> <code>thm.fundamental-algebra</code>
+  <div class="an-stm"><p>每个次数 <span class="mx">$\ge 1$</span> 的复系数多项式 <span class="mx">$p \in \mathbb{C}[z]$</span> 都有复根。等价地：</p><ul><li><span class="mx">$\mathbb{C}$</span> 是<strong>代数闭域</strong>：<span class="mx">$\mathbb{C}[z]$</span> 中不可约多项式恰好是那些一次多项式；</li><li>每个 <span class="mx">$p \ne 0$</span> 都可以唯一地写成</li></ul><div class="mx mx-d">$$p(z) = c\,(z - z_1)^{e_1} \cdots (z - z_m)^{e_m}, \qquad c \in \mathbb{C}^{\times}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.char-poly.html">特征多项式</a> <span class="an-en" lang="en">Characteristic polynomial</span> <code>def.char-poly</code>
+  <div class="an-stm"><p>设 <span class="mx">$T : V \to V$</span> 线性、<span class="mx">$\dim V = n &lt; \infty$</span>。任取一组基把 <span class="mx">$T$</span> 写成矩阵 <span class="mx">$A$</span>，定义</p><div class="mx mx-d">$$\chi_T(x) := \det(x\,I_n - A) \in K[x]$$</div><p>叫 <span class="mx">$T$</span> 的<strong>特征多项式</strong>。它是一个 <span class="mx">$n$</span> 次首一多项式，且与基的选取无关（换基给出相似的 <span class="mx">$A$</span>，而 <span class="mx">$\det(P^{-1}(xI - A)P) = \det(xI - A)$</span>）。</p><p>它的根（在 <span class="mx">$K$</span> 中，或扩域中）恰好是 <span class="mx">$T$</span> 的特征值，重数叫<strong>代数重数</strong>。展开后</p><div class="mx mx-d">$$\chi_T(x) = x^{n} - (\operatorname{tr} T)\,x^{n-1} + \cdots + (-1)^{n} \det T$$</div></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\dim V = n$</span>，<span class="mx">$\chi_T(x) = \det(xI_n - A) = x^{n} + a_{n-1}x^{n-1} + \cdots + a_0$</span> 是 <span class="mx">$n$</span> 次首一多项式，系数在 <span class="mx">$K$</span> 里；本图取 <span class="mx">$K = \mathbb{C}$</span>。</p><p><strong>由代数基本定理。</strong> <span class="mx">$\mathbb{C}$</span> 是代数闭域，<span class="mx">$\mathbb{C}[x]$</span> 中不可约多项式恰好是一次多项式，所以 <span class="mx">$\chi_T$</span> 在 <span class="mx">$\mathbb{C}[x]$</span> 里分解成 <span class="mx">$n$</span> 个一次因子：</p><div class="mx mx-d">$$\chi_T(x) = (x-\lambda_1)(x-\lambda_2)\cdots(x-\lambda_n), \qquad \lambda_j \in \mathbb{C},$$</div><p>重根按重数计。特征多项式的根恰好是 <span class="mx">$T$</span> 的特征值、重数就是<strong>代数重数</strong>，于是「<span class="mx">$T$</span> 在 <span class="mx">$\mathbb{C}$</span> 上恰有 <span class="mx">$n$</span> 个特征值（计重数）」。</p><p><strong>顺带</strong>：把两边的系数对比（Vieta），得 <span class="mx">$\sum_j \lambda_j = \operatorname{tr}T$</span>、<span class="mx">$\prod_j \lambda_j = \det T$</span> —— 即「迹 = 特征值之和、行列式 = 特征值之积」，不必真的解出特征值。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>只在 <span class="mx">$K = \mathbb{C}$</span> 上成立：<span class="mx">$\mathbb{R}$</span> 上特征多项式未必分裂（平面旋转没有实特征值），那里的 <span class="mx">$n$</span> 个根只能在扩域里凑齐。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-charpoly-splits">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.char-poly.html#e-imp.derived-charpoly-splits">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.spectral.html#proofs">特征值与 Jordan 型 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-charpoly-splits.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

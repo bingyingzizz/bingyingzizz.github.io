@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>正则特征标分解 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：重数由特征标内积给出 + Maschke 定理 + 群特征标 + 正则表示 ⟹ 正则特征标的分解。Maschke 定理给出 F[G] 半单，故正则模分解为 F[G]≅⨁i niVi 。 由重数公式 ni=⟨χreg,χVi⟩ 。正则特征标 χreg(1)=|G| ， χreg(g)…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.regular-character.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.representation.html#proofs">群与代数表示</a><span class="sep">›</span><span aria-current="page">imp.regular-character</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.regular-character</code></p>
+  <h1>正则特征标分解</h1>
+  <p class="pf-rel big"><a href="../nodes/cor.character-multiplicity.html">重数由特征标内积给出</a> <span class="op">+</span> <a href="../nodes/thm.maschke.html">Maschke 定理</a> <span class="op">+</span> <a href="../nodes/def.group-character.html">群特征标</a> <span class="op">+</span> <a href="../nodes/ex.regular-representation.html">正则表示</a> <span class="op">⟹</span> <a href="../nodes/cor.regular-character-decomposition.html">正则特征标的分解</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">4</span></h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.character-multiplicity.html">重数由特征标内积给出</a> <span class="an-en" lang="en">Multiplicity Formula for Characters</span> <code>cor.character-multiplicity</code>
+  <div class="an-stm"><p>设 <span class="mx">$\operatorname{char}F\nmid|G|$</span>，<span class="mx">$F$</span> 代数闭，<span class="mx">$V$</span> 是有限维半单表示，<span class="mx">$V\cong\bigoplus_i n_iV_i$</span>，其中 <span class="mx">$V_i$</span> 两两不同构不可约。则 <span class="mx">$n_i=\langle\chi_V,\chi_{V_i}\rangle$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.maschke.html">Maschke 定理</a> <span class="an-en" lang="en">Maschke theorem</span> <code>thm.maschke</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$F$</span> 是域且 <span class="mx">$\operatorname{char}F\nmid|G|$</span>。则群代数 <span class="mx">$F[G]$</span> 半单；等价地，<span class="mx">$G$</span> 的每个有限维表示都半单（完全可约）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.group-character.html">群特征标</a> <span class="an-en" lang="en">Character of a Group Representation</span> <code>def.group-character</code>
+  <div class="an-stm"><p>设 <span class="mx">$(V,\rho)$</span> 是有限群 <span class="mx">$G$</span> 的有限维表示。其特征标是 <span class="mx">$\chi_\rho:G\to F$</span>，<span class="mx">$\chi_\rho(g)=\operatorname{tr}\rho(g)$</span>。它满足 <span class="mx">$\chi_\rho(1)=\dim V$</span>，且在共轭类上为常数。</p></div></li><li><span class="ty ty-example">例<i lang="en"> Example</i></span><a href="../nodes/ex.regular-representation.html">正则表示</a> <span class="an-en" lang="en">Regular Representation</span> <code>ex.regular-representation</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群。正则表示是 <span class="mx">$G$</span> 在 <span class="mx">$F[G]$</span> 上的左乘作用 <span class="mx">$\rho_{\mathrm{reg}}(g)(h)=gh$</span>，作为 <span class="mx">$F^G$</span> 上的置换表示。其特征标为 <span class="mx">$\chi_{\mathrm{reg}}(1)=|G|$</span>，且 <span class="mx">$g\ne1$</span> 时 <span class="mx">$\chi_{\mathrm{reg}}(g)=0$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a href="../nodes/cor.regular-character-decomposition.html">正则特征标的分解</a> <span class="an-en" lang="en">Decomposition of the Regular Character</span> <code>cor.regular-character-decomposition</code>
+  <div class="an-stm"><p>设 <span class="mx">$\operatorname{char}F\nmid|G|$</span>，<span class="mx">$F$</span> 代数闭。正则表示分解为 <span class="mx">$\rho_{\mathrm{reg}}\cong\bigoplus_{V\in\operatorname{Irr}(G)_F}(\dim V)\,V$</span>，故 <span class="mx">$\chi_{\mathrm{reg}}=\sum_V(\dim V)\chi_V$</span>。特别地 <span class="mx">$|G|=\sum_V(\dim V)^2$</span>，且对 <span class="mx">$g\ne1$</span> 有 <span class="mx">$\sum_V(\dim V)\chi_V(g)=0$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>Maschke 定理给出 <span class="mx">$F[G]$</span> 半单，故正则模分解为 <span class="mx">$F[G]\cong\bigoplus_i n_iV_i$</span>。 由重数公式 <span class="mx">$n_i=\langle\chi_{\mathrm{reg}},\chi_{V_i}\rangle$</span>。正则特征标 <span class="mx">$\chi_{\mathrm{reg}}(1)=|G|$</span>，<span class="mx">$\chi_{\mathrm{reg}}(g)=0$</span>（<span class="mx">$g\ne1$</span>），故 <span class="mx">$n_i=\frac1{|G|}|G|\chi_{V_i}(1)=\dim V_i$</span>。 于是 <span class="mx">$\chi_{\mathrm{reg}}=\sum_i(\dim V_i)\chi_{V_i}$</span>；在 <span class="mx">$g=1$</span> 得 <span class="mx">$|G|=\sum_i(\dim V_i)^2$</span>，在 <span class="mx">$g\ne1$</span> 得 <span class="mx">$\sum_i(\dim V_i)\chi_{V_i}(g)=0$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.regular-character">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/cor.regular-character-decomposition.html#e-imp.regular-character">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.representation.html#proofs">群与代数表示 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.regular-character.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

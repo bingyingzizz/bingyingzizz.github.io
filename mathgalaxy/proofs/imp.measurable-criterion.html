@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.measurable-criterion · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：可测函数 + σ-代数 + 生成的 σ-代数 ⟹ 可测性的两条判定准则。证明。 (1) 复合：对 E ∈ O 有 (g ∘ f)^-1(E) = f^-1(g^-1(E)) ；由 g 可测得 g^-1(E) ∈ N ，再由 f 可测得 f^-1(·) ∈ M ✓。 (2) 只需验证…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.measurable-criterion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measurable.html#proofs">可测函数与收敛</a><span class="sep">›</span><span aria-current="page">imp.measurable-criterion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.measurable-criterion</code></p>
+  <h1><a href="../nodes/def.measurable-function.html">可测函数</a> <span class="op">+</span> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> <span class="op">+</span> <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> <span class="op">⟹</span> <a href="../nodes/prop.measurable-criterion.html">可测性的两条判定准则</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.measurable-function.html">可测函数</a> <span class="op">+</span> <a href="../nodes/def.sigma-algebra.html">σ-代数</a> <span class="op">+</span> <a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> <span class="op">⟹</span> <a href="../nodes/prop.measurable-criterion.html">可测性的两条判定准则</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.measurable-function.html">可测函数</a> <span class="an-en" lang="en">Measurable function</span> <code>def.measurable-function</code>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M})$</span> 与 <span class="mx">$(Y, \mathcal{N})$</span> 是可测空间。函数 <span class="mx">$f : X \to Y$</span> 是 <strong><span class="mx">$(\mathcal{M}, \mathcal{N})$</span>可测的</strong>，当且仅当每个可测集的原像可测：</p><div class="mx mx-d">$$f^{-1}(E) \in \mathcal{M}\quad  \forall E \in \mathcal{N}$$</div></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.sigma-algebra.html">σ-代数</a> <span class="an-en" lang="en">Sigma-algebra</span> <code>def.sigma-algebra</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是集合，<span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span>。<span class="mx">$\mathfrak{A}$</span> 是 <span class="mx">$X$</span> 上的一个 <strong><span class="mx">$\sigma$</span>代数</strong>，当且仅当它同时满足三条：</p><ol><li value="1"><strong>含全集</strong>：<span class="mx">$X \in \mathfrak{A}$</span></li><li value="2"><strong>对补封闭</strong>：<span class="mx">$A \in \mathfrak{A} \implies A^c := X \setminus A \in \mathfrak{A}$</span></li><li value="3"><strong>对可数并封闭</strong>：<span class="mx">$A_1, A_2, \ldots \in \mathfrak{A} \implies \bigcup_{n=1}^{\infty} A_n \in \mathfrak{A}$</span></li></ol><p>二元组 <span class="mx">$(X, \mathfrak{A})$</span> 称为<strong>可测空间</strong>（measurable space），<span class="mx">$\mathfrak{A}$</span> 的元素称为<strong>可测集</strong>（measurable set）。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.generated-sigma.html">生成的 σ-代数</a> <span class="an-en" lang="en">Generated sigma-algebra</span> <code>def.generated-sigma</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{E} \subseteq \mathcal{P}(X)$</span>。定义</p><p><span class="mx">$\mathcal{M}(\mathcal{E}) := \bigcap \{ \mathfrak{A} : \mathfrak{A}$</span> 是包含 <span class="mx">$\mathcal{E}$</span> 的 <span class="mx">$\sigma$</span>-代数 <span class="mx">$\}$</span></p><p><span class="mx">$\mathfrak{m}(\mathcal{E}) := \bigcap \{ \mathfrak{A} : \mathfrak{A}$</span> 是包含 <span class="mx">$\mathcal{E}$</span> 的单调类 <span class="mx">$\}$</span></p><p><span class="mx">$\mathcal{M}(\mathcal{E})$</span> 称为<strong>由 <span class="mx">$\mathcal{E}$</span> 生成的 <span class="mx">$\sigma$</span>-代数</strong>，<span class="mx">$\mathfrak{m}(\mathcal{E})$</span> 称为由 <span class="mx">$\mathcal{E}$</span> 生成的单调类。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.measurable-criterion.html">可测性的两条判定准则</a> <span class="an-en" lang="en">Two criteria for measurability</span> <code>prop.measurable-criterion</code>
+  <div class="an-stm"><p><strong>(1) 复合</strong>：若 <span class="mx">$f : X \to Y$</span> 是 <span class="mx">$(\mathcal{M}, \mathcal{N})$</span>-可测、<span class="mx">$g : Y \to Z$</span> 是 <span class="mx">$(\mathcal{N}, \mathcal{O})$</span>-可测，则 <span class="mx">$g \circ  f$</span> 是 <span class="mx">$(\mathcal{M}, \mathcal{O})$</span>-可测。</p><p><strong>(2) 只需验证生成元</strong>：若 <span class="mx">$\mathcal{N} = \mathcal{M}(\mathcal{E})$</span>，则 <span class="mx">$f$</span> 可测当且仅当每个生成元的原像都可测：</p><p><span class="mx">$f : X \to Y$</span> <strong>可测</strong> <span class="mx">$\iff f^{-1}(E) \in \mathcal{M}\quad  \forall E \in \mathcal{E}$</span></p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong>(1) 复合</strong>：对 <span class="mx">$E \in \mathcal{O}$</span> 有 <span class="mx">$(g \circ f)^{-1}(E) = f^{-1}\bigl(g^{-1}(E)\bigr)$</span>；由 <span class="mx">$g$</span> 可测得 <span class="mx">$g^{-1}(E) \in \mathcal{N}$</span>，再由 <span class="mx">$f$</span> 可测得 <span class="mx">$f^{-1}(\cdot) \in \mathcal{M}$</span> ✓。 <strong>(2) 只需验证生成元</strong>：</p><ul><li><strong><span class="mx">$(\Longleftarrow)$</span></strong> 令 <span class="mx">$\mathcal{C} := \{\, E \subseteq Y : f^{-1}(E) \in \mathcal{M} \,\}$</span>。</li></ul><p>原像保持并、交、补（<span class="mx">$f^{-1}(E^{c}) = X \setminus f^{-1}(E)$</span>），故 <span class="mx">$\mathcal{C}$</span> 是 <span class="mx">$Y$</span> 上的 <strong><span class="mx">$\sigma$</span>代数</strong> ✓；</p><p>由假设 <span class="mx">$\mathcal{E} \subseteq \mathcal{C}$</span>，取生成的 <span class="mx">$\sigma$</span>代数得 <span class="mx">$\mathcal{N} = \mathcal{M}(\mathcal{E}) \subseteq \mathcal{C}$</span>，即一切 <span class="mx">$E \in \mathcal{N}$</span> 的原像都可测 ✓。</p><ul><li><strong><span class="mx">$(\implies)$</span></strong> 按可测的定义即得 ✓。</li></ul><p>同一论证可用于任何「生成它的族」：拓扑空间上只需开集（或闭集、或基元素）；<span class="mx">$\mathbb{R}$</span> 上只需 <span class="mx">$(-\infty, a]$</span> 这类射线 ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.measurable-criterion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.measurable-criterion.html#e-imp.measurable-criterion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measurable.html#proofs">可测函数与收敛 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.measurable-criterion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

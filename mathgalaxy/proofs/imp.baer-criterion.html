@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>延拓性质 + Zorn 引理 Baer 判据 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：内射模 + 内射的单射可裂 ⟹ 内射的理想判据。（ ⟹ ） J →tail R 本身是单射，内射性直接给出延拓 R → I ，记 1 ↦ x ，则 f(a) = a x ✓。 （ ⟸ ） 给定单射 A ⊆ B 与 f : A → I 。 考虑一切延拓对 (A1, f1) （ A ⊆…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.baer-criterion.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.injective.html#proofs">内射模与可除群</a><span class="sep">›</span><span aria-current="page">imp.baer-criterion</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.baer-criterion</code></p>
+  <h1>延拓性质 + Zorn 引理 <span class="mx">$\implies$</span> Baer 判据</h1>
+  <p class="pf-rel big"><a href="../nodes/def.injective-module.html">内射模</a> <span class="op">+</span> <a href="../nodes/prop.injective-splitting.html">内射的单射可裂</a> <span class="op">⟹</span> <a href="../nodes/thm.baer-criterion.html">内射的理想判据</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.injective-module.html">内射模</a> <span class="an-en" lang="en">Injective Module</span> <code>def.injective-module</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环。左 <span class="mx">$R$</span>-模 <span class="mx">$I$</span> 叫<strong>内射的</strong>（injective），如果对每个单射 <span class="mx">$A \rightarrowtail B$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$A \to I$</span>，都存在（一般<strong>不唯一</strong>）<span class="mx">$R$</span>-线性映射 <span class="mx">$B \to I$</span> 使下图交换：</p><div class="mx mx-d">$$\begin{array}{ccc} A &amp; \subseteq &amp; B \\[2pt] {\scriptstyle f}\downarrow &amp; &amp; \downarrow{\scriptstyle \exists\, \widetilde{f}} \\[2pt] I &amp; = &amp; I \end{array}$$</div><p>等价说法（对偶于投射对象）：函子 <span class="mx">$\operatorname{Hom}_{R}(-, I)$</span> 把单射送到<strong>满射</strong>，即它正合。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.injective-splitting.html">内射的单射可裂</a> <span class="an-en" lang="en">Splitting of Monomorphisms into an Injective</span> <code>prop.injective-splitting</code>
+  <div class="an-stm"><p>设 <span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模。则下列等价：</p><ol><li value="1"><span class="mx">$I$</span> <strong>内射</strong>；</li><li value="2">每个单射 <span class="mx">$I \rightarrowtail M$</span> 都<strong>可裂</strong>，即存在收缩 <span class="mx">$r : M \to I$</span>、<span class="mx">$r \circ i = \mathrm{id}_{I}$</span>；</li><li value="3">每个短正合列 <span class="mx">$0 \to I \to M \to M_{2} \to 0$</span> 都<strong>分裂</strong>。</li></ol></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> <span class="an-en" lang="en">Baer's Criterion</span> <code>thm.baer-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模。则 <span class="mx">$I$</span> <strong>内射</strong>当且仅当：对每个<strong>左理想</strong> <span class="mx">$J \subseteq R$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$f : J \to I$</span>，都存在 <span class="mx">$x \in I$</span> 使</p><div class="mx mx-d">$$f(a) = a x \qquad (\forall a \in J),$$</div><p>即 <span class="mx">$f$</span> 总能延拓成 <span class="mx">$R \to I$</span>、<span class="mx">$1 \mapsto x$</span>。</p><p>也就是说：检验内射性时，「<span class="mx">$A \rightarrowtail B$</span>」可以只取「理想含入 <span class="mx">$J \rightarrowtail R$</span>」。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（<span class="mx">$\implies$</span>）</strong> <span class="mx">$J \rightarrowtail R$</span> 本身是单射，内射性直接给出延拓 <span class="mx">$R \to I$</span>，记 <span class="mx">$1 \mapsto x$</span>，则 <span class="mx">$f(a) = a x$</span> ✓。</p><p><strong>（<span class="mx">$\Leftarrow$</span>）</strong> 给定单射 <span class="mx">$A \subseteq B$</span> 与 <span class="mx">$f : A \to I$</span>。</p><p>考虑一切延拓对 <span class="mx">$(A_{1}, f_{1})$</span>（<span class="mx">$A \subseteq A_{1} \subseteq B$</span>，<span class="mx">$f_{1}|_{A} = f$</span>），按定义域包含排序。</p><p>链的并仍是延拓，故由 <strong>Zorn 引理</strong>存在极大元 <span class="mx">$(A_{1}, f_{1})$</span> ✓。</p><p>若 <span class="mx">$A_{1} \ne B$</span>，取 <span class="mx">$b \in B \setminus A_{1}$</span>，令 <span class="mx">$J := \{\, r \in R : r b \in A_{1} \,\}$</span>、<span class="mx">$h(r) := f_{1}(r b)$</span>。</p><p><span class="mx">$J$</span> 是左理想、<span class="mx">$h$</span> 线性；</p><p>由假设存在 <span class="mx">$x \in I$</span> 使 <span class="mx">$h(r) = r x$</span>（<span class="mx">$\forall r \in J$</span>）。</p><p>定义 <span class="mx">$f_{2}(a + r b) := f_{1}(a) + r x$</span>。</p><p><strong>良定义</strong>：若 <span class="mx">$a + r b = a_{1} + r_{1} b$</span>，则 <span class="mx">$(r - r_{1}) b = a_{1} - a \in A_{1}$</span>，故 <span class="mx">$r - r_{1} \in J$</span>，于是 <span class="mx">$f_{1}((r-r_{1})b) = f_{1}(a_{1}-a)$</span>，两边即 <span class="mx">$f_{1}(a) + rx = f_{1}(a_{1}) + r_{1}x$</span> ✓。</p><p>这与极大性矛盾，故 <span class="mx">$A_{1} = B$</span> ✓。</p><p>∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整条证明只用了「<span class="mx">$R$</span> 是环」与 Zorn 引理，没有任何小性/有限性假设 —— 所以它对<strong>任意</strong>环都成立，这是它比平坦的 Lambek 判据更「硬」的原因。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.baer-criterion">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.baer-criterion.html#e-imp.baer-criterion">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.injective.html#proofs">内射模与可除群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.baer-criterion.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

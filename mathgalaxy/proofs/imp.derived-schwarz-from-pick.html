@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Schwarz–Pick 取 、 就是 Schwarz 引理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Schwarz–Pick 定理 ⟹ Schwarz 引理。Schwarz–Pick：对全纯 f : D → D 与任意 z0 ∈ D ， | fracf(z) - f(z0)1 - overlinef(z0) f…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-schwarz-from-pick.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mapping.html#proofs">共形映射与正规族</a><span class="sep">›</span><span aria-current="page">imp.derived-schwarz-from-pick</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-schwarz-from-pick</code></p>
+  <h1>Schwarz–Pick 取 <span class="mx">$z_{0} = 0$</span>、<span class="mx">$f(0) = 0$</span> 就是 Schwarz 引理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a> <span class="op">⟹</span> <a href="../nodes/lem.schwarz.html">Schwarz 引理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.schwarz-pick.html">Schwarz–Pick 定理</a> <span class="an-en" lang="en">Schwarz–Pick theorem</span> <code>thm.schwarz-pick</code>
+  <div class="an-stm"><p><strong>白话</strong>：把「圆盘到圆盘」的全纯映射用分式线性变换把两个点各自挪到原点之后，Schwarz 引理就成了一条不含原点的、对任意基准点都成立的估计。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.schwarz.html">Schwarz 引理</a> <span class="an-en" lang="en">Schwarz lemma</span> <code>lem.schwarz</code>
+  <div class="an-stm"><p><strong>白话</strong>：把单位圆盘映到自身、并且固定原点的全纯映射，一定被 <span class="mx">$z \mapsto z$</span> 压住：像点比原像更靠近圆心。</p><p>设 <span class="mx">$\mathbb{D} = \{\, z : |z| &lt; 1 \,\}$</span>，<span class="mx">$f: \mathbb{D} \to \mathbb{D}$</span> 全纯且 <span class="mx">$f(0) = 0$</span>。则</p><p>(1) <span class="mx">$|f(z)| \le |z|$</span> 对一切 <span class="mx">$z \in \mathbb{D}$</span> 成立；</p><p>(2) <span class="mx">$|f'(0)| \le 1$</span>；</p><p>(3) 若存在 <span class="mx">$z_0 \ne 0$</span> 使 <span class="mx">$|f(z_0)| = |z_0|$</span>，或者 <span class="mx">$|f'(0)| = 1$</span>，则 <span class="mx">$f$</span> 是旋转 <span class="mx">$f(z) = e^{i\theta} z$</span>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>Schwarz–Pick：对全纯 <span class="mx">$f : \mathbb{D} \to \mathbb{D}$</span> 与任意 <span class="mx">$z_{0} \in \mathbb{D}$</span>，</p><div class="mx mx-d">$$\left| \frac{f(z) - f(z_{0})}{1 - \overline{f(z_{0})}\, f(z)} \right| \le \left| \frac{z - z_{0}}{1 - \overline{z_{0}}\, z} \right|, \qquad \frac{|f^{\prime}(z_{0})|}{1 - |f(z_{0})|^{2}} \le \frac{1}{1 - |z_{0}|^{2}} .$$</div><p><strong>取 <span class="mx">$z_{0} = 0$</span> 并假设 <span class="mx">$f(0) = 0$</span>。</strong> 两处分母都变成 <span class="mx">$1$</span>，左边分子变成 <span class="mx">$|f(z) - 0|$</span>，右边分子变成 <span class="mx">$|z - 0|$</span>，于是</p><div class="mx mx-d">$$|f(z)| \le |z|, \qquad |f^{\prime}(0)| \le 1 ,$$</div><p>正是 Schwarz 引理的 (1)(2)。</p><p><strong>等号情形。</strong> Pick 说「某个 <span class="mx">$z \ne z_{0}$</span> 或导数处取等号 <span class="mx">$\iff$</span> <span class="mx">$f$</span> 是 <span class="mx">$\mathbb{D}$</span> 的分式线性自同构」。</p><p>而固定原点的分式线性自同构只有 <span class="mx">$\varphi_{0} \equiv 0$</span> 这一族退化情形可用，即 <span class="mx">$z \mapsto e^{i\theta} z$</span>：代入 <span class="mx">$\varphi_{a}(z) = (z-a)/(1-\bar a z)$</span> 取 <span class="mx">$a = 0$</span> 得 <span class="mx">$\varphi_{0}(z) = z$</span>，再乘上单位模常数。</p><p>故等号成立 <span class="mx">$\iff$</span> <span class="mx">$f$</span> 是旋转 —— 正是引理的 (3)。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>黑边 <code>imp.schwarz-pick</code> 走反方向（Schwarz 引理 <span class="mx">$+$</span> 圆盘自同构 <span class="mx">$\implies$</span> Pick）。两条并存：一条是证明路线，一条记录「引理只是 Pick 在原点处的那一格」。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-schwarz-from-pick">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/lem.schwarz.html#e-imp.derived-schwarz-from-pick">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mapping.html#proofs">共形映射与正规族 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-schwarz-from-pick.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

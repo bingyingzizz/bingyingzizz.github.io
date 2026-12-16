@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carathéodory + 预测度 原代数上的值不变 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Carathéodory 定理 + 由预测度诱导外测度 ⟹ 预测度还原。设 A 是代数， μ 0 是 A 上的预测度， μ^ 是由 μ 0 诱导的外测度， M 是全体 μ^ -可测集。 ① μ^|A ≤ μ 0 。 取 A ∈ A ，则 A ⊆ A 是一个（只含一层的）覆盖，故 μ…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.carath-extension.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.measure.html#proofs">测度的构造</a><span class="sep">›</span><span aria-current="page">imp.carath-extension</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.carath-extension</code></p>
+  <h1>Carathéodory + 预测度 <span class="mx">$\implies$</span> 原代数上的值不变</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="op">+</span> <a href="../nodes/prop.outer-measure-induced.html">由预测度诱导外测度</a> <span class="op">⟹</span> <a href="../nodes/prop.caratheodory-extension.html">预测度还原</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.caratheodory.html">Carathéodory 定理</a> <span class="an-en" lang="en">Carathéodory's extension theorem</span> <code>thm.caratheodory</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的外测度，<span class="mx">$\mathcal{M}$</span> 是全体 <span class="mx">$\mu^{*}$</span>-可测集。则</p><ol><li value="1"><strong><span class="mx">$\mathcal{M}$</span> 是一个 <span class="mx">$\sigma$</span>代数</strong>；</li><li value="2"><strong><span class="mx">$\mu^*|_\mathcal{M}$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的一个测度</strong>（即 <span class="mx">$\mu^{*}$</span> 在 <span class="mx">$\mathcal{M}$</span> 上真的可加）；</li><li value="3">这个测度是<strong>完备</strong>的。</li></ol></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.outer-measure-induced.html">由预测度诱导外测度</a> <span class="an-en" lang="en">Outer measure induced by a premeasure</span> <code>prop.outer-measure-induced</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathcal{E} \subseteq \mathcal{P}(X)$</span>，<span class="mx">$\emptyset \in \mathcal{E}$</span>，<span class="mx">$X \in \mathcal{E}$</span>，<span class="mx">$\rho : \mathcal{E} \to [0, +\infty ]$</span> 满足 <span class="mx">$\rho (\emptyset ) = 0$</span>。</p><p>对 <span class="mx">$A \subseteq X$</span> 定义</p><div class="mx mx-d">$$\mu^*(A) := \inf \{ \sum_{j=1}^{\infty} \rho(E_j) : E_j \in \mathcal{E}, A \subseteq \bigcup_{j=1}^{\infty} E_j \}$$</div><p>（用 <span class="mx">$\mathcal{E}$</span> 中可数个集合覆盖 <span class="mx">$A$</span>，取下确界。）则 <span class="mx">$\mu^{*}$</span> 是 <span class="mx">$X$</span> 上的一个<strong>外测度</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.caratheodory-extension.html">预测度还原</a> <span class="an-en" lang="en">The Carathéodory extension agrees with the premeasure</span> <code>prop.caratheodory-extension</code>
+  <div class="an-stm"><p>设 <span class="mx">$\mathfrak{A} \subseteq \mathcal{P}(X)$</span> 是<strong>代数</strong>，<span class="mx">$\mu _{0}$</span> 是 <span class="mx">$\mathfrak{A}$</span> 上的<strong>预测度</strong>，<span class="mx">$\mu^{*}$</span> 是由 <span class="mx">$\mu _{0}$</span> 诱导的外测度（按上一条命题，取 <span class="mx">$\mathcal{E} = \mathfrak{A}$</span>、<span class="mx">$\rho = \mu _{0}$</span>）。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\mathfrak{A}$</span> 是代数，<span class="mx">$\mu _{0}$</span> 是 <span class="mx">$\mathfrak{A}$</span> 上的预测度，<span class="mx">$\mu^{*}$</span> 是由 <span class="mx">$\mu _{0}$</span> 诱导的外测度，<span class="mx">$\mathcal{M}$</span> 是全体 <span class="mx">$\mu^{*}$</span>-可测集。</p><p><strong>① <span class="mx">$\mu^{*}|_\mathfrak{A} \le \mu _{0}$</span>。</strong> 取 <span class="mx">$A \in \mathfrak{A}$</span>，则 <span class="mx">$A \subseteq A$</span> 是一个（只含一层的）覆盖，故</p><div class="mx mx-d">$$\mu^*(A) \le \mu_0(A) + 0 + 0 + \cdots = \mu_0(A)$$</div><p><strong>② <span class="mx">$\mu^{*}|_\mathfrak{A} \ge \mu _{0}$</span>。</strong> 设 <span class="mx">$\{E_{j}\} \subseteq \mathfrak{A}$</span> 是 <span class="mx">$A$</span> 的覆盖。</p><p>令 <span class="mx">$F_{j} = E_{j} \setminus (E_{1} \cup \cdots \cup E_{j-1})$</span>，则 <span class="mx">$F_{j} \in \mathfrak{A}$</span> 两两不交且 <span class="mx">$\bigcup F_{j} \supseteq A$</span>、<span class="mx">$F_{j} \subseteq E_{j}$</span>。</p><p>于是</p><div class="mx mx-d">$$\mu_0(A) = \mu_0( \bigcup_j (A \cap F_j) ) = \sum_j \mu_0(A \cap F_j) \le \sum_j \mu_0(F_j) \le \sum_j \mu_0(E_j)$$</div><p>（第一个等号用 <span class="mx">$A$</span> 是那些不交集合之并；第二个用 <span class="mx">$\mu _{0}$</span> 可数可加；不等号用单调性。）对所有覆盖取下确界得 <span class="mx">$\mu _{0}(A) \le \mu^{*}$</span>(A)。</p><p><strong>③ <span class="mx">$\mathfrak{A} \subseteq \mathcal{M}$</span>。</strong> 设 <span class="mx">$A \in \mathfrak{A}$</span>，<span class="mx">$E \subseteq X$</span>，要证 <span class="mx">$\mu^{*}(E) \ge \mu^{*}(E\cap A) + \mu^{*}(E\cap A^{c})$</span>。</p><p>给定 <span class="mx">$\varepsilon &gt; 0$</span>，取 <span class="mx">$\mathfrak{A}$</span> 中 <span class="mx">$\{E_{j}\}$</span> 覆盖 <span class="mx">$E$</span> 使</p><div class="mx mx-d">$$\sum_j \mu_0(E_j) &lt; \mu^*(E) + \varepsilon$$</div><p>由 ②，<span class="mx">$\mu _{0}(E_{j}) = \mu^{*}(E_{j})$</span>；又 <span class="mx">$\mathfrak{A}$</span> 是代数，<span class="mx">$E_{j} \cap A$</span> 与 <span class="mx">$E_{j} \cap A^{c}$</span> 都在 <span class="mx">$\mathfrak{A}$</span> 中且不交、并为 <span class="mx">$E_{j}$</span>，于是</p><div class="mx mx-d">$$\mu^*(E \cap A) + \mu^*(E \cap A^c) \le \sum_j \mu_0(E_j \cap A) + \sum_j \mu_0(E_j \cap A^c) = \sum_j \mu_0(E_j) &lt; \mu^*(E) + \varepsilon$$</div><p>令 <span class="mx">$\varepsilon \to 0$</span> 即得。</p><p>所以 <span class="mx">$\mathfrak{A} \subseteq \mathcal{M}$</span>；而 <span class="mx">$\mathcal{M}$</span> 是 <span class="mx">$\sigma$</span>代数（Carathéodory），故 <span class="mx">$\mathcal{M}(\mathfrak{A}) \subseteq \mathcal{M}$</span>。</p><p>∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.carath-extension">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.caratheodory-extension.html#e-imp.carath-extension">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.measure.html#proofs">测度的构造 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.carath-extension.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

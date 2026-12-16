@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>闭覆盖有内点 一致有界原理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：闭覆盖的内点 ⟹ 共鸣定理。令 Fk := {x ∈ E : supi |ui x| ≤ k} 。每个 {x : |ui x| ≤ k} 是闭集（ ui 与范数连续），故 Fk 闭。 逐点有界 ⟹ E = ⋃k Fk 。由「可数个闭集覆盖 Baire 空间 ⟹ 内点之并稠密」，某个…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.fa-closedcover-ubp.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理</a><span class="sep">›</span><span aria-current="page">imp.fa-closedcover-ubp</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.fa-closedcover-ubp</code></p>
+  <h1>闭覆盖有内点 <span class="mx">$\implies$</span> 一致有界原理</h1>
+  <p class="pf-rel big"><a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="op">⟹</span> <a href="../nodes/thm.ubp.html">共鸣定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a href="../nodes/lem.countable-closed-cover.html">闭覆盖的内点</a> <span class="an-en" lang="en">A countable closed cover has dense interior union</span> <code>lem.countable-closed-cover</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是 Baire 空间，<span class="mx">$F_n \subseteq X$</span> 闭，且 <span class="mx">$X = \bigcup_n F_n$</span>。则 <span class="mx">$\bigcup_n \operatorname{int} F_n$</span> 在 <span class="mx">$X$</span> 中<strong>稠密</strong>。特别地，若 <span class="mx">$X \ne \emptyset$</span>，则至少有一个 <span class="mx">$F_n$</span> 有非空内部（空空间满足 Baire 前提，但每个 <span class="mx">$F_n$</span> 的内部都是空的）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.ubp.html">共鸣定理</a> <span class="an-en" lang="en">Uniform boundedness principle (Banach-Steinhaus)</span> <code>thm.ubp</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是 Banach 空间，<span class="mx">$F$</span> 赋范，<span class="mx">$\{u_i\}_{i \in I} \subseteq B(E, F)$</span>。若对每个 <span class="mx">$x \in E$</span>，</p><div class="mx mx-d">$$\sup_{i \in I} \|u_i(x)\| &lt; \infty \qquad (\text{逐点有界}) ,$$</div><p>则 <span class="mx">$\displaystyle \sup_{i \in I}\|u_i\| &lt; \infty$</span>（<strong>一致</strong>有界）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>令 <span class="mx">$F_k := \{x \in E : \sup_i \|u_i x\| \le k\}$</span>。每个 <span class="mx">$\{x : \|u_i x\| \le k\}$</span> 是闭集（<span class="mx">$u_i$</span> 与范数连续），故 <span class="mx">$F_k$</span> 闭。 逐点有界 <span class="mx">$\implies E = \bigcup_k F_k$</span>。由「可数个闭集覆盖 Baire 空间 <span class="mx">$\implies$</span> 内点之并稠密」，某个 <span class="mx">$F_k$</span> 有内点，即存在 <span class="mx">$B(x_0, r) \subseteq F_k$</span>。 对 <span class="mx">$\|x\| \le r$</span>：<span class="mx">$\sup_i\|u_i x\| \le \sup_i\|u_i(x + x_0)\| + \sup_i\|u_i x_0\| \le 2k$</span>（两项分别落在 <span class="mx">$F_k$</span> 的两点上）。</p><p>对任意 <span class="mx">$y \ne 0$</span> 取 <span class="mx">$x = r y/\|y\|$</span>，得 <span class="mx">$\|u_i y\| \le 2k\|y\|/r$</span> 对一切 <span class="mx">$i$</span>，故 <span class="mx">$\sup_i \|u_i\| \le 2k/r &lt; \infty$</span>。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>整条证明只有一处非平凡：某个 <span class="mx">$F_k$</span> 必须有内点 —— 那就是 Baire。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.fa-closedcover-ubp">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.ubp.html#e-imp.fa-closedcover-ubp">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/fa.baire.html#proofs">Baire 纲与三大定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.fa-closedcover-ubp.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

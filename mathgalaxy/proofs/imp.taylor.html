@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rolle / Cauchy 中值定理 Taylor 公式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Rolle 中值定理 + Cauchy 中值定理 ⟹ Taylor 公式。固定 x ≠ x0 ，记多项式部分为 P(t) := ∑k=0^n fracf^(k)(x0)k! (t - x0)^k 待定的常数 M 由方程 f(x) = P(x) + M (x - x0)^n+1 确定…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.taylor.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor</a><span class="sep">›</span><span aria-current="page">imp.taylor</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.taylor</code></p>
+  <h1>Rolle / Cauchy 中值定理 <span class="mx">$\implies$</span> Taylor 公式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a> <span class="op">⟹</span> <a href="../nodes/thm.taylor.html">Taylor 公式</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.rolle.html">Rolle 中值定理</a> <span class="an-en" lang="en">Rolle's theorem</span> <code>thm.rolle</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f$</span> 在闭区间 <span class="mx">$[a, b]$</span> 上连续、在开区间 <span class="mx">$(a, b)$</span> 内可导，且 <span class="mx">$f(a) = f(b)$</span>。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$f'(\xi) = 0$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-mvt.html">Cauchy 中值定理</a> <span class="an-en" lang="en">Cauchy's mean value theorem</span> <code>thm.cauchy-mvt</code>
+  <div class="an-stm"><p>设 <span class="mx">$a &lt; b$</span>，<span class="mx">$f, g$</span> 在 <span class="mx">$[a, b]$</span> 上连续、在 <span class="mx">$(a, b)$</span> 内可导，且 <span class="mx">$g'(x) \ne 0$</span> 在 <span class="mx">$(a, b)$</span> 内处处成立。则存在 <span class="mx">$\xi \in (a, b)$</span> 使</p><div class="mx mx-d">$$\frac{f(b) - f(a)}{g(b) - g(a)} = \frac{f'(\xi)}{g'(\xi)}$$</div></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.taylor.html">Taylor 公式</a> <span class="an-en" lang="en">Taylor's formula</span> <code>thm.taylor</code>
+  <div class="an-stm"><p>设 <span class="mx">$f$</span> 在 <span class="mx">$[a, b]$</span> 上有 <span class="mx">$n$</span> 阶连续导数、在 <span class="mx">$(a, b)$</span> 内 <span class="mx">$n+1$</span> 阶可导，取 <span class="mx">$x_0 \in [a, b]$</span>。则对每个 <span class="mx">$x \in [a, b]$</span>，<span class="mx">$x \ne x_0$</span>，存在介于 <span class="mx">$x_0$</span> 与 <span class="mx">$x$</span> 之间的 <span class="mx">$\xi$</span>，使</p><div class="mx mx-d">$$f(x) = \sum_{k=0}^{n} \frac{f^{(k)}(x_0)}{k!}\,(x - x_0)^{k} + \frac{f^{(n+1)}(\xi)}{(n+1)!}\,(x - x_0)^{n+1}$$</div><p>右边第二项叫 <strong>Lagrange 余项</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>固定 <span class="mx">$x \ne x_0$</span>，记多项式部分为</p><div class="mx mx-d">$$P(t) := \sum_{k=0}^{n} \frac{f^{(k)}(x_0)}{k!}\,(t - x_0)^{k}$$</div><p>待定的常数 <span class="mx">$M$</span> 由方程 <span class="mx">$f(x) = P(x) + M (x - x_0)^{n+1}$</span> 确定，即 <span class="mx">$M := \dfrac{f(x) - P(x)}{(x - x_0)^{n+1}}$</span>。</p><p>要证的就是 <span class="mx">$M = \dfrac{f^{(n+1)}(\xi)}{(n+1)!}$</span> 对某个介于 <span class="mx">$x_0$</span> 与 <span class="mx">$x$</span> 之间的 <span class="mx">$\xi$</span> 成立。</p><p>令辅助函数</p><div class="mx mx-d">$$\Phi(t) := f(t) - P(t) - M (t - x_0)^{n+1}$$</div><p>则 <span class="mx">$\Phi$</span> 有 <span class="mx">$n+1$</span> 阶导数，且 <span class="mx">$\Phi^{(k)}(x_0) = 0$</span>（<span class="mx">$k = 0, 1, \ldots, n$</span>，因为 <span class="mx">$P$</span> 逐项消掉了 <span class="mx">$f$</span> 在 <span class="mx">$x_0$</span> 的各阶导数），而 <span class="mx">$\Phi(x) = 0$</span>（<span class="mx">$M$</span> 的定义）。</p><p>于是 <span class="mx">$\Phi$</span> 在 <span class="mx">$x_0$</span> 与 <span class="mx">$x$</span> 之间有 <span class="mx">$n+2$</span> 个零点（<span class="mx">$x_0$</span> 处按重数算 <span class="mx">$n+1$</span> 阶）。</p><p>反复用 Rolle 定理 <span class="mx">$n+1$</span> 次：<span class="mx">$\Phi'$</span> 有 <span class="mx">$n+1$</span> 个零点，<span class="mx">$\Phi''$</span> 有 <span class="mx">$n$</span> 个……最后 <span class="mx">$\Phi^{(n+1)}$</span> 在 <span class="mx">$x_0$</span> 与 <span class="mx">$x$</span> 之间有零点 <span class="mx">$\xi$</span>。</p><p>而 <span class="mx">$\Phi^{(n+1)}(t) = f^{(n+1)}(t) - M\,(n+1)!$</span>（<span class="mx">$P$</span> 是 <span class="mx">$n$</span> 次多项式，<span class="mx">$n+1$</span> 阶导数为零），故 <span class="mx">$0 = \Phi^{(n+1)}(\xi) = f^{(n+1)}(\xi) - M(n+1)!$</span>，即 <span class="mx">$M = f^{(n+1)}(\xi)/(n+1)!$</span>。</p><p>代回 <span class="mx">$M$</span> 的定义即得结论。</p><p>∎</p><p><span class="mx">$n = 0$</span> 时这一串退化成 <span class="mx">$f(x) = f(x_0) + f'(\xi)(x - x_0)$</span>，正是 Lagrange 中值定理。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>「<span class="mx">$\Phi^{(n+1)}$</span> 有零点」这一步用的是 Rolle 定理被反复套用的形式：一个函数若有 <span class="mx">$m$</span> 个零点，它的导函数在相邻零点之间各有一个零点 —— 每套一次零点数减一。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.taylor">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.taylor.html#e-imp.taylor">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.mvt.html#proofs">微分中值定理与 Taylor 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.taylor.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

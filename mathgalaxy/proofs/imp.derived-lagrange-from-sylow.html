@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sylow 定理推出 Lagrange 定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：Sylow 定理 ⟹ Lagrange 定理。设 G 有限、 H ≤ G ，记 vp 为素数 p 在该整数里的指数。只要证 vp(|H|) ≤ vp(|G|) 对每个素数 p, 因为 ℤ 里逐素数的指数比较就是整…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.derived-lagrange-from-sylow.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/algebra.group-action.html#proofs">群作用与置换</a><span class="sep">›</span><span aria-current="page">imp.derived-lagrange-from-sylow</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.derived-lagrange-from-sylow</code></p>
+  <h1>Sylow 定理推出 Lagrange 定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.sylow.html">Sylow 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.lagrange.html">Lagrange 定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.sylow.html">Sylow 定理</a> <span class="an-en" lang="en">Sylow theorems</span> <code>thm.sylow</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群，<span class="mx">$|G| = p^{a} m$</span>，其中 <span class="mx">$p$</span> 是素数、<span class="mx">$p \nmid m$</span>。则</p><p><strong>（1）存在性</strong>：对每个 <span class="mx">$0 \le i \le a$</span>，<span class="mx">$G$</span> 有 <span class="mx">$p^{i}$</span> 阶子群；特别地有 <span class="mx">$p^{a}$</span> 阶子群，叫 <strong>Sylow <span class="mx">$p$</span>-子群</strong>。</p><p><strong>（2）共轭性</strong>：<span class="mx">$G$</span> 的任两个 Sylow <span class="mx">$p$</span>-子群共轭；更一般地，任何 <span class="mx">$p$</span>-子群都含在某个 Sylow <span class="mx">$p$</span>-子群之中。</p><p><strong>（3）计数</strong>：Sylow <span class="mx">$p$</span>-子群的个数 <span class="mx">$n_p$</span> 满足</p><div class="mx mx-d">$$n_p \equiv 1 \pmod{p}, \qquad n_p \mid m, \qquad n_p = [G : N_G(P)]$$</div><p>（<span class="mx">$P$</span> 是任一 Sylow <span class="mx">$p$</span>-子群，<span class="mx">$N_G(P)$</span> 是它的正规化子。）特别地 <span class="mx">$n_p = 1 \iff P \trianglelefteq G$</span>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lagrange.html">Lagrange 定理</a> <span class="an-en" lang="en">Lagrange's theorem</span> <code>thm.lagrange</code>
+  <div class="an-stm"><p>设 <span class="mx">$G$</span> 是有限群、<span class="mx">$H \le G$</span>。对 <span class="mx">$g \in G$</span> 记<strong>左陪集</strong> <span class="mx">$gH := \{\, gh : h \in H \,\}$</span>。则左陪集构成 <span class="mx">$G$</span> 的一个划分，每个左陪集与 <span class="mx">$H$</span> 等势，于是</p><div class="mx mx-d">$$|G| = [G : H] \cdot |H|, \qquad |H| \mid |G|$$</div><p>其中 <span class="mx">$[G : H] := |G|/|H|$</span> 叫 <span class="mx">$H$</span> 在 <span class="mx">$G$</span> 中的<strong>指数</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$G$</span> 有限、<span class="mx">$H \le G$</span>，记 <span class="mx">$v_{p}$</span> 为素数 <span class="mx">$p$</span> 在该整数里的指数。只要证</p><div class="mx mx-d">$$v_{p}(|H|) \le v_{p}(|G|) \qquad \text{对每个素数 } p,$$</div><p>因为 <span class="mx">$\mathbb{Z}$</span> 里逐素数的指数比较就是整除。</p><p><strong>固定 <span class="mx">$p$</span>，令 <span class="mx">$b := v_{p}(|H|)$</span>。</strong> 把 Sylow 定理 (1)（存在性）用在有限群 <span class="mx">$H$</span> 上：<span class="mx">$H$</span> 有 <span class="mx">$p^{b}$</span> 阶子群 <span class="mx">$Q$</span>。<span class="mx">$Q$</span> 同时也是 <span class="mx">$G$</span> 的 <span class="mx">$p$</span>-子群。</p><p><strong>再用 (2)。</strong> Sylow (2) 说任何 <span class="mx">$p$</span>-子群都含在某个 Sylow <span class="mx">$p$</span>-子群之中，所以 <span class="mx">$Q \subseteq P$</span>，其中 <span class="mx">$P$</span> 是 <span class="mx">$G$</span> 的一个 Sylow <span class="mx">$p$</span>-子群。由 (1) 与 (2) 的共轭性，<span class="mx">$G$</span> 的所有 Sylow <span class="mx">$p$</span>-子群同阶，且阶为 <span class="mx">$p^{v_{p}(|G|)}$</span>。于是</p><div class="mx mx-d">$$p^{b} = |Q| \le |P| = p^{v_{p}(|G|)},$$</div><p>故 <span class="mx">$b \le v_{p}(|G|)$</span>。对一切 <span class="mx">$p$</span> 成立即 <span class="mx">$|H|$</span> 整除 <span class="mx">$|G|$</span>，于是 <span class="mx">$|G| = |H|\cdot[G:H]$</span>。<span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条只用到 Sylow 的 (1)(2)，不用 (3) 的计数。它同时也解释了为什么「Lagrange 的逆命题」不能这样反过来用 —— 整除只给必要条件，<span class="mx">$p$</span>-部分才由 Sylow 补齐。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.derived-lagrange-from-sylow">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.lagrange.html#e-imp.derived-lagrange-from-sylow">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/algebra.group-action.html#proofs">群作用与置换 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.derived-lagrange-from-sylow.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gauss 方程 + 结构方程 高斯曲率只依赖第一基本形式 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Gauss 方程 + 结构方程 ⟹ 绝妙定理。第一步： ω^12 由 I 决定。 取适配标架（ e3=n ），则 ω^3=0 。第一结构方程给出 dω^1 = ω^12∧ω^2, dω^2 = ω^2 1∧ω^1 = -ω^12∧ω^1. 把 ω^1, ω^2 看成 I = (ω^…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.gauss-egregium.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何</a><span class="sep">›</span><span aria-current="page">imp.gauss-egregium</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.gauss-egregium</code></p>
+  <h1>Gauss 方程 + 结构方程 <span class="mx">$\implies$</span> 高斯曲率只依赖第一基本形式</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.gauss-equation.html">Gauss 方程</a> <span class="op">+</span> <a href="../nodes/thm.structure-equations.html">结构方程</a> <span class="op">⟹</span> <a href="../nodes/thm.theorema-egregium.html">绝妙定理</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.gauss-equation.html">Gauss 方程</a> <span class="an-en" lang="en">Gauss Equation</span> <code>thm.gauss-equation</code>
+  <div class="an-stm"><p>在适配标架 <span class="mx">$e_{3} = n$</span> 下，把第二结构方程按 <span class="mx">$k = 1,2,3$</span> 拆开，<span class="mx">$k = 3$</span> 那一项留下来就是曲面的曲率：</p><div class="mx mx-d">$$\mathrm{d}\omega^{1}_{\ 2} = \omega^{1}_{\ 3}\wedge\omega^{2}_{\ 3}.$$</div><p>定义 <strong>Gauss 曲率</strong> <span class="mx">$K$</span> 为 <span class="mx">$\mathrm{d}\omega^{1}_{\ 2} = K\,\omega^{1}\wedge\omega^{2}$</span>，则</p><div class="mx mx-d">$$K = \det(c_{ij}) = \det(h_{ij}) = \frac{LN-M^{2}}{EG-F^{2}} .$$</div><p>等价的无指标形式（<span class="mx">$\mathbb{R}^{3}$</span> 是平的、曲率为零这件事在曲面上的分量）：</p><div class="mx mx-d">$$\langle R(X,Y)Z, W\rangle = II(Y,Z)II(X,W)-II(X,Z)II(Y,W).$$</div></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.structure-equations.html">结构方程</a> <span class="an-en" lang="en">Structure Equations</span> <code>thm.structure-equations</code>
+  <div class="an-stm"><p>白话：<strong>这两条方程管着「标架怎么动」</strong>。第一式（挠率为零）说「余标架的变化完全由联络形式决定，没有额外的拧劲」；第二式（<span class="mx">$\mathbb{R}^{3}$</span> 是平的）说「沿两个方向各转一次，结果与先后顺序无关」。合起来就是 <span class="mx">$\mathrm{d}^{2} = 0$</span> 在标架下的样子。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.theorema-egregium.html">绝妙定理</a> <span class="an-en" lang="en">Theorema Egregium</span> <code>thm.theorema-egregium</code>
+  <div class="an-stm"><p>高斯曲率 <span class="mx">$K$</span> 只依赖第一基本形式 <span class="mx">$I$</span>。准确地说：若 <span class="mx">$\varphi : S_{1}\to S_{2}$</span> 是局部等距，则</p><div class="mx mx-d">$$K_{1}(p) = K_{2}(\varphi(p))\qquad (p \in S_{1}).$$</div><p>等价地，<span class="mx">$K$</span> 可以只用 <span class="mx">$g_{ij}$</span> 及其一、二阶导数写成一条公式。</p><p>而 <span class="mx">$K$</span> 的原始定义 <span class="mx">$k_{1}k_{2}$</span> 用到第二基本形式（外在量）—— 所以这不是定义的推论，而是定理。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：<span class="mx">$\omega^{1}{}_{2}$</span> 由 <span class="mx">$I$</span> 决定。</strong> 取适配标架（<span class="mx">$e_{3}=n$</span>），则 <span class="mx">$\omega^{3}=0$</span>。第一结构方程给出</p><div class="mx mx-d">$$\mathrm{d}\omega^{1} = \omega^{1}{}_{2}\wedge\omega^{2}, \qquad \mathrm{d}\omega^{2} = \omega^{2}_{\ 1}\wedge\omega^{1} = -\omega^{1}{}_{2}\wedge\omega^{1}.$$</div><p>把 <span class="mx">$\omega^{1}, \omega^{2}$</span> 看成 <span class="mx">$I = (\omega^{1})^{2}+(\omega^{2})^{2}$</span> 给出的余标架，这两条方程就是关于 <span class="mx">$\omega^{1}{}_{2}$</span> 的线性方程组。</p><p>若 <span class="mx">$\tilde\omega^{1}{}_{2}$</span> 是另一解，则 <span class="mx">$(\omega^{1}{}_{2}-\tilde\omega^{1}{}_{2})\wedge\omega^{1} = (\omega^{1}{}_{2}-\tilde\omega^{1}{}_{2})\wedge\omega^{2} = 0$</span>；</p><p>由 <span class="mx">$\{\omega^{1},\omega^{2}\}$</span> 是基，差必为零。</p><p>故 <span class="mx">$\omega^{1}{}_{2}$</span> <strong>只依赖 <span class="mx">$I$</span></strong>（这是「无挠 Levi-Civita 联络由度量唯一确定」的标架版）。</p><p><strong>第二步：<span class="mx">$K$</span> 是 <span class="mx">$\omega^{1}{}_{2}$</span> 的外微分。</strong> 第二结构方程在 <span class="mx">$j=2$</span>、去掉 <span class="mx">$k=3$</span> 的项后为</p><div class="mx mx-d">$$\mathrm{d}\omega^{1}{}_{2} = -\sum_{k}\omega^{1}_{\ k}\wedge\omega^{k}_{\ 2} = \omega^{1}_{\ 3}\wedge\omega^{2}_{\ 3}.$$</div><p>（<span class="mx">$\mathbb{R}^{3}$</span> 的曲率形式为零，<span class="mx">$\Omega^{1}{}_{2}=0$</span>，于是 <span class="mx">$\mathrm{d}\omega^{1}{}_{2}+\omega^{1}_{\ 3}\wedge\omega^{3}_{\ 2}=0$</span>，而 <span class="mx">$\omega^{3}_{\ 2}=-\omega^{2}_{\ 3}$</span>。）又 <span class="mx">$\omega^{1}_{\ 3} = h_{11}\omega^{1}+h_{12}\omega^{2}$</span>、<span class="mx">$\omega^{2}_{\ 3} = h_{21}\omega^{1}+h_{22}\omega^{2}$</span>，故</p><div class="mx mx-d">$$\mathrm{d}\omega^{1}{}_{2} = \bigl(h_{11}h_{22}-h_{12}h_{21}\bigr)\,\omega^{1}\wedge\omega^{2} = \det(h_{ij})\,\omega^{1}\wedge\omega^{2}.$$</div><p><strong>第三步：读出来。</strong> Gauss 方程把右边认成 <span class="mx">$K\,\omega^{1}\wedge\omega^{2}$</span>，所以 <span class="mx">$K = \det(h_{ij})$</span>。</p><p>右边是 <span class="mx">$I$</span>-侧的量（第一步只用了 <span class="mx">$I$</span>），左边 <span class="mx">$\det h$</span> 是外蕴的主曲率之积 —— 两者相等即「<span class="mx">$K$</span> 只依赖 <span class="mx">$I$</span>」。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条把两个包接上：曲率形式这条路<strong>不需要</strong> Christoffel 符号的坐标计算，只需要第一、第二结构方程与 <span class="mx">$\omega^{3}=0$</span>。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.gauss-egregium">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.theorema-egregium.html#e-imp.gauss-egregium">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.intrinsic.html#proofs">内蕴几何 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.gauss-egregium.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

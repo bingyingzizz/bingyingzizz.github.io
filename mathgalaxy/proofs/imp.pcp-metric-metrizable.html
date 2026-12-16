@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.pcp-metric-metrizable · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推论（derived implication (does not affect layering)）：距离空间 ⟹ 可度量化空间。设 (X, d) 是距离空间， Td 是开球之并给出的拓扑。 取 X 上原来的拓扑 Td 与同一个 d ：恒等映射 id : (X, Td) → (X, Td) 是同胚，故 d 与拓扑…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pcp-metric-metrizable.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/topology.metrizable.html#proofs">可度量化</a><span class="sep">›</span><span aria-current="page">imp.pcp-metric-metrizable</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="derived">
+  <p class="eyebrow"><span class="kb">推论</span> <span lang="en">derived implication (does not affect layering)</span> · <code>imp.pcp-metric-metrizable</code></p>
+  <h1><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/def.metrizable.html">可度量化空间</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.metric-space.html">距离空间</a> <span class="op">⟹</span> <a href="../nodes/def.metrizable.html">可度量化空间</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metric-space.html">距离空间</a> <span class="an-en" lang="en">Metric space</span> <code>def.metric-space</code>
+  <div class="an-stm"><p><strong>距离空间</strong>是一对 (X, d)：<span class="mx">$X$</span> 是集合，<span class="mx">$d : X \times X \to [0, +\infty )$</span> 是 <span class="mx">$X$</span> 上的<strong>距离</strong>，满足</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.metrizable.html">可度量化空间</a> <span class="an-en" lang="en">Metrizable Space</span> <code>def.metrizable</code>
+  <div class="an-stm"><p>拓扑空间 <span class="mx">$(X, \mathcal{T})$</span> 叫<strong>可度量化的</strong>，如果存在 <span class="mx">$X$</span> 上的距离 <span class="mx">$d$</span>，使 <span class="mx">$d$</span> 诱导的拓扑恰是 <span class="mx">$\mathcal{T}$</span>：</p><div class="mx mx-d">$$\mathcal{T}_{d} = \mathcal{T},\qquad \mathcal{T}_{d} := \{\, U \subseteq X : \forall x \in U\ \exists r &gt; 0,\ B_{d}(x, r) \subseteq U \,\}.$$</div><p>等价地说：<span class="mx">$X$</span> 与某个距离空间<strong>同胚</strong>，即存在一个与 <span class="mx">$\mathcal{T}$</span> 相容的度量（compatible metric）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$(X, d)$</span> 是距离空间，<span class="mx">$\mathcal{T}_{d}$</span> 是开球之并给出的拓扑。</p><p>取 <span class="mx">$X$</span> 上原来的拓扑 <span class="mx">$\mathcal{T}_{d}$</span> 与同一个 <span class="mx">$d$</span>：恒等映射 <span class="mx">$\mathrm{id} : (X, \mathcal{T}_{d}) \to (X, \mathcal{T}_{d})$</span> 是同胚，故 <span class="mx">$d$</span> 与拓扑相容，<span class="mx">$X$</span> 可度量化 ✓。 ⭐ 这条边看着废话，但它确定了术语的<strong>方向</strong>：「可度量化」是比较弱的性质（拓扑恰好来自某个度量），「距离空间」是带了具体度量的对象。图里所有「度量 <span class="mx">$\implies$</span> 某性质」的结论都要经过这一条才能搬到可度量化空间上。</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>源头是特例或更强的条件、目标是独立的一般定义，这条只作逻辑包含、不分层。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pcp-metric-metrizable">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/def.metrizable.html#e-imp.pcp-metric-metrizable">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/topology.metrizable.html#proofs">可度量化 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pcp-metric-metrizable.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

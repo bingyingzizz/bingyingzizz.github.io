@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>确界原理 单调有界定理 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：ℝ 是完备有序域 ⟹ 单调有界定理。设 {xn} 递增且有上界。令 s := supn xn —— 由确界原理，这个上确界存在（集合非空且有上界）。 要证 xn → s 。 给定 ε 0 。 s - ε 不是 {xn} 的上界（ s 是最小上界），所以存在 N 使 xN s - ε…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.sup-monotone.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画</a><span class="sep">›</span><span aria-current="page">imp.sup-monotone</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.sup-monotone</code></p>
+  <h1>确界原理 <span class="mx">$\implies$</span> 单调有界定理</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="op">⟹</span> <a href="../nodes/thm.monotone-convergence.html">单调有界定理</a></p>
+  
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">1</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.real-ordered-field.html">ℝ 是完备有序域</a> <span class="an-en" lang="en">Least upper bound property</span> <code>thm.real-ordered-field</code>
+  <div class="an-stm"><p>上面构造出来的 <span class="mx">$(\mathbb{R}, +, \cdot, \le)$</span> 满足三组性质：</p><p><strong>(i) 域公理</strong>：<span class="mx">$(\mathbb{R}, +, \cdot)$</span> 是域 —— 加减乘除（除以非零元）都封闭，且有结合、交换、分配律；</p><p><strong>(ii) 序公理</strong>：<span class="mx">$\le$</span> 是全序，且与运算相容：</p><div class="mx mx-d">$$a \le b \implies a + c \le b + c, \qquad a \le b,\ 0 \le c \implies ac \le bc$$</div><p><strong>(iii) 完备性（确界原理）</strong>：<span class="mx">$\mathbb{R}$</span> 的<strong>每个非空有上界的子集都有上确界</strong>。</p><p>此外 <span class="mx">$\mathbb{Q}$</span> 的嵌入像在 <span class="mx">$\mathbb{R}$</span> 中<strong>稠密</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.monotone-convergence.html">单调有界定理</a> <span class="an-en" lang="en">Monotone bounded convergence theorem</span> <code>thm.monotone-convergence</code>
+  <div class="an-stm"><p>设 <span class="mx">$\{x_n\} \subseteq \mathbb{R}$</span>。</p><ul><li>若 <span class="mx">$x_n$</span> 递增（<span class="mx">$x_1 \le x_2 \le \cdots$</span>）且有上界，则 <span class="mx">$\{x_n\}$</span> 收敛，且</li></ul><div class="mx mx-d">$$\lim_{n \to \infty} x_n = \sup_{n} x_n$$</div><ul><li>若 <span class="mx">$x_n$</span> 递减且有下界，则 <span class="mx">$\{x_n\}$</span> 收敛，且 <span class="mx">$\lim_{n \to \infty} x_n = \inf_{n} x_n$</span>。</li></ul></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p>设 <span class="mx">$\{x_n\}$</span> 递增且有上界。令 <span class="mx">$s := \sup_{n} x_n$</span> —— 由确界原理，这个上确界存在（集合非空且有上界）。</p><p>要证 <span class="mx">$x_n \to s$</span>。</p><p>给定 <span class="mx">$\varepsilon &gt; 0$</span>。</p><p><span class="mx">$s - \varepsilon$</span> 不是 <span class="mx">$\{x_n\}$</span> 的上界（<span class="mx">$s$</span> 是最小上界），所以存在 <span class="mx">$N$</span> 使 <span class="mx">$x_N &gt; s - \varepsilon$</span>。</p><p>由单调性，<span class="mx">$n \ge N$</span> 时 <span class="mx">$x_n \ge x_N &gt; s - \varepsilon$</span>；</p><p>又恒有 <span class="mx">$x_n \le s$</span>。</p><p>故 <span class="mx">$n \ge N$</span> 时 <span class="mx">$|x_n - s| &lt; \varepsilon$</span>。</p><p>递减且有下界的情形取 <span class="mx">$\inf$</span> 同理。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这一步是整条等价链的<strong>唯一入口</strong>：后面五条都从它出发，最后再转回来（见「完备性的六条等价」）。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.sup-monotone">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.monotone-convergence.html#e-imp.sup-monotone">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.completeness.html#proofs">实数完备性的等价刻画 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.sup-monotone.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>符号测度与分解（Signed Measures and Decompositions）· 星团 · 数学星图 MathGalaxy</title>
+<meta name="description" content="符号测度与分解 / Signed Measures and Decompositions：20 个概念。造出「带符号的测度」及其结构定理：Hahn 分解 → Jordan 分解 → 全变差 → Radon–Nikodym。">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/browse/analysis.signed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">目录</a><span class="sep">›</span><a href="./#analysis-measure">实变函数</a><span class="sep">›</span><span aria-current="page">符号测度与分解</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head" style="--rc:#1C86B0">
+  <p class="eyebrow">实变函数 · Functions of a Real Variable · 星团 cluster</p>
+  <h1>符号测度与分解 <span lang="en">Signed Measures and Decompositions</span></h1>
+  <p class="lede">造出「带符号的测度」及其结构定理：Hahn 分解 → Jordan 分解 → 全变差 → Radon–Nikodym。</p>
+  <p class="at-meta"><code>analysis.signed</code> · 20 个概念 concepts · 10 个证明页 proof pages ·
+    <a href="../#c=analysis.signed">在星图中打开 · open in map</a></p>
+  <p class="at-note">按依赖深度（layer）排序：越往下越依赖前面的。 Sorted by dependency depth (layer). Links: concept → <code>../nodes/&lt;id&gt;.html</code>, ⊢ → proof page.</p>
+</header>
+<ol class="an-list">
+<li class="an" id="def.signed-measure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.signed-measure.html">符号测度</a><span class="an-en" lang="en">Signed measure</span><code>def.signed-measure</code><span class="lay" title="依赖深度 dependency depth">L24</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$(X, \mathcal{M})$</span> 是可测空间。<span class="mx">$\nu : \mathcal{M} \to [-\infty, +\infty]$</span> 是<strong>符号测度</strong>，当且仅当</p><ul><li><span class="mx">$\nu(\emptyset) = 0$</span>；</li><li><span class="mx">$\nu$</span> <strong>至多取到 <span class="mx">$\pm \infty$</span> 中的一个</strong>（不能同时取到 <span class="mx">$\infty$</span> 与 <span class="mx">$-\infty$</span>）；</li><li>对两两不交的 <span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span>：</li></ul><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j),$$</div><p>其中右边的级数<strong>绝对收敛</strong>（在 <span class="mx">$|\nu(\bigsqcup_j E_j)| &lt; \infty$</span> 时）。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.absolute-convergence.html">绝对收敛</a> · <a href="../nodes/def.sigma-algebra.html">σ-代数</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.absolute-continuity">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.absolute-continuity.html">绝对连续</a><span class="an-en" lang="en">Absolutely continuous</span><code>def.absolute-continuity</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mu$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的测度、<span class="mx">$\nu$</span> 是符号测度。称 <span class="mx">$\nu$</span> <strong>关于 <span class="mx">$\mu$</span> 绝对连续</strong>，记作</p><div class="mx mx-d">$$\nu \ll  \mu, $$</div><p>当且仅当<strong>每个 <span class="mx">$\mu$</span>零集都是 <span class="mx">$\nu$</span>零集</strong>：</p><div class="mx mx-d">$$\forall E \in \mathcal{M}, \mu(E) = 0 \implies \nu(E) = 0$$</div></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.null-set.html">零集与完备</a> · <a href="../nodes/def.signed-measure.html">符号测度</a></p>
+</li>
+<li class="an" id="def.complex-measure">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.complex-measure.html">复测度</a><span class="an-en" lang="en">Complex measure</span><code>def.complex-measure</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>可测空间 <span class="mx">$(X, \mathcal{M})$</span> 上的<strong>复测度</strong>是一个映射</p><div class="mx mx-d">$$\nu : \mathcal{M} \to \mathbb{C}$$</div><p>满足</p><div class="mx mx-d">$$\nu(\emptyset) = 0, $$</div><p>且对两两不交的 <span class="mx">$\{E_j\} \subseteq \mathcal{M}$</span>：</p><div class="mx mx-d">$$\nu( \bigsqcup_j E_j ) = \sum_j \nu(E_j)$$</div><p>（右边的级数绝对收敛。）</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex.html">复数 ℂ</a> · <a href="../nodes/def.sigma-algebra.html">σ-代数</a> · <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.signed-measure.html">符号测度</a></p>
+</li>
+<li class="an" id="def.mutually-singular">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.mutually-singular.html">相互奇异</a><span class="an-en" lang="en">Mutually singular</span><code>def.mutually-singular</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>两个测度（或符号测度）<span class="mx">$\mu, \nu$</span> <strong>相互奇异</strong>，记作 <span class="mx">$\mu \perp  \nu$</span>，当且仅当存在 <span class="mx">$E, F \in \mathcal{M}$</span> 使</p><div class="mx mx-d">$$E \cap F = \emptyset, \quad  E \cup F = X, $$</div><p>且 <strong><span class="mx">$E$</span> 是 <span class="mx">$\mu$</span>零集、<span class="mx">$F$</span> 是 <span class="mx">$\nu$</span>零集</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.signed-measure.html">符号测度</a> · <a href="../nodes/def.null-set.html">零集与完备</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="def.positive-negative-null">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.positive-negative-null.html">正集 / 负集 / 零集</a><span class="an-en" lang="en">Positive, negative and null sets</span><code>def.positive-negative-null</code><span class="lay" title="依赖深度 dependency depth">L25</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是符号测度，<span class="mx">$E \in \mathcal{M}$</span>。</p><p><span class="mx">$E$</span> 是<strong>正的</strong>：<span class="mx">$\nu(F) \ge 0$</span> 对一切可测 <span class="mx">$F \subseteq E$</span> 成立； <span class="mx">$E$</span> 是<strong>负的</strong>：<span class="mx">$\nu(F) \le 0$</span> 对一切可测 <span class="mx">$F \subseteq E$</span> 成立； <span class="mx">$E$</span> 是<strong>零的</strong>：<span class="mx">$\nu(F) = 0$</span> 对一切可测 <span class="mx">$F \subseteq E$</span> 成立。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.signed-measure.html">符号测度</a></p>
+</li>
+<li class="an" id="def.rn-derivative">
+  <div class="an-h"><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a class="an-name" href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a><span class="an-en" lang="en">Radon-Nikodym derivative</span><code>def.rn-derivative</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu \ll  \mu$</span>（都是 <span class="mx">$\sigma$</span>有限的）。取定理里的 <span class="mx">$f$</span>，称</p><div class="mx mx-d">$$f = \frac{d\nu}{d\mu}$$</div><p>为 <span class="mx">$\nu$</span> 关于 <span class="mx">$\mu$</span> 的 <strong>Radon–Nikodym 导数</strong>（注意它定义在「<span class="mx">$\mu$</span>本质相同的函数类」上，不是单个函数）。</p><p>一般的分解 <span class="mx">$\nu = \lambda + \rho$</span>（<span class="mx">$\lambda \perp  \mu$</span>，<span class="mx">$\rho \ll  \mu$</span>）称为 <span class="mx">$\nu$</span> 关于 <span class="mx">$\mu$</span> 的 <strong>Lebesgue 分解</strong>。</p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.absolute-continuity.html">绝对连续</a> · <a href="../nodes/def.mutually-singular.html">相互奇异</a> · <a href="../nodes/def.measure.html">测度</a></p>
+</li>
+<li class="an" id="lem.singular-or-lower-bound">
+  <div class="an-h"><span class="ty ty-lemma">引理<i lang="en"> Lemma</i></span><a class="an-name" href="../nodes/lem.singular-or-lower-bound.html">要么奇异、要么有下界</a><span class="an-en" lang="en">Singular or bounded below</span><code>lem.singular-or-lower-bound</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span>、<span class="mx">$\mu$</span> 都是<strong>有限</strong>测度。则二者必有一个成立：</p><ul><li><span class="mx">$\nu \perp  \mu$</span>；或</li><li>存在 <span class="mx">$\varepsilon &gt; 0$</span> 与 <span class="mx">$E \in \mathcal{M}$</span>，<span class="mx">$\mu(E) &gt; 0$</span>，使 <span class="mx">$\nu \ge \varepsilon \mu$</span> 在 <span class="mx">$E$</span> 上成立（即 <span class="mx">$\nu(F) \ge \varepsilon \mu(F)$</span> 对一切可测 <span class="mx">$F \subseteq E$</span>）。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.absolute-continuity.html">绝对连续</a> · <a href="../nodes/def.mutually-singular.html">相互奇异</a></p>
+</li>
+<li class="an" id="prop.positive-set-closure">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.positive-set-closure.html">正集的封闭性</a><span class="an-en" lang="en">Closure properties of positive sets</span><code>prop.positive-set-closure</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是符号测度。</p><ul><li>正集的每个可测子集都是正集；</li><li><strong>可数多个正集之并仍是正集</strong>。</li></ul></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.positive-negative-null.html">正集 / 负集 / 零集</a></p>
+</li>
+<li class="an" id="prop.total-variation-basics">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.total-variation-basics.html">全变差的基本性质</a><span class="an-en" lang="en">Total variation</span><code>prop.total-variation-basics</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是复测度（或符号测度），<span class="mx">$|\nu|$</span> 是它的全变差。则</p><p><strong>(a)</strong> <span class="mx">$|\nu(E)| \le |\nu|(E)$</span> 对一切 <span class="mx">$E \in \mathcal{M}$</span> 成立；</p><p><strong>(b)</strong> 若 <span class="mx">$d\nu = f d\mu$</span>（即 <span class="mx">$\nu \ll \mu$</span>）则 <span class="mx">$d|\nu| = |f| d\mu$</span>，即</p><div class="mx mx-d">$$|\nu|(E) = \int_E |f| d\mu$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.measure.html">测度</a> + <a href="../nodes/def.signed-measure.html">符号测度</a> + <a href="../nodes/def.complex-measure.html">复测度</a> + <a href="../nodes/thm.simple-approximation.html">简单函数逼近</a> <a class="pf" href="../proofs/imp.total-variation-basics.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.measure.html">测度</a> · <a href="../nodes/def.signed-measure.html">符号测度</a> · <a href="../nodes/def.complex-measure.html">复测度</a></p>
+</li>
+<li class="an" id="thm.ac-epsilon-delta">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a><span class="an-en" lang="en">Epsilon-delta characterisation of absolute continuity</span><code>thm.ac-epsilon-delta</code><span class="lay" title="依赖深度 dependency depth">L26</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是<strong>有限</strong>符号测度、<span class="mx">$\mu$</span> 是测度。则</p><div class="mx mx-d">$$\nu \ll  \mu \iff \forall\varepsilon &gt; 0, \exists\delta &gt; 0 : \mu(E) &lt; \delta \implies |\nu(E)| \le \varepsilon$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.absolute-continuity.html">绝对连续</a> <a class="pf" href="../proofs/imp.ac-epsilon-delta.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="cor.rn-inverse">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.rn-inverse.html">互为绝对连续时导数互逆</a><span class="an-en" lang="en">Reciprocal Radon–Nikodym derivatives</span><code>cor.rn-inverse</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>若 <span class="mx">$\mu \ll  \lambda$</span> 且 <span class="mx">$\lambda \ll  \mu$</span>（两个 <span class="mx">$\sigma$</span>有限测度互为绝对连续），则</p><div class="mx mx-d">$$\frac{d\mu}{d\lambda} \cdot \frac{d\lambda}{d\mu} = 1\quad  \text{a.e.}$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> + <a href="../nodes/def.absolute-continuity.html">绝对连续</a> <a class="pf" href="../proofs/imp.rn-inverse.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> · <a href="../nodes/def.absolute-continuity.html">绝对连续</a></p>
+</li>
+<li class="an" id="ex.density-abs-continuous">
+  <div class="an-h"><span class="ty ty-example">例<i lang="en"> Example</i></span><a class="an-name" href="../nodes/ex.density-abs-continuous.html">密度型测度绝对连续</a><span class="an-en" lang="en">Absolutely continuous measures from densities</span><code>ex.density-abs-continuous</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>取 <span class="mx">$\mu$</span> = <span class="mx">$[0,1]$</span> 上的 Lebesgue 测度。</p><ol><li value="1">设 <span class="mx">$f \in L^{1}(\mu)$</span>、<span class="mx">$f \ge 0$</span>，令 <span class="mx">$\nu(E) := \int_{E} f\,\mathrm{d}\mu$</span>。则 <span class="mx">$\nu \ll \mu$</span>（<span class="mx">$\mu(E) = 0 \implies \nu(E) = 0$</span>），且 <span class="mx">$\dfrac{\mathrm{d}\nu}{\mathrm{d}\mu} = f$</span>。</li><li value="2">反过来，<span class="mx">$\delta_{0}$</span>（<span class="mx">$\delta_{0}(E) := 1$</span> 当 <span class="mx">$0 \in E$</span>，否则 <span class="mx">$0$</span>）满足 <span class="mx">$\delta_{0} \perp \mu$</span> —— 它把全部质量放在一个 <span class="mx">$\mu$</span>-零集上。</li></ol></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.absolute-continuity.html">绝对连续</a> · <a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a></p>
+</li>
+<li class="an" id="prop.integral-gives-ac">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.integral-gives-ac.html">积分给出绝对连续测度</a><span class="an-en" lang="en">The integral gives an absolutely continuous measure</span><code>prop.integral-gives-ac</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mu$</span> 是测度，<span class="mx">$f$</span> 是广义 <span class="mx">$\mu$</span>可积函数，定义</p><div class="mx mx-d">$$\nu(E) := \int_E f d\mu$$</div><p>则 <span class="mx">$\nu$</span> 是符号测度，且 <span class="mx">$\nu \ll  \mu$</span>。并且</p><p><span class="mx">$\nu$</span> <strong>有限</strong> <span class="mx">$\iff f \in L^1(\mu)$</span></p></div>
+  
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+<li class="an" id="thm.hahn-decomposition">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a><span class="an-en" lang="en">Hahn decomposition</span><code>thm.hahn-decomposition</code><span class="lay" title="依赖深度 dependency depth">L27</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <span class="mx">$(X, \mathcal{M})$</span> 上的符号测度。则存在 <span class="mx">$P, N \in \mathcal{M}$</span> 使</p><div class="mx mx-d">$$P \cup N = X, \quad  P \cap N = \emptyset, $$</div><p>其中 <strong><span class="mx">$P$</span> 是正集、<span class="mx">$N$</span> 是负集</strong>。</p><p>若 <span class="mx">$P', N'$</span> 是另一对这样的集合，则 <span class="mx">$P \triangle  P' = N \triangle  N'$</span> 是 <span class="mx">$\nu$</span>零集。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.signed-measure.html">符号测度</a> + <a href="../nodes/prop.positive-set-closure.html">正集的封闭性</a> <a class="pf" href="../proofs/imp.hahn.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.positive-negative-null.html">正集 / 负集 / 零集</a></p>
+</li>
+<li class="an" id="cor.ac-integral-continuity">
+  <div class="an-h"><span class="ty ty-corollary">推论<i lang="en"> Corollary</i></span><a class="an-name" href="../nodes/cor.ac-integral-continuity.html">积分的绝对连续性</a><span class="an-en" lang="en">Absolute continuity of the integral</span><code>cor.ac-integral-continuity</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$f \in L^1(\mu)$</span>。则</p><div class="mx mx-d">$$\forall\varepsilon &gt; 0, \exists\delta &gt; 0 : \mu(E) &lt; \delta \implies | \int_E f d\mu | &lt; \varepsilon$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.integral-gives-ac.html">积分给出绝对连续测度</a> <a class="pf" href="../proofs/imp.integral-ac-continuity.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.integrable.html">可积 / L¹</a> · <a href="../nodes/def.absolute-continuity.html">绝对连续</a></p>
+</li>
+<li class="an" id="prop.rn-chain-rule">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.rn-chain-rule.html">Radon–Nikodym 导数的链式法则</a><span class="an-en" lang="en">Chain rule for Radon–Nikodym derivatives</span><code>prop.rn-chain-rule</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <span class="mx">$\sigma$</span>有限符号测度、<span class="mx">$\mu$</span> 与 <span class="mx">$\lambda$</span> 是 <span class="mx">$\sigma$</span>有限测度，且</p><div class="mx mx-d">$$\nu \ll  \mu, \quad  \mu \ll  \lambda$$</div><p><strong>(a)</strong> 若 <span class="mx">$g \in L^1(\nu)$</span>，则 <span class="mx">$g \frac{d\nu}{d\mu} \in L^1(\mu)$</span>，且</p><div class="mx mx-d">$$\int g d\nu = \int g \frac{d\nu}{d\mu} d\mu$$</div><p><strong>(b)</strong> 此时 <span class="mx">$\nu \ll  \lambda$</span>，且<strong>链式法则</strong>成立：</p><div class="mx mx-d">$$\frac{d\nu}{d\lambda} = \frac{d\nu}{d\mu} \cdot \frac{d\mu}{d\lambda}\quad  (\lambda-\text{a.e.})$$</div></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/prop.integral-gives-ac.html">积分给出绝对连续测度</a> + <a href="../nodes/prop.integrals-equal-iff.html">何时两个函数积分处处相同</a> <a class="pf" href="../proofs/imp.rn-chain-rule.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.jordan-decomposition">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.jordan-decomposition.html">Jordan 分解定理</a><span class="an-en" lang="en">Jordan decomposition</span><code>thm.jordan-decomposition</code><span class="lay" title="依赖深度 dependency depth">L28</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是符号测度。则存在<strong>测度</strong> <span class="mx">$\mu_1, \mu_2$</span> 使</p><div class="mx mx-d">$$\nu = \mu_1 - \mu_2, \quad  \mu_1 \perp  \mu_2, $$</div><p>且其中<strong>至少一个是有限的</strong>。这样的分解是唯一的。</p><p>具体地，取 <span class="mx">$\nu$</span> 的一个 Hahn 分解 <span class="mx">$X = P \sqcup  N$</span>，令</p><div class="mx mx-d">$$\nu^+ := \nu(\cdot \cap P), \quad  \nu^- := -\nu(\cdot \cap N)$$</div><p>则 <span class="mx">$\nu = \nu^+ - \nu^-$</span> 且 <span class="mx">$\nu^+ \perp  \nu^-$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> <a class="pf" href="../proofs/imp.jordan.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.signed-measure.html">符号测度</a> · <a href="../nodes/def.mutually-singular.html">相互奇异</a></p>
+</li>
+<li class="an" id="prop.ac-and-variations">
+  <div class="an-h"><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a class="an-name" href="../nodes/prop.ac-and-variations.html">绝对连续与变差</a><span class="an-en" lang="en">Absolute continuity and variation</span><code>prop.ac-and-variations</code><span class="lay" title="依赖深度 dependency depth">L29</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\mu$</span> 是测度，<span class="mx">$\nu$</span> 是符号测度。则</p><div class="mx mx-d">$$\nu \ll  \mu \iff |\nu| \ll  \mu \iff \nu^+ \ll  \mu\ \wedge \ \nu^- \ll  \mu$$</div><p>并且：若同时有 <span class="mx">$\nu \perp  \mu$</span> 与 <span class="mx">$\nu \ll  \mu$</span>，则 <span class="mx">$\nu = 0$</span>。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/thm.jordan-decomposition.html">Jordan 分解定理</a> <a class="pf" href="../proofs/def-link.variations-ac.html" title="证明 · proof">⊢</a></p>
+  
+  
+</li>
+<li class="an" id="thm.lebesgue-radon-nikodym">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a><span class="an-en" lang="en">Radon-Nikodym theorem</span><code>thm.lebesgue-radon-nikodym</code><span class="lay" title="依赖深度 dependency depth">L30</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>符号测度、<span class="mx">$\mu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>正测度，都在 <span class="mx">$(X, \mathcal{M})$</span> 上。则存在<strong>唯一</strong>的一对 <span class="mx">$\sigma$</span>有限符号测度 <span class="mx">$\lambda$</span>、<span class="mx">$\rho$</span> 使</p><div class="mx mx-d">$$\lambda \perp  \mu, \quad  \rho \ll  \mu, \quad  \nu = \lambda + \rho$$</div><p>且 <span class="mx">$\rho$</span> 可以写成积分：存在广义 <span class="mx">$\mu$</span>可积函数 <span class="mx">$f$</span> 使</p><div class="mx mx-d">$$d\rho = f d\mu$$</div><p>任何两个这样的 <span class="mx">$f$</span> 都在 <span class="mx">$\mu -\text{a.e.}$</span> 意义下相等。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/lem.singular-or-lower-bound.html">要么奇异、要么有下界</a> + <a href="../nodes/thm.mct.html">单调收敛定理</a> + <a href="../nodes/prop.ac-and-variations.html">绝对连续与变差</a> <a class="pf" href="../proofs/imp.lebesgue-rn.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.absolute-continuity.html">绝对连续</a> · <a href="../nodes/def.mutually-singular.html">相互奇异</a></p>
+</li>
+<li class="an" id="thm.rn-complex">
+  <div class="an-h"><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a class="an-name" href="../nodes/thm.rn-complex.html">复测度的 Radon–Nikodym</a><span class="an-en" lang="en">Radon–Nikodym for complex measures</span><code>thm.rn-complex</code><span class="lay" title="依赖深度 dependency depth">L31</span></div>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是复测度、<span class="mx">$\mu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>测度。则存在复测度 <span class="mx">$\lambda$</span> 与 <span class="mx">$f \in L^1(\mu)$</span> 使</p><div class="mx mx-d">$$d\nu = d\lambda + f d\mu, \quad  \lambda \perp  \mu, $$</div><p>且在 a.e. 意义下唯一。</p></div>
+  <p class="an-rel"><b>由 · from</b> <a href="../nodes/def.complex-measure.html">复测度</a> + <a href="../nodes/def.signed-measure.html">符号测度</a> + <a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> + <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <a class="pf" href="../proofs/imp.rn-complex.html" title="证明 · proof">⊢</a></p>
+  
+  <p class="an-rel"><b>用到定义 · uses</b> <a href="../nodes/def.complex-measure.html">复测度</a> · <a href="../nodes/def.integrable.html">可积 / L¹</a></p>
+</li>
+</ol>
+<section class="pf-sec" id="proofs"><h2>本星团的推导 · Derivations in this cluster <span class="n">10</span></h2>
+<ul class="pf-list">
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.hahn.html">imp.hahn</a> <span class="pf-rel"><a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">+</span> <a href="../nodes/prop.positive-set-closure.html">正集的封闭性</a> <span class="op">⟹</span> <a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.jordan.html">imp.jordan</a> <span class="pf-rel"><a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="op">⟹</span> <a href="../nodes/thm.jordan-decomposition.html">Jordan 分解定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.ac-epsilon-delta.html">imp.ac-epsilon-delta</a> <span class="pf-rel"><a href="../nodes/def.absolute-continuity.html">绝对连续</a> <span class="op">⟹</span> <a href="../nodes/thm.ac-epsilon-delta.html">绝对连续的 ε–δ 刻画</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.lebesgue-rn.html">imp.lebesgue-rn</a> <span class="pf-rel"><a href="../nodes/lem.singular-or-lower-bound.html">要么奇异、要么有下界</a> <span class="op">+</span> <a href="../nodes/thm.mct.html">单调收敛定理</a> <span class="op">+</span> <a href="../nodes/prop.ac-and-variations.html">绝对连续与变差</a> <span class="op">⟹</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rn-chain-rule.html">imp.rn-chain-rule</a> <span class="pf-rel"><a href="../nodes/prop.integral-gives-ac.html">积分给出绝对连续测度</a> <span class="op">+</span> <a href="../nodes/prop.integrals-equal-iff.html">何时两个函数积分处处相同</a> <span class="op">⟹</span> <a href="../nodes/prop.rn-chain-rule.html">Radon–Nikodym 导数的链式法则</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.integral-ac-continuity.html">imp.integral-ac-continuity</a> <span class="pf-rel"><a href="../nodes/prop.integral-gives-ac.html">积分给出绝对连续测度</a> <span class="op">⟹</span> <a href="../nodes/cor.ac-integral-continuity.html">积分的绝对连续性</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/def-link.variations-ac.html">def-link.variations-ac</a> <span class="pf-rel"><a href="../nodes/thm.jordan-decomposition.html">Jordan 分解定理</a> <span class="op">⟹</span> <a href="../nodes/prop.ac-and-variations.html">绝对连续与变差</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rn-inverse.html">imp.rn-inverse</a> <span class="pf-rel"><a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> <span class="op">+</span> <a href="../nodes/def.absolute-continuity.html">绝对连续</a> <span class="op">⟹</span> <a href="../nodes/cor.rn-inverse.html">互为绝对连续时导数互逆</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.total-variation-basics.html">imp.total-variation-basics</a> <span class="pf-rel"><a href="../nodes/def.measure.html">测度</a> <span class="op">+</span> <a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">+</span> <a href="../nodes/def.complex-measure.html">复测度</a> <span class="op">+</span> <a href="../nodes/thm.simple-approximation.html">简单函数逼近</a> <span class="op">⟹</span> <a href="../nodes/prop.total-variation-basics.html">全变差的基本性质</a></span></li>
+<li data-kind="implication"><a class="pf-id" href="../proofs/imp.rn-complex.html">imp.rn-complex</a> <span class="pf-rel"><a href="../nodes/def.complex-measure.html">复测度</a> <span class="op">+</span> <a href="../nodes/def.signed-measure.html">符号测度</a> <span class="op">+</span> <a href="../nodes/thm.hahn-decomposition.html">Hahn 分解定理</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/thm.rn-complex.html">复测度的 Radon–Nikodym</a></span></li>
+</ul></section>
+<nav class="at-pn"><a href="analysis.product.html">← 乘积测度与 Fubini</a><a href="./">目录 Atlas</a><a href="analysis.differentiation.html">微分定理 →</a></nav>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

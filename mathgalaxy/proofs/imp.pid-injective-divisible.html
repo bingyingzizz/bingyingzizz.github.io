@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baer 判据 + 主理想 内射即除 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：内射的理想判据 + 可除群 + Z-模就是阿贝尔群 ⟹ 内射等价于可除。（可除 ⟹ 内射） 用 Baer 判据。设 J ⊆ R 是理想， f : J → I 。主理想整环里 J = (a) 。 a = 0 ： J = 0 ，取 x = 0 即可； a ≠ 0 ：记 y := f(a…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.pid-injective-divisible.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/hom.injective.html#proofs">内射模与可除群</a><span class="sep">›</span><span aria-current="page">imp.pid-injective-divisible</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.pid-injective-divisible</code></p>
+  <h1>Baer 判据 + 主理想 <span class="mx">$\implies$</span> 内射即除</h1>
+  <p class="pf-rel big"><a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> <span class="op">+</span> <a href="../nodes/def.divisible-group.html">可除群</a> <span class="op">+</span> <a href="../nodes/prop.zmod-is-ab.html">Z-模就是阿贝尔群</a> <span class="op">⟹</span> <a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.baer-criterion.html">内射的理想判据</a> <span class="an-en" lang="en">Baer's Criterion</span> <code>thm.baer-criterion</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是含幺环，<span class="mx">$I$</span> 是左 <span class="mx">$R$</span>-模。则 <span class="mx">$I$</span> <strong>内射</strong>当且仅当：对每个<strong>左理想</strong> <span class="mx">$J \subseteq R$</span> 与每个 <span class="mx">$R$</span>-线性映射 <span class="mx">$f : J \to I$</span>，都存在 <span class="mx">$x \in I$</span> 使</p><div class="mx mx-d">$$f(a) = a x \qquad (\forall a \in J),$$</div><p>即 <span class="mx">$f$</span> 总能延拓成 <span class="mx">$R \to I$</span>、<span class="mx">$1 \mapsto x$</span>。</p><p>也就是说：检验内射性时，「<span class="mx">$A \rightarrowtail B$</span>」可以只取「理想含入 <span class="mx">$J \rightarrowtail R$</span>」。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.divisible-group.html">可除群</a> <span class="an-en" lang="en">Divisible Group</span> <code>def.divisible-group</code>
+  <div class="an-stm"><p>阿贝尔群 <span class="mx">$D$</span> 叫<strong>可除的</strong>（divisible），如果对每个 <span class="mx">$d \in D$</span> 与每个 <span class="mx">$0 \ne n \in \mathbb{Z}$</span>，方程</p><div class="mx mx-d">$$n x = d$$</div><p>在 <span class="mx">$D$</span> 中有解；等价地：乘法映射 <span class="mx">$n \cdot : D \to D$</span> 对每个 <span class="mx">$n \ne 0$</span> 都<strong>满射</strong>。</p><p><span class="mx">$\mathbb{Z}$</span>-模就是阿贝尔群（<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="#" title="prop.zmod-is-ab">Z-模就是阿贝尔群</a>），所以「可除群」正是「可除 <span class="mx">$\mathbb{Z}$</span>-模」，它也可以对任意环上的模照搬定义（把 <span class="mx">$\mathbb{Z}$</span> 换成 <span class="mx">$R$</span>、<span class="mx">$n$</span> 换成非零因子）。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.zmod-is-ab.html">Z-模就是阿贝尔群</a> <span class="an-en" lang="en">Z-Modules Are Abelian Groups</span> <code>prop.zmod-is-ab</code>
+  <div class="an-stm"><p><span class="mx">$\mathbb{Z}\text{-}\mathbf{Mod} \cong \mathbf{Ab}$</span>（范畴<strong>同构</strong>）；<span class="mx">$\mathbb{Z}\text{-}\mathbf{Alg} \cong \mathbf{Rng}$</span>；</p><p>更一般地 <span class="mx">$k\text{-}\mathbf{Alg} \simeq k\backslash\mathbf{Rng}$</span> 的全子范畴（要求 <span class="mx">$k$</span> 的像落在中心里）。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.pid-injective-divisible.html">内射等价于可除</a> <span class="an-en" lang="en">Injective and Divisible Modules over a PID</span> <code>thm.pid-injective-divisible</code>
+  <div class="an-stm"><p>设 <span class="mx">$R$</span> 是<strong>主理想整环</strong>（例如 <span class="mx">$\mathbb{Z}$</span> 或 <span class="mx">$k[x]$</span>），<span class="mx">$M$</span> 是 <span class="mx">$R$</span>-模。则 <span class="mx">$M$</span> 内射，当且仅当 <span class="mx">$M$</span> <strong>可除</strong>，即</p><div class="mx mx-d">$$\forall a \ne 0,\ \forall y \in M,\ \exists x \in M, \qquad a x = y .$$</div><p>特别地：<span class="mx">$\mathbb{Z}$</span>-模内射当且仅当它是可除群。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>（可除 <span class="mx">$\implies$</span> 内射）</strong> 用 Baer 判据。设 <span class="mx">$J \subseteq R$</span> 是理想，<span class="mx">$f : J \to I$</span>。主理想整环里 <span class="mx">$J = (a)$</span>。</p><ul><li><span class="mx">$a = 0$</span>：<span class="mx">$J = 0$</span>，取 <span class="mx">$x = 0$</span> 即可；</li><li><span class="mx">$a \ne 0$</span>：记 <span class="mx">$y := f(a)$</span>，由可除性取 <span class="mx">$x \in I$</span> 使 <span class="mx">$a x = y$</span>。于是对 <span class="mx">$r a \in J$</span>：<span class="mx">$f(r a) = r f(a) = r a x = (r a) x$</span> ✓，即 <span class="mx">$f$</span> 就是「乘 <span class="mx">$x$</span>」。</li></ul><p>故延拓总存在，<span class="mx">$I$</span> 内射 ✓。</p><p><strong>（内射 <span class="mx">$\implies$</span> 可除）</strong> 设 <span class="mx">$a \ne 0$</span>、<span class="mx">$y \in I$</span>。把 Baer 判据用在理想 <span class="mx">$(a)$</span> 与映射 <span class="mx">$a \mapsto y$</span> 上，得 <span class="mx">$x \in I$</span> 使 <span class="mx">$a x = y$</span> ✓。</p><p><span class="mx">$\mathbb{Z}$</span> 是主理想整环，而 <span class="mx">$\mathbb{Z}$</span>-模即阿贝尔群（<a class="pn-xlink" data-xlink="prop.zmod-is-ab" href="#" title="prop.zmod-is-ab">Z-模就是阿贝尔群</a>），故「内射『<span class="mx">$\mathbb{Z}$</span>-模』」与「可除群」是同一件事 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>这条把范畴条件彻底翻译成群论条件，是 §「内射模」整条链的落点：从此内射性可以用<strong>除法</strong>来检查。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.pid-injective-divisible">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.pid-injective-divisible.html#e-imp.pid-injective-divisible">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/hom.injective.html#proofs">内射模与可除群 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.pid-injective-divisible.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

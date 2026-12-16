@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.discrete-iff-constant · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：凝聚态集 + 拓扑空间上的常层就是离散空间的层 ⟹ 离散即常。证明。 (1) ⟺ (2)：离散空间 E 给出的凝聚态集取值是 underlineE(S) = C(S, E) ，也就是「 S 上的局部常值 E -值映射」✓；而常层 widetildeE 的取值按定义正是局部常值映射…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.discrete-iff-constant.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/cond.set.html#proofs">凝聚态集</a><span class="sep">›</span><span aria-current="page">imp.discrete-iff-constant</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.discrete-iff-constant</code> · <span class="sk">skeleton</span></p>
+  <h1><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/prop.constant-sheaf-top.html">拓扑空间上的常层就是离散空间的层</a> <span class="op">⟹</span> <a href="../nodes/prop.discrete-iff-constant.html">离散即常</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="op">+</span> <a href="../nodes/prop.constant-sheaf-top.html">拓扑空间上的常层就是离散空间的层</a> <span class="op">⟹</span> <a href="../nodes/prop.discrete-iff-constant.html">离散即常</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.condensed-set.html">凝聚态集</a> <span class="an-en" lang="en">Condensed set</span> <code>def.condensed-set</code>
+  <div class="an-stm"><p><strong>凝聚态集</strong>是 <span class="mx">$\mathbf{CHaus}$</span> 上的（集合值）<strong>层</strong>。其范畴记</p><div class="mx mx-d">$$\mathrm{Cond} \;:=\; \widehat{\mathbf{CHaus}}$$</div><p>这里 <span class="mx">$\mathbf{CHaus}$</span> 配的是它的<strong>预标准拓扑</strong>。</p></div></li><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.constant-sheaf-top.html">拓扑空间上的常层就是离散空间的层</a> <span class="an-en" lang="en">The Constant Sheaf on a Topological Space</span> <code>prop.constant-sheaf-top</code>
+  <div class="an-stm"><p>设 <span class="mx">$E$</span> 是集合。则 <span class="mx">$\mathbf{Top}$</span> 上的<strong>常层</strong>就是<strong>离散空间</strong> <span class="mx">$E$</span> 所给出的层：</p><div class="mx mx-d">$$\widetilde{E}_{\mathbf{Top}} \;\cong\; \underline{E^{\mathrm{disc}}},$$</div><p>并且 <span class="mx">$\widetilde{E}_{\mathbf{Top}}(X) = E$</span> <span class="mx">$\iff$</span> <span class="mx">$X$</span> <strong>连通</strong>。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.discrete-iff-constant.html">离散即常</a> <span class="an-en" lang="en">Discrete, Constant and Quotients of Compact Hausdorff Spaces</span> <code>prop.discrete-iff-constant</code>
+  <div class="an-stm"><p>对凝聚态集 <span class="mx">$X$</span>，三条等价：</p><ol><li value="1"><span class="mx">$X$</span> 是<strong>离散的</strong>：存在离散拓扑空间 <span class="mx">$E$</span> 使 <span class="mx">$X \cong \underline{E}$</span>；</li><li value="2"><span class="mx">$X$</span> 是<strong>常的</strong>：存在集合 <span class="mx">$E$</span> 使 <span class="mx">$X \cong \widetilde{E}$</span>（常层）；</li><li value="3">对任何紧 Hausdorff 空间 <span class="mx">$S$</span>，</li></ol><div class="mx mx-d">$$X(S) \;\cong\; \varprojlim_{S \twoheadrightarrow S'} X(S'),$$</div><p>其中 <span class="mx">$S'$</span> 跑遍 <span class="mx">$S$</span> 的<strong>离散商</strong>。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> (1)<span class="mx">$\iff$</span>(2)：离散空间 <span class="mx">$E$</span> 给出的凝聚态集取值是 <span class="mx">$\underline{E}(S) = C(S, E)$</span>，也就是「<span class="mx">$S$</span> 上的局部常值 <span class="mx">$E$</span>-值映射」✓；而常层 <span class="mx">$\widetilde{E}$</span> 的取值按定义正是局部常值映射 ✓ —— 两个函子一致 ✓（见「拓扑空间上的常层就是离散空间的层」）。</p><p>(2)<span class="mx">$\iff$</span>(3)：局部常值映射只依赖 <span class="mx">$S$</span> 的连通块结构，而这正是「沿 <span class="mx">$S$</span> 的离散商取投影极限」读出来的信息 ✓；反过来若 <span class="mx">$X(S) = \varprojlim_{S \twoheadrightarrow S'}X(S')$</span>，则 <span class="mx">$X$</span> 只看得见离散商，等价于常 ✓。∎</p></div></section>
+<section class="sec notes"><h2>说明 · Note</h2><p>骨架：<span class="mx">$X(S)\to\varprojlim_{S\twoheadrightarrow S'}X(S')$</span> 的满射性（离散商系统的共尾性）未证；(2)<span class="mx">$\iff$</span>(3) 只给口号，未展开。</p></section>
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.discrete-iff-constant">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.discrete-iff-constant.html#e-imp.discrete-iff-constant">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/cond.set.html#proofs">凝聚态集 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.discrete-iff-constant.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

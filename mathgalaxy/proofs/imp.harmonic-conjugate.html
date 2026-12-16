@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>调和 + Cauchy–Riemann 局部是全纯函数的实部 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：调和函数 + Cauchy–Riemann 方程 ⟹ 调和函数的共轭。第一步：造 1-形式。 令 ω := -uy dx + ux dy. 它是闭的： dω = ( (∂ ux)/(∂ x) + (∂ uy)/(∂ y) )dx ∧ dy = Δ u dx ∧ dy = 0 。 第…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.harmonic-conjugate.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.harmonic.html#proofs">调和函数</a><span class="sep">›</span><span aria-current="page">imp.harmonic-conjugate</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.harmonic-conjugate</code></p>
+  <h1>调和 + Cauchy–Riemann <span class="mx">$\implies$</span> 局部是全纯函数的实部</h1>
+  <p class="pf-rel big"><a href="../nodes/def.harmonic.html">调和函数</a> <span class="op">+</span> <a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="op">⟹</span> <a href="../nodes/thm.harmonic-conjugate.html">调和函数的共轭</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">2</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.harmonic.html">调和函数</a> <span class="an-en" lang="en">Harmonic function</span> <code>def.harmonic</code>
+  <div class="an-stm"><p><strong>白话</strong>：二阶偏导连续、并且满足 Laplace 方程 <span class="mx">$\Delta u = 0$</span> 的实值函数。通俗说就是「处处不会比周围更凸也不会更凹」的函数。</p><p>设 <span class="mx">$\Omega \subset \mathbb{R}^2 \cong \mathbb{C}$</span> 是区域，<span class="mx">$u: \Omega \to \mathbb{R}$</span> 属于 <span class="mx">$C^2$</span>。若</p><div class="mx mx-d">$$\Delta u := \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0$$</div><p>在 <span class="mx">$\Omega$</span> 上处处成立，称 <span class="mx">$u$</span> 是 <span class="mx">$\Omega$</span> 上的<strong>调和函数</strong>。</p><p>等价的刻画（局部）：<span class="mx">$u$</span> 是某个全纯函数的实部（圆盘上总可以，单连通区域上也可以，见「调和函数的共轭」那条）。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.cauchy-riemann.html">Cauchy–Riemann 方程</a> <span class="an-en" lang="en">Cauchy–Riemann Equations</span> <code>thm.cauchy-riemann</code>
+  <div class="an-stm"><p><strong>白话</strong>：<span class="mx">$f = u + iv$</span> 复可微，当且仅当它实可微、且两个偏导满足一对很具体的方程 —— 「二维的极限条件」被两个一维方程完全替代。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.harmonic-conjugate.html">调和函数的共轭</a> <span class="an-en" lang="en">Harmonic conjugate</span> <code>thm.harmonic-conjugate</code>
+  <div class="an-stm"><p><strong>白话</strong>：在单连通区域上，每个调和函数都是某个全纯函数的实部 —— 那个虚部叫它的「共轭调和函数」，只差一个常数。</p><p>设 <span class="mx">$\Omega$</span> 是<strong>单连通</strong>区域，<span class="mx">$u$</span> 在 <span class="mx">$\Omega$</span> 上调和。则存在 <span class="mx">$\Omega$</span> 上的全纯函数 <span class="mx">$f$</span>，使</p><div class="mx mx-d">$$\operatorname{Re} f = u.$$</div><p>并且 <span class="mx">$v$</span>（<strong>共轭调和函数</strong>，满足 <span class="mx">$v_x = -u_y$</span>、<span class="mx">$v_y = u_x$</span>）在相差一个<strong>实</strong>常数的意义下唯一 —— 等价地，<span class="mx">$f = u + iv$</span> 在相差一个<strong>纯虚</strong>常数的意义下唯一。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第一步：造 1-形式。</strong> 令</p><div class="mx mx-d">$$\omega := -u_y\,\mathrm{d}x + u_x\,\mathrm{d}y.$$</div><p>它是<strong>闭</strong>的：<span class="mx">$\mathrm{d}\omega = \left( \dfrac{\partial u_x}{\partial x} + \dfrac{\partial u_y}{\partial y} \right)\mathrm{d}x \wedge \mathrm{d}y = \Delta u\,\mathrm{d}x \wedge \mathrm{d}y = 0$</span>。</p><p><strong>第二步：单连通给出原函数。</strong> 闭 1-形式在单连通区域上恰当，故存在 <span class="mx">$v \in C^1(\Omega)$</span> 使 <span class="mx">$\mathrm{d}v = \omega$</span>，也就是</p><div class="mx mx-d">$$v_x = -u_y, \qquad v_y = u_x.$$</div><p><strong>第三步：验证 Cauchy–Riemann。</strong> 这两式正是 <span class="mx">$u_x = v_y$</span>、<span class="mx">$u_y = -v_x$</span>。<span class="mx">$u, v \in C^1$</span>，故 <span class="mx">$f := u + iv$</span> 在 <span class="mx">$\Omega$</span> 上全纯，且 <span class="mx">$\operatorname{Re} f = u$</span>。</p><p><strong>第四步：唯一性。</strong> 若 <span class="mx">$\operatorname{Re} f_1 = \operatorname{Re} f_2 = u$</span>，令 <span class="mx">$g = f_1 - f_2 = i w$</span>（<span class="mx">$w$</span> 为实值函数）。</p><p>对 <span class="mx">$(0, w)$</span> 用 Cauchy–Riemann 方程：<span class="mx">$0 = w_y$</span> 与 <span class="mx">$0 = -w_x$</span>，故 <span class="mx">$w$</span> 是常数，<span class="mx">$g$</span> 是纯虚常数。</p><p><strong>第五步：单连通不能去掉。</strong> <span class="mx">$u(z) = \ln|z|$</span> 在 <span class="mx">$\mathbb{C}^{\times}$</span> 上调和，但它不是任何单值全纯函数的实部 —— 那需要 <span class="mx">$\operatorname{Log}$</span>，而 <span class="mx">$\operatorname{Log}$</span> 多值。</p><p>等价地：<span class="mx">$\oint_{|z| = 1} \omega = 2\pi \ne 0$</span>，闭形式在这里不恰当。</p><p><span class="mx">$\blacksquare$</span></p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.harmonic-conjugate">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.harmonic-conjugate.html#e-imp.harmonic-conjugate">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.harmonic.html#proofs">调和函数 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.harmonic-conjugate.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

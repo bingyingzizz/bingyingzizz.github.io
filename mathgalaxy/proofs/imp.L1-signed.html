@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>imp.L1-signed · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：Radon–Nikodym 导数与 Lebesgue 分解 + 可积 / L¹ + Lebesgue–Radon–Nikodym 定理 ⟹ L¹(ν) 与全变差。证明。 (a) 因为 |ν|(E) = 0 ⟹ ν(E) = 0 （由 (a) 式 |ν(E)| ≤ |ν|(E) ）…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.L1-signed.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/analysis.differentiation.html#proofs">微分定理</a><span class="sep">›</span><span aria-current="page">imp.L1-signed</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.L1-signed</code></p>
+  <h1><a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> <span class="op">+</span> <a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.L1-signed.html">L¹(ν) 与全变差</a></h1>
+  <p class="pf-rel big"><a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> <span class="op">+</span> <a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="op">+</span> <a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="op">⟹</span> <a href="../nodes/prop.L1-signed.html">L¹(ν) 与全变差</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.rn-derivative.html">Radon–Nikodym 导数与 Lebesgue 分解</a> <span class="an-en" lang="en">Radon-Nikodym derivative</span> <code>def.rn-derivative</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu \ll  \mu$</span>（都是 <span class="mx">$\sigma$</span>有限的）。取定理里的 <span class="mx">$f$</span>，称</p><div class="mx mx-d">$$f = \frac{d\nu}{d\mu}$$</div><p>为 <span class="mx">$\nu$</span> 关于 <span class="mx">$\mu$</span> 的 <strong>Radon–Nikodym 导数</strong>（注意它定义在「<span class="mx">$\mu$</span>本质相同的函数类」上，不是单个函数）。</p><p>一般的分解 <span class="mx">$\nu = \lambda + \rho$</span>（<span class="mx">$\lambda \perp  \mu$</span>，<span class="mx">$\rho \ll  \mu$</span>）称为 <span class="mx">$\nu$</span> 关于 <span class="mx">$\mu$</span> 的 <strong>Lebesgue 分解</strong>。</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.integrable.html">可积 / L¹</a> <span class="an-en" lang="en">Integrable</span> <code>def.integrable</code>
+  <div class="an-stm"><p>实值可测 <span class="mx">$f$</span> <strong>可积</strong>，当且仅当 <span class="mx">$\int f^+ &lt; \infty$</span> 且 <span class="mx">$\int f^- &lt; \infty$</span>。等价地，<span class="mx">$f$</span> 可积当且仅当 <span class="mx">$|f|$</span> 的积分有限：</p><p><span class="mx">$f$</span> <strong>可积</strong> <span class="mx">$\iff \int |f| d\mu &lt; \infty$</span></p><p>复值可测 <span class="mx">$f$</span> 可积，当且仅当 <span class="mx">$\int |f| d\mu &lt; \infty$</span>。可积函数全体记作 <span class="mx">$L^1$</span>。</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.lebesgue-radon-nikodym.html">Lebesgue–Radon–Nikodym 定理</a> <span class="an-en" lang="en">Radon-Nikodym theorem</span> <code>thm.lebesgue-radon-nikodym</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>符号测度、<span class="mx">$\mu$</span> 是 <strong><span class="mx">$\sigma$</span>有限</strong>正测度，都在 <span class="mx">$(X, \mathcal{M})$</span> 上。则存在<strong>唯一</strong>的一对 <span class="mx">$\sigma$</span>有限符号测度 <span class="mx">$\lambda$</span>、<span class="mx">$\rho$</span> 使</p><div class="mx mx-d">$$\lambda \perp  \mu, \quad  \rho \ll  \mu, \quad  \nu = \lambda + \rho$$</div><p>且 <span class="mx">$\rho$</span> 可以写成积分：存在广义 <span class="mx">$\mu$</span>可积函数 <span class="mx">$f$</span> 使</p><div class="mx mx-d">$$d\rho = f d\mu$$</div><p>任何两个这样的 <span class="mx">$f$</span> 都在 <span class="mx">$\mu -\text{a.e.}$</span> 意义下相等。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-proposition">命题<i lang="en"> Proposition</i></span><a href="../nodes/prop.L1-signed.html">L¹(ν) 与全变差</a> <span class="an-en" lang="en">L1 of a signed measure and total variation</span> <code>prop.L1-signed</code>
+  <div class="an-stm"><p>设 <span class="mx">$\nu$</span> 是符号测度或复测度。</p><p><strong>(a)</strong> <span class="mx">$\nu \ll  |\nu|$</span>，并且</p><div class="mx mx-d">$$| d\nu / d|\nu| | = 1\quad  |\nu|-\text{a.e.}$$</div><p><strong>(b)</strong> 定义 <span class="mx">$L^1(\nu) := L^1(|\nu|)$</span>。若 <span class="mx">$f \in L^1(\nu)$</span>，则</p><div class="mx mx-d">$$| \int f d\nu | \le \int |f| d|\nu|$$</div><p><strong>(c)</strong> <span class="mx">$|\nu_1 + \nu_2| \le |\nu_1| + |\nu_2|$</span>（即全变差满足三角不等式）。</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>证明。</strong> <strong>(a)</strong> 因为 <span class="mx">$|\nu|(E) = 0 \implies \nu(E) = 0$</span>（由 (a) 式 <span class="mx">$|\nu(E)| \le |\nu|(E)$</span>），所以 <span class="mx">$\nu \ll |\nu|$</span>，由 Radon–Nikodym 取 <span class="mx">$g := \frac{d\nu}{d|\nu|}$</span> ✓。</p><p>由全变差的定义，<span class="mx">$|\nu|(E) = \int_{E} |g|\,\mathrm{d}|\nu|$</span>；而 <span class="mx">$|\nu|(E) = \int_{E} 1\,\mathrm{d}|\nu|$</span>。两者对一切 <span class="mx">$E$</span> 相等，故 <span class="mx">$|g| = 1$</span> 于 <span class="mx">$|\nu|$</span>-a.e. ✓（用 Radon–Nikodym 的唯一性，不引用 (b)）。 <strong>(b)</strong> 定义 <span class="mx">$L^{1}(\nu) := L^{1}(|\nu|)$</span>（右边是普通 <span class="mx">$L^{1}$</span> 空间）。对 <span class="mx">$f \in L^{1}(\nu)$</span>，<span class="mx">$\int f\,\mathrm{d}\nu = \int f g\,\mathrm{d}|\nu|$</span>，于是</p><div class="mx mx-d">$$\Bigl|\int f\,\mathrm{d}\nu\Bigr| = \Bigl|\int fg\,\mathrm{d}|\nu|\Bigr| \le \int|fg|\,\mathrm{d}|\nu| = \int|f|\,\mathrm{d}|\nu|$$</div><p>（中间用积分的绝对值不等式，最后一步用 <span class="mx">$|g| = 1$</span>）✓。 <strong>(c)</strong> 取公共基准 <span class="mx">$\rho := |\nu_{1}| + |\nu_{2}|$</span>，写 <span class="mx">$d\nu_{k} = f_{k}\,\mathrm{d}\rho$</span>（<span class="mx">$|f_{k}| = \frac{d|\nu_{k}|}{d\rho}$</span>）。由 (a)：</p><div class="mx mx-d">$$|\nu_{1}+\nu_{2}|(E) = \int_{E}|f_{1}+f_{2}|\,\mathrm{d}\rho \le \int_{E}|f_{1}|\,\mathrm{d}\rho + \int_{E}|f_{2}|\,\mathrm{d}\rho = |\nu_{1}|(E) + |\nu_{2}|(E) \;✓$$</div><p>即全变差满足<strong>三角不等式</strong>，于是 <span class="mx">$\nu \mapsto |\nu|(X)$</span> 是测度空间上的<strong>范数</strong> ✓。∎</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.L1-signed">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/prop.L1-signed.html#e-imp.L1-signed">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/analysis.differentiation.html#proofs">微分定理 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.L1-signed.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>

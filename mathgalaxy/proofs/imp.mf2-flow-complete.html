@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>局部存在 紧性 有限端点必逃逸，紧流形上处处完备 · 证明 · 数学星图 MathGalaxy</title>
+<meta name="description" content="推出（implication）：流 + 局部流 + 紧 ⟹ 流完备性。第 1 条（区间是开的）。 设 γ : J → M 极大， t0 ∈ J 。 由 thm.flow-local， γ(t0) 附近有局部流 φ （时间 ε 0 ）； 把它与 γ 在 γ(t0) 处接起来，得解在 (t0-ε,t0+ε) 上存在。…">
+<link rel="canonical" href="https://bingyingzizz.github.io/mathgalaxy/proofs/imp.mf2-flow-complete.html">
+<meta name="theme-color" content="#0b0e14">
+<link rel="stylesheet" href="../../assets/katex.min.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/node.css">
+<script src="../../assets/katex.min.js" defer></script><script src="../../assets/mathrender.js" defer></script>
+</head>
+<body class="atlas-page">
+<nav class="crumb crumb-top" aria-label="Breadcrumb">
+  <span class="crumb-path"><a href="../">数学星图</a><span class="sep">›</span><a href="./">证明</a><span class="sep">›</span><a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构</a><span class="sep">›</span><span aria-current="page">imp.mf2-flow-complete</span></span>
+  <a class="crumb-map" href="../">打开星图 · Open map ↗</a>
+</nav>
+<main class="wrap">
+<header class="at-head pf-head" data-kind="implication">
+  <p class="eyebrow"><span class="kb">推出</span> <span lang="en">implication</span> · <code>imp.mf2-flow-complete</code></p>
+  <h1>局部存在 <span class="mx">$+$</span> 紧性 <span class="mx">$\implies$</span> 有限端点必逃逸，紧流形上处处完备</h1>
+  <p class="pf-rel big"><a href="../nodes/def.flow.html">流</a> <span class="op">+</span> <a href="../nodes/thm.flow-local.html">局部流</a> <span class="op">+</span> <a href="../nodes/def.compact.html">紧</a> <span class="op">⟹</span> <a href="../nodes/thm.flow-complete.html">流完备性</a></p>
+  <p class="at-note">多前提推出：下面<strong>全部</strong>前提合起来推出结论（不是各自单独推出）。 Multi-premise implication: <strong>all</strong> premises below together imply the conclusion.</p>
+</header>
+<section class="sec"><h2>前提 · Premises <span class="n">3</span></h2><ul class="pf-nodes"><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.flow.html">流</a> <span class="an-en" lang="en">Flow</span> <code>def.flow</code>
+  <div class="an-stm"><p><strong>白话</strong>：向量场给每点一个「该往哪走」，沿着走得出的曲线叫积分曲线；把「从 <span class="mx">$p$</span> 出发走 <span class="mx">$t$</span> 时间到哪」记成 <span class="mx">$\varphi_{t}(p)$</span>，这一族映射就是流。它是向量场的「解」。</p><p class="more">…</p></div></li><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.flow-local.html">局部流</a> <span class="an-en" lang="en">Existence of a local flow</span> <code>thm.flow-local</code>
+  <div class="an-stm"><p><strong>白话</strong>：向量场的积分曲线在局部一定存在、一定唯一，而且这一族解光滑地依赖起点与时间 —— 也就是说，局部一定有流。</p><p class="more">…</p></div></li><li><span class="ty ty-definition">定义<i lang="en"> Definition</i></span><a href="../nodes/def.compact.html">紧</a> <span class="an-en" lang="en">Compact</span> <code>def.compact</code>
+  <div class="an-stm"><p>设 <span class="mx">$X$</span> 是<strong>拓扑空间</strong>。<span class="mx">$X$</span> <strong>紧</strong>，当且仅当它的每个<strong>开覆盖</strong>都有有限子覆盖：若族 <span class="mx">$\{U_{i}\}_{i \in I}$</span> 满足「每个 <span class="mx">$U_{i}$</span> 都是开集」且 <span class="mx">$X = \bigcup_{i \in I} U_{i}$</span>，则存在有限个下标使</p><div class="mx mx-d">$$X = \bigcup_{k=1}^{n} U_{i_{k}}.$$</div><p>子集 <span class="mx">$K \subseteq X$</span> 叫<strong>紧集</strong>，如果 <span class="mx">$K$</span> 配子空间拓扑后是紧空间。</p></div></li></ul></section>
+<section class="sec"><h2>结论 · Conclusion</h2><ul class="pf-nodes"><li><span class="ty ty-theorem">定理<i lang="en"> Theorem</i></span><a href="../nodes/thm.flow-complete.html">流完备性</a> <span class="an-en" lang="en">Completeness of flows</span> <code>thm.flow-complete</code>
+  <div class="an-stm"><p><strong>白话</strong>：一条积分曲线走不下去，只可能是「跑向无穷远」，不会是「走到时间的尽头」；于是在紧流形上没有地方可逃，每个向量场都完备。</p><p class="more">…</p></div></li></ul></section>
+<section class="sec statement"><h2>证明 · Proof</h2><div class="proof"><p><strong>第 1 条（区间是开的）。</strong> 设 <span class="mx">$\gamma : J \to M$</span> 极大，<span class="mx">$t_{0} \in J$</span>。</p><p>由 <a class="pn-xlink" data-xlink="thm.flow-local" href="#" title="thm.flow-local">局部流</a>，<span class="mx">$\gamma(t_{0})$</span> 附近有局部流 <span class="mx">$\varphi$</span>（时间 <span class="mx">$\varepsilon &gt; 0$</span>）；</p><p>把它与 <span class="mx">$\gamma$</span> 在 <span class="mx">$\gamma(t_{0})$</span> 处接起来，得解在 <span class="mx">$(t_{0}-\varepsilon,t_{0}+\varepsilon)$</span> 上存在。</p><p>故「可延拓」的点集在 <span class="mx">$J$</span> 中开，而 <span class="mx">$J$</span> 是极大区间 —— 于是 <span class="mx">$J$</span> 是开区间。</p><p><strong>第 2 条（逃逸引理）。</strong> 反设存在紧集 <span class="mx">$K$</span> 与 <span class="mx">$t_{1} &lt; b_{q}$</span> 使 <span class="mx">$\gamma([t_{1}, b_{q})) \subseteq K$</span>。</p><p>对每点 <span class="mx">$y \in K$</span> 取一张卡 <span class="mx">$V_{y}$</span> 与 <a class="pn-xlink" data-xlink="thm.flow-local" href="#" title="thm.flow-local">局部流</a> 给的时间 <span class="mx">$\varepsilon_{y} &gt; 0$</span>；</p><p><span class="mx">$K$</span> 紧，取有限个 <span class="mx">$y_{1},\ldots,y_{m}$</span> 使 <span class="mx">$K \subseteq \bigcup_{i}V_{y_{i}}$</span>，令 <span class="mx">$\varepsilon := \min_{i}\varepsilon_{y_{i}} &gt; 0$</span>。</p><p>取 <span class="mx">$t_{1}$</span> 使 <span class="mx">$b_{q} - t_{1} &lt; \varepsilon$</span>，在 <span class="mx">$\gamma(t_{1}) \in K$</span> 处用第 <span class="mx">$i$</span> 个局部流把解延拓到 <span class="mx">$b_{q} + (\varepsilon - (b_{q}-t_{1})) &gt; b_{q}$</span> —— 与 <span class="mx">$b_{q}$</span> 是极大右端点矛盾。</p><p><span class="mx">$a_{q}$</span> 一端把 <span class="mx">$t$</span> 换成 <span class="mx">$-t$</span> 同证。</p><p><strong>第 3 条（完备判据）。</strong> 若所有端点都是无穷，则每点的积分曲线都在整个 <span class="mx">$\mathbb{R}$</span> 上有定义，即 <span class="mx">$\mathcal{W} = \mathbb{R}\times M$</span>，<span class="mx">$X$</span> 完备。</p><p>反之若某个 <span class="mx">$b_{q} &lt; +\infty$</span>，则 <span class="mx">$(b_{q},q) \notin \mathcal{W}$</span>，故 <span class="mx">$\mathcal{W} \ne \mathbb{R}\times M$</span>，不完备。</p><p><strong>紧 <span class="mx">$M$</span> 的推论。</strong> 设 <span class="mx">$M$</span> 紧而 <span class="mx">$b_{q} &lt; +\infty$</span>。</p><p>在第 2 条里取 <span class="mx">$K = M$</span>（紧）：结论要求存在 <span class="mx">$t_{2}$</span> 使 <span class="mx">$\varphi_{t_{2}}(q) \notin M$</span>，不可能 —— 矛盾。</p><p>故 <span class="mx">$b_{q} = +\infty$</span>；</p><p>同理 <span class="mx">$a_{q} = -\infty$</span>。</p><p>于是每个 <span class="mx">$X \in \mathfrak{X}(M)$</span> 完备。</p><p>∎</p><p>⚠️ 第 2 条与第 3 条合起来才是「完备性可判定」的原因：<strong>端点有限 <span class="mx">$\implies$</span> 曲线跑出每个紧集</strong>，而「跑出每个紧集」正是曲线无法再延拓的几何形态。紧流形上「跑不出去」，所以端点不可能有限 —— 这就是整条定理的全部内容。</p></div></section>
+
+<section class="sec jump"><h2>继续 · Continue</h2><p>
+  <a href="../#e=imp.mf2-flow-complete">在星图中打开这条边 · open this edge in the map</a> ·
+  <a href="../nodes/thm.flow-complete.html#e-imp.mf2-flow-complete">结论的概念页 · conclusion page</a> · 
+  <a href="../browse/diffgeom.vector.html#proofs">向量场与 Lie 结构 的全部推导 · all derivations in this cluster</a> · 
+  <a href="imp.mf2-flow-complete.md">Markdown</a></p></section>
+</main>
+<footer class="np-foot">
+  <p>数学星图 MathGalaxy · content v0.9.5 · snapshot <code>f09ccfcb8f</code> ·
+     1802 nodes / 4393 edges ·
+     <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  <p><a href="../llms.txt">llms.txt</a> · <a href="../browse/">目录 Atlas</a> ·
+     <a href="../browse/names.html">名字索引 Names</a> · <a href="../proofs/">证明 Proofs</a> ·
+     <a href="../snapshot.json">snapshot.json</a></p>
+</footer>
+</body>
+</html>
