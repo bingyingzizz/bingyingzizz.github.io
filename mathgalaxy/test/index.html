@@ -26,6 +26,12 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/home.css">
+<style>
+/* Home-page edge legend: swatch and meaning only; no example links. */
+.kinds.edge-legend li{grid-template-columns:110px minmax(0,1fr);gap:24px;align-items:center;}
+.kinds.edge-legend .ln{width:110px;}
+@media(max-width:700px){.kinds.edge-legend li{grid-template-columns:56px minmax(0,1fr);gap:16px;padding:18px 0;}.kinds.edge-legend .ln{width:56px;}}
+</style>
 <link rel="preload" as="fetch" href="assets/stars.json" crossorigin>
 <!-- 从站外进来、或从星图「回首页」：先是三颗星的开屏（样式在 home.css，动作在 home.js）。
      站内跳转、浏览器后退、file:// 都不演。脚本没跑起来时 6 秒后自己让开。 -->
@@ -107,9 +113,16 @@
   </dl>
 </section>
 <section class="band" aria-labelledby="kinds-h">
-  <h2 id="kinds-h"><span class="zh">图上的六种线</span><span class="en" lang="en">Six kinds of line</span></h2>
-  <p class="lead"><span class="zh">颜色和线型在星图、目录和证明页里是同一套。每一行都是图里真实的一条线，点开就能看到它。</span><span class="en" lang="en">Colours and line styles mean the same on the map, in the atlas and on proof pages. Each row is a real edge of the graph; click it to see it in place.</span></p>
-  <ul class="kinds"><li><a class="ex" href="mathgalaxy/#e=imp.replacement-forms"><span><span class="zh" lang="zh-CN">满足关系</span><span class="en" lang="en">satisfaction</span> + <span class="zh" lang="zh-CN">公式</span><span class="en" lang="en">well-formed formula</span> + <span class="zh" lang="zh-CN">赋值在自由变元上一致</span><span class="en" lang="en">赋值在自由变元上一致</span> + <span class="zh" lang="zh-CN">代入引理</span><span class="en" lang="en">代入引理</span></span><i class="ln" data-k="implication" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">替换公理模式的几种形式</span><span class="en" lang="en">替换公理模式的几种形式</span></span></a><p><span class="zh" lang="zh-CN"><b>推出</b>　左边的前提合起来证明右边。证明就写在这条线上。</span><span class="en" lang="en"><b>Implication.</b> The premises on the left together prove the right. The proof is written on the line.</span></p></li><li><a class="ex" href="mathgalaxy/#e=eq.wo-zorn"><span><span class="zh" lang="zh-CN">良序定理</span><span class="en" lang="en">well-ordering theorem</span></span><i class="ln" data-k="equivalence" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">Zorn 引理</span><span class="en" lang="en">Zorn's Lemma</span></span></a><p><span class="zh" lang="zh-CN"><b>等价</b>　两种说法可以互相推出。</span><span class="en" lang="en"><b>Equivalence.</b> Each statement implies the other.</span></p></li><li><a class="ex" href="mathgalaxy/#e=dep.cat-sets-def-sheaf"><span><span class="zh" lang="zh-CN">集合范畴 Set</span><span class="en" lang="en">category of sets</span></span><i class="ln" data-k="definition" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">层</span><span class="en" lang="en">sheaf</span></span></a><p><span class="zh" lang="zh-CN"><b>定义引用</b>　一个概念的陈述里用到了另一个概念。</span><span class="en" lang="en"><b>Definition reference.</b> The statement of one concept uses the other.</span></p></li><li><a class="ex" href="mathgalaxy/#e=ana.rowspace-colspace"><span><span class="zh" lang="zh-CN">行空间</span><span class="en" lang="en">row space of a matrix</span></span><i class="ln" data-k="analogy" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">列空间</span><span class="en" lang="en">column space of a matrix</span></span></a><p><span class="zh" lang="zh-CN"><b>类比</b>　结构相似，但谁也不推出谁。</span><span class="en" lang="en"><b>Analogy.</b> Similar structure; neither implies the other.</span></p></li><li><a class="ex" href="mathgalaxy/#e=imp.derived-mvt-from-taylor"><span><span class="zh" lang="zh-CN">Taylor 公式</span><span class="en" lang="en">Taylor's formula</span></span><i class="ln" data-k="derived" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">Lagrange 中值定理</span><span class="en" lang="en">mean value theorem</span></span></a><p><span class="zh" lang="zh-CN"><b>推论</b>　由已有的结论顺手得到，不参与分层。</span><span class="en" lang="en"><b>Derived implication.</b> Follows quickly from existing results and does not affect the layers.</span></p></li><li><a class="ex" href="mathgalaxy/#n=def.field"><span><span class="zh" lang="zh-CN">环</span><span class="en" lang="en">ring</span></span><i class="ln" data-k="specialization" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">域</span><span class="en" lang="en">field</span></span></a><p><span class="zh" lang="zh-CN"><b>特例</b>　右边是左边的一种特殊情形，不是推导。</span><span class="en" lang="en"><b>Special case.</b> The right is a special case of the left; it is not a derivation.</span></p></li></ul>
+  <h2 id="kinds-h"><span class="zh">图上的六种边</span><span class="en" lang="en">Six edge types</span></h2>
+  <p class="lead"><span class="zh">颜色和线型在星图、目录和证明页里是同一套。</span><span class="en" lang="en">Colours and line styles mean the same on the map, in the atlas and on proof pages.</span></p>
+  <ul class="kinds edge-legend">
+    <li><i class="ln" data-k="implication" aria-hidden="true"></i><p><span class="zh" lang="zh-CN"><b>推出</b>　箭头从前提指向结论；联合前提构成一条多源边，证明写在边上。</span><span class="en" lang="en"><b>Implication.</b> From premises to conclusion; joint premises form a multi-source edge, with the proof on the edge.</span></p></li>
+    <li><i class="ln" data-k="equivalence" aria-hidden="true"></i><p><span class="zh" lang="zh-CN"><b>等价</b>　两边可互相推出；两个方向各有证明。</span><span class="en" lang="en"><b>Equivalence.</b> Each side implies the other, with a proof in both directions.</span></p></li>
+    <li><i class="ln" data-k="definition" aria-hidden="true"></i><p><span class="zh" lang="zh-CN"><b>定义引用</b>　表示一个结论实质用到了哪个定义。</span><span class="en" lang="en"><b>Definition reference.</b> Identifies the definition a result actually uses.</span></p></li>
+    <li><i class="ln" data-k="analogy" aria-hidden="true"></i><p><span class="zh" lang="zh-CN"><b>类比</b>　两者有相似结构，但不是推导。</span><span class="en" lang="en"><b>Analogy.</b> A structural parallel, not a derivation.</span></p></li>
+    <li><i class="ln" data-k="derived" aria-hidden="true"></i><p><span class="zh" lang="zh-CN"><b>推论</b>　同样是推出，但不参与分层，不改变依赖深度。</span><span class="en" lang="en"><b>Derived implication.</b> A valid implication that does not affect dependency depth.</span></p></li>
+    <li><i class="ln" data-k="specialization" aria-hidden="true"></i><p><span class="zh" lang="zh-CN"><b>特例</b>　从一般概念指向其特殊情形，不是推导。</span><span class="en" lang="en"><b>Special case.</b> Points from a general concept to a special case, not a derivation.</span></p></li>
+  </ul>
 </section>
 
 <section class="band" aria-labelledby="gal-h">
