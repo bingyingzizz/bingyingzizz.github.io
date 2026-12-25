@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head><meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>@view-transition{navigation:auto}</style><script>try{var t=localStorage.getItem("mathgalaxy.theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script><script>(function(){try{var q=new URLSearchParams(location.search).get("lang"),s=localStorage.getItem("mathgalaxy.read.lang"),b=String(navigator.language||"").toLowerCase().indexOf("en")===0?"en":"zh",l=(q==="en"||q==="zh")?q:((s==="en"||s==="zh")?s:b),r=document.documentElement;r.setAttribute("data-lang",l);r.lang=(l==="en"?"en":"zh-CN");}catch(e){document.documentElement.setAttribute("data-lang","zh");}})();</script>
+<title data-title-en="MathGalaxy · an interactive knowledge graph of mathematics">数学星图 MathGalaxy · 可交互的数学知识图谱</title>
+<meta name="description" data-desc-en="MathGalaxy is an interactive knowledge graph of mathematics: every definition, theorem and lemma is a node, every arrow is a derivation. One page per concept, theorem pages with proofs, readable by people and by AI agents." content="数学星图 MathGalaxy：可交互的数学知识图谱。每个定义、定理、引理是一个节点，每条箭头是一次推导；每个概念一页，证明写在边上，人和 AI 都能直接读。">
+<meta name="theme-color" content="#0b0e14">
+<!-- Google Search Console 的站点所有权验证。⛔ 别删这行：删掉 = Google 认为所有权失效，
+     已经建好的索引会慢慢掉光。纯 meta 标签，不加载任何脚本。 -->
+<link rel="canonical" href="https://mathgalaxy.xyz/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="数学星图 MathGalaxy">
+<meta property="og:title" content="数学星图 MathGalaxy · 可交互的数学知识图谱">
+<meta property="og:description" content="数学星图 MathGalaxy —— 可交互的数学知识图谱：定理、定义、引理按「星系 / 星团 / 恒星」 三层组织，概念之间由推出、等价与定义引用连成一张可缩放、可检索的图。每个概念一页。 A zoomable, searchable knowledge graph of mathematics.">
+<meta property="og:url" content="https://mathgalaxy.xyz/">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"数学星图 MathGalaxy","alternateName":"MathGalaxy","url":"https://mathgalaxy.xyz/","inLanguage":["zh-CN","en"],"description":"数学星图 MathGalaxy —— 可交互的数学知识图谱，把人可读、AI 可查的数学笔记组织成「星系 / 星团 / 恒星」三层尺度的依赖图。 An interactive knowledge graph of mathematics: definitions, theorems and proofs, usable as lecture notes, a study reference and a dependency map of prerequisites.","keywords":"mathematics, knowledge graph, lecture notes, study reference, prerequisites,definitions and theorems, dependency graph, category theory, condensed mathematics,homological algebra, topology, measure theory, set theory, ZFC, axiom of choice","audience":{"@type":"EducationalAudience","educationalRole":"student"},"sameAs":"https://github.com/bingyingzizz/MathGalaxy"}</script>
+<link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="preload" as="fetch" href="assets/stars.json" crossorigin>
+<!-- 从站外进来、或从星图「回首页」：先是三颗星的开屏（样式在 home.css，动作在 home.js）。
+     站内跳转、浏览器后退、file:// 都不演。脚本没跑起来时 6 秒后自己让开。 -->
+<script>
+(function (d) {
+  try {
+    var s = sessionStorage.getItem('mg.open'), n = performance.getEntriesByType('navigation')[0], t = n && n.type;
+    sessionStorage.removeItem('mg.open');
+    if (/^https?:$/.test(location.protocol) && !location.hash && (s || (t !== 'back_forward' && document.referrer.indexOf(location.origin + '/') !== 0))) {
+      d.classList.add('opening');
+      setTimeout(function () { if (!window.MGHome) d.classList.remove('opening'); }, 6000);
+    }
+  } catch (e) { /* 隐私模式：直接是首页 */ }
+})(document.documentElement);
+</script>
+<link rel="alternate" type="text/plain" href="mathgalaxy/llms.txt" title="Retrieval guide for AI agents">
+<script src="assets/lang.js" defer></script>
+<script src="assets/starlight.js" defer></script>
+<script src="assets/site.js" defer></script>
+<script src="assets/home.js" defer></script>
+</head>
+<body class="bi home">
+<div id="open" aria-hidden="true"><div class="op-night"></div><div class="op-light"></div><b></b><b></b><i></i><i></i><i></i></div>
+<a class="skip" href="#main"><span class="zh" lang="zh-CN">跳到正文</span><span class="en" lang="en">Skip to content</span></a>
+<header class="bar" data-root=""><div class="bar-in">
+  <a class="brand" href="./" aria-label="数学星图 MathGalaxy"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name" lang="en">A knowledge atlas of mathematics</span></a>
+  <nav class="bar-nav" aria-label="站内导航" data-label-zh="站内导航" data-label-en="Site"><a href="mathgalaxy/" data-k="map"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5 18 10l-8.5 8.5"/><circle cx="5" cy="6.5" r="2"/><circle cx="18.5" cy="10" r="2.3"/><circle cx="9.5" cy="18.5" r="2"/></svg><span class="t"><span class="zh" lang="zh-CN">星图</span><span class="en" lang="en">Map</span></span></a><a href="mathgalaxy/browse/" data-k="atlas"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14M5 12h14M5 19h9"/></svg><span class="t"><span class="zh" lang="zh-CN">目录</span><span class="en" lang="en">Atlas</span></span></a><a href="research.html" data-k="research"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h9l4 4v12H6z"/><path d="M9.5 12h6M9.5 16h4"/></svg><span class="t"><span class="zh" lang="zh-CN">研究</span><span class="en" lang="en">Research</span></span></a><a href="read.html" data-k="guide"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5c3-1 5.5-.6 8 1 2.5-1.6 5-2 8-1V18c-3-1-5.5-.6-8 1-2.5-1.6-5-2-8-1z"/><path d="M12 6.5V19"/></svg><span class="t"><span class="zh" lang="zh-CN">读图</span><span class="en" lang="en">Guide</span></span></a></nav>
+  <a class="bar-find" href="mathgalaxy/browse/names.html" data-find role="button" aria-label="搜索概念" data-label-zh="搜索概念" data-label-en="Search concepts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span class="t"><span class="zh" lang="zh-CN">搜索概念</span><span class="en" lang="en">Search concepts</span></span><kbd>/</kbd></a>
+  <nav class="lang-switch" aria-label="语言 / Language">
+    <button type="button" class="ls-item" data-lang-set="zh" aria-pressed="true" lang="zh-CN">中文</button>
+    <button type="button" class="ls-item" data-lang-set="en" aria-pressed="false" lang="en">EN</button>
+  </nav>
+</div></header>
+
+<main id="main">
+<!-- 首屏：背后那片天是真实布局（assets/stars.json，home.js 画，每颗星都能点）；
+     下面这张 sky.svg 只在画不出星空时（没有脚本 / file://）出现。
+     ⚠️ h1 里必须有「数学星图 MathGalaxy」：搜索引擎靠这一行建立站点主题。 -->
+<section class="hero">
+  <a class="sky" href="mathgalaxy/" aria-label="打开星图" data-label-zh="打开星图" data-label-en="Open the map">
+    <img src="assets/sky.svg" width="640" height="560" decoding="async" loading="lazy"
+         alt="数学星图的真实布局：每个点是一个概念，按星系着色" data-alt-en="The actual layout of MathGalaxy: every dot is a concept, coloured by galaxy">
+  </a>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <h1><span class="cn zh">数学星图 </span><span class="ttl" lang="en"><span data-t="Math">Math</span><span data-t="Galaxy">Galaxy</span></span></h1>
+      <p class="say"><span class="zh">每颗星是一个定义或定理，每条线是一次推导。这是 bingyingzizz 的数学笔记，画成一张可以走进去的图。</span><span class="en" lang="en">Every star is a definition or a theorem, every line a derivation. These are bingyingzizz's mathematics notes, drawn as a map you can walk into.</span></p>
+      <div class="enter"><a class="lit-btn" href="mathgalaxy/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><b><span class="zh">点亮星空</span><span class="en" lang="en">Light the sky</span></b></a>
+        <span class="hint"><span class="zh">或者点任意一颗星，从那里走进去</span><span class="en" lang="en">or click any star to walk in from there</span></span></div>
+      <!-- 有 site.js：边打字边出候选。没有：提交后把词带到星图（#q=），结果在图上列好。 -->
+      <form class="find" role="search" aria-label="在星图里搜索" data-label-zh="在星图里搜索" data-label-en="Search the graph"
+            onsubmit="var v=this.q.value.trim();if(!v){return false;}location.href='mathgalaxy/#q='+encodeURIComponent(v);return false;">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+        <input id="landing-search" type="search" name="q" autocomplete="off" spellcheck="false" enterkeyhint="search"
+               placeholder="搜一个概念：一致收敛 · 紧 · 示性类" aria-label="搜索概念" data-label-zh="搜索概念" data-label-en="Search a concept">
+        <button type="submit"><span class="zh">搜索</span><span class="en" lang="en">Search</span></button>
+        <ul class="find-pop fd-list" id="landing-pop" hidden></ul>
+      </form>
+      <p class="try" id="landing-try"><span class="zh">试一个：</span><span class="en" lang="en">Try one:</span>
+        <a href="mathgalaxy/#e=imp.repl-to-sep"><span class="zh">为什么分离公理模式可以由替换公理模式推出？</span><span class="en" lang="en">Why does replacement imply separation?</span></a>
+        <a href="mathgalaxy/#n=lem.zorn"><span class="zh">Zorn 引理站在哪些前置上？</span><span class="en" lang="en">What does Zorn's lemma rest on?</span></a>
+        <a href="mathgalaxy/#n=def.sheaf"><span class="zh">层到底是什么？</span><span class="en" lang="en">What is a sheaf, really?</span></a></p>
+    </div>
+    <!-- 规模：全部来自这次发布所用的同一份 graph.json（publish.mjs 现填，⛔ 不手写） -->
+    <dl class="stats">
+      <div><dt><span class="zh">概念</span><span class="en" lang="en">concepts</span></dt><dd>3036</dd></div>
+      <div><dt><span class="zh">关系</span><span class="en" lang="en">relations</span></dt><dd>11262</dd></div>
+      <div><dt><span class="zh">星团</span><span class="en" lang="en">clusters</span></dt><dd>115</dd></div>
+      <div><dt><span class="zh">星系</span><span class="en" lang="en">galaxies</span></dt><dd>15</dd></div>
+      <p class="snap"><span class="zh">2026-12-25 更新，内容 v1.0.0</span><span class="en" lang="en">Updated 2026-12-25, content v1.0.0</span></p>
+    </dl>
+  </div>
+</section>
+
+<div class="page"><div class="wrap">
+<section class="band" aria-labelledby="chain-h">
+  <h2 id="chain-h"><span class="zh" lang="zh-CN">从选择公理走到 Cauchy 积分公式</span><span class="en" lang="en">From the axiom of choice to the Cauchy Integral Formula</span></h2>
+  <p class="lead"><span class="zh" lang="zh-CN">图里真实的一条前置链，一步一颗星，点哪一步就从哪一步看起。定理通常还有别的前提，这里只走了最短的那条路。</span><span class="en" lang="en">A real chain of prerequisites from the graph, one star per step; start wherever you like. A theorem usually has other premises too, and this is only the shortest way down.</span></p>
+  <ol class="chain"><li style="--rc:#2FA96B" data-k="implication"><a href="mathgalaxy/#n=ax.choice"><b><span class="zh" lang="zh-CN">选择公理</span><span class="en" lang="en">axiom of choice</span></b><span class="ty"><span class="zh" lang="zh-CN">公理</span><span class="en" lang="en">axiom</span></span></a></li><li style="--rc:#D9649F" data-k="implication"><a href="mathgalaxy/#n=prop.totally-bounded-subsequence"><b><span class="zh" lang="zh-CN">全有界的 Cauchy 子列判据</span><span class="en" lang="en">全有界的 Cauchy 子列判据</span></b><span class="ty"><span class="zh" lang="zh-CN">命题</span><span class="en" lang="en">proposition</span></span></a></li><li style="--rc:#D9649F" data-k="implication"><a href="mathgalaxy/#n=thm.metric-compact-equiv"><b><span class="zh" lang="zh-CN">紧的三个等价刻画</span><span class="en" lang="en">Heine-Borel</span></b><span class="ty"><span class="zh" lang="zh-CN">定理</span><span class="en" lang="en">theorem</span></span></a></li><li style="--rc:#3AA8D8" data-k="implication"><a href="mathgalaxy/#n=thm.uniform-continuity-compact"><b><span class="zh" lang="zh-CN">紧集上连续 ⟹ 一致连续</span><span class="en" lang="en">continuous on a compact set implies uniformly continuous</span></b><span class="ty"><span class="zh" lang="zh-CN">定理</span><span class="en" lang="en">theorem</span></span></a></li><li style="--rc:#3E7FB8" data-k="implication"><a href="mathgalaxy/#n=thm.cauchy-goursat"><b><span class="zh" lang="zh-CN">Cauchy–Goursat 积分定理</span><span class="en" lang="en">Cauchy–Goursat Theorem</span></b><span class="ty"><span class="zh" lang="zh-CN">定理</span><span class="en" lang="en">theorem</span></span></a></li><li style="--rc:#3E7FB8"><a href="mathgalaxy/#n=thm.cauchy-integral-formula"><b><span class="zh" lang="zh-CN">Cauchy 积分公式</span><span class="en" lang="en">Cauchy Integral Formula</span></b><span class="ty"><span class="zh" lang="zh-CN">定理</span><span class="en" lang="en">theorem</span></span></a></li></ol>
+</section>
+
+<section class="band" aria-labelledby="kinds-h">
+  <h2 id="kinds-h"><span class="zh">图上的五种线</span><span class="en" lang="en">Five kinds of line</span></h2>
+  <p class="lead"><span class="zh">颜色和线型在星图、目录和证明页里是同一套。每一行都是图里真实的一条边，点开就能看到它。</span><span class="en" lang="en">Colours and line styles mean the same on the map, in the atlas and on proof pages. Each row is a real edge of the graph; click it to see it in place.</span></p>
+  <ul class="kinds"><li><a class="ex" href="mathgalaxy/#e=imp.replacement-forms"><span><span class="zh" lang="zh-CN">满足关系</span><span class="en" lang="en">satisfaction</span> + <span class="zh" lang="zh-CN">公式</span><span class="en" lang="en">well-formed formula</span> + <span class="zh" lang="zh-CN">赋值在自由变元上一致</span><span class="en" lang="en">赋值在自由变元上一致</span> + <span class="zh" lang="zh-CN">代入引理</span><span class="en" lang="en">代入引理</span></span><i class="ln" data-k="implication" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">替换公理模式的几种形式</span><span class="en" lang="en">替换公理模式的几种形式</span></span></a><p><span class="zh" lang="zh-CN"><b>推出</b>　左边的前提合起来证明右边。证明就写在这条线上。</span><span class="en" lang="en"><b>Implication.</b> The premises on the left together prove the right. The proof is written on the line.</span></p></li><li><a class="ex" href="mathgalaxy/#e=eq.wo-zorn"><span><span class="zh" lang="zh-CN">良序定理</span><span class="en" lang="en">well-ordering theorem</span></span><i class="ln" data-k="equivalence" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">Zorn 引理</span><span class="en" lang="en">Zorn's Lemma</span></span></a><p><span class="zh" lang="zh-CN"><b>等价</b>　两种说法可以互相推出。</span><span class="en" lang="en"><b>Equivalence.</b> Each statement implies the other.</span></p></li><li><a class="ex" href="mathgalaxy/#e=dep.cat-sets-def-sheaf"><span><span class="zh" lang="zh-CN">集合范畴 Set</span><span class="en" lang="en">category of sets</span></span><i class="ln" data-k="definition" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">层</span><span class="en" lang="en">sheaf</span></span></a><p><span class="zh" lang="zh-CN"><b>定义引用</b>　一个概念的陈述里用到了另一个概念。</span><span class="en" lang="en"><b>Definition reference.</b> The statement of one concept uses the other.</span></p></li><li><a class="ex" href="mathgalaxy/#e=ana.rowspace-colspace"><span><span class="zh" lang="zh-CN">行空间</span><span class="en" lang="en">row space of a matrix</span></span><i class="ln" data-k="analogy" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">列空间</span><span class="en" lang="en">column space of a matrix</span></span></a><p><span class="zh" lang="zh-CN"><b>类比</b>　结构相似，但谁也不推出谁。</span><span class="en" lang="en"><b>Analogy.</b> Similar structure; neither implies the other.</span></p></li><li><a class="ex" href="mathgalaxy/#e=imp.derived-mvt-from-taylor"><span><span class="zh" lang="zh-CN">Taylor 公式</span><span class="en" lang="en">Taylor's formula</span></span><i class="ln" data-k="derived" aria-hidden="true"></i><span><span class="zh" lang="zh-CN">Lagrange 中值定理</span><span class="en" lang="en">mean value theorem</span></span></a><p><span class="zh" lang="zh-CN"><b>推论</b>　由已有的结论顺手得到，不参与分层。</span><span class="en" lang="en"><b>Derived implication.</b> Follows quickly from existing results and does not affect the layers.</span></p></li></ul>
+</section>
+
+<section class="band" aria-labelledby="gal-h">
+  <h2 id="gal-h"><span class="zh">15 个星系</span><span class="en" lang="en">15 galaxies</span></h2>
+  <p class="lead"><span class="zh">从 ZF 公理一路到凝聚态数学。不想打字时，从这里一层层走进去：星系，星团，概念。</span><span class="en" lang="en">From the ZF axioms to condensed mathematics. If you would rather not type, walk in from here: galaxy, cluster, concept.</span></p>
+  <ul class="gal"><li><a class="cap" style="--rc:#8A63E8" href="mathgalaxy/browse/#logic"><span class="zh" lang="zh-CN">数理逻辑</span><span class="en" lang="en">Mathematical Logic</span><span class="n">16</span></a></li><li><a class="cap" style="--rc:#4F7CF5" href="mathgalaxy/browse/#set-theory"><span class="zh" lang="zh-CN">集合论</span><span class="en" lang="en">Set Theory</span><span class="n">97</span></a></li><li><a class="cap" style="--rc:#2FA96B" href="mathgalaxy/browse/#order-theory"><span class="zh" lang="zh-CN">序理论</span><span class="en" lang="en">Order Theory</span><span class="n">27</span></a></li><li><a class="cap" style="--rc:#D9649F" href="mathgalaxy/browse/#topology"><span class="zh" lang="zh-CN">拓扑学</span><span class="en" lang="en">Topology</span><span class="n">333</span></a></li><li><a class="cap" style="--rc:#E08A3C" href="mathgalaxy/browse/#algebra"><span class="zh" lang="zh-CN">抽象代数</span><span class="en" lang="en">Abstract Algebra</span><span class="n">707</span></a></li><li><a class="cap" style="--rc:#3AA8D8" href="mathgalaxy/browse/#analysis"><span class="zh" lang="zh-CN">数学分析</span><span class="en" lang="en">Mathematical Analysis</span><span class="n">239</span></a></li><li><a class="cap" style="--rc:#2C7FA8" href="mathgalaxy/browse/#functional-analysis"><span class="zh" lang="zh-CN">泛函分析</span><span class="en" lang="en">Functional Analysis</span><span class="n">111</span></a></li><li><a class="cap" style="--rc:#1C86B0" href="mathgalaxy/browse/#analysis-measure"><span class="zh" lang="zh-CN">实变函数</span><span class="en" lang="en">Functions of a Real Variable</span><span class="n">232</span></a></li><li><a class="cap" style="--rc:#B03A5B" href="mathgalaxy/browse/#category"><span class="zh" lang="zh-CN">范畴论</span><span class="en" lang="en">Category Theory</span><span class="n">280</span></a></li><li><a class="cap" style="--rc:#C89A2B" href="mathgalaxy/browse/#homology"><span class="zh" lang="zh-CN">同调代数</span><span class="en" lang="en">Homological Algebra</span><span class="n">335</span></a></li><li><a class="cap" style="--rc:#1F8A70" href="mathgalaxy/browse/#condensed"><span class="zh" lang="zh-CN">凝聚态数学</span><span class="en" lang="en">Condensed Mathematics</span><span class="n">138</span></a></li><li><a class="cap" style="--rc:#7A4E9E" href="mathgalaxy/browse/#analytic"><span class="zh" lang="zh-CN">解析空间</span><span class="en" lang="en">Analytic Spaces</span><span class="n">36</span></a></li><li><a class="cap" style="--rc:#3E7FB8" href="mathgalaxy/browse/#complex"><span class="zh" lang="zh-CN">复变函数</span><span class="en" lang="en">Complex Analysis</span><span class="n">132</span></a></li><li><a class="cap" style="--rc:#C2703F" href="mathgalaxy/browse/#diffgeom"><span class="zh" lang="zh-CN">微分几何</span><span class="en" lang="en">Differential Geometry</span><span class="n">251</span></a></li><li><a class="cap" style="--rc:#6E8B3D" href="mathgalaxy/browse/#number"><span class="zh" lang="zh-CN">数论</span><span class="en" lang="en">Number Theory</span><span class="n">102</span></a></li></ul>
+  <p class="fine" style="margin-top:26px"><span class="zh">其他入口：<a href="mathgalaxy/browse/names.html">按名字和别名找</a>、<a href="mathgalaxy/questions.html">常见问法</a>、<a href="mathgalaxy/all.html">单页全表</a>、<a href="mathgalaxy/proofs/">全部证明</a>、<a href="mathgalaxy/nodes/thm.dct.html">一个示例概念页</a></span><span class="en" lang="en">Other ways in: <a href="mathgalaxy/browse/names.html">names and aliases</a>, <a href="mathgalaxy/en/">English overview</a>, <a href="mathgalaxy/all.html">everything on one page</a>, <a href="mathgalaxy/proofs/">all proofs</a>, <a href="mathgalaxy/nodes/thm.dct.html">a sample concept page</a></span></p>
+</section>
+
+<section class="duo" aria-labelledby="res-h">
+  <div><h2 class="band-h" id="res-h"><span class="zh">研究</span><span class="en" lang="en">Research</span></h2></div>
+  <div>
+    <p class="lead"><span class="zh">八篇关于紧群上同调与实五项方程的预印本，未经同行评审，可在线阅读全文。</span><span class="en" lang="en">Eight preprints on compact-group cohomology and the real five-term equation. Not peer reviewed; full text online.</span></p>
+    <ul class="rows res-rows"><li><a href="research.html"><b><span class="zh" lang="zh-CN">非局部凸系数的紧群上同调</span><span class="en" lang="en">Compact-group cohomology with non-locally-convex coefficients</span></b><span><span class="zh" lang="zh-CN">0 &lt; p &lt; 1 时，SU(2) 以 Hausdorff p-Banach 空间为平凡系数的连续三次上同调是否总是消失？</span><span class="en" lang="en">For 0 &lt; p &lt; 1, does the continuous degree-three cohomology of SU(2) with trivial Hausdorff p-Banach coefficients always vanish?</span></span><span class="go" aria-hidden="true">→</span></a></li></ul>
+    <a class="btn" href="research.html"><span class="zh">看研究计划</span><span class="en" lang="en">See the programme</span></a>
+  </div>
+</section>
+
+<section class="duo" aria-labelledby="read-h">
+  <div><h2 class="band-h" id="read-h"><span class="zh">怎么读这张图</span><span class="en" lang="en">How to read the map</span></h2></div>
+  <ul class="rows">
+    <li><a href="read.html#reading"><b data-vt="reading"><span class="zh">读图指南</span><span class="en" lang="en">Reading guide</span></b><span><span class="zh">三层尺度、线的含义、依赖深度与深链。先看这一份。</span><span class="en" lang="en">Three scales, what the lines mean, dependency depth and deep links. Start here.</span></span><i class="go" aria-hidden="true">→</i></a></li>
+    <li><a href="read.html#notation"><b data-vt="notation"><span class="zh">记号对照表</span><span class="en" lang="en">Notation</span></b><span><span class="zh">包含、真包含、补集怎么写，每个希腊字母和花体字母在哪儿是什么意思。</span><span class="en" lang="en">How inclusion, strict inclusion and complement are written, and what each Greek or script letter means where.</span></span><i class="go" aria-hidden="true">→</i></a></li>
+    <li><a href="read.html#policy"><b data-vt="policy"><span class="zh">内容准则</span><span class="en" lang="en">Editorial policy</span></b><span><span class="zh">每一层由上一层构造出来，同一结论只收一份、只留最通用的版本。</span><span class="en" lang="en">Each layer is built from the one above; a claim is kept once, in its most general version.</span></span><i class="go" aria-hidden="true">→</i></a></li>
+    <li><a href="read.html#hubs"><b data-vt="hubs"><span class="zh">枢纽定理榜</span><span class="en" lang="en">Hub theorems</span></b><span><span class="zh">基础工具、综合结论、跨领域连接，三个榜。</span><span class="en" lang="en">Three rankings: foundational tools, synthesis theorems and cross-field bridges.</span></span><i class="go" aria-hidden="true">→</i></a></li>
+  </ul>
+</section>
+
+<section class="duo" id="ai" aria-labelledby="ai-h">
+  <div><h2 class="band-h" id="ai-h"><span class="zh">给 AI 与检索</span><span class="en" lang="en">For AI agents</span></h2>
+    <p class="lead"><span class="zh">不需要下载任何东西。整张图是一层层的普通网页，全是真链接，每页一次抓得完，公式以 LaTeX 原文写在页面里。</span><span class="en" lang="en">Nothing needs to be downloaded. The whole graph is a hierarchy of ordinary web pages with real links, each small enough for one fetch, with formulas as LaTeX source.</span></p></div>
+  <div>
+  <ul class="rows mono">
+    <li><a href="mathgalaxy/llms.txt"><b>llms.txt</b><span><span class="zh">检索协议，先读它</span><span class="en" lang="en">the retrieval protocol, read this first</span></span></a></li>
+    <li><a href="mathgalaxy/browse/"><b>mathgalaxy/browse/</b><span><span class="zh">目录：星系、星团、每个概念附陈述摘要</span><span class="en" lang="en">the atlas: galaxies, clusters, every concept with a statement summary</span></span></a></li>
+    <li><a href="mathgalaxy/browse/names.html"><b>browse/names.html</b><span><span class="zh">名字索引：中英文名、别名、缩写对应到概念页</span><span class="en" lang="en">Chinese and English names, aliases and abbreviations mapped to concept pages</span></span></a></li>
+    <li><a href="mathgalaxy/nodes/thm.dct.html"><b>nodes/&lt;id&gt;.html</b><span><span class="zh">概念页：陈述、说明、分组列出的边，每条推导链到证明页</span><span class="en" lang="en">concept page: statement, notes, grouped edges, each derivation linked to its proof page</span></span></a></li>
+    <li><a href="mathgalaxy/proofs/"><b>proofs/&lt;edge-id&gt;.html</b><span><span class="zh">证明页：全部前提、结论、完整证明</span><span class="en" lang="en">proof page: all premises, the conclusion and the complete proof</span></span></a></li>
+  </ul>
+  <p class="fine" style="margin-top:18px"><span class="zh">离线全量处理：</span><span class="en" lang="en">Bulk files for offline processing: </span><a href="mathgalaxy/graph.json" download>graph.json</a> 12.9 MB · <a href="mathgalaxy/graph.md" download>graph.md</a> 6.8 MB · <a href="mathgalaxy/snapshot.json">snapshot.json</a></p>
+  </div>
+</section>
+
+<section class="duo" aria-labelledby="about-h">
+  <div><h2 class="band-h" id="about-h"><span class="zh">关于这张图</span><span class="en" lang="en">About</span></h2></div>
+  <div class="prose">
+    <div class="zh">
+      <p>图按三层尺度组织：<b>星系</b>是数学的一个分支，<b>星团</b>是为做成某一件事而搭起来的一套装置，<b>恒星</b>是一条结论。从 ZFC 公理与选择公理周围的等价链，经代数、拓扑、测度论、同调代数，一直到范畴论与凝聚态数学。</p>
+      <p>它可以当讲义、复习参考和课程伴读：沿前置链读一个主题，而不是按教科书的印刷顺序；证明引用了你还没见过的东西时，就顺着那条边走。</p>
+      <p>界面与正文以中文为准。有英文名的概念都在页面上标出，已写英文正文的概念另有英文页。内容按 CC BY 4.0 授权，引擎 MIT 且零依赖。</p>
+    </div>
+    <div class="en" lang="en">
+      <p>The graph is organised at three scales: a <b>galaxy</b> is a branch of mathematics, a <b>cluster</b> is a self-contained apparatus built to make one thing work, and a <b>star</b> is one result. It runs from the ZFC axioms and the equivalents of the axiom of choice, through algebra, topology, measure theory and homological algebra, up to category theory and condensed mathematics.</p>
+      <p>Use it as lecture notes, a study reference or a course companion: read a topic along its prerequisite chain instead of in the order a textbook prints it, and when a proof cites something you have not met yet, follow the edge.</p>
+      <p>Interface and prose are Chinese-first, with English names on the concepts that have them; entries with English text have an English page too. Content is licensed CC BY 4.0; the engine is MIT and has no dependencies.</p>
+    </div>
+  </div>
+</section>
+</div></div>
+</main>
+<footer class="foot">
+  <p class="grow"><span class="zh">数学星图 MathGalaxy · 内容 v1.0.0 · 快照</span><span class="en" lang="en">MathGalaxy · content v1.0.0 · snapshot</span> <code>be928adc6a</code> · 2026-12-25</p>
+  <p><a href="https://github.com/bingyingzizz/MathGalaxy"><span class="zh">星图源码</span><span class="en" lang="en">Map source</span></a> · <a href="https://github.com/bingyingzizz/bingyingzizz.github.io"><span class="zh">本站源码</span><span class="en" lang="en">Site source</span></a> · <a data-mg-ai-discovery href="mathgalaxy/ai/index.html"><span class="zh">AI 检索</span><span class="en" lang="en">AI access</span></a></p>
+</footer>
+
+<script>
+/* 点「怎么读」的一条时，让那条标题变形成读图页的大标题（View Transitions 共用元素）。 */
+(function(){
+  var marks = document.querySelectorAll('[data-vt]');
+  marks.forEach(function(el){
+    el.closest('a').addEventListener('click', function(e){
+      if(e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      marks.forEach(function(m){ m.style.viewTransitionName = ''; });
+      el.style.viewTransitionName = 'doc-hero';
+    });
+  });
+})();
+/* 搜索框示例与「试一个」每次加载随机抽。无脚本时上面的静态链接照样可用。 */
+(function(){
+  var TRIES = [
+    ['为什么分离公理模式可以由替换公理模式推出？','Why does replacement imply separation?'],
+    ['Zorn 引理站在哪些前置上？','What does Zorn\'s lemma rest on?'],
+    ['层到底是什么？','What is a sheaf, really?'],
+    ['为什么交换图会交换？','Why do commutative diagrams commute?'],
+    ['为什么球面摊不平？','Why can\'t a sphere be flattened?'],
+    ['为什么不能除以零？','Why can\'t you divide by zero?'],
+    ['为什么调和级数会发散？','Why does the harmonic series diverge?'],
+    ['为什么实数比自然数多？','Why are there more reals than naturals?'],
+    ['连续映射怎么定义？','How is a continuous map defined?'],
+    ['为什么向量空间一定有基？','Why must every vector space have a basis?'],
+    ['层和预层有什么区别？','How is a sheaf different from a presheaf?'],
+    ['为什么右伴随保极限？','Why do right adjoints preserve limits?'],
+    ['预层怎么变成层？','How does a presheaf become a sheaf?'],
+    ['测度是怎么造出来的？','How is a measure constructed?'],
+    ['为什么可以用 Zorn 引理？','Why is Zorn\'s lemma usable here?'],
+    ['莫比乌斯带为什么只有一个面？','Why does a Möbius band have only one side?'],
+    ['为什么复变函数一次可导就无穷次可导？','Why is one complex derivative enough for infinitely many?'],
+    ['留数是怎么算出来的？','How is a residue computed?'],
+    ['怎么比较两个无穷的大小？','How do you compare two infinities?'],
+    ['实数为什么是完备的？','Why are the reals complete?'],
+    ['超限归纳怎么做？','How does transfinite induction work?'],
+    ['什么是模范畴？','What is a category of modules?'],
+    ['群范畴和 Ab 范畴有什么关系？','How does Grp relate to Ab?'],
+    ['为什么紧空间上连续函数有最大值？','Why does a continuous function on a compact space attain its maximum?']
+  ];
+  var SAMPLES = {
+    zh: ['一致收敛','紧','示性类','层','范畴','测度','群','环','模','拓扑','微分形式','同调'],
+    en: ['uniform convergence','compact','characteristic class','sheaf','category','measure',
+         'group','ring','module','topology','differential form','homology']
+  };
+  var line = document.getElementById('landing-try');
+  var input = document.getElementById('landing-search');
+  var img = document.querySelector('.hero .sky img');
+  var altZh = img ? img.getAttribute('alt') : '';
+  var picked = null, ph = {};
+
+  function pick(pool, n){
+    var a = pool.slice(), i, j, t;
+    for(i = a.length - 1; i > 0; i--){
+      j = Math.floor(Math.random() * (i + 1));
+      t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a.slice(0, n);
+  }
+  function lang(){
+    if(window.MGLang) return MGLang.get();
+    return document.documentElement.getAttribute('data-lang') === 'en' ? 'en' : 'zh';
+  }
+  function render(){
+    var l = lang();
+    if(!picked) picked = pick(TRIES, 3);
+    if(line){
+      line.textContent = '';
+      var lead = document.createElement('span');
+      lead.textContent = l === 'en' ? 'Try one: ' : '试一个：';
+      line.appendChild(lead);
+      picked.forEach(function(t, i){
+        var a = document.createElement('a');
+        a.href = 'mathgalaxy/#q=' + encodeURIComponent(t[0]);
+        a.textContent = t[l === 'en' ? 1 : 0];
+        if(i) line.appendChild(document.createTextNode(' '));
+        line.appendChild(a);
+      });
+    }
+    if(input){
+      if(!ph[l]) ph[l] = pick(SAMPLES[l] || SAMPLES.zh, innerWidth < 500 ? 1 : 2);
+      input.placeholder = (l === 'en' ? 'Search a concept: ' : '搜一个概念：')
+        + ph[l].join(' · ');
+    }
+    if(img) img.setAttribute('alt', l === 'en' ? (img.getAttribute('data-alt-en') || altZh) : altZh);
+  }
+  render();
+  document.addEventListener('mg:lang', render);
+})();
+</script>
+</body>
+</html>

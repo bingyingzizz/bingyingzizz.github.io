@@ -1,0 +1,217 @@
+/* ==========================================================================
+   首页：真实星空、水晶标题、开屏、进出星图的光环（行为在 home.js）
+   层次（z-index）：星空 0 · 正文 1 · 顶栏 40 · 开屏夜色 95 · 星图 100 · 光环 110
+   常驻动画只有两张星光画布与标题星光的透明度；其余都是一次性的 transform / opacity / clip-path。
+   ========================================================================== */
+.home{--bar:64px;--dawn:min(46vh,420px)}
+.home{background:var(--night)}
+.home main{position:relative;z-index:1;pointer-events:none}
+.home main>*>*,.home .page,.home .foot{pointer-events:auto}
+
+/* ------------------------------------------------------------------ 顶栏：夜色里透明，正文里变回纸 */
+.home .bar{background:transparent;border-bottom-color:transparent;transition:background-color .32s ease,border-color .32s ease,color .32s ease}
+.home .bar:not(.day){color:var(--night-ink);--ink:var(--night-ink);--soft:var(--night-soft);--faint:var(--night-faint);--float:#161c29;
+  --accent:var(--night-accent);--brass:var(--night-brass);--code-bg:rgba(255,255,255,.09);--line-strong:rgba(255,255,255,.2);--line:var(--night-line)}
+.home .bar.day{background:var(--paper);border-bottom-color:var(--line)}
+.home .bar-find{background:color-mix(in srgb,var(--night) 46%,transparent)}
+.home .bar.day .bar-find{background:none}
+.home .brand-name{font-size:15.5px;font-weight:500;letter-spacing:.005em}
+
+/* ------------------------------------------------------------------ 星空 */
+#sky{position:fixed;inset:0;z-index:0;overflow:hidden;background:var(--night);transform-origin:50% 38%;view-transition-name:mg-sky;contain:strict}
+#sky canvas{position:absolute;left:0;top:0;width:100vw;height:100%;opacity:0;pointer-events:none;transition:opacity .8s ease}
+.sky-on #sky .s0{opacity:1}
+.sky-on #sky.hovering .s0{opacity:.58;transition-duration:.35s}
+.sky-on #sky .s1{animation:tw 5.4s ease-in-out infinite}
+.sky-on #sky .s2{animation:tw 7.8s ease-in-out -3.1s infinite}
+@keyframes tw{0%,100%{opacity:.06}50%{opacity:.85}}
+#sky .hot{transition:opacity .22s ease}
+#sky .hot.on{opacity:1}
+#sky.hovering{cursor:pointer}
+.halo{position:absolute;width:0;height:0;pointer-events:none;opacity:0;transform:scale(.25);transition:opacity .3s ease,transform .5s var(--ease)}
+.halo::before{content:'';position:absolute;inset:-64px;border-radius:50%;
+  background:radial-gradient(circle,#fff 0 3.6px,color-mix(in srgb,var(--c) 85%,#fff) 6px,color-mix(in srgb,var(--c) 38%,transparent) 14px,color-mix(in srgb,var(--c) 13%,transparent) 32px,transparent 64px)}
+.halo.on{opacity:1;transform:none}
+/* 往下滚：天空略微上移、压暗，正文像天亮一样接上来；往回滚就原样倒放 */
+@keyframes sky-away{to{transform:translateY(-6%) scale(1.07);opacity:.34}}
+@keyframes copy-away{to{transform:translateY(-46px);opacity:0}}
+@supports (animation-timeline:scroll()){
+  #sky{animation:sky-away linear both;animation-timeline:scroll(root);animation-range:0 100vh}
+  .hero-in{animation:copy-away linear both;animation-timeline:scroll(root);animation-range:12vh 66vh}
+}
+.no-timeline #sky{transform:translateY(calc(var(--p,0)*-6%)) scale(calc(1 + var(--p,0)*.07));opacity:calc(1 - var(--p,0)*.66)}
+
+/* 指到的那颗星：轻量预览 */
+.star-card{position:fixed;z-index:30;left:0;top:0;width:min(330px,calc(100vw - 28px));padding:15px 18px 13px;border:1px solid rgba(190,206,255,.2);border-radius:16px;
+  background:rgba(17,22,35,.95);color:var(--night-ink);box-shadow:0 18px 50px rgba(0,0,0,.5);pointer-events:none;opacity:0;translate:0 8px;scale:.975;
+  transition:opacity .18s ease,translate .3s var(--ease),scale .3s var(--ease)}
+.star-card.on{opacity:1;translate:none;scale:none}
+.star-card p{margin:0}
+.sc-k{display:flex;align-items:center;gap:7px;font-size:12.5px;line-height:1.4;color:var(--night-soft)}
+.sc-k i{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c)}
+.sc-k span::before{content:'· ';color:var(--night-faint)}
+.star-card h2{margin:5px 0 0;font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.3;color:#fff}
+.sc-o{font-size:13px;color:var(--night-faint)}
+.star-card .sc-n{margin:.35rem 0 0;font-size:.72rem;line-height:1.4;opacity:.62}
+/* 夜空首屏时滚动条也是夜色；进了正文就用系统的 */
+html:has(.home .bar:not(.day)){scrollbar-color:#5a6690 #0b0e19}
+.sc-b{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .34s var(--ease),opacity .28s ease;font-size:14.5px;line-height:1.7;color:var(--night-soft)}
+.sc-b>div{min-height:0;max-height:126px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
+.sc-b p{margin:8px 0 0}
+.sc-b a{color:inherit}
+.sc-b .katex-display{margin:.5em 0;overflow:hidden}
+.star-card.full .sc-b{grid-template-rows:1fr;opacity:1}
+.sc-go{padding-top:9px;font-size:12.5px;color:var(--night-accent)}
+
+/* ------------------------------------------------------------------ 首屏 */
+.home .hero{background:none;overflow:visible;margin-top:calc(-1*var(--bar));pointer-events:none}
+.home .hero-in{min-height:100vh;min-height:100svh;padding-top:calc(var(--bar) + 18px);pointer-events:none;view-transition-name:mg-hero}
+.home .hero-in>*{pointer-events:none;position:relative}
+/* 文字背后的星光压暗一点，字才站得住 */
+.home .hero-in::before{content:"";position:absolute;z-index:0;left:calc(50% - 50vw);top:0;bottom:-40px;width:min(68vw,1000px);pointer-events:none;background:radial-gradient(ellipse 100% 78% at 0 58%,rgba(11,14,20,.86),rgba(11,14,20,.62) 46%,transparent 100%)}
+.home .hero-in :is(a,button,input,form){pointer-events:auto}
+.hero .sky{display:none}
+.no-sky .hero .sky{display:block;pointer-events:auto}
+.no-sky #sky{background:var(--night)}
+.home .hero-copy{max-width:540px;margin:auto 0}
+.home .hero h1{margin:0 0 0 -.03em;font-size:clamp(74px,min(10.4vw,17.5vh),158px);line-height:.88;letter-spacing:-.045em;color:var(--night-ink)}
+.ttl span{position:relative;display:block;width:max-content;padding:.02em .07em .27em .03em;margin-bottom:-.17em}
+.ttl span:last-child{margin-top:-.06em}
+/* 字身填的是和星图里证明骨架同一块晶体贴图（src/core/starlight.js），上面叠一层会闪的星点 */
+.crystal .ttl span{background:var(--crystal) 0 0/256px,linear-gradient(#dfe8ff,#a9bdff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.crystal .ttl span:last-child{background-position:-90px -150px,0 0}
+.crystal .ttl span::after{content:attr(data-t);content:attr(data-t)/"";position:absolute;inset:0;padding:inherit;background:var(--stardust) -40px -70px/256px;
+  -webkit-background-clip:text;background-clip:text;color:transparent;filter:brightness(1.4) drop-shadow(0 0 5px rgba(214,226,255,.8));animation:tw 4.2s ease-in-out infinite}
+.crystal .ttl span:last-child::after{background-position:30px 20px;animation-delay:-1.9s}
+.home .hero h1 .cn{display:block;margin:0 0 20px .08em;font-size:clamp(19px,1.7vw,24px);line-height:1.2;font-weight:500;letter-spacing:.16em;color:var(--night-soft)}
+.home .hero .say{margin:18px 0 26px}
+.home .find{background:rgba(17,22,35,.88)}
+.enter{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin:0 0 22px}
+.lit-btn{position:relative;display:inline-flex;align-items:center;gap:11px;height:54px;padding:0 26px 0 20px;border-radius:999px;color:var(--night);font-size:17px;font-weight:650;letter-spacing:.02em;
+  background:var(--crystal,none) 0 0/256px,linear-gradient(100deg,#e6edff,#b4c5ff);box-shadow:0 0 0 1px rgba(255,255,255,.4) inset,0 0 26px rgba(159,180,255,.3);transition:box-shadow .3s ease,transform .24s var(--ease)}
+.lit-btn:hover{text-decoration:none;box-shadow:0 0 0 1px #fff inset,0 0 46px rgba(178,196,255,.62)}
+.lit-btn:active{transform:scale(.965)}
+.lit-btn svg{width:23px;height:23px}
+.lit-btn path{fill:none;stroke:currentColor;stroke-width:1.5;opacity:.6}
+.lit-btn circle{fill:currentColor}
+.lit-btn b{position:relative;font-weight:inherit;text-shadow:0 0 6px rgba(255,255,255,.9),0 0 2px #fff}
+.enter .hint{font-size:14px;line-height:1.5;color:var(--night-faint);max-width:15em}
+.home .try{margin-top:16px}
+.home .try a{display:inline-block}
+
+/* ------------------------------------------------------------------ 正文：天亮 */
+.page{position:relative;z-index:2;background:var(--paper);padding-bottom:1px}
+.page::before{content:'';position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:var(--dawn);pointer-events:none;
+  background:linear-gradient(transparent,color-mix(in srgb,var(--dawn-c) 12%,transparent) 34%,color-mix(in srgb,var(--dawn-c) 46%,transparent) 66%,color-mix(in srgb,var(--paper) 82%,var(--dawn-c)) 88%,var(--paper))}
+.home{--dawn-c:#8ea6f2}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]) .home{--dawn-c:var(--paper)}}
+html[data-theme="dark"] .home{--dawn-c:var(--paper)}
+.home .stats{position:relative;z-index:3;border-top:0;padding-bottom:30px}
+.home .hero{padding-bottom:calc(var(--dawn)*.5)}
+.home .foot{position:relative;z-index:2;background:var(--paper);margin-top:0;padding-top:72px;max-width:none;padding-left:max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)));padding-right:max(var(--pad),calc((100vw - var(--max))/2 + var(--pad)))}
+
+.res-rows{margin:0 0 22px}
+
+/* ------------------------------------------------------------------ 开屏 */
+#open{position:fixed;inset:0;z-index:95;display:none;pointer-events:none;overflow:hidden}
+.opening #open,#open.lit,#open.show{display:block}
+.op-night{position:absolute;inset:0;background:var(--night)}
+.op-light{position:absolute;left:50%;top:50%;width:80vmax;height:80vmax;margin:-40vmax;border-radius:50%;opacity:0;
+  background:radial-gradient(circle,rgba(214,225,255,.62),rgba(159,180,255,.24) 26%,rgba(120,146,240,.08) 48%,transparent 68%)}
+#open b,#open i{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+#open b{width:100px;height:1px;background:#9fb4ff;opacity:.34}
+#open i{width:0;height:0}
+#open i::before,#open i::after{content:'';position:absolute;border-radius:50%}
+#open i::before{inset:-4.5px;background:#9fb4ff;animation:op-tw 2.4s ease-in-out infinite}
+#open i::after{inset:-22px;opacity:0;background:radial-gradient(circle,rgba(190,206,255,.75),rgba(159,180,255,.22) 38%,transparent 68%);transition:opacity .2s ease-out}
+#open i:nth-of-type(2)::before{inset:-5.5px;background:#e2b65c;animation-delay:.35s}
+#open i:nth-of-type(2)::after{background:radial-gradient(circle,rgba(255,226,160,.75),rgba(226,182,92,.22) 38%,transparent 68%)}
+#open i:nth-of-type(3)::before{animation-delay:.7s}
+@keyframes op-tw{0%,100%{opacity:.26;transform:scale(.72)}50%{opacity:1;transform:scale(1.12)}}
+#open i.done::before,#open.lit i::before{animation:none;opacity:1}
+#open i.done::after{opacity:.38}
+#open.lit i::after{opacity:1}
+.returning #open b,.returning #open i{opacity:0}
+/* 开屏期间首页内容收着，亮起来时按 标题 → 说明 → 操作 → 数字 的顺序浮出 */
+.home .brand-mark,.home .brand-name{transition:opacity .4s ease,translate .5s var(--ease),transform .5s var(--ease)}
+.home .brand-mark{transition:transform .5s var(--ease)}
+.opening .home .brand-mark,.opened:not(.brand-in) .home .brand-mark{opacity:0}
+.opening .home .brand-name,.opened:not(.brand-in) .home .brand-name{opacity:0;translate:-10px 0}
+.home :is(.bar-nav,.bar-find,.bar .lang-switch){transition:opacity .6s ease .35s}
+.opening .home :is(.bar-nav,.bar-find,.bar .lang-switch){opacity:0;transition:none}
+.home .hero-copy>*,.home .hero h1>*,.home .ttl span,.home .stats{transition:opacity .7s ease,translate .9s var(--ease)}
+.opening .home :is(.hero-copy>*:not(h1),h1 .cn,.ttl span,.stats){opacity:0;translate:0 22px;transition:none}
+.opened .home h1 .cn{transition-delay:.12s}
+.opened .home .ttl span:first-child{transition-delay:.16s}
+.opened .home .ttl span:last-child{transition-delay:.25s}
+.opened .home .hero-copy>:nth-child(2){transition-delay:.38s}
+.opened .home .hero-copy>:nth-child(n+3){transition-delay:.46s}
+.opened .home .stats{transition-delay:.56s}
+
+/* ------------------------------------------------------------------ 光环与星图 */
+#map-in{position:fixed;left:0;top:0;width:100vw;height:100vh;height:100dvh;z-index:100;visibility:hidden;clip-path:circle(0px at 50% 50%);background:var(--night);contain:strict;will-change:clip-path}
+#map-in iframe{display:block;width:100%;height:100%;border:0}
+#map-in .veil{position:absolute;inset:0;background:var(--night);opacity:0;pointer-events:none}
+#map-in .veil.dawn{background:linear-gradient(160deg,#8ea6f2,#c9d4ff)}
+#map-in .veil.paper{background:var(--paper)}
+html.map-only{overflow:hidden}
+html.map-only #sky{visibility:hidden}
+html.map-only #sky canvas,html.map-only .ttl span::after{animation-play-state:paused}
+.iris{position:fixed;left:0;top:0;z-index:110;width:0;height:0;pointer-events:none;visibility:hidden;will-change:transform}
+.iris.on{visibility:visible}
+.iris i{position:absolute;left:-520px;top:-520px;width:1040px;height:1040px;border-radius:50%;opacity:0;
+  background:radial-gradient(circle,transparent 390px,rgba(120,150,255,.16) 415px,rgba(176,196,255,.8) 434px,#fff 440px,rgba(196,210,255,.72) 446px,rgba(159,180,255,.24) 468px,transparent 518px)}
+.iris-wait{position:fixed;z-index:90;width:0;height:0;pointer-events:none;opacity:0;transition:opacity .25s ease}
+.iris-wait.on{opacity:1}
+.iris-wait i{position:absolute;inset:-26px;border-radius:50%;border:1.5px solid rgba(214,226,255,.95);box-shadow:0 0 18px rgba(159,180,255,.8),inset 0 0 14px rgba(159,180,255,.5);animation:iw 1.5s ease-in-out infinite}
+@keyframes iw{0%,100%{transform:scale(.72);opacity:.5}50%{transform:scale(1.08);opacity:1}}
+.iris-wait b{position:absolute;top:36px;left:0;translate:-50% 0;padding:4px 12px;border-radius:999px;background:rgba(17,22,35,.92);color:var(--night-soft);font-size:13px;font-weight:500;white-space:nowrap}
+
+::view-transition-group(mg-hero){z-index:3}
+.home ::view-transition-new(mg-sky){border-radius:0}
+
+@media (max-width:820px){
+  .home{--bar:56px;--dawn:200px}
+  .home .bar:not(.day) .bar-nav{background:#10151f;border-top-color:rgba(255,255,255,.12)}
+  .home .brand-name{font-size:13px;line-height:1.25;white-space:normal;max-width:9.6em}
+  .home .bar-find{background:none}
+  .home .hero-in{min-height:calc(100svh - var(--dock));margin-top:0;padding-top:calc(var(--bar) + 22svh)}
+  .home .hero-in::before{left:0;width:100%;top:14%;background:linear-gradient(transparent,rgba(11,14,20,.72) 24%,rgba(11,14,20,.86) 60%)}
+  .home .hero-copy{margin:auto 0 0}
+  .home .hero h1{font-size:clamp(66px,22.5vw,104px)}
+  .home .hero h1 .cn{margin-bottom:10px;font-size:15px}
+  .home .hero .say{margin:12px 0 18px;font-size:16px;line-height:1.65}
+  .enter{margin-bottom:16px}
+  .lit-btn{flex:1;justify-content:center;height:54px}
+  .enter .hint{display:none}
+  .home .stats{margin-top:18px;padding:12px 0 18px}
+  .home .hero{padding-bottom:70px}
+  .star-card{display:none}
+  .home .foot{padding-bottom:28px}
+}
+@media (max-width:820px) and (max-height:740px){.home .hero-in{padding-top:calc(var(--bar) + 11svh)}.home .hero h1{font-size:clamp(60px,19vw,84px)}}
+/* 横屏手机：收掉说明，标题、入口、搜索一屏放下 */
+@media (max-height:520px) and (min-width:560px){
+  .home .hero-in{padding-top:calc(var(--bar) + 8px)}
+  .home .hero h1{font-size:clamp(56px,18vh,84px)}
+  .home .hero h1 .cn{display:none}
+  .enter{margin:14px 0 12px}
+  .lit-btn{height:46px}
+  .home .find{height:50px}
+  .home .find button{height:38px}
+  .home .bar-find{min-width:0}
+  .home .hero .say,.home .try{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  /* 滚动时只淡，不移动 */
+  #sky{animation-name:sky-dim!important}
+  .hero-in{animation-name:copy-dim!important}
+  @keyframes sky-dim{to{opacity:.34}}
+  @keyframes copy-dim{to{opacity:0}}
+  .sky-on #sky .s1,.sky-on #sky .s2{animation:none!important;opacity:.4}
+  .crystal .ttl span::after{animation:none!important;opacity:.6}
+  #open i::before{animation:none!important;opacity:.9}
+  /* 减弱动态不等于闪切：保留短促的淡入淡出 */
+  .home .hero-copy>*,.home .hero h1>*,.home .ttl span,.home .stats,.star-card,#map-in{transition:opacity .2s linear!important;translate:none!important}
+}
+@media print{#sky,#open{display:none}}
