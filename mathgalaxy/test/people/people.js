@@ -37,7 +37,8 @@ export function profile(p, data, lang, selected) {
   const links = p.links
   const focus = links.find(l=>l.id===selected) || links[0]
   const local = p[lang]===p.native ? (en ? '' : p.en) : p[lang]
-  const years=p.period?tr(p.period):p.years[1]===null ? tr([p.years[0]+' 年生','Born '+p.years[0]]) : p.years.join(' — ')
+  const addition=data.extra?.[p.personId]
+  const years=addition?.period ? tr(addition.period) : p.period?tr(p.period):p.years[1]===null ? tr([p.years[0]+' 年生','Born '+p.years[0]]) : p.years.join(' — ')
   const heading = en ? 'On the map' : '关联节点'
   const citations = [[p.bioLabel||'MacTutor',p.bio],...(p.origin?[p.origin]:[])]
   const rows = links.map(l=>{
@@ -49,11 +50,34 @@ export function profile(p, data, lang, selected) {
       '<span class="arrow" aria-hidden="true">↗</span></a><p>'+esc(tr(l.text))+
       ' <a class="cite" href="'+esc(sourceHref(l.source[1]))+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(l.source[0])+'">['+num+']</a></p></div>'
   }).join('')
+  let intro=esc(tr(p.note)),portrait=''
+  if(addition?.prose){
+    intro=esc(addition.prose[lang])
+    for(const url of addition.citations){
+      const label=new URL(url).hostname.replace(/^www\./,'')
+      let num=citations.findIndex(c=>c[1]===url)+1
+      if(!num) num=citations.push([label,url])
+      intro+=' <a class="cite" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(label)+'">['+num+']</a>'
+    }
+  }
+  const photo=addition?.portrait
+  if(photo){
+    const credit=en?photo.credit:photo.creditZh,changes=en?photo.changes:photo.changesZh
+    const width=Math.min(photo.width,240,Math.floor(310*photo.width/photo.height))
+    const height=Math.round(width*photo.height/photo.width)
+    const label=tr(['查看肖像','View portrait'])+' · '+(en?photo.type:photo.typeZh)
+    portrait='<details data-portrait><summary>'+esc(label)+'</summary>'+
+      '<img data-src="./'+esc(photo.src)+'" alt="'+esc(credit)+'" width="'+width+'" height="'+height+'" decoding="async" style="max-width:100%;height:auto">'+
+      '<div class="sources" style="overflow-wrap:anywhere"><span>'+esc(credit)+'</span><span>'+esc(changes)+'</span>'+
+      source([photo.title,photo.source])+(photo.parent?source([tr(['原图','Parent image']),photo.parent]):'')+
+      source([photo.license,photo.licenseURL])+'</div></details>'
+  }
+
   return '<div class="identity">'+
     '<a id="window" href="'+mapURL(focus.id,lang)+'" aria-label="'+esc(focus[lang])+'"><canvas aria-hidden="true"></canvas><i></i></a>'+
     '<div class="nameplate"><div class="dates"><span>'+years+'</span> · '+indexFields(p).map(k=>tr(data.fields[k])).join(' · ')+'</div>'+
     '<h2 lang="'+p.lang+'">'+esc(p.native)+'</h2>'+(local?'<div class="local">'+esc(local)+'</div>':'')+'</div></div>'+
-    '<p class="intro">'+esc(tr(p.note))+'</p><h3>'+heading+'</h3>'+rows+
+    '<p class="intro">'+intro+'</p>'+portrait+'<h3>'+heading+'</h3>'+rows+
     '<div class="sources"><span>'+(en?'Sources':'出处')+'</span>'+citations.map((c,i)=>'<span>['+(i+1)+'] '+source(c)+'</span>').join('')+'</div>'
 }
 
@@ -91,7 +115,8 @@ function drawSky(canvas,focus,sky) {
 }
 
 async function init() {
-  const data = await fetchJSON('./catalog.json')
+  const [data,extra] = await Promise.all([fetchJSON('./catalog.json'), fetchJSON('./approved.json').catch(()=>({}))])
+  data.extra=extra
   const q=$('q'), era=$('era'), field=$('field'), names=$('names'), detail=$('detail')
   let lang,sky,watch,focusNode
   const tr = pair => pair[+(lang==='en')]
@@ -121,6 +146,7 @@ async function init() {
     detail.style.setProperty('--tone',focus.color)
     detail.className=''
     detail.innerHTML=profile(p,data,lang,from)
+    bindPortrait(detail)
     focusNode=focus
     attachSky()
   }
@@ -210,3 +236,15 @@ if(typeof document!=='undefined') init().catch(error=>{
   $('detail').textContent='人物索引加载失败，请刷新。Could not load the index. Please reload.'
   console.error(error)
 })
+
+export function bindPortrait(container){
+ const el=container.querySelector('details[data-portrait]')
+ if(!el)return
+ el.addEventListener('toggle',()=>{
+   const img=el.querySelector('img[data-src]')
+   if(!el.open||!img)return
+   img.onerror=()=>el.remove()
+   img.src=img.dataset.src
+   img.removeAttribute('data-src')
+ })
+}
