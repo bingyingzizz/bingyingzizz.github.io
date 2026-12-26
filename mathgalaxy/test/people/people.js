@@ -50,15 +50,18 @@ export function profile(p, data, lang, selected) {
       '<span class="arrow" aria-hidden="true">↗</span></a><p>'+esc(tr(l.text))+
       ' <a class="cite" href="'+esc(sourceHref(l.source[1]))+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(l.source[0])+'">['+num+']</a></p></div>'
   }).join('')
-  let intro=esc(tr(p.note)),portrait=''
+  let introHTML='<p class="intro">'+esc(tr(p.note))+'</p>',portrait=''
   if(addition?.prose){
-    intro=esc(addition.prose[lang])
-    for(const url of addition.citations){
+    const paragraphs=addition.prose[lang].split(/\n{2,}/)
+    const sources=addition.paragraphSources
+    const cite=url=>{
       const label=new URL(url).hostname.replace(/^www\./,'')
       let num=citations.findIndex(c=>c[1]===url)+1
       if(!num) num=citations.push([label,url])
-      intro+=' <a class="cite" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(label)+'">['+num+']</a>'
+      return ' <a class="cite" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(label)+'">['+num+']</a>'
     }
+    const mapped=Array.isArray(sources)&&sources.length===paragraphs.length
+    introHTML='<div class="intro">'+paragraphs.map((paragraph,i)=>'<p>'+esc(paragraph)+(mapped?sources[i]:i===paragraphs.length-1?addition.citations:[]).map(cite).join('')+'</p>').join('')+'</div>'
   }
   const photo=addition?.portrait
   if(photo){
@@ -77,7 +80,7 @@ export function profile(p, data, lang, selected) {
     '<a id="window" href="'+mapURL(focus.id,lang)+'" aria-label="'+esc(focus[lang])+'"><canvas aria-hidden="true"></canvas><i></i></a>'+
     '<div class="nameplate"><div class="dates"><span>'+years+'</span> · '+indexFields(p).map(k=>tr(data.fields[k])).join(' · ')+'</div>'+
     '<h2 lang="'+p.lang+'">'+esc(p.native)+'</h2>'+(local?'<div class="local">'+esc(local)+'</div>':'')+'</div></div>'+
-    '<p class="intro">'+intro+'</p>'+portrait+'<h3>'+heading+'</h3>'+rows+
+    ''+introHTML+portrait+'<h3>'+heading+'</h3>'+rows+
     '<div class="sources"><span>'+(en?'Sources':'出处')+'</span>'+citations.map((c,i)=>'<span>['+(i+1)+'] '+source(c)+'</span>').join('')+'</div>'
 }
 
