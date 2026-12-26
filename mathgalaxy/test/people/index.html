@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark" data-lang="zh">
+<head><meta name="robots" content="noindex,nofollow,noarchive">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0e14">
+<title>数学人物 · MathGalaxy</title>
+<link rel="icon" href="../favicon.png">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="./people.css">
+<script src="../assets/lang.js"></script>
+<script>document.documentElement.dataset.lang = MGLang.detect()</script>
+<script defer src="../assets/starlight.js"></script>
+<script type="module" src="./people.js"></script>
+</head>
+<body class="bi">
+<header class="wrap">
+  <a class="brand" href="../"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M8 9 23 15 12 25"/><circle cx="8" cy="9" r="3.1"/><circle class="b" cx="23" cy="15" r="3.6"/><circle cx="12" cy="25" r="3.1"/></svg><span class="brand-name">MathGalaxy</span></a>
+  <a id="map" href="../mathgalaxy/"><span class="zh">打开星图</span><span class="en">Open map</span> ↗</a>
+  <nav class="lang-switch" aria-label="语言 / Language">
+    <button class="ls-item" data-lang-set="zh" aria-pressed="true" lang="zh-CN">中文</button>
+    <button class="ls-item" data-lang-set="en" aria-pressed="false" lang="en">EN</button>
+  </nav>
+</header>
+<main class="wrap">
+  <div class="heading">
+    <div class="r3-heading"><h1><span class="zh">数学人物</span><span class="en">Mathematicians</span></h1><small><span class="zh">预览 · 静态检查通过，点击验收进行中</span><span class="en">Preview · Static checks passed. Click testing in progress.</span></small></div>
+    <div class="glass filters" role="search">
+      <label class="search"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+        <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="搜索姓名" aria-label="搜索姓名" data-ph-zh="搜索原名、中文名或译名" data-ph-en="Search names or spellings" data-label-zh="搜索姓名" data-label-en="Search names">
+      </label>
+      <select id="era" aria-label="出生年代" data-label-zh="出生年代" data-label-en="Century of birth"></select>
+      <select id="field" aria-label="研究领域" data-label-zh="研究领域" data-label-en="Field"></select>
+    </div>
+  </div>
+  <div class="stage">
+    <section id="directory">
+      <div class="status"><span id="count" aria-live="polite"></span><button id="reset" hidden><span class="zh">清除筛选</span><span class="en">Clear filters</span></button></div>
+      <nav id="names" aria-label="人物" data-label-zh="人物" data-label-en="People"></nav>
+    </section>
+    <article id="detail" aria-live="polite" aria-atomic="true"><noscript>请启用 JavaScript。Enable JavaScript to view the index.</noscript></article>
+  </div>
+  <footer id="meta"></footer>
+</main>
+</body>
+</html>
