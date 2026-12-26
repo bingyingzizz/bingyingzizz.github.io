@@ -4,4 +4,4 @@
 
 源仓库：https://github.com/bingyingzizz/MathGalaxy
 
-上线地址：https://bingyingzizz.github.io/
+上线地址：https://mathgalaxy.xyz/
