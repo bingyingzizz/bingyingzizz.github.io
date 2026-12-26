@@ -13730,6 +13730,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
     function close(keepFocus) {
       if (!box) return;
       var gone = box; box = null;
+      // Invalidate ownership before inert/blur can synchronously dispatch events.
+      gone.inert = true; gone.style.pointerEvents = 'none';
       gone.removeAttribute('id'); gone.classList.add('out');
       setTimeout(function () { gone.remove(); }, 190);
       if (!keepFocus && view.focus && view.focus.type === 'fan') view.focus = previousFocus;
@@ -13756,6 +13758,8 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       if (ids.length === 1) { previousFocus = null; deps.focusEdge(ids[0], { center: false }); return; }
 
       box = document.createElement('div');
+      var owner = box;
+      function active() { return box === owner; }
       box.id = 'mg-fan-picker'; box.className = 'floating mg-fan';
       box.setAttribute('role', 'dialog');
       box.setAttribute('aria-label', T('共同前提 · 选择推导', 'Shared premise — choose an implication'));
@@ -13776,17 +13780,17 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
           h += '<div style="font-weight:400;font-size:11px;opacity:.8;margin-top:4px">' + T('结论：', 'Conclusion: ') + MG.util.titleHtml(nm.secondary) + '</div>';
         }
         b.innerHTML = h;
-        function preview() { setFan(hit, [id]); }
-        function all() { setFan(hit, ids); }
+        function preview() { if (active()) setFan(hit, [id]); }
+        function all() { if (active()) setFan(hit, ids); }
         b.addEventListener('mouseenter', preview); b.addEventListener('focus', preview);
         b.addEventListener('mouseleave', all);
-        b.addEventListener('blur', function () { if (box && !box.contains(document.activeElement)) all(); });
-        b.addEventListener('click', function () { close(true); view.focus = previousFocusAfterClose; deps.focusEdge(id, { center: false }); });
+        b.addEventListener('blur', function () { if (active() && !owner.contains(document.activeElement)) all(); });
+        b.addEventListener('click', function () { if (!active()) return; close(true); view.focus = previousFocusAfterClose; deps.focusEdge(id, { center: false }); });
         box.appendChild(b); buttons.push(b);
       });
       var previousFocusAfterClose = previousFocus;
       var cl = document.createElement('button');
-      cl.type = 'button'; cl.className = 'pn-btn'; cl.textContent = T('关闭', 'Close'); cl.onclick = function () { close(); };
+      cl.type = 'button'; cl.className = 'pn-btn'; cl.textContent = T('关闭', 'Close'); cl.onclick = function () { if (active()) close(); };
       box.appendChild(cl);
       document.body.appendChild(box);
 
@@ -13796,7 +13800,7 @@ window.MG = window.MG || {}; MG.contentVersion = 'v1.0.0';</script>
       box.style.top = Math.max(60, Math.min(lastPointer.y + 12, global.innerHeight - rect.height - 8)) + 'px';
       setFan(hit, ids);
       box.addEventListener('keydown', function (ev) {
-        if (ev.key !== 'ArrowDown' && ev.key !== 'ArrowUp') return;
+        if (!active() || (ev.key !== 'ArrowDown' && ev.key !== 'ArrowUp')) return;
         var i = buttons.indexOf(document.activeElement);
         var n = ev.key === 'ArrowDown' ? Math.min(buttons.length - 1, i + 1) : Math.max(0, i - 1);
         buttons[n].focus(); ev.preventDefault();
